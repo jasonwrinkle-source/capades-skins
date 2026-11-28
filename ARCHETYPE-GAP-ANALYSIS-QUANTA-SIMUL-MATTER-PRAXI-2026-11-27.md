@@ -43,21 +43,21 @@ All four built skins are **byte-identical** between `app/data/skins/` and `site-
 ### §1(a) Original 2026-11-26 Gaps & Misstatements — Status
 
 All six original Quanta findings (Q1–Q3, M1–M3) are **CLOSED**:
-- **Q1 — *What counts as an observer?* (`xqu0031`, `diamond`) — CLOSED.** Four sharp poles (*Classical apparatus*, *Any physical system*, *The agent*, *No privileged observer*) separate `quanta-copenhagen` (90 classical), `quanta-relational` (90) & `quanta-relativist` (95 any physical system), `quanta-qbism` (92 agent), and `quanta-many-worlds` (92 no privileged observer).
-- **Q2 — *Where does quantum probability come from?* (`xqu0032`, `diamond`) — CLOSED.** Four poles (*Fundamental (Born rule)*, *Emergent (branching)*, *Subjective (belief)*, *Objective (collapse)*) cleanly separate Copenhagen (90), Many-Worlds (92), QBism (94), and GRW (92). *(Minor note: Bohmian mechanics derives probability from initial quantum-equilibrium typicality rather than any of the four poles, so `quanta-bohm` lands at `[-20, -45, 30, -65]`, inherited from 2026-11-26.)*
-- **Q3 — *Can your interpretation be tested?* (`xqu0033`, `trilinear-line`) — CLOSED.** Separates GRW (95) & Empirical Phenomenologist (90) on *Yes, testable* from Many-Worlds (90) & Copenhagen (75) on *No, not in principle* and QBism (90) on *The question is misposed*.
-- **M1 & M2 — *Quantum Interpretations* (`xqu0001`, expanded to 6-pole `star-radar`) — CLOSED.** QBism (95), RQM (95), and GRW (90) now each have dedicated spokes alongside Copenhagen (95), Many-Worlds (95), and Bohm (95).
-- **M3 — *Bell's theorem* (`xqu0005`, expanded to 4-pole `diamond` adding *Local branching*) — CLOSED.** Many-Worlds now rates *Local branching* +80 and *Superdeterminism / Retrocausality* −60 (String-Holographic Unifier +75, Amplitudes/Bootstrap +55).
+- **Q1 — *What counts as an observer?* (`xqa0031`, `diamond`) — CLOSED.** Four sharp poles (*Classical apparatus*, *Any physical system*, *The agent*, *No privileged observer*) separate `quanta-copenhagen` (90 classical), `quanta-relational` (90) & `quanta-relativist` (95 any physical system), `quanta-qbism` (92 agent), and `quanta-many-worlds` (92 no privileged observer).
+- **Q2 — *Where does quantum probability come from?* (`xqa0032`, `diamond`) — CLOSED.** Four poles (*Fundamental (Born rule)*, *Emergent (branching)*, *Subjective (belief)*, *Objective (collapse)*) cleanly separate Copenhagen (90), Many-Worlds (92), QBism (94), and GRW (92). *(Minor note: Bohmian mechanics derives probability from initial quantum-equilibrium typicality rather than any of the four poles, so `quanta-bohm` lands at `[-20, -45, 30, -65]`, inherited from 2026-11-26.)*
+- **Q3 — *Can your interpretation be tested?* (`xqa0033`, `trilinear-line`) — CLOSED.** Separates GRW (95) & Empirical Phenomenologist (90) on *Yes, testable* from Many-Worlds (90) & Copenhagen (75) on *No, not in principle* and QBism (90) on *The question is misposed*.
+- **M1 & M2 — *Quantum Interpretations* (`xqa0001`, expanded to 6-pole `star-radar`) — CLOSED.** QBism (95), RQM (95), and GRW (90) now each have dedicated spokes alongside Copenhagen (95), Many-Worlds (95), and Bohm (95).
+- **M3 — *Bell's theorem* (`xqa0005`, expanded to 4-pole `diamond` adding *Local branching*) — CLOSED.** Many-Worlds now rates *Local branching* +80 and *Superdeterminism / Retrocausality* −60 (String-Holographic Unifier +75, Amplitudes/Bootstrap +55).
 - **Inherited pre-existing unrated topics (not new):** The four original pre-2026-11-26 samples (`copenhagen`, `many-worlds`, `bohm`, `qbism`) still leave 5 older topics unrated (`62/67`): *The Quantum Gravity Crossroads*, *Supersymmetry (SUSY) Stance*, *Theorist's method*, *Research focus*, and *Working style*. All 10 newer samples rate `67/67`.
 
 ### §1(b) Fresh Gaps Opened by Enriched Archetypes & Research
 
 #### `G-Q1` (BIGGEST QUANTA GAP — Fresh, New Topic) — *Ontology of Quantum Field Theory: Particles, Fields, Operator Algebras, or On-Shell Amplitudes?*
-- **Why this is a real fault line:** Quanta now contains four major theoretical-physics camps whose deepest disagreement is **what a quantum field theory fundamentally IS** — yet no topic asks it. *Local Lagrangians vs. On-Shell S-Matrix & Bootstrap* (`xqu0056`) asks a *calculational formalism* question (Lagrangians vs. on-shell amplitudes), and *The Axiomatic QFT Mandate* (`xqu0059`) asks *rigor vs. heuristic pragmatism* — leaving the **ontological question** of QFT unasked.
+- **Why this is a real fault line:** Quanta now contains four major theoretical-physics camps whose deepest disagreement is **what a quantum field theory fundamentally IS** — yet no topic asks it. *Local Lagrangians vs. On-Shell S-Matrix & Bootstrap* (`xqa0056`) asks a *calculational formalism* question (Lagrangians vs. on-shell amplitudes), and *The Axiomatic QFT Mandate* (`xqa0059`) asks *rigor vs. heuristic pragmatism* — leaving the **ontological question** of QFT unasked.
 - **How the enriched archetypes split on it (evidence from built ratings):**
-  - *Nets of Local von Neumann Algebras:* `quanta-axiomatic-aqft` (Haag–Kastler local algebras; rates *Local Lagrangians* only 35 vs. *Complementary* 65, *On-Shell* 55 on `xqu0056`, and champions rigorous algebraic nets).
-  - *On-Shell S-Matrix & Positive Geometry (Fields Are Redundant Gauge Artifacts):* `quanta-amplitudes-bootstrap` (*Local Lagrangians* −80, *On-Shell* +95 on `xqu0056`).
-  - *Effective Quantum Fields / Excitations on a Cutoff:* `quanta-emergentist-eft` (*EFT Is All Empirical Physics Needs* 90 on `xqu0057`), `quanta-phenomenologist` (95 EFT), `quanta-qthermo-chaos`.
+  - *Nets of Local von Neumann Algebras:* `quanta-axiomatic-aqft` (Haag–Kastler local algebras; rates *Local Lagrangians* only 35 vs. *Complementary* 65, *On-Shell* 55 on `xqa0056`, and champions rigorous algebraic nets).
+  - *On-Shell S-Matrix & Positive Geometry (Fields Are Redundant Gauge Artifacts):* `quanta-amplitudes-bootstrap` (*Local Lagrangians* −80, *On-Shell* +95 on `xqa0056`).
+  - *Effective Quantum Fields / Excitations on a Cutoff:* `quanta-emergentist-eft` (*EFT Is All Empirical Physics Needs* 90 on `xqa0057`), `quanta-phenomenologist` (95 EFT), `quanta-qthermo-chaos`.
   - *Primitive Particle / Flash / Wavefunction Ontology:* `quanta-bohm` (*Local Lagrangians* 60, Bohmian particle trajectories), `quanta-grw` (mass-density / flash ontology).
 - **Proposed topic:**
   - **Name:** *Ontology of Quantum Field Theory*
@@ -72,7 +72,7 @@ All six original Quanta findings (Q1–Q3, M1–M3) are **CLOSED**:
   - **Citations:** Haag (1992), *Local Quantum Physics*; Weinberg (1995), *The Quantum Theory of Fields*, Vol. 1; Wallace (2006), *In Defence of Naiveté: The Conceptual Status of Lagrangian QFT*; Fraser (2008/2009), *Quantum Field Theory: Underdetermination, Inconsistency, and Idealization*; Arkani-Hamed & Trnka (2014), *The Amplituhedron*.
 
 #### `G-Q2` (Fresh, New Topic — Closest-Pair Separator) — *UV Completion Strategy: Unique String/M-Theory Architecture vs. Model-Independent Bootstrap & Positivity Bounds*
-- **Why this is a real fault line:** The closest pair in Quanta is `quanta-string-unifier` ↔ `quanta-amplitudes-bootstrap` (mean diff **15.0**). On *Effective Field Theory vs. UV Completion* (`xqu0057`), BOTH sit high on *EFT + Swampland UV–IR Constraints* (String-Unifier 90, Amplitudes/Bootstrap 95) and *Only Complete UV Theory Satisfies* (String-Unifier 95, Amplitudes/Bootstrap 75). What actually divides them in modern HEP theory is **how to constrain UV physics**: build a concrete explicit UV completion (String/M-Theory, explicit compactifications, dualities) versus carving out the allowed space of consistent theories model-independently from unitarity, causality, analyticity, and crossing symmetry (S-matrix bootstrap / EFT positivity bounds — without assuming strings are unique).
+- **Why this is a real fault line:** The closest pair in Quanta is `quanta-string-unifier` ↔ `quanta-amplitudes-bootstrap` (mean diff **15.0**). On *Effective Field Theory vs. UV Completion* (`xqa0057`), BOTH sit high on *EFT + Swampland UV–IR Constraints* (String-Unifier 90, Amplitudes/Bootstrap 95) and *Only Complete UV Theory Satisfies* (String-Unifier 95, Amplitudes/Bootstrap 75). What actually divides them in modern HEP theory is **how to constrain UV physics**: build a concrete explicit UV completion (String/M-Theory, explicit compactifications, dualities) versus carving out the allowed space of consistent theories model-independently from unitarity, causality, analyticity, and crossing symmetry (S-matrix bootstrap / EFT positivity bounds — without assuming strings are unique).
 - **How the enriched archetypes split:**
   - *Concrete Explicit UV Theory (String/M-Theory or LQG):* `quanta-string-unifier`, `quanta-relativist`.
   - *Model-Independent Bootstrap & Positivity Bounds:* `quanta-amplitudes-bootstrap`, `quanta-axiomatic-aqft`.
@@ -89,7 +89,7 @@ All six original Quanta findings (Q1–Q3, M1–M3) are **CLOSED**:
   - **Citations:** Adams, Arkani-Hamed, Dubovsky, Nicolis & Rattazzi (2006), *Causality, Analyticity and an IR Obstruction to UV Completion*; Poland, Rychkov & Vichi (2019), *The Conformal Bootstrap*; de Rham et al. (2022), *Snowmass White Paper: UV Constraints on IR Physics*.
 
 #### `G-Q3` (Fresh, New Topic) — *Cosmological Initial Conditions & the Measure Problem*
-- **Why this is a real fault line:** Quanta has *Arrow of time* (`xqu0017`, thermodynamic/entropic arrow) and *Cosmic Inflation vs. Bouncing Cosmology* (`xqu0048`), but **zero topic on cosmological initial conditions & the eternal-inflation measure problem** — which is a signature fault line for `quanta-mathematical-relativist` (Penrose's Weyl Curvature Hypothesis), `quanta-string-unifier` / `quanta-many-worlds` (eternal inflation + landscape measure), `quanta-qthermo-chaos` (Boltzmann typicality / Past Hypothesis), and `quanta-phenomenologist` (brute empirical boundary condition).
+- **Why this is a real fault line:** Quanta has *Arrow of time* (`xqa0017`, thermodynamic/entropic arrow) and *Cosmic Inflation vs. Bouncing Cosmology* (`xqa0048`), but **zero topic on cosmological initial conditions & the eternal-inflation measure problem** — which is a signature fault line for `quanta-mathematical-relativist` (Penrose's Weyl Curvature Hypothesis), `quanta-string-unifier` / `quanta-many-worlds` (eternal inflation + landscape measure), `quanta-qthermo-chaos` (Boltzmann typicality / Past Hypothesis), and `quanta-phenomenologist` (brute empirical boundary condition).
 - **Proposed topic:**
   - **Name:** *Cosmological Initial Conditions & the Measure Problem*
   - **Prompt:** *Why did the universe start in an extraordinarily low-entropy state — a fundamental initial-condition law (like Weyl curvature), eternal-inflation multiverse selection, dynamical bounce/quantum-gravity typicality, or a brute empirical fact?*
@@ -104,15 +104,15 @@ All six original Quanta findings (Q1–Q3, M1–M3) are **CLOSED**:
 
 #### `G-Q4` (Fresh, Secondary — Archetype Coverage Gap) — *Unchampioned Modified-Gravity / Superdeterminist Wing*
 - **Audit finding:** Three active physics poles in Quanta have **max advocacy ≤ 25** across all 14 samples, all topped by `quanta-phenomenologist`:
-  - *Bell's theorem* (`xqu0005`): *Superdeterminism / Retrocausality* — max **25** (`quanta-phenomenologist`), min **−75**.
-  - *Beyond General Relativity: Modified Gravity Landscape* (`xqu0046`): *Scalar-Tensor, Massive & Torsion Extensions* — max **20** (`quanta-phenomenologist`), min **−65**.
-  - *The Cosmological Constant Trilemma* (`xqu0015`): *Modified Cosmic Gravity* — max **25** (`quanta-phenomenologist`), min **−60**.
-  *(The other two poles with max ≤ 25 are historically dead or instrumentalist relics: *Steady State* on `xqu0012` at max −55, and *Technical Recipe for Removing Infinities* on `xqu0051` at max 25 from `quanta-copenhagen`.)*
+  - *Bell's theorem* (`xqa0005`): *Superdeterminism / Retrocausality* — max **25** (`quanta-phenomenologist`), min **−75**.
+  - *Beyond General Relativity: Modified Gravity Landscape* (`xqa0046`): *Scalar-Tensor, Massive & Torsion Extensions* — max **20** (`quanta-phenomenologist`), min **−65**.
+  - *The Cosmological Constant Trilemma* (`xqa0015`): *Modified Cosmic Gravity* — max **25** (`quanta-phenomenologist`), min **−60**.
+  *(The other two poles with max ≤ 25 are historically dead or instrumentalist relics: *Steady State* on `xqa0012` at max −55, and *Technical Recipe for Removing Infinities* on `xqa0051` at max 25 from `quanta-copenhagen`.)*
 - **Note:** This is NOT a missing topic — the poles exist cleanly. It is a **sample/archetype coverage gap**: if Jason wants a champion for the MOND / modified-gravity / superdeterminist heterodox wing (Milgrom, Hossenfelder, 't Hooft cellular automaton), adding one heterodox archetype (or checking whether `quanta-phenomenologist` was intentionally meant to stay agnostic on modified gravity) would populate all three poles simultaneously. Secondary priority.
 
 ### §1(c) Downstream of Conflict Rulings (Quanta — 12 conflicts; re-open ONLY on Jason's word)
 
-- **`C-Q1` (Secondary — Conflict #7, *Beauty* `xqu0025`):** Jason ruled to keep the skin's 2-slider (*Aesthetic & Structural Beauty (Dirac)* vs. *Strict Falsifiability (Popper)*) over Gemini's QU-17 (*Beauty Actively Misleads Physics* | *Heuristic Servant to Experiment* | *Deep Elegance Reliably Guides Discovery*). In the built ratings, `quanta-axiomatic-aqft` (75 Dirac / 65 Popper) and `quanta-mathematical-relativist` (75 / 75) rate BOTH high, while `quanta-phenomenologist` (−85 / +95) captures the Hossenfelder anti-beauty pole via negative Dirac. Because negative Dirac already expresses "beauty misleads," this is **minor/secondary** — **re-open only on Jason's word**.
+- **`C-Q1` (Secondary — Conflict #7, *Beauty* `xqa0025`):** Jason ruled to keep the skin's 2-slider (*Aesthetic & Structural Beauty (Dirac)* vs. *Strict Falsifiability (Popper)*) over Gemini's QU-17 (*Beauty Actively Misleads Physics* | *Heuristic Servant to Experiment* | *Deep Elegance Reliably Guides Discovery*). In the built ratings, `quanta-axiomatic-aqft` (75 Dirac / 65 Popper) and `quanta-mathematical-relativist` (75 / 75) rate BOTH high, while `quanta-phenomenologist` (−85 / +95) captures the Hossenfelder anti-beauty pole via negative Dirac. Because negative Dirac already expresses "beauty misleads," this is **minor/secondary** — **re-open only on Jason's word**.
 - All other 11 Quanta conflict rulings (including Conflict #10 *Cosmological Constant* 5-pole union and Conflict #12 *Singularities* 5-pole union) preserved every distinct pole cleanly, aside from the legacy zero-fill artifact noted in `M-Q2` below.
 
 ### §1(d) Misstatements, Mechanical Audits & Soft Flags (Quanta)
@@ -123,35 +123,35 @@ All six original Quanta findings (Q1–Q3, M1–M3) are **CLOSED**:
 
 | Sample | Topic (ID) | Stored `adv.int` / `rec.int` | Expected `adv.int` / `rec.int` | Driving Negative Pole (Value) |
 |---|---|---:|---:|---|
-| `quanta-bohm` | *The Cosmological Constant Trilemma* (`xqu0015`) | `40` / `22` | `-40` / `-22` | `anthropic-multiverse` (`-40`) |
-| `quanta-bohm` | *Reconstructing Quantum Theory from Operational Axioms* (`xqu0037`) | `45` / `25` | `-45` / `-25` | `operational-information-axioms-explain-why-qm` (`-45`) |
-| `quanta-grw` | *Reconstructing Quantum Theory from Operational Axioms* (`xqu0037`) | `40` / `22` | `-40` / `-22` | `operational-information-axioms-explain-why-qm` (`-40`) |
-| `quanta-relational` | *Supersymmetry (SUSY) Stance* (`xqu0008`) | `70` / `38` | `-70` / `-38` | `still-essential-symmetry-of-physics` (`-70`) |
-| `quanta-relational` | *AdS/CFT & Holography Beyond Anti-de Sitter* (`xqu0041`) | `55` / `30` | `-55` / `-30` | `universal-principle-of-real-quantum-gravity` (`-55`) |
-| `quanta-relational` | *Quantum Complexity as Physical Geometry* (`xqu0043`) | `45` / `25` | `-45` / `-25` | `circuit-complexity-drives-spacetime-growth` (`-45`) |
-| `quanta-string-unifier` | *Cosmic origin* (`xqu0012`) | `75` / `41` | `-75` / `-41` | `steady-state` (`-75`) |
-| `quanta-emergentist-eft` | *Supersymmetry (SUSY) Stance* (`xqu0008`) | `60` / `33` | `-60` / `-33` | `still-essential-symmetry-of-physics` (`-60`) |
-| `quanta-phenomenologist` | *Quantum Interpretations* (`xqu0001`) | `75` / `41` | `-75` / `-41` | `many-worlds-everettian` (`-75`) |
-| `quanta-phenomenologist` | *Bell's theorem* (`xqu0005`) | `60` / `33` | `-60` / `-33` | `local-branching` (`-60`) |
-| `quanta-phenomenologist` | *The Quantum Gravity Crossroads* (`xqu0006`) | `90` / `50` | `-90` / `-50` | `string-m-theory` (`-90`) |
-| `quanta-phenomenologist` | *The Cosmological Constant Trilemma* (`xqu0015`) | `95` / `52` | `-95` / `-52` | `anthropic-multiverse` (`-95`) |
-| `quanta-phenomenologist` | *Where does quantum probability come from?* (`xqu0032`) | `65` / `36` | `-65` / `-36` | `emergent-branching` (`-65`) |
-| `quanta-amplitudes-bootstrap` | *Quantum Interpretations* (`xqu0001`) | `55` / `30` | `-55` / `-30` | `grw-objective-collapse` (`-55`) |
-| `quanta-amplitudes-bootstrap` | *Cosmic origin* (`xqu0012`) | `70` / `38` | `-70` / `-38` | `steady-state` (`-70`) |
-| `quanta-amplitudes-bootstrap` | *Where does quantum probability come from?* (`xqu0032`) | `60` / `33` | `-60` / `-33` | `objective-collapse` (`-60`) |
-| `quanta-axiomatic-aqft` | *Bell's theorem* (`xqu0005`) | `60` / `33` | `-60` / `-33` | `superdeterminism-retrocausality` (`-60`) |
-| `quanta-axiomatic-aqft` | *Cosmic origin* (`xqu0012`) | `65` / `36` | `-65` / `-36` | `steady-state` (`-65`) |
-| `quanta-mathematical-relativist` | *Bell's theorem* (`xqu0005`) | `40` / `22` | `-40` / `-22` | `local-branching` (`-40`) |
-| `quanta-mathematical-relativist` | *Cosmic origin* (`xqu0012`) | `75` / `41` | `-75` / `-41` | `steady-state` (`-75`) |
-| `quanta-qthermo-chaos` | *Bell's theorem* (`xqu0005`) | `55` / `30` | `-55` / `-30` | `superdeterminism-retrocausality` (`-55`) |
+| `quanta-bohm` | *The Cosmological Constant Trilemma* (`xqa0015`) | `40` / `22` | `-40` / `-22` | `anthropic-multiverse` (`-40`) |
+| `quanta-bohm` | *Reconstructing Quantum Theory from Operational Axioms* (`xqa0037`) | `45` / `25` | `-45` / `-25` | `operational-information-axioms-explain-why-qm` (`-45`) |
+| `quanta-grw` | *Reconstructing Quantum Theory from Operational Axioms* (`xqa0037`) | `40` / `22` | `-40` / `-22` | `operational-information-axioms-explain-why-qm` (`-40`) |
+| `quanta-relational` | *Supersymmetry (SUSY) Stance* (`xqa0008`) | `70` / `38` | `-70` / `-38` | `still-essential-symmetry-of-physics` (`-70`) |
+| `quanta-relational` | *AdS/CFT & Holography Beyond Anti-de Sitter* (`xqa0041`) | `55` / `30` | `-55` / `-30` | `universal-principle-of-real-quantum-gravity` (`-55`) |
+| `quanta-relational` | *Quantum Complexity as Physical Geometry* (`xqa0043`) | `45` / `25` | `-45` / `-25` | `circuit-complexity-drives-spacetime-growth` (`-45`) |
+| `quanta-string-unifier` | *Cosmic origin* (`xqa0012`) | `75` / `41` | `-75` / `-41` | `steady-state` (`-75`) |
+| `quanta-emergentist-eft` | *Supersymmetry (SUSY) Stance* (`xqa0008`) | `60` / `33` | `-60` / `-33` | `still-essential-symmetry-of-physics` (`-60`) |
+| `quanta-phenomenologist` | *Quantum Interpretations* (`xqa0001`) | `75` / `41` | `-75` / `-41` | `many-worlds-everettian` (`-75`) |
+| `quanta-phenomenologist` | *Bell's theorem* (`xqa0005`) | `60` / `33` | `-60` / `-33` | `local-branching` (`-60`) |
+| `quanta-phenomenologist` | *The Quantum Gravity Crossroads* (`xqa0006`) | `90` / `50` | `-90` / `-50` | `string-m-theory` (`-90`) |
+| `quanta-phenomenologist` | *The Cosmological Constant Trilemma* (`xqa0015`) | `95` / `52` | `-95` / `-52` | `anthropic-multiverse` (`-95`) |
+| `quanta-phenomenologist` | *Where does quantum probability come from?* (`xqa0032`) | `65` / `36` | `-65` / `-36` | `emergent-branching` (`-65`) |
+| `quanta-amplitudes-bootstrap` | *Quantum Interpretations* (`xqa0001`) | `55` / `30` | `-55` / `-30` | `grw-objective-collapse` (`-55`) |
+| `quanta-amplitudes-bootstrap` | *Cosmic origin* (`xqa0012`) | `70` / `38` | `-70` / `-38` | `steady-state` (`-70`) |
+| `quanta-amplitudes-bootstrap` | *Where does quantum probability come from?* (`xqa0032`) | `60` / `33` | `-60` / `-33` | `objective-collapse` (`-60`) |
+| `quanta-axiomatic-aqft` | *Bell's theorem* (`xqa0005`) | `60` / `33` | `-60` / `-33` | `superdeterminism-retrocausality` (`-60`) |
+| `quanta-axiomatic-aqft` | *Cosmic origin* (`xqa0012`) | `65` / `36` | `-65` / `-36` | `steady-state` (`-65`) |
+| `quanta-mathematical-relativist` | *Bell's theorem* (`xqa0005`) | `40` / `22` | `-40` / `-22` | `local-branching` (`-40`) |
+| `quanta-mathematical-relativist` | *Cosmic origin* (`xqa0012`) | `75` / `41` | `-75` / `-41` | `steady-state` (`-75`) |
+| `quanta-qthermo-chaos` | *Bell's theorem* (`xqa0005`) | `55` / `30` | `-55` / `-30` | `superdeterminism-retrocausality` (`-55`) |
 
 *(Note: verify whether the app's renderer expects signed `intensity` or unsigned `|intensity|` before flipping — Simul and Matter have 0 negative intensities while Quanta has 16 and Praxi has 5. Either standardize all 21 cells to signed to match Quanta's existing 16 cells, or confirm the canonical intensity sign convention across all skins.)*
 
-#### `M-Q2` (Soft flag — legacy zero-fill on *Singularities* `xqu0009` and *Symmetry* `xqu0022`)
-- On *Singularities* (`xqu0009`, expanded from a 3-pole line to a 5-pole `star-radar`), five pre-existing samples (`copenhagen`, `many-worlds`, `qbism`, `grw`, `relational`) still carry legacy `[0, 100, ..., 0]` on the three original poles (`Quantum Bounce = 0`, `Finite density = 100`, `Physical Singularity = 0`), while all 8 new archetypes have differentiated ratings on `Quantum Bounce` and `Physical Singularity`. Note also that *Finite density* is a generic outcome rather than a distinct mechanism alongside *Quantum Bounce*, *No-Boundary/Tunneling*, and *Pre-Geometric Phase*.
-- On *Symmetry* (`xqu0022`, pre-existing), `quanta-copenhagen` and `quanta-qbism` still carry `[0, 0]` (`intensity = 0`), untouched by item 32.
+#### `M-Q2` (Soft flag — legacy zero-fill on *Singularities* `xqa0009` and *Symmetry* `xqa0022`)
+- On *Singularities* (`xqa0009`, expanded from a 3-pole line to a 5-pole `star-radar`), five pre-existing samples (`copenhagen`, `many-worlds`, `qbism`, `grw`, `relational`) still carry legacy `[0, 100, ..., 0]` on the three original poles (`Quantum Bounce = 0`, `Finite density = 100`, `Physical Singularity = 0`), while all 8 new archetypes have differentiated ratings on `Quantum Bounce` and `Physical Singularity`. Note also that *Finite density* is a generic outcome rather than a distinct mechanism alongside *Quantum Bounce*, *No-Boundary/Tunneling*, and *Pre-Geometric Phase*.
+- On *Symmetry* (`xqa0022`, pre-existing), `quanta-copenhagen` and `quanta-qbism` still carry `[0, 0]` (`intensity = 0`), untouched by item 32.
 
-#### `M-Q3` (Soft flag — absolute wording on *Effective Field Theory vs. UV Completion* `xqu0057`)
+#### `M-Q3` (Soft flag — absolute wording on *Effective Field Theory vs. UV Completion* `xqa0057`)
 - Pole 3 is labeled **`Only Complete UV Theory Satisfies`**, yet `quanta-string-unifier` rates *EFT + Swampland UV–IR Constraints* **90** AND *Only Complete UV Theory Satisfies* **95**, and `quanta-amplitudes-bootstrap` rates them **95** and **75**. Dropping `"Only"` → *Complete UV Theory Required* removes the wording tension cleanly without changing any ratings.
 
 ---
@@ -486,7 +486,7 @@ Same pattern as Theo `M-T2` (*Intrinsic Conceptual Justification ONLY*) — two 
 Organized cleanly by class so Jason can approve/rule each bucket independently (mirroring items 38–40 for Chem/Exper/Theo):
 
 ### Bucket A — Firm Misstatements & Mechanical Fixes (Zero Conflict Rulings Touched)
-1. **Quanta `M-Q1` (mechanical):** Fix the **21 signed-intensity cells** (`42` stored values across 10 samples) to match Quanta's signed largest-`|value|` convention (or confirm global intensity sign law first). Optional cleanup: `M-Q3` drop `"Only"` on `xqu0057`.
+1. **Quanta `M-Q1` (mechanical):** Fix the **21 signed-intensity cells** (`42` stored values across 10 samples) to match Quanta's signed largest-`|value|` convention (or confirm global intensity sign law first). Optional cleanup: `M-Q3` drop `"Only"` on `xqa0057`.
 2. **Simul `M-S1` + `M-S2` (mechanical + substantive — HIGHEST PRIORITY):**
    - Fix **45** `sim-pragmatist` (`openness = 0.70`) exact-`Fraction` receptivity cells (`4` pre-existing + `41` new).
    - **Un-stamp `xsi0030`–`xsi0035` (S1–S6):** replace the 10/10 copy-pasted boilerplate vectors across all 10 new archetypes with genuine archetype-specific ratings consistent with *Predictability* (`xsi0011`) and each archetype's `about`.
