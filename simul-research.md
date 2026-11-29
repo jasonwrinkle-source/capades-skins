@@ -671,6 +671,8 @@ The skin's `question` field is empty for the 6 topics below. Each recovered ques
 - **Ethics of simulated minds** (xsi0034) — “If we build a mind inside a simulation, do we owe it anything?”
 - **Determinism underneath** (xsi0035) — “Is nature at bottom a fixed rule, with quantum randomness only how it looks, or is randomness real?”
 
+**Resolution (2026-11-29 — Jason’s word given; implemented by Clawdia):** the 7 missing hovertip pole texts were written in the skin’s register — Bottom-Up Systematic Coarse-Graining (Forces), Autonomous Single-Scale Effective Models (Multi-scale bridging), Conservative Finite Volumes (FV) and Finite Elements & Discontinuous Galerkin (Spatial discretization), Julia Unified Language and Rust & Modern Systems Safety (Language), Software as First-Class Academic Output (Role). All five topics now carry one text per pole.
+
 ## 6. Sources
 
 Statistics used in §3 (name + year + where to find it):

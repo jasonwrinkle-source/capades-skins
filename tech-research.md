@@ -365,6 +365,8 @@ The skin's `question` field is empty for the 20 topics below. Each recovered que
 - **Moral status of machine minds** (xte0035) — “If a machine mind is conscious, do we owe it anything, or is it still a tool?”
 - **Algorithmic management at work** (xte0039) — “Is algorithmic management of workers exploitation, efficiency, or a power grab?”
 
+**Resolution (2026-11-29 — Jason ruled “rate them”; implemented by Clawdia):** tec-safety now rates Notifications, Connection, Participation and Self-presentation; tec-commons now rates Screen time, Notifications, Digital Detox and Transhumanism (40/40 topics each), advocacy grounded in each archetype’s stated stance and receptivity derived at its standing openness.
+
 ## 6. Sources
 
 Statistics used in §3 (name + year + where to find it):

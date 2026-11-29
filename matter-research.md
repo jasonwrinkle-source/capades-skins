@@ -608,6 +608,8 @@ The skin's `question` field is empty for the two topics below. Each recovered qu
 - **More is different** (xma0030) — “When new things appear at bigger scales, is that complicated physics, or a new law?”
 - **Nuclear waste, safety, and proliferation** (xma0031) — “Is nuclear waste a solved problem, an unsolvable one, or is the real danger proliferation?”
 
+**Resolution (2026-11-29 — Jason’s rulings, implemented by Clawdia):** (2) the Expectations poles were renamed for neutrality — Hype → “Breakthrough near” (key `breakthrough-near`), Reality → “Oversold” (key `oversold`), Cautious optimism unchanged — in the topic, its hovertip, and every sample rating; (3) the Fusion pole key `pursue-both` → `multi-concept-portfolio`. Pre-rename profiles are migrated on import (`sxMigrateMatterPoleRenames`, mirroring the item-68 Quanta migration) and in stored profiles (profile-storage v1→v2). (1) is resolved by the rename itself; (4) and (5) stand as reported.
+
 ## 6. Sources
 
 Statistics used in §3 (name + year + where to find it):

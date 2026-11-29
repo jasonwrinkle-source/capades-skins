@@ -325,6 +325,8 @@ The skin's `question` field is empty for the 13 topics below. Each recovered que
 - **Prestige of the field** (xvo0032) — “Does the prestige of your field matter, or is it a distraction from the work?”
 - **Family claims on the career** (xvo0034) — “Do family claims limit the career, come first, or belong inside the mission?”
 
+**Resolution (2026-11-29 — Jason ruled “rate them”; implemented by Clawdia):** voc-climber now rates Workplace, Hours and Boundaries; voc-security and voc-balance now rate Breadth and Management Philosophy (34/34 topics each), advocacy grounded in each archetype’s stated stance and receptivity derived at its standing openness.
+
 ## 6. Sources
 
 Statistics used in §3 (name + year + where to find it):

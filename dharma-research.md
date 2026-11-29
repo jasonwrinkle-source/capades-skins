@@ -427,6 +427,8 @@ The skin's `question` field is empty for the 15 topics below. Each recovered que
 - **Caste, Birth & Spiritual Eligibility** (xdh0033) — “Should access to sacred texts, priesthood, and leadership ignore birth entirely, or preserve traditional hereditary duties?”
 - **Women's spiritual equality** (xdh0041) — “Can women attain liberation — equally, with restrictions, or does it depend on the sect?”
 
+**Resolution (2026-11-29 — Jason ruled “rate them substantively”; implemented by Clawdia):** Theravada, Zen, Pure Land and Tibetan now rate the five topics (43/43 each), with tradition-specific advocacy — e.g. all four affirm the four great elements of xdh0008 (Buddhism’s own categories) while differing on ether/akasha (Theravada negative, Tibetan strongly positive inside its five-element system), and all four reject Brahman (xdh0020) at differing depths. Receptivity derived at each archetype’s standing openness.
+
 ## 6. Sources
 
 Statistics used in §3 (name + year + where to find it):
