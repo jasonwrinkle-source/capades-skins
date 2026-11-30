@@ -1,0 +1,2836 @@
+{
+  "name": "Expericapades",
+  "domain": "experimental physics",
+  "meter": "commitment",
+  "about": "Map the decisions that connect a physical system, an instrument, and a defensible empirical claim.",
+  "stance": "Treat every rating as a priority for a named experimental decision under ordinary resource constraints, subject to the physics of the instrument and the scope of its evidence.",
+  "activity": false,
+  "sources": {
+    "E1": {
+      "citation": "Taylor and Kuyatt (1994), NIST Technical Note 1297, §§2–7 and Appendices A and D4",
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297",
+      "access": "Selected full-text sections of the technical note consulted",
+      "note": "Grounds uncertainty budgets, covariance and method-defined quantities. Extrapolated design contrasts are editorial."
+    },
+    "E2": {
+      "citation": "Abbott et al. (2016), Observation of Gravitational Waves from a Binary Black Hole Merger, Phys. Rev. Lett. 116, 061102",
+      "url": "https://arxiv.org/pdf/1602.03837",
+      "access": "Full-paper PDF consulted in selected passages including the abstract",
+      "note": "One historical example of observation, calibration, search and background estimation. Its SNR does not predict other instruments."
+    },
+    "E3": {
+      "citation": "Particle Data Group (2024), Review of Particle Physics, chapter 40, Statistics",
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-statistics.pdf",
+      "access": "Full chapter PDF consulted in selected passages",
+      "note": "Grounds discovery convention and caveats, multiple tests, nuisance treatment and interval distinctions."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Traceability custodian",
+      "kind": "archetype",
+      "about": "Ideal type responsible for a transfer standard and its uncertainty budget.",
+      "voice": "I want every quoted digit connected to a documented chain.",
+      "open": 72,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ]
+      ],
+      "receptive": "Open to local ratios with a measured transfer uncertainty.",
+      "closed": "Closed to pooling incompatible operational definitions.",
+      "emblem": "M4 20V5h16v15M4 12h16M12 5v15"
+    },
+    {
+      "name": "Transient hunter",
+      "kind": "archetype",
+      "about": "Ideal type watching for brief rare events under varying noise.",
+      "voice": "I need independent timing and a background that can stand up to a surprise.",
+      "open": 68,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to weakly modeled methods that preserve realistic injections.",
+      "closed": "Closed to single-channel candidates promoted to discovery.",
+      "emblem": "M4 19l8-14 8 14H4zM8 15h8"
+    },
+    {
+      "name": "Coverage analyst",
+      "kind": "archetype",
+      "about": "Ideal type designing long-run error controls for a collaboration.",
+      "voice": "I judge a procedure by its performance when I repeat the whole decision rule.",
+      "open": 65,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to posterior intervals with published sensitivity analysis.",
+      "closed": "Closed to discovery thresholds chosen after viewing the smallest local probability.",
+      "emblem": "M3 19h18M5 17l4-7 4 3 6-8"
+    },
+    {
+      "name": "Model integrator",
+      "kind": "archetype",
+      "about": "Ideal type building joint inference across several measurements.",
+      "voice": "I want each shared nuisance in one explicit model so I can see what constrains it.",
+      "open": 76,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to out-of-model cross-checks that challenge correlations.",
+      "closed": "Closed to treating jointly calibrated measurements as independent.",
+      "emblem": "M12 3l8 5v8l-8 5-8-5V8zM4 8l8 5 8-5M12 13v8"
+    },
+    {
+      "name": "Replication designer",
+      "kind": "archetype",
+      "about": "Ideal type coordinating laboratories that can change methods and conditions.",
+      "voice": "I ask which part of a disagreement can survive a controlled change in apparatus.",
+      "open": 83,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to close replication to localize an effect before transferring it.",
+      "closed": "Closed to a definitive mechanism inferred from one unchallenged setup.",
+      "emblem": "M4 4h16v16H4zM4 4l16 16M4 20L20 4"
+    },
+    {
+      "name": "Exploratory builder",
+      "kind": "archetype",
+      "about": "Ideal type evolving an instrument while keeping an audit trail.",
+      "voice": "I inspect the record early and then test the candidate with a new measurement.",
+      "open": 71,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ]
+      ],
+      "receptive": "Open to an explicit blind stage once a stable setup exists.",
+      "closed": "Closed to calling post-hoc fitting an independent test.",
+      "emblem": "M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"
+    },
+    {
+      "name": "Noor at the drift bench",
+      "kind": "sample",
+      "about": "Fictional technician evaluating a slowly drifting optical readout with a partner lab.",
+      "voice": "I compare local pairs while I ask the partner lab to check the offset by a different method.",
+      "open": 67,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to a traveling reference after a stability test.",
+      "closed": "Closed to a single long run being treated as proof that drift is absent.",
+      "emblem": "M4 17c4 0 4-10 8-10s4 10 8 10M4 20h16"
+    },
+    {
+      "name": "Ilya on the shared run",
+      "kind": "sample",
+      "about": "Fictional visiting analyst with one chance to observe a rare transient.",
+      "voice": "I want sensible headroom, an independent stream if possible, and evidence I can later reanalyze.",
+      "open": 74,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ]
+      ],
+      "receptive": "Open to reporting a limit when realistic injections cannot verify sensitivity to the candidate.",
+      "closed": "Closed to presenting an exploratory candidate as a calibrated discovery.",
+      "emblem": "M12 3v18M3 12h18M6 6l12 12M6 18L18 6"
+    }
+  ],
+  "topics": [
+    {
+      "category": "Measurement design",
+      "name": "Endpoint definition",
+      "question": "For a new precision measurement, which endpoint should lead the design?",
+      "why": "The endpoint fixes what the instrument and uncertainty budget must actually estimate.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Phenomenon quantity",
+          "gloss": "physical target",
+          "definition": "Specify a physical quantity and infer it through a measurement equation.",
+          "reasons": [
+            "A stable measurand travels between techniques.",
+            "An explicit measurement equation exposes correction terms."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A result defined by the conventional procedure alone would favor the other endpoint."
+        },
+        {
+          "name": "Procedure quantity",
+          "gloss": "defined by a method",
+          "definition": "Define the result by an agreed procedure and its conditions.",
+          "reasons": [
+            "A reproducible operation makes otherwise vague properties auditable.",
+            "Agreement on method makes interlaboratory comparisons feasible."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Agreement of independently corrected techniques would make a physical target more useful."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Readout chain",
+      "question": "When sensitivity permits, should the primary estimate use a direct readout or a calibrated proxy?",
+      "why": "The readout choice determines which nuisance quantities can move the answer.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Direct readout",
+          "gloss": "few transfer steps",
+          "definition": "Read the target using a transducer closely coupled to the measurand.",
+          "reasons": [
+            "Fewer relay models limit transfer uncertainty.",
+            "A short chain makes dynamic response easier to diagnose."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Measured disturbance by the direct sensor would favor a proxy."
+        },
+        {
+          "name": "Proxy readout",
+          "gloss": "indirect inference",
+          "definition": "Estimate the target from a related signal and a stated transfer model.",
+          "reasons": [
+            "A proxy can observe inaccessible states.",
+            "The proxy can decouple the sensor from a delicate system."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A large unexplained proxy drift would make a direct readout preferable."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Reference strategy",
+      "question": "Should the instrument lean chiefly on an external standard or on a ratio measured in place?",
+      "why": "Reference design trades transportability against cancellation of local disturbances.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Traceable reference",
+          "gloss": "external chain",
+          "definition": "Calibrate against a documented standard with assigned uncertainty.",
+          "reasons": [
+            "A documented chain allows laboratories to compare absolute results.",
+            "Reference checks can locate changes in instrument gain."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A dominant uncertainty in transport between calibration and use would favor a local ratio."
+        },
+        {
+          "name": "Local ratio",
+          "gloss": "common-mode cancellation",
+          "definition": "Compare a signal and reference under closely matched in-place conditions.",
+          "reasons": [
+            "A shared scale factor can cancel.",
+            "Simultaneous readout can reject environmental drift."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A failed cancellation test under realistic perturbations would favor external traceability."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Calibration timing",
+      "question": "Should calibration be interleaved with acquisition or performed in dedicated blocks?",
+      "why": "Timing controls sensitivity to drift and calibration disturbance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Interleave",
+          "gloss": "track changes",
+          "definition": "Alternate calibration checks and science exposures within a run.",
+          "reasons": [
+            "Recent checks constrain gain evolution.",
+            "Local references can reveal changes missed by endpoint checks."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Calibration carryover into the science signal would justify separate blocks."
+        },
+        {
+          "name": "Dedicated blocks",
+          "gloss": "protect science time",
+          "definition": "Calibrate in distinct intervals around science acquisition.",
+          "reasons": [
+            "Long uninterrupted runs retain continuous time-series structure.",
+            "Isolation prevents reference switching from disturbing the experiment."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A drift spectrum with substantial power within a science block would justify interleaving."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Control allocation",
+      "question": "When setup time is scarce, should controls favor a known signal or a matched blank?",
+      "why": "Positive and blank controls diagnose different routes to an erroneous conclusion.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Known signal",
+          "gloss": "sensitivity challenge",
+          "definition": "Spend the marginal time checking recovery of a known input.",
+          "reasons": [
+            "Recovery checks characterize loss through the chain.",
+            "Different known amplitudes probe nonlinearity."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "A false feature in blank exposures would move priority to background mapping."
+        },
+        {
+          "name": "Matched blank",
+          "gloss": "background challenge",
+          "definition": "Spend the marginal time characterizing an expected absence.",
+          "reasons": [
+            "An empty measurement exposes baseline structure.",
+            "Matched blank conditions allow systematic offsets to be separated from signal."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "A failed recovery of a known realistic signal would move priority to sensitivity."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Dynamic range",
+      "question": "At the first design pass, which should constrain the detector gain setting?",
+      "why": "Gain chooses between resolving weak changes and surviving large ones.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Weak-signal resolution",
+          "gloss": "higher gain",
+          "definition": "Optimize baseline and digitization resolution around the expected weak effect.",
+          "reasons": [
+            "Fine readout makes small changes distinguishable from digitization.",
+            "Lower effective threshold extends accessible amplitudes."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "Frequent saturated records in a representative sample would motivate more range."
+        },
+        {
+          "name": "Headroom",
+          "gloss": "lower gain",
+          "definition": "Leave readout capacity for large or unpredictable inputs.",
+          "reasons": [
+            "Avoiding clipping preserves shape information.",
+            "Operating away from saturation makes response easier to calibrate."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "An established weak-signal floor caused by quantization would motivate more gain."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Acquisition envelope",
+      "question": "Should acquisition dwell on the best-known setting or sweep uncertain conditions?",
+      "why": "The operating envelope sets the scope of the inference.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Dwell",
+          "gloss": "depth at a setting",
+          "definition": "Accumulate repeated measurements at one preselected operating point.",
+          "reasons": [
+            "Concentrating time improves local precision.",
+            "One configuration simplifies calibration and drift diagnosis."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "Strong variation across plausible operating conditions would favor a sweep."
+        },
+        {
+          "name": "Sweep",
+          "gloss": "breadth across settings",
+          "definition": "Distribute acquisition across a specified set of operating conditions.",
+          "reasons": [
+            "Variation reveals sensitivity to hidden interactions.",
+            "A sweep can locate departures from a model outside its fitted point."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A known smooth response with precision too poor to discriminate local models would favor a dwell."
+        }
+      ]
+    },
+    {
+      "category": "Measurement design",
+      "name": "Measurement schedule",
+      "question": "Should sample order be randomized or deliberately paired for a drifting apparatus?",
+      "why": "The schedule changes which time structures can bias comparisons.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Randomized order",
+          "gloss": "protect assignment",
+          "definition": "Choose run order by a recorded random procedure.",
+          "reasons": [
+            "Assignment breaks deterministic alignment with unknown trends.",
+            "Randomized order supports design-based checks."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Demonstrated slow drift with strong within-pair cancellation could justify pairing."
+        },
+        {
+          "name": "Matched pairs",
+          "gloss": "cancel local drift",
+          "definition": "Make nearby comparisons with blocked alternation or paired assignments.",
+          "reasons": [
+            "Short gaps limit drift between conditions.",
+            "Partner records provide interpretable local contrasts."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A persistent order effect within pairs would favor randomized assignment within or across blocks."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Signal search",
+      "question": "Should the primary search exploit a predicted waveform or allow broad signal shapes?",
+      "why": "Search design sets the trade between sensitivity to known signals and surprise.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Template search",
+          "gloss": "model-guided filtering",
+          "definition": "Search with a bank of predicted signals.",
+          "reasons": [
+            "Matching phase evolution coherently accumulates a weak signal.",
+            "Templates yield parameters directly tied to candidate mechanisms."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A validated alternative waveform family consistently missed by the bank would favor broader search.",
+          "stat": "Abbott et al. (2016), abstract: the event's matched-filter signal-to-noise ratio was 24; this is one event result"
+        },
+        {
+          "name": "Weakly modeled search",
+          "gloss": "shape-flexible detection",
+          "definition": "Search for coherent excess or transients without requiring a detailed waveform.",
+          "reasons": [
+            "Unknown sources can remain detectable.",
+            "A largely independent reconstruction checks template assumptions."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Injection studies showing decisive loss at the relevant amplitudes would favor templates."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Background construction",
+      "question": "Should background be measured from auxiliary exposures or inferred jointly with signal?",
+      "why": "These approaches differ in vulnerability to nonrepresentative controls and parameter confounding.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Off-source control",
+          "gloss": "separate background",
+          "definition": "Estimate background in matched intervals or an independent control region.",
+          "reasons": [
+            "Auxiliary records permit checks without exposing candidates.",
+            "A measured distribution reduces dependence on assumed tails."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "Evidence that the control does not transfer to the search region would motivate a joint fit."
+        },
+        {
+          "name": "Joint model",
+          "gloss": "fit together",
+          "definition": "Infer signal and background simultaneously under a likelihood.",
+          "reasons": [
+            "The fit can carry shared uncertainties into the signal estimate.",
+            "Control and signal-region information can constrain the same nuisance parameters."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "A joint fit unable to identify signal versus background across realistic alternatives would motivate better controls."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Sensor corroboration",
+      "question": "For a transient claim, which corroboration deserves the next unit of effort?",
+      "why": "Correlated artifacts and model dependence call for different checks.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Independent instrument",
+          "gloss": "hardware corroboration",
+          "definition": "Require consistency in another instrument with separate noise.",
+          "reasons": [
+            "Shared physical timing is unlikely for unrelated local disturbances.",
+            "Differences in sensitivity provide an extra source check."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A common disturbance demonstrably affecting both instruments would increase the value of method diversity."
+        },
+        {
+          "name": "Independent analysis",
+          "gloss": "method corroboration",
+          "definition": "Analyze the same records with a substantially different inference pipeline.",
+          "reasons": [
+            "Distinct assumptions can expose a pipeline-specific feature.",
+            "Agreement helps separate model dependence from a robust observed structure."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A shared unexplained instrument artifact would increase the value of hardware independence."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Glitch policy",
+      "question": "Should marginal transients be vetoed by auxiliary channels or retained with a noise model?",
+      "why": "Glitch treatment changes false alarms and loss of legitimate events.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Auxiliary veto",
+          "gloss": "exclude contaminated windows",
+          "definition": "Reject exposures when prevalidated ancillary indicators fire.",
+          "reasons": [
+            "A vetted veto can suppress large nonstationary tails.",
+            "The removed intervals can be documented and independently checked."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A meaningful probability that real signals trigger the veto would motivate modeled downweighting."
+        },
+        {
+          "name": "Noise model",
+          "gloss": "retain but discount",
+          "definition": "Retain flagged intervals and represent their noise in inference.",
+          "reasons": [
+            "Usable information remains from partially contaminated windows.",
+            "Sufficient models can reflect gradations of quality."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "Poor empirical coverage in noisy windows would favor conservative exclusion."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Trial accounting",
+      "question": "How should conclusions handle an initially broad search followed by a focused excess?",
+      "why": "The set of opportunities for a fluctuation changes the meaning of a small local probability.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Global calibration",
+          "gloss": "count searched opportunities",
+          "definition": "Calibrate extremeness under the complete search.",
+          "reasons": [
+            "A search-wide error rate matches how a candidate was selected.",
+            "It avoids mistaking the smallest of many chance peaks for a planned result."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "A genuinely independent dataset and fixed follow-up test would favor a local analysis."
+        },
+        {
+          "name": "Independent confirmation",
+          "gloss": "test a fixed prediction",
+          "definition": "Treat the broad search as exploratory and fix a follow-up test.",
+          "reasons": [
+            "A new test can target signal-specific predictions.",
+            "A clean split removes the original selection from the follow-up data."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "An unrepeatable transient with no independent follow-up favors full-search calibration."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Analysis visibility",
+      "question": "Should analysts work with masked answers or view evolving endpoints throughout development?",
+      "why": "Visibility determines which adaptations can follow the result.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Masked endpoint",
+          "gloss": "blind the result",
+          "definition": "Develop and freeze key choices without access to the result.",
+          "reasons": [
+            "Masking limits adjustment toward a preferred answer.",
+            "Criteria set on controls are easier to defend prospectively."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "A result-dependent detector failure that masking conceals would justify carefully logged unmasking."
+        },
+        {
+          "name": "Visible development",
+          "gloss": "document exploration",
+          "definition": "Expose provisional outcomes and preserve the analysis history.",
+          "reasons": [
+            "Unknown artifacts can be investigated promptly.",
+            "Disclosed iteration separates discovery from eventual confirmation."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "An available independent calibration dataset would reduce the cost of masking."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Weak-event publication",
+      "question": "Should an ambiguous signal lead to a sensitivity limit or a catalog candidate?",
+      "why": "How an ambiguous event enters the literature shapes later aggregation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Sensitivity limit",
+          "gloss": "bounded exclusion",
+          "definition": "Publish an upper bound under stated signal and noise assumptions.",
+          "reasons": [
+            "A limit quantifies which amplitudes remain plausible.",
+            "It facilitates comparison across instruments with compatible assumptions."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Independent evidence strongly localizing the candidate would favor a catalog entry."
+        },
+        {
+          "name": "Candidate entry",
+          "gloss": "retain uncertainty",
+          "definition": "List the candidate with an uncertainty classification and provenance.",
+          "reasons": [
+            "Future instruments can check the same region or time.",
+            "Populations can be studied using documented candidate-level uncertainty."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "An empirically measured flood of low-value entries would favor a summary bound."
+        }
+      ]
+    },
+    {
+      "category": "Signal and backgrounds",
+      "name": "Feature preprocessing",
+      "question": "Should the main analysis preserve lightly processed records or use a derived clean representation?",
+      "why": "An aggressive transformation can remove both artifacts and the features under study.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Light preprocessing",
+          "gloss": "retain structure",
+          "definition": "Make the inference from calibrated records with minimal transformation.",
+          "reasons": [
+            "Unexpected morphology remains accessible.",
+            "The transformations have fewer opportunities to add artifacts."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Demonstrated loss of detection power from known noise would favor derived features."
+        },
+        {
+          "name": "Derived features",
+          "gloss": "condition for the target",
+          "definition": "Transform records with declared filtering or subtraction before inference.",
+          "reasons": [
+            "Noise conditioning makes a band-limited signal more visible.",
+            "Features can stabilize computation and simplify diagnostics."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Injection studies showing distortion of relevant waveforms would favor lighter processing."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Inferential interval",
+      "question": "What should be foremost in the main uncertainty interval for an estimated parameter?",
+      "why": "Coverage over repeated records and conditional posterior mass answer different questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Coverage interval",
+          "gloss": "calibrated procedure",
+          "definition": "Report an interval generated by a procedure with a coverage property.",
+          "reasons": [
+            "Repeated-use behavior can be calibrated under stated models.",
+            "Communication can specify a clear long-run error target."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Severe nuisance dependence with a credible external prior would favor adding a posterior interval."
+        },
+        {
+          "name": "Posterior interval",
+          "gloss": "conditional probability",
+          "definition": "Report posterior probability for parameter regions under stated priors and likelihood.",
+          "reasons": [
+            "It directly answers uncertainty given the adopted model.",
+            "External information can be propagated through nuisance parameters."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Strong variation across defensible priors would increase emphasis on coverage and sensitivity."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Decision threshold",
+      "question": "Should the discovery convention use a field threshold or an explicit context-specific loss account?",
+      "why": "Threshold choices allocate error risks and affect consistency across experiments.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Field threshold",
+          "gloss": "uniform yardstick",
+          "definition": "Apply an agreed signaling threshold with scope stated.",
+          "reasons": [
+            "Readers can compare formal significance across projects.",
+            "A uniform rule restrains opportunistic switching."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Unequal costs for downstream actions would favor a decision layer tied to those costs.",
+          "stat": "The Particle Data Group (2024), §40.3.2, describes 5 standard deviations, equivalent to a one-sided p = 2.87 × 10⁻⁷, as a particle-physics discovery convention"
+        },
+        {
+          "name": "Context loss",
+          "gloss": "decision-calibrated rule",
+          "definition": "Choose an action trigger using consequences and decision context.",
+          "reasons": [
+            "Different costs of misses and false alarms warrant different decisions.",
+            "The rule can separate evidential strength from the cost of acting."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "A joint program needing one public reporting language would justify a common evidential threshold."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Nuisance treatment",
+      "question": "How should an uncertain nuisance parameter enter the stated interval?",
+      "why": "Different procedures turn nuisance freedom into different uncertainty claims.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Profile likelihood",
+          "gloss": "optimize nuisance",
+          "definition": "For each target value maximize the likelihood over nuisance parameters.",
+          "reasons": [
+            "Data can constrain nuisance values where controls provide leverage.",
+            "Likelihood ratios do not require assigning prior probabilities to nuisance values."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Poor asymptotic coverage near boundaries would favor a calibrated or integrated alternative."
+        },
+        {
+          "name": "Marginalization",
+          "gloss": "integrate uncertainty",
+          "definition": "Use a stated nuisance prior and integrate it out.",
+          "reasons": [
+            "The result carries the full modeled uncertainty for nuisance values.",
+            "A calibrated external distribution can represent direct nuisance measurements."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Dominance by a weakly justified prior would increase the value of profiling checks."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Tail evaluation",
+      "question": "What should underpin a tail probability when the reference distribution is uncertain?",
+      "why": "Tail validity often matters more than precision in the body of a distribution.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Analytic approximation",
+          "gloss": "derive the tail",
+          "definition": "Derive or approximate the reference distribution mathematically.",
+          "reasons": [
+            "An analytic result cheaply covers many tested conditions.",
+            "Explicit assumptions show where a tail derivation may fail."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Finite-sample simulations showing rate inflation would favor empirical calibration."
+        },
+        {
+          "name": "Resampling calibration",
+          "gloss": "simulate the tail",
+          "definition": "Use sufficiently many simulated or off-source realizations.",
+          "reasons": [
+            "A calibrated sampler can represent the structure of the full pipeline.",
+            "Synthetic repetitions expose finite-sample departures from asymptotic formulas."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "Tail extrapolation dominated by unavailable rare realizations would favor a validated analytic approximation."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Effect statements",
+      "question": "Should the lead result be an effect estimate or an incompatibility statistic?",
+      "why": "A precise small effect and evidence against a sharp null carry distinct scientific information.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Effect estimate",
+          "gloss": "magnitude and interval",
+          "definition": "Lead with an estimate in physical units and uncertainty.",
+          "reasons": [
+            "Readers can judge practical relevance.",
+            "The estimate can be compared with model predictions directly."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A prospectively defined detection problem with many nuisance alternatives could move a test statistic into the lead."
+        },
+        {
+          "name": "Incompatibility statistic",
+          "gloss": "null discrepancy",
+          "definition": "Lead with a statistic calibrated under the specified null.",
+          "reasons": [
+            "A calibrated test provides a common error statement.",
+            "Search ranking can be separated from uncertain physical interpretation."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Stable parameter estimates allowing detailed theory comparison would favor leading with magnitude."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Uncertainty reporting",
+      "question": "Which uncertainty representation should be primary in a metrology report?",
+      "why": "Readers need to understand both combination rules and coverage claims.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Standard uncertainty",
+          "gloss": "dispersion summary",
+          "definition": "Lead with a combined standard uncertainty and documented components.",
+          "reasons": [
+            "Users can propagate uncertainty alongside covariance information.",
+            "The standard scale separates dispersion from coverage assumptions."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A decision requirement defined through an interval would favor added expanded uncertainty."
+        },
+        {
+          "name": "Expanded uncertainty",
+          "gloss": "declared coverage factor",
+          "definition": "Lead with expanded uncertainty and justify the factor used.",
+          "reasons": [
+            "An interval communicates the operating tolerance in the target units.",
+            "A stated factor makes the relation to standard uncertainty recoverable."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "An asymmetric or nonstandard distribution would favor a more explicit interval construction."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Dependence modeling",
+      "question": "Should a shared error source be propagated by local covariance or a full numerical model?",
+      "why": "Linearization may obscure curvature and tails while numerical treatments demand more inputs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local covariance",
+          "gloss": "linear propagation",
+          "definition": "Use sensitivity coefficients and relevant covariances around the operating point.",
+          "reasons": [
+            "The contribution of each source remains inspectable.",
+            "A compact uncertainty budget is easy to transfer into related calculations."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Large simulated asymmetry under validated input distributions would favor full propagation."
+        },
+        {
+          "name": "Numerical propagation",
+          "gloss": "sample the model",
+          "definition": "Propagate a joint input distribution through the complete measurement model.",
+          "reasons": [
+            "Curvature and non-Gaussian uncertainty can survive the transformation.",
+            "Complex dependencies can be propagated when there is evidence for them."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Limited information about input distributions would favor a transparent sensitivity analysis."
+        }
+      ]
+    },
+    {
+      "category": "Statistical inference",
+      "name": "Outlier audit",
+      "question": "Should a suspicious datum stay in the primary estimate or be excluded under a technical flag?",
+      "why": "Outlier decisions allocate the cost of contamination and unmodeled real variation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Retain robustly",
+          "gloss": "reduce influence",
+          "definition": "Retain the datum and show sensitivity to its influence.",
+          "reasons": [
+            "Retention avoids selectively discarding a departure from expectation.",
+            "A robust fit limits influence without pretending the event never occurred."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "A predeclared, verified acquisition failure would justify exclusion."
+        },
+        {
+          "name": "Technical exclusion",
+          "gloss": "rule-based removal",
+          "definition": "Exclude data only for a documented mode independent of desired outcome.",
+          "reasons": [
+            "Known invalid readouts do not represent the measurand.",
+            "Stable rules aid audit and exact repetition."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "Normal diagnostics during a known physical transient would favor retention."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Replication target",
+      "question": "What should a close replication seek first?",
+      "why": "A replication that tests the result and one that checks the causal explanation require different changes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Same procedure",
+          "gloss": "repeat measurement",
+          "definition": "Reproduce key conditions with fresh records.",
+          "reasons": [
+            "A close match helps locate hidden variation.",
+            "It directly checks whether the reported uncertainty predicts repeatability."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Repeatability across one apparatus with a plausible shared bias would favor method variation."
+        },
+        {
+          "name": "Different procedure",
+          "gloss": "test transfer",
+          "definition": "Measure the same physical target with an independent method.",
+          "reasons": [
+            "Different sensitivities make shared bias less likely.",
+            "Agreement supports a transferable physical quantity."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "Divergent measurands under nominally different methods would favor close replication before interpreting disagreement."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Cross-lab comparison",
+      "question": "Should cross-lab effort use a circulating artifact or parallel independent references?",
+      "why": "The comparison determines whether artifact transport or local traceability limits interpretation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Circulating artifact",
+          "gloss": "common specimen",
+          "definition": "Measure one checked artifact in several laboratories.",
+          "reasons": [
+            "A common object reduces specimen heterogeneity.",
+            "Differences can expose procedure or calibration effects."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Evidence of artifact aging during travel would favor local references."
+        },
+        {
+          "name": "Parallel references",
+          "gloss": "independent standards",
+          "definition": "Use local traceable objects measured against the common target definition.",
+          "reasons": [
+            "Parallel runs reduce time-order confounding.",
+            "Independent standards help detect a specific reference's defect."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Poor comparability between local objects would favor a circulating reference."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Sampling budget",
+      "question": "Should a precision program buy longer runs or additional apparatus conditions?",
+      "why": "The budget can reduce random noise or reveal a systematic floor.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Longer runs",
+          "gloss": "improve repeat precision",
+          "definition": "Accumulate independent observations in the validated configuration.",
+          "reasons": [
+            "Averaging reduces stable zero-mean sampling variation.",
+            "Setup remains fixed, limiting new calibration loads."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A plateau in variance reduction or correlated drift would favor new conditions."
+        },
+        {
+          "name": "Changed conditions",
+          "gloss": "challenge bias",
+          "definition": "Repeat with controlled setup changes chosen to test a systematic.",
+          "reasons": [
+            "A real effect should behave predictably under controlled perturbation.",
+            "Changed sensitivity helps identify a hidden correction."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A sensitivity audit ruling out relevant biases while sampling uncertainty dominates would favor longer runs."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Injection realism",
+      "question": "Should test signals be injected in software or introduced through the apparatus?",
+      "why": "The injection point determines which failures the test can expose.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Software injection",
+          "gloss": "test analysis",
+          "definition": "Add a labeled signal to data used by the analysis chain.",
+          "reasons": [
+            "Weak, diverse cases can be tested cheaply.",
+            "A controlled injection reveals recovery and threshold behavior."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A suspected sensor response error would favor an apparatus injection."
+        },
+        {
+          "name": "Apparatus injection",
+          "gloss": "exercise hardware",
+          "definition": "Introduce a calibrated disturbance to the measurement chain.",
+          "reasons": [
+            "The test includes physical transduction and readout.",
+            "Response to an independent stimulus challenges calibration assumptions."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Limited hardware access and many possible waveforms would favor software coverage supplemented by hardware checks."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Experimental adjustment",
+      "question": "After a failed run, should troubleshooting vary one setting or test a compact multivariable design?",
+      "why": "The choice determines whether an interaction is discoverable and how much attribution is possible.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "One change",
+          "gloss": "isolate cause",
+          "definition": "Vary one factor while stabilizing others.",
+          "reasons": [
+            "A simple intervention gives interpretable sample comparisons.",
+            "It requires fewer setups when one fault is strongly suspected."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Evidence of nonadditive behavior would favor multivariable design."
+        },
+        {
+          "name": "Multiple factors",
+          "gloss": "estimate interactions",
+          "definition": "Vary several preselected factors according to a planned design.",
+          "reasons": [
+            "A compact design can reveal interactions.",
+            "Matched comparisons help distinguish factor changes from variable background."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A single well localized defect with scarce calibration time would favor one change."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Comparison dataset",
+      "question": "Should model checks reuse a measurement stream or collect a separate validation stream?",
+      "why": "Reusing data can turn a fitted discrepancy into an optimistic check.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Partition data",
+          "gloss": "divide existing records",
+          "definition": "Set aside part of an available run before fitting.",
+          "reasons": [
+            "One configuration minimizes nuisance differences.",
+            "No additional apparatus time is needed."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Dependence across the partition would favor an independently acquired stream."
+        },
+        {
+          "name": "Independent stream",
+          "gloss": "fresh acquisition",
+          "definition": "Collect data independently under stated test conditions.",
+          "reasons": [
+            "New acquisition tests reproducibility beyond a file split.",
+            "Selected conditions can challenge the fit where it is most uncertain."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "An irreplaceable observing opportunity would favor a justified held-out time partition."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Instrument redundancy",
+      "question": "Should instrument upgrades prioritize duplicate channels or diverse sensors?",
+      "why": "Duplicates and diverse instruments remove different threats to an inference.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Duplicate channels",
+          "gloss": "matched redundancy",
+          "definition": "Use more than one channel with the same input-output design.",
+          "reasons": [
+            "Matched signals enable coincidence and failure diagnosis.",
+            "Calibration differences are easier to interpret."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A shared environmental mechanism compromising duplicate channels would favor diversity."
+        },
+        {
+          "name": "Diverse sensors",
+          "gloss": "different sensitivities",
+          "definition": "Corroborate the effect with sensors based on different physical responses.",
+          "reasons": [
+            "Different transfer functions provide tests of shared causes.",
+            "Diversity gives access to complementary nuisance quantities."
+          ],
+          "refs": [
+            "E1",
+            "E2"
+          ],
+          "move": "A basic calibration bottleneck requiring strict exchangeability would favor duplicates."
+        }
+      ]
+    },
+    {
+      "category": "Replication and instruments",
+      "name": "Release criterion",
+      "question": "When should a provisional precision result be made public?",
+      "why": "Timing trades rapid checking against burden from known unresolved uncertainty.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Early conditional release",
+          "gloss": "publish with caveats",
+          "definition": "Release a versioned result with visibly unresolved assumptions.",
+          "reasons": [
+            "Independent checks can reveal omissions quickly.",
+            "A public trace aids follow-up planning."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "Evidence a remaining correction could reverse the main conclusion would justify postponement."
+        },
+        {
+          "name": "Post-audit release",
+          "gloss": "close priority checks",
+          "definition": "Resolve documented high-impact checks before a public claim.",
+          "reasons": [
+            "Corrected uncertainties reduce downstream confusion.",
+            "Teams can distinguish verified controls from planned analyses."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A time-critical opportunity for independent corroboration would support a clearly provisional notice."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Data package",
+      "question": "Should the first reproducibility package privilege calibrated records or compact inference inputs?",
+      "why": "The package determines what downstream researchers can recheck without the original apparatus.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Calibrated records",
+          "gloss": "reanalysis access",
+          "definition": "Release the richest safely shareable calibrated records.",
+          "reasons": [
+            "Readers can test alternate preprocessing and noise assumptions.",
+            "New signals can be sought without repeating the acquisition."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Data volume or unclear calibration metadata would favor a smaller audited starting product."
+        },
+        {
+          "name": "Compact inference inputs",
+          "gloss": "lower reuse burden",
+          "definition": "Release reduced inputs with transformation history and uncertainty.",
+          "reasons": [
+            "Users can reproduce the central result with modest compute.",
+            "Derived tables expose calculations closest to the published claim."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "An unresolved result sensitive to preprocessing would justify making fuller records available."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Condition labeling",
+      "question": "Should a report front-load a physical interpretation or the acquisition conditions?",
+      "why": "The reader can mistake a condition-specific result for a universal explanation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Interpretation first",
+          "gloss": "state the implication",
+          "definition": "Lead with a physical implication and document conditions immediately after.",
+          "reasons": [
+            "Readers can identify the scientific question rapidly.",
+            "Linking the claim to a prediction focuses cross-checks."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "A result changing sharply with apparatus choices would favor leading with conditions."
+        },
+        {
+          "name": "Conditions first",
+          "gloss": "state the scope",
+          "definition": "Lead with the operational and sample conditions of each result.",
+          "reasons": [
+            "The scope is clear before generalization.",
+            "Readers can recognize mismatched measurement procedures immediately."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "Agreement across documented techniques would support leading with the physical conclusion."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Disagreement report",
+      "question": "When laboratories disagree, should the first publication pool values or report the divergence directly?",
+      "why": "A pooled number can obscure incompatible assumptions about common variation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Conditional pooling",
+          "gloss": "estimate a shared value",
+          "definition": "Pool only with an explicit common-target and between-lab model.",
+          "reasons": [
+            "A shared model can use differing precision fairly.",
+            "Sensitivity to laboratory variation can be quantified."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "An incompatible measurand or unmodeled directional offset would favor reporting separate results."
+        },
+        {
+          "name": "Divergence report",
+          "gloss": "keep results distinct",
+          "definition": "Publish each estimate with its calibration and conditions.",
+          "reasons": [
+            "Differences expose systematic routes for investigation.",
+            "Readers can compare populations or procedures without a misleading average."
+          ],
+          "refs": [
+            "E1"
+          ],
+          "move": "A successful blinded reconciliation under a common uncertainty model would favor pooling."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Claim granularity",
+      "question": "For a broadly positive result, how fine should the first stated claim be?",
+      "why": "Coarse detection and an exact mechanism are different levels of identification.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Detection claim",
+          "gloss": "establish the effect",
+          "definition": "Limit the conclusion to effect detection under the audited search.",
+          "reasons": [
+            "It minimizes dependence on uncertain source parameters.",
+            "Other teams can assess the basic signal before a mechanism is settled."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "Robust discrimination of alternative source models would justify a more specific claim."
+        },
+        {
+          "name": "Mechanism claim",
+          "gloss": "explain the effect",
+          "definition": "State which mechanism best accounts for the pattern and identify alternatives.",
+          "reasons": [
+            "Joint features can discriminate explanations unavailable to one summary.",
+            "An explicit mechanism yields new falsifiable consequences."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Several materially different explanations fitting the same signal would favor an effect-level statement."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Limit communication",
+      "question": "Should a reported bound emphasize the excluded region or the assumptions that generate it?",
+      "why": "A technical bound can otherwise be mistaken for impossibility.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Exclusion first",
+          "gloss": "practical coverage",
+          "definition": "Make the ruled-out parameter region the leading visual or result.",
+          "reasons": [
+            "Readers can see where the data materially constrain models.",
+            "The view helps compare sensitivity across instruments."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Strong variation under realistic nuisance alternatives would favor an assumptions-first report."
+        },
+        {
+          "name": "Assumptions first",
+          "gloss": "conditional bound",
+          "definition": "Present model, region and uncertainty convention before highlighting a numerical bound.",
+          "reasons": [
+            "Readers can distinguish procedures with different coverage.",
+            "Clear nuisance dependencies discourage overgeneralization."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Convergent bounds across models and calibration would support an exclusion-first summary."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Adverse result",
+      "question": "Should an expected effect that fails to appear be reported as a null test or a sensitivity map?",
+      "why": "A null conclusion alone can hide important differences in observation power.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Null test summary",
+          "gloss": "fixed target",
+          "definition": "Report the result under the predefined test and model.",
+          "reasons": [
+            "A planned test directly answers the original prediction.",
+            "The design restrains selective reinterpretation after failure."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Large changes in recovery by condition would make a sensitivity map essential."
+        },
+        {
+          "name": "Sensitivity map",
+          "gloss": "conditional detectability",
+          "definition": "Report recovery or expected precision across the tested conditions.",
+          "reasons": [
+            "Readers can locate regimes in which a null has little force.",
+            "The map guides more informative follow-up measurements."
+          ],
+          "refs": [
+            "E2",
+            "E3"
+          ],
+          "move": "A single fixed and well powered target would reduce the value of a broad map."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "External evidence",
+      "question": "When writing a first combined interpretation, should outside measurements constrain the primary fit or serve as a comparison?",
+      "why": "Use of outside evidence changes what independence a result can subsequently claim.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Joint analysis",
+          "gloss": "combine constraints",
+          "definition": "Include external measurements through a documented joint model.",
+          "reasons": [
+            "Complementary evidence can break nuisance degeneracies.",
+            "Uncertainty flows through shared fitted quantities."
+          ],
+          "refs": [
+            "E3"
+          ],
+          "move": "Unclear overlap or shared calibration would favor external comparison."
+        },
+        {
+          "name": "Separate comparison",
+          "gloss": "check convergence",
+          "definition": "Fit local data and then compare independently with the outside result.",
+          "reasons": [
+            "The local evidence remains separately auditable.",
+            "Disagreement can reveal hidden assumptions masked by pooling."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A shared parameter unidentifiable in either dataset with a reliable dependence model would favor joint treatment."
+        }
+      ]
+    },
+    {
+      "category": "Evidence communication",
+      "name": "Primary figure",
+      "question": "Should the first plot show raw aligned records or a calibrated summary and model band?",
+      "why": "Visualization determines what readers can inspect on first contact.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Records first",
+          "gloss": "show the observation",
+          "definition": "Lead with concrete aligned measurements and processing labels.",
+          "reasons": [
+            "Readers can inspect discrepancies hidden by a summary.",
+            "The visible transformation makes assumptions easier to question."
+          ],
+          "refs": [
+            "E2"
+          ],
+          "move": "Strong consequential noise masking otherwise invisible structure would support a calibrated summary first."
+        },
+        {
+          "name": "Summary first",
+          "gloss": "show the estimate",
+          "definition": "Lead with fitted quantity, uncertainty and usable range.",
+          "reasons": [
+            "A concise plot makes the claim directly comparable.",
+            "Explicit uncertainty communicates data limits even for a crowded record."
+          ],
+          "refs": [
+            "E1",
+            "E3"
+          ],
+          "move": "A model fit with persistent residual anomalies would favor a record-level view."
+        }
+      ]
+    }
+  ],
+  "gaps": "Specialized detector physics, participatory governance of large collaborations, and the physical design of hazardous apparatus are excluded. Strong support for early condition-labeled release is thinner than support for audit-first release. Joint modeling and standardized acquisition can coexist. A profile that supports both is doctrinally possible even where the decision forces a budget priority. Several poles have no transferable quantitative comparison because their performance is specific to an instrument and error model."
+}

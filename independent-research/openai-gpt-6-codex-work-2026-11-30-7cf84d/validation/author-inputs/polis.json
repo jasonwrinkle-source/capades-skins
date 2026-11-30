@@ -1,0 +1,3004 @@
+{
+  "name": "Poliscapades",
+  "domain": "Political economy, civic allocation, and governance",
+  "meter": "commitment",
+  "activity": false,
+  "about": "Compare how people allocate resources and public authority when they face a concrete institutional decision. Each question names a practical choice and the assumptions under which its options make sense.",
+  "stance": "Institutional comparison. Compare feasible rules under specified conditions and make conflicting goals visible. Commitment is the strength and direction of a fictional holder's endorsement or opposition, expressed in editorial units. A position is a preferred rule or trade-off in the question's setting. A factual prediction, a voter identity, or agreement with a research estimate does not itself constitute a position.",
+  "gaps": "Two-pole prompts omit hybrids such as mixed-member representation, bargaining with extension and opt-outs, and public-private utility arrangements with shared residual control. Those variants warrant evaluation where they materially change outcomes. The map also omits monetary policy, international organization, migration, land restitution, Indigenous sovereignty and constitutional orders without competitive national elections. The last two especially should be scoped with affected communities before expansion. Poles without quantified evidence usually concern design choices with little comparable cross-jurisdictional measurement. The report distinguishes descriptive benchmarks from a setting-specific quasi-experimental study and never treats adoption as welfare.",
+  "sources": {
+    "IMF17": {
+      "citation": "International Monetary Fund (2017). Fiscal Monitor: Tackling Inequality.",
+      "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2017/october/pdf/fmexs.pdf",
+      "access": "Executive summary in PDF; report chapters not read",
+      "note": "Progressive tax schedules, targeting, safety-net design and service inputs. Benefit-medium and unemployment contrasts are analytic extensions, not effects estimated by this source."
+    },
+    "H": {
+      "citation": "Friedrich A. Hayek (1945). The Use of Knowledge in Society. American Economic Review 35(4), 519–530.",
+      "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+      "access": "Full-text HTML, §§II–VI consulted",
+      "note": "Dispersed knowledge and price coordination. Applications to particular contemporary policy settings are extrapolations."
+    },
+    "IMF24": {
+      "citation": "International Monetary Fund (2024). Fiscal Monitor: Fiscal Policy in the Great Election Year. Chapter 1.",
+      "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2024/april/english/ch1.pdf",
+      "access": "Full chapter PDF, executive summary and main chapter sections consulted",
+      "note": "Fiscal consolidation, election-cycle pressures, and credibility of medium-term fiscal plans."
+    },
+    "W": {
+      "citation": "World Bank (2017). World Development Report 2017: Governance and the Law.",
+      "url": "https://ppp.worldbank.org/sites/default/files/2022-05/WDR_2017.pdf",
+      "access": "Full report PDF, overview and chapter 2 consulted",
+      "note": "Commitment, coordination, cooperation, unequal entry, and policy capture. Several contrasted designs apply the framework analytically rather than reproduce its recommendations."
+    },
+    "O": {
+      "citation": "Elinor Ostrom (2009). Beyond Markets and States: Polycentric Governance of Complex Economic Systems. Nobel Prize Lecture.",
+      "url": "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/BeyondMarketsAndStates.NobelLecture.EOstrom2009.pdf",
+      "access": "Full lecture PDF, sections on metropolitan governance and common-pool resource institutions consulted",
+      "note": "Institutional diversity, local knowledge, and governance at multiple scales. This is the dated lecture version, distinct from the AER publication in 2010."
+    },
+    "R": {
+      "citation": "Dani Rodrik (2004). Industrial Policy for the Twenty-First Century. September 2004 draft.",
+      "url": "https://scholar.harvard.edu/files/dani-rodrik/files/industrial-policy-twenty-first-century.pdf",
+      "access": "Full working-paper PDF, design principles and information-discovery discussion consulted",
+      "note": "Discovery externalities, coordination, policy learning, benchmarks and ending unsuccessful interventions."
+    },
+    "I": {
+      "citation": "International Labour Organization (2022). Social Dialogue Report 2022: Collective Bargaining for an Inclusive, Sustainable and Resilient Recovery.",
+      "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40dgreports/%40dcomm/%40publ/documents/publication/wcms_842807.pdf",
+      "access": "Full report PDF, chapter 2 and figure 2.4 consulted",
+      "note": "Levels of bargaining and cross-country variation. Board representation is analytically distinguished from bargaining here."
+    },
+    "P": {
+      "citation": "OECD (2023). Government at a Glance 2023. Chapter 7, size of public procurement.",
+      "url": "https://www.oecd.org/en/publications/government-at-a-glance-2023_3d5c5d31-en/full-report/component-36.html",
+      "access": "Full HTML report text, procurement expenditure passage consulted",
+      "note": "Descriptive expenditure benchmark. The design arguments are comparative institutional inferences."
+    },
+    "B": {
+      "citation": "OECD (2021). Brick by Brick: Building Better Housing Policies.",
+      "url": "https://www.oecd.org/en/publications/brick-by-brick_b453b043-en.html",
+      "access": "Full HTML rendering, land use and tenancy-policy material consulted",
+      "note": "Housing supply, land use, tenant security and spatial access. Specific street-space and road allocation contrasts are analytic extensions."
+    },
+    "DMQ": {
+      "citation": "Rebecca Diamond, Tim McQuade and Franklin Qian (2019). The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco. American Economic Review 109(9), 3365–3394. DOI 10.1257/aer.20181289.",
+      "url": "https://web.stanford.edu/~diamondr/DMQ.pdf",
+      "access": "Full author-hosted manuscript PDF, tenant and landlord estimates and conclusion consulted. Publication metadata verified with the journal.",
+      "note": "Evidence from a San Francisco law change. The paper does not directly estimate effects of portable housing assistance."
+    },
+    "C": {
+      "citation": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change. Working Group III, chapter 13, National and Sub-national Policies and Institutions.",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter13.pdf",
+      "access": "Full chapter PDF, executive summary and policy instrument material consulted",
+      "note": "Instrument portfolios, price instruments, standards and governance. The coverage figure is from the chapter’s synthesis of World Bank data."
+    },
+    "E": {
+      "citation": "Peter Cramton, Axel Ockenfels and Steven Stoft (2013). Capacity Market Fundamentals. Economics of Energy and Environmental Policy 2(2), 27–46. DOI 10.5547/2160-5890.2.2.2.",
+      "url": "https://cramton.umd.edu/papers2010-2014/cramton-ockenfels-stoft-capacity-market-fundamentals.pdf",
+      "access": "Full article PDF, scarcity pricing and resource-adequacy sections consulted",
+      "note": "Explains scarcity rents, demand-side limitations and the rationale and design of capacity markets. The authors favor capacity mechanisms under imperfect conditions."
+    },
+    "S": {
+      "citation": "A. R. Siders (2019). Managed Retreat in the United States. One Earth 1(2), 216–225. DOI 10.1016/j.oneear.2019.09.008.",
+      "url": "https://www.cakex.org/sites/default/files/documents/1-s2.0-S2590332219300806-main.pdf",
+      "access": "Full article PDF, design, program limits and equity discussion consulted",
+      "note": "Illustrates retreat, receiving communities, procedural and distributional equity, and consequences of fragmented voluntary buyouts."
+    },
+    "D": {
+      "citation": "Thomas Christiano and Sameer Bajaj (2024 revision). Democracy. Stanford Encyclopedia of Philosophy.",
+      "url": "https://plato.stanford.edu/entries/democracy/",
+      "access": "Full entry HTML, political representation and limits to democratic authority material consulted",
+      "note": "Political equality, contingent institutional justification and competing grounds for authority."
+    },
+    "A": {
+      "citation": "OECD (2020). Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave.",
+      "url": "https://doi.org/10.1787/339306da-en",
+      "access": "Full OECD report PDF, comparative overview and institutionalization consulted",
+      "note": "Design of representative deliberation and descriptive case inventory; the budget topic distinguishes binding resident selection from advisory mini-publics."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Price Discovery Steward",
+      "kind": "archetype",
+      "about": "A pro-entry and competition ideal type. Prefers contestable provision, broadly available capabilities and scarcity signals, with clear exceptions for bounded harms.",
+      "voice": "I favor rules that let people adjust to changing information and let newcomers demonstrate a better offer.",
+      "open": 64,
+      "ratings": [
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ]
+      ],
+      "receptive": "Lifecycle procurement and narrowly scoped performance standards where buyers cannot readily observe quality.",
+      "closed": "Permanent firm-specific favors, which create a concentrated constituency for renewal even when gains have vanished.",
+      "emblem": "M3 20h18M4 17l5-6 4 3 7-9M16 5h4v4"
+    },
+    {
+      "name": "Social Insurance Builder",
+      "kind": "archetype",
+      "about": "An ideal type emphasizing jointly financed protection, coverage and service floors. Favors sector bargaining and capital continuity when projects meet a credible threshold.",
+      "voice": "I want shared institutions to soften income shocks and make indispensable services reachable in every place.",
+      "open": 62,
+      "ratings": [
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ]
+      ],
+      "receptive": "Predictable entitlement for new housing, which can expand access if infrastructure and affordability are addressed.",
+      "closed": "Replacing enforceable minimum service guarantees with discretionary help, which puts access at the mercy of local resources.",
+      "emblem": "M12 3l8 4v5c-1 5-4 8-8 9-4-1-7-4-8-9V7zM8 12h8m-4-4v8"
+    },
+    {
+      "name": "Commons Convener",
+      "kind": "archetype",
+      "about": "An ideal type emphasizing negotiated stewardship, resident control and institutional nesting. Supports outside rights safeguards when local control leaves some residents unheard.",
+      "voice": "I want people who rely on a shared institution to be able to change its rules and see who is accountable.",
+      "open": 79,
+      "ratings": [
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ]
+      ],
+      "receptive": "National service minima if they preserve local discretion over the method and keep excluded residents eligible.",
+      "closed": "Giving transfer prices final priority over downstream and ecosystem claims, because diffuse users may lack standing or purchasing power.",
+      "emblem": "M12 4a3 3 0 1 0 0 6 3 3 0 1 0 0-6M6 13a3 3 0 1 0 0 6 3 3 0 1 0 0-6m12 0a3 3 0 1 0 0 6 3 3 0 1 0 0-6"
+    },
+    {
+      "name": "Capacity Strategist",
+      "kind": "archetype",
+      "about": "An ideal type prioritizing implementation capability, resilience and mission-oriented coordination. Accepts bounded discretion when review and exit are available.",
+      "voice": "I ask who can actually deliver the policy and whether they can learn before mistakes become permanent.",
+      "open": 67,
+      "ratings": [
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ]
+      ],
+      "receptive": "General-purpose investment where the bottleneck is shared across markets and targeted programs repeat mistakes.",
+      "closed": "Blanket restraint on appraised capital projects that are complementary to other investments.",
+      "emblem": "M4 20h16M6 19V9m6 10V4m6 15V7M4 9h4m2-5h4m2 3h4"
+    },
+    {
+      "name": "Constitutional Monitor",
+      "kind": "archetype",
+      "about": "An ideal type concerned with power, reviewability and predictable limits. Favors accessible outside review, disclosure and constrained executive authority.",
+      "voice": "I want rules that people can inspect, officials can follow, and an outside body can enforce.",
+      "open": 69,
+      "ratings": [
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ]
+      ],
+      "receptive": "Technical delegation when reasons, evidence and appeal remain public.",
+      "closed": "Open-ended emergency authority without a verifiable expiration, because the benefiting officials would define its boundaries.",
+      "emblem": "M12 3v17M5 7h14M6 7l-3 7h6zm12 0-3 7h6zM7 20h10"
+    },
+    {
+      "name": "District Mandate Organizer",
+      "kind": "archetype",
+      "about": "An ideal type prioritizing geographic representation, visible elected responsibility and local amendment. Uses consultation to inform electoral mandates.",
+      "voice": "I want residents to know which officeholder can answer for a decision and which choices they can change.",
+      "open": 56,
+      "ratings": [
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ]
+      ],
+      "receptive": "Formal panels on long-horizon issues when officials publicly respond and remain electorally accountable.",
+      "closed": "Handing final political authority to an unelected specialist body, because residents cannot directly replace it.",
+      "emblem": "M4 20h16M6 17V8l6-4 6 4v9zM10 17v-5h4v5"
+    },
+    {
+      "name": "Talia Mora, canal ward councillor",
+      "kind": "sample",
+      "about": "Fictional councillor in a flood-prone ward with constrained transport access. Supports safer relocation where necessary, targeted assistance and preservation of doorstep access.",
+      "voice": "The flood costs are real, but residents need somewhere affordable to go before we agree to move.",
+      "open": 72,
+      "ratings": [
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ]
+      ],
+      "receptive": "Independent first review when relocated residents receive inconsistent rulings.",
+      "closed": "Closing local passenger access without evidence that residents with limited mobility retain a feasible route.",
+      "emblem": "M3 17c3-4 6-4 9 0s6 4 9 0M8 13V8l4-4 4 4v5m-6 0v-3h4v3"
+    },
+    {
+      "name": "Ivo Sen, regional purchasing director",
+      "kind": "sample",
+      "about": "Fictional procurement manager with legacy infrastructure and an unreliable upstream supplier. Supports costed lifecycle contracts and independent scrutiny without choosing strong views on unrelated subjects.",
+      "voice": "I need the equipment to work years after award and a record good enough for someone else to check.",
+      "open": 74,
+      "ratings": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          87,
+          -42
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          -65,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          -42,
+          87
+        ],
+        [
+          87,
+          -42
+        ]
+      ],
+      "receptive": "Internal reconsideration where a missing document can be corrected rapidly and external appeal remains available.",
+      "closed": "Lowest qualifying bid for variable-quality designs, because rehabilitation after early failure falls outside the initial price.",
+      "emblem": "M5 20h14V5h-5l-2-2-2 2H5zm3-11h8m-8 4h8m-8 4h4"
+    }
+  ],
+  "topics": [
+    {
+      "category": "Revenue and economic security",
+      "name": "Tax-rate progression",
+      "question": "How sharply should income tax rates rise as taxable income increases?",
+      "why": "Statutory progression assigns the financing burden before transfers enter the picture.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Steeper brackets",
+          "gloss": "rising marginal rates",
+          "definition": "Higher taxable income enters brackets with materially higher marginal rates.",
+          "reasons": [
+            "Ability to pay increases with resources",
+            "gains accrue within institutions that also need financing."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Credible evidence of large, durable revenue losses from behavioral responses could soften support.",
+          "stat": "IMF (2017), executive summary: direct taxes and transfers together reduced income inequality by about one-third on average in advanced economies; this is not the effect of top rates alone."
+        },
+        {
+          "name": "Flatter schedule",
+          "gloss": "narrower rate differences",
+          "definition": "Use a narrower range of marginal rates while preserving a tax-free floor if desired.",
+          "reasons": [
+            "Lower top marginal rates may reduce incentives to avoid or shift income",
+            "a simple schedule makes the marginal burden easier to anticipate."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Evidence of limited avoidance and stronger net redistribution from steeper brackets could move a holder."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Cash eligibility",
+      "question": "Which rule should determine eligibility for a recurring income floor?",
+      "why": "Eligibility separates the access problem from benefit level and tax financing.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Universal eligibility",
+          "gloss": "shared baseline",
+          "definition": "Pay the same initial benefit to everyone in the defined population.",
+          "reasons": [
+            "Broad eligibility avoids screening gaps",
+            "it removes the application burden from people with unstable circumstances."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Strong evidence that budget-neutral universality lowers the incomes of the poorest relative to feasible targeting could change the design."
+        },
+        {
+          "name": "Means testing",
+          "gloss": "income-based access",
+          "definition": "Taper eligibility or benefits as household resources rise.",
+          "reasons": [
+            "A fixed budget can support a larger payment at the bottom",
+            "the fiscal savings can protect other services."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "High exclusion among eligible households even under simple enrollment would strengthen the case for universality."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Benefit medium",
+      "question": "What should the default medium of basic assistance be when local markets function?",
+      "why": "Control over a transfer is separate from who is eligible.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Cash",
+          "gloss": "recipient discretion",
+          "definition": "Provide purchasing power with broad recipient discretion over spending.",
+          "reasons": [
+            "Households know which shortages are binding",
+            "unrestricted support can cover needs that categorical programs miss."
+          ],
+          "refs": [
+            "IMF17",
+            "H"
+          ],
+          "move": "Evidence that a specific service remains unavailable even with adequate cash could justify an in-kind floor."
+        },
+        {
+          "name": "Guaranteed service",
+          "gloss": "direct provision",
+          "definition": "Provide access to a defined service through public funding.",
+          "reasons": [
+            "A common entitlement protects access under large individual costs",
+            "pooled provision can address service gaps."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "If service provision routinely left clients with inaccessible facilities and thin choice, cash could gain support."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Unemployment support",
+      "question": "Should initial unemployment payments track past earnings or provide an equal flat floor for eligible workers?",
+      "why": "Benefit shape changes income smoothing even when eligibility rules stay fixed.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Earnings replacement",
+          "gloss": "prior-wage share",
+          "definition": "Set payments as a share of covered past earnings subject to a cap.",
+          "reasons": [
+            "Sudden wage loss creates short-run commitments workers cannot easily unwind",
+            "linking benefits to wages reflects insurance contributions."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Evidence that earnings linkage systematically underserves precarious workers with no offsetting insurance gain could shift support."
+        },
+        {
+          "name": "Flat payment",
+          "gloss": "equal eligible amount",
+          "definition": "Set a common payment independent of prior covered earnings.",
+          "reasons": [
+            "A shared floor directs a larger relative benefit toward low earners",
+            "predictable amounts simplify administration."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Evidence of widespread preventable hardship from loss of intermediate earnings would favor a replacement tier."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Fiscal rule flexibility",
+      "question": "How much authority should legislatures have to relax borrowing rules during a downturn?",
+      "why": "The central issue is predictable exceptions across economic states.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bounded escape clause",
+          "gloss": "temporary exception",
+          "definition": "Allow a temporary departure against published triggers and a return path.",
+          "reasons": [
+            "Automatic stabilizers need room in a downturn",
+            "a predeclared return path limits opportunistic use."
+          ],
+          "refs": [
+            "IMF24"
+          ],
+          "move": "Repeated use without a return to the rule would support tighter controls."
+        },
+        {
+          "name": "Tight borrowing rule",
+          "gloss": "narrow exemptions",
+          "definition": "Keep departures from a fixed constraint rare and difficult.",
+          "reasons": [
+            "A durable rule disciplines election-driven spending",
+            "a preexisting backstop can lower the risk of abrupt retrenchment later."
+          ],
+          "refs": [
+            "IMF24"
+          ],
+          "move": "Evidence of avoidable unemployment and public capital losses caused by the constraint could support a broader exception.",
+          "stat": "IMF (2024), chapter 1 figure 1.16: sample of 173 economies, 1990–2020; estimated election-year deficits 0.3 percentage point of GDP higher on average. This does not estimate rule effectiveness."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Interregional equalization",
+      "question": "What should determine transfers to places with weak local revenue bases?",
+      "why": "Revenue capacity differs even among jurisdictions applying the same tax rates.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Capacity formula",
+          "gloss": "equalization",
+          "definition": "Allocate grants using comparable fiscal capacity and service-need measures.",
+          "reasons": [
+            "A comparable tax effort should support broadly comparable services",
+            "a formula limits deal-by-deal bargaining."
+          ],
+          "refs": [
+            "W",
+            "O"
+          ],
+          "move": "Persistent formula gaming or large errors in measured need would support redesigned grants."
+        },
+        {
+          "name": "Own-source reliance",
+          "gloss": "local fiscal link",
+          "definition": "Rely principally on revenue raised by the jurisdiction spending it.",
+          "reasons": [
+            "Voters can connect local expenditure to its tax cost",
+            "jurisdictions can tailor the revenue-service package."
+          ],
+          "refs": [
+            "H",
+            "O"
+          ],
+          "move": "Large service gaps driven by inherited tax bases despite similar local effort would support equalization."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Public investment timing",
+      "question": "What should happen to durable public-capital spending when governments consolidate budgets?",
+      "why": "Cutting an investment program has different future consequences from delaying recurring discretionary spending.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Protect screened projects",
+          "gloss": "capital continuity",
+          "definition": "Retain projects with credible lifecycle value through the adjustment.",
+          "reasons": [
+            "Delaying complementary investments can reduce the value of work already done",
+            "long-lived benefits are relevant to the fiscal decision."
+          ],
+          "refs": [
+            "IMF24",
+            "R"
+          ],
+          "move": "Evidence of repeated inflated forecasts and deferred maintenance would justify a stricter gate."
+        },
+        {
+          "name": "Apply broad restraint",
+          "gloss": "common spending constraint",
+          "definition": "Subject capital and current budgets to a shared top-level spending constraint.",
+          "reasons": [
+            "Capital labels can be used to hide ordinary expenditure",
+            "broad restraint avoids shielding politically favored projects."
+          ],
+          "refs": [
+            "IMF24",
+            "W"
+          ],
+          "move": "Transparent audited benefits large enough to outweigh borrowing costs could support an exception."
+        }
+      ]
+    },
+    {
+      "category": "Revenue and economic security",
+      "name": "Tax-base design",
+      "question": "Which margin should usually carry the burden when increasing recurring revenue from an existing broad tax?",
+      "why": "The width of the base and the rate applied to it are separate choices.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Widen the base",
+          "gloss": "fewer exemptions",
+          "definition": "Remove selected preferences while leaving the standard rate broadly unchanged.",
+          "reasons": [
+            "Similar transactions face more similar treatment",
+            "a larger base spreads the cost of incremental revenue."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Evidence that a preference reaches disadvantaged households at low administrative cost would support retaining it."
+        },
+        {
+          "name": "Raise the rate",
+          "gloss": "retain preferences",
+          "definition": "Increase the standard rate while preserving existing targeted exemptions.",
+          "reasons": [
+            "Established exemptions may protect essential consumption or avoid taxing hard-to-measure activity",
+            "changing a published rate can be quicker to administer."
+          ],
+          "refs": [
+            "IMF17"
+          ],
+          "move": "Evidence that the retained exemptions mostly help higher-income households would favor removing them."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Bargaining level",
+      "question": "Where should minimum conditions negotiated by unions and employers normally be established?",
+      "why": "Bargaining level affects coverage and local adaptation independently of the agreed wage.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Sector bargaining",
+          "gloss": "common floor",
+          "definition": "Negotiate baseline conditions across a sector with scope for local supplements.",
+          "reasons": [
+            "Shared floors reduce competition through weaker conditions",
+            "sector bargaining can reach workers in fragmented workplaces."
+          ],
+          "refs": [
+            "I"
+          ],
+          "move": "Persistent mismatch between common terms and small employers' capacity would support locally negotiated flexibility.",
+          "stat": "ILO (2022), chapter 2 figure 2.4: 14 of the 98 countries with data had employee coverage above 75%; coverage is not a measure of welfare."
+        },
+        {
+          "name": "Enterprise bargaining",
+          "gloss": "workplace agreement",
+          "definition": "Let each employer and its workers negotiate their own baseline agreement.",
+          "reasons": [
+            "Negotiators can use detailed knowledge of the work",
+            "agreements can trade between pay and other benefits in locally valued ways."
+          ],
+          "refs": [
+            "I",
+            "H"
+          ],
+          "move": "Persistent gaps for employees who cannot bargain effectively would support a sector floor."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Workplace representation",
+      "question": "Should workers hold formal seats in the governance of large employers?",
+      "why": "Participation in strategic oversight differs from negotiation over a labor contract.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Board voice",
+          "gloss": "employee directors",
+          "definition": "Give employees a defined route to select some members of the governing board.",
+          "reasons": [
+            "Employees have firm-specific stakes that may be hard to insure",
+            "workplace knowledge can improve oversight and surface implementation risks."
+          ],
+          "refs": [
+            "I",
+            "W"
+          ],
+          "move": "Evidence that board participation added little voice and substantially impaired accountability would support a different design."
+        },
+        {
+          "name": "Bargaining outside board",
+          "gloss": "separate channels",
+          "definition": "Keep corporate oversight and employee bargaining institutionally distinct.",
+          "reasons": [
+            "Separate institutions can clarify mandates",
+            "independent bargaining can openly contest decisions without fiduciary ambiguity."
+          ],
+          "refs": [
+            "I",
+            "W"
+          ],
+          "move": "Repeated strategic harms that ordinary bargaining cannot address could favor board voice."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Industrial upgrading",
+      "question": "Which public approach should dominate when new industries face uncertain barriers?",
+      "why": "The choice is whether to respond to identifiable production bottlenecks selectively.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Joint discovery",
+          "gloss": "reviewable targeted support",
+          "definition": "Run conditional trials with firms, explicit benchmarks and a sunset.",
+          "reasons": [
+            "Early entrants can reveal knowledge rivals later reuse",
+            "complementary private investment can stall when no one wants to move first."
+          ],
+          "refs": [
+            "R"
+          ],
+          "move": "A record of protected recipients repeatedly failing milestones would favor broader instruments."
+        },
+        {
+          "name": "Horizontal capability",
+          "gloss": "open infrastructure and skills",
+          "definition": "Invest in capabilities available across firms without picking recipients by industry.",
+          "reasons": [
+            "Widely available inputs help entrants that planners would miss",
+            "general access limits individual bargaining for privileges."
+          ],
+          "refs": [
+            "H",
+            "R"
+          ],
+          "move": "Repeated inability to resolve documented industry-wide coordination failures could justify a targeted trial."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Competition remedies",
+      "question": "What remedy should regulators prefer when a durable platform controls an adjacent competitive market?",
+      "why": "The question isolates the durability and reversibility of different remedies.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Structural separation",
+          "gloss": "split business roles",
+          "definition": "Require the controlling intermediary and competing business to be separate.",
+          "reasons": [
+            "Separation can remove a recurring incentive to discriminate",
+            "monitoring a clear boundary can be easier than tracking each transaction."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence that integration has irreplaceable consumer benefits and discrimination can be observed reliably could favor conduct rules."
+        },
+        {
+          "name": "Conduct obligations",
+          "gloss": "enforce nondiscrimination",
+          "definition": "Retain integration while requiring equal access and monitorable conduct.",
+          "reasons": [
+            "Integration can preserve service complementarities",
+            "conduct orders can be revised when technology changes."
+          ],
+          "refs": [
+            "W",
+            "R"
+          ],
+          "move": "Persistent subtle discrimination despite auditing would strengthen the case for separation."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Innovation rewards",
+      "question": "What should fund work on a well-specified socially valuable invention with uncertain private demand?",
+      "why": "This separates payment for delivering a capability from exclusivity after discovery.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Public prize",
+          "gloss": "benchmark reward",
+          "definition": "Pay for independently verified results and permit broad downstream access.",
+          "reasons": [
+            "Open use can avoid monopoly prices",
+            "an explicit reward can make an otherwise neglected target worth pursuing."
+          ],
+          "refs": [
+            "R"
+          ],
+          "move": "Difficulty defining a measurable target or assessing follow-on value would weaken the case."
+        },
+        {
+          "name": "Temporary exclusivity",
+          "gloss": "licensing revenue",
+          "definition": "Grant a time-limited exclusive right within defined claims.",
+          "reasons": [
+            "Investors can apply their own judgment about useful inventions",
+            "licensing can attract complementary commercialization finance."
+          ],
+          "refs": [
+            "R",
+            "H"
+          ],
+          "move": "Evidence of systematic patent barriers that delayed access without improving innovation could favor prizes."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Utility ownership",
+      "question": "What should govern a local network with substantial natural-monopoly features?",
+      "why": "Ownership shapes residual control even when operators face identical technical constraints.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Public utility",
+          "gloss": "civic ownership",
+          "definition": "A public body retains residual control and appoints accountable management.",
+          "reasons": [
+            "Investment can be evaluated against reliability and access goals",
+            "long payback periods need not align with quarterly results."
+          ],
+          "refs": [
+            "O",
+            "W"
+          ],
+          "move": "Chronic interference or weak maintenance compared with regulated peers could favor a concession."
+        },
+        {
+          "name": "Regulated concession",
+          "gloss": "private operation",
+          "definition": "A time-limited contract with published tariffs and performance obligations grants operating rights.",
+          "reasons": [
+            "Specialist operators may improve maintenance and procurement",
+            "periodic retendering can expose costs and performance alternatives."
+          ],
+          "refs": [
+            "W",
+            "H"
+          ],
+          "move": "Repeated renegotiation that shifts losses to the public would favor returning control."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Supply resilience",
+      "question": "How should public institutions prioritize resilience for an essential imported input?",
+      "why": "Resilience has multiple mechanisms with different cost and failure patterns.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Domestic reserve",
+          "gloss": "local stock or capacity",
+          "definition": "Hold an emergency inventory or preserve standby domestic output.",
+          "reasons": [
+            "Physical availability matters during border disruption",
+            "a reserve can bridge the time needed to qualify replacements."
+          ],
+          "refs": [
+            "R",
+            "W"
+          ],
+          "move": "Full lifecycle costs far above those of independently tested sourcing routes would favor diversification."
+        },
+        {
+          "name": "Supplier diversity",
+          "gloss": "redundant sourcing",
+          "definition": "Qualify multiple suppliers that depend on different transport and production systems.",
+          "reasons": [
+            "Supplier diversity can avoid permanent support for a single producer",
+            "separate routes reduce exposure to a localized loss."
+          ],
+          "refs": [
+            "H",
+            "W"
+          ],
+          "move": "Evidence that all practical suppliers share the same critical upstream input would favor a domestic buffer."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Procurement award",
+      "question": "What should a public buyer emphasize when awarding a contract for a durable service?",
+      "why": "Competition for the contract depends on how performance and price are scored.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Lowest qualifying bid",
+          "gloss": "price after a threshold",
+          "definition": "Award to the cheapest offer among providers meeting the published specification.",
+          "reasons": [
+            "A simple rule is easier to audit",
+            "transparent thresholds reduce discretion that could favor insiders."
+          ],
+          "refs": [
+            "P",
+            "W"
+          ],
+          "move": "Strong records of compliant low bidders incurring expensive failures would support lifecycle scoring."
+        },
+        {
+          "name": "Lifecycle value",
+          "gloss": "quality and cost",
+          "definition": "Score total cost and demonstrable quality over the expected service life.",
+          "reasons": [
+            "Maintenance costs can exceed acquisition differences",
+            "service failures can impose costs outside the purchaser's budget."
+          ],
+          "refs": [
+            "P",
+            "W"
+          ],
+          "move": "Large rating variation across assessors with no predictive validity would favor simpler rules.",
+          "stat": "OECD (2023), government procurement expenditure: 12.9% of GDP across the OECD in 2021, a scale measure that does not estimate the benefit of scoring rules."
+        }
+      ]
+    },
+    {
+      "category": "Work and production",
+      "name": "Entry into occupations",
+      "question": "How should routine service markets handle uncertainty about provider quality?",
+      "why": "Licensure and certification differ most in whether uncredentialed people can enter.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Mandatory license",
+          "gloss": "enforceable minimum",
+          "definition": "Require verification of a minimum qualification before practice within a defined scope.",
+          "reasons": [
+            "Consumers cannot always observe service quality",
+            "some failures cause harm that liability cannot reverse."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Reliable evidence that licensing blocks entry without improving outcomes would support narrower scope."
+        },
+        {
+          "name": "Transparent certification",
+          "gloss": "disclosed credentials",
+          "definition": "Permit entry while making qualification and performance differences visible.",
+          "reasons": [
+            "More routes to practice can improve access and discovery",
+            "people can choose different cost-quality trade-offs for ordinary tasks."
+          ],
+          "refs": [
+            "H",
+            "W"
+          ],
+          "move": "Evidence that disclosures fail to protect customers from severe harms would support licensing in the affected tasks."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Housing growth rules",
+      "question": "How should neighborhoods near frequent transit accommodate additional homes?",
+      "why": "The approval rule determines who bears the cost of delay and how predictable new supply is.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Build by rule",
+          "gloss": "predictable entitlement",
+          "definition": "Permit qualifying additional homes under published form and safety rules.",
+          "reasons": [
+            "Reduced uncertainty can make modest projects feasible",
+            "access to transit-rich areas can spread beyond existing owners."
+          ],
+          "refs": [
+            "B"
+          ],
+          "move": "Audited evidence of critical service overload despite funded upgrades could favor phased approval."
+        },
+        {
+          "name": "Review by project",
+          "gloss": "negotiated permission",
+          "definition": "Require discretionary review for substantial density changes.",
+          "reasons": [
+            "Project review can surface infrastructure constraints missed by general rules",
+            "negotiation can address local design and construction effects."
+          ],
+          "refs": [
+            "B",
+            "W"
+          ],
+          "move": "Sustained delays with limited harm reduction would favor by-rule approval."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Tenant displacement",
+      "question": "What should be the first defense against abrupt rent-driven displacement for existing tenants?",
+      "why": "Rent regulation and household assistance use different mechanisms and affect different populations.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Rent smoothing",
+          "gloss": "limit annual increases",
+          "definition": "Limit increases for continuing tenancies under defined circumstances.",
+          "reasons": [
+            "Predictable costs make remaining near existing services possible",
+            "incumbent bargaining power can be weak in a tight market."
+          ],
+          "refs": [
+            "B",
+            "DMQ"
+          ],
+          "move": "Strong comparative evidence of substantial harm to new renters without durable protection for incumbents could shift support.",
+          "stat": "Diamond et al. (2019), §IV: beneficiaries were 10–20% more likely to remain at their initial address over the medium to long run in the San Francisco case."
+        },
+        {
+          "name": "Portable subsidy",
+          "gloss": "tenant-side support",
+          "definition": "Provide household assistance that can follow a tenant to eligible properties.",
+          "reasons": [
+            "Assistance can reach people who need to move",
+            "subsidies can be targeted without freezing prices across all tenancies."
+          ],
+          "refs": [
+            "B",
+            "IMF17",
+            "DMQ"
+          ],
+          "move": "Landlord capture of subsidies or widespread search exclusion could favor stronger tenancy protections.",
+          "stat": "Diamond et al. (2019), conclusion: treated landlords reduced available rental housing supply by 15% after San Francisco expanded rent control, a context-specific trade-off that does not estimate subsidy effects."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Street space",
+      "question": "What should have first claim on scarce street capacity near dense destinations?",
+      "why": "The conflict concerns physical allocation of a fixed right of way.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Person throughput",
+          "gloss": "move more travelers",
+          "definition": "Allocate space for modes moving more people per unit of space at peak use.",
+          "reasons": [
+            "High-capacity modes can carry more trips on scarce land",
+            "reliable access can improve travel for people without cars."
+          ],
+          "refs": [
+            "B",
+            "C"
+          ],
+          "move": "Evidence that a redesign seriously impairs essential trips after realistic mitigation could favor more flexible allocation."
+        },
+        {
+          "name": "Mixed access",
+          "gloss": "accommodate trip diversity",
+          "definition": "Reserve practical access for driving, service deliveries and passenger collection alongside other modes.",
+          "reasons": [
+            "Trips carrying goods or serving dispersed destinations need flexible access",
+            "accessible pickup can be important where walking or transfers are difficult."
+          ],
+          "refs": [
+            "B",
+            "W"
+          ],
+          "move": "Measured access improvements across those groups from a person-throughput design could move a holder."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Congestion management",
+      "question": "How should a heavily congested urban corridor ration peak-period road use?",
+      "why": "Pricing and rule-based access differ in who can adjust and what information the charges convey.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Peak charge",
+          "gloss": "pay for scarce capacity",
+          "definition": "Charge more for use when and where delay costs are high.",
+          "reasons": [
+            "Users receive a signal to reschedule optional trips",
+            "revenue can improve alternatives or support affected households."
+          ],
+          "refs": [
+            "H",
+            "C"
+          ],
+          "move": "Evidence of concentrated hardship after realistic rebates would support a nonprice intervention."
+        },
+        {
+          "name": "Priority access",
+          "gloss": "published categories",
+          "definition": "Allocate limited access by publicly defined trip or vehicle classes.",
+          "reasons": [
+            "Essential journeys can retain access irrespective of ability to pay",
+            "predictable exemptions can protect people with few alternatives."
+          ],
+          "refs": [
+            "W",
+            "C"
+          ],
+          "move": "Evidence that categories are captured or fail to shift peak demand could increase support for pricing."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Climate instrument",
+      "question": "Which instrument should do most work in reducing emissions across dispersed sources?",
+      "why": "The comparison separates economy-wide incentives from requirements applied to activities.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Emissions price",
+          "gloss": "common incentive",
+          "definition": "Make covered emissions carry a predictable cost per unit.",
+          "reasons": [
+            "A common price rewards cheaper abatement first",
+            "a continuing price leaves room to find overlooked solutions."
+          ],
+          "refs": [
+            "C",
+            "H"
+          ],
+          "move": "Evidence that price changes fail to reach decision makers in important sectors could justify targeted standards.",
+          "stat": "IPCC (2022), chapter 13 §13.6: reported 2020 ETS coverage ranged from 9% of jurisdictional emissions in Canada to 80% in California. Coverage describes instrument reach, not comparative effectiveness."
+        },
+        {
+          "name": "Performance standard",
+          "gloss": "minimum requirement",
+          "definition": "Require specified outcomes from covered activities with defined compliance options.",
+          "reasons": [
+            "Standards can reach split incentives and difficult price pass-through",
+            "a minimum outcome can be easier to explain to affected users."
+          ],
+          "refs": [
+            "C"
+          ],
+          "move": "Evidence of high cost disparities across regulated sources and reliable emissions measurement could favor pricing."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Water withdrawal",
+      "question": "How should a drought-prone shared basin divide temporary withdrawal rights?",
+      "why": "Drought allocation distinguishes adjustable exchange from place-specific stewardship conditions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Conditional trading",
+          "gloss": "exchangeable allotments",
+          "definition": "Permit transfers within a publicly enforced basin cap and ecological safeguards.",
+          "reasons": [
+            "Transfers allow users with lower immediate need to release water",
+            "observed prices can expose scarcity and fund adaptation."
+          ],
+          "refs": [
+            "O",
+            "H"
+          ],
+          "move": "Persistent harm to downstream users that cannot be reflected in trading rules would favor collective schedules."
+        },
+        {
+          "name": "User council",
+          "gloss": "negotiated cuts",
+          "definition": "Give basin users a bounded process to agree and enforce a rationing schedule.",
+          "reasons": [
+            "Participants can use local knowledge of return flows and timing",
+            "coordinated restrictions can protect relationships and ecological thresholds."
+          ],
+          "refs": [
+            "O"
+          ],
+          "move": "Evidence of entrenched exclusion or repeated failure to cut use could support transferable allotments under public oversight."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Flood exposure",
+      "question": "Which should anchor public policy where repeated flooding makes long-term occupancy costly?",
+      "why": "Public protection and relocation change exposure over different time horizons.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Invest in protection",
+          "gloss": "defend where people live",
+          "definition": "Prioritize protective works and building adaptation where feasible.",
+          "reasons": [
+            "Community ties and access to jobs have real value",
+            "well-chosen protection can preserve a functioning local network."
+          ],
+          "refs": [
+            "S",
+            "W"
+          ],
+          "move": "Credible evidence of sharply rising residual risk and infeasible upkeep could favor relocation."
+        },
+        {
+          "name": "Supported relocation",
+          "gloss": "reduce future exposure",
+          "definition": "Offer planned, adequately funded pathways to move people and services.",
+          "reasons": [
+            "Lower exposure can avoid recurring losses",
+            "coordinated moves can be less disruptive than serial emergencies."
+          ],
+          "refs": [
+            "S",
+            "W"
+          ],
+          "move": "Reliable evidence of durable, affordable protection plus substantial displacement harm could change priorities."
+        }
+      ]
+    },
+    {
+      "category": "Land, networks and environmental services",
+      "name": "Grid reliability",
+      "question": "How should an electricity system acquire dependable capacity for scarce hours?",
+      "why": "The mechanism chooses whether reliability is separately procured or principally rewarded in energy prices.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Capacity procurement",
+          "gloss": "buy availability",
+          "definition": "Contract separately for verified availability or load reduction during system stress.",
+          "reasons": [
+            "Stable cash flow can finance rare-use resources",
+            "regional planning can account for correlated failures."
+          ],
+          "refs": [
+            "E",
+            "W"
+          ],
+          "move": "Chronic over-procurement or weak delivery despite penalties would favor reliance on actual energy scarcity prices."
+        },
+        {
+          "name": "Scarcity payments",
+          "gloss": "pay when scarce",
+          "definition": "Let defined energy-price spikes reward resources and users that respond in scarce hours.",
+          "reasons": [
+            "Payment is tied to delivery when it matters",
+            "prices can reward demand shifts using local information."
+          ],
+          "refs": [
+            "H",
+            "E"
+          ],
+          "move": "Evidence that scarcity revenues cannot finance dependable supply within socially tolerable prices would support separate contracts."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Election translation",
+      "question": "What should electoral rules primarily preserve when turning votes into legislative seats?",
+      "why": "Vote-to-seat rules determine who can gain representation and how constituents can identify a representative.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Proportional seats",
+          "gloss": "reflect vote shares",
+          "definition": "Allocate seats to approximate parties' or lists' shares of votes in each electoral unit.",
+          "reasons": [
+            "Dispersed constituencies can elect representatives",
+            "large disparities between vote shares and seat shares are reduced by design."
+          ],
+          "refs": [
+            "D"
+          ],
+          "move": "Evidence of persistent bargaining exclusion or accountability loss under plausible thresholds could favor local districts."
+        },
+        {
+          "name": "Geographic districts",
+          "gloss": "identifiable constituency",
+          "definition": "Use single-member areas with a published method for choosing the local representative.",
+          "reasons": [
+            "A named legislator can be held responsible for a place",
+            "electoral coalitions may have incentives to address multiple groups within a district."
+          ],
+          "refs": [
+            "D"
+          ],
+          "move": "Durable exclusion of sizable geographically dispersed groups could favor a proportional component."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Citizens' assemblies",
+      "question": "What place should randomly recruited citizens' panels occupy in deciding contested long-horizon questions?",
+      "why": "Selection by lot and structured learning offer a different voice from organized consultation or elections.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Formal advisory role",
+          "gloss": "structured deliberation",
+          "definition": "Require a representative panel and a published government response when defined triggers apply.",
+          "reasons": [
+            "Stratified recruitment can invite people who rarely enter hearings",
+            "protected time allows participants to weigh conflicting evidence."
+          ],
+          "refs": [
+            "A",
+            "D"
+          ],
+          "move": "Evidence that recruitment and framing systematically distort recommendations despite transparent safeguards would weaken support.",
+          "stat": "OECD (2020), reader's guide and chapter 2: 289 collected cases, covering 763 panels, are a case inventory rather than a causal effect estimate."
+        },
+        {
+          "name": "Elected agenda control",
+          "gloss": "discretionary consultation",
+          "definition": "Let accountable officeholders decide when and how to consult public panels.",
+          "reasons": [
+            "Voters can assign responsibility for delays and decisions",
+            "tailored consultation can fit issues with different deadlines."
+          ],
+          "refs": [
+            "D",
+            "A"
+          ],
+          "move": "Clear evidence that bodies consistently avoid hearing affected groups would support formal triggers."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Constitutional review",
+      "question": "How should a rights conflict be resolved after a legislature enacts a contested law?",
+      "why": "This asks where final legal authority resides when elected judgment and rights claims conflict.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Court invalidation",
+          "gloss": "enforceable rights limit",
+          "definition": "Permit an independent court to set aside legislation under defined constitutional grounds.",
+          "reasons": [
+            "A rights floor can protect unpopular groups",
+            "reasoned judgments make constitutional standards inspectable."
+          ],
+          "refs": [
+            "D",
+            "W"
+          ],
+          "move": "Evidence that judicial doctrine reliably entrenches exclusion despite formal safeguards could favor a legislative override mechanism."
+        },
+        {
+          "name": "Legislative resolution",
+          "gloss": "elected final say",
+          "definition": "Allow the legislature to retain or amend the law after an open rights examination.",
+          "reasons": [
+            "Elected representatives can be removed over their decisions",
+            "reasonable disagreement about rights need not give a small unelected body final authority."
+          ],
+          "refs": [
+            "D"
+          ],
+          "move": "Repeated legislative rights violations with no meaningful electoral remedy would favor stronger judicial review."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Delegated rulemaking",
+      "question": "How much discretion should a specialized regulator receive over technical standards?",
+      "why": "Legislatures can choose both the breadth and the reviewability of delegated power.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bounded expert discretion",
+          "gloss": "statutory objectives",
+          "definition": "Delegate method selection under defined goals, evidence rules and review.",
+          "reasons": [
+            "Technical requirements can adapt as information changes",
+            "specialist staff can compare burdens and performance systematically."
+          ],
+          "refs": [
+            "W",
+            "C"
+          ],
+          "move": "Evidence of regular capture and inability to enforce statutory limits would favor narrower delegation."
+        },
+        {
+          "name": "Detailed legislation",
+          "gloss": "major choices in statute",
+          "definition": "Write major requirements in law and leave implementation details to agencies.",
+          "reasons": [
+            "Politically consequential trade-offs remain visible to voters",
+            "smaller interpretive discretion can reduce inconsistent enforcement."
+          ],
+          "refs": [
+            "W",
+            "D"
+          ],
+          "move": "Evidence that statutory inflexibility repeatedly leaves harm unaddressed would favor wider discretion."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Emergency authority",
+      "question": "When immediate action is necessary, how should extraordinary civilian executive powers expire?",
+      "why": "Sunset design determines the burden of renewal and preserves accountability under uncertainty.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Short automatic sunset",
+          "gloss": "renewal required",
+          "definition": "End extraordinary authority after a fixed period without affirmative renewal.",
+          "reasons": [
+            "An automatic endpoint avoids normalizing exceptional authority",
+            "renewal demands a fresh public justification."
+          ],
+          "refs": [
+            "W",
+            "D"
+          ],
+          "move": "Reliable evidence that renewal gaps repeatedly interrupted essential response would justify a limited continuity rule."
+        },
+        {
+          "name": "Condition-linked expiry",
+          "gloss": "declared recovery conditions",
+          "definition": "End authority when predefined conditions cease, with periodic outside review.",
+          "reasons": [
+            "Material conditions may evolve less predictably than a calendar",
+            "continuity can prevent repeated disruption to administration."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Repeated manipulation of the trigger would support an automatic sunset."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Local autonomy",
+      "question": "Which level should usually set public service standards when capacity differs widely by place?",
+      "why": "A minimum standard and the mandate to choose methods can be distributed differently.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "National baseline",
+          "gloss": "common floor",
+          "definition": "Set a common minimum while allowing local delivery choices above it.",
+          "reasons": [
+            "Residents can claim core standards regardless of address",
+            "uniform metrics can make differences visible."
+          ],
+          "refs": [
+            "W",
+            "O"
+          ],
+          "move": "Proof that minimum rules crowd out better local solutions without protecting outcomes would favor broader autonomy."
+        },
+        {
+          "name": "Local discretion",
+          "gloss": "contextual standards",
+          "definition": "Authorize local bodies to set levels and methods subject to core legal protections.",
+          "reasons": [
+            "Variation allows discovery of methods responsive to local needs",
+            "local officials can hear service users directly."
+          ],
+          "refs": [
+            "O",
+            "H"
+          ],
+          "move": "Credible evidence of persistent place-based exclusion would support a common floor."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Budget participation",
+      "question": "Who should directly choose which eligible neighborhood improvement projects receive a small appropriated budget?",
+      "why": "This asks about binding allocation of a budget rather than advice on policy design.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Resident selection",
+          "gloss": "delegated project choice",
+          "definition": "Give residents a binding selection role within a funded and screened envelope.",
+          "reasons": [
+            "Direct choices can surface overlooked needs",
+            "residents gain visibility into local spending constraints."
+          ],
+          "refs": [
+            "A"
+          ],
+          "move": "Persistent exclusion of less organized residents after recruitment changes would support greater representative oversight."
+        },
+        {
+          "name": "Council selection",
+          "gloss": "elected accountability",
+          "definition": "Keep final project choice with elected representatives following public input.",
+          "reasons": [
+            "Councils can reconcile competing needs across places",
+            "responsibility is clearer when outcomes disappoint."
+          ],
+          "refs": [
+            "D",
+            "A"
+          ],
+          "move": "Evidence that the council repeatedly ignores underserved neighborhoods with high need would favor delegation."
+        }
+      ]
+    },
+    {
+      "category": "Representation and public authority",
+      "name": "Administrative appeal",
+      "question": "What should someone have access to before exhausting ordinary appeal options for significant public service denials?",
+      "why": "Reconsideration within a department and an outside first-tier appeal impose different costs and independence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Independent tribunal",
+          "gloss": "outside first review",
+          "definition": "Provide accessible outside review as the first appeal on the merits.",
+          "reasons": [
+            "Independence can reveal systematic agency error",
+            "a tribunal can issue consistent reasons across units."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "If outside review creates long delays without improving outcomes, an internal first stage could gain support."
+        },
+        {
+          "name": "Internal reconsideration",
+          "gloss": "rapid self-correction",
+          "definition": "Require prompt review by a different official within the responsible body before external appeal.",
+          "reasons": [
+            "A second official can correct missing information quickly",
+            "informal correction can avoid the cost of a full proceeding."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence of systematic confirmation of avoidable errors would support independent first review."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Public records",
+      "question": "How should agencies handle routine requests for information on decisions and spending?",
+      "why": "Disclosure by default and disclosure after deliberation distribute informational power differently.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Proactive publication",
+          "gloss": "accessible by default",
+          "definition": "Publish records routinely after narrow protections are applied.",
+          "reasons": [
+            "Residents need comparable information without individualized requests",
+            "publication can improve audit and reporting."
+          ],
+          "refs": [
+            "W",
+            "D"
+          ],
+          "move": "Clear privacy or vulnerability harms despite effective redaction would favor narrower publication."
+        },
+        {
+          "name": "Case review",
+          "gloss": "adjudicate requests",
+          "definition": "Decide requests individually under reviewable public-interest tests.",
+          "reasons": [
+            "Context can expose privacy harms a blanket policy misses",
+            "agencies can focus redaction on records someone needs."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Documented delays and systematic selective refusal would favor proactive publication."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Revolving-door restrictions",
+      "question": "How should conflicts from movement between regulated firms and agencies be controlled?",
+      "why": "Conflict rules affect staff mobility as well as the credibility of decisions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Cooling-off period",
+          "gloss": "delay selected transitions",
+          "definition": "Bar recent officials temporarily from designated roles tied to their former decisions.",
+          "reasons": [
+            "A waiting period weakens the link between current favors and future pay",
+            "a clear rule can ease enforcement."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence that a broad restriction mostly drives away needed specialists while narrow controls work would favor recusal rules."
+        },
+        {
+          "name": "Disclosure and recusal",
+          "gloss": "manage specific conflicts",
+          "definition": "Allow transition with disclosure and restrictions on matters involving prior contacts.",
+          "reasons": [
+            "Tailored restrictions preserve labor mobility",
+            "oversight can target the decisions with an actual connection."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Patterns of indirect influence that disclosed recusals miss would favor cooling-off restrictions."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Policy evaluation",
+      "question": "What should trigger wider adoption of a promising civic intervention?",
+      "why": "A threshold for scaling distinguishes statistical uncertainty from practical implementation pressure.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Causal testing",
+          "gloss": "measure attributable impact",
+          "definition": "Require a comparison design where practicable and describe limits to generalization.",
+          "reasons": [
+            "A credible comparison reduces mistaken attribution",
+            "testing protects resources from scaling ineffective programs."
+          ],
+          "refs": [
+            "R",
+            "W"
+          ],
+          "move": "Clear time-sensitive harms where comparison is infeasible could justify earlier monitored deployment."
+        },
+        {
+          "name": "Staged field learning",
+          "gloss": "deploy and adapt",
+          "definition": "Expand in stages using process feedback, outcome tracking and stop rules.",
+          "reasons": [
+            "Local adaptation can reveal why implementation stalls",
+            "early reach can matter where delayed help is costly."
+          ],
+          "refs": [
+            "R",
+            "W"
+          ],
+          "move": "Evidence of repeated scale-up despite null or worsening outcomes would favor a stronger comparison requirement."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Service entry",
+      "question": "How should people first access a public benefit when government already holds relevant data?",
+      "why": "Application burden and the accuracy of administrative data can point in different directions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Automatic enrollment",
+          "gloss": "presumptive access",
+          "definition": "Use verified records to enroll eligible people with clear correction and exit routes.",
+          "reasons": [
+            "Eligible households need not navigate a form",
+            "automated initial access can reach people in unstable circumstances."
+          ],
+          "refs": [
+            "IMF17",
+            "W"
+          ],
+          "move": "High wrongful-enrollment rates or unavoidable data misuse could support voluntary entry."
+        },
+        {
+          "name": "Application on request",
+          "gloss": "affirmative enrollment",
+          "definition": "Offer accessible application channels with a clear consent and proof process.",
+          "reasons": [
+            "People retain control over participation and disclosure",
+            "direct applications can correct records that lag behind reality."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Severe and persistent non-take-up despite support would favor automatic enrollment."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Performance accountability",
+      "question": "How should managers use public performance measures for frontline service teams?",
+      "why": "The same data can be a learning device or a high-stakes incentive.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Published benchmarks",
+          "gloss": "consequences for outcomes",
+          "definition": "Make defined performance statistics public and attach consequences to persistent misses.",
+          "reasons": [
+            "Public reporting can expose persistent differences",
+            "consequences give managers a reason to correct chronic problems."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence of systematic gaming or avoidance of harder cases would favor diagnostic use."
+        },
+        {
+          "name": "Diagnostic measures",
+          "gloss": "learn before sanction",
+          "definition": "Use multiple indicators for improvement and investigate in context before attaching consequences.",
+          "reasons": [
+            "Context matters when caseload and resources vary",
+            "teams can reveal errors more candidly without automatic penalties."
+          ],
+          "refs": [
+            "W",
+            "R"
+          ],
+          "move": "Persistent neglect despite transparent learning cycles would support stronger consequences."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Civic data custody",
+      "question": "Who should hold administrative data used across public service agencies?",
+      "why": "Custody changes the scope of linkage and the cost of getting a coherent account across services.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Shared public custodian",
+          "gloss": "audited linkage",
+          "definition": "Keep a controlled shared service for approved uses across agencies with audit and correction.",
+          "reasons": [
+            "Consistent linkage can reduce repeated proof requirements",
+            "centralized audit can expose cross-agency misuse."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence of irreversible exposure or ineffective purpose limits would strengthen a federated design."
+        },
+        {
+          "name": "Federated records",
+          "gloss": "limited exchange",
+          "definition": "Keep data within each responsible body and exchange specific fields under narrow authorizations.",
+          "reasons": [
+            "Limiting copied records reduces exposure",
+            "agencies remain accountable for their own records and corrections."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Evidence of serious denial errors from persistent coordination failures could favor carefully bounded shared custody."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Public service delivery",
+      "question": "Who should provide a routine public service once financing and eligibility are fixed?",
+      "why": "A public funding commitment can coexist with either public production or external provision.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "In-house delivery",
+          "gloss": "public workforce",
+          "definition": "Provide the service within an agency under a public service mandate.",
+          "reasons": [
+            "Stable capability can serve unpredictable demand",
+            "direct oversight can address dimensions hard to write into a contract."
+          ],
+          "refs": [
+            "W",
+            "P"
+          ],
+          "move": "Evidence of persistently poor quality and a verifiable external performance advantage could favor contracting."
+        },
+        {
+          "name": "Contracted delivery",
+          "gloss": "contestable provision",
+          "definition": "Commission providers under enforceable access and performance rules.",
+          "reasons": [
+            "Buyers can draw on specialized capacity",
+            "periodic open selection can challenge ineffective incumbents."
+          ],
+          "refs": [
+            "W",
+            "P"
+          ],
+          "move": "Persistent quality degradation on hard-to-contract outcomes would favor in-house capacity."
+        }
+      ]
+    },
+    {
+      "category": "Public integrity and service design",
+      "name": "Integrity oversight",
+      "question": "Where should the principal anti-corruption investigation capability sit within civilian government?",
+      "why": "Internal oversight has proximity to information while outside oversight has structural distance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Independent inspector",
+          "gloss": "separate mandate",
+          "definition": "Fund an oversight body outside the line management of agencies it investigates.",
+          "reasons": [
+            "Outside authority can act despite departmental resistance",
+            "consolidated expertise can detect patterns across offices."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Frequent politically selective cases despite strong safeguards would favor a different mandate or location."
+        },
+        {
+          "name": "Department integrity unit",
+          "gloss": "embedded oversight",
+          "definition": "Put specialized detection and correction inside agencies subject to outside appeal and audit.",
+          "reasons": [
+            "Embedded staff can recognize irregularities early",
+            "proximity supports rapid changes to operational routines."
+          ],
+          "refs": [
+            "W"
+          ],
+          "move": "Repeated suppression of credible reports by leadership would favor independent oversight."
+        }
+      ]
+    }
+  ]
+}

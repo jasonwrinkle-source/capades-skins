@@ -1,0 +1,2837 @@
+{
+  "name": "Simulcapades",
+  "domain": "computational physics",
+  "meter": "confidence",
+  "about": "Map the choices that make a simulation useful as a virtual laboratory, from discrete representation to numerical and physical checks.",
+  "stance": "Treat ratings as conditional priorities for obtaining credible physical knowledge from computation. Keep solution of a mathematical model distinct from adequacy of that model for a real system.",
+  "activity": false,
+  "sources": {
+    "S1": {
+      "citation": "NASA Glenn NPARC Alliance (2021 web revision), Verification Assessment",
+      "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html",
+      "access": "Full tutorial page consulted",
+      "note": "Grounds grid, temporal, iterative and analytic checks and the risk of errors canceling."
+    },
+    "S2": {
+      "citation": "Ketcheson, LeVeque, and del Razo (2020), Riemann Problems and Jupyter Solutions, Part II",
+      "url": "https://www.clawpack.org/riemann_book/html/Approximate_solvers.html",
+      "access": "Full selected chapter consulted",
+      "note": "Grounds conservative fluxes, shocks and the CFL stability restriction."
+    },
+    "S3": {
+      "citation": "Wilson et al. (2014), Best Practices for Scientific Computing, PLOS Biology 12, e1001745",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745",
+      "access": "Full article accessed and selected text consulted",
+      "note": "Grounds incremental development, test cases, profiling and traceable software changes."
+    },
+    "S4": {
+      "citation": "Hastings (1970), Monte Carlo sampling methods using Markov chains and their applications, Biometrika 57, 97–109",
+      "url": "https://probability.ca/hastings/hastings.pdf",
+      "access": "Full PDF accessed and selected text consulted",
+      "note": "Grounds proposal construction, irreducibility and estimation with serial dependence. Adjacent modern choices are editorial extensions."
+    },
+    "S5": {
+      "citation": "NASA Glenn NPARC Alliance (2021 web revision), Validation Assessment",
+      "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess.html",
+      "access": "Full tutorial page consulted",
+      "note": "Grounds physical comparison, benchmark hierarchy, use-specific uncertainty and experimental error."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Conservation auditor",
+      "kind": "archetype",
+      "about": "Ideal type checking fluxes, boundaries and orders before accepting an output.",
+      "voice": "Show me where the flux goes and whether the discrepancy falls as the mesh changes.",
+      "open": 72,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to adaptivity if the critical flux and refinement indicators agree.",
+      "closed": "Closed to a plausible shape when its conservative transport is demonstrably wrong.",
+      "emblem": "M4 20V5h16v15M4 12h16M12 5v15"
+    },
+    {
+      "name": "Sampler diagnostician",
+      "kind": "archetype",
+      "about": "Ideal type choosing estimators from independent information rather than raw draw counts.",
+      "voice": "I will pay for slower transitions if the resulting estimate has smaller verified uncertainty.",
+      "open": 77,
+      "ratings": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to deterministic quadrature when a low-dimensional benchmark warrants it.",
+      "closed": "Closed to treating serially correlated draws as independent.",
+      "emblem": "M4 19l8-14 8 14H4zM8 15h8"
+    },
+    {
+      "name": "Validation architect",
+      "kind": "archetype",
+      "about": "Ideal type assembling physical comparisons across a hierarchy of experiments.",
+      "voice": "I want to know which claim actually traveled from a verified equation to a measured system.",
+      "open": 80,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to monitored extrapolation as a proposal for new tests.",
+      "closed": "Closed to qualifying a new regime with code-to-code agreement alone.",
+      "emblem": "M3 19h18M5 17l4-7 4 3 6-8"
+    },
+    {
+      "name": "Throughput builder",
+      "kind": "archetype",
+      "about": "Ideal type making a checked pipeline cover realistic scales.",
+      "voice": "I keep a slow reference, then make the expensive parts fit the machine.",
+      "open": 67,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ]
+      ],
+      "receptive": "Open to higher precision where a targeted sensitivity test shows a material difference.",
+      "closed": "Closed to choosing a faster implementation while unable to recover the reference result within a tolerance.",
+      "emblem": "M12 3l8 5v8l-8 5-8-5V8zM4 8l8 5 8-5M12 13v8"
+    },
+    {
+      "name": "Reproducibility maintainer",
+      "kind": "archetype",
+      "about": "Ideal type preserving auditable working numerical artifacts.",
+      "voice": "Someone should be able to rerun the checks after my group changes machines.",
+      "open": 75,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to tolerance-based comparison after documented error bounds.",
+      "closed": "Closed to publishing a figure with no retained settings or inputs.",
+      "emblem": "M4 4h16v16H4zM4 4l16 16M4 20L20 4"
+    },
+    {
+      "name": "Mechanism explorer",
+      "kind": "archetype",
+      "about": "Ideal type using numerical experiments to expose unexpected causes and suggest physical measurements.",
+      "voice": "I use computation to find the experiment where plausible mechanisms give different results.",
+      "open": 84,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to surrogate sweeps when a direct solver checks the consequential boundaries.",
+      "closed": "Closed to equating a novel simulated pattern with an established real effect.",
+      "emblem": "M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"
+    },
+    {
+      "name": "Mika on the coarse mesh",
+      "kind": "sample",
+      "about": "Fictional student comparing transport across a sharp interface on a laptop.",
+      "voice": "I can afford only a few runs, so I choose the budget check and a small exact case.",
+      "open": 68,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to unstructured meshes if the boundary error controls the result.",
+      "closed": "Closed to selecting a solver solely from the most attractive image.",
+      "emblem": "M4 17c4 0 4-10 8-10s4 10 8 10M4 20h16"
+    },
+    {
+      "name": "Ada at the shared cluster",
+      "kind": "sample",
+      "about": "Fictional analyst commissioning an ensemble after prior single-run agreement.",
+      "voice": "I can spread independent cases across machines and check whether our old agreement was accidental.",
+      "open": 78,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to a locked snapshot if a collaborator cannot yet rebuild the code.",
+      "closed": "Closed to hiding a persistent physical mismatch inside a broad aggregate.",
+      "emblem": "M12 3v18M3 12h18M6 6l12 12M6 18L18 6"
+    }
+  ],
+  "topics": [
+    {
+      "category": "Representations",
+      "name": "Grid topology",
+      "question": "Which mesh organization should anchor a spatial solver?",
+      "why": "Geometry representation determines cost and how boundaries enter.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Structured grid",
+          "gloss": "regular connectivity",
+          "definition": "Index neighboring cells on a fixed coordinate lattice.",
+          "reasons": [
+            "Regular stencils are easy to audit.",
+            "Memory access is predictable."
+          ],
+          "refs": [
+            "S1",
+            "S2"
+          ],
+          "move": "Boundary error dominating the target would favor irregular connectivity."
+        },
+        {
+          "name": "Unstructured grid",
+          "gloss": "geometry-led connectivity",
+          "definition": "Allow spatially varying cell shapes and neighbor relations.",
+          "reasons": [
+            "Cells can follow intricate boundaries.",
+            "Resolution can track physically significant geometry."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "An equally accurate structured map at lower cost would justify regular connectivity."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Spatial conservation",
+      "question": "What should dominate scheme choice at sharp fronts?",
+      "why": "A visually plausible front can move at the wrong speed.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Flux balance",
+          "gloss": "preserve integral budgets",
+          "definition": "Represent cell changes by shared interface fluxes.",
+          "reasons": [
+            "Fluxes cancel at internal interfaces.",
+            "Shock propagation respects the underlying balance law."
+          ],
+          "refs": [
+            "S2"
+          ],
+          "move": "A demonstrably smooth field with no consequential integral error would make a pointwise method worth evaluating."
+        },
+        {
+          "name": "Pointwise accuracy",
+          "gloss": "approximate local derivatives",
+          "definition": "Use a derivative approximation at selected nodes.",
+          "reasons": [
+            "Smooth-field derivatives admit efficient high-order formulas.",
+            "Local values can map naturally to sensors."
+          ],
+          "refs": [
+            "S2"
+          ],
+          "move": "An observed nonphysical shock speed would make flux balance decisive."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Spatial resolution",
+      "question": "Should the mesh be uniform or adapt during a run?",
+      "why": "Refinement strategy assigns resolution to a definition of importance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Uniform resolution",
+          "gloss": "fixed spacing policy",
+          "definition": "Use one broadly comparable spatial scale.",
+          "reasons": [
+            "Uniform cells simplify convergence comparisons.",
+            "Features are protected from an erroneous refinement indicator."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A stable localized error estimate with strong cost benefit would favor adaptation."
+        },
+        {
+          "name": "Adaptive resolution",
+          "gloss": "selective refinement",
+          "definition": "Refine regions flagged by a stated criterion.",
+          "reasons": [
+            "Thin transients can be resolved without refining quiet regions.",
+            "Limited memory can be spent where errors are consequential."
+          ],
+          "refs": [
+            "S1",
+            "S2"
+          ],
+          "move": "A refinement indicator missing rare but important features would justify broader resolution."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "State representation",
+      "question": "What should the code evolve for a transport problem with a moving interface?",
+      "why": "Interfaces and field averages can be natural in different coordinates.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Eulerian field",
+          "gloss": "fixed locations",
+          "definition": "Evolve fields at fixed spatial locations.",
+          "reasons": [
+            "Observations in a fixed frame can be compared directly.",
+            "Intersections and mixing need no rearrangement of material coordinates."
+          ],
+          "refs": [
+            "S2"
+          ],
+          "move": "Diffusion of a resolved material boundary would increase the value of moving markers."
+        },
+        {
+          "name": "Lagrangian markers",
+          "gloss": "follow material",
+          "definition": "Evolve positions and states carried by moving markers.",
+          "reasons": [
+            "Advection of material identity is direct.",
+            "Moving interfaces can persist without crossing a stationary grid each step."
+          ],
+          "refs": [
+            "S2"
+          ],
+          "move": "Crowding or voids causing unreliable resolution would favor fixed locations."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Scale closure",
+      "question": "Should an unresolved process enter through a closure or receive direct resolution?",
+      "why": "Subgrid assumptions can dominate the physical conclusion.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Modeled closure",
+          "gloss": "coarse representation",
+          "definition": "Approximate unresolved contributions with a stated relation.",
+          "reasons": [
+            "A closure can make extensive conditions computationally accessible.",
+            "Parameters offer a compact way to test uncertainty."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Systematic mismatches on observables sensitive to the closure would justify more resolution."
+        },
+        {
+          "name": "Resolve scales",
+          "gloss": "compute fine dynamics",
+          "definition": "Represent the relevant smaller scales explicitly.",
+          "reasons": [
+            "The computation depends less on the selected closure family.",
+            "Fine dynamics yield independent tests of approximations."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "If resolving scales forces omission of decisive system-scale effects, a validated closure is preferable."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Boundary placement",
+      "question": "Should a finite simulation enlarge its domain or improve the boundary approximation?",
+      "why": "Artificial boundaries contaminate observables through truncation and reflections.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Expanded domain",
+          "gloss": "distance from boundary",
+          "definition": "Place artificial boundaries farther from the region of interest.",
+          "reasons": [
+            "Signals take longer to return to the observation region.",
+            "Simple boundary conditions are easier to implement and verify."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "An infeasible cell count with a tested boundary model would favor the smaller domain."
+        },
+        {
+          "name": "Refined boundary",
+          "gloss": "better outer relation",
+          "definition": "Represent the missing exterior by a tested boundary condition.",
+          "reasons": [
+            "The computational region stays small.",
+            "Tested outgoing conditions can suppress reflections efficiently."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A reflected signal overlapping the target would favor enlargement."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Time integration",
+      "question": "Should a method use an explicit or implicit advance in a stiff regime?",
+      "why": "The stability bottleneck may differ from the temporal accuracy requirement.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Explicit advance",
+          "gloss": "known stages",
+          "definition": "Advance from previously determined states with a stability-aware step.",
+          "reasons": [
+            "The implementation avoids a nonlinear solve at each advance.",
+            "Local operations are easier to parallelize."
+          ],
+          "refs": [
+            "S2"
+          ],
+          "move": "A prohibitive stable step on a slow observable would favor an implicit method."
+        },
+        {
+          "name": "Implicit advance",
+          "gloss": "coupled solve",
+          "definition": "Advance by solving equations involving the new state.",
+          "reasons": [
+            "Some implicit methods relax stability restrictions for stiff terms.",
+            "Converged solves can follow slow changes without resolving every fast decay."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Temporal error or poorly converged solves eliminating the stability advantage would favor explicit steps."
+        }
+      ]
+    },
+    {
+      "category": "Representations",
+      "name": "Error emphasis",
+      "question": "Should convergence work emphasize the solution field or a declared output functional?",
+      "why": "A small field norm error need not imply a small error in the reported quantity.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Field norm",
+          "gloss": "global solution quality",
+          "definition": "Check a norm across the simulated domain.",
+          "reasons": [
+            "Unexpected artifacts away from one output can be found.",
+            "Several later analyses can reuse the result."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A localized functional insensitive to most domain error would favor targeted checks."
+        },
+        {
+          "name": "Output error",
+          "gloss": "quantity of interest",
+          "definition": "Track convergence of the reported functional directly.",
+          "reasons": [
+            "The stopping rule serves the physical inference.",
+            "Resources can be allocated to errors with measurable impact on the output."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "The program acquiring new outputs with substantially different sensitivities would warrant broader checks."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Sampling strategy",
+      "question": "Where an expectation is needed, should the baseline be random samples or deterministic quadrature?",
+      "why": "Dimension and smoothness govern the two costs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Random samples",
+          "gloss": "Monte Carlo",
+          "definition": "Estimate the expectation using random draws.",
+          "reasons": [
+            "Uncertainty can be assessed by replicate variability.",
+            "High dimension does not force a tensor product grid."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "A low-dimensional smooth integrand with fast deterministic convergence would favor quadrature."
+        },
+        {
+          "name": "Deterministic quadrature",
+          "gloss": "fixed evaluation nodes",
+          "definition": "Evaluate selected nodes with fixed weights.",
+          "reasons": [
+            "Smooth low-dimensional integrands can converge quickly.",
+            "Repeatability is independent of a draw sequence."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "An effectively high-dimensional integrand making quadrature costly would favor random samples."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Chain proposal",
+      "question": "For a correlated target, should proposals move a few coordinates or jointly across them?",
+      "why": "Proposal geometry determines how a chain traverses a target distribution.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local proposal",
+          "gloss": "few coordinates",
+          "definition": "Update small pieces of the state at each transition.",
+          "reasons": [
+            "A local update may be cheap to evaluate.",
+            "Local distributions can sometimes be computed directly."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Autocorrelation persisting over many updates would favor joint moves."
+        },
+        {
+          "name": "Joint proposal",
+          "gloss": "coordinated movement",
+          "definition": "Generate proposals spanning strongly coupled coordinates.",
+          "reasons": [
+            "Moves can follow narrow correlated regions.",
+            "A chain can traverse scales inaccessible to small updates."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Unstable acceptance or much worse effective samples per computation would favor local moves."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Initialization",
+      "question": "Should a difficult chain budget start-up with one initialized trajectory or dispersed starts?",
+      "why": "Independent starts help detect failure to explore regions of the target.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Single chain",
+          "gloss": "one long trajectory",
+          "definition": "Use one long trace with explicit checks for stationarity.",
+          "reasons": [
+            "Initialization overhead is paid once.",
+            "A long series supports within-chain correlation analysis."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Widely separated likely states not visited by the trajectory would warrant multiple starts."
+        },
+        {
+          "name": "Dispersed starts",
+          "gloss": "several trajectories",
+          "definition": "Start multiple chains in materially different plausible states.",
+          "reasons": [
+            "Between-chain differences can expose nonmixing.",
+            "Independent workloads can run concurrently."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Comparable dispersed chains losing useful length to repeated warm-up would justify a longer production chain."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Correlated error",
+      "question": "Which uncertainty assessment should lead for a stationary sampled mean?",
+      "why": "Error bars fail when serial dependence is mismeasured.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Batch variance",
+          "gloss": "block averages",
+          "definition": "Estimate error across blocks long enough to reduce dependence.",
+          "reasons": [
+            "Blocks expose slow correlations ignored by the variance of raw draws.",
+            "Sensitivity to block size can be shown directly."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Important unresolved correlation beyond all feasible blocks would favor alternate simulation design."
+        },
+        {
+          "name": "Replicated estimates",
+          "gloss": "independent runs",
+          "definition": "Use differences among repeated independent runs with stated durations.",
+          "reasons": [
+            "Replication checks the whole calculation including initialization.",
+            "Estimate dispersion in the analyst's actual procedure."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Substantial setup cost and a long trustworthy stationary record would justify batch variance."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Rare contributions",
+      "question": "Should a stochastic run sample its target ordinarily or bias draws with correction?",
+      "why": "Ordinary sampling can spend nearly all effort off the consequential region.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ordinary draws",
+          "gloss": "native distribution",
+          "definition": "Draw from the target and estimate contributions directly.",
+          "reasons": [
+            "The estimator has no unstable importance ratios.",
+            "The sampling design remains easy to reproduce."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "A dominant tail almost never visited would favor corrected targeted sampling."
+        },
+        {
+          "name": "Corrected targeting",
+          "gloss": "importance weighting",
+          "definition": "Use a proposal emphasizing consequential states and account for the proposal in the estimator.",
+          "reasons": [
+            "More samples reach influential regions.",
+            "Known weights can preserve the desired expectation."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Extreme weights driving effective information downward would favor the native baseline."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Random streams",
+      "question": "Should a changed simulation reuse random streams for comparison or use independent ones?",
+      "why": "Correlation can either improve a contrast or obscure independent reproduction.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Shared randomness",
+          "gloss": "paired comparison",
+          "definition": "Use deliberately coupled random inputs when estimating a difference.",
+          "reasons": [
+            "Shared variation can cancel from a local contrast.",
+            "Pairing supports focused debugging."
+          ],
+          "refs": [
+            "S3",
+            "S4"
+          ],
+          "move": "Adverse covariance or an uncontrolled stream alignment would favor independence."
+        },
+        {
+          "name": "Independent streams",
+          "gloss": "separate evidence",
+          "definition": "Use recorded independent random streams for distinct runs.",
+          "reasons": [
+            "Agreement does not depend on a lucky common stream.",
+            "Parallel estimates support replicate-based error assessment."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "A repeatable large variance reduction on the exact contrast would justify shared draws during comparison."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Stopping criterion",
+      "question": "Should run length be fixed in advance or triggered by an audited precision rule?",
+      "why": "Stopping can depend on the fluctuations being estimated.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fixed budget",
+          "gloss": "preset effort",
+          "definition": "Choose steps and replicates before observing the result.",
+          "reasons": [
+            "Run costs are predictable.",
+            "Selective stopping on an attractive estimate is prevented."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Model changes yielding very unequal precision at the same fixed cost would favor an adaptive rule."
+        },
+        {
+          "name": "Precision target",
+          "gloss": "audited adaptation",
+          "definition": "Continue until a prespecified uncertainty diagnostic meets a criterion.",
+          "reasons": [
+            "Cost tracks the observable's uncertainty.",
+            "Routes with long correlation receive more computation."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "Poor error calibration under optional stopping would favor fixed runs or a redesigned rule."
+        }
+      ]
+    },
+    {
+      "category": "Random methods",
+      "name": "Estimator objective",
+      "question": "Should algorithm choice prioritize many raw draws or independent information per effort?",
+      "why": "Fast iteration counts can conceal high autocorrelation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Raw throughput",
+          "gloss": "cheap transitions",
+          "definition": "Optimize updates per unit time as a preliminary screen.",
+          "reasons": [
+            "Throughput is cheap to benchmark at scale.",
+            "Simple updates allow broad tuning experiments."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "An optimization producing slower effective precision would make raw throughput secondary."
+        },
+        {
+          "name": "Effective information",
+          "gloss": "precision per cost",
+          "definition": "Rank by uncertainty for the actual observable and resources.",
+          "reasons": [
+            "A slow update can still improve mixing materially.",
+            "The metric connects performance to the reported estimate."
+          ],
+          "refs": [
+            "S4"
+          ],
+          "move": "An unstable or unreliable effective-size diagnostic would motivate reporting conservative throughput and replication separately."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Implementation reference",
+      "question": "Should the primary code check use an analytic solution or an independent solver?",
+      "why": "The comparison can control exactness or test realistic regimes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Analytic reference",
+          "gloss": "known solution",
+          "definition": "Compare results with a solved or constructed mathematical case.",
+          "reasons": [
+            "The reference does not inherit software errors.",
+            "A known answer supports explicit order checks."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A narrow benchmark excluding the costly feature would justify independent-code testing."
+        },
+        {
+          "name": "Independent solver",
+          "gloss": "different implementation",
+          "definition": "Compare with a substantially different verified numerical implementation.",
+          "reasons": [
+            "Realistic grids and physics can be tested.",
+            "Different numerical methods reduce shared defects."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Evidence of common approximation bias would make an analytic check decisive."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Physical benchmark",
+      "question": "Should validation begin with a simple dedicated experiment or a full-system observation?",
+      "why": "A full system offers realism and entangles error sources.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Isolated benchmark",
+          "gloss": "controlled phenomenon",
+          "definition": "Compare a chosen mechanism with targeted physical measurements.",
+          "reasons": [
+            "Boundary and input uncertainties are easier to characterize.",
+            "A mismatch can be traced to a smaller set of causes."
+          ],
+          "refs": [
+            "S1",
+            "S5"
+          ],
+          "move": "A clear interaction absent from all component tests would favor a system comparison."
+        },
+        {
+          "name": "System benchmark",
+          "gloss": "integrated test",
+          "definition": "Compare the complete model with a realistic measured system.",
+          "reasons": [
+            "Compensating errors and interaction failures may surface.",
+            "The test matches intended use more closely."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "An ambiguous mismatch dominated by unknown conditions would favor component isolation."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Calibration split",
+      "question": "Should parameter fit and predictive check use a holdout or a new experiment?",
+      "why": "The same observations can support calibration and inflate apparent validation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Held-out subset",
+          "gloss": "divide available records",
+          "definition": "Reserve part of existing records for prediction checks.",
+          "reasons": [
+            "Data requirements remain feasible when acquisition is rare.",
+            "Input conditions may be directly comparable."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Strong shared systematic error across subsets would favor new data."
+        },
+        {
+          "name": "Independent experiment",
+          "gloss": "separate acquisition",
+          "definition": "Use a separately collected physical dataset for validation.",
+          "reasons": [
+            "Independence challenges the combined calibration pipeline.",
+            "Test conditions can probe extrapolation deliberately."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "An irreplaceable observation could justify a clearly limited holdout."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Refinement plan",
+      "question": "Should spatial and temporal errors be explored independently or with coupled refinement?",
+      "why": "One error can hide another at a common resolution.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Independent sweeps",
+          "gloss": "identify components",
+          "definition": "Refine space and time separately while monitoring other errors.",
+          "reasons": [
+            "Cancellation is easier to find.",
+            "Each observed order has a clearer interpretation."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A stability constraint making independent refinement impractical would favor paired runs."
+        },
+        {
+          "name": "Coupled sweep",
+          "gloss": "follow operating regime",
+          "definition": "Refine the space-time pair according to a documented relation.",
+          "reasons": [
+            "The tested configurations are usable in production.",
+            "Resources target the error in the actual deployment regime."
+          ],
+          "refs": [
+            "S1",
+            "S2"
+          ],
+          "move": "Unexpected nonmonotonic behavior would motivate isolated sweeps."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Iteration convergence",
+      "question": "Should solver termination use an algebraic residual or stabilize the output itself?",
+      "why": "A falling residual can fail to track the target quantity.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Residual tolerance",
+          "gloss": "equation defect",
+          "definition": "Terminate when a scaled residual criterion is satisfied.",
+          "reasons": [
+            "The threshold can be automated across cases.",
+            "A large defect shows a clear failure to solve the discrete equations."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A small residual with a still drifting observable would require a target check."
+        },
+        {
+          "name": "Output stabilization",
+          "gloss": "functional stability",
+          "definition": "Track changes in a reported physical output with iterations.",
+          "reasons": [
+            "The test measures relevance to the reported result.",
+            "Slow components of the output can remain visible."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Stable output while constraints remain violated would make residual or balance checks necessary."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Error reporting",
+      "question": "Should a numerical result lead with discretization error or an uncertainty decomposition?",
+      "why": "One interval can hide distinct corrective actions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Discretization band",
+          "gloss": "numerical scope",
+          "definition": "Lead with a convergence-based numerical error assessment.",
+          "reasons": [
+            "Readers can see the calculation's resolution limits.",
+            "A concise band facilitates solver comparison."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Comparable or greater uncertainty from model parameters would favor decomposition."
+        },
+        {
+          "name": "Decomposed budget",
+          "gloss": "separate origins",
+          "definition": "Report numerical, parameter, and model-discrepancy components explicitly.",
+          "reasons": [
+            "Each component suggests a different improvement.",
+            "Independence assumptions and cancellation can be examined."
+          ],
+          "refs": [
+            "S1",
+            "S5"
+          ],
+          "move": "A screening study where other terms are known immaterial would permit a discretization-first report."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Transfer decision",
+      "question": "Should a previously validated model be used outside its test range?",
+      "why": "Interpolation confidence cannot be carried unchanged into new physical regimes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Limit deployment",
+          "gloss": "stay in tested regime",
+          "definition": "Restrict decision use to validated conditions.",
+          "reasons": [
+            "The stated evidence directly covers operating conditions.",
+            "Regime changes cannot silently defeat a closure."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "A compelling mechanistic bound on extrapolation error would support conditional extension."
+        },
+        {
+          "name": "Conditional extension",
+          "gloss": "explicit domain shift",
+          "definition": "Offer a forecast outside the range with transparent limitations.",
+          "reasons": [
+            "A sensitivity range can guide new experiments.",
+            "The extrapolation may be useful when a decision cannot wait."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "A physically relevant threshold or phase change would make extrapolation too weak."
+        }
+      ]
+    },
+    {
+      "category": "Verification and validation",
+      "name": "Defect diagnosis",
+      "question": "After a mismatch, should work first examine software or physical modeling?",
+      "why": "A result can fail through equations implemented badly or equations inadequate for the system.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Code first",
+          "gloss": "check calculation",
+          "definition": "Start by testing discrete implementation and convergence.",
+          "reasons": [
+            "A software defect can invalidate all subsequent inference.",
+            "Exact or benchmark solutions can isolate numerical origins."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "A verified implementation with residual physical mismatch would move effort to model assumptions."
+        },
+        {
+          "name": "Model first",
+          "gloss": "check physical scope",
+          "definition": "Start by challenging boundary conditions and missing mechanisms.",
+          "reasons": [
+            "A well implemented model can still solve the wrong physical problem.",
+            "A structured discrepancy can indicate omitted physics."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Convergence inconsistent with method order would reprioritize numerical diagnosis."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Optimization timing",
+      "question": "Should performance be optimized before or after a verified baseline?",
+      "why": "Fast changes can make regressions hard to localize.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Baseline first",
+          "gloss": "establish a reference",
+          "definition": "Build a plain verified version before extensive optimization.",
+          "reasons": [
+            "Regression comparisons remain interpretable.",
+            "Profiling locates real bottlenecks."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "A problem too large to exercise the baseline would favor an early limited optimization."
+        },
+        {
+          "name": "Early optimization",
+          "gloss": "enable feasible trials",
+          "definition": "Optimize necessary kernels while preserving a test reference.",
+          "reasons": [
+            "A feasible full-scale prototype can expose memory constraints.",
+            "Algorithm choices can depend on real hardware throughput."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Unexplained output divergence would justify retreating to a verified simpler baseline."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Floating precision",
+      "question": "Which numerical precision should anchor a production experiment?",
+      "why": "Accumulated rounding can change decisions even when runs complete.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Higher precision",
+          "gloss": "rounding headroom",
+          "definition": "Use a wider numerical type in sensitive stages.",
+          "reasons": [
+            "Cancellation is less likely to erase important information.",
+            "A higher precision reference aids diagnosis."
+          ],
+          "refs": [
+            "S1",
+            "S3"
+          ],
+          "move": "Matched target estimates across precision with clear resource savings would support mixed precision."
+        },
+        {
+          "name": "Mixed precision",
+          "gloss": "targeted precision assignment",
+          "definition": "Use wider types only where sensitivity demands.",
+          "reasons": [
+            "Memory bandwidth and storage can improve.",
+            "Larger sample sizes can fit the same compute budget."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Failures of conservation or reproducibility under representative tests would favor wider precision."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Work decomposition",
+      "question": "Should parallel work split domains inside a run or distribute many independent runs?",
+      "why": "Different decompositions incur different communication and uncertainty benefits.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Within-run decomposition",
+          "gloss": "parallel domains",
+          "definition": "Divide a large simulation across cooperating processes.",
+          "reasons": [
+            "One case can exceed local memory limits.",
+            "Large cases can finish within a fixed deadline."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Communication overhead dominating useful work would favor independent runs."
+        },
+        {
+          "name": "Between-run parallelism",
+          "gloss": "independent cases",
+          "definition": "Assign distinct cases or replicates to workers.",
+          "reasons": [
+            "Workers communicate infrequently.",
+            "Independent output supports uncertainty assessment."
+          ],
+          "refs": [
+            "S3",
+            "S4"
+          ],
+          "move": "One indispensable case exceeding a single worker would favor within-run splitting."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Reuse strategy",
+      "question": "Should a project extend a common framework or maintain focused code?",
+      "why": "The decision trades verified infrastructure against assumptions and dependencies.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Common framework",
+          "gloss": "reuse infrastructure",
+          "definition": "Build on an established solver and tested components.",
+          "reasons": [
+            "Existing tests lower the chance of standard implementation faults.",
+            "Users gain common analysis interfaces."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Hidden defaults influencing the target would justify a focused implementation."
+        },
+        {
+          "name": "Focused implementation",
+          "gloss": "own the target path",
+          "definition": "Write a small solver around the exact model needed.",
+          "reasons": [
+            "Assumptions and data flow can be inspected end to end.",
+            "Specialized use may avoid unnecessary overhead."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Repeated defects in routine components would increase the value of reuse."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Restart policy",
+      "question": "Should long runs write full restart checkpoints or lean output checkpoints?",
+      "why": "Checkpoint payload determines recoverability and storage cost.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Full checkpoints",
+          "gloss": "resume solver state",
+          "definition": "Capture sufficient state to resume a run under stated dependencies.",
+          "reasons": [
+            "Work can survive interruptions.",
+            "Restart diagnostics can help reproduce failures."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Checkpoint cost changing attainable resolution would motivate reduced frequency or payload."
+        },
+        {
+          "name": "Lean checkpoints",
+          "gloss": "preserve key outputs",
+          "definition": "Keep the minimal data needed for analysis and diagnostic reconstruction.",
+          "reasons": [
+            "I/O overhead stays low.",
+            "Storage can support additional runs."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Frequent interruptions wasting large amounts of computation would favor full state checkpoints."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Runtime reproducibility",
+      "question": "Should target reproducibility require bit-identical output or agreement within declared tolerances?",
+      "why": "Hardware and reduction order affect the equality criterion.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bit-identical output",
+          "gloss": "strong deterministic check",
+          "definition": "Require exact equality within a locked execution setting.",
+          "reasons": [
+            "Subtle code changes can be pinpointed.",
+            "An exact baseline makes debugging straightforward."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Architecture-dependent low-order variation with sound numerical accuracy would justify tolerance-based comparison."
+        },
+        {
+          "name": "Qualified agreement",
+          "gloss": "numerical equivalence",
+          "definition": "Use prespecified tolerances and physical invariants across environments.",
+          "reasons": [
+            "A verified result can survive reasonable architecture changes.",
+            "Checks measure meaningful differences in the output."
+          ],
+          "refs": [
+            "S1",
+            "S3"
+          ],
+          "move": "Divergence exceeding decision tolerances would require stricter diagnostics."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Artifact packaging",
+      "question": "Should an archive center on a runnable snapshot or portable source and inputs?",
+      "why": "Preservation and audit can fail through different dependency changes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Runnable snapshot",
+          "gloss": "locked environment",
+          "definition": "Archive a tested runtime plus the inputs to rerun it.",
+          "reasons": [
+            "Dependencies stay consistent for immediate reproduction.",
+            "Maintenance work by a reader is reduced."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Unsupported runtime images blocking execution would increase the value of portable source."
+        },
+        {
+          "name": "Portable source",
+          "gloss": "explicit build path",
+          "definition": "Archive source and inputs with documented dependencies and commands.",
+          "reasons": [
+            "Readers can inspect and port an artifact.",
+            "The work can survive loss of one binary ecosystem."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "Repeated build failures outside the team's environment would favor a runnable snapshot as well."
+        }
+      ]
+    },
+    {
+      "category": "Workflow and performance",
+      "name": "Test allocation",
+      "question": "Should testing emphasize unit-level checks or end-to-end scientific cases?",
+      "why": "Different tests localize different failures.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Unit tests",
+          "gloss": "small behavior checks",
+          "definition": "Test algorithms and utilities independently.",
+          "reasons": [
+            "A failing test localizes the suspect component.",
+            "Frequent inexpensive tests encourage incremental changes."
+          ],
+          "refs": [
+            "S3"
+          ],
+          "move": "System failures despite passing units would justify more integrated cases."
+        },
+        {
+          "name": "End-to-end cases",
+          "gloss": "scientific regression",
+          "definition": "Check observables from complete project runs.",
+          "reasons": [
+            "Cross-component errors appear in the full pipeline.",
+            "Inputs and outputs mirror scientific use."
+          ],
+          "refs": [
+            "S1",
+            "S3"
+          ],
+          "move": "High run cost and poor localization of failures would justify more unit-level checks."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Parameter sweep",
+      "question": "Should a study grid a small number of factors or sample a wider design?",
+      "why": "Coverage and interpretation pull in different directions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Focused grid",
+          "gloss": "mesh over key factors",
+          "definition": "Evaluate intentionally spaced values of a few important inputs.",
+          "reasons": [
+            "Patterns and local transitions are easy to visualize.",
+            "A fixed design supports targeted convergence comparisons."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "High-order interactions across overlooked factors would favor broader sampling."
+        },
+        {
+          "name": "Broad design",
+          "gloss": "cover factor combinations",
+          "definition": "Sample diverse points across the multivariate input range.",
+          "reasons": [
+            "Important interactions can become visible.",
+            "Exploration can prioritize later detailed runs."
+          ],
+          "refs": [
+            "S4",
+            "S5"
+          ],
+          "move": "Sparse points around a critical transition would warrant a focused grid."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Surrogate use",
+      "question": "When should an expensive solver hand off to a surrogate?",
+      "why": "A fast emulator creates a new error source and deployment region.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Mechanistic solver",
+          "gloss": "compute the model",
+          "definition": "Keep the main result grounded in the verified expensive solver.",
+          "reasons": [
+            "Output retains modeled constraints.",
+            "Extrapolation failures from emulator fit are avoided."
+          ],
+          "refs": [
+            "S1",
+            "S5"
+          ],
+          "move": "Well characterized surrogate error much smaller than physical uncertainty would justify emulation."
+        },
+        {
+          "name": "Validated surrogate",
+          "gloss": "approximate selected outputs",
+          "definition": "Fit a substitute within a stated input and output region.",
+          "reasons": [
+            "Ensembles become cheaper.",
+            "Repeated parameter exploration can expose sensitivity patterns."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Violation of an essential conservation property would favor direct solves."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Calibration strategy",
+      "question": "Should calibration fit a selected physical feature or several outputs at once?",
+      "why": "A single feature can miss compensating errors and multiple features may require weighting choices.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Selected feature",
+          "gloss": "prioritize a target",
+          "definition": "Calibrate to the observable most germane to the planned use.",
+          "reasons": [
+            "The estimate is interpretable in target units.",
+            "Irrelevant discrepancies need not dominate the fit."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Nonidentifiability or failure on related observables would warrant joint calibration."
+        },
+        {
+          "name": "Joint observable fit",
+          "gloss": "several targets",
+          "definition": "Estimate parameters from multiple agreed observables and modeled errors.",
+          "reasons": [
+            "Complementary outputs can break parameter trade-offs.",
+            "Disagreement across quantities exposes model inadequacy."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "A fit dominated by noisy or irrelevant outputs would favor calibrated feature selection."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Scenario policy",
+      "question": "Should a paper retain implausible parameter runs for stress testing or focus on supported regimes?",
+      "why": "Scenario inclusion affects what an envelope means.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Stress cases",
+          "gloss": "challenge boundaries",
+          "definition": "Run edge cases selected to reveal breakpoints.",
+          "reasons": [
+            "Unexpected transitions can be documented.",
+            "Sensitivity to assumptions becomes visible."
+          ],
+          "refs": [
+            "S1",
+            "S5"
+          ],
+          "move": "Readers treating stress-case spread as probability would warrant clearer separation."
+        },
+        {
+          "name": "Supported cases",
+          "gloss": "respect plausible conditions",
+          "definition": "Constrain central forecasts to empirically credible inputs.",
+          "reasons": [
+            "The output envelope has a transparent relevance to use.",
+            "Resources can resolve realistic regions more finely."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "A near-boundary operating decision sensitive to adverse conditions would justify stress tests."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Figure strategy",
+      "question": "Should visualization prioritize selected fields or ensemble summaries?",
+      "why": "Spatial diagnostics and uncertainty envelopes answer different questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Field views",
+          "gloss": "inspect structure",
+          "definition": "Present concrete fields with labeled scale and conditions.",
+          "reasons": [
+            "Anomalies lost by averaging remain visible.",
+            "Readers can assess localization and geometry."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Strong variability across representative runs would favor accompanying ensemble summaries."
+        },
+        {
+          "name": "Ensemble views",
+          "gloss": "inspect variation",
+          "definition": "Present distributions or intervals across qualified realizations.",
+          "reasons": [
+            "A single attractive trajectory cannot dominate interpretation.",
+            "Sensitivity across inputs becomes visible."
+          ],
+          "refs": [
+            "S4",
+            "S5"
+          ],
+          "move": "Severe spatial discontinuities hidden in averages would put representative fields first."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Claim threshold",
+      "question": "Should a numerical phenomenon be reported as established or as a candidate for independent test?",
+      "why": "A computation can verify its equation and leave the physical mechanism uncertain.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Within-model claim",
+          "gloss": "state qualified result",
+          "definition": "Make a strong claim conditioned on verified equations and parameter ranges.",
+          "reasons": [
+            "The calculation can answer a precise mathematical question.",
+            "Explicit scope preserves the finding under later model revision."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "Lack of convergence over the claimed regime would force a candidate statement."
+        },
+        {
+          "name": "Candidate phenomenon",
+          "gloss": "seek an external test",
+          "definition": "Present a simulation pattern as a proposal for observational or experimental checks.",
+          "reasons": [
+            "Physical generalization remains proportionate to validation.",
+            "The result can guide discriminating measurements."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Independent physical support and converged benchmarks would justify a stronger scoped claim."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Effective result",
+      "question": "Should computation replace a planned experiment or prioritize it?",
+      "why": "Whether the two methods substitute depends on what has been validated.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Conditional substitution",
+          "gloss": "answer in validated regime",
+          "definition": "Use verified computation for scenarios demonstrably covered by validation.",
+          "reasons": [
+            "Resources can cover more operating conditions.",
+            "The analysis can reproduce inaccessible modeled quantities."
+          ],
+          "refs": [
+            "S1",
+            "S5"
+          ],
+          "move": "An unvalidated change in physical mechanism would favor an experiment."
+        },
+        {
+          "name": "Experimental targeting",
+          "gloss": "choose measurements",
+          "definition": "Use computation to find cases that separate rival explanations.",
+          "reasons": [
+            "A targeted experiment reduces dominant uncertainty.",
+            "Unexpected discrepancies can improve the model."
+          ],
+          "refs": [
+            "S5"
+          ],
+          "move": "Repeated independent validation over the intended range would justify conditional substitution."
+        }
+      ]
+    },
+    {
+      "category": "Scientific use",
+      "name": "Reporting failure",
+      "question": "Should numerical failures lead with diagnostics or an aggregate feasibility result?",
+      "why": "A report can communicate a failure rate and still hide where the solver fails.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Case diagnostics",
+          "gloss": "show counterexamples",
+          "definition": "Release representative failed cases with observed error signatures.",
+          "reasons": [
+            "Readers can reproduce the failure mechanism.",
+            "Specific fixes can be tested against it."
+          ],
+          "refs": [
+            "S1",
+            "S3"
+          ],
+          "move": "A large heterogeneous run set would justify a summary alongside cases."
+        },
+        {
+          "name": "Aggregate feasibility",
+          "gloss": "summarize failed regions",
+          "definition": "Report the distribution of outcomes across a documented case space.",
+          "reasons": [
+            "The operating envelope is easy to compare.",
+            "Concentration of failures can guide targeted analysis."
+          ],
+          "refs": [
+            "S1"
+          ],
+          "move": "An aggregate concealing a serious failure mode would require explicit case diagnostics."
+        }
+      ]
+    }
+  ],
+  "gaps": "This map emphasizes numerical inference, general workflows and PDE and stochastic examples. Molecular force fields, electronic-structure solvers, specialized lattice gauge methods, and operator learning need dedicated extensions. Most pairings are competing allocations, not mutual exclusions. Lack of a reliable transferable statistic is common because the observed benefit depends on target error, resolution, and hardware."
+}

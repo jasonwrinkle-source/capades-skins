@@ -1,0 +1,2850 @@
+{
+  "name": "Questcapades",
+  "domain": "Tabletop roleplaying systems, narratives and groups",
+  "meter": "preference",
+  "about": "Compare how a table shares fictional authority, resolves uncertainty, supports participation and chooses the kind of story play it enjoys.",
+  "stance": "Treat successful roleplaying as a negotiated practice with varied purposes, a shared fictional state and independently protected participant choice.",
+  "activity": true,
+  "sources": {
+    "T": {
+      "citation": "Anders Tychsen, Tales for the Many: Process and Authorial Control in Multi-player Role-Playing Games, 2008",
+      "url": "https://andersdrachen.com/wp-content/uploads/2011/01/tales_for_the_many_icids2008.pdf",
+      "access": "full proceedings paper available; §§1, 3.1 and 3.2 consulted",
+      "note": "Process model distinguishes participant action, response, information access and evolving story. Specific rule trade-offs here are design hypotheses."
+    },
+    "G": {
+      "citation": "Tychsen, Hitchens, Brolund, McIlwain and Kavakli, Group Play: Determining Factors on the Gaming Experience in Multiplayer Role-Playing Games, 2008",
+      "url": "https://andersdrachen.com/wp-content/uploads/2014/07/groupplaydeterminingfactorsonthegamingexperienceinmultiplayerroleplayinggames_acmcie.pdf",
+      "access": "full article available; §§3.2, 4.2 and 4.3 consulted",
+      "note": "Limited comparative study of specific game formats and group dynamics; it did not evaluate current remote-table interfaces."
+    },
+    "S": {
+      "citation": "University of Wisconsin–Superior, Jim Dan Hill Library, Safety and Consent in Gaming resource guide, updated 2026",
+      "url": "https://library.uwsuper.edu/ttrpg/TTRPG_Safety",
+      "access": "full institutional guide consulted; linked tool evaluations not assumed",
+      "note": "Documents existing tools and expectations. It is a practical reference, not an outcome study."
+    },
+    "Z": {
+      "citation": "Sebastian Deterding and José P. Zagal, The Many Faces of Role-Playing Game Studies, 2018",
+      "url": "https://eprints.whiterose.ac.uk/147044/1/Deterding_Zagal_Many_Faces_RPG_Studies.pdf",
+      "access": "full accepted manuscript located; opening framing consulted",
+      "note": "Situates roleplay across media and traditions. The present map confines its main taxonomy to facilitated or shared tabletop play."
+    }
+  },
+  "gaps": "Game models here emphasize a facilitated campaign, even when authority is distributed. Solo oracle-driven play, short facilitator-free designs, multilingual tables and accessibility-led design warrant direct work. Mechanics options reflect design hypotheses rather than estimated effects. User-set limits, a right to pause, and permission for retaining participation records are conditions shared by both poles where relevant.",
+  "topics": [
+    {
+      "category": "Authority and fiction",
+      "name": "Scenario preparation",
+      "question": "What prep gives you a useful start to a session?",
+      "why": "Distinguishes preparation of situations from sequencing their presentation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Prepare a sequence",
+          "gloss": "Build a set of likely scenes in a loose order",
+          "definition": "Build a set of likely scenes in a loose order.",
+          "reasons": [
+            "A sequence helps fit a session to a time limit.",
+            "Staged reveals let planted details pay off."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Players repeatedly avoided those scenes for interesting reasons."
+        },
+        {
+          "name": "Prepare moving parts",
+          "gloss": "Build motives and locations before deciding scene order",
+          "definition": "Build motives and locations before deciding scene order.",
+          "reasons": [
+            "A situation can respond to unforeseen choices.",
+            "Reusable parts stay useful if the players change direction."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Players asked for stronger transitions after repeatedly losing orientation."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Scene framing",
+      "question": "Who should usually say where an active scene begins?",
+      "why": "Separates scene entry from authority over the outcome.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Facilitator opens",
+          "gloss": "Let a designated person establish the next scene's immediate situation",
+          "definition": "Let a designated person establish the next scene's immediate situation.",
+          "reasons": [
+            "One narrator can cut efficiently between groups.",
+            "Consistent framing tracks time and continuity."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Player requests repeatedly exposed worthwhile scenes the facilitator missed."
+        },
+        {
+          "name": "Players propose scenes",
+          "gloss": "Give participants a clear way to request a scene and say what interests them",
+          "definition": "Give participants a clear way to request a scene and say what interests them.",
+          "reasons": [
+            "Explicit requests make character priorities visible.",
+            "Scene proposals distribute part of the preparation burden."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Scenes repeatedly could not be integrated within the group's time and setting constraints."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Setting facts",
+      "question": "Who should be able to establish an unprepared setting detail?",
+      "why": "Distinguishes supplying local detail from resolving challenges.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Assigned worldkeeper",
+          "gloss": "Have a designated keeper adjudicate consequential setting details",
+          "definition": "Have a designated keeper adjudicate consequential setting details.",
+          "reasons": [
+            "Central review preserves hidden dependencies.",
+            "One keeper can maintain continuity with earlier sessions."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Group additions repeatedly improved coherence without exposing hidden information."
+        },
+        {
+          "name": "Bounded player additions",
+          "gloss": "Invite players to establish details within a shared scope",
+          "definition": "Invite players to establish details within a shared scope.",
+          "reasons": [
+            "Authorship gives players an immediate stake in the place.",
+            "Distributed invention draws on several perspectives."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Uncoordinated additions repeatedly foreclosed meaningful choices or contradicted established facts."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Rule disputes",
+      "question": "How should a short session handle an unclear rule?",
+      "why": "Separates immediate flow from accountability for durable rulings.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Provisional ruling",
+          "gloss": "Make a reversible call and revisit it later",
+          "definition": "Make a reversible call and revisit it later.",
+          "reasons": [
+            "Play can continue while the uncertainty is recorded.",
+            "Review after the scene avoids deciding under pressure."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "The provisional calls often affected unrevisable choices between asymmetric outcomes."
+        },
+        {
+          "name": "Pause for precedent",
+          "gloss": "Check the usual rule before deciding when its effect matters",
+          "definition": "Check the usual rule before deciding when its effect matters.",
+          "reasons": [
+            "Participants can plan around shared text.",
+            "A check can expose a mistaken proposed exception."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Consultation repeatedly took longer than the remaining scene without changing decisions."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Decision ownership",
+      "question": "How should major group choices be reached inside play?",
+      "why": "Distinguishes fictional character authority from real-player speaking rights.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Open player deliberation",
+          "gloss": "Solicit each player's view before committing the group",
+          "definition": "Solicit each player's view before committing the group.",
+          "reasons": [
+            "Separate viewpoints make costs visible.",
+            "A clear record prevents a confident voice from being mistaken for agreement."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Routine deliberation repeatedly denied participants the pace they agreed to."
+        },
+        {
+          "name": "Agreed character delegation",
+          "gloss": "Let an agreed fictional decision-maker choose within a bounded remit",
+          "definition": "Let an agreed fictional decision-maker choose within a bounded remit.",
+          "reasons": [
+            "Delegation can be an interesting character role.",
+            "Participants can predict whose response moves the scene onward."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Delegation repeatedly suppressed real-player objections or exceeded its agreed scope."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Character secrets",
+      "question": "How should a secret character motivation be distributed at the table?",
+      "why": "Distinguishes information known to participants from information known to characters.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Player transparency",
+          "gloss": "Tell the players while keeping characters unaware",
+          "definition": "Tell the players while keeping characters unaware.",
+          "reasons": [
+            "Others can contribute scenes that invite the conflict.",
+            "Open knowledge reduces misunderstandings about a player's intent."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Knowing ahead removed the surprise the players expressly wanted."
+        },
+        {
+          "name": "Bounded secrecy",
+          "gloss": "Keep selected motivations private with prior group agreement about the device",
+          "definition": "Keep selected motivations private with prior group agreement about the device.",
+          "reasons": [
+            "Discovery can become a meaningful scene.",
+            "Privacy allows a player to reconsider unfinished characterization."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Reveal repeatedly invalidated choices others made without the missing information."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Campaign premise",
+      "question": "When should main campaign goals become shared?",
+      "why": "Separates player agreement to play from an in-fiction objective.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Agree a direction early",
+          "gloss": "Choose an initial shared objective before play",
+          "definition": "Choose an initial shared objective before play.",
+          "reasons": [
+            "Characters can be built with reasons to participate.",
+            "A common aim keeps the first session focused."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "The starting goal repeatedly crowded out discoveries players found more rewarding."
+        },
+        {
+          "name": "Find an objective in play",
+          "gloss": "Start with a situation that can support several agreed directions",
+          "definition": "Start with a situation that can support several agreed directions.",
+          "reasons": [
+            "Discovery gives the group an active role in setting the agenda.",
+            "Early choices can clarify what characters care about."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Aimless first sessions repeatedly left characters without reasons to cooperate."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Character backstories",
+      "question": "How much backstory should carry consequences at the beginning?",
+      "why": "Separates prior character detail from who controls setting facts.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Anchor with ties",
+          "gloss": "Establish a small number of specific named ties before play",
+          "definition": "Establish a small number of specific named ties before play.",
+          "reasons": [
+            "The facilitator can connect early opportunities to people who matter.",
+            "Players can signal plots they welcome."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Documented ties repeatedly precluded relationships that emerged more naturally."
+        },
+        {
+          "name": "Discover ties later",
+          "gloss": "Leave parts of personal history available to define during play",
+          "definition": "Leave parts of personal history available to define during play.",
+          "reasons": [
+            "The past can respond to what the player learns about the character.",
+            "Less prep reduces barriers to joining."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Scenes lacked stakes because no usable relationships had been established."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Canon conflicts",
+      "question": "What should happen when a remembered fact conflicts with the notes?",
+      "why": "Separates continuity repair from session recap style.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Prefer logged canon",
+          "gloss": "Use an openly kept record to settle conflicting recollections",
+          "definition": "Use an openly kept record to settle conflicting recollections.",
+          "reasons": [
+            "An accountable log reduces unequal memory advantages.",
+            "Shared precedent helps later preparation."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "The note demonstrably missed an agreed correction or misrepresented the scene."
+        },
+        {
+          "name": "Agree a small repair",
+          "gloss": "Choose a minimal reconciliation explicitly as a group",
+          "definition": "Choose a minimal reconciliation explicitly as a group.",
+          "reasons": [
+            "People can keep playing despite partial records.",
+            "Repair preserves what currently matters to the affected choices."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Repeated repairs made earlier decisions cease to have predictable consequences."
+        }
+      ]
+    },
+    {
+      "category": "Authority and fiction",
+      "name": "Narrating outcomes",
+      "question": "Who should give the first fictional description after an outcome is known?",
+      "why": "Distinguishes interpretation after resolution from power to change a mechanically resolved result.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Referee narrates",
+          "gloss": "Have the assigned adjudicator describe immediate results",
+          "definition": "Have the assigned adjudicator describe immediate results.",
+          "reasons": [
+            "They can carry hidden context into the outcome.",
+            "A consistent voice can preserve cause and consequence."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Players repeatedly supplied clearer descriptions without conflicting with outcomes."
+        },
+        {
+          "name": "Acting player narrates",
+          "gloss": "Invite the acting player to describe within the settled outcome",
+          "definition": "Invite the acting player to describe within the settled outcome.",
+          "reasons": [
+            "It gives participants expressive agency under the same constraints.",
+            "Players can show how their characters cope or improvise."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Narrations repeatedly exceeded the outcome or intruded on another player's role."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "When to roll",
+      "question": "Which uncertain events deserve random resolution?",
+      "why": "Separates amount of random resolution from its mathematical distribution.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Roll at consequential uncertainty",
+          "gloss": "Roll where multiple plausible outcomes change play",
+          "definition": "Roll where multiple plausible outcomes change play.",
+          "reasons": [
+            "Meaningful uncertainty warrants attention.",
+            "Ordinary competence remains reliable outside consequential stakes."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Frequent light rolls repeatedly improved paced discovery without slowing play."
+        },
+        {
+          "name": "Roll for texture too",
+          "gloss": "Use occasional low-stakes random prompts to vary results",
+          "definition": "Use occasional low-stakes random prompts to vary results.",
+          "reasons": [
+            "Dice can introduce an unexpected detail.",
+            "Light outcomes can diversify repeated routines."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Trivial rolls regularly interrupted meaningful engagement without adding useful detail."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Outcome granularity",
+      "question": "What should mechanics return from one attempt?",
+      "why": "Separates resolution detail from chance of success.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Clear binary result",
+          "gloss": "Resolve an attempt as achieved or not achieved when fiction can continue",
+          "definition": "Resolve an attempt as achieved or not achieved when fiction can continue.",
+          "reasons": [
+            "A distinct result keeps causality clear.",
+            "Players can infer consequences easily."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Binary outcomes repeatedly produced repetitive scenes despite workable intermediate outcomes."
+        },
+        {
+          "name": "Graded consequence",
+          "gloss": "Allow combinations of progress and cost",
+          "definition": "Allow combinations of progress and cost.",
+          "reasons": [
+            "Several outcomes preserve forward change.",
+            "Costs can make success create a new decision."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Intermediate results repeatedly blurred differences characters could plan around."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Visible difficulty",
+      "question": "When should participants learn an outcome threshold?",
+      "why": "Separates transparency of procedure from disclosure of hidden fictional facts.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "State the threshold",
+          "gloss": "Share the target or odds before commitment where appropriate",
+          "definition": "Share the target or odds before commitment where appropriate.",
+          "reasons": [
+            "Known odds make choices reviewable.",
+            "Participants can choose between options without guessing mechanics."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Threshold disclosure repeatedly spoiled information central to the agreed experience."
+        },
+        {
+          "name": "State stakes qualitatively",
+          "gloss": "Describe risk in fiction while holding exact threshold where agreed",
+          "definition": "Describe risk in fiction while holding exact threshold where agreed.",
+          "reasons": [
+            "Hidden features can remain discoverable.",
+            "Fictional cues keep attention on the situation."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Players repeatedly found their risk judgments badly miscalibrated without access to the target."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Failure state",
+      "question": "What should an unsuccessful action usually change?",
+      "why": "Separates moving the situation from undoing the significance of failure.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Advance with cost",
+          "gloss": "Let a failed attempt push the fiction into a changed situation",
+          "definition": "Let a failed attempt push the fiction into a changed situation.",
+          "reasons": [
+            "A new constraint keeps decisions consequential.",
+            "Players can respond instead of retrying indefinitely."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Failure lost meaning because every route yielded the same intended result."
+        },
+        {
+          "name": "Block the route",
+          "gloss": "Let failure close or defer that avenue while retaining others",
+          "definition": "Let failure close or defer that avenue while retaining others.",
+          "reasons": [
+            "A real obstacle rewards selecting a different approach.",
+            "Clear limits make success distinctive."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Blocked routes repeatedly stranded play because no other affordance was available."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Areas of uncertainty",
+      "question": "Where do you most value unpredictability in game procedure?",
+      "why": "Separates randomized world input from randomized success.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Outcome uncertainty",
+          "gloss": "Make success and cost uncertain when acting under pressure",
+          "definition": "Make success and cost uncertain when acting under pressure.",
+          "reasons": [
+            "A known setting can still produce momentary suspense.",
+            "Variable success gives backup plans a purpose."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Outcome variance repeatedly overshadowed choices and preparations."
+        },
+        {
+          "name": "Situation uncertainty",
+          "gloss": "Reveal uncertain conditions and use clearer resolutions once known",
+          "definition": "Reveal uncertain conditions and use clearer resolutions once known.",
+          "reasons": [
+            "Discovery can keep planning responsive.",
+            "Better fictional information can produce earned reliability."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Reveals stayed predictable while action outcomes felt foregone."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Tactical granularity",
+      "question": "How much spatial detail should an ordinary obstacle use?",
+      "why": "Separates modeling spatial constraints from general taste for complex rules.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Explicit spatial state",
+          "gloss": "Make relative positions and constraints inspectable",
+          "definition": "Make relative positions and constraints inspectable.",
+          "reasons": [
+            "A shared state prevents arguments over what was nearby.",
+            "Precise positions support differentiated choices."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Tracking burden repeatedly exceeded the value of the distinction."
+        },
+        {
+          "name": "Approximate shared picture",
+          "gloss": "Use agreed zones or verbal relationships when sufficient",
+          "definition": "Use agreed zones or verbal relationships when sufficient.",
+          "reasons": [
+            "Coarser state supports quick narration.",
+            "Focus stays on consequential differences."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Participants routinely disagreed about what could reach whom and wanted a clearer depiction."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Resource tracking",
+      "question": "What level of counting should support scarcity in a long outing?",
+      "why": "Separates whether scarcity matters from accounting method.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Itemized choices",
+          "gloss": "Track the named quantities that make distinct trade-offs",
+          "definition": "Track the named quantities that make distinct trade-offs.",
+          "reasons": [
+            "A visible inventory makes consequences predictable.",
+            "Distinct supplies reward preparation."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Itemized choices rarely affected outcomes and occupied disproportionate table time."
+        },
+        {
+          "name": "Abstract scarcity",
+          "gloss": "Track scarcity in a few meaningful categories",
+          "definition": "Track scarcity in a few meaningful categories.",
+          "reasons": [
+            "Lower overhead leaves time for scenes.",
+            "Categories can preserve pressure without minor bookkeeping."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Aggregation repeatedly removed decisions that mattered to participants."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Character advancement",
+      "question": "What signal should drive a character's new capabilities?",
+      "why": "Separates how advancement is paced from what capability changes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Group milestone",
+          "gloss": "Change capabilities when the group resolves substantial developments",
+          "definition": "Change capabilities when the group resolves substantial developments.",
+          "reasons": [
+            "It aligns progress with continuity across sessions.",
+            "Participants can cooperate without competing for eligibility."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "A milestone regularly ignored major work the agreed game values were meant to reward."
+        },
+        {
+          "name": "Visible activity criteria",
+          "gloss": "Reward activities stated in advance",
+          "definition": "Reward activities stated in advance.",
+          "reasons": [
+            "Criteria let players plan how to progress.",
+            "They communicate what kinds of play receive support."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Criteria prompted repetitive optimization at the expense of agreed campaign aims."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Attempts beyond the sheet",
+      "question": "How should an unusual idea relate to listed capabilities?",
+      "why": "Separates the scope of mechanical skills from the requirement to imagine a coherent attempt.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Favor stated capabilities",
+          "gloss": "Give established capabilities meaningful advantages",
+          "definition": "Give established capabilities meaningful advantages.",
+          "reasons": [
+            "Character choices retain value over time.",
+            "Known affordances make consequences predictable."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Listed capabilities repeatedly crowded out clearly plausible proposals."
+        },
+        {
+          "name": "Honor plausible invention",
+          "gloss": "Adjudicate creative proposals that fit the established fiction",
+          "definition": "Adjudicate creative proposals that fit the established fiction.",
+          "reasons": [
+            "Inventiveness can change available routes.",
+            "Players can use shared world knowledge in ways no list anticipates."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Inventive phrasing repeatedly bypassed the mechanically defined competencies the group valued."
+        }
+      ]
+    },
+    {
+      "category": "Systems and stakes",
+      "name": "Rule changes",
+      "question": "When should a home rule become durable?",
+      "why": "Separates changing the rule from adjudicating one use.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Trial then review",
+          "gloss": "Use reversible experiments with a clear review point",
+          "definition": "Use reversible experiments with a clear review point.",
+          "reasons": [
+            "Actual play reveals unintended interactions.",
+            "A review date makes the change accountable."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "The trial repeatedly changed character assumptions too much to reverse fairly."
+        },
+        {
+          "name": "Adopt only at breakpoints",
+          "gloss": "Wait for an agreed transition before durable changes",
+          "definition": "Wait for an agreed transition before durable changes.",
+          "reasons": [
+            "Players can finish plans under a stable contract.",
+            "Changes can be bundled and explained."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "The existing procedure repeatedly prevented enjoyable play before the next breakpoint."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Starting check-in",
+      "question": "How should a group begin checking expectations?",
+      "why": "Separates the form of check-in from the need for actual permission and a stop option.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Use a structured agenda",
+          "gloss": "Discuss and document expectations with a short shared checklist",
+          "definition": "Discuss and document expectations with a short shared checklist.",
+          "reasons": [
+            "Common prompts help people remember topics.",
+            "Written agreement can survive session gaps."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "The checklist repeatedly failed to accommodate what players wanted to discuss privately."
+        },
+        {
+          "name": "Make space for an open check-in",
+          "gloss": "Invite voluntary concerns in accessible channels before play",
+          "definition": "Invite voluntary concerns in accessible channels before play.",
+          "reasons": [
+            "Participants can raise items absent from a script.",
+            "Channels can protect sensitive disclosures."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "Open conversation repeatedly skipped areas that participants later wished had been named."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Interruption tool",
+      "question": "How should an agreed stop option be made available during a scene?",
+      "why": "Both options preserve anyone's authority to pause and focus on access.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Visible pause cue",
+          "gloss": "Provide a designated physical or digital cue",
+          "definition": "Provide a designated physical or digital cue.",
+          "reasons": [
+            "A visible cue can work without a long verbal explanation.",
+            "One familiar mechanism can reduce hesitation."
+          ],
+          "refs": [
+            "S"
+          ],
+          "move": "Affected participants could not reach or reliably notice the designated cue."
+        },
+        {
+          "name": "Direct pause request",
+          "gloss": "Normalize direct pause requests in accessible channels",
+          "definition": "Normalize direct pause requests in accessible channels.",
+          "reasons": [
+            "Participants can use the channels already open.",
+            "A request can state needed practical next steps without personal disclosure."
+          ],
+          "refs": [
+            "S"
+          ],
+          "move": "People repeatedly froze when required to speak over active participants."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Content boundaries",
+      "question": "When should agreed restrictions be checked again?",
+      "why": "Separates revisability from a promise that one consultation forecasts every situation.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Begin and refresh deliberately",
+          "gloss": "Set an initial process with consent and check it at planned intervals",
+          "definition": "Set an initial process with consent and check it at planned intervals.",
+          "reasons": [
+            "Planned time reduces the cost of speaking up.",
+            "Repeated checks can accommodate new participants and changed circumstances."
+          ],
+          "refs": [
+            "S"
+          ],
+          "move": "Participants repeatedly needed review between the scheduled occasions."
+        },
+        {
+          "name": "Use continual opt-in prompts",
+          "gloss": "Ask before introducing material likely to alter the agreed expectations",
+          "definition": "Ask before introducing material likely to alter the agreed expectations.",
+          "reasons": [
+            "Immediate choices track concrete scenes.",
+            "The practice makes revision visible without justifying private reasons."
+          ],
+          "refs": [
+            "S"
+          ],
+          "move": "Frequent prompts became intrusive and missed material better discussed beforehand."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Spotlight allocation",
+      "question": "How should a facilitator notice who has had room to play?",
+      "why": "Separates speaking opportunity from forcing equal expressive styles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Track turns visibly",
+          "gloss": "Use light turn or scene rotation when voices compete",
+          "definition": "Use light turn or scene rotation when voices compete.",
+          "reasons": [
+            "Explicit turns notice people who wait to speak.",
+            "Everyone can see an opening ahead."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "The rotation repeatedly broke coherent scenes and participants preferred a looser sequence."
+        },
+        {
+          "name": "Watch engagement flexibly",
+          "gloss": "Invite openings by monitoring contributions and consent",
+          "definition": "Invite openings by monitoring contributions and consent.",
+          "reasons": [
+            "Participants can exercise different amounts of initiative.",
+            "Timing an invitation can preserve a scene's flow."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Quiet participants repeatedly had fewer meaningful opportunities despite facilitator monitoring."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Scheduling arrivals",
+      "question": "What should play do if a regular participant cannot attend?",
+      "why": "Separates reliability of events from treatment of absent characters.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Continue under agreed absence rules",
+          "gloss": "Play suitable scenes without assigning important choices to the absent player",
+          "definition": "Play suitable scenes without assigning important choices to the absent player.",
+          "reasons": [
+            "Predictability respects everyone's reserved time.",
+            "Short linked arcs can tolerate changing attendance."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Continuing repeatedly deprived absent players of scenes they had explicitly planned."
+        },
+        {
+          "name": "Reschedule pivotal sessions",
+          "gloss": "Move sessions whose outcomes depend on the absent person",
+          "definition": "Move sessions whose outcomes depend on the absent person.",
+          "reasons": [
+            "Ownership of key choices remains intact.",
+            "Discussion can wait until affected participants are present."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Repeated delays made the shared campaign impractical and a bounded fallback was available."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Session recap",
+      "question": "How should a table recover shared context at the start?",
+      "why": "Separates recollection support from the official record of canon.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Prepared recap",
+          "gloss": "Use a brief accessible summary from shared notes",
+          "definition": "Use a brief accessible summary from shared notes.",
+          "reasons": [
+            "Participants joining late gain the same starting information.",
+            "A fixed record preserves relevant earlier commitments."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Summaries systematically missed the details players considered important."
+        },
+        {
+          "name": "Player recollection",
+          "gloss": "Invite brief recollections and then reconcile key details",
+          "definition": "Invite brief recollections and then reconcile key details.",
+          "reasons": [
+            "Recall shows what had salience for different people.",
+            "Reconstruction can activate immediate engagement."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Persistent memory gaps made later decisions depend on unequal recall."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Feedback after play",
+      "question": "What form of post-session feedback supports the next session?",
+      "why": "Separates ease of reply from publicly attributing sensitive experience.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Brief shared reflection",
+          "gloss": "Invite short voluntary notes aloud or in group chat",
+          "definition": "Invite short voluntary notes aloud or in group chat.",
+          "reasons": [
+            "Participants hear which moments others valued.",
+            "The group can agree small changes immediately."
+          ],
+          "refs": [
+            "S",
+            "G"
+          ],
+          "move": "People avoided candid feedback because they lacked a private option."
+        },
+        {
+          "name": "Asynchronous optional feedback",
+          "gloss": "Leave a private or written channel participants can choose",
+          "definition": "Leave a private or written channel participants can choose.",
+          "reasons": [
+            "Time can support a more considered account.",
+            "Private access may lower social cost."
+          ],
+          "refs": [
+            "S",
+            "G"
+          ],
+          "move": "Feedback was too delayed for planning and a shared option was wanted."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Table pace",
+      "question": "When should a facilitator suggest a break in a long session?",
+      "why": "Separates predictable rest from reacting to immediate access needs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Schedule breaks openly",
+          "gloss": "Set regular opportunities for rest and adjustment",
+          "definition": "Set regular opportunities for rest and adjustment.",
+          "reasons": [
+            "Participants can plan access and comfort.",
+            "A known break reduces the need to request one first."
+          ],
+          "refs": [
+            "G",
+            "S"
+          ],
+          "move": "The schedule repeatedly split important moments and the group preferred flexible timing."
+        },
+        {
+          "name": "Break at consensual transitions",
+          "gloss": "Identify suitable pauses while respecting any immediate stop need",
+          "definition": "Identify suitable pauses while respecting any immediate stop need.",
+          "reasons": [
+            "The group can close a scene before switching focus.",
+            "Timing can reflect actual energy."
+          ],
+          "refs": [
+            "G",
+            "S"
+          ],
+          "move": "People repeatedly could not predict whether a needed rest would become available."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Remote media",
+      "question": "What shared surface is most useful for remote tabletop play?",
+      "why": "Separates convenience of one interface from capacity to express character and outcome.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Light shared tools",
+          "gloss": "Use a simple accessible communication surface and occasional shared documents",
+          "definition": "Use a simple accessible communication surface and occasional shared documents.",
+          "reasons": [
+            "Fewer switches can help immediate conversation.",
+            "A lightweight setup reduces dependence on proprietary automation."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Mood and state repeatedly became hard to coordinate without richer aids.",
+          "stat": "Tychsen et al. (2008), Table V, report mean FUN composite scores of 3.98 for pen-and-paper, 3.22 for computer play and 3.44 for computer play with a game master. These conditions are specific to that study and do not directly compare current remote tabletop interfaces."
+        },
+        {
+          "name": "Rich shared workspace",
+          "gloss": "Use maps and state displays when the group can access them",
+          "definition": "Use maps and state displays when the group can access them.",
+          "reasons": [
+            "Visible state eases common reference.",
+            "Automation can handle repetitive recordkeeping."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Technical demands repeatedly excluded players or consumed more time than manual coordination."
+        }
+      ]
+    },
+    {
+      "category": "Sessions and access",
+      "name": "Session records",
+      "question": "What is useful to keep after an opt-in play session?",
+      "why": "Separates knowledge continuity from retention of identifiable speech.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Shared summaries",
+          "gloss": "Keep reviewable summaries under agreed terms",
+          "definition": "Keep reviewable summaries under agreed terms.",
+          "reasons": [
+            "Summaries preserve decisions without storing every utterance.",
+            "Participants can correct errors before wider sharing."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "Approved summaries repeatedly omitted agreed nuances the group needed."
+        },
+        {
+          "name": "Bounded approved recording",
+          "gloss": "Retain a recording only with explicit purpose and freely chosen permission",
+          "definition": "Retain a recording only with explicit purpose and freely chosen permission.",
+          "reasons": [
+            "An exact record can preserve interpretations a summary flattens.",
+            "Reviewers can revisit subtle timing and delivery."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "Consent became hard to maintain or the recording's later use exceeded the agreed purpose."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "World consistency",
+      "question": "When should an unusual fictional exception be allowed?",
+      "why": "Distinguishes consistency of setting from certainty of particular outcomes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Honor established logic",
+          "gloss": "Explain the exception through already available setting structures",
+          "definition": "Explain the exception through already available setting structures.",
+          "reasons": [
+            "Players can transfer discoveries to later decisions.",
+            "Fictional trust improves when rules remain useful."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "A meaningful new exception supported fair surprise without undermining stakes."
+        },
+        {
+          "name": "Allow telegraphed anomalies",
+          "gloss": "Introduce an exception with discoverable signs and bounded consequences",
+          "definition": "Introduce an exception with discoverable signs and bounded consequences.",
+          "reasons": [
+            "An anomaly can make inquiry rewarding.",
+            "A world can develop without redefining every earlier fact."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Exceptions repeatedly became explanations for outcomes after the fact."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Descriptive register",
+      "question": "How do you like participants to express character speech?",
+      "why": "Separates immersion from requiring a particular vocal performance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Direct speech",
+          "gloss": "Say the words as the character when comfortable",
+          "definition": "Say the words as the character when comfortable.",
+          "reasons": [
+            "Phrasing can convey intention without separate explanation.",
+            "Dialogue lets other players react to nuances immediately."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "The format repeatedly discouraged engagement for participants wishing to summarize."
+        },
+        {
+          "name": "Summarized intention",
+          "gloss": "Describe what the character communicates in plain language",
+          "definition": "Describe what the character communicates in plain language.",
+          "reasons": [
+            "Players can portray abilities beyond their own delivery style.",
+            "Summary can keep routine exchange moving."
+          ],
+          "refs": [
+            "G",
+            "T"
+          ],
+          "move": "Important nuances repeatedly disappeared in paraphrase."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Themes in design",
+      "question": "How should themes enter the premise?",
+      "why": "Separates player agreement to subject matter from author control of conclusions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Declare thematic questions",
+          "gloss": "State recurring questions a premise is likely to raise",
+          "definition": "State recurring questions a premise is likely to raise.",
+          "reasons": [
+            "Participants can opt in knowingly.",
+            "Preparation can align scenes around a recognizable issue."
+          ],
+          "refs": [
+            "T",
+            "Z"
+          ],
+          "move": "Explicit themes repeatedly made the world feel narrowly instrumental."
+        },
+        {
+          "name": "Notice themes in play",
+          "gloss": "Invite naming recurring concerns after choices produce them",
+          "definition": "Invite naming recurring concerns after choices produce them.",
+          "reasons": [
+            "The theme can follow player investment.",
+            "Unexpected commonalities remain available for development."
+          ],
+          "refs": [
+            "T",
+            "Z"
+          ],
+          "move": "The campaign repeatedly changed subject before meaningful themes could develop."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Group conflict",
+      "question": "How much permitted character disagreement helps play?",
+      "why": "Distinguishes fictional tension from interpersonal pressure.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Stable party alignment",
+          "gloss": "Prefer shared aims with disagreements kept mostly tactical",
+          "definition": "Prefer shared aims with disagreements kept mostly tactical.",
+          "reasons": [
+            "Common goals leave more time for outward exploration.",
+            "Players can rely on continuing collaboration."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "A bounded internal disagreement made the shared stakes clearer without social strain."
+        },
+        {
+          "name": "Opt-in character friction",
+          "gloss": "Use agreed limits for disagreements characters may pursue",
+          "definition": "Use agreed limits for disagreements characters may pursue.",
+          "reasons": [
+            "Contrasting goals can reveal character commitments.",
+            "Handled tension can create consequential compromises."
+          ],
+          "refs": [
+            "S",
+            "T"
+          ],
+          "move": "Players repeatedly experienced the fiction as personal pressure despite clear limits."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Pacing across modes",
+      "question": "What should happen when a scene shifts from conversation to a formal challenge?",
+      "why": "Separates mode boundaries from desired amount of tactical detail.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Mark the transition",
+          "gloss": "Make the change of procedure visible and audible",
+          "definition": "Make the change of procedure visible and audible.",
+          "reasons": [
+            "Clear cues help players choose relevant tools.",
+            "Participants can challenge a mistaken mode assignment."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Formal announcements repeatedly broke momentum despite no consequential confusion."
+        },
+        {
+          "name": "Blend the transition",
+          "gloss": "Shift procedures in response to the immediate fiction",
+          "definition": "Shift procedures in response to the immediate fiction.",
+          "reasons": [
+            "Continuity can preserve flow and tone.",
+            "A soft transition lets participants negotiate whether the new procedure is needed."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Participants repeatedly saw the same action as subject to different procedures."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Playing time and fiction time",
+      "question": "When should you skip routine in-fiction activity?",
+      "why": "Separates narration duration from time limits on the group.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Compress transit",
+          "gloss": "Summarize stretches without consequential choices",
+          "definition": "Summarize stretches without consequential choices.",
+          "reasons": [
+            "More table time goes to specific decisions.",
+            "Players can recover orientation at named transitions."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Apparently routine transitions repeatedly held desired character interaction."
+        },
+        {
+          "name": "Play out selected routine",
+          "gloss": "Spend time on ordinary moments where the table finds their relationships meaningful",
+          "definition": "Spend time on ordinary moments where the table finds their relationships meaningful.",
+          "reasons": [
+            "Mundane actions make places and roles credible.",
+            "A quiet scene lets character change become perceptible."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Played routine repeatedly consumed time without offering wanted action or connection."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Improvisation aid",
+      "question": "How should external prompts affect a prepared situation?",
+      "why": "Separates using a spark from letting a prompt overrule established facts.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Roll an open prompt",
+          "gloss": "Use a random cue and interpret it within established fiction",
+          "definition": "Use a random cue and interpret it within established fiction.",
+          "reasons": [
+            "A prompt breaks repetitive invention.",
+            "Participants can see what new possibility the result introduced."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Random details repeatedly disrupted the scene's established relationships."
+        },
+        {
+          "name": "Draw from established elements",
+          "gloss": "Develop a consequence of existing characters and facts",
+          "definition": "Develop a consequence of existing characters and facts.",
+          "reasons": [
+            "Continuity gives earlier choices weight.",
+            "Existing details supply context for elaboration."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Reusing elements repeatedly made responses feel predictable and narrow."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Campaign endings",
+      "question": "How much should a campaign plan its finishing conditions?",
+      "why": "Separates agreement to stop from deciding a predetermined story outcome.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Use an endpoint condition",
+          "gloss": "Set a practical shared trigger such as a completed arc or final date",
+          "definition": "Set a practical shared trigger such as a completed arc or final date.",
+          "reasons": [
+            "The group can budget attention and time.",
+            "An endpoint makes room for closure even if outcomes vary."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "The fixed endpoint repeatedly cut off goals the table still wanted to pursue."
+        },
+        {
+          "name": "Let the finish emerge",
+          "gloss": "Decide when interest and fictional developments support closure",
+          "definition": "Decide when interest and fictional developments support closure.",
+          "reasons": [
+            "Participants can follow unforeseen character arcs.",
+            "A flexible finish fits uncertain schedules."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "Open-ended play repeatedly stopped through attrition without agreed closure."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Procedural onboarding",
+      "question": "How should a host introduce a new rules system?",
+      "why": "Separates providing an explanation from what is required before joining.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Teach before the scene",
+          "gloss": "Explain core procedures with short concrete examples first",
+          "definition": "Explain core procedures with short concrete examples first.",
+          "reasons": [
+            "Players can choose early actions knowledgeably.",
+            "Questions can expose misunderstandings before stakes arise."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "The explanation repeatedly lacked meaning until participants faced a worked situation."
+        },
+        {
+          "name": "Teach in a low-stakes scene",
+          "gloss": "Introduce the first procedures while using them",
+          "definition": "Introduce the first procedures while using them.",
+          "reasons": [
+            "Immediate examples tie procedures to purpose.",
+            "Participants can ask about choices as they appear."
+          ],
+          "refs": [
+            "T",
+            "G"
+          ],
+          "move": "People repeatedly committed to consequences before they understood relevant options."
+        }
+      ]
+    },
+    {
+      "category": "Style and design",
+      "name": "Shared rules summary",
+      "question": "What should a group's quick reference emphasize?",
+      "why": "Separates completeness of reference from its practical retrieval cost.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Procedure checklist",
+          "gloss": "State recurring actions and where to find exceptions",
+          "definition": "State recurring actions and where to find exceptions.",
+          "reasons": [
+            "Frequent decisions become easier to recover.",
+            "Limited text is easier to scan while playing."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "The sheet repeatedly misled players because essential character and situation conditions were absent."
+        },
+        {
+          "name": "Worked cases",
+          "gloss": "Show examples of common decisions with reasons",
+          "definition": "Show examples of common decisions with reasons.",
+          "reasons": [
+            "Cases connect abstract mechanics to concrete play.",
+            "Comparisons reveal where the same rule changes its effect."
+          ],
+          "refs": [
+            "T"
+          ],
+          "move": "Examples routinely obscured the general procedure in new contexts."
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Workflow Referee",
+      "kind": "archetype",
+      "about": "Uses clear rulings, visible procedures and a shared record to make fair decisions.",
+      "voice": "Tell everyone when the process changes and make the ruling easy to find.",
+      "open": 72,
+      "receptive": "Welcomes approximate spatial description where nobody loses consequential information.",
+      "closed": "Resists spontaneous changes that undermine character choices made under known rules.",
+      "emblem": "M4 5h16v14H4m4-10h8m-8 3h8m-8 3h4",
+      "ratings": [
+        [
+          78,
+          -19
+        ],
+        [
+          77,
+          -19
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          54,
+          -13
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          58,
+          -14
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          61,
+          -15
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          91,
+          23
+        ],
+        [
+          -18,
+          74
+        ],
+        [
+          81,
+          -20
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          75,
+          -18
+        ],
+        [
+          -23,
+          92
+        ],
+        [
+          75,
+          -18
+        ],
+        [
+          61,
+          -15
+        ],
+        [
+          68,
+          -17
+        ],
+        [
+          90,
+          -22
+        ],
+        [
+          69,
+          -17
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          60,
+          -15
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          -15,
+          61
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          -15,
+          60
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          95,
+          -23
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          -21,
+          86
+        ],
+        [
+          89,
+          -22
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          94,
+          -23
+        ]
+      ]
+    },
+    {
+      "name": "Emergent Worldkeeper",
+      "kind": "archetype",
+      "about": "Prepares motives and places so choices can change the world state.",
+      "voice": "I would rather know who wants what than decide where everyone must go.",
+      "open": 79,
+      "receptive": "Accepts a structured opening when a short session needs direction.",
+      "closed": "Avoids mandatory scenes that erase meaningful decisions about location and timing.",
+      "emblem": "M3 19V8l5-4 4 4 4-4 5 4v11H3m5-7v7m8-7v7",
+      "ratings": [
+        [
+          -24,
+          97
+        ],
+        [
+          -19,
+          78
+        ],
+        [
+          67,
+          -16
+        ],
+        [
+          69,
+          -17
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          -13,
+          54
+        ],
+        [
+          -23,
+          95
+        ],
+        [
+          -15,
+          60
+        ],
+        [
+          56,
+          -14
+        ],
+        [
+          51,
+          -12
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          -21,
+          86
+        ],
+        [
+          -16,
+          66
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          -13,
+          54
+        ],
+        [
+          76,
+          -19
+        ],
+        [
+          66,
+          -16
+        ],
+        [
+          -16,
+          67
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          -12,
+          49
+        ],
+        [
+          52,
+          -13
+        ],
+        [
+          -12,
+          51
+        ],
+        [
+          -20,
+          81
+        ],
+        [
+          55,
+          -13
+        ],
+        [
+          -17,
+          68
+        ],
+        [
+          -18,
+          72
+        ],
+        [
+          -14,
+          58
+        ],
+        [
+          75,
+          -18
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          -18,
+          72
+        ],
+        [
+          -20,
+          82
+        ],
+        [
+          56,
+          -14
+        ],
+        [
+          -17,
+          68
+        ],
+        [
+          -21,
+          86
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          -19,
+          77
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          -18,
+          72
+        ]
+      ]
+    },
+    {
+      "name": "Character Dramatist",
+      "kind": "archetype",
+      "about": "Chooses character relationships and expression that players explicitly want to develop.",
+      "voice": "Give me a tie the story can test and the room to say how I handle it.",
+      "open": 76,
+      "receptive": "Accepts clear odds when a consequence threatens a central character commitment.",
+      "closed": "Resists plot turns that expose others to material outside agreed limits.",
+      "emblem": "M4 8q4 0 8 3 4-3 8-3v7q-4 0-8 5-4-5-8-5z",
+      "ratings": [
+        [
+          -15,
+          62
+        ],
+        [
+          -20,
+          83
+        ],
+        [
+          -19,
+          77
+        ],
+        [
+          67,
+          -16
+        ],
+        [
+          77,
+          -19
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          52,
+          -13
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          -16,
+          64
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          48,
+          -12
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          48,
+          -12
+        ],
+        [
+          -18,
+          73
+        ],
+        [
+          -20,
+          82
+        ],
+        [
+          69,
+          -17
+        ],
+        [
+          -21,
+          87
+        ],
+        [
+          68,
+          -17
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          92,
+          -23
+        ],
+        [
+          -19,
+          77
+        ],
+        [
+          -17,
+          68
+        ],
+        [
+          -21,
+          87
+        ],
+        [
+          -19,
+          78
+        ],
+        [
+          61,
+          -15
+        ],
+        [
+          -17,
+          70
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          -19,
+          78
+        ],
+        [
+          96,
+          -24
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          -21,
+          87
+        ],
+        [
+          -22,
+          89
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          43,
+          -10
+        ],
+        [
+          -21,
+          87
+        ],
+        [
+          -21,
+          85
+        ],
+        [
+          -15,
+          62
+        ]
+      ]
+    },
+    {
+      "name": "Tactical Solver",
+      "kind": "archetype",
+      "about": "Likes materially different options and clear state before committing resources.",
+      "voice": "Let my planning change which risks I have to take.",
+      "open": 59,
+      "receptive": "Enjoys unusual inventions when resolution preserves trained character strengths.",
+      "closed": "Resists hiding mechanics where good decisions require knowing odds.",
+      "emblem": "M4 4h16v16H4zm0 8h16m-8-8v16",
+      "ratings": [
+        [
+          65,
+          -16
+        ],
+        [
+          46,
+          -11
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          -20,
+          83
+        ],
+        [
+          95,
+          -23
+        ],
+        [
+          -13,
+          54
+        ],
+        [
+          70,
+          -17
+        ],
+        [
+          40,
+          -10
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          62,
+          -15
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          97,
+          -24
+        ],
+        [
+          -23,
+          92
+        ],
+        [
+          -22,
+          88
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          96,
+          -24
+        ],
+        [
+          -18,
+          74
+        ],
+        [
+          90,
+          -22
+        ],
+        [
+          -23,
+          95
+        ],
+        [
+          68,
+          -17
+        ],
+        [
+          63,
+          -15
+        ],
+        [
+          57,
+          -14
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          75,
+          -18
+        ],
+        [
+          81,
+          -20
+        ],
+        [
+          -15,
+          63
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          -24,
+          96
+        ],
+        [
+          67,
+          -16
+        ],
+        [
+          97,
+          -24
+        ],
+        [
+          -16,
+          67
+        ],
+        [
+          -15,
+          62
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          90,
+          -22
+        ],
+        [
+          -22,
+          89
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          -21,
+          86
+        ]
+      ]
+    },
+    {
+      "name": "Shared Table Host",
+      "kind": "archetype",
+      "about": "Removes barriers to taking turns, making requests and joining an ongoing game.",
+      "voice": "Everyone should know how to pause and how to be heard when they are ready.",
+      "open": 91,
+      "receptive": "Will use visible rotations when conversational opportunities are uneven.",
+      "closed": "Resists treating silence as consent to change boundaries or keep a recording.",
+      "emblem": "M5 9h14l2 7H3zm3 7-1 5m10-5 1 5m-6-16h1",
+      "ratings": [
+        [
+          57,
+          -14
+        ],
+        [
+          -18,
+          73
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          55,
+          -13
+        ],
+        [
+          -17,
+          70
+        ],
+        [
+          -18,
+          75
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          -20,
+          81
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          90,
+          -22
+        ],
+        [
+          53,
+          -13
+        ],
+        [
+          -19,
+          78
+        ],
+        [
+          -19,
+          76
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          -19,
+          78
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          99,
+          -24
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          95,
+          -23
+        ],
+        [
+          -24,
+          97
+        ],
+        [
+          96,
+          -24
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          -24,
+          96
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          73,
+          41
+        ],
+        [
+          69,
+          -17
+        ],
+        [
+          -16,
+          65
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          81,
+          -20
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          89,
+          -22
+        ]
+      ]
+    },
+    {
+      "name": "Prompt-led Improviser",
+      "kind": "archetype",
+      "about": "Invites bounded surprises and uses short rules and changed circumstances to sustain momentum.",
+      "voice": "A good surprise gives us something to answer instead of directions to follow.",
+      "open": 83,
+      "receptive": "Welcomes explicit spatial tracking when it reveals several meaningfully different options.",
+      "closed": "Resists a rewind that makes difficult outcomes happen the same way every time.",
+      "emblem": "M4 16l4-8 4 8 4-8 4 8m-7 2h6",
+      "ratings": [
+        [
+          -22,
+          91
+        ],
+        [
+          -23,
+          93
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          73,
+          -18
+        ],
+        [
+          -17,
+          71
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          -21,
+          84
+        ],
+        [
+          -22,
+          88
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          -21,
+          84
+        ],
+        [
+          -24,
+          98
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          95,
+          -23
+        ],
+        [
+          -20,
+          83
+        ],
+        [
+          -23,
+          92
+        ],
+        [
+          -23,
+          95
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          -24,
+          98
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          -16,
+          64
+        ],
+        [
+          -18,
+          72
+        ],
+        [
+          -21,
+          84
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          -23,
+          95
+        ],
+        [
+          -15,
+          60
+        ],
+        [
+          -21,
+          86
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          68,
+          -17
+        ],
+        [
+          -23,
+          92
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          -15,
+          60
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          -20,
+          82
+        ],
+        [
+          99,
+          -24
+        ],
+        [
+          -24,
+          96
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          -20,
+          82
+        ]
+      ]
+    },
+    {
+      "name": "Parker introducing a library one-shot",
+      "kind": "sample",
+      "about": "A fictional host preparing a finite beginner session in a public library room.",
+      "voice": "I can offer one clear first scene and teach the rest as choices come up.",
+      "open": 85,
+      "receptive": "Welcomes a learner describing intention in their own words.",
+      "closed": "Declines a rule lookup that consumes the remainder of a short event unless the choice needs it.",
+      "emblem": "M3 6h18v13H3m3-9h12m-12 4h8",
+      "ratings": [
+        [
+          92,
+          -23
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          65,
+          -16
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          97,
+          -24
+        ],
+        [
+          72,
+          -18
+        ],
+        [
+          65,
+          -16
+        ],
+        [
+          -16,
+          66
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          93,
+          -23
+        ],
+        [
+          86,
+          -21
+        ],
+        [
+          61,
+          -15
+        ],
+        [
+          -21,
+          85
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          -19,
+          76
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          96,
+          -24
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          90,
+          -22
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          -17,
+          69
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          88,
+          -22
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          79,
+          -19
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          85,
+          -21
+        ],
+        [
+          95,
+          -23
+        ],
+        [
+          54,
+          -13
+        ],
+        [
+          99,
+          -24
+        ],
+        [
+          -24,
+          97
+        ],
+        [
+          89,
+          -22
+        ]
+      ]
+    },
+    {
+      "name": "Brook returning to a remote campaign",
+      "kind": "sample",
+      "about": "A fictional player rejoining after several missed sessions with a preference for a shared log.",
+      "voice": "I can follow the plan if I have a short recap and somewhere to check the details.",
+      "open": 71,
+      "receptive": "Welcomes player invention once the shared setting is clear.",
+      "closed": "Resists treating missed sessions as permission to make major choices for their character.",
+      "emblem": "M3 5h18v12H3m5 4h8m-4-4v4m-5-9 3 2 5-5",
+      "ratings": [
+        [
+          -16,
+          65
+        ],
+        [
+          63,
+          -15
+        ],
+        [
+          -14,
+          59
+        ],
+        [
+          -18,
+          74
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          64,
+          -16
+        ],
+        [
+          53,
+          -13
+        ],
+        [
+          76,
+          -19
+        ],
+        [
+          94,
+          -23
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          76,
+          -19
+        ],
+        [
+          -14,
+          58
+        ],
+        [
+          85,
+          -21
+        ],
+        [
+          -18,
+          73
+        ],
+        [
+          -19,
+          79
+        ],
+        [
+          83,
+          -20
+        ],
+        [
+          49,
+          -12
+        ],
+        [
+          71,
+          -17
+        ],
+        [
+          60,
+          -15
+        ],
+        [
+          -22,
+          91
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          -15,
+          62
+        ],
+        [
+          78,
+          -19
+        ],
+        [
+          89,
+          -22
+        ],
+        [
+          -22,
+          90
+        ],
+        [
+          98,
+          -24
+        ],
+        [
+          -21,
+          86
+        ],
+        [
+          91,
+          -22
+        ],
+        [
+          -23,
+          94
+        ],
+        [
+          97,
+          -24
+        ],
+        [
+          82,
+          -20
+        ],
+        [
+          -17,
+          69
+        ],
+        [
+          69,
+          -17
+        ],
+        [
+          81,
+          -20
+        ],
+        [
+          92,
+          -23
+        ],
+        [
+          -16,
+          64
+        ],
+        [
+          -17,
+          69
+        ],
+        [
+          87,
+          -21
+        ],
+        [
+          81,
+          -20
+        ],
+        [
+          92,
+          -23
+        ]
+      ]
+    }
+  ]
+}

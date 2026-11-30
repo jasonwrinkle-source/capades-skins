@@ -1,0 +1,2931 @@
+{
+  "name": "Techcapades",
+  "domain": "Digital life, governance of technology, AI and privacy",
+  "meter": "preference",
+  "about": "Map the choices people and institutions make about digital services, automation, personal data, platform power and material costs.",
+  "stance": "Treat technology choices as arrangements among people and institutions with distinct capacities and risks. Rate preferences under stated conditions. Rights, evidence of harm and minimum accessibility obligations do not vary with a fictional rating.",
+  "gaps": "Participatory methods and low-resource settings need deeper coverage, including non-US platform use and community-driven infrastructure. Quantum and electronic design lie outside this map. The inputs are elicitation prompts and subjective profiles, not scores of technical literacy or safety.",
+  "activity": false,
+  "topics": [
+    {
+      "category": "Privacy and data governance",
+      "name": "Collection defaults",
+      "question": "Should an ordinary service start with minimal collection or offer richer optional personalization?",
+      "why": "Requested information creates downstream obligations even when a service works well.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Minimal default",
+          "gloss": "small footprint",
+          "definition": "Collect only information needed for the requested task by default.",
+          "reasons": [
+            "Fewer retained details limit later exposure.",
+            "Necessity is easier to justify to users than hypothetical value."
+          ],
+          "refs": [
+            "pf",
+            "sol",
+            "pew"
+          ],
+          "move": "Demonstrated benefits inaccessible with fewer fields would justify a separately chosen option."
+        },
+        {
+          "name": "Optional enrichment",
+          "gloss": "chosen additional data",
+          "definition": "Offer a clearly scoped personalization option requiring a voluntary choice.",
+          "reasons": [
+            "Additional context can reduce repetitive input.",
+            "Visible choices can make a legitimate value exchange recognizable."
+          ],
+          "refs": [
+            "pf",
+            "sol",
+            "pew"
+          ],
+          "move": "If people cannot understand or refuse the trade without losing essentials, narrow the option."
+        }
+      ]
+    },
+    {
+      "category": "Privacy and data governance",
+      "name": "Retention policy",
+      "question": "Should routine records be short-lived or retained through a defined accountability period?",
+      "why": "Both deletion and retention can create risks for people challenging decisions.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Short retention",
+          "gloss": "reduce accumulation",
+          "definition": "Delete routine identifiable records when their immediate purpose ends.",
+          "reasons": [
+            "Fewer records reduce exposure.",
+            "Short retention limits unintended reuse."
+          ],
+          "refs": [
+            "pf",
+            "sol",
+            "sc"
+          ],
+          "move": "Demonstrated need for evidence in appeals would justify limited exceptions."
+        },
+        {
+          "name": "Purpose-bounded retention",
+          "gloss": "accountability interval",
+          "definition": "Keep specifically justified records long enough for review, then remove them.",
+          "reasons": [
+            "It supports correction and investigation.",
+            "A defined interval makes obligations auditable."
+          ],
+          "refs": [
+            "pf",
+            "sol",
+            "sc"
+          ],
+          "move": "Repeated misuse or sufficient anonymized evidence would favor earlier deletion."
+        }
+      ]
+    },
+    {
+      "category": "Privacy and data governance",
+      "name": "Visibility of data choices",
+      "question": "Should privacy options appear at the point of action or in a comprehensive control center?",
+      "why": "Timing and discoverability affect which decisions a person can make.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "At the point of use",
+          "gloss": "contextual choice",
+          "definition": "Put a narrow data choice next to the action that needs it.",
+          "reasons": [
+            "Users can connect a choice to a concrete purpose.",
+            "It reduces dependence on remembering settings pages."
+          ],
+          "refs": [
+            "pf",
+            "pew",
+            "wc"
+          ],
+          "move": "Repeated consent fatigue would warrant fewer interruptions and a consolidated view."
+        },
+        {
+          "name": "Central control",
+          "gloss": "review across uses",
+          "definition": "Provide a navigable place to inspect and revise choices across the service.",
+          "reasons": [
+            "It helps identify inconsistent settings.",
+            "It supports periodic review after circumstances change."
+          ],
+          "refs": [
+            "pf",
+            "pew",
+            "wc"
+          ],
+          "move": "If people routinely miss material choices before collection, surface them inline.",
+          "stat": "Pew Research Center (2023) found 73% of U.S. adults said they had very little or no control over data companies collect about them; perceived control is not proof that a particular interface will work."
+        }
+      ]
+    },
+    {
+      "category": "Privacy and data governance",
+      "name": "Secondary use",
+      "question": "When a separate purpose arises, should a service seek renewed permission or decline by default?",
+      "why": "Later uses may have different consequences from the original service.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Decline by default",
+          "gloss": "purpose boundary",
+          "definition": "Restrict processing to the original justified purpose unless the narrow case for change is strong.",
+          "reasons": [
+            "It preserves expectations at collection.",
+            "It avoids making refusal a recurring chore."
+          ],
+          "refs": [
+            "sol",
+            "pf"
+          ],
+          "move": "A clearly compatible and evidence-supported benefit could justify a separately governed option."
+        },
+        {
+          "name": "Renewed choice",
+          "gloss": "explicit separation",
+          "definition": "Present a genuinely optional request that states the new purpose and consequences.",
+          "reasons": [
+            "It recognizes that people may choose new benefits.",
+            "It makes expansion visible and contestable."
+          ],
+          "refs": [
+            "sol",
+            "pf"
+          ],
+          "move": "Low comprehension or an inability to withdraw would favor declining reuse."
+        }
+      ]
+    },
+    {
+      "category": "Privacy and data governance",
+      "name": "Data safeguarding emphasis",
+      "question": "Should risk review emphasize collection and misuse or protective handling first?",
+      "why": "Secure handling cannot itself justify collecting sensitive information.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Use scrutiny",
+          "gloss": "authority and purpose",
+          "definition": "Start by identifying who collects information, why and what later uses are possible.",
+          "reasons": [
+            "Legitimate access can still produce privacy harms.",
+            "This may eliminate unnecessary data before threats arise."
+          ],
+          "refs": [
+            "sol",
+            "pf"
+          ],
+          "move": "Where collection is clearly justified and exposure risk dominates, prioritize handling changes next."
+        },
+        {
+          "name": "Handling scrutiny",
+          "gloss": "protection and accountability",
+          "definition": "Start with access, disclosure controls and recoverability for information already held.",
+          "reasons": [
+            "Required records still need protection.",
+            "Assigned responsibility makes ongoing review feasible."
+          ],
+          "refs": [
+            "sol",
+            "pf"
+          ],
+          "move": "Evidence that the data are unnecessary would put purpose review first."
+        }
+      ]
+    },
+    {
+      "category": "AI authority and evidence",
+      "name": "Delegation level",
+      "question": "Should a consequential workflow use AI for preparation or allow bounded automated steps?",
+      "why": "Roles determine who has authority and what can be contested.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Preparing only",
+          "gloss": "human action",
+          "definition": "Use AI to organize information while a person makes the consequential decision.",
+          "reasons": [
+            "A reviewer can consider context omitted by the system.",
+            "Authority and responsibility remain legible."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "A tested low-impact step with clear rollback could warrant bounded automation."
+        },
+        {
+          "name": "Bounded automation",
+          "gloss": "reversible step",
+          "definition": "Allow a tightly specified low-impact step to run automatically with review and rollback.",
+          "reasons": [
+            "It may remove repetitive workload.",
+            "Defined boundaries can make outcomes easier to monitor."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Unexpected disparities, escalation failures or irreversible effects would narrow delegation."
+        }
+      ]
+    },
+    {
+      "category": "AI authority and evidence",
+      "name": "Human review evidence",
+      "question": "Should a reviewer see a recommendation first or make an initial independent judgment?",
+      "why": "Presentation order can affect whether review catches an error.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Independent judgment",
+          "gloss": "review before suggestion",
+          "definition": "Ask the reviewer to record an initial assessment when the risk and workload justify it.",
+          "reasons": [
+            "It reveals disagreements that a default suggestion may suppress.",
+            "It gives a check on overreliance."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Evidence that delay harms the task without improving error detection would favor an assisted sequence."
+        },
+        {
+          "name": "Suggestion visible",
+          "gloss": "guided review",
+          "definition": "Present the recommendation along with uncertainty and grounds for review.",
+          "reasons": [
+            "It may focus attention on evidence that would be missed.",
+            "It can save time in a tightly bounded workflow."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Consistent uncritical acceptance despite errors would warrant independent review."
+        }
+      ]
+    },
+    {
+      "category": "AI authority and evidence",
+      "name": "Evaluation grain",
+      "question": "Should a deployment decision start with average task performance or specific failure contexts?",
+      "why": "Summary measures can conceal who bears the errors.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Overall comparison",
+          "gloss": "broad baseline",
+          "definition": "Compare average performance against a clearly defined alternative first.",
+          "reasons": [
+            "It supplies a reproducible initial benchmark.",
+            "It can expose poor performance across the task as a whole."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Unequal consequences or subgroup failures would move context to the front."
+        },
+        {
+          "name": "Context testing",
+          "gloss": "where error matters",
+          "definition": "Evaluate representative settings and affected groups before relying on an aggregate.",
+          "reasons": [
+            "This keeps rare but serious effects visible.",
+            "It assesses fit to actual deployment rather than a benchmark alone."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Stable performance across consequential contexts would support an aggregate summary."
+        }
+      ]
+    },
+    {
+      "category": "AI authority and evidence",
+      "name": "Generative drafting",
+      "question": "Should a low-stakes drafting workflow start with a human outline or a model draft?",
+      "why": "The starting artifact shapes revision and what reviewers notice.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Human outline",
+          "gloss": "purpose before output",
+          "definition": "Set structure, factual sources and goals before generating suggestions.",
+          "reasons": [
+            "It keeps the user’s intent visible to reviewers.",
+            "It separates factual evidence from fluent prose."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Stable verification and a routine constrained task could justify starting with suggestions."
+        },
+        {
+          "name": "Model draft",
+          "gloss": "optional starting proposal",
+          "definition": "Use an initial model draft as material a person can freely revise and verify.",
+          "reasons": [
+            "It can lower a blank-page barrier.",
+            "Alternative drafts can reveal more than one way to organize a topic."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Repeated factual errors or anchoring on unsuitable drafts would favor outlining first."
+        }
+      ]
+    },
+    {
+      "category": "AI authority and evidence",
+      "name": "Uncertain model output",
+      "question": "Should uncertain cases be visibly flagged or withheld pending review?",
+      "why": "Uncertainty communication and service continuity can conflict.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Flag visibly",
+          "gloss": "conditional use",
+          "definition": "Display a limited proposal with meaningful uncertainty and review guidance in low-impact contexts.",
+          "reasons": [
+            "It lets users use partial information where appropriate.",
+            "It avoids opaque unexplained refusals."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Unreliable uncertainty signals or foreseeable substantial harm would favor withholding."
+        },
+        {
+          "name": "Withhold for review",
+          "gloss": "escalation",
+          "definition": "Route cases that exceed a risk threshold to a qualified review path.",
+          "reasons": [
+            "It reduces reliance on fragile output.",
+            "It forces a review process for difficult decisions."
+          ],
+          "refs": [
+            "ai"
+          ],
+          "move": "Consistently safe low-stakes uses with reliable flags could justify showing a proposal."
+        }
+      ]
+    },
+    {
+      "category": "Platforms and participation",
+      "name": "Rule detail",
+      "question": "Should a platform lead with simple general rules or detailed decision examples?",
+      "why": "Operable rules must be understood across contexts and languages.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "General rules",
+          "gloss": "short common terms",
+          "definition": "Lead with concise rules and explain the principle underlying each.",
+          "reasons": [
+            "New users can find basic expectations quickly.",
+            "A principle may apply to unforeseen conduct."
+          ],
+          "refs": [
+            "sc",
+            "gill"
+          ],
+          "move": "Repeated confusion about borderline cases would warrant prominent examples."
+        },
+        {
+          "name": "Decision examples",
+          "gloss": "concrete interpretation",
+          "definition": "Lead with diverse cases, especially disputed boundaries, then show the underlying rule.",
+          "reasons": [
+            "Examples reveal how criteria apply in practice.",
+            "They make inconsistent treatment easier to spot."
+          ],
+          "refs": [
+            "sc",
+            "gill"
+          ],
+          "move": "If users copy examples literally and miss broader principles, simplify the entry point."
+        }
+      ]
+    },
+    {
+      "category": "Platforms and participation",
+      "name": "Moderation notice",
+      "question": "Should sanctions be communicated with a concise reason or with a fuller case summary?",
+      "why": "A useful notice must enable review without creating unnecessary exposure.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Concise reason",
+          "gloss": "minimum facts",
+          "definition": "State the action, applicable policy and next step in a short notice.",
+          "reasons": [
+            "It reduces cognitive burden.",
+            "It can protect privacy where the case includes others."
+          ],
+          "refs": [
+            "sc",
+            "sol"
+          ],
+          "move": "Repeated confusion that prevents appeals would justify fuller context."
+        },
+        {
+          "name": "Case summary",
+          "gloss": "reviewable context",
+          "definition": "Provide relevant evidence and reasoning in an accessible form, within privacy limits.",
+          "reasons": [
+            "The recipient can identify factual mistakes.",
+            "The record can reveal uneven application."
+          ],
+          "refs": [
+            "sc",
+            "sol"
+          ],
+          "move": "If disclosure creates significant risk, use a narrower summary and a protected review channel."
+        }
+      ]
+    },
+    {
+      "category": "Platforms and participation",
+      "name": "Appeal capacity",
+      "question": "Should limited review capacity prioritize severe actions or common low-severity cases?",
+      "why": "Different allocation choices influence individual stakes and systemic learning.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Severity priority",
+          "gloss": "highest stakes first",
+          "definition": "Review cases with lasting or serious consequences first.",
+          "reasons": [
+            "It limits harm from difficult-to-reverse mistakes.",
+            "A clear priority rule makes constraints visible."
+          ],
+          "refs": [
+            "sc"
+          ],
+          "move": "Repeated routine errors affecting many people would justify a dedicated lower-severity queue."
+        },
+        {
+          "name": "Pattern priority",
+          "gloss": "learn from repeated cases",
+          "definition": "Reserve review capacity for frequent reversible actions that may expose a systemic issue.",
+          "reasons": [
+            "A cluster of cases can show a rule problem.",
+            "Corrections can benefit many future users."
+          ],
+          "refs": [
+            "sc"
+          ],
+          "move": "Time-sensitive high-consequence cases accumulating would shift resources to severity."
+        }
+      ]
+    },
+    {
+      "category": "Platforms and participation",
+      "name": "Enforcement scope",
+      "question": "Should ambiguous localized harms be handled by central rules or culturally competent local review?",
+      "why": "Consistency and context both affect fairness.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Central rules",
+          "gloss": "consistency",
+          "definition": "Apply a core rule uniformly with documented exceptions.",
+          "reasons": [
+            "It gives participants predictable baseline protection.",
+            "Comparable reasoning can expose unequal application."
+          ],
+          "refs": [
+            "sc",
+            "gill"
+          ],
+          "move": "Repeated errors concentrated in particular contexts would justify contextual review."
+        },
+        {
+          "name": "Context review",
+          "gloss": "language and culture",
+          "definition": "Refer ambiguous cases to reviewers familiar with the relevant setting and language.",
+          "reasons": [
+            "Meaning may depend on social context.",
+            "Multiple perspectives can reveal errors a general rule misses."
+          ],
+          "refs": [
+            "sc",
+            "gill"
+          ],
+          "move": "Inconsistent handling of comparable conduct would justify central calibration."
+        }
+      ]
+    },
+    {
+      "category": "Platforms and participation",
+      "name": "Public reporting",
+      "question": "Should transparency reporting start with aggregate metrics or illustrative decisions?",
+      "why": "Counts and narratives answer different questions about enforcement.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Aggregate metrics",
+          "gloss": "system overview",
+          "definition": "Publish consistent action and appeal summaries with thresholds that protect privacy.",
+          "reasons": [
+            "They reveal overall process patterns.",
+            "Repeated measures enable trend comparisons."
+          ],
+          "refs": [
+            "sc"
+          ],
+          "move": "Metrics hiding important categories would merit examples or better disaggregation."
+        },
+        {
+          "name": "Illustrative decisions",
+          "gloss": "process explanation",
+          "definition": "Publish carefully selected and anonymized decision examples.",
+          "reasons": [
+            "They show how abstract rules and review work.",
+            "They help communities understand why actions differ."
+          ],
+          "refs": [
+            "sc"
+          ],
+          "move": "Unrepresentative cases dominating public perception would justify leading with metrics."
+        }
+      ]
+    },
+    {
+      "category": "Accessible digital services",
+      "name": "Service channel",
+      "question": "Should a public service have a digital entry point with support or equally prominent non-digital access?",
+      "why": "Connection and task accessibility are distinct constraints.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Digital with support",
+          "gloss": "convenient primary route",
+          "definition": "Offer a tested digital route with accessible support for users who need it.",
+          "reasons": [
+            "Self-service can be flexible outside office hours.",
+            "It can reduce travel and avoid repeated paperwork."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "Evidence of sustained exclusion despite support would warrant equal alternative channels."
+        },
+        {
+          "name": "Parallel access",
+          "gloss": "non-digital route retained",
+          "definition": "Maintain a comparably workable non-digital route alongside the digital service.",
+          "reasons": [
+            "It supports people without reliable access or assistive compatibility.",
+            "It preserves access when systems are unavailable."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "Evidence of equal access through a supported primary route could justify narrower parallel capacity.",
+          "stat": "ITU (2024) estimated about 2.6 billion people were offline worldwide in 2024; service-specific barriers require local evidence."
+        }
+      ]
+    },
+    {
+      "category": "Accessible digital services",
+      "name": "Accessibility assessment",
+      "question": "Should launch assessment emphasize criterion conformance or observed task completion?",
+      "why": "Standards and usability observations catch different failures.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Criterion conformance",
+          "gloss": "reproducible standard",
+          "definition": "Check applicable accessibility criteria systematically before launch.",
+          "reasons": [
+            "It establishes a transparent baseline.",
+            "Repeatable checks support regression testing."
+          ],
+          "refs": [
+            "wc"
+          ],
+          "move": "Recurring task failures despite conformance would require observation and redesign."
+        },
+        {
+          "name": "Observed tasks",
+          "gloss": "usable outcomes",
+          "definition": "Observe task attempts with people using varied access methods, while meeting applicable standards.",
+          "reasons": [
+            "It can reveal failures hidden by isolated checks.",
+            "It prioritizes problems users encounter in context."
+          ],
+          "refs": [
+            "wc"
+          ],
+          "move": "Incomplete testing coverage would increase reliance on systematic criteria as well."
+        }
+      ]
+    },
+    {
+      "category": "Accessible digital services",
+      "name": "Low-bandwidth access",
+      "question": "Should a service prioritize a lean default interface or richer opt-in views?",
+      "why": "Bandwidth, device capacity and information density affect practical reach.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Lean default",
+          "gloss": "essential task first",
+          "definition": "Make the essential task accessible through a small dependable interface.",
+          "reasons": [
+            "It reduces dependence on fast connections.",
+            "It limits unnecessary distractions during critical tasks."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "Evidence that a richer view is essential for understanding would justify a choice."
+        },
+        {
+          "name": "Richer view",
+          "gloss": "optional detail",
+          "definition": "Provide additional visual or interactive context when users request it and can access it.",
+          "reasons": [
+            "Some tasks benefit from richer presentation.",
+            "Optional views let users choose their preferred presentation."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "Evidence of cost, delay or assistive incompatibility would require a lean equivalent."
+        }
+      ]
+    },
+    {
+      "category": "Accessible digital services",
+      "name": "Authentication burden",
+      "question": "Should account verification prioritize smoother access or stronger barriers for sensitive actions?",
+      "why": "Access controls can protect a service and lock out legitimate users.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Lower-friction access",
+          "gloss": "proportionate effort",
+          "definition": "Reduce avoidable hurdles for ordinary actions while preserving justified controls.",
+          "reasons": [
+            "Repeated obstacles can exclude people from routine services.",
+            "Simpler journeys reduce reliance on inaccessible workarounds."
+          ],
+          "refs": [
+            "pf",
+            "wc"
+          ],
+          "move": "Evidence of meaningful misuse at ordinary steps would justify targeted controls."
+        },
+        {
+          "name": "Sensitive-step checks",
+          "gloss": "risk-based protection",
+          "definition": "Apply additional accessible verification to actions with important consequences.",
+          "reasons": [
+            "Risk is concentrated in particular parts of a workflow.",
+            "Narrow checks spare the rest of the experience unnecessary burden."
+          ],
+          "refs": [
+            "pf",
+            "wc"
+          ],
+          "move": "Unacceptable exclusion or inaccessible recovery would require redesigning the checks."
+        }
+      ]
+    },
+    {
+      "category": "Accessible digital services",
+      "name": "Assistive and plain language",
+      "question": "Should information appear in layered versions or a single carefully structured explanation?",
+      "why": "Multiple presentations can improve understanding and complicate maintenance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Layered versions",
+          "gloss": "optional detail",
+          "definition": "Offer plain essentials and a clearly linked detailed account where the topic warrants it.",
+          "reasons": [
+            "People can find the immediate action quickly.",
+            "The detail remains available for different needs."
+          ],
+          "refs": [
+            "wc"
+          ],
+          "move": "Persistent divergence between versions would favor a single structured source."
+        },
+        {
+          "name": "Single structure",
+          "gloss": "consistent source",
+          "definition": "Use one accessible account with predictable organization and precise terms.",
+          "reasons": [
+            "It reduces the risk of contradictory versions.",
+            "Stable structure can support varied navigational methods."
+          ],
+          "refs": [
+            "wc"
+          ],
+          "move": "Evidence that different readers cannot locate or understand essentials would justify layering."
+        }
+      ]
+    },
+    {
+      "category": "Attention and interaction",
+      "name": "Notifications",
+      "question": "Should an app lead with selective alerts or rich updates under user control?",
+      "why": "Defaults shape interruptions before users adjust settings.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Selective alerts",
+          "gloss": "quiet default",
+          "definition": "Limit routine alerts to action-relevant updates by default.",
+          "reasons": [
+            "It reduces avoidable interruptions.",
+            "It distinguishes essential from promotional information."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "Repeated missed time-sensitive information would justify adding narrowly scoped alerts."
+        },
+        {
+          "name": "Rich updates",
+          "gloss": "customizable visibility",
+          "definition": "Offer an accessible choice for more timely updates where users want them.",
+          "reasons": [
+            "Some people need frequent coordination signals.",
+            "Visible categories can explain what users are enabling."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "If people cannot effectively reduce or understand the burden, narrow the default."
+        }
+      ]
+    },
+    {
+      "category": "Attention and interaction",
+      "name": "Feed ordering",
+      "question": "Should a social feed default to chronological or relevance-ranked presentation?",
+      "why": "Feed order affects visibility and what people understand about selection.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Chronology",
+          "gloss": "time ordered",
+          "definition": "Make time the primary order where coverage of followed sources matters.",
+          "reasons": [
+            "Users can reason about why items appeared.",
+            "It reduces dependence on an inferred interest profile."
+          ],
+          "refs": [
+            "gill",
+            "ai",
+            "teen"
+          ],
+          "move": "Repeated inability to locate useful material in high volume would warrant an alternative ranked view."
+        },
+        {
+          "name": "Ranked relevance",
+          "gloss": "task or interest selection",
+          "definition": "Use a visibly explained ranking when filtering volume is part of the user’s goal.",
+          "reasons": [
+            "It can help find important material among routine items.",
+            "A ranked view can adapt to an explicitly selected topic."
+          ],
+          "refs": [
+            "gill",
+            "ai",
+            "teen"
+          ],
+          "move": "Low user control or persistent suppression of material would justify chronological defaults."
+        }
+      ]
+    },
+    {
+      "category": "Attention and interaction",
+      "name": "Attention measurement",
+      "question": "Should a service evaluate engagement time or successful completion of a user's task?",
+      "why": "Time spent may reflect usefulness, confusion or deliberate leisure.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Engagement measure",
+          "gloss": "frequency and duration",
+          "definition": "Track a narrow engagement indicator where continued use is a relevant goal.",
+          "reasons": [
+            "Longitudinal patterns can reveal how a service is used.",
+            "A simple measure can surface changes requiring investigation."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "If engagement rises together with confusion or distress, shift attention to outcomes."
+        },
+        {
+          "name": "Task completion",
+          "gloss": "stated objective",
+          "definition": "Assess whether people achieved the goal they came to accomplish.",
+          "reasons": [
+            "This distinguishes efficiency from added screen time.",
+            "It recognizes that leaving may indicate success."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "For purposeful leisure or social connection, combine completion measures with qualitative experience.",
+          "stat": "Pew Research Center (2024) reports 46% of surveyed U.S. teens described being online almost constantly; the item does not establish why or with what effects."
+        }
+      ]
+    },
+    {
+      "category": "Attention and interaction",
+      "name": "Availability expectations",
+      "question": "Should teams set common responsiveness windows or allow individualized boundaries?",
+      "why": "Fast coordination and personal control over availability can conflict.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Common windows",
+          "gloss": "predictable coordination",
+          "definition": "Agree when people should expect a response on shared tasks.",
+          "reasons": [
+            "Predictability can reduce escalation and repeated messages.",
+            "The expectation can be applied consistently."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "Persistent exclusion across schedules would favor individualized windows."
+        },
+        {
+          "name": "Individual boundaries",
+          "gloss": "local control",
+          "definition": "Let people communicate availability for their particular roles and circumstances.",
+          "reasons": [
+            "It accommodates different schedules and needs.",
+            "It reduces pressure to be constantly reachable."
+          ],
+          "refs": [
+            "teen",
+            "wc"
+          ],
+          "move": "Repeated coordination failures would justify a shared minimum for time-sensitive tasks."
+        }
+      ]
+    },
+    {
+      "category": "Attention and interaction",
+      "name": "Screen-time conversation",
+      "question": "Should frequency evidence lead a conversation or follow distinctions among activities?",
+      "why": "Total time does not show whether technology use serves someone's goals.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Frequency first",
+          "gloss": "measurement anchor",
+          "definition": "Start from a clearly defined frequency measure when discussing population trends.",
+          "reasons": [
+            "Comparable items can disclose change over time.",
+            "It gives a check against anecdotal emphasis."
+          ],
+          "refs": [
+            "teen"
+          ],
+          "move": "If the measure mixes consequentially different activities, lead with distinctions."
+        },
+        {
+          "name": "Activity first",
+          "gloss": "purpose and context",
+          "definition": "Start by distinguishing kinds of activities and their place in daily life.",
+          "reasons": [
+            "People use devices for work, access and connection.",
+            "It prevents a general count from substituting for impact assessment."
+          ],
+          "refs": [
+            "teen"
+          ],
+          "move": "For a narrow trend question, a consistent frequency measure may be the better opening."
+        }
+      ]
+    },
+    {
+      "category": "Reliability and ownership",
+      "name": "Cloud dependence",
+      "question": "Should everyday tools prioritize networked access or usable local copies?",
+      "why": "Network convenience can create dependence on service continuity.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Networked access",
+          "gloss": "cross-device continuity",
+          "definition": "Use a dependable networked service where shared or remote access is essential.",
+          "reasons": [
+            "Coordinated versions can reduce confusion.",
+            "Users can resume work on different devices."
+          ],
+          "refs": [
+            "itu",
+            "pf",
+            "wc"
+          ],
+          "move": "Repeated outages or erratic access would favor usable local copies."
+        },
+        {
+          "name": "Local availability",
+          "gloss": "offline resilience",
+          "definition": "Keep essential work accessible without continuous network access.",
+          "reasons": [
+            "It limits the consequences of interruption.",
+            "It can reduce dependence on an account for basic tasks."
+          ],
+          "refs": [
+            "itu",
+            "pf",
+            "wc"
+          ],
+          "move": "Repeated version conflicts in collaborative work would justify stronger networked coordination."
+        }
+      ]
+    },
+    {
+      "category": "Reliability and ownership",
+      "name": "Portability",
+      "question": "Should a service prioritize standardized export or tightly integrated native workflow?",
+      "why": "Integration can add value while increasing the eventual cost of leaving.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Standardized export",
+          "gloss": "usable exit",
+          "definition": "Supply export that preserves essential information in well-supported formats.",
+          "reasons": [
+            "Users can keep access through service changes.",
+            "An exit path limits lock-in."
+          ],
+          "refs": [
+            "pf",
+            "wc"
+          ],
+          "move": "If exports lose task-critical relationships, improve fidelity or offer richer equivalents."
+        },
+        {
+          "name": "Native workflow",
+          "gloss": "integrated features",
+          "definition": "Emphasize functions internal to the service where they improve the task, with a credible exit route.",
+          "reasons": [
+            "Shared features can reduce manual coordination.",
+            "A tailored data model can preserve useful context inside the workflow."
+          ],
+          "refs": [
+            "pf",
+            "wc"
+          ],
+          "move": "Growing switching costs would justify investing in interoperability."
+        }
+      ]
+    },
+    {
+      "category": "Reliability and ownership",
+      "name": "Incident communication",
+      "question": "Should a service communicate quickly with limited certainty or wait for verified details?",
+      "why": "People need timely information whose claims remain accurate.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Early update",
+          "gloss": "bounded facts",
+          "definition": "Notify affected users promptly with clearly labeled unknowns when action matters.",
+          "reasons": [
+            "It supports people making time-sensitive choices.",
+            "It prevents silence from eroding trust."
+          ],
+          "refs": [
+            "pf",
+            "ai"
+          ],
+          "move": "Repeated confusion from speculative language would warrant tighter publication standards."
+        },
+        {
+          "name": "Verified update",
+          "gloss": "confirmed information",
+          "definition": "Lead with confirmed impact, scope and support details when delay has low cost.",
+          "reasons": [
+            "Users can act on more dependable information.",
+            "It limits costly corrections and rumor."
+          ],
+          "refs": [
+            "pf",
+            "ai"
+          ],
+          "move": "A time-sensitive consequence would justify a short early notice with follow-up."
+        }
+      ]
+    },
+    {
+      "category": "Reliability and ownership",
+      "name": "Service fallback",
+      "question": "Should a fallback closely mimic the main service or guarantee only essential tasks?",
+      "why": "Fallback scope affects reliability and training effort.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Familiar fallback",
+          "gloss": "similar interaction",
+          "definition": "Preserve recognizable actions in the alternate channel where possible.",
+          "reasons": [
+            "People can transfer existing knowledge.",
+            "It lowers disruption during intermittent interruptions."
+          ],
+          "refs": [
+            "wc",
+            "itu"
+          ],
+          "move": "If complexity makes the fallback brittle, reduce it to essential tasks."
+        },
+        {
+          "name": "Essential fallback",
+          "gloss": "core tasks first",
+          "definition": "Preserve key obligations through a deliberately narrower route.",
+          "reasons": [
+            "Fewer dependencies can improve reliability.",
+            "Clear scope supports testing the tasks that matter most."
+          ],
+          "refs": [
+            "wc",
+            "itu"
+          ],
+          "move": "Repeated loss of important contextual choices would justify expanding the fallback."
+        }
+      ]
+    },
+    {
+      "category": "Reliability and ownership",
+      "name": "Verification ownership",
+      "question": "Should a small technology team centralize review or distribute responsibility across roles?",
+      "why": "Teams need clear accountability without depending on a single person.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Central responsibility",
+          "gloss": "designated owner",
+          "definition": "Give a designated role the authority and resources to resolve review questions.",
+          "reasons": [
+            "It reduces ambiguity about who can act.",
+            "It supports a consistent record of decisions."
+          ],
+          "refs": [
+            "ai",
+            "pf"
+          ],
+          "move": "Bottlenecks or missed domain context would justify assigning review tasks across roles."
+        },
+        {
+          "name": "Distributed responsibility",
+          "gloss": "role-specific checks",
+          "definition": "Assign visible responsibilities to the people closest to different kinds of risk.",
+          "reasons": [
+            "Specialists can see relevant errors sooner.",
+            "Multiple checks can catch disagreements early."
+          ],
+          "refs": [
+            "ai",
+            "pf"
+          ],
+          "move": "Gaps between roles would justify a single accountable owner."
+        }
+      ]
+    },
+    {
+      "category": "Equipment and environment",
+      "name": "Replacement decision",
+      "question": "Should a device decision begin with extending its life or reconsidering total impact?",
+      "why": "Waste, energy, accessibility and continued support can point in different directions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Life extension",
+          "gloss": "repair and support",
+          "definition": "Assess continued supported use and repair before replacement.",
+          "reasons": [
+            "A longer service life can defer disposal and new material demand.",
+            "It may preserve familiar accessibility arrangements."
+          ],
+          "refs": [
+            "ew",
+            "wc"
+          ],
+          "move": "Loss of critical support or a better total-impact comparison would favor replacement."
+        },
+        {
+          "name": "Total impact",
+          "gloss": "compare alternatives",
+          "definition": "Compare ongoing use and replacement over a specified period where credible evidence exists.",
+          "reasons": [
+            "An older device can impose energy, reliability or access burdens.",
+            "Transparent boundaries make the trade-off reviewable."
+          ],
+          "refs": [
+            "ew",
+            "wc"
+          ],
+          "move": "Weak assumptions driving a replacement result would favor extension."
+        }
+      ]
+    },
+    {
+      "category": "Equipment and environment",
+      "name": "Procurement review",
+      "question": "Should purchasing emphasize repairability or verified lifecycle documentation?",
+      "why": "Useful repair access and credible measurement are different signals.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Repairability",
+          "gloss": "recover use",
+          "definition": "Give weight to repair access, parts availability and expected support.",
+          "reasons": [
+            "Serviceable equipment can remain useful longer.",
+            "Predictable repair options lower dependence on immediate replacement."
+          ],
+          "refs": [
+            "ew"
+          ],
+          "move": "If key parts remain unavailable in practice, rely more on verified lifecycle evidence."
+        },
+        {
+          "name": "Lifecycle evidence",
+          "gloss": "transparent footprint",
+          "definition": "Compare documented impacts with consistent scope and uncertainty.",
+          "reasons": [
+            "This can include effects beyond repair and purchase price.",
+            "It helps identify problem stages in supply and disposal."
+          ],
+          "refs": [
+            "ew"
+          ],
+          "move": "Incomparable documentation would strengthen the case for concrete repair measures."
+        }
+      ]
+    },
+    {
+      "category": "Equipment and environment",
+      "name": "Waste tracking",
+      "question": "Should disposal reports emphasize the volume collected or documented downstream treatment?",
+      "why": "Collection counts alone do not establish where material ended up.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Collection volume",
+          "gloss": "participation reach",
+          "definition": "Report how much equipment enters a collection program.",
+          "reasons": [
+            "This shows uptake and capacity needs.",
+            "It can help identify underserved places."
+          ],
+          "refs": [
+            "ew"
+          ],
+          "move": "Poor visibility of treatment would require documented downstream reporting."
+        },
+        {
+          "name": "Documented treatment",
+          "gloss": "verified pathway",
+          "definition": "Prioritize evidence about where and how collected equipment is processed.",
+          "reasons": [
+            "It keeps collection from being conflated with recovery.",
+            "It supports accountability across organizations."
+          ],
+          "refs": [
+            "ew"
+          ],
+          "move": "If treatment is consistently verified but participation is low, increase the prominence of reach.",
+          "stat": "UNITAR and ITU (2024) estimate 62 billion kg of e-waste globally in 2022, with 22.3% documented as formally collected and recycled."
+        }
+      ]
+    },
+    {
+      "category": "Equipment and environment",
+      "name": "Sharing equipment",
+      "question": "Should a community invest in shared provision or facilitate individually held access?",
+      "why": "Shared resources broaden reach but availability and privacy can vary.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Shared provision",
+          "gloss": "community access",
+          "definition": "Provide accessible equipment in settings people can reasonably reach.",
+          "reasons": [
+            "It can expand access without each user buying a device.",
+            "Support can be available at the point of use."
+          ],
+          "refs": [
+            "itu",
+            "ew",
+            "wc"
+          ],
+          "move": "Evidence of privacy barriers or severe scheduling mismatch would justify individual options."
+        },
+        {
+          "name": "Individual provision",
+          "gloss": "independent availability",
+          "definition": "Support individuals having a dependable device when task frequency or privacy requires it.",
+          "reasons": [
+            "It accommodates variable schedules.",
+            "It lets people maintain accessibility settings over time."
+          ],
+          "refs": [
+            "itu",
+            "ew",
+            "wc"
+          ],
+          "move": "If ownership costs prevent reach, use shared and individual routes together."
+        }
+      ]
+    },
+    {
+      "category": "Equipment and environment",
+      "name": "Keeping legacy access",
+      "question": "Should an institution preserve older supported devices or target consistency across equipment?",
+      "why": "Mixed fleets can extend access and increase support load.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Supported legacy access",
+          "gloss": "wide compatibility",
+          "definition": "Preserve compatibility with older devices where essential access remains safe and usable.",
+          "reasons": [
+            "It can reduce exclusion tied to replacement cost.",
+            "It extends the useful life of otherwise functional equipment."
+          ],
+          "refs": [
+            "ew",
+            "wc"
+          ],
+          "move": "Persistent failures under supported conditions would justify a clearly communicated change."
+        },
+        {
+          "name": "Standard environment",
+          "gloss": "predictable support",
+          "definition": "Use a narrower supported environment for tasks where dependable behavior matters.",
+          "reasons": [
+            "A manageable set of configurations improves testing.",
+            "Clear support expectations can reduce unresolved incidents."
+          ],
+          "refs": [
+            "ew",
+            "wc"
+          ],
+          "move": "Documented exclusion without a workable alternative would justify wider compatibility."
+        }
+      ]
+    },
+    {
+      "category": "Collective choice and trust",
+      "name": "Decision participation",
+      "question": "Should affected users give feedback after a trial or help set the design requirements first?",
+      "why": "Consultation stage affects what remains possible to change.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Pilot feedback",
+          "gloss": "experience before review",
+          "definition": "Invite feedback on an accessible pilot before committing to deployment.",
+          "reasons": [
+            "Actual task attempts yield concrete observations.",
+            "A reversible pilot can reveal surprises."
+          ],
+          "refs": [
+            "ai",
+            "wc",
+            "sc"
+          ],
+          "move": "If fundamental assumptions prevent an accessible pilot, seek participation earlier."
+        },
+        {
+          "name": "Requirements participation",
+          "gloss": "influence before build",
+          "definition": "Give affected people opportunities to shape goals and constraints early.",
+          "reasons": [
+            "They can identify needs absent from institutional plans.",
+            "Early input can avoid costly structural changes."
+          ],
+          "refs": [
+            "ai",
+            "wc",
+            "sc"
+          ],
+          "move": "If early requests lack enough context, complement them with a limited pilot."
+        }
+      ]
+    },
+    {
+      "category": "Collective choice and trust",
+      "name": "Audit evidence release",
+      "question": "Should a public audit report detailed findings or counterbalance detail with privacy and misuse risk?",
+      "why": "Accountability can require disclosure without revealing sensitive material.",
+      "risk": true,
+      "poles": [
+        {
+          "name": "Detailed findings",
+          "gloss": "independent scrutiny",
+          "definition": "Publish enough method and outcome detail for meaningful external review.",
+          "reasons": [
+            "Readers can challenge conclusions.",
+            "Comparable reports can reveal repeated failures."
+          ],
+          "refs": [
+            "ai",
+            "pf",
+            "sc"
+          ],
+          "move": "If disclosure exposes people or protected details, provide a safe summary and trusted independent review."
+        },
+        {
+          "name": "Protected detail",
+          "gloss": "tiered transparency",
+          "definition": "Share public conclusions and provide sensitive evidence only to qualified independent reviewers with appropriate controls.",
+          "reasons": [
+            "It limits unnecessary exposure.",
+            "It can protect participants while maintaining oversight."
+          ],
+          "refs": [
+            "ai",
+            "pf",
+            "sc"
+          ],
+          "move": "If restricted review hides material conflicts or errors, increase the public detail safely."
+        }
+      ]
+    },
+    {
+      "category": "Collective choice and trust",
+      "name": "Measuring digital inclusion",
+      "question": "Should an inclusion report lead with connection rates or successful access to essential tasks?",
+      "why": "Availability of infrastructure is distinct from usability and outcome.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Connection rates",
+          "gloss": "population access baseline",
+          "definition": "Start with transparent access estimates when reach is the question.",
+          "reasons": [
+            "They expose large gaps across groups and regions.",
+            "Comparable measures can track changes over time."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "If connection does not yield usable service, put task evidence first."
+        },
+        {
+          "name": "Successful tasks",
+          "gloss": "meaningful access",
+          "definition": "Assess whether people can complete important tasks with their actual resources.",
+          "reasons": [
+            "It captures affordability, access needs and reliability in context.",
+            "It offers a better target for service improvement."
+          ],
+          "refs": [
+            "itu",
+            "wc"
+          ],
+          "move": "Where there is no connectivity measure at all, include it as a first-stage indicator."
+        }
+      ]
+    },
+    {
+      "category": "Collective choice and trust",
+      "name": "Automation benefits review",
+      "question": "Should deployment evaluation focus on gains for users or gains for staff with safeguards for both?",
+      "why": "Time savings can be shifted rather than shared.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "User outcomes",
+          "gloss": "effect on recipients",
+          "definition": "Prioritize accessibility, wait and error outcomes for the people receiving the service.",
+          "reasons": [
+            "A faster internal process can still create burdens for users.",
+            "Outcome changes show what the deployment delivers externally."
+          ],
+          "refs": [
+            "ai",
+            "wc"
+          ],
+          "move": "Serious new staff workload or loss of skilled review would justify a joint focus."
+        },
+        {
+          "name": "Staff outcomes",
+          "gloss": "work conditions",
+          "definition": "Measure staff workload and judgment opportunities alongside service safeguards.",
+          "reasons": [
+            "It identifies hidden review effort.",
+            "Sustainable workflows make accountability more feasible."
+          ],
+          "refs": [
+            "ai",
+            "wc"
+          ],
+          "move": "Evidence that users inherit new burdens would put user outcomes first."
+        }
+      ]
+    },
+    {
+      "category": "Collective choice and trust",
+      "name": "Common ground",
+      "question": "Should technology discussions seek one service model or shared protections across models?",
+      "why": "People can share safeguards while needing different tools or channels.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Common model",
+          "gloss": "coordinated choice",
+          "definition": "Agree on one approach when needs align and independent alternatives remain available.",
+          "reasons": [
+            "Coordination can concentrate support and testing resources.",
+            "A common approach reduces incompatibility."
+          ],
+          "refs": [
+            "ai",
+            "pf",
+            "wc",
+            "sc"
+          ],
+          "move": "Persistent unmet needs would justify different approaches."
+        },
+        {
+          "name": "Shared protections",
+          "gloss": "plural implementation",
+          "definition": "Agree on baseline safeguards and access while allowing different workable tools.",
+          "reasons": [
+            "Different groups can retain autonomy.",
+            "Common criteria still support accountability."
+          ],
+          "refs": [
+            "ai",
+            "pf",
+            "wc",
+            "sc"
+          ],
+          "move": "A critical coordination dependency could justify narrowing the range of implementations."
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "ai": {
+      "citation": "Elham Tabassi, Artificial Intelligence Risk Management Framework 1.0, NIST (2023)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "access": "Full PDF accessible; system context, risk and measurement passages read",
+      "note": "Map, measure, manage and govern. Voluntary risk framework, not impact evaluation."
+    },
+    "pf": {
+      "citation": "NIST, Privacy Framework 1.0 (2020)",
+      "url": "https://www.nist.gov/system/files/documents/2020/01/16/NIST%20Privacy%20Framework_V1.0.pdf",
+      "access": "Full PDF accessible; function overview and related passage inspected",
+      "note": "Data processing activities, organizational risk, lifecycle and control."
+    },
+    "sol": {
+      "citation": "Daniel J. Solove, A Taxonomy of Privacy, University of Pennsylvania Law Review (2006)",
+      "url": "https://zoo.cs.yale.edu/classes/cs457/fall13/SoloveTaxonomy.pdf",
+      "access": "Full legal scholarship PDF available; relevant sections inspected",
+      "note": "Collection, processing, dissemination and invasion are distinct privacy problems."
+    },
+    "wc": {
+      "citation": "W3C, Web Content Accessibility Guidelines 2.2, Recommendation (2024 edition)",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "access": "Full technical standard accessible; overview and criteria inspected",
+      "note": "Perceivability, operability, understandable interfaces, robustness and testable criteria."
+    },
+    "sc": {
+      "citation": "Santa Clara Principles on Transparency and Accountability in Content Moderation, second iteration (2021)",
+      "url": "https://santaclaraprinciples.org/",
+      "access": "Full civil-society principles accessible; transparency, notice and appeal inspected",
+      "note": "Normative recommendations, including cultural competence and aggregate reporting."
+    },
+    "gill": {
+      "citation": "Tarleton Gillespie, Custodians of the Internet, Yale University Press (2018)",
+      "url": "https://yalebooks.yale.edu/book/9780300235029/custodians-of-the-internet/",
+      "access": "Publisher overview only; book not read in full",
+      "note": "Frames moderation as consequential platform governance, not a prevalence source."
+    },
+    "itu": {
+      "citation": "International Telecommunication Union, Facts and Figures 2024, Internet use (2024)",
+      "url": "https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-internet-use/",
+      "access": "Full report chapter accessible; estimates and scope inspected",
+      "note": "Global internet access estimates; connection is not meaningful or equitable access by itself."
+    },
+    "pew": {
+      "citation": "Pew Research Center, Views of data privacy risks, personal data and digital privacy laws in America (2023)",
+      "url": "https://www.pewresearch.org/internet/2023/10/18/views-of-data-privacy-risks-personal-data-and-digital-privacy-laws/",
+      "access": "Full report page accessible; survey results inspected",
+      "note": "U.S. adult self-reports about control over data and privacy concerns."
+    },
+    "teen": {
+      "citation": "Pew Research Center, Teens, Social Media and Technology 2024 (2024)",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/12/PI_2024.12.12_Teens-Social-Media-Tech_REPORT.pdf",
+      "access": "Full report PDF accessible; results and population inspected",
+      "note": "U.S. teen internet and platform use. The data describe frequency, not harm or causation."
+    },
+    "ew": {
+      "citation": "UNITAR and ITU, The Global E-waste Monitor 2024, chapter 3 (2024)",
+      "url": "https://www.itu.int/en/ITU-D/Environment/Documents/Publications/2025/d-gen-e_waste.01-2024-pdf-e.pdf",
+      "access": "Full report PDF accessible; key global estimates inspected",
+      "note": "Generation and formally documented collection and recycling estimated for 2022."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Minimal Data Steward",
+      "kind": "archetype",
+      "about": "Defaults to narrow processing and makes additional uses separately accountable.",
+      "voice": "I start by asking which information this job really needs.",
+      "open": 52,
+      "receptive": "A specified data use with measurable benefit and a clear exit.",
+      "closed": "Vague future purposes that keep information indefinitely.",
+      "emblem": "M3 17l6-10 4 6 3-3 5 7H3z",
+      "ratings": [
+        [
+          95,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ]
+      ]
+    },
+    {
+      "name": "Human Review Advocate",
+      "kind": "archetype",
+      "about": "Values meaningful human authority over consequential automated proposals.",
+      "voice": "I want a person who can explain, change and own the decision.",
+      "open": 63,
+      "receptive": "Bounded low-impact automation with independently measurable results.",
+      "closed": "Calling human approval oversight when the reviewer lacks authority or time.",
+      "emblem": "M4 18h16M6 14l6-8 6 8M12 6v12",
+      "ratings": [
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          0,
+          97
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          71
+        ],
+        [
+          0,
+          71
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Accessible Service Designer",
+      "kind": "archetype",
+      "about": "Prioritizes usable, low-friction access across devices and abilities.",
+      "voice": "I test whether a task is available to the people who actually need it.",
+      "open": 70,
+      "receptive": "Flexible implementations that meet verifiable accessibility goals.",
+      "closed": "Claims of accessibility based on a checklist alone.",
+      "emblem": "M4 7h16M4 12h16M4 17h16M7 4v16M17 4v16",
+      "ratings": [
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          98,
+          0
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ]
+      ]
+    },
+    {
+      "name": "Platform Procedure Defender",
+      "kind": "archetype",
+      "about": "Emphasizes appeal, interpretable rules and accountable enforcement.",
+      "voice": "I want people to understand a decision and have a real way to challenge it.",
+      "open": 61,
+      "receptive": "Fast provisional actions where fairness and reversibility are preserved.",
+      "closed": "Secret durable sanctions with no usable review path.",
+      "emblem": "M12 3l8 9-8 9-8-9zM4 12h16",
+      "ratings": [
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          97
+        ],
+        [
+          0,
+          97
+        ],
+        [
+          0,
+          97
+        ],
+        [
+          0,
+          97
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          93
+        ],
+        [
+          0,
+          93
+        ],
+        [
+          93,
+          0
+        ],
+        [
+          93,
+          0
+        ],
+        [
+          0,
+          93
+        ]
+      ]
+    },
+    {
+      "name": "Selective Digital Adopter",
+      "kind": "archetype",
+      "about": "Adopts useful services while preserving alternatives and discretionary attention.",
+      "voice": "I ask which problems are better solved without another dependency.",
+      "open": 56,
+      "receptive": "Measurable gains that preserve straightforward alternatives.",
+      "closed": "Changes that turn convenience for some into mandatory use for all.",
+      "emblem": "M4 18l4-6 4 4 4-9 4 11M4 18h16",
+      "ratings": [
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          0,
+          96
+        ],
+        [
+          0,
+          96
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          0,
+          79
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ]
+      ]
+    },
+    {
+      "name": "Lifecycle Steward",
+      "kind": "archetype",
+      "about": "Values durable hardware, support continuity and recoverable data.",
+      "voice": "I look at the full lifetime and the cost of moving on.",
+      "open": 59,
+      "receptive": "Replacement where total impact, accessibility or safety evidence supports it.",
+      "closed": "Treating a device or platform as disposable without accounting for downstream costs.",
+      "emblem": "M4 6h16v12H4zM8 10h8M8 14h8",
+      "ratings": [
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          0,
+          75
+        ],
+        [
+          0,
+          75
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          98,
+          0
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          98,
+          0
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          82,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Rina at the Library",
+      "kind": "sample",
+      "about": "A fictional community librarian choosing how patrons can reach local services.",
+      "voice": "I need an accessible route even when a patron has limited connectivity.",
+      "open": 66,
+      "receptive": "Digital workflows with tested assisted and offline paths.",
+      "closed": "Assuming everyone has their own device, account and stable connection.",
+      "emblem": "M3 12l9-8 9 8-9 8zM12 4v16",
+      "ratings": [
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          0,
+          84
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          71
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          71
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          0,
+          98
+        ],
+        [
+          98,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          0,
+          84
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ]
+      ]
+    },
+    {
+      "name": "Alex Coordinating a Forum",
+      "kind": "sample",
+      "about": "A fictional volunteer who wants usable moderation and minimal administrative overhead.",
+      "voice": "I seek rules we can actually follow and explain when someone appeals.",
+      "open": 71,
+      "receptive": "Clear low-impact automation with logged escalation paths.",
+      "closed": "Shifting accountability entirely to a tool or a policy page.",
+      "emblem": "M4 5h6l4 7-4 7H4M20 5h-6l-4 7 4 7h6",
+      "ratings": [
+        [
+          74,
+          0
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          75
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          75,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          0,
+          93
+        ],
+        [
+          93,
+          0
+        ],
+        [
+          0,
+          93
+        ],
+        [
+          93,
+          0
+        ],
+        [
+          0,
+          93
+        ]
+      ]
+    }
+  ]
+}
