@@ -1,0 +1,3257 @@
+{
+  "name": "Dancecapades",
+  "skin": "dancecapades",
+  "domain": "Social partner dance",
+  "meter": "affinity",
+  "about": "Compare the ways partners coordinate, share music and coexist on a social floor. Ratings describe preferences inside mutual consent and venue rules.",
+  "categories": [
+    {
+      "id": "cat-partnership",
+      "name": "Partnership",
+      "subcategories": [
+        {
+          "id": "sub-partnership-1",
+          "name": "Partnership (Role for a song to Frame adjustment)",
+          "topics": [
+            {
+              "id": "dance0001",
+              "name": "Role for a song",
+              "question": "When is a role change most welcome during social dancing?",
+              "poles": [
+                {
+                  "key": "keep-roles-through-song",
+                  "label": "Keep roles through song (Retain each agreed role until the song ends)"
+                },
+                {
+                  "key": "exchange-during-song",
+                  "label": "Exchange during song (Switch after an agreed audible or movement cue)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When is a role change most welcome during social dancing?",
+                "poles": [
+                  {
+                    "label": "Keep roles through song (Retain each agreed role until the song ends)",
+                    "text": "Retain each agreed role until the song ends."
+                  },
+                  {
+                    "label": "Exchange during song (Switch after an agreed audible or movement cue)",
+                    "text": "Switch after an agreed audible or movement cue."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0001",
+              "archetype": "dance-role-explorer"
+            },
+            {
+              "id": "dance0002",
+              "name": "Personal role range",
+              "question": "Which role range is worth cultivating for yourself?",
+              "poles": [
+                {
+                  "key": "cultivate-one-role",
+                  "label": "Cultivate one role (Develop depth in a preferred role)"
+                },
+                {
+                  "key": "learn-both-roles",
+                  "label": "Learn both roles (Develop usable skill in both complementary roles)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which role range is worth cultivating for yourself?",
+                "poles": [
+                  {
+                    "label": "Cultivate one role (Develop depth in a preferred role)",
+                    "text": "Develop depth in a preferred role."
+                  },
+                  {
+                    "label": "Learn both roles (Develop usable skill in both complementary roles)",
+                    "text": "Develop usable skill in both complementary roles."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0002",
+              "archetype": "dance-role-explorer"
+            },
+            {
+              "id": "dance0003",
+              "name": "Response timing",
+              "question": "Where do you prefer to place a response to a clear invitation?",
+              "poles": [
+                {
+                  "key": "prompt-response",
+                  "label": "Prompt response (Answer an understood invitation as it arrives)"
+                },
+                {
+                  "key": "elastic-response",
+                  "label": "Elastic response (Use a brief perceptible delay where the partnership can absorb it)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where do you prefer to place a response to a clear invitation?",
+                "poles": [
+                  {
+                    "label": "Prompt response (Answer an understood invitation as it arrives)",
+                    "text": "Answer an understood invitation as it arrives."
+                  },
+                  {
+                    "label": "Elastic response (Use a brief perceptible delay where the partnership can absorb it)",
+                    "text": "Use a brief perceptible delay where the partnership can absorb it."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0003",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0004",
+              "name": "Contact distance",
+              "question": "What spacing do you prefer once both partners agree?",
+              "poles": [
+                {
+                  "key": "near-frame",
+                  "label": "Near frame (Choose a comfortable close connection)"
+                },
+                {
+                  "key": "open-frame",
+                  "label": "Open frame (Leave a visible gap and room for independent movement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What spacing do you prefer once both partners agree?",
+                "poles": [
+                  {
+                    "label": "Near frame (Choose a comfortable close connection)",
+                    "text": "Choose a comfortable close connection."
+                  },
+                  {
+                    "label": "Open frame (Leave a visible gap and room for independent movement)",
+                    "text": "Leave a visible gap and room for independent movement."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0004",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0005",
+              "name": "Connection tone",
+              "question": "What kind of contact tone do you find easiest to read?",
+              "poles": [
+                {
+                  "key": "light-tone",
+                  "label": "Light tone (Use minimal contact consistent with legibility)"
+                },
+                {
+                  "key": "elastic-tone",
+                  "label": "Elastic tone (Use a steady but yielding connection)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What kind of contact tone do you find easiest to read?",
+                "poles": [
+                  {
+                    "label": "Light tone (Use minimal contact consistent with legibility)",
+                    "text": "Use minimal contact consistent with legibility."
+                  },
+                  {
+                    "label": "Elastic tone (Use a steady but yielding connection)",
+                    "text": "Use a steady but yielding connection."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0005",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0006",
+              "name": "Attention channel",
+              "question": "How do you most like to read a partner when both methods are possible?",
+              "poles": [
+                {
+                  "key": "read-through-contact",
+                  "label": "Read through contact (Attend primarily to changes transmitted through comfortable contact)"
+                },
+                {
+                  "key": "read-through-sight",
+                  "label": "Read through sight (Attend primarily to available visual movement cues)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you most like to read a partner when both methods are possible?",
+                "poles": [
+                  {
+                    "label": "Read through contact (Attend primarily to changes transmitted through comfortable contact)",
+                    "text": "Attend primarily to changes transmitted through comfortable contact."
+                  },
+                  {
+                    "label": "Read through sight (Attend primarily to available visual movement cues)",
+                    "text": "Attend primarily to available visual movement cues."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0006",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0007",
+              "name": "Movement vocabulary",
+              "question": "What vocabulary suits a first dance with someone new?",
+              "poles": [
+                {
+                  "key": "use-widely-shared-steps",
+                  "label": "Use widely shared steps (Start with familiar patterns and transitions)"
+                },
+                {
+                  "key": "try-small-variations-early",
+                  "label": "Try small variations early (Introduce reachable deviations from familiar patterns)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What vocabulary suits a first dance with someone new?",
+                "poles": [
+                  {
+                    "label": "Use widely shared steps (Start with familiar patterns and transitions)",
+                    "text": "Start with familiar patterns and transitions."
+                  },
+                  {
+                    "label": "Try small variations early (Introduce reachable deviations from familiar patterns)",
+                    "text": "Introduce reachable deviations from familiar patterns."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0007",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0008",
+              "name": "Frame adjustment",
+              "question": "What should happen after a partnership movement is unclear?",
+              "poles": [
+                {
+                  "key": "reset-explicitly",
+                  "label": "Reset explicitly (Pause or ask for a clear shared reset)"
+                },
+                {
+                  "key": "repair-in-motion",
+                  "label": "Repair in motion (Simplify while continuing when both are comfortable)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should happen after a partnership movement is unclear?",
+                "poles": [
+                  {
+                    "label": "Reset explicitly (Pause or ask for a clear shared reset)",
+                    "text": "Pause or ask for a clear shared reset."
+                  },
+                  {
+                    "label": "Repair in motion (Simplify while continuing when both are comfortable)",
+                    "text": "Simplify while continuing when both are comfortable."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0008",
+              "archetype": "dance-methodical-learner"
+            }
+          ]
+        },
+        {
+          "id": "sub-partnership-2",
+          "name": "Partnership (Independent expression to Stopping a dance)",
+          "topics": [
+            {
+              "id": "dance0009",
+              "name": "Independent expression",
+              "question": "How much unprompted decoration do you enjoy?",
+              "poles": [
+                {
+                  "key": "keep-shared-motion-central",
+                  "label": "Keep shared motion central (Prefer decoration that remains jointly signaled)"
+                },
+                {
+                  "key": "leave-room-for-individual-accents",
+                  "label": "Leave room for individual accents (Enjoy personal details that fit shared movement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much unprompted decoration do you enjoy?",
+                "poles": [
+                  {
+                    "label": "Keep shared motion central (Prefer decoration that remains jointly signaled)",
+                    "text": "Prefer decoration that remains jointly signaled."
+                  },
+                  {
+                    "label": "Leave room for individual accents (Enjoy personal details that fit shared movement)",
+                    "text": "Enjoy personal details that fit shared movement."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0009",
+              "archetype": "dance-role-explorer"
+            },
+            {
+              "id": "dance0010",
+              "name": "Stopping a dance",
+              "question": "What is your preferred way to stop when comfort changes?",
+              "poles": [
+                {
+                  "key": "say-stop-directly",
+                  "label": "Say stop directly (Use a verbal stop when accessible)"
+                },
+                {
+                  "key": "use-agreed-stop-cue",
+                  "label": "Use agreed stop cue (Use a prearranged signal and disengage as needed)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What is your preferred way to stop when comfort changes?",
+                "poles": [
+                  {
+                    "label": "Say stop directly (Use a verbal stop when accessible)",
+                    "text": "Use a verbal stop when accessible."
+                  },
+                  {
+                    "label": "Use agreed stop cue (Use a prearranged signal and disengage as needed)",
+                    "text": "Use a prearranged signal and disengage as needed."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0010",
+              "archetype": "dance-quiet-connector"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-musical-response",
+      "name": "Musical response",
+      "subcategories": [
+        {
+          "id": "sub-musical-response-1",
+          "name": "Musical response (Beat and phrase to Dynamic range)",
+          "topics": [
+            {
+              "id": "dance0011",
+              "name": "Beat and phrase",
+              "question": "Which musical layer usually anchors your dancing?",
+              "poles": [
+                {
+                  "key": "pulse-anchor",
+                  "label": "Pulse anchor (Keep a clear relationship to underlying beat)"
+                },
+                {
+                  "key": "phrase-anchor",
+                  "label": "Phrase anchor (Organize movement around larger musical sections)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which musical layer usually anchors your dancing?",
+                "poles": [
+                  {
+                    "label": "Pulse anchor (Keep a clear relationship to underlying beat)",
+                    "text": "Keep a clear relationship to underlying beat."
+                  },
+                  {
+                    "label": "Phrase anchor (Organize movement around larger musical sections)",
+                    "text": "Organize movement around larger musical sections."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0011",
+              "archetype": "dance-music-listener"
+            },
+            {
+              "id": "dance0012",
+              "name": "Instrument choice",
+              "question": "Which sound do you attend to when instruments suggest different movement?",
+              "poles": [
+                {
+                  "key": "rhythm-section",
+                  "label": "Rhythm section (Listen principally to steadier rhythmic cues)"
+                },
+                {
+                  "key": "melodic-line",
+                  "label": "Melodic line (Follow shifts in a melodic or vocal line)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which sound do you attend to when instruments suggest different movement?",
+                "poles": [
+                  {
+                    "label": "Rhythm section (Listen principally to steadier rhythmic cues)",
+                    "text": "Listen principally to steadier rhythmic cues."
+                  },
+                  {
+                    "label": "Melodic line (Follow shifts in a melodic or vocal line)",
+                    "text": "Follow shifts in a melodic or vocal line."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0012",
+              "archetype": "dance-music-listener"
+            },
+            {
+              "id": "dance0013",
+              "name": "Pause length",
+              "question": "How long a shared pause feels musically satisfying?",
+              "poles": [
+                {
+                  "key": "brief-punctuation",
+                  "label": "Brief punctuation (Use short pauses with a prompt return)"
+                },
+                {
+                  "key": "sustained-stillness",
+                  "label": "Sustained stillness (Allow a pause to stretch across several beats when comfortable)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How long a shared pause feels musically satisfying?",
+                "poles": [
+                  {
+                    "label": "Brief punctuation (Use short pauses with a prompt return)",
+                    "text": "Use short pauses with a prompt return."
+                  },
+                  {
+                    "label": "Sustained stillness (Allow a pause to stretch across several beats when comfortable)",
+                    "text": "Allow a pause to stretch across several beats when comfortable."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0013",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0014",
+              "name": "Tempo variety",
+              "question": "What tempo pattern would you enjoy over an evening?",
+              "poles": [
+                {
+                  "key": "stable-set",
+                  "label": "Stable set (Prefer a run of music in a familiar tempo range)"
+                },
+                {
+                  "key": "contrasting-set",
+                  "label": "Contrasting set (Prefer deliberate tempo changes across songs)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What tempo pattern would you enjoy over an evening?",
+                "poles": [
+                  {
+                    "label": "Stable set (Prefer a run of music in a familiar tempo range)",
+                    "text": "Prefer a run of music in a familiar tempo range."
+                  },
+                  {
+                    "label": "Contrasting set (Prefer deliberate tempo changes across songs)",
+                    "text": "Prefer deliberate tempo changes across songs."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0014",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0015",
+              "name": "Structure recall",
+              "question": "How much of a track do you like to anticipate?",
+              "poles": [
+                {
+                  "key": "known-track",
+                  "label": "Known track (Use familiarity to prepare for changes)"
+                },
+                {
+                  "key": "unfamiliar-track",
+                  "label": "Unfamiliar track (Enjoy discovering musical changes together)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much of a track do you like to anticipate?",
+                "poles": [
+                  {
+                    "label": "Known track (Use familiarity to prepare for changes)",
+                    "text": "Use familiarity to prepare for changes."
+                  },
+                  {
+                    "label": "Unfamiliar track (Enjoy discovering musical changes together)",
+                    "text": "Enjoy discovering musical changes together."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0015",
+              "archetype": "dance-lineage-steward"
+            },
+            {
+              "id": "dance0016",
+              "name": "Step density",
+              "question": "What movement density feels good over busy music?",
+              "poles": [
+                {
+                  "key": "sparse-response",
+                  "label": "Sparse response (Move selectively when the music is busy)"
+                },
+                {
+                  "key": "dense-response",
+                  "label": "Dense response (Use frequent steps when the pair and floor allow)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What movement density feels good over busy music?",
+                "poles": [
+                  {
+                    "label": "Sparse response (Move selectively when the music is busy)",
+                    "text": "Move selectively when the music is busy."
+                  },
+                  {
+                    "label": "Dense response (Use frequent steps when the pair and floor allow)",
+                    "text": "Use frequent steps when the pair and floor allow."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0016",
+              "archetype": "dance-music-listener"
+            },
+            {
+              "id": "dance0017",
+              "name": "Beat placement",
+              "question": "Where do you enjoy landing in relation to the expected beat?",
+              "poles": [
+                {
+                  "key": "close-alignment",
+                  "label": "Close alignment (Set the shared placement near the audible pulse)"
+                },
+                {
+                  "key": "shared-stretch",
+                  "label": "Shared stretch (Play with agreed push or delay against the pulse)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where do you enjoy landing in relation to the expected beat?",
+                "poles": [
+                  {
+                    "label": "Close alignment (Set the shared placement near the audible pulse)",
+                    "text": "Set the shared placement near the audible pulse."
+                  },
+                  {
+                    "label": "Shared stretch (Play with agreed push or delay against the pulse)",
+                    "text": "Play with agreed push or delay against the pulse."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0017",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0018",
+              "name": "Dynamic range",
+              "question": "What movement dynamics would you enjoy when the music changes energy?",
+              "poles": [
+                {
+                  "key": "keep-movement-compact",
+                  "label": "Keep movement compact (Express changes through timing or texture within a stable scope)"
+                },
+                {
+                  "key": "expand-and-contract",
+                  "label": "Expand and contract (Let agreed movement range vary with sound energy)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What movement dynamics would you enjoy when the music changes energy?",
+                "poles": [
+                  {
+                    "label": "Keep movement compact (Express changes through timing or texture within a stable scope)",
+                    "text": "Express changes through timing or texture within a stable scope."
+                  },
+                  {
+                    "label": "Expand and contract (Let agreed movement range vary with sound energy)",
+                    "text": "Let agreed movement range vary with sound energy."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0018",
+              "archetype": "dance-quiet-connector"
+            }
+          ]
+        },
+        {
+          "id": "sub-musical-response-2",
+          "name": "Musical response (Recorded and live sound to Ending a phrase)",
+          "topics": [
+            {
+              "id": "dance0019",
+              "name": "Recorded and live sound",
+              "question": "Which sound setting do you prefer for social listening?",
+              "poles": [
+                {
+                  "key": "live-musicians",
+                  "label": "Live musicians (Prefer a performance whose timings or accents can change in the room)"
+                },
+                {
+                  "key": "recorded-selections",
+                  "label": "Recorded selections (Prefer recordings selected for the floor)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which sound setting do you prefer for social listening?",
+                "poles": [
+                  {
+                    "label": "Live musicians (Prefer a performance whose timings or accents can change in the room)",
+                    "text": "Prefer a performance whose timings or accents can change in the room."
+                  },
+                  {
+                    "label": "Recorded selections (Prefer recordings selected for the floor)",
+                    "text": "Prefer recordings selected for the floor."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0019",
+              "archetype": "dance-lineage-steward"
+            },
+            {
+              "id": "dance0020",
+              "name": "Ending a phrase",
+              "question": "What way of marking a musical ending do you most enjoy?",
+              "poles": [
+                {
+                  "key": "land-together",
+                  "label": "Land together (Mark the ending with a clearly shared arrival)"
+                },
+                {
+                  "key": "let-the-motion-carry-through",
+                  "label": "Let the motion carry through (Allow momentum across a phrase boundary)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What way of marking a musical ending do you most enjoy?",
+                "poles": [
+                  {
+                    "label": "Land together (Mark the ending with a clearly shared arrival)",
+                    "text": "Mark the ending with a clearly shared arrival."
+                  },
+                  {
+                    "label": "Let the motion carry through (Allow momentum across a phrase boundary)",
+                    "text": "Allow momentum across a phrase boundary."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0020",
+              "archetype": "dance-methodical-learner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-shared-floor",
+      "name": "Shared floor",
+      "subcategories": [
+        {
+          "id": "sub-shared-floor-1",
+          "name": "Shared floor (Travel direction to Recording on the floor)",
+          "topics": [
+            {
+              "id": "dance0021",
+              "name": "Travel direction",
+              "question": "How should couples organize travel on a busy shared floor?",
+              "poles": [
+                {
+                  "key": "common-circulation",
+                  "label": "Common circulation (Prefer an agreed line of travel when the event uses one)"
+                },
+                {
+                  "key": "marked-local-space",
+                  "label": "Marked local space (Prefer bounded local areas for nontraveling styles)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should couples organize travel on a busy shared floor?",
+                "poles": [
+                  {
+                    "label": "Common circulation (Prefer an agreed line of travel when the event uses one)",
+                    "text": "Prefer an agreed line of travel when the event uses one."
+                  },
+                  {
+                    "label": "Marked local space (Prefer bounded local areas for nontraveling styles)",
+                    "text": "Prefer bounded local areas for nontraveling styles."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0021",
+              "archetype": "dance-floor-host"
+            },
+            {
+              "id": "dance0022",
+              "name": "Crowd response",
+              "question": "What do you personally prefer when safe dancing space contracts?",
+              "poles": [
+                {
+                  "key": "shrink-the-dance",
+                  "label": "Shrink the dance (Remain only if bounded low-travel movement is comfortable)"
+                },
+                {
+                  "key": "step-off-and-wait",
+                  "label": "Step off and wait (Leave the active floor when it feels too crowded)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What do you personally prefer when safe dancing space contracts?",
+                "poles": [
+                  {
+                    "label": "Shrink the dance (Remain only if bounded low-travel movement is comfortable)",
+                    "text": "Remain only if bounded low-travel movement is comfortable."
+                  },
+                  {
+                    "label": "Step off and wait (Leave the active floor when it feels too crowded)",
+                    "text": "Leave the active floor when it feels too crowded."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0022",
+              "archetype": "dance-floor-host"
+            },
+            {
+              "id": "dance0023",
+              "name": "Floor entry",
+              "question": "What entry cue feels most reliable where dancers are circulating?",
+              "poles": [
+                {
+                  "key": "look-for-acknowledgment",
+                  "label": "Look for acknowledgment (Seek a perceptible acknowledgment from an approaching couple where practical)"
+                },
+                {
+                  "key": "wait-for-clear-space",
+                  "label": "Wait for clear space (Join only through a visibly sufficient opening)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What entry cue feels most reliable where dancers are circulating?",
+                "poles": [
+                  {
+                    "label": "Look for acknowledgment (Seek a perceptible acknowledgment from an approaching couple where practical)",
+                    "text": "Seek a perceptible acknowledgment from an approaching couple where practical."
+                  },
+                  {
+                    "label": "Wait for clear space (Join only through a visibly sufficient opening)",
+                    "text": "Join only through a visibly sufficient opening."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0023",
+              "archetype": "dance-floor-host"
+            },
+            {
+              "id": "dance0024",
+              "name": "Invitations",
+              "question": "What invitation style works best for you at a social night?",
+              "poles": [
+                {
+                  "key": "direct-question",
+                  "label": "Direct question (Use an audible or accessible direct question)"
+                },
+                {
+                  "key": "opt-in-gesture",
+                  "label": "Opt-in gesture (Use a locally understood gesture a partner can choose to reciprocate)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What invitation style works best for you at a social night?",
+                "poles": [
+                  {
+                    "label": "Direct question (Use an audible or accessible direct question)",
+                    "text": "Use an audible or accessible direct question."
+                  },
+                  {
+                    "label": "Opt-in gesture (Use a locally understood gesture a partner can choose to reciprocate)",
+                    "text": "Use a locally understood gesture a partner can choose to reciprocate."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0024",
+              "archetype": "dance-floor-host"
+            },
+            {
+              "id": "dance0025",
+              "name": "Partner rotation",
+              "question": "What mixing pattern do you prefer at a practice social?",
+              "poles": [
+                {
+                  "key": "rotate-widely",
+                  "label": "Rotate widely (Invite consenting partners from several skill levels)"
+                },
+                {
+                  "key": "work-with-a-few-partners",
+                  "label": "Work with a few partners (Return regularly to a smaller willing group)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What mixing pattern do you prefer at a practice social?",
+                "poles": [
+                  {
+                    "label": "Rotate widely (Invite consenting partners from several skill levels)",
+                    "text": "Invite consenting partners from several skill levels."
+                  },
+                  {
+                    "label": "Work with a few partners (Return regularly to a smaller willing group)",
+                    "text": "Return regularly to a smaller willing group."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0025",
+              "archetype": "dance-role-explorer"
+            },
+            {
+              "id": "dance0026",
+              "name": "Declining politely",
+              "question": "What reply style do you prefer when declining an invitation?",
+              "poles": [
+                {
+                  "key": "brief-clear-decline",
+                  "label": "Brief clear decline (Keep a refusal concise and unambiguous)"
+                },
+                {
+                  "key": "warm-closing-gesture",
+                  "label": "Warm closing gesture (Add a simple cordial gesture or phrase when comfortable)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What reply style do you prefer when declining an invitation?",
+                "poles": [
+                  {
+                    "label": "Brief clear decline (Keep a refusal concise and unambiguous)",
+                    "text": "Keep a refusal concise and unambiguous."
+                  },
+                  {
+                    "label": "Warm closing gesture (Add a simple cordial gesture or phrase when comfortable)",
+                    "text": "Add a simple cordial gesture or phrase when comfortable."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0026",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0027",
+              "name": "Partner familiarity",
+              "question": "What kind of partnership do you most seek at open socials?",
+              "poles": [
+                {
+                  "key": "familiar-partnership",
+                  "label": "Familiar partnership (Prefer partners with established shared cues)"
+                },
+                {
+                  "key": "new-partnerships",
+                  "label": "New partnerships (Prefer dancing with people whose cues are less familiar)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What kind of partnership do you most seek at open socials?",
+                "poles": [
+                  {
+                    "label": "Familiar partnership (Prefer partners with established shared cues)",
+                    "text": "Prefer partners with established shared cues."
+                  },
+                  {
+                    "label": "New partnerships (Prefer dancing with people whose cues are less familiar)",
+                    "text": "Prefer dancing with people whose cues are less familiar."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0027",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0028",
+              "name": "Recording on the floor",
+              "question": "How do you prefer an event to offer opt-in recording?",
+              "poles": [
+                {
+                  "key": "dedicated-recording-area",
+                  "label": "Dedicated recording area (Provide a clearly bounded opt-in place)"
+                },
+                {
+                  "key": "individual-opt-in-clips",
+                  "label": "Individual opt-in clips (Limit filming to specifically arranged clips with a controllable background)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you prefer an event to offer opt-in recording?",
+                "poles": [
+                  {
+                    "label": "Dedicated recording area (Provide a clearly bounded opt-in place)",
+                    "text": "Provide a clearly bounded opt-in place."
+                  },
+                  {
+                    "label": "Individual opt-in clips (Limit filming to specifically arranged clips with a controllable background)",
+                    "text": "Limit filming to specifically arranged clips with a controllable background."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0028",
+              "archetype": "dance-floor-host"
+            }
+          ]
+        },
+        {
+          "id": "sub-shared-floor-2",
+          "name": "Shared floor (Accessibility adaptations to Social evenings)",
+          "topics": [
+            {
+              "id": "dance0029",
+              "name": "Accessibility adaptations",
+              "question": "How should a social make different movement options visible?",
+              "poles": [
+                {
+                  "key": "offer-options-to-everyone",
+                  "label": "Offer options to everyone (Teach equivalent lower-travel or no-contact choices publicly)"
+                },
+                {
+                  "key": "support-individual-planning",
+                  "label": "Support individual planning (Offer voluntary access conversations for tailored changes)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a social make different movement options visible?",
+                "poles": [
+                  {
+                    "label": "Offer options to everyone (Teach equivalent lower-travel or no-contact choices publicly)",
+                    "text": "Teach equivalent lower-travel or no-contact choices publicly."
+                  },
+                  {
+                    "label": "Support individual planning (Offer voluntary access conversations for tailored changes)",
+                    "text": "Offer voluntary access conversations for tailored changes."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0029",
+              "archetype": "dance-floor-host"
+            },
+            {
+              "id": "dance0030",
+              "name": "Social evenings",
+              "question": "What part of a dance night should receive organizational attention?",
+              "poles": [
+                {
+                  "key": "track-floor-flow",
+                  "label": "Track floor flow (Frame evening design around available dancing time and space)"
+                },
+                {
+                  "key": "make-conversation-space",
+                  "label": "Make conversation space (Give non-dancing interactions deliberate space and time)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What part of a dance night should receive organizational attention?",
+                "poles": [
+                  {
+                    "label": "Track floor flow (Frame evening design around available dancing time and space)",
+                    "text": "Frame evening design around available dancing time and space."
+                  },
+                  {
+                    "label": "Make conversation space (Give non-dancing interactions deliberate space and time)",
+                    "text": "Give non-dancing interactions deliberate space and time."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0030",
+              "archetype": "dance-floor-host"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-learning-and-tradition",
+      "name": "Learning and tradition",
+      "subcategories": [
+        {
+          "id": "sub-learning-and-tradition-1",
+          "name": "Learning and tradition (Practice tempo to Terminology)",
+          "topics": [
+            {
+              "id": "dance0031",
+              "name": "Practice tempo",
+              "question": "How do you like to start learning an unfamiliar pattern?",
+              "poles": [
+                {
+                  "key": "start-slowly",
+                  "label": "Start slowly (Begin at a pace with time to notice transfers)"
+                },
+                {
+                  "key": "start-at-workable-song-tempo",
+                  "label": "Start at workable song tempo (Use a comfortable track pace early)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you like to start learning an unfamiliar pattern?",
+                "poles": [
+                  {
+                    "label": "Start slowly (Begin at a pace with time to notice transfers)",
+                    "text": "Begin at a pace with time to notice transfers."
+                  },
+                  {
+                    "label": "Start at workable song tempo (Use a comfortable track pace early)",
+                    "text": "Use a comfortable track pace early."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0031",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0032",
+              "name": "Lesson structure",
+              "question": "How should a teacher first present a new partnered idea?",
+              "poles": [
+                {
+                  "key": "demonstrate-a-pattern",
+                  "label": "Demonstrate a pattern (Offer a repeatable example with identifiable points)"
+                },
+                {
+                  "key": "set-a-small-task",
+                  "label": "Set a small task (Offer an outcome with several acceptable movement solutions)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a teacher first present a new partnered idea?",
+                "poles": [
+                  {
+                    "label": "Demonstrate a pattern (Offer a repeatable example with identifiable points)",
+                    "text": "Offer a repeatable example with identifiable points."
+                  },
+                  {
+                    "label": "Set a small task (Offer an outcome with several acceptable movement solutions)",
+                    "text": "Offer an outcome with several acceptable movement solutions."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0032",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0033",
+              "name": "Feedback timing",
+              "question": "When do you most benefit from invited feedback?",
+              "poles": [
+                {
+                  "key": "in-the-moment",
+                  "label": "In the moment (Accept short correction immediately when appropriate)"
+                },
+                {
+                  "key": "after-a-pass",
+                  "label": "After a pass (Discuss observations after a short uninterrupted trial)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When do you most benefit from invited feedback?",
+                "poles": [
+                  {
+                    "label": "In the moment (Accept short correction immediately when appropriate)",
+                    "text": "Accept short correction immediately when appropriate."
+                  },
+                  {
+                    "label": "After a pass (Discuss observations after a short uninterrupted trial)",
+                    "text": "Discuss observations after a short uninterrupted trial."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0033",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0034",
+              "name": "Learning channel",
+              "question": "How do you prefer a new movement to become intelligible?",
+              "poles": [
+                {
+                  "key": "observe-and-imitate",
+                  "label": "Observe and imitate (Start with a repeatable visual example)"
+                },
+                {
+                  "key": "explain-and-explore",
+                  "label": "Explain and explore (Start with a verbal or tactile explanation by agreement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you prefer a new movement to become intelligible?",
+                "poles": [
+                  {
+                    "label": "Observe and imitate (Start with a repeatable visual example)",
+                    "text": "Start with a repeatable visual example."
+                  },
+                  {
+                    "label": "Explain and explore (Start with a verbal or tactile explanation by agreement)",
+                    "text": "Start with a verbal or tactile explanation by agreement."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0034",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0035",
+              "name": "Practice partners",
+              "question": "Who is most helpful when first using a new idea?",
+              "poles": [
+                {
+                  "key": "practice-with-a-peer",
+                  "label": "Practice with a peer (Work with someone encountering similar difficulty)"
+                },
+                {
+                  "key": "practice-with-a-mentor",
+                  "label": "Practice with a mentor (Work with a consenting participant who already knows the idea)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who is most helpful when first using a new idea?",
+                "poles": [
+                  {
+                    "label": "Practice with a peer (Work with someone encountering similar difficulty)",
+                    "text": "Work with someone encountering similar difficulty."
+                  },
+                  {
+                    "label": "Practice with a mentor (Work with a consenting participant who already knows the idea)",
+                    "text": "Work with a consenting participant who already knows the idea."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0035",
+              "archetype": "dance-methodical-learner"
+            },
+            {
+              "id": "dance0036",
+              "name": "Tradition and hybrid forms",
+              "question": "How do you prefer a historically rooted style to be presented when teaching adaptations?",
+              "poles": [
+                {
+                  "key": "teach-local-lineage-first",
+                  "label": "Teach local lineage first (Name and demonstrate a situated precedent before modifying it)"
+                },
+                {
+                  "key": "start-with-a-named-adaptation",
+                  "label": "Start with a named adaptation (Teach the mixed form with clear acknowledgment of its sources)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you prefer a historically rooted style to be presented when teaching adaptations?",
+                "poles": [
+                  {
+                    "label": "Teach local lineage first (Name and demonstrate a situated precedent before modifying it)",
+                    "text": "Name and demonstrate a situated precedent before modifying it."
+                  },
+                  {
+                    "label": "Start with a named adaptation (Teach the mixed form with clear acknowledgment of its sources)",
+                    "text": "Teach the mixed form with clear acknowledgment of its sources."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0036",
+              "archetype": "dance-lineage-steward"
+            },
+            {
+              "id": "dance0037",
+              "name": "Performance influence",
+              "question": "How should performance ideas enter a social dance practice?",
+              "poles": [
+                {
+                  "key": "social-feel-first",
+                  "label": "Social feel first (Import a staged figure only when shared feel and space permit)"
+                },
+                {
+                  "key": "borrow-performance-phrasing",
+                  "label": "Borrow performance phrasing (Translate selected stage ideas to a usable social scale)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should performance ideas enter a social dance practice?",
+                "poles": [
+                  {
+                    "label": "Social feel first (Import a staged figure only when shared feel and space permit)",
+                    "text": "Import a staged figure only when shared feel and space permit."
+                  },
+                  {
+                    "label": "Borrow performance phrasing (Translate selected stage ideas to a usable social scale)",
+                    "text": "Translate selected stage ideas to a usable social scale."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0037",
+              "archetype": "dance-lineage-steward"
+            },
+            {
+              "id": "dance0038",
+              "name": "Terminology",
+              "question": "What terms for roles feel most useful in class?",
+              "poles": [
+                {
+                  "key": "keep-familiar-role-terms",
+                  "label": "Keep familiar role terms (Use familiar terms while defining initiative and interpretation explicitly)"
+                },
+                {
+                  "key": "use-descriptive-role-terms",
+                  "label": "Use descriptive role terms (Choose terms emphasizing proposed and interpreted movement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What terms for roles feel most useful in class?",
+                "poles": [
+                  {
+                    "label": "Keep familiar role terms (Use familiar terms while defining initiative and interpretation explicitly)",
+                    "text": "Use familiar terms while defining initiative and interpretation explicitly."
+                  },
+                  {
+                    "label": "Use descriptive role terms (Choose terms emphasizing proposed and interpreted movement)",
+                    "text": "Choose terms emphasizing proposed and interpreted movement."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0038",
+              "archetype": "dance-role-explorer"
+            }
+          ]
+        },
+        {
+          "id": "sub-learning-and-tradition-2",
+          "name": "Learning and tradition (Social versus judged performance to Learning goal)",
+          "topics": [
+            {
+              "id": "dance0039",
+              "name": "Social versus judged performance",
+              "question": "What feedback should matter most during training for a social floor?",
+              "poles": [
+                {
+                  "key": "partner-experience",
+                  "label": "Partner experience (Prioritize what the partner can comfortably read and enjoy)"
+                },
+                {
+                  "key": "visible-articulation",
+                  "label": "Visible articulation (Value observable alignment and phrasing as one training instrument)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What feedback should matter most during training for a social floor?",
+                "poles": [
+                  {
+                    "label": "Partner experience (Prioritize what the partner can comfortably read and enjoy)",
+                    "text": "Prioritize what the partner can comfortably read and enjoy."
+                  },
+                  {
+                    "label": "Visible articulation (Value observable alignment and phrasing as one training instrument)",
+                    "text": "Value observable alignment and phrasing as one training instrument."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0039",
+              "archetype": "dance-quiet-connector"
+            },
+            {
+              "id": "dance0040",
+              "name": "Learning goal",
+              "question": "What progress measure feels meaningful to you?",
+              "poles": [
+                {
+                  "key": "broader-repertoire",
+                  "label": "Broader repertoire (Track usable figures and strategies acquired)"
+                },
+                {
+                  "key": "more-adaptation",
+                  "label": "More adaptation (Track how flexibly a few options work across partners and music)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What progress measure feels meaningful to you?",
+                "poles": [
+                  {
+                    "label": "Broader repertoire (Track usable figures and strategies acquired)",
+                    "text": "Track usable figures and strategies acquired."
+                  },
+                  {
+                    "label": "More adaptation (Track how flexibly a few options work across partners and music)",
+                    "text": "Track how flexibly a few options work across partners and music."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/dance-research.md#dance0040",
+              "archetype": "dance-role-explorer"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "dance-music-listener": {
+      "name": "Music Listener",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Dances to changes in recorded and live music with attention to phrase shape.",
+      "skin": "dancecapades",
+      "stack": "Music Listener",
+      "stackKey": "dance-music-listener",
+      "date": "2026",
+      "emblem": "images/emblems/dance-music-listener.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Music Listener",
+        "archetype": "Music Listener",
+        "aboutMe": "I want enough quiet in our movement to notice what the band just did.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 44,
+            "exchange-during-song": -11,
+            "intensity": 44
+          },
+          "dance0002": {
+            "cultivate-one-role": 25,
+            "learn-both-roles": 0,
+            "intensity": 25
+          },
+          "dance0003": {
+            "prompt-response": -14,
+            "elastic-response": 58,
+            "intensity": 58
+          },
+          "dance0004": {
+            "near-frame": 0,
+            "open-frame": 30,
+            "intensity": 30
+          },
+          "dance0005": {
+            "light-tone": 36,
+            "elastic-tone": -9,
+            "intensity": 36
+          },
+          "dance0006": {
+            "read-through-contact": 30,
+            "read-through-sight": 0,
+            "intensity": 30
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 0,
+            "try-small-variations-early": 35,
+            "intensity": 35
+          },
+          "dance0008": {
+            "reset-explicitly": -16,
+            "repair-in-motion": 65,
+            "intensity": 65
+          },
+          "dance0009": {
+            "keep-shared-motion-central": -17,
+            "leave-room-for-individual-accents": 71,
+            "intensity": 71
+          },
+          "dance0010": {
+            "say-stop-directly": 76,
+            "use-agreed-stop-cue": -19,
+            "intensity": 76
+          },
+          "dance0011": {
+            "pulse-anchor": -23,
+            "phrase-anchor": 95,
+            "intensity": 95
+          },
+          "dance0012": {
+            "rhythm-section": -20,
+            "melodic-line": 83,
+            "intensity": 83
+          },
+          "dance0013": {
+            "brief-punctuation": -20,
+            "sustained-stillness": 81,
+            "intensity": 81
+          },
+          "dance0014": {
+            "stable-set": -18,
+            "contrasting-set": 75,
+            "intensity": 75
+          },
+          "dance0015": {
+            "known-track": 66,
+            "unfamiliar-track": -16,
+            "intensity": 66
+          },
+          "dance0016": {
+            "sparse-response": 92,
+            "dense-response": -23,
+            "intensity": 92
+          },
+          "dance0017": {
+            "close-alignment": -18,
+            "shared-stretch": 75,
+            "intensity": 75
+          },
+          "dance0018": {
+            "keep-movement-compact": -15,
+            "expand-and-contract": 61,
+            "intensity": 61
+          },
+          "dance0019": {
+            "live-musicians": 83,
+            "recorded-selections": -20,
+            "intensity": 83
+          },
+          "dance0020": {
+            "land-together": -19,
+            "let-the-motion-carry-through": 78,
+            "intensity": 78
+          },
+          "dance0021": {
+            "common-circulation": 45,
+            "marked-local-space": -11,
+            "intensity": 45
+          },
+          "dance0022": {
+            "shrink-the-dance": 80,
+            "step-off-and-wait": -20,
+            "intensity": 80
+          },
+          "dance0023": {
+            "look-for-acknowledgment": -13,
+            "wait-for-clear-space": 55,
+            "intensity": 55
+          },
+          "dance0024": {
+            "direct-question": 36,
+            "opt-in-gesture": -9,
+            "intensity": 36
+          },
+          "dance0025": {
+            "rotate-widely": -13,
+            "work-with-a-few-partners": 55,
+            "intensity": 55
+          },
+          "dance0026": {
+            "brief-clear-decline": 64,
+            "warm-closing-gesture": -16,
+            "intensity": 64
+          },
+          "dance0027": {
+            "familiar-partnership": 57,
+            "new-partnerships": -14,
+            "intensity": 57
+          },
+          "dance0028": {
+            "dedicated-recording-area": -10,
+            "individual-opt-in-clips": 43,
+            "intensity": 43
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 59,
+            "support-individual-planning": -14,
+            "intensity": 59
+          },
+          "dance0030": {
+            "track-floor-flow": 48,
+            "make-conversation-space": -12,
+            "intensity": 48
+          },
+          "dance0031": {
+            "start-slowly": -11,
+            "start-at-workable-song-tempo": 46,
+            "intensity": 46
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": -15,
+            "set-a-small-task": 61,
+            "intensity": 61
+          },
+          "dance0033": {
+            "in-the-moment": -11,
+            "after-a-pass": 46,
+            "intensity": 46
+          },
+          "dance0034": {
+            "observe-and-imitate": 55,
+            "explain-and-explore": -13,
+            "intensity": 55
+          },
+          "dance0035": {
+            "practice-with-a-peer": 34,
+            "practice-with-a-mentor": 0,
+            "intensity": 34
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 66,
+            "start-with-a-named-adaptation": -16,
+            "intensity": 66
+          },
+          "dance0037": {
+            "social-feel-first": -11,
+            "borrow-performance-phrasing": 45,
+            "intensity": 45
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": 19,
+            "use-descriptive-role-terms": 0,
+            "intensity": 19
+          },
+          "dance0039": {
+            "partner-experience": 74,
+            "visible-articulation": -18,
+            "intensity": 74
+          },
+          "dance0040": {
+            "broader-repertoire": -19,
+            "more-adaptation": 78,
+            "intensity": 78
+          }
+        }
+      }
+    },
+    "dance-quiet-connector": {
+      "name": "Quiet Connector",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Uses small changes of connection and notices when a partner needs space.",
+      "skin": "dancecapades",
+      "stack": "Quiet Connector",
+      "stackKey": "dance-quiet-connector",
+      "date": "2026",
+      "emblem": "images/emblems/dance-quiet-connector.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Quiet Connector",
+        "archetype": "Quiet Connector",
+        "aboutMe": "My preferred dance communicates clearly at a low volume.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 68,
+            "exchange-during-song": -17,
+            "intensity": 68
+          },
+          "dance0002": {
+            "cultivate-one-role": 32,
+            "learn-both-roles": 0,
+            "intensity": 32
+          },
+          "dance0003": {
+            "prompt-response": -20,
+            "elastic-response": 80,
+            "intensity": 80
+          },
+          "dance0004": {
+            "near-frame": 74,
+            "open-frame": -18,
+            "intensity": 74
+          },
+          "dance0005": {
+            "light-tone": 84,
+            "elastic-tone": -21,
+            "intensity": 84
+          },
+          "dance0006": {
+            "read-through-contact": 94,
+            "read-through-sight": 29,
+            "intensity": 94
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 69,
+            "try-small-variations-early": -17,
+            "intensity": 69
+          },
+          "dance0008": {
+            "reset-explicitly": -19,
+            "repair-in-motion": 76,
+            "intensity": 76
+          },
+          "dance0009": {
+            "keep-shared-motion-central": 58,
+            "leave-room-for-individual-accents": -14,
+            "intensity": 58
+          },
+          "dance0010": {
+            "say-stop-directly": 90,
+            "use-agreed-stop-cue": -22,
+            "intensity": 90
+          },
+          "dance0011": {
+            "pulse-anchor": 70,
+            "phrase-anchor": -17,
+            "intensity": 70
+          },
+          "dance0012": {
+            "rhythm-section": 66,
+            "melodic-line": -16,
+            "intensity": 66
+          },
+          "dance0013": {
+            "brief-punctuation": 52,
+            "sustained-stillness": -13,
+            "intensity": 52
+          },
+          "dance0014": {
+            "stable-set": 52,
+            "contrasting-set": -13,
+            "intensity": 52
+          },
+          "dance0015": {
+            "known-track": -15,
+            "unfamiliar-track": 61,
+            "intensity": 61
+          },
+          "dance0016": {
+            "sparse-response": 88,
+            "dense-response": -22,
+            "intensity": 88
+          },
+          "dance0017": {
+            "close-alignment": 42,
+            "shared-stretch": -10,
+            "intensity": 42
+          },
+          "dance0018": {
+            "keep-movement-compact": 95,
+            "expand-and-contract": -23,
+            "intensity": 95
+          },
+          "dance0019": {
+            "live-musicians": 0,
+            "recorded-selections": 29,
+            "intensity": 29
+          },
+          "dance0020": {
+            "land-together": 63,
+            "let-the-motion-carry-through": -15,
+            "intensity": 63
+          },
+          "dance0021": {
+            "common-circulation": 69,
+            "marked-local-space": -17,
+            "intensity": 69
+          },
+          "dance0022": {
+            "shrink-the-dance": -20,
+            "step-off-and-wait": 83,
+            "intensity": 83
+          },
+          "dance0023": {
+            "look-for-acknowledgment": 72,
+            "wait-for-clear-space": -18,
+            "intensity": 72
+          },
+          "dance0024": {
+            "direct-question": 89,
+            "opt-in-gesture": -22,
+            "intensity": 89
+          },
+          "dance0025": {
+            "rotate-widely": -11,
+            "work-with-a-few-partners": 46,
+            "intensity": 46
+          },
+          "dance0026": {
+            "brief-clear-decline": 82,
+            "warm-closing-gesture": -20,
+            "intensity": 82
+          },
+          "dance0027": {
+            "familiar-partnership": 93,
+            "new-partnerships": -23,
+            "intensity": 93
+          },
+          "dance0028": {
+            "dedicated-recording-area": 78,
+            "individual-opt-in-clips": -19,
+            "intensity": 78
+          },
+          "dance0029": {
+            "offer-options-to-everyone": -11,
+            "support-individual-planning": 46,
+            "intensity": 46
+          },
+          "dance0030": {
+            "track-floor-flow": -18,
+            "make-conversation-space": 75,
+            "intensity": 75
+          },
+          "dance0031": {
+            "start-slowly": 89,
+            "start-at-workable-song-tempo": -22,
+            "intensity": 89
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": -13,
+            "set-a-small-task": 52,
+            "intensity": 52
+          },
+          "dance0033": {
+            "in-the-moment": 74,
+            "after-a-pass": -18,
+            "intensity": 74
+          },
+          "dance0034": {
+            "observe-and-imitate": -17,
+            "explain-and-explore": 68,
+            "intensity": 68
+          },
+          "dance0035": {
+            "practice-with-a-peer": 82,
+            "practice-with-a-mentor": -20,
+            "intensity": 82
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 31,
+            "start-with-a-named-adaptation": 0,
+            "intensity": 31
+          },
+          "dance0037": {
+            "social-feel-first": 93,
+            "borrow-performance-phrasing": -23,
+            "intensity": 93
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": -12,
+            "use-descriptive-role-terms": 48,
+            "intensity": 48
+          },
+          "dance0039": {
+            "partner-experience": 95,
+            "visible-articulation": -23,
+            "intensity": 95
+          },
+          "dance0040": {
+            "broader-repertoire": -22,
+            "more-adaptation": 90,
+            "intensity": 90
+          }
+        }
+      }
+    },
+    "dance-role-explorer": {
+      "name": "Role Explorer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Enjoys changing and revisiting role conventions where a partner agrees.",
+      "skin": "dancecapades",
+      "stack": "Role Explorer",
+      "stackKey": "dance-role-explorer",
+      "date": "2026",
+      "emblem": "images/emblems/dance-role-explorer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Role Explorer",
+        "archetype": "Role Explorer",
+        "aboutMe": "I want to be able to answer in either role and name the handoff clearly.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": -23,
+            "exchange-during-song": 95,
+            "intensity": 95
+          },
+          "dance0002": {
+            "cultivate-one-role": -24,
+            "learn-both-roles": 97,
+            "intensity": 97
+          },
+          "dance0003": {
+            "prompt-response": -14,
+            "elastic-response": 58,
+            "intensity": 58
+          },
+          "dance0004": {
+            "near-frame": -15,
+            "open-frame": 62,
+            "intensity": 62
+          },
+          "dance0005": {
+            "light-tone": 0,
+            "elastic-tone": 35,
+            "intensity": 35
+          },
+          "dance0006": {
+            "read-through-contact": -11,
+            "read-through-sight": 44,
+            "intensity": 44
+          },
+          "dance0007": {
+            "use-widely-shared-steps": -22,
+            "try-small-variations-early": 89,
+            "intensity": 89
+          },
+          "dance0008": {
+            "reset-explicitly": 83,
+            "repair-in-motion": -20,
+            "intensity": 83
+          },
+          "dance0009": {
+            "keep-shared-motion-central": -19,
+            "leave-room-for-individual-accents": 78,
+            "intensity": 78
+          },
+          "dance0010": {
+            "say-stop-directly": -17,
+            "use-agreed-stop-cue": 71,
+            "intensity": 71
+          },
+          "dance0011": {
+            "pulse-anchor": -11,
+            "phrase-anchor": 45,
+            "intensity": 45
+          },
+          "dance0012": {
+            "rhythm-section": -13,
+            "melodic-line": 52,
+            "intensity": 52
+          },
+          "dance0013": {
+            "brief-punctuation": -13,
+            "sustained-stillness": 52,
+            "intensity": 52
+          },
+          "dance0014": {
+            "stable-set": -11,
+            "contrasting-set": 45,
+            "intensity": 45
+          },
+          "dance0015": {
+            "known-track": -17,
+            "unfamiliar-track": 70,
+            "intensity": 70
+          },
+          "dance0016": {
+            "sparse-response": -10,
+            "dense-response": 41,
+            "intensity": 41
+          },
+          "dance0017": {
+            "close-alignment": -20,
+            "shared-stretch": 83,
+            "intensity": 83
+          },
+          "dance0018": {
+            "keep-movement-compact": 43,
+            "expand-and-contract": -10,
+            "intensity": 43
+          },
+          "dance0019": {
+            "live-musicians": -11,
+            "recorded-selections": 45,
+            "intensity": 45
+          },
+          "dance0020": {
+            "land-together": -18,
+            "let-the-motion-carry-through": 74,
+            "intensity": 74
+          },
+          "dance0021": {
+            "common-circulation": -11,
+            "marked-local-space": 47,
+            "intensity": 47
+          },
+          "dance0022": {
+            "shrink-the-dance": 71,
+            "step-off-and-wait": -17,
+            "intensity": 71
+          },
+          "dance0023": {
+            "look-for-acknowledgment": -17,
+            "wait-for-clear-space": 71,
+            "intensity": 71
+          },
+          "dance0024": {
+            "direct-question": 62,
+            "opt-in-gesture": -15,
+            "intensity": 62
+          },
+          "dance0025": {
+            "rotate-widely": 94,
+            "work-with-a-few-partners": -23,
+            "intensity": 94
+          },
+          "dance0026": {
+            "brief-clear-decline": -15,
+            "warm-closing-gesture": 61,
+            "intensity": 61
+          },
+          "dance0027": {
+            "familiar-partnership": -21,
+            "new-partnerships": 86,
+            "intensity": 86
+          },
+          "dance0028": {
+            "dedicated-recording-area": -21,
+            "individual-opt-in-clips": 85,
+            "intensity": 85
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 85,
+            "support-individual-planning": -21,
+            "intensity": 85
+          },
+          "dance0030": {
+            "track-floor-flow": -18,
+            "make-conversation-space": 74,
+            "intensity": 74
+          },
+          "dance0031": {
+            "start-slowly": -10,
+            "start-at-workable-song-tempo": 41,
+            "intensity": 41
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": -22,
+            "set-a-small-task": 89,
+            "intensity": 89
+          },
+          "dance0033": {
+            "in-the-moment": -14,
+            "after-a-pass": 58,
+            "intensity": 58
+          },
+          "dance0034": {
+            "observe-and-imitate": -17,
+            "explain-and-explore": 68,
+            "intensity": 68
+          },
+          "dance0035": {
+            "practice-with-a-peer": -19,
+            "practice-with-a-mentor": 76,
+            "intensity": 76
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 0,
+            "start-with-a-named-adaptation": 34,
+            "intensity": 34
+          },
+          "dance0037": {
+            "social-feel-first": -15,
+            "borrow-performance-phrasing": 60,
+            "intensity": 60
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": -23,
+            "use-descriptive-role-terms": 93,
+            "intensity": 93
+          },
+          "dance0039": {
+            "partner-experience": 81,
+            "visible-articulation": -20,
+            "intensity": 81
+          },
+          "dance0040": {
+            "broader-repertoire": -23,
+            "more-adaptation": 94,
+            "intensity": 94
+          }
+        }
+      }
+    },
+    "dance-floor-host": {
+      "name": "Floor Host",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Thinks first about invitation, traffic, access and the social mix.",
+      "skin": "dancecapades",
+      "stack": "Floor Host",
+      "stackKey": "dance-floor-host",
+      "date": "2026",
+      "emblem": "images/emblems/dance-floor-host.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Floor Host",
+        "archetype": "Floor Host",
+        "aboutMe": "I look for the moment when newcomers can see an easy way onto the floor.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 84,
+            "exchange-during-song": -21,
+            "intensity": 84
+          },
+          "dance0002": {
+            "cultivate-one-role": -16,
+            "learn-both-roles": 64,
+            "intensity": 64
+          },
+          "dance0003": {
+            "prompt-response": 62,
+            "elastic-response": -15,
+            "intensity": 62
+          },
+          "dance0004": {
+            "near-frame": -15,
+            "open-frame": 61,
+            "intensity": 61
+          },
+          "dance0005": {
+            "light-tone": 53,
+            "elastic-tone": -13,
+            "intensity": 53
+          },
+          "dance0006": {
+            "read-through-contact": -10,
+            "read-through-sight": 42,
+            "intensity": 42
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 89,
+            "try-small-variations-early": -22,
+            "intensity": 89
+          },
+          "dance0008": {
+            "reset-explicitly": 85,
+            "repair-in-motion": -21,
+            "intensity": 85
+          },
+          "dance0009": {
+            "keep-shared-motion-central": 71,
+            "leave-room-for-individual-accents": -17,
+            "intensity": 71
+          },
+          "dance0010": {
+            "say-stop-directly": -16,
+            "use-agreed-stop-cue": 66,
+            "intensity": 66
+          },
+          "dance0011": {
+            "pulse-anchor": 68,
+            "phrase-anchor": -17,
+            "intensity": 68
+          },
+          "dance0012": {
+            "rhythm-section": 73,
+            "melodic-line": -18,
+            "intensity": 73
+          },
+          "dance0013": {
+            "brief-punctuation": 76,
+            "sustained-stillness": -19,
+            "intensity": 76
+          },
+          "dance0014": {
+            "stable-set": -12,
+            "contrasting-set": 48,
+            "intensity": 48
+          },
+          "dance0015": {
+            "known-track": 0,
+            "unfamiliar-track": 27,
+            "intensity": 27
+          },
+          "dance0016": {
+            "sparse-response": 73,
+            "dense-response": -18,
+            "intensity": 73
+          },
+          "dance0017": {
+            "close-alignment": 61,
+            "shared-stretch": -15,
+            "intensity": 61
+          },
+          "dance0018": {
+            "keep-movement-compact": 92,
+            "expand-and-contract": -23,
+            "intensity": 92
+          },
+          "dance0019": {
+            "live-musicians": 56,
+            "recorded-selections": -14,
+            "intensity": 56
+          },
+          "dance0020": {
+            "land-together": 72,
+            "let-the-motion-carry-through": -18,
+            "intensity": 72
+          },
+          "dance0021": {
+            "common-circulation": 94,
+            "marked-local-space": -23,
+            "intensity": 94
+          },
+          "dance0022": {
+            "shrink-the-dance": -23,
+            "step-off-and-wait": 93,
+            "intensity": 93
+          },
+          "dance0023": {
+            "look-for-acknowledgment": 95,
+            "wait-for-clear-space": -23,
+            "intensity": 95
+          },
+          "dance0024": {
+            "direct-question": 92,
+            "opt-in-gesture": -23,
+            "intensity": 92
+          },
+          "dance0025": {
+            "rotate-widely": 91,
+            "work-with-a-few-partners": -22,
+            "intensity": 91
+          },
+          "dance0026": {
+            "brief-clear-decline": 61,
+            "warm-closing-gesture": -15,
+            "intensity": 61
+          },
+          "dance0027": {
+            "familiar-partnership": -18,
+            "new-partnerships": 75,
+            "intensity": 75
+          },
+          "dance0028": {
+            "dedicated-recording-area": 95,
+            "individual-opt-in-clips": -23,
+            "intensity": 95
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 98,
+            "support-individual-planning": -24,
+            "intensity": 98
+          },
+          "dance0030": {
+            "track-floor-flow": -21,
+            "make-conversation-space": 87,
+            "intensity": 87
+          },
+          "dance0031": {
+            "start-slowly": 77,
+            "start-at-workable-song-tempo": -19,
+            "intensity": 77
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": 57,
+            "set-a-small-task": -14,
+            "intensity": 57
+          },
+          "dance0033": {
+            "in-the-moment": -15,
+            "after-a-pass": 61,
+            "intensity": 61
+          },
+          "dance0034": {
+            "observe-and-imitate": -15,
+            "explain-and-explore": 62,
+            "intensity": 62
+          },
+          "dance0035": {
+            "practice-with-a-peer": -12,
+            "practice-with-a-mentor": 49,
+            "intensity": 49
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 67,
+            "start-with-a-named-adaptation": -16,
+            "intensity": 67
+          },
+          "dance0037": {
+            "social-feel-first": 93,
+            "borrow-performance-phrasing": -23,
+            "intensity": 93
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": -13,
+            "use-descriptive-role-terms": 55,
+            "intensity": 55
+          },
+          "dance0039": {
+            "partner-experience": 86,
+            "visible-articulation": -21,
+            "intensity": 86
+          },
+          "dance0040": {
+            "broader-repertoire": -23,
+            "more-adaptation": 93,
+            "intensity": 93
+          }
+        }
+      }
+    },
+    "dance-lineage-steward": {
+      "name": "Lineage Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Keeps musical and regional sources legible while teaching social forms.",
+      "skin": "dancecapades",
+      "stack": "Lineage Steward",
+      "stackKey": "dance-lineage-steward",
+      "date": "2026",
+      "emblem": "images/emblems/dance-lineage-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Lineage Steward",
+        "archetype": "Lineage Steward",
+        "aboutMe": "I say where I learned this version and why local rules can differ.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 77,
+            "exchange-during-song": -19,
+            "intensity": 77
+          },
+          "dance0002": {
+            "cultivate-one-role": 40,
+            "learn-both-roles": -10,
+            "intensity": 40
+          },
+          "dance0003": {
+            "prompt-response": 51,
+            "elastic-response": -12,
+            "intensity": 51
+          },
+          "dance0004": {
+            "near-frame": 72,
+            "open-frame": -18,
+            "intensity": 72
+          },
+          "dance0005": {
+            "light-tone": -11,
+            "elastic-tone": 45,
+            "intensity": 45
+          },
+          "dance0006": {
+            "read-through-contact": 73,
+            "read-through-sight": -18,
+            "intensity": 73
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 86,
+            "try-small-variations-early": -21,
+            "intensity": 86
+          },
+          "dance0008": {
+            "reset-explicitly": -12,
+            "repair-in-motion": 50,
+            "intensity": 50
+          },
+          "dance0009": {
+            "keep-shared-motion-central": 38,
+            "leave-room-for-individual-accents": -9,
+            "intensity": 38
+          },
+          "dance0010": {
+            "say-stop-directly": 59,
+            "use-agreed-stop-cue": -14,
+            "intensity": 59
+          },
+          "dance0011": {
+            "pulse-anchor": 87,
+            "phrase-anchor": -21,
+            "intensity": 87
+          },
+          "dance0012": {
+            "rhythm-section": -14,
+            "melodic-line": 56,
+            "intensity": 56
+          },
+          "dance0013": {
+            "brief-punctuation": 48,
+            "sustained-stillness": -12,
+            "intensity": 48
+          },
+          "dance0014": {
+            "stable-set": 52,
+            "contrasting-set": -13,
+            "intensity": 52
+          },
+          "dance0015": {
+            "known-track": 92,
+            "unfamiliar-track": -23,
+            "intensity": 92
+          },
+          "dance0016": {
+            "sparse-response": 63,
+            "dense-response": -15,
+            "intensity": 63
+          },
+          "dance0017": {
+            "close-alignment": 48,
+            "shared-stretch": -12,
+            "intensity": 48
+          },
+          "dance0018": {
+            "keep-movement-compact": -10,
+            "expand-and-contract": 40,
+            "intensity": 40
+          },
+          "dance0019": {
+            "live-musicians": 95,
+            "recorded-selections": -23,
+            "intensity": 95
+          },
+          "dance0020": {
+            "land-together": 79,
+            "let-the-motion-carry-through": -19,
+            "intensity": 79
+          },
+          "dance0021": {
+            "common-circulation": 88,
+            "marked-local-space": -22,
+            "intensity": 88
+          },
+          "dance0022": {
+            "shrink-the-dance": 69,
+            "step-off-and-wait": -17,
+            "intensity": 69
+          },
+          "dance0023": {
+            "look-for-acknowledgment": 84,
+            "wait-for-clear-space": -21,
+            "intensity": 84
+          },
+          "dance0024": {
+            "direct-question": -18,
+            "opt-in-gesture": 75,
+            "intensity": 75
+          },
+          "dance0025": {
+            "rotate-widely": -9,
+            "work-with-a-few-partners": 36,
+            "intensity": 36
+          },
+          "dance0026": {
+            "brief-clear-decline": 47,
+            "warm-closing-gesture": -11,
+            "intensity": 47
+          },
+          "dance0027": {
+            "familiar-partnership": 56,
+            "new-partnerships": -14,
+            "intensity": 56
+          },
+          "dance0028": {
+            "dedicated-recording-area": 71,
+            "individual-opt-in-clips": -17,
+            "intensity": 71
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 87,
+            "support-individual-planning": -21,
+            "intensity": 87
+          },
+          "dance0030": {
+            "track-floor-flow": -14,
+            "make-conversation-space": 59,
+            "intensity": 59
+          },
+          "dance0031": {
+            "start-slowly": 64,
+            "start-at-workable-song-tempo": -16,
+            "intensity": 64
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": 83,
+            "set-a-small-task": -20,
+            "intensity": 83
+          },
+          "dance0033": {
+            "in-the-moment": 68,
+            "after-a-pass": -17,
+            "intensity": 68
+          },
+          "dance0034": {
+            "observe-and-imitate": 70,
+            "explain-and-explore": -17,
+            "intensity": 70
+          },
+          "dance0035": {
+            "practice-with-a-peer": -11,
+            "practice-with-a-mentor": 47,
+            "intensity": 47
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 97,
+            "start-with-a-named-adaptation": -24,
+            "intensity": 97
+          },
+          "dance0037": {
+            "social-feel-first": 95,
+            "borrow-performance-phrasing": -23,
+            "intensity": 95
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": 68,
+            "use-descriptive-role-terms": -17,
+            "intensity": 68
+          },
+          "dance0039": {
+            "partner-experience": 79,
+            "visible-articulation": -19,
+            "intensity": 79
+          },
+          "dance0040": {
+            "broader-repertoire": 68,
+            "more-adaptation": -17,
+            "intensity": 68
+          }
+        }
+      }
+    },
+    "dance-methodical-learner": {
+      "name": "Methodical Learner",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Builds comfort by testing a few steps with repeatable conditions and feedback.",
+      "skin": "dancecapades",
+      "stack": "Methodical Learner",
+      "stackKey": "dance-methodical-learner",
+      "date": "2026",
+      "emblem": "images/emblems/dance-methodical-learner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Methodical Learner",
+        "archetype": "Methodical Learner",
+        "aboutMe": "Show me a small part I can practice and tell me if the signal arrives.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 88,
+            "exchange-during-song": -22,
+            "intensity": 88
+          },
+          "dance0002": {
+            "cultivate-one-role": 66,
+            "learn-both-roles": -16,
+            "intensity": 66
+          },
+          "dance0003": {
+            "prompt-response": 80,
+            "elastic-response": -20,
+            "intensity": 80
+          },
+          "dance0004": {
+            "near-frame": -14,
+            "open-frame": 59,
+            "intensity": 59
+          },
+          "dance0005": {
+            "light-tone": -18,
+            "elastic-tone": 74,
+            "intensity": 74
+          },
+          "dance0006": {
+            "read-through-contact": 55,
+            "read-through-sight": -13,
+            "intensity": 55
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 96,
+            "try-small-variations-early": -24,
+            "intensity": 96
+          },
+          "dance0008": {
+            "reset-explicitly": 93,
+            "repair-in-motion": -23,
+            "intensity": 93
+          },
+          "dance0009": {
+            "keep-shared-motion-central": 73,
+            "leave-room-for-individual-accents": -18,
+            "intensity": 73
+          },
+          "dance0010": {
+            "say-stop-directly": 73,
+            "use-agreed-stop-cue": -18,
+            "intensity": 73
+          },
+          "dance0011": {
+            "pulse-anchor": 92,
+            "phrase-anchor": -23,
+            "intensity": 92
+          },
+          "dance0012": {
+            "rhythm-section": 81,
+            "melodic-line": -20,
+            "intensity": 81
+          },
+          "dance0013": {
+            "brief-punctuation": 90,
+            "sustained-stillness": -22,
+            "intensity": 90
+          },
+          "dance0014": {
+            "stable-set": 82,
+            "contrasting-set": -20,
+            "intensity": 82
+          },
+          "dance0015": {
+            "known-track": 82,
+            "unfamiliar-track": -20,
+            "intensity": 82
+          },
+          "dance0016": {
+            "sparse-response": 66,
+            "dense-response": -16,
+            "intensity": 66
+          },
+          "dance0017": {
+            "close-alignment": 89,
+            "shared-stretch": -22,
+            "intensity": 89
+          },
+          "dance0018": {
+            "keep-movement-compact": 85,
+            "expand-and-contract": -21,
+            "intensity": 85
+          },
+          "dance0019": {
+            "live-musicians": -17,
+            "recorded-selections": 69,
+            "intensity": 69
+          },
+          "dance0020": {
+            "land-together": 84,
+            "let-the-motion-carry-through": -21,
+            "intensity": 84
+          },
+          "dance0021": {
+            "common-circulation": -11,
+            "marked-local-space": 46,
+            "intensity": 46
+          },
+          "dance0022": {
+            "shrink-the-dance": -17,
+            "step-off-and-wait": 70,
+            "intensity": 70
+          },
+          "dance0023": {
+            "look-for-acknowledgment": 65,
+            "wait-for-clear-space": -16,
+            "intensity": 65
+          },
+          "dance0024": {
+            "direct-question": 89,
+            "opt-in-gesture": -22,
+            "intensity": 89
+          },
+          "dance0025": {
+            "rotate-widely": -16,
+            "work-with-a-few-partners": 64,
+            "intensity": 64
+          },
+          "dance0026": {
+            "brief-clear-decline": 73,
+            "warm-closing-gesture": -18,
+            "intensity": 73
+          },
+          "dance0027": {
+            "familiar-partnership": -10,
+            "new-partnerships": 42,
+            "intensity": 42
+          },
+          "dance0028": {
+            "dedicated-recording-area": 48,
+            "individual-opt-in-clips": -12,
+            "intensity": 48
+          },
+          "dance0029": {
+            "offer-options-to-everyone": -20,
+            "support-individual-planning": 82,
+            "intensity": 82
+          },
+          "dance0030": {
+            "track-floor-flow": 69,
+            "make-conversation-space": -17,
+            "intensity": 69
+          },
+          "dance0031": {
+            "start-slowly": 96,
+            "start-at-workable-song-tempo": -24,
+            "intensity": 96
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": 93,
+            "set-a-small-task": -23,
+            "intensity": 93
+          },
+          "dance0033": {
+            "in-the-moment": 89,
+            "after-a-pass": -22,
+            "intensity": 89
+          },
+          "dance0034": {
+            "observe-and-imitate": 92,
+            "explain-and-explore": -23,
+            "intensity": 92
+          },
+          "dance0035": {
+            "practice-with-a-peer": -22,
+            "practice-with-a-mentor": 91,
+            "intensity": 91
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 58,
+            "start-with-a-named-adaptation": -14,
+            "intensity": 58
+          },
+          "dance0037": {
+            "social-feel-first": 80,
+            "borrow-performance-phrasing": -20,
+            "intensity": 80
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": 64,
+            "use-descriptive-role-terms": -16,
+            "intensity": 64
+          },
+          "dance0039": {
+            "partner-experience": 83,
+            "visible-articulation": -20,
+            "intensity": 83
+          },
+          "dance0040": {
+            "broader-repertoire": 52,
+            "more-adaptation": -13,
+            "intensity": 52
+          }
+        }
+      }
+    },
+    "dance-ren-at-a-first-practice-social": {
+      "name": "Ren at a first practice social",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional newcomer who asks for an open frame and a basic pattern.",
+      "skin": "dancecapades",
+      "stack": "Ren at a first practice social",
+      "stackKey": "dance-ren-at-a-first-practice-social",
+      "date": "2026",
+      "emblem": "images/emblems/dance-ren-at-a-first-practice-social.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Ren at a first practice social",
+        "archetype": "",
+        "aboutMe": "I want to hear the beat and feel safe enough to try one variation.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": 88,
+            "exchange-during-song": -22,
+            "intensity": 88
+          },
+          "dance0002": {
+            "cultivate-one-role": 45,
+            "learn-both-roles": -11,
+            "intensity": 45
+          },
+          "dance0003": {
+            "prompt-response": 78,
+            "elastic-response": -19,
+            "intensity": 78
+          },
+          "dance0004": {
+            "near-frame": -24,
+            "open-frame": 96,
+            "intensity": 96
+          },
+          "dance0005": {
+            "light-tone": 82,
+            "elastic-tone": -20,
+            "intensity": 82
+          },
+          "dance0006": {
+            "read-through-contact": -18,
+            "read-through-sight": 72,
+            "intensity": 72
+          },
+          "dance0007": {
+            "use-widely-shared-steps": 97,
+            "try-small-variations-early": -24,
+            "intensity": 97
+          },
+          "dance0008": {
+            "reset-explicitly": 91,
+            "repair-in-motion": -22,
+            "intensity": 91
+          },
+          "dance0009": {
+            "keep-shared-motion-central": 64,
+            "leave-room-for-individual-accents": -16,
+            "intensity": 64
+          },
+          "dance0010": {
+            "say-stop-directly": 93,
+            "use-agreed-stop-cue": 37,
+            "intensity": 93
+          },
+          "dance0011": {
+            "pulse-anchor": 96,
+            "phrase-anchor": -24,
+            "intensity": 96
+          },
+          "dance0012": {
+            "rhythm-section": 89,
+            "melodic-line": 55,
+            "intensity": 89
+          },
+          "dance0013": {
+            "brief-punctuation": 81,
+            "sustained-stillness": -20,
+            "intensity": 81
+          },
+          "dance0014": {
+            "stable-set": 63,
+            "contrasting-set": -15,
+            "intensity": 63
+          },
+          "dance0015": {
+            "known-track": 72,
+            "unfamiliar-track": -18,
+            "intensity": 72
+          },
+          "dance0016": {
+            "sparse-response": 94,
+            "dense-response": -23,
+            "intensity": 94
+          },
+          "dance0017": {
+            "close-alignment": 94,
+            "shared-stretch": -23,
+            "intensity": 94
+          },
+          "dance0018": {
+            "keep-movement-compact": 93,
+            "expand-and-contract": -23,
+            "intensity": 93
+          },
+          "dance0019": {
+            "live-musicians": -13,
+            "recorded-selections": 55,
+            "intensity": 55
+          },
+          "dance0020": {
+            "land-together": 83,
+            "let-the-motion-carry-through": -20,
+            "intensity": 83
+          },
+          "dance0021": {
+            "common-circulation": -15,
+            "marked-local-space": 61,
+            "intensity": 61
+          },
+          "dance0022": {
+            "shrink-the-dance": -23,
+            "step-off-and-wait": 95,
+            "intensity": 95
+          },
+          "dance0023": {
+            "look-for-acknowledgment": -18,
+            "wait-for-clear-space": 72,
+            "intensity": 72
+          },
+          "dance0024": {
+            "direct-question": 98,
+            "opt-in-gesture": -24,
+            "intensity": 98
+          },
+          "dance0025": {
+            "rotate-widely": 53,
+            "work-with-a-few-partners": -13,
+            "intensity": 53
+          },
+          "dance0026": {
+            "brief-clear-decline": 92,
+            "warm-closing-gesture": -23,
+            "intensity": 92
+          },
+          "dance0027": {
+            "familiar-partnership": -13,
+            "new-partnerships": 54,
+            "intensity": 54
+          },
+          "dance0028": {
+            "dedicated-recording-area": 86,
+            "individual-opt-in-clips": -21,
+            "intensity": 86
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 98,
+            "support-individual-planning": -24,
+            "intensity": 98
+          },
+          "dance0030": {
+            "track-floor-flow": -20,
+            "make-conversation-space": 83,
+            "intensity": 83
+          },
+          "dance0031": {
+            "start-slowly": 98,
+            "start-at-workable-song-tempo": -24,
+            "intensity": 98
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": 93,
+            "set-a-small-task": -23,
+            "intensity": 93
+          },
+          "dance0033": {
+            "in-the-moment": 88,
+            "after-a-pass": -22,
+            "intensity": 88
+          },
+          "dance0034": {
+            "observe-and-imitate": 82,
+            "explain-and-explore": -20,
+            "intensity": 82
+          },
+          "dance0035": {
+            "practice-with-a-peer": -22,
+            "practice-with-a-mentor": 91,
+            "intensity": 91
+          },
+          "dance0036": {
+            "teach-local-lineage-first": 65,
+            "start-with-a-named-adaptation": -16,
+            "intensity": 65
+          },
+          "dance0037": {
+            "social-feel-first": 91,
+            "borrow-performance-phrasing": -22,
+            "intensity": 91
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": -16,
+            "use-descriptive-role-terms": 66,
+            "intensity": 66
+          },
+          "dance0039": {
+            "partner-experience": 95,
+            "visible-articulation": -23,
+            "intensity": 95
+          },
+          "dance0040": {
+            "broader-repertoire": -20,
+            "more-adaptation": 82,
+            "intensity": 82
+          }
+        }
+      }
+    },
+    "dance-sal-at-the-late-set": {
+      "name": "Sal at the late set",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional experienced dancer who chooses flexible roles and quiet musical phrasing.",
+      "skin": "dancecapades",
+      "stack": "Sal at the late set",
+      "stackKey": "dance-sal-at-the-late-set",
+      "date": "2026",
+      "emblem": "images/emblems/dance-sal-at-the-late-set.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Sal at the late set",
+        "archetype": "",
+        "aboutMe": "I enjoy a role switch to a familiar recording when we both see it coming.",
+        "skin": "dancecapades",
+        "ratings": {
+          "dance0001": {
+            "keep-roles-through-song": -21,
+            "exchange-during-song": 84,
+            "intensity": 84
+          },
+          "dance0002": {
+            "cultivate-one-role": -23,
+            "learn-both-roles": 93,
+            "intensity": 93
+          },
+          "dance0003": {
+            "prompt-response": -16,
+            "elastic-response": 65,
+            "intensity": 65
+          },
+          "dance0004": {
+            "near-frame": 54,
+            "open-frame": -13,
+            "intensity": 54
+          },
+          "dance0005": {
+            "light-tone": 52,
+            "elastic-tone": -13,
+            "intensity": 52
+          },
+          "dance0006": {
+            "read-through-contact": 65,
+            "read-through-sight": -16,
+            "intensity": 65
+          },
+          "dance0007": {
+            "use-widely-shared-steps": -15,
+            "try-small-variations-early": 61,
+            "intensity": 61
+          },
+          "dance0008": {
+            "reset-explicitly": -16,
+            "repair-in-motion": 64,
+            "intensity": 64
+          },
+          "dance0009": {
+            "keep-shared-motion-central": -21,
+            "leave-room-for-individual-accents": 84,
+            "intensity": 84
+          },
+          "dance0010": {
+            "say-stop-directly": -13,
+            "use-agreed-stop-cue": 53,
+            "intensity": 53
+          },
+          "dance0011": {
+            "pulse-anchor": -22,
+            "phrase-anchor": 88,
+            "intensity": 88
+          },
+          "dance0012": {
+            "rhythm-section": -19,
+            "melodic-line": 79,
+            "intensity": 79
+          },
+          "dance0013": {
+            "brief-punctuation": -23,
+            "sustained-stillness": 95,
+            "intensity": 95
+          },
+          "dance0014": {
+            "stable-set": -18,
+            "contrasting-set": 74,
+            "intensity": 74
+          },
+          "dance0015": {
+            "known-track": 89,
+            "unfamiliar-track": -22,
+            "intensity": 89
+          },
+          "dance0016": {
+            "sparse-response": 90,
+            "dense-response": -22,
+            "intensity": 90
+          },
+          "dance0017": {
+            "close-alignment": -20,
+            "shared-stretch": 82,
+            "intensity": 82
+          },
+          "dance0018": {
+            "keep-movement-compact": 94,
+            "expand-and-contract": -23,
+            "intensity": 94
+          },
+          "dance0019": {
+            "live-musicians": -18,
+            "recorded-selections": 72,
+            "intensity": 72
+          },
+          "dance0020": {
+            "land-together": -18,
+            "let-the-motion-carry-through": 72,
+            "intensity": 72
+          },
+          "dance0021": {
+            "common-circulation": 76,
+            "marked-local-space": -19,
+            "intensity": 76
+          },
+          "dance0022": {
+            "shrink-the-dance": 94,
+            "step-off-and-wait": -23,
+            "intensity": 94
+          },
+          "dance0023": {
+            "look-for-acknowledgment": 87,
+            "wait-for-clear-space": -21,
+            "intensity": 87
+          },
+          "dance0024": {
+            "direct-question": 81,
+            "opt-in-gesture": -20,
+            "intensity": 81
+          },
+          "dance0025": {
+            "rotate-widely": -17,
+            "work-with-a-few-partners": 68,
+            "intensity": 68
+          },
+          "dance0026": {
+            "brief-clear-decline": 68,
+            "warm-closing-gesture": -17,
+            "intensity": 68
+          },
+          "dance0027": {
+            "familiar-partnership": 91,
+            "new-partnerships": -22,
+            "intensity": 91
+          },
+          "dance0028": {
+            "dedicated-recording-area": 87,
+            "individual-opt-in-clips": -21,
+            "intensity": 87
+          },
+          "dance0029": {
+            "offer-options-to-everyone": 62,
+            "support-individual-planning": -15,
+            "intensity": 62
+          },
+          "dance0030": {
+            "track-floor-flow": -14,
+            "make-conversation-space": 58,
+            "intensity": 58
+          },
+          "dance0031": {
+            "start-slowly": -19,
+            "start-at-workable-song-tempo": 78,
+            "intensity": 78
+          },
+          "dance0032": {
+            "demonstrate-a-pattern": -18,
+            "set-a-small-task": 75,
+            "intensity": 75
+          },
+          "dance0033": {
+            "in-the-moment": -17,
+            "after-a-pass": 69,
+            "intensity": 69
+          },
+          "dance0034": {
+            "observe-and-imitate": -17,
+            "explain-and-explore": 70,
+            "intensity": 70
+          },
+          "dance0035": {
+            "practice-with-a-peer": 47,
+            "practice-with-a-mentor": -11,
+            "intensity": 47
+          },
+          "dance0036": {
+            "teach-local-lineage-first": -15,
+            "start-with-a-named-adaptation": 63,
+            "intensity": 63
+          },
+          "dance0037": {
+            "social-feel-first": 89,
+            "borrow-performance-phrasing": -22,
+            "intensity": 89
+          },
+          "dance0038": {
+            "keep-familiar-role-terms": -19,
+            "use-descriptive-role-terms": 78,
+            "intensity": 78
+          },
+          "dance0039": {
+            "partner-experience": 93,
+            "visible-articulation": -23,
+            "intensity": 93
+          },
+          "dance0040": {
+            "broader-repertoire": -22,
+            "more-adaptation": 90,
+            "intensity": 90
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "story",
+    "output": "story",
+    "explicitness": "none",
+    "panel": "story",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an indaba in story form about a social dance or practice session that makes partnership choices observable.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Let partners set the contact, space and variation they are comfortable with.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "story",
+    "output": "story",
+    "explicitness": "none",
+    "panel": "story",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a social dance or practice session that makes partnership choices observable using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Let partners set the contact, space and variation they are comfortable with.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

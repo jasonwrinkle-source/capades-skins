@@ -1,0 +1,5519 @@
+{
+  "name": "Vocacapades",
+  "skin": "vocacapades",
+  "domain": "Work and vocation",
+  "meter": "priority",
+  "about": "A map of what people seek through paid and unpaid work, how they build careers, and what conditions make worthwhile work possible.",
+  "categories": [
+    {
+      "id": "cat-reasons-to-work",
+      "name": "Reasons to work",
+      "subcategories": [
+        {
+          "id": "sub-reasons-to-work-1",
+          "name": "Reasons to work (Work orientation to Craft satisfaction)",
+          "topics": [
+            {
+              "id": "voca0001",
+              "name": "Work orientation",
+              "question": "What should principally justify a sustainable job?",
+              "poles": [
+                {
+                  "key": "livelihood",
+                  "label": "Livelihood (income and security)"
+                },
+                {
+                  "key": "career",
+                  "label": "Career (advancement)"
+                },
+                {
+                  "key": "calling",
+                  "label": "Calling (valuable activity)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should principally justify a sustainable job?",
+                "poles": [
+                  {
+                    "label": "Livelihood (income and security)",
+                    "text": "Work chiefly supports the rest of life"
+                  },
+                  {
+                    "label": "Career (advancement)",
+                    "text": "Work chiefly develops a trajectory"
+                  },
+                  {
+                    "label": "Calling (valuable activity)",
+                    "text": "Work chiefly expresses worthwhile purpose"
+                  }
+                ]
+              },
+              "glyph": "M12 4 21 20H3Z",
+              "glyphLabel": "3 positions",
+              "risk": false,
+              "widget": "triangle",
+              "source": "../research/voca-research.md#voca0001",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0002",
+              "name": "Location of meaning",
+              "question": "Where should a worker seek meaning when a job is tolerable but unfulfilling?",
+              "poles": [
+                {
+                  "key": "inside-work",
+                  "label": "Inside work (shape the role)"
+                },
+                {
+                  "key": "outside-work",
+                  "label": "Outside work (protect other pursuits)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where should a worker seek meaning when a job is tolerable but unfulfilling?",
+                "poles": [
+                  {
+                    "label": "Inside work (shape the role)",
+                    "text": "Seek meaningful tasks within paid work"
+                  },
+                  {
+                    "label": "Outside work (protect other pursuits)",
+                    "text": "Seek meaning in nonwork relationships or projects"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0002",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0003",
+              "name": "Calling source",
+              "question": "Where should a felt vocation draw authority?",
+              "poles": [
+                {
+                  "key": "chosen-commitment",
+                  "label": "Chosen commitment (internal endorsement)"
+                },
+                {
+                  "key": "claim-from-others",
+                  "label": "Claim from others (respond to need)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where should a felt vocation draw authority?",
+                "poles": [
+                  {
+                    "label": "Chosen commitment (internal endorsement)",
+                    "text": "Endorse a pursuit through reflective choice"
+                  },
+                  {
+                    "label": "Claim from others (respond to need)",
+                    "text": "Treat community needs as a source of a call"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0003",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0004",
+              "name": "Purpose and pay",
+              "question": "Which principle should govern compensation in meaningful jobs?",
+              "poles": [
+                {
+                  "key": "pay-floor",
+                  "label": "Pay floor (protect material needs)"
+                },
+                {
+                  "key": "voluntary-tradeoff",
+                  "label": "Voluntary tradeoff (choose an affordable sacrifice)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which principle should govern compensation in meaningful jobs?",
+                "poles": [
+                  {
+                    "label": "Pay floor (protect material needs)",
+                    "text": "Apply a pay threshold regardless of purpose"
+                  },
+                  {
+                    "label": "Voluntary tradeoff (choose an affordable sacrifice)",
+                    "text": "Permit a bounded pay sacrifice by choice"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0004",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0005",
+              "name": "Success referent",
+              "question": "Whose comparison should govern a career review?",
+              "poles": [
+                {
+                  "key": "own-trajectory",
+                  "label": "Own trajectory (compare with prior goals)"
+                },
+                {
+                  "key": "peer-benchmark",
+                  "label": "Peer benchmark (compare with a reference group)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Whose comparison should govern a career review?",
+                "poles": [
+                  {
+                    "label": "Own trajectory (compare with prior goals)",
+                    "text": "Evaluate progress in relation to self-defined goals"
+                  },
+                  {
+                    "label": "Peer benchmark (compare with a reference group)",
+                    "text": "Benchmark progress against relevant peers"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0005",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0006",
+              "name": "Career horizon",
+              "question": "How far ahead should a worker plan in an unstable field?",
+              "poles": [
+                {
+                  "key": "short-cycles",
+                  "label": "Short cycles (revise often)"
+                },
+                {
+                  "key": "long-commitment",
+                  "label": "Long commitment (build cumulative capability)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How far ahead should a worker plan in an unstable field?",
+                "poles": [
+                  {
+                    "label": "Short cycles (revise often)",
+                    "text": "Set near-term experiments with review points"
+                  },
+                  {
+                    "label": "Long commitment (build cumulative capability)",
+                    "text": "Commit to investments whose returns require time"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0006",
+              "archetype": "voca-craft-steward"
+            },
+            {
+              "id": "voca0007",
+              "name": "Contribution focus",
+              "question": "What should count first when meaningful work serves others?",
+              "poles": [
+                {
+                  "key": "direct-service",
+                  "label": "Direct service (visible recipients)"
+                },
+                {
+                  "key": "system-contribution",
+                  "label": "System contribution (upstream effects)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should count first when meaningful work serves others?",
+                "poles": [
+                  {
+                    "label": "Direct service (visible recipients)",
+                    "text": "Favor face-to-face outcomes"
+                  },
+                  {
+                    "label": "System contribution (upstream effects)",
+                    "text": "Favor durable improvements to systems"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0007",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0008",
+              "name": "Craft satisfaction",
+              "question": "What should a worker protect when quality and variety compete?",
+              "poles": [
+                {
+                  "key": "mastery",
+                  "label": "Mastery (repeat and refine)"
+                },
+                {
+                  "key": "variety",
+                  "label": "Variety (expand repertoire)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should a worker protect when quality and variety compete?",
+                "poles": [
+                  {
+                    "label": "Mastery (repeat and refine)",
+                    "text": "Prefer increasing control over a craft"
+                  },
+                  {
+                    "label": "Variety (expand repertoire)",
+                    "text": "Prefer rotating among meaningful challenges"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0008",
+              "archetype": "voca-craft-steward"
+            }
+          ]
+        },
+        {
+          "id": "sub-reasons-to-work-2",
+          "name": "Reasons to work (Identity centrality to Ambition standard)",
+          "topics": [
+            {
+              "id": "voca0009",
+              "name": "Identity centrality",
+              "question": "How central should occupation be to self-description?",
+              "poles": [
+                {
+                  "key": "central-identity",
+                  "label": "Central identity (integrate work and self)"
+                },
+                {
+                  "key": "plural-identity",
+                  "label": "Plural identity (keep several anchors)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How central should occupation be to self-description?",
+                "poles": [
+                  {
+                    "label": "Central identity (integrate work and self)",
+                    "text": "Let profession organize major commitments"
+                  },
+                  {
+                    "label": "Plural identity (keep several anchors)",
+                    "text": "Ground identity in multiple roles"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0009",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0010",
+              "name": "Ambition standard",
+              "question": "What level of aspiration should guide career choices?",
+              "poles": [
+                {
+                  "key": "sufficiency",
+                  "label": "Sufficiency (define enough)"
+                },
+                {
+                  "key": "stretch",
+                  "label": "Stretch (pursue substantial growth)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What level of aspiration should guide career choices?",
+                "poles": [
+                  {
+                    "label": "Sufficiency (define enough)",
+                    "text": "Aim for a sustainable threshold"
+                  },
+                  {
+                    "label": "Stretch (pursue substantial growth)",
+                    "text": "Choose challenges beyond current competence"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0010",
+              "archetype": "voca-boundary-keeper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-access-and-opportunity",
+      "name": "Access and opportunity",
+      "subcategories": [
+        {
+          "id": "sub-access-and-opportunity-1",
+          "name": "Access and opportunity (Career entry to Mobility strategy)",
+          "topics": [
+            {
+              "id": "voca0011",
+              "name": "Career entry",
+              "question": "How should an early-career entrant demonstrate ability?",
+              "poles": [
+                {
+                  "key": "credential",
+                  "label": "Credential (recognized preparation)"
+                },
+                {
+                  "key": "demonstration",
+                  "label": "Demonstration (assessed work)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should an early-career entrant demonstrate ability?",
+                "poles": [
+                  {
+                    "label": "Credential (recognized preparation)",
+                    "text": "Prioritize qualifications with accepted standards"
+                  },
+                  {
+                    "label": "Demonstration (assessed work)",
+                    "text": "Prioritize work samples assessed against transparent criteria"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0011",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0012",
+              "name": "Transition funding",
+              "question": "What should support a transition requiring unpaid learning?",
+              "poles": [
+                {
+                  "key": "individual-buffer",
+                  "label": "Individual buffer (save for a switch)"
+                },
+                {
+                  "key": "pooled-support",
+                  "label": "Pooled support (fund access together)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should support a transition requiring unpaid learning?",
+                "poles": [
+                  {
+                    "label": "Individual buffer (save for a switch)",
+                    "text": "Rely on a personally funded transition"
+                  },
+                  {
+                    "label": "Pooled support (fund access together)",
+                    "text": "Use fellowships, benefits, or public support"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0012",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0013",
+              "name": "Mentoring channel",
+              "question": "Which relationship should a new entrant seek first?",
+              "poles": [
+                {
+                  "key": "skill-mentor",
+                  "label": "Skill mentor (feedback and coaching)"
+                },
+                {
+                  "key": "sponsor",
+                  "label": "Sponsor (active advocacy)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which relationship should a new entrant seek first?",
+                "poles": [
+                  {
+                    "label": "Skill mentor (feedback and coaching)",
+                    "text": "Find someone who improves performance"
+                  },
+                  {
+                    "label": "Sponsor (active advocacy)",
+                    "text": "Find someone who will nominate or recommend"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0013",
+              "archetype": "voca-craft-steward"
+            },
+            {
+              "id": "voca0014",
+              "name": "Recruitment channel",
+              "question": "How should candidates enter consideration for scarce roles?",
+              "poles": [
+                {
+                  "key": "open-call",
+                  "label": "Open call (public search)"
+                },
+                {
+                  "key": "referral-lead",
+                  "label": "Referral lead (trusted introduction)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should candidates enter consideration for scarce roles?",
+                "poles": [
+                  {
+                    "label": "Open call (public search)",
+                    "text": "Publish vacancies and assess applicants on stated criteria"
+                  },
+                  {
+                    "label": "Referral lead (trusted introduction)",
+                    "text": "Use referrals to discover qualified candidates"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0014",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0015",
+              "name": "Career choice under constraint",
+              "question": "Where should an adviser begin when options are scarce?",
+              "poles": [
+                {
+                  "key": "immediate-agency",
+                  "label": "Immediate agency (act within available choices)"
+                },
+                {
+                  "key": "constraint-removal",
+                  "label": "Constraint removal (change the choice set)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where should an adviser begin when options are scarce?",
+                "poles": [
+                  {
+                    "label": "Immediate agency (act within available choices)",
+                    "text": "Start with feasible actions now"
+                  },
+                  {
+                    "label": "Constraint removal (change the choice set)",
+                    "text": "Start with childcare, discrimination, transport, or institutional barriers"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0015",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0016",
+              "name": "Unpaid contribution",
+              "question": "How should unpaid care or community work count in career review?",
+              "poles": [
+                {
+                  "key": "recognize-capability",
+                  "label": "Recognize capability (include transferable labor)"
+                },
+                {
+                  "key": "role-specific-proof",
+                  "label": "Role-specific proof (verify target tasks)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should unpaid care or community work count in career review?",
+                "poles": [
+                  {
+                    "label": "Recognize capability (include transferable labor)",
+                    "text": "Treat unpaid work as possible skill evidence"
+                  },
+                  {
+                    "label": "Role-specific proof (verify target tasks)",
+                    "text": "Require direct evidence for role-specific responsibilities"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0016",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0017",
+              "name": "Job search signal",
+              "question": "How should a candidate assess a prospective role?",
+              "poles": [
+                {
+                  "key": "stated-terms",
+                  "label": "Stated terms (inspect formal commitments)"
+                },
+                {
+                  "key": "worker-testimony",
+                  "label": "Worker testimony (inspect lived conditions)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a candidate assess a prospective role?",
+                "poles": [
+                  {
+                    "label": "Stated terms (inspect formal commitments)",
+                    "text": "Emphasize written pay, duties, and guarantees"
+                  },
+                  {
+                    "label": "Worker testimony (inspect lived conditions)",
+                    "text": "Ask people who perform comparable work"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0017",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0018",
+              "name": "Mobility strategy",
+              "question": "Where should a worker first look for a better role?",
+              "poles": [
+                {
+                  "key": "internal-transfer",
+                  "label": "Internal transfer (use firm knowledge)"
+                },
+                {
+                  "key": "external-search",
+                  "label": "External search (test wider options)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where should a worker first look for a better role?",
+                "poles": [
+                  {
+                    "label": "Internal transfer (use firm knowledge)",
+                    "text": "Pursue a role in a familiar organization"
+                  },
+                  {
+                    "label": "External search (test wider options)",
+                    "text": "Search beyond the current organization"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0018",
+              "archetype": "voca-career-option-builder"
+            }
+          ]
+        },
+        {
+          "id": "sub-access-and-opportunity-2",
+          "name": "Access and opportunity (Training support to Career pause)",
+          "topics": [
+            {
+              "id": "voca0019",
+              "name": "Training support",
+              "question": "Who should finance training needed for evolving job tasks?",
+              "poles": [
+                {
+                  "key": "worker-directed",
+                  "label": "Worker-directed (portable learning)"
+                },
+                {
+                  "key": "employer-funded",
+                  "label": "Employer-funded (organizational investment)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should finance training needed for evolving job tasks?",
+                "poles": [
+                  {
+                    "label": "Worker-directed (portable learning)",
+                    "text": "Give workers control over transferable training choices"
+                  },
+                  {
+                    "label": "Employer-funded (organizational investment)",
+                    "text": "Require employers to fund training they need"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0019",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0020",
+              "name": "Career pause",
+              "question": "What should guide reentry after an extended pause?",
+              "poles": [
+                {
+                  "key": "current-assessment",
+                  "label": "Current assessment (test present capability)"
+                },
+                {
+                  "key": "continuity-credit",
+                  "label": "Continuity credit (recognize durable expertise)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should guide reentry after an extended pause?",
+                "poles": [
+                  {
+                    "label": "Current assessment (test present capability)",
+                    "text": "Use a focused assessment for time-sensitive skills"
+                  },
+                  {
+                    "label": "Continuity credit (recognize durable expertise)",
+                    "text": "Credit prior experience and provide reorientation"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0020",
+              "archetype": "voca-craft-steward"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-design-of-daily-work",
+      "name": "Design of daily work",
+      "subcategories": [
+        {
+          "id": "sub-design-of-daily-work-1",
+          "name": "Design of daily work (Autonomy scope to Task allocation)",
+          "topics": [
+            {
+              "id": "voca0021",
+              "name": "Autonomy scope",
+              "question": "Who should decide how routine work is carried out?",
+              "poles": [
+                {
+                  "key": "local-discretion",
+                  "label": "Local discretion (let practitioners adapt)"
+                },
+                {
+                  "key": "shared-procedure",
+                  "label": "Shared procedure (standardize important steps)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should decide how routine work is carried out?",
+                "poles": [
+                  {
+                    "label": "Local discretion (let practitioners adapt)",
+                    "text": "Let practitioners choose methods within outcome criteria"
+                  },
+                  {
+                    "label": "Shared procedure (standardize important steps)",
+                    "text": "Use common methods for recurrent tasks"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0021",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0022",
+              "name": "Role construction",
+              "question": "Who should initiate changes to a worker's tasks?",
+              "poles": [
+                {
+                  "key": "worker-initiative",
+                  "label": "Worker initiative (craft the role)"
+                },
+                {
+                  "key": "organizational-redesign",
+                  "label": "Organizational redesign (revise jobs collectively)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should initiate changes to a worker's tasks?",
+                "poles": [
+                  {
+                    "label": "Worker initiative (craft the role)",
+                    "text": "Encourage worker-led changes in tasks or relationships"
+                  },
+                  {
+                    "label": "Organizational redesign (revise jobs collectively)",
+                    "text": "Change role design through management and worker participation"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0022",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0023",
+              "name": "Workload norm",
+              "question": "How should a team decide whether extra effort is sustainable?",
+              "poles": [
+                {
+                  "key": "capacity-cap",
+                  "label": "Capacity cap (respect repeatable effort)"
+                },
+                {
+                  "key": "bounded-surge",
+                  "label": "Bounded surge (permit exceptions)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a team decide whether extra effort is sustainable?",
+                "poles": [
+                  {
+                    "label": "Capacity cap (respect repeatable effort)",
+                    "text": "Plan around effort that can recur without chronic depletion"
+                  },
+                  {
+                    "label": "Bounded surge (permit exceptions)",
+                    "text": "Allow temporary extra effort for exceptional demands"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0023",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0024",
+              "name": "Schedule control",
+              "question": "When should colleagues have common working hours?",
+              "poles": [
+                {
+                  "key": "shared-windows",
+                  "label": "Shared windows (coordinate overlap)"
+                },
+                {
+                  "key": "worker-choice",
+                  "label": "Worker choice (self-directed timing)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should colleagues have common working hours?",
+                "poles": [
+                  {
+                    "label": "Shared windows (coordinate overlap)",
+                    "text": "Set common hours for interdependent work"
+                  },
+                  {
+                    "label": "Worker choice (self-directed timing)",
+                    "text": "Let workers set hours around clear deadlines"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0024",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0025",
+              "name": "Feedback cadence",
+              "question": "When should workers receive performance feedback?",
+              "poles": [
+                {
+                  "key": "immediate",
+                  "label": "Immediate (close to the event)"
+                },
+                {
+                  "key": "periodic",
+                  "label": "Periodic (bundle reflection)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should workers receive performance feedback?",
+                "poles": [
+                  {
+                    "label": "Immediate (close to the event)",
+                    "text": "Give feedback as issues arise"
+                  },
+                  {
+                    "label": "Periodic (bundle reflection)",
+                    "text": "Compile observations for structured reviews"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0025",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0026",
+              "name": "Workplace belonging",
+              "question": "What should an organization prioritize to increase belonging?",
+              "poles": [
+                {
+                  "key": "peer-connection",
+                  "label": "Peer connection (build horizontal ties)"
+                },
+                {
+                  "key": "structural-inclusion",
+                  "label": "Structural inclusion (change decision rules)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should an organization prioritize to increase belonging?",
+                "poles": [
+                  {
+                    "label": "Peer connection (build horizontal ties)",
+                    "text": "Create chances for colleagues to know and support one another"
+                  },
+                  {
+                    "label": "Structural inclusion (change decision rules)",
+                    "text": "Change access to resources, voice, and advancement"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0026",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0027",
+              "name": "Visibility of labor",
+              "question": "What work should evaluation explicitly credit?",
+              "poles": [
+                {
+                  "key": "visible-output",
+                  "label": "Visible output (credit deliverables)"
+                },
+                {
+                  "key": "enabling-labor",
+                  "label": "Enabling labor (credit maintenance and support)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What work should evaluation explicitly credit?",
+                "poles": [
+                  {
+                    "label": "Visible output (credit deliverables)",
+                    "text": "Score completion against defined deliverables"
+                  },
+                  {
+                    "label": "Enabling labor (credit maintenance and support)",
+                    "text": "Include work that helps others deliver"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0027",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0028",
+              "name": "Task allocation",
+              "question": "How should a team assign unpopular recurring tasks?",
+              "poles": [
+                {
+                  "key": "rotation",
+                  "label": "Rotation (share the burden)"
+                },
+                {
+                  "key": "preference-and-compensation",
+                  "label": "Preference and compensation (assign with agreement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a team assign unpopular recurring tasks?",
+                "poles": [
+                  {
+                    "label": "Rotation (share the burden)",
+                    "text": "Rotate unpopular tasks subject to accommodation"
+                  },
+                  {
+                    "label": "Preference and compensation (assign with agreement)",
+                    "text": "Assign through consent, suitability, and recognition"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0028",
+              "archetype": "voca-workplace-co-designer"
+            }
+          ]
+        },
+        {
+          "id": "sub-design-of-daily-work-2",
+          "name": "Design of daily work (Remote collaboration to Job boundaries)",
+          "topics": [
+            {
+              "id": "voca0029",
+              "name": "Remote collaboration",
+              "question": "How should a distributed team handle decisions?",
+              "poles": [
+                {
+                  "key": "written-default",
+                  "label": "Written default (document and invite input)"
+                },
+                {
+                  "key": "live-discussion",
+                  "label": "Live discussion (resolve in dialogue)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a distributed team handle decisions?",
+                "poles": [
+                  {
+                    "label": "Written default (document and invite input)",
+                    "text": "Use asynchronous written proposals and decision records"
+                  },
+                  {
+                    "label": "Live discussion (resolve in dialogue)",
+                    "text": "Discuss tightly coupled decisions in real time"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0029",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0030",
+              "name": "Job boundaries",
+              "question": "How should workers handle availability outside agreed hours?",
+              "poles": [
+                {
+                  "key": "protected-time",
+                  "label": "Protected time (disconnect outside hours)"
+                },
+                {
+                  "key": "agreed-coverage",
+                  "label": "Agreed coverage (allocate on-call duties)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should workers handle availability outside agreed hours?",
+                "poles": [
+                  {
+                    "label": "Protected time (disconnect outside hours)",
+                    "text": "Treat off-hours contact as exceptional"
+                  },
+                  {
+                    "label": "Agreed coverage (allocate on-call duties)",
+                    "text": "Create bounded compensated coverage for urgent matters"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0030",
+              "archetype": "voca-boundary-keeper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-governance-and-tradeoffs",
+      "name": "Governance and tradeoffs",
+      "subcategories": [
+        {
+          "id": "sub-governance-and-tradeoffs-1",
+          "name": "Governance and tradeoffs (Worker voice to Workplace technology)",
+          "topics": [
+            {
+              "id": "voca0031",
+              "name": "Worker voice",
+              "question": "How should workers influence collective decisions about their conditions?",
+              "poles": [
+                {
+                  "key": "direct-input",
+                  "label": "Direct input (individual voice)"
+                },
+                {
+                  "key": "collective-voice",
+                  "label": "Collective voice (negotiated representation)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should workers influence collective decisions about their conditions?",
+                "poles": [
+                  {
+                    "label": "Direct input (individual voice)",
+                    "text": "Provide accessible channels to raise individual issues"
+                  },
+                  {
+                    "label": "Collective voice (negotiated representation)",
+                    "text": "Empower worker-elected representation to negotiate"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0031",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0032",
+              "name": "Compensation architecture",
+              "question": "What principle should set pay differences for comparable work?",
+              "poles": [
+                {
+                  "key": "internal-equity",
+                  "label": "Internal equity (transparent ranges)"
+                },
+                {
+                  "key": "market-responsiveness",
+                  "label": "Market responsiveness (reflect hiring constraints)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What principle should set pay differences for comparable work?",
+                "poles": [
+                  {
+                    "label": "Internal equity (transparent ranges)",
+                    "text": "Establish comparable pay for comparable responsibilities"
+                  },
+                  {
+                    "label": "Market responsiveness (reflect hiring constraints)",
+                    "text": "Let evidenced scarcity affect pay within published safeguards"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0032",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0033",
+              "name": "Exit threshold",
+              "question": "How should a worker respond to prolonged poor conditions?",
+              "poles": [
+                {
+                  "key": "repair-attempt",
+                  "label": "Repair attempt (raise and organize)"
+                },
+                {
+                  "key": "exit-plan",
+                  "label": "Exit plan (protect future options)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a worker respond to prolonged poor conditions?",
+                "poles": [
+                  {
+                    "label": "Repair attempt (raise and organize)",
+                    "text": "Try supported change before leaving when feasible"
+                  },
+                  {
+                    "label": "Exit plan (protect future options)",
+                    "text": "Build a transition out when repair is implausible"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0033",
+              "archetype": "voca-boundary-keeper"
+            },
+            {
+              "id": "voca0034",
+              "name": "Mobility and loyalty",
+              "question": "What obligation does a worker owe a supportive employer when offered a better role?",
+              "poles": [
+                {
+                  "key": "reciprocal-commitment",
+                  "label": "Reciprocal commitment (weigh relationships)"
+                },
+                {
+                  "key": "worker-mobility",
+                  "label": "Worker mobility (preserve choice)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What obligation does a worker owe a supportive employer when offered a better role?",
+                "poles": [
+                  {
+                    "label": "Reciprocal commitment (weigh relationships)",
+                    "text": "Give serious weight to promises and colleagues' reliance"
+                  },
+                  {
+                    "label": "Worker mobility (preserve choice)",
+                    "text": "Give the worker primary authority over departure"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0034",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0035",
+              "name": "Meaningful work access",
+              "question": "How should scarce meaningful assignments be distributed?",
+              "poles": [
+                {
+                  "key": "widen-access",
+                  "label": "Widen access (open valued work)"
+                },
+                {
+                  "key": "suitability-first",
+                  "label": "Suitability first (match current capability)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should scarce meaningful assignments be distributed?",
+                "poles": [
+                  {
+                    "label": "Widen access (open valued work)",
+                    "text": "Rotate access and remove unnecessary prerequisites"
+                  },
+                  {
+                    "label": "Suitability first (match current capability)",
+                    "text": "Prioritize candidates with demonstrated relevant skill"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0035",
+              "archetype": "voca-workplace-co-designer"
+            },
+            {
+              "id": "voca0036",
+              "name": "Output pressure",
+              "question": "How should evaluation handle work whose quality takes time to emerge?",
+              "poles": [
+                {
+                  "key": "near-term-indicators",
+                  "label": "Near-term indicators (track leading signals)"
+                },
+                {
+                  "key": "outcome-review",
+                  "label": "Outcome review (inspect delayed effects)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should evaluation handle work whose quality takes time to emerge?",
+                "poles": [
+                  {
+                    "label": "Near-term indicators (track leading signals)",
+                    "text": "Use revisable interim indicators of progress"
+                  },
+                  {
+                    "label": "Outcome review (inspect delayed effects)",
+                    "text": "Evaluate actual quality once it can be observed"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0036",
+              "archetype": "voca-craft-steward"
+            },
+            {
+              "id": "voca0037",
+              "name": "Transferable reputation",
+              "question": "How should workers prove competence between jobs?",
+              "poles": [
+                {
+                  "key": "references",
+                  "label": "References (trusted observations)"
+                },
+                {
+                  "key": "portable-artifacts",
+                  "label": "Portable artifacts (reviewable evidence)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should workers prove competence between jobs?",
+                "poles": [
+                  {
+                    "label": "References (trusted observations)",
+                    "text": "Use references from people who observed work"
+                  },
+                  {
+                    "label": "Portable artifacts (reviewable evidence)",
+                    "text": "Use consented work samples and certifications"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0037",
+              "archetype": "voca-career-option-builder"
+            },
+            {
+              "id": "voca0038",
+              "name": "Workplace technology",
+              "question": "How should labor-saving tooling be adopted in a team?",
+              "poles": [
+                {
+                  "key": "worker-led-trial",
+                  "label": "Worker-led trial (test local benefits)"
+                },
+                {
+                  "key": "common-infrastructure",
+                  "label": "Common infrastructure (standardize a tool)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should labor-saving tooling be adopted in a team?",
+                "poles": [
+                  {
+                    "label": "Worker-led trial (test local benefits)",
+                    "text": "Let affected workers help test and shape the change"
+                  },
+                  {
+                    "label": "Common infrastructure (standardize a tool)",
+                    "text": "Adopt a common tool with transparent governance"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0038",
+              "archetype": "voca-workplace-co-designer"
+            }
+          ]
+        },
+        {
+          "id": "sub-governance-and-tradeoffs-2",
+          "name": "Governance and tradeoffs (High-purpose organization to Ethical disagreement)",
+          "topics": [
+            {
+              "id": "voca0039",
+              "name": "High-purpose organization",
+              "question": "How should a mission organization guard against exploiting commitment?",
+              "poles": [
+                {
+                  "key": "enforceable-guardrails",
+                  "label": "Enforceable guardrails (formal protection)"
+                },
+                {
+                  "key": "protected-discretion",
+                  "label": "Protected discretion (empower local judgment)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a mission organization guard against exploiting commitment?",
+                "poles": [
+                  {
+                    "label": "Enforceable guardrails (formal protection)",
+                    "text": "Set enforceable staffing and compensation limits"
+                  },
+                  {
+                    "label": "Protected discretion (empower local judgment)",
+                    "text": "Let workers and teams choose bounded contributions"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0039",
+              "archetype": "voca-service-caller"
+            },
+            {
+              "id": "voca0040",
+              "name": "Ethical disagreement",
+              "question": "When a work assignment conflicts with conscience, what should a worker seek first?",
+              "poles": [
+                {
+                  "key": "accommodation",
+                  "label": "Accommodation (seek a workable redesign)"
+                },
+                {
+                  "key": "principled-refusal",
+                  "label": "Principled refusal (decline involvement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When a work assignment conflicts with conscience, what should a worker seek first?",
+                "poles": [
+                  {
+                    "label": "Accommodation (seek a workable redesign)",
+                    "text": "Propose an alternative that protects affected people and core duties"
+                  },
+                  {
+                    "label": "Principled refusal (decline involvement)",
+                    "text": "Decline participation when moral harm remains substantial"
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/voca-research.md#voca0040",
+              "archetype": "voca-service-caller"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "voca-secure-livelihood-planner": {
+      "name": "Secure Livelihood Planner",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker who values income continuity and protected personal time.",
+      "skin": "vocacapades",
+      "stack": "Secure Livelihood Planner",
+      "stackKey": "voca-secure-livelihood-planner",
+      "date": "2026",
+      "emblem": "images/emblems/voca-secure-livelihood-planner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Secure Livelihood Planner",
+        "archetype": "Secure Livelihood Planner",
+        "aboutMe": "I judge a role by what it lets me sustain beyond the workplace.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 88,
+              "career": 0,
+              "calling": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "livelihood": 37,
+              "career": 0,
+              "calling": 0,
+              "intensity": 37
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 0,
+              "outside-work": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "inside-work": 0,
+              "outside-work": 34,
+              "intensity": 34
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 85,
+              "voluntary-tradeoff": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "pay-floor": 36,
+              "voluntary-tradeoff": 0,
+              "intensity": 36
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 81,
+              "peer-benchmark": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "own-trajectory": 34,
+              "peer-benchmark": 0,
+              "intensity": 34
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 80,
+              "long-commitment": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "short-cycles": 34,
+              "long-commitment": 0,
+              "intensity": 34
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 36,
+              "intensity": 36
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 78,
+              "stretch": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "sufficiency": 33,
+              "stretch": 0,
+              "intensity": 33
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 81,
+              "pooled-support": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "individual-buffer": 34,
+              "pooled-support": 0,
+              "intensity": 34
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 79,
+              "referral-lead": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "open-call": 33,
+              "referral-lead": 0,
+              "intensity": 33
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 70,
+              "constraint-removal": 0,
+              "intensity": 70
+            },
+            "receptivity": {
+              "immediate-agency": 29,
+              "constraint-removal": 0,
+              "intensity": 29
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 80,
+              "role-specific-proof": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "recognize-capability": 34,
+              "role-specific-proof": 0,
+              "intensity": 34
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 81,
+              "worker-testimony": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "stated-terms": 34,
+              "worker-testimony": 0,
+              "intensity": 34
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 78,
+              "external-search": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "internal-transfer": 33,
+              "external-search": 0,
+              "intensity": 33
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 33,
+              "intensity": 33
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 83,
+              "bounded-surge": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "capacity-cap": 35,
+              "bounded-surge": 0,
+              "intensity": 35
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 34,
+              "intensity": 34
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 91,
+              "agreed-coverage": 0,
+              "intensity": 91
+            },
+            "receptivity": {
+              "protected-time": 38,
+              "agreed-coverage": 0,
+              "intensity": 38
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 77,
+              "market-responsiveness": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "internal-equity": 32,
+              "market-responsiveness": 0,
+              "intensity": 32
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 80,
+              "protected-discretion": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "enforceable-guardrails": 34,
+              "protected-discretion": 0,
+              "intensity": 34
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "voca-career-option-builder": {
+      "name": "Career Option Builder",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker who treats jobs as opportunities for learning and mobility.",
+      "skin": "vocacapades",
+      "stack": "Career Option Builder",
+      "stackKey": "voca-career-option-builder",
+      "date": "2026",
+      "emblem": "images/emblems/voca-career-option-builder.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Career Option Builder",
+        "archetype": "Career Option Builder",
+        "aboutMe": "I want the next role to open choices I cannot reach today.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 0,
+              "career": 84,
+              "calling": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "livelihood": 0,
+              "career": 55,
+              "calling": 0,
+              "intensity": 55
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 0,
+              "outside-work": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inside-work": 0,
+              "outside-work": 0,
+              "intensity": 0
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 0,
+              "intensity": 0
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 0,
+              "peer-benchmark": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "own-trajectory": 0,
+              "peer-benchmark": 54,
+              "intensity": 54
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 82,
+              "long-commitment": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "short-cycles": 53,
+              "long-commitment": 0,
+              "intensity": 53
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 50,
+              "intensity": 50
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 0,
+              "stretch": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "sufficiency": 0,
+              "stretch": 55,
+              "intensity": 55
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 51,
+              "intensity": 51
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 83,
+              "sponsor": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "skill-mentor": 54,
+              "sponsor": 0,
+              "intensity": 54
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 79,
+              "referral-lead": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "open-call": 51,
+              "referral-lead": 0,
+              "intensity": 51
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 76,
+              "constraint-removal": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "immediate-agency": 49,
+              "constraint-removal": 0,
+              "intensity": 49
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 0,
+              "intensity": 0
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 0,
+              "external-search": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "internal-transfer": 0,
+              "external-search": 58,
+              "intensity": 58
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 85,
+              "employer-funded": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "worker-directed": 55,
+              "employer-funded": 0,
+              "intensity": 55
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 78,
+              "continuity-credit": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "current-assessment": 51,
+              "continuity-credit": 0,
+              "intensity": 51
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 83,
+              "shared-procedure": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "local-discretion": 54,
+              "shared-procedure": 0,
+              "intensity": 54
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 0,
+              "bounded-surge": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "capacity-cap": 0,
+              "bounded-surge": 0,
+              "intensity": 0
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 81,
+              "periodic": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "immediate": 53,
+              "periodic": 0,
+              "intensity": 53
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 51,
+              "intensity": 51
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 55,
+              "intensity": 55
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 79,
+              "outcome-review": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "near-term-indicators": 51,
+              "outcome-review": 0,
+              "intensity": 51
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 56,
+              "intensity": 56
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 0,
+              "protected-discretion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "enforceable-guardrails": 0,
+              "protected-discretion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "voca-service-caller": {
+      "name": "Service Caller",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker who organizes a career around sustained service.",
+      "skin": "vocacapades",
+      "stack": "Service Caller",
+      "stackKey": "voca-service-caller",
+      "date": "2026",
+      "emblem": "images/emblems/voca-service-caller.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Service Caller",
+        "archetype": "Service Caller",
+        "aboutMe": "My work matters when it makes someone's daily life more possible.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 56,
+              "intensity": 56
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 88,
+              "outside-work": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "inside-work": 54,
+              "outside-work": 0,
+              "intensity": 54
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 52,
+              "intensity": 52
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 48,
+              "intensity": 48
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 0,
+              "long-commitment": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "short-cycles": 0,
+              "long-commitment": 48,
+              "intensity": 48
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 88,
+              "system-contribution": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-service": 54,
+              "system-contribution": 0,
+              "intensity": 54
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 77,
+              "variety": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "mastery": 47,
+              "variety": 0,
+              "intensity": 47
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 83,
+              "plural-identity": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "central-identity": 51,
+              "plural-identity": 0,
+              "intensity": 51
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 80,
+              "role-specific-proof": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "recognize-capability": 49,
+              "role-specific-proof": 0,
+              "intensity": 49
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 50,
+              "intensity": 50
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 48,
+              "intensity": 48
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 87,
+              "organizational-redesign": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "worker-initiative": 53,
+              "organizational-redesign": 0,
+              "intensity": 53
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 81,
+              "bounded-surge": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "capacity-cap": 49,
+              "bounded-surge": 0,
+              "intensity": 49
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 79,
+              "structural-inclusion": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "peer-connection": 48,
+              "structural-inclusion": 0,
+              "intensity": 48
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 48,
+              "intensity": 48
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 80,
+              "exit-plan": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "repair-attempt": 49,
+              "exit-plan": 0,
+              "intensity": 49
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 77,
+              "worker-mobility": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "reciprocal-commitment": 47,
+              "worker-mobility": 0,
+              "intensity": 47
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 48,
+              "intensity": 48
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 92,
+              "protected-discretion": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "enforceable-guardrails": 56,
+              "protected-discretion": 0,
+              "intensity": 56
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 52,
+              "intensity": 52
+            }
+          }
+        }
+      }
+    },
+    "voca-workplace-co-designer": {
+      "name": "Workplace Co-Designer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker focused on participatory job design and collective voice.",
+      "skin": "vocacapades",
+      "stack": "Workplace Co-Designer",
+      "stackKey": "voca-workplace-co-designer",
+      "date": "2026",
+      "emblem": "images/emblems/voca-workplace-co-designer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Workplace Co-Designer",
+        "archetype": "Workplace Co-Designer",
+        "aboutMe": "People who know the work should have power over how it is organized.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 0,
+              "intensity": 0
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 83,
+              "outside-work": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "inside-work": 62,
+              "outside-work": 0,
+              "intensity": 62
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 86,
+              "voluntary-tradeoff": 0,
+              "intensity": 86
+            },
+            "receptivity": {
+              "pay-floor": 64,
+              "voluntary-tradeoff": 0,
+              "intensity": 64
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 0,
+              "long-commitment": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "short-cycles": 0,
+              "long-commitment": 0,
+              "intensity": 0
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 0,
+              "system-contribution": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "direct-service": 0,
+              "system-contribution": 61,
+              "intensity": 61
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 66,
+              "intensity": 66
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 85,
+              "referral-lead": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "open-call": 64,
+              "referral-lead": 0,
+              "intensity": 64
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 69,
+              "intensity": 69
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 80,
+              "role-specific-proof": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "recognize-capability": 60,
+              "role-specific-proof": 0,
+              "intensity": 60
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 60,
+              "intensity": 60
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 79,
+              "employer-funded": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "worker-directed": 59,
+              "employer-funded": 0,
+              "intensity": 59
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 0,
+              "intensity": 0
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 88,
+              "shared-procedure": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "local-discretion": 66,
+              "shared-procedure": 0,
+              "intensity": 66
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 63,
+              "intensity": 63
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 85,
+              "bounded-surge": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "capacity-cap": 64,
+              "bounded-surge": 0,
+              "intensity": 64
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 67,
+              "intensity": 67
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 66,
+              "intensity": 66
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 84,
+              "preference-and-compensation": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "rotation": 63,
+              "preference-and-compensation": 0,
+              "intensity": 63
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 86,
+              "live-discussion": 0,
+              "intensity": 86
+            },
+            "receptivity": {
+              "written-default": 64,
+              "live-discussion": 0,
+              "intensity": 64
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 70,
+              "intensity": 70
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 84,
+              "market-responsiveness": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "internal-equity": 63,
+              "market-responsiveness": 0,
+              "intensity": 63
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 84,
+              "exit-plan": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "repair-attempt": 63,
+              "exit-plan": 0,
+              "intensity": 63
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 85,
+              "suitability-first": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "widen-access": 64,
+              "suitability-first": 0,
+              "intensity": 64
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 84,
+              "common-infrastructure": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "worker-led-trial": 63,
+              "common-infrastructure": 0,
+              "intensity": 63
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 88,
+              "protected-discretion": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "enforceable-guardrails": 66,
+              "protected-discretion": 0,
+              "intensity": 66
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 84,
+              "principled-refusal": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "accommodation": 63,
+              "principled-refusal": 0,
+              "intensity": 63
+            }
+          }
+        }
+      }
+    },
+    "voca-boundary-keeper": {
+      "name": "Boundary Keeper",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker who organizes commitments around care, recovery, and plural identity.",
+      "skin": "vocacapades",
+      "stack": "Boundary Keeper",
+      "stackKey": "voca-boundary-keeper",
+      "date": "2026",
+      "emblem": "images/emblems/voca-boundary-keeper.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Boundary Keeper",
+        "archetype": "Boundary Keeper",
+        "aboutMe": "A job can deserve good work without claiming every part of my life.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 84,
+              "career": 0,
+              "calling": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "livelihood": 40,
+              "career": 0,
+              "calling": 0,
+              "intensity": 40
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 0,
+              "outside-work": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "inside-work": 0,
+              "outside-work": 42,
+              "intensity": 42
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 90,
+              "voluntary-tradeoff": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "pay-floor": 43,
+              "voluntary-tradeoff": 0,
+              "intensity": 43
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 81,
+              "peer-benchmark": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "own-trajectory": 39,
+              "peer-benchmark": 0,
+              "intensity": 39
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 78,
+              "long-commitment": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "short-cycles": 37,
+              "long-commitment": 0,
+              "intensity": 37
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 44,
+              "intensity": 44
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 89,
+              "stretch": 0,
+              "intensity": 89
+            },
+            "receptivity": {
+              "sufficiency": 43,
+              "stretch": 0,
+              "intensity": 43
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 0,
+              "intensity": 0
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 41,
+              "intensity": 41
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 89,
+              "role-specific-proof": 0,
+              "intensity": 89
+            },
+            "receptivity": {
+              "recognize-capability": 43,
+              "role-specific-proof": 0,
+              "intensity": 43
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 38,
+              "intensity": 38
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-transfer": 0,
+              "external-search": 0,
+              "intensity": 0
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-directed": 0,
+              "employer-funded": 0,
+              "intensity": 0
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 39,
+              "intensity": 39
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 91,
+              "bounded-surge": 0,
+              "intensity": 91
+            },
+            "receptivity": {
+              "capacity-cap": 44,
+              "bounded-surge": 0,
+              "intensity": 44
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 41,
+              "intensity": 41
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 82,
+              "enabling-labor": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "visible-output": 39,
+              "enabling-labor": 0,
+              "intensity": 39
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 83,
+              "preference-and-compensation": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "rotation": 40,
+              "preference-and-compensation": 0,
+              "intensity": 40
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 85,
+              "live-discussion": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "written-default": 41,
+              "live-discussion": 0,
+              "intensity": 41
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 94,
+              "agreed-coverage": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "protected-time": 45,
+              "agreed-coverage": 0,
+              "intensity": 45
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 41,
+              "intensity": 41
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 40,
+              "intensity": 40
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 0,
+              "intensity": 0
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 88,
+              "protected-discretion": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "enforceable-guardrails": 42,
+              "protected-discretion": 0,
+              "intensity": 42
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 80,
+              "principled-refusal": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "accommodation": 38,
+              "principled-refusal": 0,
+              "intensity": 38
+            }
+          }
+        }
+      }
+    },
+    "voca-craft-steward": {
+      "name": "Craft Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "A worker committed to deep competence and maintaining work quality across changes.",
+      "skin": "vocacapades",
+      "stack": "Craft Steward",
+      "stackKey": "voca-craft-steward",
+      "date": "2026",
+      "emblem": "images/emblems/voca-craft-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Craft Steward",
+        "archetype": "Craft Steward",
+        "aboutMe": "I make room for the slow learning that reliable work requires.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "livelihood": 0,
+              "career": 0,
+              "calling": 0,
+              "intensity": 0
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 81,
+              "outside-work": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "inside-work": 49,
+              "outside-work": 0,
+              "intensity": 49
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 76,
+              "claim-from-others": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "chosen-commitment": 46,
+              "claim-from-others": 0,
+              "intensity": 46
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 82,
+              "voluntary-tradeoff": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "pay-floor": 49,
+              "voluntary-tradeoff": 0,
+              "intensity": 49
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 77,
+              "peer-benchmark": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "own-trajectory": 46,
+              "peer-benchmark": 0,
+              "intensity": 46
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 0,
+              "long-commitment": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "short-cycles": 0,
+              "long-commitment": 50,
+              "intensity": 50
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-service": 0,
+              "system-contribution": 0,
+              "intensity": 0
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 55,
+              "intensity": 55
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "sufficiency": 0,
+              "stretch": 0,
+              "intensity": 0
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 78,
+              "demonstration": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "credential": 47,
+              "demonstration": 0,
+              "intensity": 47
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 0,
+              "intensity": 0
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 85,
+              "sponsor": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "skill-mentor": 51,
+              "sponsor": 0,
+              "intensity": 51
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "open-call": 0,
+              "referral-lead": 0,
+              "intensity": 0
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 0,
+              "intensity": 0
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 79,
+              "external-search": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "internal-transfer": 47,
+              "external-search": 0,
+              "intensity": 47
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 77,
+              "employer-funded": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "worker-directed": 46,
+              "employer-funded": 0,
+              "intensity": 46
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 53,
+              "intensity": 53
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 52,
+              "intensity": 52
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 0,
+              "intensity": 0
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 80,
+              "bounded-surge": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "capacity-cap": 48,
+              "bounded-surge": 0,
+              "intensity": 48
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 80,
+              "periodic": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "immediate": 48,
+              "periodic": 0,
+              "intensity": 48
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 49,
+              "intensity": 49
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 0,
+              "preference-and-compensation": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "rotation": 0,
+              "preference-and-compensation": 47,
+              "intensity": 47
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 49,
+              "intensity": 49
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 55,
+              "intensity": 55
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 48,
+              "intensity": 48
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 47,
+              "intensity": 47
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 80,
+              "protected-discretion": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "enforceable-guardrails": 48,
+              "protected-discretion": 0,
+              "intensity": 48
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "voca-returning-crew-coordinator": {
+      "name": "Returning Crew Coordinator",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional coordinator returning after a period of unpaid family care.",
+      "skin": "vocacapades",
+      "stack": "Returning Crew Coordinator",
+      "stackKey": "voca-returning-crew-coordinator",
+      "date": "2026",
+      "emblem": "images/emblems/voca-returning-crew-coordinator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Returning Crew Coordinator",
+        "archetype": "",
+        "aboutMe": "Show me a role that values what I already know and gives me time to catch up.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 82,
+              "career": 0,
+              "calling": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "livelihood": 57,
+              "career": 0,
+              "calling": 0,
+              "intensity": 57
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 0,
+              "outside-work": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inside-work": 0,
+              "outside-work": 0,
+              "intensity": 0
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "chosen-commitment": 0,
+              "claim-from-others": 0,
+              "intensity": 0
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 88,
+              "voluntary-tradeoff": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pay-floor": 62,
+              "voluntary-tradeoff": 0,
+              "intensity": 62
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 83,
+              "peer-benchmark": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "own-trajectory": 58,
+              "peer-benchmark": 0,
+              "intensity": 58
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 0,
+              "long-commitment": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "short-cycles": 0,
+              "long-commitment": 0,
+              "intensity": 0
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 88,
+              "system-contribution": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-service": 62,
+              "system-contribution": 0,
+              "intensity": 62
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "mastery": 0,
+              "variety": 0,
+              "intensity": 0
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 58,
+              "intensity": 58
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 81,
+              "stretch": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "sufficiency": 57,
+              "stretch": 0,
+              "intensity": 57
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 56,
+              "intensity": 56
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 60,
+              "intensity": 60
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skill-mentor": 0,
+              "sponsor": 0,
+              "intensity": 0
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 80,
+              "referral-lead": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "open-call": 56,
+              "referral-lead": 0,
+              "intensity": 56
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 57,
+              "intensity": 57
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 0,
+              "role-specific-proof": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "recognize-capability": 0,
+              "role-specific-proof": 64,
+              "intensity": 64
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 0,
+              "worker-testimony": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "stated-terms": 0,
+              "worker-testimony": 56,
+              "intensity": 56
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 79,
+              "external-search": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "internal-transfer": 55,
+              "external-search": 0,
+              "intensity": 55
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 86,
+              "employer-funded": 0,
+              "intensity": 86
+            },
+            "receptivity": {
+              "worker-directed": 60,
+              "employer-funded": 0,
+              "intensity": 60
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 66,
+              "intensity": 66
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 0,
+              "organizational-redesign": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "worker-initiative": 0,
+              "organizational-redesign": 54,
+              "intensity": 54
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 88,
+              "bounded-surge": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "capacity-cap": 62,
+              "bounded-surge": 0,
+              "intensity": 62
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 62,
+              "intensity": 62
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate": 0,
+              "periodic": 0,
+              "intensity": 0
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 0,
+              "structural-inclusion": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "peer-connection": 0,
+              "structural-inclusion": 59,
+              "intensity": 59
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 59,
+              "intensity": 59
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 85,
+              "preference-and-compensation": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "rotation": 60,
+              "preference-and-compensation": 0,
+              "intensity": 60
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 87,
+              "agreed-coverage": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protected-time": 61,
+              "agreed-coverage": 0,
+              "intensity": 61
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 82,
+              "market-responsiveness": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "internal-equity": 57,
+              "market-responsiveness": 0,
+              "intensity": 57
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 0,
+              "intensity": 0
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 0,
+              "intensity": 0
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 81,
+              "suitability-first": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "widen-access": 57,
+              "suitability-first": 0,
+              "intensity": 57
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 0,
+              "intensity": 0
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 60,
+              "intensity": 60
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 0,
+              "protected-discretion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "enforceable-guardrails": 0,
+              "protected-discretion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "voca-museum-fellowship-candidate": {
+      "name": "Museum Fellowship Candidate",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional mid-career applicant testing a shorter specialist placement.",
+      "skin": "vocacapades",
+      "stack": "Museum Fellowship Candidate",
+      "stackKey": "voca-museum-fellowship-candidate",
+      "date": "2026",
+      "emblem": "images/emblems/voca-museum-fellowship-candidate.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Museum Fellowship Candidate",
+        "archetype": "",
+        "aboutMe": "I will trade some pay temporarily if the role teaches a skill I can carry forward.",
+        "skin": "vocacapades",
+        "ratings": {
+          "voca0001": {
+            "advocacy": {
+              "livelihood": 0,
+              "career": 85,
+              "calling": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "livelihood": 0,
+              "career": 57,
+              "calling": 0,
+              "intensity": 57
+            }
+          },
+          "voca0002": {
+            "advocacy": {
+              "inside-work": 82,
+              "outside-work": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "inside-work": 55,
+              "outside-work": 0,
+              "intensity": 55
+            }
+          },
+          "voca0003": {
+            "advocacy": {
+              "chosen-commitment": 77,
+              "claim-from-others": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "chosen-commitment": 52,
+              "claim-from-others": 0,
+              "intensity": 52
+            }
+          },
+          "voca0004": {
+            "advocacy": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "pay-floor": 0,
+              "voluntary-tradeoff": 56,
+              "intensity": 56
+            }
+          },
+          "voca0005": {
+            "advocacy": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "own-trajectory": 0,
+              "peer-benchmark": 0,
+              "intensity": 0
+            }
+          },
+          "voca0006": {
+            "advocacy": {
+              "short-cycles": 79,
+              "long-commitment": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "short-cycles": 53,
+              "long-commitment": 0,
+              "intensity": 53
+            }
+          },
+          "voca0007": {
+            "advocacy": {
+              "direct-service": 88,
+              "system-contribution": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-service": 59,
+              "system-contribution": 0,
+              "intensity": 59
+            }
+          },
+          "voca0008": {
+            "advocacy": {
+              "mastery": 85,
+              "variety": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "mastery": 57,
+              "variety": 0,
+              "intensity": 57
+            }
+          },
+          "voca0009": {
+            "advocacy": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "central-identity": 0,
+              "plural-identity": 0,
+              "intensity": 0
+            }
+          },
+          "voca0010": {
+            "advocacy": {
+              "sufficiency": 0,
+              "stretch": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "sufficiency": 0,
+              "stretch": 54,
+              "intensity": 54
+            }
+          },
+          "voca0011": {
+            "advocacy": {
+              "credential": 0,
+              "demonstration": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "credential": 0,
+              "demonstration": 56,
+              "intensity": 56
+            }
+          },
+          "voca0012": {
+            "advocacy": {
+              "individual-buffer": 0,
+              "pooled-support": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "individual-buffer": 0,
+              "pooled-support": 57,
+              "intensity": 57
+            }
+          },
+          "voca0013": {
+            "advocacy": {
+              "skill-mentor": 87,
+              "sponsor": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "skill-mentor": 58,
+              "sponsor": 0,
+              "intensity": 58
+            }
+          },
+          "voca0014": {
+            "advocacy": {
+              "open-call": 83,
+              "referral-lead": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "open-call": 56,
+              "referral-lead": 0,
+              "intensity": 56
+            }
+          },
+          "voca0015": {
+            "advocacy": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "immediate-agency": 0,
+              "constraint-removal": 0,
+              "intensity": 0
+            }
+          },
+          "voca0016": {
+            "advocacy": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "recognize-capability": 0,
+              "role-specific-proof": 0,
+              "intensity": 0
+            }
+          },
+          "voca0017": {
+            "advocacy": {
+              "stated-terms": 84,
+              "worker-testimony": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "stated-terms": 56,
+              "worker-testimony": 0,
+              "intensity": 56
+            }
+          },
+          "voca0018": {
+            "advocacy": {
+              "internal-transfer": 0,
+              "external-search": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "internal-transfer": 0,
+              "external-search": 58,
+              "intensity": 58
+            }
+          },
+          "voca0019": {
+            "advocacy": {
+              "worker-directed": 84,
+              "employer-funded": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "worker-directed": 56,
+              "employer-funded": 0,
+              "intensity": 56
+            }
+          },
+          "voca0020": {
+            "advocacy": {
+              "current-assessment": 0,
+              "continuity-credit": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "current-assessment": 0,
+              "continuity-credit": 0,
+              "intensity": 0
+            }
+          },
+          "voca0021": {
+            "advocacy": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-discretion": 0,
+              "shared-procedure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0022": {
+            "advocacy": {
+              "worker-initiative": 81,
+              "organizational-redesign": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "worker-initiative": 54,
+              "organizational-redesign": 0,
+              "intensity": 54
+            }
+          },
+          "voca0023": {
+            "advocacy": {
+              "capacity-cap": 81,
+              "bounded-surge": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "capacity-cap": 54,
+              "bounded-surge": 0,
+              "intensity": 54
+            }
+          },
+          "voca0024": {
+            "advocacy": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-windows": 0,
+              "worker-choice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0025": {
+            "advocacy": {
+              "immediate": 84,
+              "periodic": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "immediate": 56,
+              "periodic": 0,
+              "intensity": 56
+            }
+          },
+          "voca0026": {
+            "advocacy": {
+              "peer-connection": 81,
+              "structural-inclusion": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "peer-connection": 54,
+              "structural-inclusion": 0,
+              "intensity": 54
+            }
+          },
+          "voca0027": {
+            "advocacy": {
+              "visible-output": 0,
+              "enabling-labor": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "visible-output": 0,
+              "enabling-labor": 55,
+              "intensity": 55
+            }
+          },
+          "voca0028": {
+            "advocacy": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "rotation": 0,
+              "preference-and-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "voca0029": {
+            "advocacy": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "written-default": 0,
+              "live-discussion": 0,
+              "intensity": 0
+            }
+          },
+          "voca0030": {
+            "advocacy": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-time": 0,
+              "agreed-coverage": 0,
+              "intensity": 0
+            }
+          },
+          "voca0031": {
+            "advocacy": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "direct-input": 0,
+              "collective-voice": 0,
+              "intensity": 0
+            }
+          },
+          "voca0032": {
+            "advocacy": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "internal-equity": 0,
+              "market-responsiveness": 0,
+              "intensity": 0
+            }
+          },
+          "voca0033": {
+            "advocacy": {
+              "repair-attempt": 0,
+              "exit-plan": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "repair-attempt": 0,
+              "exit-plan": 57,
+              "intensity": 57
+            }
+          },
+          "voca0034": {
+            "advocacy": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "reciprocal-commitment": 0,
+              "worker-mobility": 54,
+              "intensity": 54
+            }
+          },
+          "voca0035": {
+            "advocacy": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-access": 0,
+              "suitability-first": 0,
+              "intensity": 0
+            }
+          },
+          "voca0036": {
+            "advocacy": {
+              "near-term-indicators": 0,
+              "outcome-review": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "near-term-indicators": 0,
+              "outcome-review": 54,
+              "intensity": 54
+            }
+          },
+          "voca0037": {
+            "advocacy": {
+              "references": 0,
+              "portable-artifacts": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "references": 0,
+              "portable-artifacts": 58,
+              "intensity": 58
+            }
+          },
+          "voca0038": {
+            "advocacy": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "worker-led-trial": 0,
+              "common-infrastructure": 0,
+              "intensity": 0
+            }
+          },
+          "voca0039": {
+            "advocacy": {
+              "enforceable-guardrails": 90,
+              "protected-discretion": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "enforceable-guardrails": 60,
+              "protected-discretion": 0,
+              "intensity": 60
+            }
+          },
+          "voca0040": {
+            "advocacy": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "accommodation": 0,
+              "principled-refusal": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a conversation about realistic choices and constraints in working life.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a conversation about realistic choices and constraints in working life using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

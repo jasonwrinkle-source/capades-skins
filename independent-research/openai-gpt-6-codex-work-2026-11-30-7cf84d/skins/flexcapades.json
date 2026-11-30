@@ -1,0 +1,5740 @@
+{
+  "name": "FlexCapades",
+  "skin": "flexcapades",
+  "domain": "FlexCapades application workflows and design choices",
+  "meter": "stake",
+  "about": "A task index and advisory map for finding, rating, comparing, interpreting, and moving profiles in FlexCapades.",
+  "categories": [
+    {
+      "id": "cat-start-and-find",
+      "name": "Start and find",
+      "topics": [
+        {
+          "id": "flex0001",
+          "name": "First useful task",
+          "question": "What should your first pass optimize for?",
+          "poles": [
+            {
+              "key": "guided-pass",
+              "label": "Guided pass (follow the suggested order)"
+            },
+            {
+              "key": "immediate-exploration",
+              "label": "Immediate exploration (pick a personally relevant topic)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should your first pass optimize for?",
+            "poles": [
+              {
+                "label": "Guided pass (follow the suggested order)",
+                "text": "Guided pass means choosing to follow the suggested order."
+              },
+              {
+                "label": "Immediate exploration (pick a personally relevant topic)",
+                "text": "Immediate exploration means choosing to pick a personally relevant topic."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0001",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#first-run-onboarding"
+            }
+          ]
+        },
+        {
+          "id": "flex0002",
+          "name": "Skin selection",
+          "question": "How should you enter a new subject map?",
+          "poles": [
+            {
+              "key": "continue-current-map",
+              "label": "Continue current map (preserve task context)"
+            },
+            {
+              "key": "switch-by-task",
+              "label": "Switch by task (choose the subject for the conversation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you enter a new subject map?",
+            "poles": [
+              {
+                "label": "Continue current map (preserve task context)",
+                "text": "Continue current map means choosing to preserve task context."
+              },
+              {
+                "label": "Switch by task (choose the subject for the conversation)",
+                "text": "Switch by task means choosing to choose the subject for the conversation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0002",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#contents"
+            }
+          ]
+        },
+        {
+          "id": "flex0003",
+          "name": "Find a topic",
+          "question": "Which route should lead to a topic you can name?",
+          "poles": [
+            {
+              "key": "name-lookup",
+              "label": "Name lookup (jump using the topic picker)"
+            },
+            {
+              "key": "browse-branches",
+              "label": "Browse branches (follow nearby concepts)"
+            },
+            {
+              "key": "browse-the-outline",
+              "label": "Browse the outline (scan category headings and topic names)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which route should lead to a topic you can name?",
+            "poles": [
+              {
+                "label": "Name lookup (jump using the topic picker)",
+                "text": "Name lookup means choosing to jump using the topic picker."
+              },
+              {
+                "label": "Browse branches (follow nearby concepts)",
+                "text": "Browse branches means choosing to follow nearby concepts."
+              },
+              {
+                "label": "Browse the outline (scan category headings and topic names)",
+                "text": "Browse the outline means choosing to scan category headings and topic names."
+              }
+            ]
+          },
+          "glyph": "M12 4 21 20H3Z",
+          "glyphLabel": "3 positions",
+          "risk": false,
+          "widget": "triangle",
+          "source": "../research/flex-research.md#flex0003",
+          "archetype": "flex-map-explorer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+            }
+          ]
+        },
+        {
+          "id": "flex0004",
+          "name": "Map density",
+          "question": "How much of the map should you show while exploring?",
+          "poles": [
+            {
+              "key": "compact-view",
+              "label": "Compact view (show fewer nodes)"
+            },
+            {
+              "key": "full-view",
+              "label": "Full view (expose the local or global structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How much of the map should you show while exploring?",
+            "poles": [
+              {
+                "label": "Compact view (show fewer nodes)",
+                "text": "Compact view means choosing to show fewer nodes."
+              },
+              {
+                "label": "Full view (expose the local or global structure)",
+                "text": "Full view means choosing to expose the local or global structure."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0004",
+          "archetype": "flex-map-explorer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+            }
+          ]
+        },
+        {
+          "id": "flex0005",
+          "name": "Examples before entry",
+          "question": "When should you load a built-in example?",
+          "poles": [
+            {
+              "key": "inspect-first",
+              "label": "Inspect first (learn with a sample)"
+            },
+            {
+              "key": "answer-first",
+              "label": "Answer first (learn from your own first pass)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should you load a built-in example?",
+            "poles": [
+              {
+                "label": "Inspect first (learn with a sample)",
+                "text": "Inspect first means choosing to learn with a sample."
+              },
+              {
+                "label": "Answer first (learn from your own first pass)",
+                "text": "Answer first means choosing to learn from your own first pass."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0005",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-sample-archetypes"
+            }
+          ]
+        },
+        {
+          "id": "flex0006",
+          "name": "Orient with documentation",
+          "question": "How should the guide accompany your current task?",
+          "poles": [
+            {
+              "key": "inline-reference",
+              "label": "Inline reference (open help at the point of use)"
+            },
+            {
+              "key": "task-walkthrough",
+              "label": "Task walkthrough (read the ordered procedure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should the guide accompany your current task?",
+            "poles": [
+              {
+                "label": "Inline reference (open help at the point of use)",
+                "text": "Inline reference means choosing to open help at the point of use."
+              },
+              {
+                "label": "Task walkthrough (read the ordered procedure)",
+                "text": "Task walkthrough means choosing to read the ordered procedure."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0006",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#contents"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-record-and-revise",
+      "name": "Record and revise",
+      "topics": [
+        {
+          "id": "flex0007",
+          "name": "Record a position",
+          "question": "Which interface should you use for a first rating?",
+          "poles": [
+            {
+              "key": "rate-from-list-view",
+              "label": "Rate from List View (use an ordered outline)"
+            },
+            {
+              "key": "rate-from-map",
+              "label": "Rate from Map (work from the visual topic)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which interface should you use for a first rating?",
+            "poles": [
+              {
+                "label": "Rate from List View (use an ordered outline)",
+                "text": "Rate from List View means choosing to use an ordered outline."
+              },
+              {
+                "label": "Rate from Map (work from the visual topic)",
+                "text": "Rate from Map means choosing to work from the visual topic."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0007",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-where-you-rate"
+            }
+          ]
+        },
+        {
+          "id": "flex0008",
+          "name": "Direction and magnitude",
+          "question": "How should you read a score with both a direction and a strength?",
+          "poles": [
+            {
+              "key": "read-both-explicitly",
+              "label": "Read both explicitly (name pole and strength)"
+            },
+            {
+              "key": "use-a-quick-scan",
+              "label": "Use a quick scan (triage marked differences)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you read a score with both a direction and a strength?",
+            "poles": [
+              {
+                "label": "Read both explicitly (name pole and strength)",
+                "text": "Read both explicitly means choosing to name pole and strength."
+              },
+              {
+                "label": "Use a quick scan (triage marked differences)",
+                "text": "Use a quick scan means choosing to triage marked differences."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0008",
+          "archetype": "flex-map-explorer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-leaning-and-appetite"
+            }
+          ]
+        },
+        {
+          "id": "flex0009",
+          "name": "Inspect a branch default",
+          "question": "How should you treat a branch-level rating when its children differ?",
+          "poles": [
+            {
+              "key": "use-a-branch-default",
+              "label": "Use a branch default (record a broad position efficiently)"
+            },
+            {
+              "key": "check-individual-children",
+              "label": "Check individual children (record each meaningful exception)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you treat a branch-level rating when its children differ?",
+            "poles": [
+              {
+                "label": "Use a branch default (record a broad position efficiently)",
+                "text": "Use a branch default means choosing to record a broad position efficiently."
+              },
+              {
+                "label": "Check individual children (record each meaningful exception)",
+                "text": "Check individual children means choosing to record each meaningful exception."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0009",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-branch-ratings"
+            }
+          ]
+        },
+        {
+          "id": "flex0010",
+          "name": "Contextual notes",
+          "question": "When should you add a note to a rating?",
+          "poles": [
+            {
+              "key": "explain-the-condition",
+              "label": "Explain the condition (add concise context)"
+            },
+            {
+              "key": "keep-ratings-sparse",
+              "label": "Keep ratings sparse (document only critical distinctions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should you add a note to a rating?",
+            "poles": [
+              {
+                "label": "Explain the condition (add concise context)",
+                "text": "Explain the condition means choosing to add concise context."
+              },
+              {
+                "label": "Keep ratings sparse (document only critical distinctions)",
+                "text": "Keep ratings sparse means choosing to document only critical distinctions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0010",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+            }
+          ]
+        },
+        {
+          "id": "flex0011",
+          "name": "Marks and limits",
+          "question": "How should you record a firm boundary?",
+          "poles": [
+            {
+              "key": "set-the-limit-marker",
+              "label": "Set the limit marker (record the boundary explicitly)"
+            },
+            {
+              "key": "record-a-conditional-preference",
+              "label": "Record a conditional preference (use a score and explain the condition)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you record a firm boundary?",
+            "poles": [
+              {
+                "label": "Set the limit marker (record the boundary explicitly)",
+                "text": "Set the limit marker means choosing to record the boundary explicitly."
+              },
+              {
+                "label": "Record a conditional preference (use a score and explain the condition)",
+                "text": "Record a conditional preference means choosing to use a score and explain the condition."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0011",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-branch-ratings"
+            }
+          ]
+        },
+        {
+          "id": "flex0012",
+          "name": "Revise over time",
+          "question": "How should you preserve changes in your ratings?",
+          "poles": [
+            {
+              "key": "keep-one-current-profile",
+              "label": "Keep one current profile (update the working copy)"
+            },
+            {
+              "key": "keep-dated-copies",
+              "label": "Keep dated copies (preserve revisions deliberately)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you preserve changes in your ratings?",
+            "poles": [
+              {
+                "label": "Keep one current profile (update the working copy)",
+                "text": "Keep one current profile means choosing to update the working copy."
+              },
+              {
+                "label": "Keep dated copies (preserve revisions deliberately)",
+                "text": "Keep dated copies means choosing to preserve revisions deliberately."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0012",
+          "archetype": "flex-workflow-tinkerer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#share-and-export"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-compare-without-overreading",
+      "name": "Compare without overreading",
+      "topics": [
+        {
+          "id": "flex0013",
+          "name": "Independent entry",
+          "question": "When should collaborators see one another's ratings?",
+          "poles": [
+            {
+              "key": "reveal-after-input",
+              "label": "Reveal after input (rate independently before comparison)"
+            },
+            {
+              "key": "discuss-before-joint-entry",
+              "label": "Discuss before joint entry (clarify meaning together)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should collaborators see one another's ratings?",
+            "poles": [
+              {
+                "label": "Reveal after input (rate independently before comparison)",
+                "text": "Reveal after input means choosing to rate independently before comparison."
+              },
+              {
+                "label": "Discuss before joint entry (clarify meaning together)",
+                "text": "Discuss before joint entry means choosing to clarify meaning together."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0013",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#create-a-profile"
+            }
+          ]
+        },
+        {
+          "id": "flex0014",
+          "name": "Pair comparison mode",
+          "question": "Where should a pair start reading their overlay?",
+          "poles": [
+            {
+              "key": "start-with-agreement",
+              "label": "Start with agreement (find a shared starting point)"
+            },
+            {
+              "key": "start-with-differences",
+              "label": "Start with differences (surface consequential disagreement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Where should a pair start reading their overlay?",
+            "poles": [
+              {
+                "label": "Start with agreement (find a shared starting point)",
+                "text": "Start with agreement means choosing to find a shared starting point."
+              },
+              {
+                "label": "Start with differences (surface consequential disagreement)",
+                "text": "Start with differences means choosing to surface consequential disagreement."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0014",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-pair-views"
+            }
+          ]
+        },
+        {
+          "id": "flex0015",
+          "name": "Group bottleneck",
+          "question": "How should a group use the shared-appetite display?",
+          "poles": [
+            {
+              "key": "screen-with-the-minimum",
+              "label": "Screen with the minimum (start from the least appetite)"
+            },
+            {
+              "key": "inspect-individual-profiles",
+              "label": "Inspect individual profiles (understand the pattern behind the total)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a group use the shared-appetite display?",
+            "poles": [
+              {
+                "label": "Screen with the minimum (start from the least appetite)",
+                "text": "Screen with the minimum means choosing to start from the least appetite."
+              },
+              {
+                "label": "Inspect individual profiles (understand the pattern behind the total)",
+                "text": "Inspect individual profiles means choosing to understand the pattern behind the total."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0015",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-shared-appetite"
+            }
+          ]
+        },
+        {
+          "id": "flex0016",
+          "name": "Group preparation",
+          "question": "Which materials should a facilitator prepare before comparing?",
+          "poles": [
+            {
+              "key": "curated-roster",
+              "label": "Curated roster (bundle repeat participants' examples)"
+            },
+            {
+              "key": "session-selection",
+              "label": "Session selection (select the current participants only)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which materials should a facilitator prepare before comparing?",
+            "poles": [
+              {
+                "label": "Curated roster (bundle repeat participants' examples)",
+                "text": "Curated roster means choosing to bundle repeat participants' examples."
+              },
+              {
+                "label": "Session selection (select the current participants only)",
+                "text": "Session selection means choosing to select the current participants only."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0016",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-roster-packs"
+            }
+          ]
+        },
+        {
+          "id": "flex0017",
+          "name": "Read a score",
+          "question": "When is the match result useful in a conversation?",
+          "poles": [
+            {
+              "key": "use-for-triage",
+              "label": "Use for triage (identify topics for inspection)"
+            },
+            {
+              "key": "read-topic-by-topic",
+              "label": "Read topic by topic (examine the entries behind a result)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When is the match result useful in a conversation?",
+            "poles": [
+              {
+                "label": "Use for triage (identify topics for inspection)",
+                "text": "Use for triage means choosing to identify topics for inspection."
+              },
+              {
+                "label": "Read topic by topic (examine the entries behind a result)",
+                "text": "Read topic by topic means choosing to examine the entries behind a result."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0017",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-pair-views"
+            }
+          ]
+        },
+        {
+          "id": "flex0018",
+          "name": "Archetype projection",
+          "question": "What do you want from a closest-example result?",
+          "poles": [
+            {
+              "key": "use-as-a-reference",
+              "label": "Use as a reference (compare against a useful exemplar)"
+            },
+            {
+              "key": "browse-several-examples",
+              "label": "Browse several examples (inspect a range before using a label)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What do you want from a closest-example result?",
+            "poles": [
+              {
+                "label": "Use as a reference (compare against a useful exemplar)",
+                "text": "Use as a reference means choosing to compare against a useful exemplar."
+              },
+              {
+                "label": "Browse several examples (inspect a range before using a label)",
+                "text": "Browse several examples means choosing to inspect a range before using a label."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0018",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-sample-archetypes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-plan-and-interpret",
+      "name": "Plan and interpret",
+      "topics": [
+        {
+          "id": "flex0019",
+          "name": "Use a ranked list",
+          "question": "How should you choose a discussion topic from the list?",
+          "poles": [
+            {
+              "key": "start-with-prominent-entries",
+              "label": "Start with prominent entries (use the existing order)"
+            },
+            {
+              "key": "start-with-the-current-goal",
+              "label": "Start with the current goal (find topics tied to the situation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you choose a discussion topic from the list?",
+            "poles": [
+              {
+                "label": "Start with prominent entries (use the existing order)",
+                "text": "Start with prominent entries means choosing to use the existing order."
+              },
+              {
+                "label": "Start with the current goal (find topics tied to the situation)",
+                "text": "Start with the current goal means choosing to find topics tied to the situation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0019",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-hot-list"
+            }
+          ]
+        },
+        {
+          "id": "flex0020",
+          "name": "Negotiation aid",
+          "question": "Where should Scene Setter enter a planning conversation?",
+          "poles": [
+            {
+              "key": "draft-before-discussion",
+              "label": "Draft before discussion (bring a shared checklist)"
+            },
+            {
+              "key": "draft-after-discussion",
+              "label": "Draft after discussion (document points participants raised)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Where should Scene Setter enter a planning conversation?",
+            "poles": [
+              {
+                "label": "Draft before discussion (bring a shared checklist)",
+                "text": "Draft before discussion means choosing to bring a shared checklist."
+              },
+              {
+                "label": "Draft after discussion (document points participants raised)",
+                "text": "Draft after discussion means choosing to document points participants raised."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0020",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-scene-setter"
+            }
+          ]
+        },
+        {
+          "id": "flex0021",
+          "name": "Use heat",
+          "question": "When should a group review the current heat setting?",
+          "poles": [
+            {
+              "key": "check-at-key-transitions",
+              "label": "Check at key transitions (review when the task changes)"
+            },
+            {
+              "key": "check-when-signals-change",
+              "label": "Check when signals change (adjust as circumstances change)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should a group review the current heat setting?",
+            "poles": [
+              {
+                "label": "Check at key transitions (review when the task changes)",
+                "text": "Check at key transitions means choosing to review when the task changes."
+              },
+              {
+                "label": "Check when signals change (adjust as circumstances change)",
+                "text": "Check when signals change means choosing to adjust as circumstances change."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0021",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-heat"
+            }
+          ]
+        },
+        {
+          "id": "flex0022",
+          "name": "Scribe workflow",
+          "question": "When should participants inspect the Scribe prompt?",
+          "poles": [
+            {
+              "key": "inspect-before-generation",
+              "label": "Inspect before generation (review what goes into the writing request)"
+            },
+            {
+              "key": "generate-from-synthetic-inputs",
+              "label": "Generate from synthetic inputs (learn the workflow with examples)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should participants inspect the Scribe prompt?",
+            "poles": [
+              {
+                "label": "Inspect before generation (review what goes into the writing request)",
+                "text": "Inspect before generation means choosing to review what goes into the writing request."
+              },
+              {
+                "label": "Generate from synthetic inputs (learn the workflow with examples)",
+                "text": "Generate from synthetic inputs means choosing to learn the workflow with examples."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0022",
+          "archetype": "flex-disclosure-steward",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-scribe"
+            }
+          ]
+        },
+        {
+          "id": "flex0023",
+          "name": "Check a generated discussion",
+          "question": "How should readers use an AI-written interpretation?",
+          "poles": [
+            {
+              "key": "verify-before-relying",
+              "label": "Verify before relying (trace claims to records and sources)"
+            },
+            {
+              "key": "use-as-a-conversation-starter",
+              "label": "Use as a conversation starter (invite participants to correct the draft)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should readers use an AI-written interpretation?",
+            "poles": [
+              {
+                "label": "Verify before relying (trace claims to records and sources)",
+                "text": "Verify before relying means choosing to trace claims to records and sources."
+              },
+              {
+                "label": "Use as a conversation starter (invite participants to correct the draft)",
+                "text": "Use as a conversation starter means choosing to invite participants to correct the draft."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0023",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#generate-a-scene"
+            }
+          ]
+        },
+        {
+          "id": "flex0024",
+          "name": "Use the live monitor",
+          "question": "What role should Scene Sentinel play during a session?",
+          "poles": [
+            {
+              "key": "use-as-a-reminder",
+              "label": "Use as a reminder (supplement direct communication)"
+            },
+            {
+              "key": "use-direct-check-ins",
+              "label": "Use direct check-ins (keep the interaction device-independent)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What role should Scene Sentinel play during a session?",
+            "poles": [
+              {
+                "label": "Use as a reminder (supplement direct communication)",
+                "text": "Use as a reminder means choosing to supplement direct communication."
+              },
+              {
+                "label": "Use direct check-ins (keep the interaction device-independent)",
+                "text": "Use direct check-ins means choosing to keep the interaction device-independent."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0024",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#scene-sentinel"
+            }
+          ]
+        },
+        {
+          "id": "flex0025",
+          "name": "Find the right writing tool",
+          "question": "How should a manual surface the short proposal workflow?",
+          "poles": [
+            {
+              "key": "give-it-its-own-entry",
+              "label": "Give it its own entry (index the short proposal task)"
+            },
+            {
+              "key": "group-writing-tasks",
+              "label": "Group writing tasks (index prose, plans and pitches together)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a manual surface the short proposal workflow?",
+            "poles": [
+              {
+                "label": "Give it its own entry (index the short proposal task)",
+                "text": "Give it its own entry means choosing to index the short proposal task."
+              },
+              {
+                "label": "Group writing tasks (index prose, plans and pitches together)",
+                "text": "Group writing tasks means choosing to index prose, plans and pitches together."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0025",
+          "archetype": "flex-workflow-tinkerer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#generate-a-scene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-store-transfer-recover",
+      "name": "Store, transfer, recover",
+      "topics": [
+        {
+          "id": "flex0026",
+          "name": "Persistence choice",
+          "question": "How should you preserve a profile between visits?",
+          "poles": [
+            {
+              "key": "keep-a-local-working-profile",
+              "label": "Keep a local working profile (reuse the current device context)"
+            },
+            {
+              "key": "keep-a-deliberate-backup",
+              "label": "Keep a deliberate backup (restore from a portable file when needed)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should you preserve a profile between visits?",
+            "poles": [
+              {
+                "label": "Keep a local working profile (reuse the current device context)",
+                "text": "Keep a local working profile means choosing to reuse the current device context."
+              },
+              {
+                "label": "Keep a deliberate backup (restore from a portable file when needed)",
+                "text": "Keep a deliberate backup means choosing to restore from a portable file when needed."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0026",
+          "archetype": "flex-disclosure-steward",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#share-and-export"
+            }
+          ]
+        },
+        {
+          "id": "flex0027",
+          "name": "Export format",
+          "question": "Which export best serves your handoff?",
+          "poles": [
+            {
+              "key": "profile-file",
+              "label": "Profile file (prioritize recovery and re-import)"
+            },
+            {
+              "key": "visual-file",
+              "label": "Visual file (prioritize viewing and explanation)"
+            },
+            {
+              "key": "scan-a-code",
+              "label": "Scan a code (support an in-person or printed handoff)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which export best serves your handoff?",
+            "poles": [
+              {
+                "label": "Profile file (prioritize recovery and re-import)",
+                "text": "Profile file means choosing to prioritize recovery and re-import."
+              },
+              {
+                "label": "Visual file (prioritize viewing and explanation)",
+                "text": "Visual file means choosing to prioritize viewing and explanation."
+              },
+              {
+                "label": "Scan a code (support an in-person or printed handoff)",
+                "text": "Scan a code means choosing to support an in-person or printed handoff."
+              }
+            ]
+          },
+          "glyph": "M12 4 21 20H3Z",
+          "glyphLabel": "3 positions",
+          "risk": false,
+          "widget": "triangle",
+          "source": "../research/flex-research.md#flex0027",
+          "archetype": "flex-group-facilitator",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#choose-the-right-export"
+            }
+          ]
+        },
+        {
+          "id": "flex0028",
+          "name": "Share-link scope",
+          "question": "When should you prefer a profile link over an export file?",
+          "poles": [
+            {
+              "key": "link-for-low-sensitivity-handoff",
+              "label": "Link for low-sensitivity handoff (use a frictionless transfer when redistribution is acceptable)"
+            },
+            {
+              "key": "deliberate-file-transfer",
+              "label": "Deliberate file transfer (review and send a scoped file)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should you prefer a profile link over an export file?",
+            "poles": [
+              {
+                "label": "Link for low-sensitivity handoff (use a frictionless transfer when redistribution is acceptable)",
+                "text": "Link for low-sensitivity handoff means choosing to use a frictionless transfer when redistribution is acceptable."
+              },
+              {
+                "label": "Deliberate file transfer (review and send a scoped file)",
+                "text": "Deliberate file transfer means choosing to review and send a scoped file."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0028",
+          "archetype": "flex-disclosure-steward",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#sharing-safely"
+            }
+          ]
+        },
+        {
+          "id": "flex0029",
+          "name": "Import validation",
+          "question": "How much review should follow a profile import?",
+          "poles": [
+            {
+              "key": "review-the-preview",
+              "label": "Review the preview (check identity, scope and unmapped entries)"
+            },
+            {
+              "key": "resume-after-quick-verification",
+              "label": "Resume after quick verification (check key fields and start working)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How much review should follow a profile import?",
+            "poles": [
+              {
+                "label": "Review the preview (check identity, scope and unmapped entries)",
+                "text": "Review the preview means choosing to check identity, scope and unmapped entries."
+              },
+              {
+                "label": "Resume after quick verification (check key fields and start working)",
+                "text": "Resume after quick verification means choosing to check key fields and start working."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0029",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#tests-and-imports"
+            }
+          ]
+        },
+        {
+          "id": "flex0030",
+          "name": "Choose an import path",
+          "question": "What should the manual recommend first for imported results?",
+          "poles": [
+            {
+              "key": "start-with-source-type",
+              "label": "Start with source type (select the route based on what you have)"
+            },
+            {
+              "key": "start-with-import-workspace",
+              "label": "Start with import workspace (show available inputs in one place)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should the manual recommend first for imported results?",
+            "poles": [
+              {
+                "label": "Start with source type (select the route based on what you have)",
+                "text": "Start with source type means choosing to select the route based on what you have."
+              },
+              {
+                "label": "Start with import workspace (show available inputs in one place)",
+                "text": "Start with import workspace means choosing to show available inputs in one place."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0030",
+          "archetype": "flex-workflow-tinkerer",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#tests-and-imports"
+            }
+          ]
+        },
+        {
+          "id": "flex0031",
+          "name": "Disclosure threshold",
+          "question": "How should collaborators choose visibility before sharing?",
+          "poles": [
+            {
+              "key": "limit-initial-disclosure",
+              "label": "Limit initial disclosure (share a smaller view first)"
+            },
+            {
+              "key": "agree-on-wider-scope",
+              "label": "Agree on wider scope (share a mutually understood fuller view)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should collaborators choose visibility before sharing?",
+            "poles": [
+              {
+                "label": "Limit initial disclosure (share a smaller view first)",
+                "text": "Limit initial disclosure means choosing to share a smaller view first."
+              },
+              {
+                "label": "Agree on wider scope (share a mutually understood fuller view)",
+                "text": "Agree on wider scope means choosing to share a mutually understood fuller view."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0031",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#select-with-net"
+            }
+          ]
+        },
+        {
+          "id": "flex0032",
+          "name": "Device recovery",
+          "question": "How should the guide handle a broken or unreadable handoff?",
+          "poles": [
+            {
+              "key": "show-a-short-fallback-chain",
+              "label": "Show a short fallback chain (teach a structured file and one alternate route)"
+            },
+            {
+              "key": "show-a-format-comparison",
+              "label": "Show a format comparison (explain constraints before selection)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should the guide handle a broken or unreadable handoff?",
+            "poles": [
+              {
+                "label": "Show a short fallback chain (teach a structured file and one alternate route)",
+                "text": "Show a short fallback chain means choosing to teach a structured file and one alternate route."
+              },
+              {
+                "label": "Show a format comparison (explain constraints before selection)",
+                "text": "Show a format comparison means choosing to explain constraints before selection."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0032",
+          "archetype": "flex-first-pass-learner",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#sharing-and-export"
+            }
+          ]
+        },
+        {
+          "id": "flex0033",
+          "name": "Privacy facts",
+          "question": "Which telemetry explanation belongs near data controls?",
+          "poles": [
+            {
+              "key": "show-control-by-control-facts",
+              "label": "Show control-by-control facts (explain events and any separate permissions)"
+            },
+            {
+              "key": "lead-with-layered-summary",
+              "label": "Lead with layered summary (give the main disclosure with detail available)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which telemetry explanation belongs near data controls?",
+            "poles": [
+              {
+                "label": "Show control-by-control facts (explain events and any separate permissions)",
+                "text": "Show control-by-control facts means choosing to explain events and any separate permissions."
+              },
+              {
+                "label": "Lead with layered summary (give the main disclosure with detail available)",
+                "text": "Lead with layered summary means choosing to give the main disclosure with detail available."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0033",
+          "archetype": "flex-disclosure-steward",
+          "communities": [
+            {
+              "network": "FlexCapades",
+              "name": "Hosted guide",
+              "url": "https://flex.capades.io/hosted/guide.html#flex-analytics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-shape-future-releases",
+      "name": "Shape future releases",
+      "topics": [
+        {
+          "id": "flex0034",
+          "name": "Manual entrance policy",
+          "question": "What should open by default when someone asks for help?",
+          "poles": [
+            {
+              "key": "task-index",
+              "label": "Task index (start from named user goals)"
+            },
+            {
+              "key": "map-index",
+              "label": "Map index (start from spatial feature neighborhoods)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should open by default when someone asks for help?",
+            "poles": [
+              {
+                "label": "Task index (start from named user goals)",
+                "text": "Task index means choosing to start from named user goals."
+              },
+              {
+                "label": "Map index (start from spatial feature neighborhoods)",
+                "text": "Map index means choosing to start from spatial feature neighborhoods."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0034",
+          "archetype": "flex-documentation-maintainer"
+        },
+        {
+          "id": "flex0035",
+          "name": "Manual detail policy",
+          "question": "How should feature detail be organized across levels?",
+          "poles": [
+            {
+              "key": "layer-by-proficiency",
+              "label": "Layer by proficiency (keep advanced work in deeper reference)"
+            },
+            {
+              "key": "index-by-task-regardless-of-frequency",
+              "label": "Index by task regardless of frequency (surface named features in one index)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should feature detail be organized across levels?",
+            "poles": [
+              {
+                "label": "Layer by proficiency (keep advanced work in deeper reference)",
+                "text": "Layer by proficiency means choosing to keep advanced work in deeper reference."
+              },
+              {
+                "label": "Index by task regardless of frequency (surface named features in one index)",
+                "text": "Index by task regardless of frequency means choosing to surface named features in one index."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0035",
+          "archetype": "flex-workflow-tinkerer"
+        },
+        {
+          "id": "flex0036",
+          "name": "Release labeling",
+          "question": "How should the manual show which build it covers?",
+          "poles": [
+            {
+              "key": "tie-to-app-build",
+              "label": "Tie to app build (publish an explicit snapshot reference)"
+            },
+            {
+              "key": "maintain-a-current-guide",
+              "label": "Maintain a current guide (keep one version-free task path with status notes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should the manual show which build it covers?",
+            "poles": [
+              {
+                "label": "Tie to app build (publish an explicit snapshot reference)",
+                "text": "Tie to app build means choosing to publish an explicit snapshot reference."
+              },
+              {
+                "label": "Maintain a current guide (keep one version-free task path with status notes)",
+                "text": "Maintain a current guide means choosing to keep one version-free task path with status notes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0036",
+          "archetype": "flex-documentation-maintainer"
+        },
+        {
+          "id": "flex0037",
+          "name": "Roster policy",
+          "question": "How should future shared rosters be managed?",
+          "poles": [
+            {
+              "key": "portable-packs",
+              "label": "Portable packs (the group manages its own files)"
+            },
+            {
+              "key": "managed-shared-roster",
+              "label": "Managed shared roster (offer an explicit ongoing collaboration surface)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should future shared rosters be managed?",
+            "poles": [
+              {
+                "label": "Portable packs (the group manages its own files)",
+                "text": "Portable packs means choosing to the group manages its own files."
+              },
+              {
+                "label": "Managed shared roster (offer an explicit ongoing collaboration surface)",
+                "text": "Managed shared roster means choosing to offer an explicit ongoing collaboration surface."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0037",
+          "archetype": "flex-first-pass-learner"
+        },
+        {
+          "id": "flex0038",
+          "name": "Group facilitation surface",
+          "question": "When would a separate facilitation view be justified?",
+          "poles": [
+            {
+              "key": "improve-current-comparison",
+              "label": "Improve current comparison (extend the existing group task)"
+            },
+            {
+              "key": "prototype-dedicated-facilitation",
+              "label": "Prototype dedicated facilitation (test a role-specific workflow)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When would a separate facilitation view be justified?",
+            "poles": [
+              {
+                "label": "Improve current comparison (extend the existing group task)",
+                "text": "Improve current comparison means choosing to extend the existing group task."
+              },
+              {
+                "label": "Prototype dedicated facilitation (test a role-specific workflow)",
+                "text": "Prototype dedicated facilitation means choosing to test a role-specific workflow."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0038",
+          "archetype": "flex-map-explorer"
+        },
+        {
+          "id": "flex0039",
+          "name": "Expansion priorities",
+          "question": "What should determine the next skin or major workflow?",
+          "poles": [
+            {
+              "key": "repair-proven-gaps",
+              "label": "Repair proven gaps (prioritize documented friction and omissions)"
+            },
+            {
+              "key": "prototype-a-new-domain",
+              "label": "Prototype a new domain (test demand with a bounded original map)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should determine the next skin or major workflow?",
+            "poles": [
+              {
+                "label": "Repair proven gaps (prioritize documented friction and omissions)",
+                "text": "Repair proven gaps means choosing to prioritize documented friction and omissions."
+              },
+              {
+                "label": "Prototype a new domain (test demand with a bounded original map)",
+                "text": "Prototype a new domain means choosing to test demand with a bounded original map."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0039",
+          "archetype": "flex-first-pass-learner"
+        },
+        {
+          "id": "flex0040",
+          "name": "Accessible comparison",
+          "question": "How should the app prioritize equivalent ways to inspect comparisons?",
+          "poles": [
+            {
+              "key": "prioritize-parallel-text",
+              "label": "Prioritize parallel text (make labels and ordered rows independently useful)"
+            },
+            {
+              "key": "improve-visual-interaction-first",
+              "label": "Improve visual interaction first (strengthen visible states and focus)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should the app prioritize equivalent ways to inspect comparisons?",
+            "poles": [
+              {
+                "label": "Prioritize parallel text (make labels and ordered rows independently useful)",
+                "text": "Prioritize parallel text means choosing to make labels and ordered rows independently useful."
+              },
+              {
+                "label": "Improve visual interaction first (strengthen visible states and focus)",
+                "text": "Improve visual interaction first means choosing to strengthen visible states and focus."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/flex-research.md#flex0040",
+          "archetype": "flex-documentation-maintainer"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "flex-first-pass-learner": {
+      "name": "First-pass learner",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This user wants one usable map before learning advanced controls.",
+      "skin": "flexcapades",
+      "stack": "First-pass learner",
+      "stackKey": "flex-first-pass-learner",
+      "date": "2026",
+      "emblem": "images/emblems/flex-first-pass-learner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "First-pass learner",
+        "archetype": "First-pass learner",
+        "aboutMe": "I want a short path to my first useful result.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 90,
+              "immediate-exploration": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "guided-pass": 58,
+              "immediate-exploration": 16,
+              "intensity": 58
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 66,
+              "switch-by-task": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 43,
+              "switch-by-task": 16,
+              "intensity": 43
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 66,
+              "browse-branches": 24,
+              "browse-the-outline": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "name-lookup": 43,
+              "browse-branches": 16,
+              "browse-the-outline": 14,
+              "intensity": 43
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 43,
+              "full-view": 16,
+              "intensity": 43
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 90,
+              "answer-first": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inspect-first": 58,
+              "answer-first": 16,
+              "intensity": 58
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 90,
+              "task-walkthrough": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inline-reference": 58,
+              "task-walkthrough": 16,
+              "intensity": 58
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 90,
+              "rate-from-map": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "rate-from-list-view": 58,
+              "rate-from-map": 16,
+              "intensity": 58
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 43,
+              "use-a-quick-scan": 16,
+              "intensity": 43
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 66,
+              "check-individual-children": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 43,
+              "check-individual-children": 16,
+              "intensity": 43
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 66,
+              "keep-ratings-sparse": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 43,
+              "keep-ratings-sparse": 16,
+              "intensity": 43
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 24,
+              "record-a-conditional-preference": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 16,
+              "record-a-conditional-preference": 43,
+              "intensity": 43
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 16,
+              "keep-dated-copies": 43,
+              "intensity": 43
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 66,
+              "discuss-before-joint-entry": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 43,
+              "discuss-before-joint-entry": 16,
+              "intensity": 43
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 43,
+              "start-with-differences": 16,
+              "intensity": 43
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 66,
+              "inspect-individual-profiles": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 43,
+              "inspect-individual-profiles": 16,
+              "intensity": 43
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 24,
+              "session-selection": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 16,
+              "session-selection": 43,
+              "intensity": 43
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 66,
+              "read-topic-by-topic": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 43,
+              "read-topic-by-topic": 16,
+              "intensity": 43
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 66,
+              "browse-several-examples": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 43,
+              "browse-several-examples": 16,
+              "intensity": 43
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 66,
+              "start-with-the-current-goal": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 43,
+              "start-with-the-current-goal": 16,
+              "intensity": 43
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 66,
+              "draft-after-discussion": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 43,
+              "draft-after-discussion": 16,
+              "intensity": 43
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 66,
+              "check-when-signals-change": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 43,
+              "check-when-signals-change": 16,
+              "intensity": 43
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 66,
+              "generate-from-synthetic-inputs": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 43,
+              "generate-from-synthetic-inputs": 16,
+              "intensity": 43
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 24,
+              "use-as-a-conversation-starter": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 16,
+              "use-as-a-conversation-starter": 43,
+              "intensity": 43
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 16,
+              "use-direct-check-ins": 43,
+              "intensity": 43
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 66,
+              "group-writing-tasks": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 43,
+              "group-writing-tasks": 16,
+              "intensity": 43
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 66,
+              "keep-a-deliberate-backup": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 43,
+              "keep-a-deliberate-backup": 16,
+              "intensity": 43
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 66,
+              "visual-file": 24,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 43,
+              "visual-file": 16,
+              "scan-a-code": 14,
+              "intensity": 43
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 24,
+              "deliberate-file-transfer": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 16,
+              "deliberate-file-transfer": 43,
+              "intensity": 43
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 24,
+              "resume-after-quick-verification": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 16,
+              "resume-after-quick-verification": 43,
+              "intensity": 43
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 24,
+              "start-with-import-workspace": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 16,
+              "start-with-import-workspace": 43,
+              "intensity": 43
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 90,
+              "agree-on-wider-scope": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 58,
+              "agree-on-wider-scope": 16,
+              "intensity": 58
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 24,
+              "show-a-format-comparison": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 16,
+              "show-a-format-comparison": 43,
+              "intensity": 43
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 66,
+              "lead-with-layered-summary": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 43,
+              "lead-with-layered-summary": 16,
+              "intensity": 43
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 66,
+              "map-index": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 43,
+              "map-index": 16,
+              "intensity": 43
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 43,
+              "index-by-task-regardless-of-frequency": 16,
+              "intensity": 43
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 66,
+              "maintain-a-current-guide": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 43,
+              "maintain-a-current-guide": 16,
+              "intensity": 43
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 43,
+              "managed-shared-roster": 16,
+              "intensity": 43
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 66,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 43,
+              "prototype-dedicated-facilitation": 16,
+              "intensity": 43
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 66,
+              "prototype-a-new-domain": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 43,
+              "prototype-a-new-domain": 16,
+              "intensity": 43
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 66,
+              "improve-visual-interaction-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 43,
+              "improve-visual-interaction-first": 16,
+              "intensity": 43
+            }
+          }
+        }
+      }
+    },
+    "flex-map-explorer": {
+      "name": "Map explorer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This user navigates visually and benefits from learning how topics relate.",
+      "skin": "flexcapades",
+      "stack": "Map explorer",
+      "stackKey": "flex-map-explorer",
+      "date": "2026",
+      "emblem": "images/emblems/flex-map-explorer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Map explorer",
+        "archetype": "Map explorer",
+        "aboutMe": "I learn where ideas fit by moving through the map.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 24,
+              "immediate-exploration": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 18,
+              "immediate-exploration": 50,
+              "intensity": 50
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 24,
+              "switch-by-task": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 18,
+              "switch-by-task": 50,
+              "intensity": 50
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 24,
+              "browse-branches": 90,
+              "browse-the-outline": 22,
+              "intensity": 90
+            },
+            "receptivity": {
+              "name-lookup": 18,
+              "browse-branches": 68,
+              "browse-the-outline": 16,
+              "intensity": 68
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 24,
+              "full-view": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "compact-view": 18,
+              "full-view": 68,
+              "intensity": 68
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 66,
+              "answer-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 50,
+              "answer-first": 18,
+              "intensity": 50
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 66,
+              "task-walkthrough": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 50,
+              "task-walkthrough": 18,
+              "intensity": 50
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 24,
+              "rate-from-map": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "rate-from-list-view": 18,
+              "rate-from-map": 68,
+              "intensity": 68
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 24,
+              "use-a-quick-scan": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "read-both-explicitly": 18,
+              "use-a-quick-scan": 68,
+              "intensity": 68
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 66,
+              "check-individual-children": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 50,
+              "check-individual-children": 18,
+              "intensity": 50
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 66,
+              "keep-ratings-sparse": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 50,
+              "keep-ratings-sparse": 18,
+              "intensity": 50
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 24,
+              "record-a-conditional-preference": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 18,
+              "record-a-conditional-preference": 50,
+              "intensity": 50
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 18,
+              "keep-dated-copies": 50,
+              "intensity": 50
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 24,
+              "discuss-before-joint-entry": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 18,
+              "discuss-before-joint-entry": 50,
+              "intensity": 50
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 50,
+              "start-with-differences": 18,
+              "intensity": 50
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 66,
+              "inspect-individual-profiles": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 50,
+              "inspect-individual-profiles": 18,
+              "intensity": 50
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 66,
+              "session-selection": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 50,
+              "session-selection": 18,
+              "intensity": 50
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 18,
+              "read-topic-by-topic": 50,
+              "intensity": 50
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 66,
+              "browse-several-examples": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 50,
+              "browse-several-examples": 18,
+              "intensity": 50
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 24,
+              "start-with-the-current-goal": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 18,
+              "start-with-the-current-goal": 50,
+              "intensity": 50
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 66,
+              "draft-after-discussion": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 50,
+              "draft-after-discussion": 18,
+              "intensity": 50
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 24,
+              "check-when-signals-change": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 18,
+              "check-when-signals-change": 50,
+              "intensity": 50
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 24,
+              "generate-from-synthetic-inputs": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 18,
+              "generate-from-synthetic-inputs": 50,
+              "intensity": 50
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 66,
+              "use-as-a-conversation-starter": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 50,
+              "use-as-a-conversation-starter": 18,
+              "intensity": 50
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 18,
+              "use-direct-check-ins": 50,
+              "intensity": 50
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 24,
+              "group-writing-tasks": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 18,
+              "group-writing-tasks": 50,
+              "intensity": 50
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 66,
+              "keep-a-deliberate-backup": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 50,
+              "keep-a-deliberate-backup": 18,
+              "intensity": 50
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 24,
+              "visual-file": 66,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 18,
+              "visual-file": 50,
+              "scan-a-code": 16,
+              "intensity": 50
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 24,
+              "deliberate-file-transfer": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 18,
+              "deliberate-file-transfer": 50,
+              "intensity": 50
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 24,
+              "resume-after-quick-verification": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 18,
+              "resume-after-quick-verification": 50,
+              "intensity": 50
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 66,
+              "start-with-import-workspace": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 50,
+              "start-with-import-workspace": 18,
+              "intensity": 50
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 24,
+              "agree-on-wider-scope": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 18,
+              "agree-on-wider-scope": 50,
+              "intensity": 50
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 24,
+              "show-a-format-comparison": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 18,
+              "show-a-format-comparison": 50,
+              "intensity": 50
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 66,
+              "lead-with-layered-summary": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 50,
+              "lead-with-layered-summary": 18,
+              "intensity": 50
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 24,
+              "map-index": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 18,
+              "map-index": 50,
+              "intensity": 50
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 24,
+              "index-by-task-regardless-of-frequency": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 18,
+              "index-by-task-regardless-of-frequency": 50,
+              "intensity": 50
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 66,
+              "maintain-a-current-guide": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 50,
+              "maintain-a-current-guide": 18,
+              "intensity": 50
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 50,
+              "managed-shared-roster": 18,
+              "intensity": 50
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 90,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "improve-current-comparison": 68,
+              "prototype-dedicated-facilitation": 18,
+              "intensity": 68
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 24,
+              "prototype-a-new-domain": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 18,
+              "prototype-a-new-domain": 50,
+              "intensity": 50
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 24,
+              "improve-visual-interaction-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 18,
+              "improve-visual-interaction-first": 50,
+              "intensity": 50
+            }
+          }
+        }
+      }
+    },
+    "flex-group-facilitator": {
+      "name": "Group facilitator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This organizer coordinates small-group discussion and checks the conditions behind aggregate scores.",
+      "skin": "flexcapades",
+      "stack": "Group facilitator",
+      "stackKey": "flex-group-facilitator",
+      "date": "2026",
+      "emblem": "images/emblems/flex-group-facilitator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Group facilitator",
+        "archetype": "Group facilitator",
+        "aboutMe": "I need to know who can join the conversation and what they agreed to share.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 66,
+              "immediate-exploration": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 53,
+              "immediate-exploration": 19,
+              "intensity": 53
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 24,
+              "switch-by-task": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 19,
+              "switch-by-task": 53,
+              "intensity": 53
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 66,
+              "browse-branches": 24,
+              "browse-the-outline": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "name-lookup": 53,
+              "browse-branches": 19,
+              "browse-the-outline": 18,
+              "intensity": 53
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 53,
+              "full-view": 19,
+              "intensity": 53
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 24,
+              "answer-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 19,
+              "answer-first": 53,
+              "intensity": 53
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 24,
+              "task-walkthrough": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 19,
+              "task-walkthrough": 53,
+              "intensity": 53
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 66,
+              "rate-from-map": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 53,
+              "rate-from-map": 19,
+              "intensity": 53
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 53,
+              "use-a-quick-scan": 19,
+              "intensity": 53
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 24,
+              "check-individual-children": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 19,
+              "check-individual-children": 53,
+              "intensity": 53
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 66,
+              "keep-ratings-sparse": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 53,
+              "keep-ratings-sparse": 19,
+              "intensity": 53
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 66,
+              "record-a-conditional-preference": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 53,
+              "record-a-conditional-preference": 19,
+              "intensity": 53
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 19,
+              "keep-dated-copies": 53,
+              "intensity": 53
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 90,
+              "discuss-before-joint-entry": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reveal-after-input": 72,
+              "discuss-before-joint-entry": 19,
+              "intensity": 72
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 53,
+              "start-with-differences": 19,
+              "intensity": 53
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 24,
+              "inspect-individual-profiles": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 19,
+              "inspect-individual-profiles": 72,
+              "intensity": 72
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 90,
+              "session-selection": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "curated-roster": 72,
+              "session-selection": 19,
+              "intensity": 72
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 19,
+              "read-topic-by-topic": 53,
+              "intensity": 53
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 24,
+              "browse-several-examples": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 19,
+              "browse-several-examples": 53,
+              "intensity": 53
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 24,
+              "start-with-the-current-goal": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 19,
+              "start-with-the-current-goal": 53,
+              "intensity": 53
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 90,
+              "draft-after-discussion": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "draft-before-discussion": 72,
+              "draft-after-discussion": 19,
+              "intensity": 72
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 66,
+              "check-when-signals-change": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 53,
+              "check-when-signals-change": 19,
+              "intensity": 53
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 66,
+              "generate-from-synthetic-inputs": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 53,
+              "generate-from-synthetic-inputs": 19,
+              "intensity": 53
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 24,
+              "use-as-a-conversation-starter": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 19,
+              "use-as-a-conversation-starter": 53,
+              "intensity": 53
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 90,
+              "use-direct-check-ins": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "use-as-a-reminder": 72,
+              "use-direct-check-ins": 19,
+              "intensity": 72
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 24,
+              "group-writing-tasks": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 19,
+              "group-writing-tasks": 53,
+              "intensity": 53
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 24,
+              "keep-a-deliberate-backup": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 19,
+              "keep-a-deliberate-backup": 53,
+              "intensity": 53
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 32,
+              "visual-file": 16,
+              "scan-a-code": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "profile-file": 26,
+              "visual-file": 13,
+              "scan-a-code": 67,
+              "intensity": 67
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 66,
+              "deliberate-file-transfer": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 53,
+              "deliberate-file-transfer": 19,
+              "intensity": 53
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 66,
+              "resume-after-quick-verification": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 53,
+              "resume-after-quick-verification": 19,
+              "intensity": 53
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 66,
+              "start-with-import-workspace": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 53,
+              "start-with-import-workspace": 19,
+              "intensity": 53
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 66,
+              "agree-on-wider-scope": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 53,
+              "agree-on-wider-scope": 19,
+              "intensity": 53
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 24,
+              "show-a-format-comparison": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 19,
+              "show-a-format-comparison": 53,
+              "intensity": 53
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 66,
+              "lead-with-layered-summary": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 53,
+              "lead-with-layered-summary": 19,
+              "intensity": 53
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 66,
+              "map-index": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 53,
+              "map-index": 19,
+              "intensity": 53
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 53,
+              "index-by-task-regardless-of-frequency": 19,
+              "intensity": 53
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 24,
+              "maintain-a-current-guide": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 19,
+              "maintain-a-current-guide": 53,
+              "intensity": 53
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 24,
+              "managed-shared-roster": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 19,
+              "managed-shared-roster": 53,
+              "intensity": 53
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 24,
+              "prototype-dedicated-facilitation": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 19,
+              "prototype-dedicated-facilitation": 53,
+              "intensity": 53
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 24,
+              "prototype-a-new-domain": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 19,
+              "prototype-a-new-domain": 53,
+              "intensity": 53
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 66,
+              "improve-visual-interaction-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 53,
+              "improve-visual-interaction-first": 19,
+              "intensity": 53
+            }
+          }
+        }
+      }
+    },
+    "flex-disclosure-steward": {
+      "name": "Disclosure steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This user manages audience scope, timing, and intentional transfers.",
+      "skin": "flexcapades",
+      "stack": "Disclosure steward",
+      "stackKey": "flex-disclosure-steward",
+      "date": "2026",
+      "emblem": "images/emblems/flex-disclosure-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Disclosure steward",
+        "archetype": "Disclosure steward",
+        "aboutMe": "I decide which details travel and inspect the handoff.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 66,
+              "immediate-exploration": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 36,
+              "immediate-exploration": 13,
+              "intensity": 36
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 66,
+              "switch-by-task": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 36,
+              "switch-by-task": 13,
+              "intensity": 36
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 24,
+              "browse-branches": 66,
+              "browse-the-outline": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "name-lookup": 13,
+              "browse-branches": 36,
+              "browse-the-outline": 12,
+              "intensity": 36
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 36,
+              "full-view": 13,
+              "intensity": 36
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 24,
+              "answer-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 13,
+              "answer-first": 36,
+              "intensity": 36
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 24,
+              "task-walkthrough": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 13,
+              "task-walkthrough": 36,
+              "intensity": 36
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 66,
+              "rate-from-map": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 36,
+              "rate-from-map": 13,
+              "intensity": 36
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 36,
+              "use-a-quick-scan": 13,
+              "intensity": 36
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 24,
+              "check-individual-children": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 13,
+              "check-individual-children": 36,
+              "intensity": 36
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 24,
+              "keep-ratings-sparse": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 13,
+              "keep-ratings-sparse": 36,
+              "intensity": 36
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 66,
+              "record-a-conditional-preference": -45,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 16,
+              "record-a-conditional-preference": -11,
+              "intensity": 16
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 66,
+              "keep-dated-copies": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 36,
+              "keep-dated-copies": 13,
+              "intensity": 36
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 66,
+              "discuss-before-joint-entry": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 36,
+              "discuss-before-joint-entry": 13,
+              "intensity": 36
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 36,
+              "start-with-differences": 13,
+              "intensity": 36
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 24,
+              "inspect-individual-profiles": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 13,
+              "inspect-individual-profiles": 36,
+              "intensity": 36
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 24,
+              "session-selection": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 13,
+              "session-selection": 36,
+              "intensity": 36
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 13,
+              "read-topic-by-topic": 36,
+              "intensity": 36
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 24,
+              "browse-several-examples": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 13,
+              "browse-several-examples": 36,
+              "intensity": 36
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 24,
+              "start-with-the-current-goal": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 13,
+              "start-with-the-current-goal": 36,
+              "intensity": 36
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 24,
+              "draft-after-discussion": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 6,
+              "draft-after-discussion": 16,
+              "intensity": 16
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 24,
+              "check-when-signals-change": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 13,
+              "check-when-signals-change": 36,
+              "intensity": 36
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 90,
+              "generate-from-synthetic-inputs": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inspect-before-generation": 22,
+              "generate-from-synthetic-inputs": -11,
+              "intensity": 22
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 66,
+              "use-as-a-conversation-starter": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 16,
+              "use-as-a-conversation-starter": 6,
+              "intensity": 16
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 6,
+              "use-direct-check-ins": 16,
+              "intensity": 16
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 24,
+              "group-writing-tasks": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 13,
+              "group-writing-tasks": 36,
+              "intensity": 36
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 24,
+              "keep-a-deliberate-backup": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 13,
+              "keep-a-deliberate-backup": 50,
+              "intensity": 50
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 66,
+              "visual-file": 24,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 36,
+              "visual-file": 13,
+              "scan-a-code": 12,
+              "intensity": 36
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 90,
+              "deliberate-file-transfer": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 22,
+              "deliberate-file-transfer": -11,
+              "intensity": 22
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 66,
+              "resume-after-quick-verification": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 36,
+              "resume-after-quick-verification": 13,
+              "intensity": 36
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 66,
+              "start-with-import-workspace": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 36,
+              "start-with-import-workspace": 13,
+              "intensity": 36
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 90,
+              "agree-on-wider-scope": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 22,
+              "agree-on-wider-scope": -11,
+              "intensity": 22
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 66,
+              "show-a-format-comparison": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 36,
+              "show-a-format-comparison": 13,
+              "intensity": 36
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 90,
+              "lead-with-layered-summary": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 22,
+              "lead-with-layered-summary": -11,
+              "intensity": 22
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 66,
+              "map-index": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 36,
+              "map-index": 13,
+              "intensity": 36
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 36,
+              "index-by-task-regardless-of-frequency": 13,
+              "intensity": 36
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 66,
+              "maintain-a-current-guide": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 36,
+              "maintain-a-current-guide": 13,
+              "intensity": 36
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 16,
+              "managed-shared-roster": 6,
+              "intensity": 16
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 66,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 36,
+              "prototype-dedicated-facilitation": 13,
+              "intensity": 36
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 66,
+              "prototype-a-new-domain": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 36,
+              "prototype-a-new-domain": 13,
+              "intensity": 36
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 66,
+              "improve-visual-interaction-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 36,
+              "improve-visual-interaction-first": 13,
+              "intensity": 36
+            }
+          }
+        }
+      }
+    },
+    "flex-workflow-tinkerer": {
+      "name": "Workflow tinkerer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This user will configure modes, tune the map, and compare tools with examples.",
+      "skin": "flexcapades",
+      "stack": "Workflow tinkerer",
+      "stackKey": "flex-workflow-tinkerer",
+      "date": "2026",
+      "emblem": "images/emblems/flex-workflow-tinkerer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Workflow tinkerer",
+        "archetype": "Workflow tinkerer",
+        "aboutMe": "I learn the tool by trying multiple paths and seeing what changes.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 24,
+              "immediate-exploration": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 20,
+              "immediate-exploration": 56,
+              "intensity": 56
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 24,
+              "switch-by-task": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 20,
+              "switch-by-task": 56,
+              "intensity": 56
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 24,
+              "browse-branches": 66,
+              "browse-the-outline": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "name-lookup": 20,
+              "browse-branches": 56,
+              "browse-the-outline": 19,
+              "intensity": 56
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 24,
+              "full-view": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "compact-view": 20,
+              "full-view": 76,
+              "intensity": 76
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 66,
+              "answer-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 56,
+              "answer-first": 20,
+              "intensity": 56
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 66,
+              "task-walkthrough": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 56,
+              "task-walkthrough": 20,
+              "intensity": 56
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 24,
+              "rate-from-map": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 20,
+              "rate-from-map": 56,
+              "intensity": 56
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 24,
+              "use-a-quick-scan": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 20,
+              "use-a-quick-scan": 56,
+              "intensity": 56
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 66,
+              "check-individual-children": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 56,
+              "check-individual-children": 20,
+              "intensity": 56
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 66,
+              "keep-ratings-sparse": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 56,
+              "keep-ratings-sparse": 20,
+              "intensity": 56
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 66,
+              "record-a-conditional-preference": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 56,
+              "record-a-conditional-preference": 20,
+              "intensity": 56
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "keep-one-current-profile": 20,
+              "keep-dated-copies": 76,
+              "intensity": 76
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 24,
+              "discuss-before-joint-entry": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 20,
+              "discuss-before-joint-entry": 56,
+              "intensity": 56
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 24,
+              "start-with-differences": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 20,
+              "start-with-differences": 56,
+              "intensity": 56
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 66,
+              "inspect-individual-profiles": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 56,
+              "inspect-individual-profiles": 20,
+              "intensity": 56
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 24,
+              "session-selection": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 20,
+              "session-selection": 56,
+              "intensity": 56
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 20,
+              "read-topic-by-topic": 56,
+              "intensity": 56
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 66,
+              "browse-several-examples": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 56,
+              "browse-several-examples": 20,
+              "intensity": 56
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 66,
+              "start-with-the-current-goal": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 56,
+              "start-with-the-current-goal": 20,
+              "intensity": 56
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 24,
+              "draft-after-discussion": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 20,
+              "draft-after-discussion": 56,
+              "intensity": 56
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 66,
+              "check-when-signals-change": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 56,
+              "check-when-signals-change": 20,
+              "intensity": 56
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 24,
+              "generate-from-synthetic-inputs": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 20,
+              "generate-from-synthetic-inputs": 56,
+              "intensity": 56
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 66,
+              "use-as-a-conversation-starter": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 56,
+              "use-as-a-conversation-starter": 20,
+              "intensity": 56
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 66,
+              "use-direct-check-ins": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 56,
+              "use-direct-check-ins": 20,
+              "intensity": 56
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 90,
+              "group-writing-tasks": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 76,
+              "group-writing-tasks": 20,
+              "intensity": 76
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 66,
+              "keep-a-deliberate-backup": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 56,
+              "keep-a-deliberate-backup": 20,
+              "intensity": 56
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 24,
+              "visual-file": 66,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 20,
+              "visual-file": 56,
+              "scan-a-code": 19,
+              "intensity": 56
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 24,
+              "deliberate-file-transfer": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 20,
+              "deliberate-file-transfer": 56,
+              "intensity": 56
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 24,
+              "resume-after-quick-verification": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 20,
+              "resume-after-quick-verification": 56,
+              "intensity": 56
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 24,
+              "start-with-import-workspace": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "start-with-source-type": 20,
+              "start-with-import-workspace": 76,
+              "intensity": 76
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 24,
+              "agree-on-wider-scope": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 20,
+              "agree-on-wider-scope": 56,
+              "intensity": 56
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 24,
+              "show-a-format-comparison": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 20,
+              "show-a-format-comparison": 56,
+              "intensity": 56
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 24,
+              "lead-with-layered-summary": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 20,
+              "lead-with-layered-summary": 56,
+              "intensity": 56
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 24,
+              "map-index": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 20,
+              "map-index": 56,
+              "intensity": 56
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 24,
+              "index-by-task-regardless-of-frequency": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "layer-by-proficiency": 20,
+              "index-by-task-regardless-of-frequency": 76,
+              "intensity": 76
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 24,
+              "maintain-a-current-guide": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 20,
+              "maintain-a-current-guide": 56,
+              "intensity": 56
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 56,
+              "managed-shared-roster": 20,
+              "intensity": 56
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 24,
+              "prototype-dedicated-facilitation": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 20,
+              "prototype-dedicated-facilitation": 56,
+              "intensity": 56
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 24,
+              "prototype-a-new-domain": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 20,
+              "prototype-a-new-domain": 56,
+              "intensity": 56
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 24,
+              "improve-visual-interaction-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 20,
+              "improve-visual-interaction-first": 56,
+              "intensity": 56
+            }
+          }
+        }
+      }
+    },
+    "flex-documentation-maintainer": {
+      "name": "Documentation maintainer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "This maintainer wants stable guidance and checks what the product claims against observable controls.",
+      "skin": "flexcapades",
+      "stack": "Documentation maintainer",
+      "stackKey": "flex-documentation-maintainer",
+      "date": "2026",
+      "emblem": "images/emblems/flex-documentation-maintainer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Documentation maintainer",
+        "archetype": "Documentation maintainer",
+        "aboutMe": "I want people to find an accurate answer from the task they already have.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 66,
+              "immediate-exploration": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 51,
+              "immediate-exploration": 19,
+              "intensity": 51
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 66,
+              "switch-by-task": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 51,
+              "switch-by-task": 19,
+              "intensity": 51
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 32,
+              "browse-branches": 16,
+              "browse-the-outline": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "name-lookup": 25,
+              "browse-branches": 12,
+              "browse-the-outline": 66,
+              "intensity": 66
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 51,
+              "full-view": 19,
+              "intensity": 51
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 24,
+              "answer-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 19,
+              "answer-first": 51,
+              "intensity": 51
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 24,
+              "task-walkthrough": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inline-reference": 19,
+              "task-walkthrough": 70,
+              "intensity": 70
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 66,
+              "rate-from-map": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 51,
+              "rate-from-map": 19,
+              "intensity": 51
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 51,
+              "use-a-quick-scan": 19,
+              "intensity": 51
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 24,
+              "check-individual-children": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 19,
+              "check-individual-children": 51,
+              "intensity": 51
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 24,
+              "keep-ratings-sparse": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 19,
+              "keep-ratings-sparse": 51,
+              "intensity": 51
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 66,
+              "record-a-conditional-preference": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 51,
+              "record-a-conditional-preference": 19,
+              "intensity": 51
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 19,
+              "keep-dated-copies": 51,
+              "intensity": 51
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 66,
+              "discuss-before-joint-entry": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 51,
+              "discuss-before-joint-entry": 19,
+              "intensity": 51
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 51,
+              "start-with-differences": 19,
+              "intensity": 51
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 24,
+              "inspect-individual-profiles": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 19,
+              "inspect-individual-profiles": 51,
+              "intensity": 51
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 24,
+              "session-selection": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 19,
+              "session-selection": 51,
+              "intensity": 51
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 19,
+              "read-topic-by-topic": 51,
+              "intensity": 51
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 24,
+              "browse-several-examples": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 19,
+              "browse-several-examples": 51,
+              "intensity": 51
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 24,
+              "start-with-the-current-goal": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 19,
+              "start-with-the-current-goal": 51,
+              "intensity": 51
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 66,
+              "draft-after-discussion": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 51,
+              "draft-after-discussion": 19,
+              "intensity": 51
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 24,
+              "check-when-signals-change": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 19,
+              "check-when-signals-change": 51,
+              "intensity": 51
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 66,
+              "generate-from-synthetic-inputs": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 51,
+              "generate-from-synthetic-inputs": 19,
+              "intensity": 51
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 66,
+              "use-as-a-conversation-starter": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 51,
+              "use-as-a-conversation-starter": 19,
+              "intensity": 51
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 19,
+              "use-direct-check-ins": 51,
+              "intensity": 51
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 66,
+              "group-writing-tasks": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 51,
+              "group-writing-tasks": 19,
+              "intensity": 51
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 24,
+              "keep-a-deliberate-backup": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 19,
+              "keep-a-deliberate-backup": 51,
+              "intensity": 51
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 66,
+              "visual-file": 24,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 51,
+              "visual-file": 19,
+              "scan-a-code": 17,
+              "intensity": 51
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 66,
+              "deliberate-file-transfer": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 51,
+              "deliberate-file-transfer": 19,
+              "intensity": 51
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 66,
+              "resume-after-quick-verification": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 51,
+              "resume-after-quick-verification": 19,
+              "intensity": 51
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 90,
+              "start-with-import-workspace": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "start-with-source-type": 70,
+              "start-with-import-workspace": 19,
+              "intensity": 70
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 24,
+              "agree-on-wider-scope": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 19,
+              "agree-on-wider-scope": 51,
+              "intensity": 51
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 66,
+              "show-a-format-comparison": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 51,
+              "show-a-format-comparison": 19,
+              "intensity": 51
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 90,
+              "lead-with-layered-summary": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 70,
+              "lead-with-layered-summary": 19,
+              "intensity": 70
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 90,
+              "map-index": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "task-index": 70,
+              "map-index": 19,
+              "intensity": 70
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 51,
+              "index-by-task-regardless-of-frequency": 19,
+              "intensity": 51
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 90,
+              "maintain-a-current-guide": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "tie-to-app-build": 70,
+              "maintain-a-current-guide": 19,
+              "intensity": 70
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 51,
+              "managed-shared-roster": 19,
+              "intensity": 51
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 66,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 51,
+              "prototype-dedicated-facilitation": 19,
+              "intensity": 51
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 66,
+              "prototype-a-new-domain": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 51,
+              "prototype-a-new-domain": 19,
+              "intensity": 51
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 90,
+              "improve-visual-interaction-first": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 70,
+              "improve-visual-interaction-first": 19,
+              "intensity": 70
+            }
+          }
+        }
+      }
+    },
+    "flex-lea-at-the-library": {
+      "name": "Lea at the library",
+      "kind": "sample",
+      "count": 40,
+      "about": "Lea is a fictional user on a shared computer who wants to explore with prepared examples.",
+      "skin": "flexcapades",
+      "stack": "Lea at the library",
+      "stackKey": "flex-lea-at-the-library",
+      "date": "2026",
+      "emblem": "images/emblems/flex-lea-at-the-library.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Lea at the library",
+        "archetype": "",
+        "aboutMe": "I want to learn without leaving my personal profile on this machine.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 66,
+              "immediate-exploration": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 41,
+              "immediate-exploration": 15,
+              "intensity": 41
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 66,
+              "switch-by-task": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 41,
+              "switch-by-task": 15,
+              "intensity": 41
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 32,
+              "browse-branches": 16,
+              "browse-the-outline": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "name-lookup": 20,
+              "browse-branches": 10,
+              "browse-the-outline": 52,
+              "intensity": 52
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 41,
+              "full-view": 15,
+              "intensity": 41
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 90,
+              "answer-first": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inspect-first": 56,
+              "answer-first": 15,
+              "intensity": 56
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 24,
+              "task-walkthrough": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 15,
+              "task-walkthrough": 41,
+              "intensity": 41
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 66,
+              "rate-from-map": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 41,
+              "rate-from-map": 15,
+              "intensity": 41
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 41,
+              "use-a-quick-scan": 15,
+              "intensity": 41
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 66,
+              "check-individual-children": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 41,
+              "check-individual-children": 15,
+              "intensity": 41
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 24,
+              "keep-ratings-sparse": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 15,
+              "keep-ratings-sparse": 41,
+              "intensity": 41
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": -45,
+              "record-a-conditional-preference": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": -14,
+              "record-a-conditional-preference": 21,
+              "intensity": 21
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 66,
+              "keep-dated-copies": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 41,
+              "keep-dated-copies": 15,
+              "intensity": 41
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 66,
+              "discuss-before-joint-entry": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "reveal-after-input": 41,
+              "discuss-before-joint-entry": 15,
+              "intensity": 41
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 41,
+              "start-with-differences": 15,
+              "intensity": 41
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 66,
+              "inspect-individual-profiles": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 41,
+              "inspect-individual-profiles": 15,
+              "intensity": 41
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 24,
+              "session-selection": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 15,
+              "session-selection": 41,
+              "intensity": 41
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-for-triage": 15,
+              "read-topic-by-topic": 41,
+              "intensity": 41
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 24,
+              "browse-several-examples": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 15,
+              "browse-several-examples": 41,
+              "intensity": 41
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 66,
+              "start-with-the-current-goal": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 41,
+              "start-with-the-current-goal": 15,
+              "intensity": 41
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 24,
+              "draft-after-discussion": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "draft-before-discussion": 8,
+              "draft-after-discussion": 21,
+              "intensity": 21
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 24,
+              "check-when-signals-change": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 15,
+              "check-when-signals-change": 41,
+              "intensity": 41
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": -45,
+              "generate-from-synthetic-inputs": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "inspect-before-generation": -14,
+              "generate-from-synthetic-inputs": 29,
+              "intensity": 29
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 24,
+              "use-as-a-conversation-starter": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "verify-before-relying": 8,
+              "use-as-a-conversation-starter": 21,
+              "intensity": 21
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 8,
+              "use-direct-check-ins": 21,
+              "intensity": 21
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 24,
+              "group-writing-tasks": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 15,
+              "group-writing-tasks": 41,
+              "intensity": 41
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 24,
+              "keep-a-deliberate-backup": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 15,
+              "keep-a-deliberate-backup": 56,
+              "intensity": 56
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 66,
+              "visual-file": 24,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 41,
+              "visual-file": 15,
+              "scan-a-code": 14,
+              "intensity": 41
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 90,
+              "deliberate-file-transfer": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 29,
+              "deliberate-file-transfer": -14,
+              "intensity": 29
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 66,
+              "resume-after-quick-verification": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 41,
+              "resume-after-quick-verification": 15,
+              "intensity": 41
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 66,
+              "start-with-import-workspace": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 41,
+              "start-with-import-workspace": 15,
+              "intensity": 41
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 90,
+              "agree-on-wider-scope": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 29,
+              "agree-on-wider-scope": -14,
+              "intensity": 29
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 66,
+              "show-a-format-comparison": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 41,
+              "show-a-format-comparison": 15,
+              "intensity": 41
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 66,
+              "lead-with-layered-summary": -45,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 21,
+              "lead-with-layered-summary": -14,
+              "intensity": 21
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 66,
+              "map-index": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 41,
+              "map-index": 15,
+              "intensity": 41
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 41,
+              "index-by-task-regardless-of-frequency": 15,
+              "intensity": 41
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 66,
+              "maintain-a-current-guide": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 41,
+              "maintain-a-current-guide": 15,
+              "intensity": 41
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 66,
+              "managed-shared-roster": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 21,
+              "managed-shared-roster": 8,
+              "intensity": 21
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 66,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 41,
+              "prototype-dedicated-facilitation": 15,
+              "intensity": 41
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 66,
+              "prototype-a-new-domain": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 41,
+              "prototype-a-new-domain": 15,
+              "intensity": 41
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 66,
+              "improve-visual-interaction-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 41,
+              "improve-visual-interaction-first": 15,
+              "intensity": 41
+            }
+          }
+        }
+      }
+    },
+    "flex-marin-runs-a-reading-club": {
+      "name": "Marin runs a reading club",
+      "kind": "sample",
+      "count": 40,
+      "about": "Marin is a fictional facilitator who wants to start an indaba around a book group’s shared questions.",
+      "skin": "flexcapades",
+      "stack": "Marin runs a reading club",
+      "stackKey": "flex-marin-runs-a-reading-club",
+      "date": "2026",
+      "emblem": "images/emblems/flex-marin-runs-a-reading-club.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Marin runs a reading club",
+        "archetype": "",
+        "aboutMe": "I need each reader to be able to explain their own ratings first.",
+        "skin": "flexcapades",
+        "ratings": {
+          "flex0001": {
+            "advocacy": {
+              "guided-pass": 66,
+              "immediate-exploration": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "guided-pass": 48,
+              "immediate-exploration": 17,
+              "intensity": 48
+            }
+          },
+          "flex0002": {
+            "advocacy": {
+              "continue-current-map": 66,
+              "switch-by-task": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "continue-current-map": 48,
+              "switch-by-task": 17,
+              "intensity": 48
+            }
+          },
+          "flex0003": {
+            "advocacy": {
+              "name-lookup": 66,
+              "browse-branches": 24,
+              "browse-the-outline": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "name-lookup": 48,
+              "browse-branches": 17,
+              "browse-the-outline": 16,
+              "intensity": 48
+            }
+          },
+          "flex0004": {
+            "advocacy": {
+              "compact-view": 66,
+              "full-view": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "compact-view": 48,
+              "full-view": 17,
+              "intensity": 48
+            }
+          },
+          "flex0005": {
+            "advocacy": {
+              "inspect-first": 24,
+              "answer-first": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-first": 17,
+              "answer-first": 48,
+              "intensity": 48
+            }
+          },
+          "flex0006": {
+            "advocacy": {
+              "inline-reference": 24,
+              "task-walkthrough": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inline-reference": 17,
+              "task-walkthrough": 48,
+              "intensity": 48
+            }
+          },
+          "flex0007": {
+            "advocacy": {
+              "rate-from-list-view": 66,
+              "rate-from-map": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "rate-from-list-view": 48,
+              "rate-from-map": 17,
+              "intensity": 48
+            }
+          },
+          "flex0008": {
+            "advocacy": {
+              "read-both-explicitly": 66,
+              "use-a-quick-scan": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "read-both-explicitly": 48,
+              "use-a-quick-scan": 17,
+              "intensity": 48
+            }
+          },
+          "flex0009": {
+            "advocacy": {
+              "use-a-branch-default": 24,
+              "check-individual-children": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-a-branch-default": 17,
+              "check-individual-children": 48,
+              "intensity": 48
+            }
+          },
+          "flex0010": {
+            "advocacy": {
+              "explain-the-condition": 66,
+              "keep-ratings-sparse": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "explain-the-condition": 48,
+              "keep-ratings-sparse": 17,
+              "intensity": 48
+            }
+          },
+          "flex0011": {
+            "advocacy": {
+              "set-the-limit-marker": 66,
+              "record-a-conditional-preference": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "set-the-limit-marker": 48,
+              "record-a-conditional-preference": 17,
+              "intensity": 48
+            }
+          },
+          "flex0012": {
+            "advocacy": {
+              "keep-one-current-profile": 24,
+              "keep-dated-copies": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-one-current-profile": 17,
+              "keep-dated-copies": 48,
+              "intensity": 48
+            }
+          },
+          "flex0013": {
+            "advocacy": {
+              "reveal-after-input": 90,
+              "discuss-before-joint-entry": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reveal-after-input": 65,
+              "discuss-before-joint-entry": 17,
+              "intensity": 65
+            }
+          },
+          "flex0014": {
+            "advocacy": {
+              "start-with-agreement": 66,
+              "start-with-differences": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-agreement": 48,
+              "start-with-differences": 17,
+              "intensity": 48
+            }
+          },
+          "flex0015": {
+            "advocacy": {
+              "screen-with-the-minimum": 24,
+              "inspect-individual-profiles": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "screen-with-the-minimum": 17,
+              "inspect-individual-profiles": 65,
+              "intensity": 65
+            }
+          },
+          "flex0016": {
+            "advocacy": {
+              "curated-roster": 66,
+              "session-selection": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "curated-roster": 48,
+              "session-selection": 17,
+              "intensity": 48
+            }
+          },
+          "flex0017": {
+            "advocacy": {
+              "use-for-triage": 24,
+              "read-topic-by-topic": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "use-for-triage": 17,
+              "read-topic-by-topic": 65,
+              "intensity": 65
+            }
+          },
+          "flex0018": {
+            "advocacy": {
+              "use-as-a-reference": 24,
+              "browse-several-examples": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reference": 17,
+              "browse-several-examples": 48,
+              "intensity": 48
+            }
+          },
+          "flex0019": {
+            "advocacy": {
+              "start-with-prominent-entries": 24,
+              "start-with-the-current-goal": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-prominent-entries": 17,
+              "start-with-the-current-goal": 48,
+              "intensity": 48
+            }
+          },
+          "flex0020": {
+            "advocacy": {
+              "draft-before-discussion": 90,
+              "draft-after-discussion": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "draft-before-discussion": 65,
+              "draft-after-discussion": 17,
+              "intensity": 65
+            }
+          },
+          "flex0021": {
+            "advocacy": {
+              "check-at-key-transitions": 66,
+              "check-when-signals-change": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "check-at-key-transitions": 48,
+              "check-when-signals-change": 17,
+              "intensity": 48
+            }
+          },
+          "flex0022": {
+            "advocacy": {
+              "inspect-before-generation": 66,
+              "generate-from-synthetic-inputs": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "inspect-before-generation": 48,
+              "generate-from-synthetic-inputs": 17,
+              "intensity": 48
+            }
+          },
+          "flex0023": {
+            "advocacy": {
+              "verify-before-relying": 90,
+              "use-as-a-conversation-starter": 24,
+              "intensity": 90
+            },
+            "receptivity": {
+              "verify-before-relying": 65,
+              "use-as-a-conversation-starter": 17,
+              "intensity": 65
+            }
+          },
+          "flex0024": {
+            "advocacy": {
+              "use-as-a-reminder": 24,
+              "use-direct-check-ins": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "use-as-a-reminder": 17,
+              "use-direct-check-ins": 48,
+              "intensity": 48
+            }
+          },
+          "flex0025": {
+            "advocacy": {
+              "give-it-its-own-entry": 24,
+              "group-writing-tasks": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "give-it-its-own-entry": 17,
+              "group-writing-tasks": 48,
+              "intensity": 48
+            }
+          },
+          "flex0026": {
+            "advocacy": {
+              "keep-a-local-working-profile": 24,
+              "keep-a-deliberate-backup": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "keep-a-local-working-profile": 17,
+              "keep-a-deliberate-backup": 48,
+              "intensity": 48
+            }
+          },
+          "flex0027": {
+            "advocacy": {
+              "profile-file": 66,
+              "visual-file": 24,
+              "scan-a-code": 22,
+              "intensity": 66
+            },
+            "receptivity": {
+              "profile-file": 48,
+              "visual-file": 17,
+              "scan-a-code": 16,
+              "intensity": 48
+            }
+          },
+          "flex0028": {
+            "advocacy": {
+              "link-for-low-sensitivity-handoff": 66,
+              "deliberate-file-transfer": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "link-for-low-sensitivity-handoff": 48,
+              "deliberate-file-transfer": 17,
+              "intensity": 48
+            }
+          },
+          "flex0029": {
+            "advocacy": {
+              "review-the-preview": 66,
+              "resume-after-quick-verification": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "review-the-preview": 48,
+              "resume-after-quick-verification": 17,
+              "intensity": 48
+            }
+          },
+          "flex0030": {
+            "advocacy": {
+              "start-with-source-type": 66,
+              "start-with-import-workspace": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "start-with-source-type": 48,
+              "start-with-import-workspace": 17,
+              "intensity": 48
+            }
+          },
+          "flex0031": {
+            "advocacy": {
+              "limit-initial-disclosure": 24,
+              "agree-on-wider-scope": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "limit-initial-disclosure": 17,
+              "agree-on-wider-scope": 48,
+              "intensity": 48
+            }
+          },
+          "flex0032": {
+            "advocacy": {
+              "show-a-short-fallback-chain": 24,
+              "show-a-format-comparison": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-a-short-fallback-chain": 17,
+              "show-a-format-comparison": 48,
+              "intensity": 48
+            }
+          },
+          "flex0033": {
+            "advocacy": {
+              "show-control-by-control-facts": 66,
+              "lead-with-layered-summary": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "show-control-by-control-facts": 48,
+              "lead-with-layered-summary": 17,
+              "intensity": 48
+            }
+          },
+          "flex0034": {
+            "advocacy": {
+              "task-index": 66,
+              "map-index": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "task-index": 48,
+              "map-index": 17,
+              "intensity": 48
+            }
+          },
+          "flex0035": {
+            "advocacy": {
+              "layer-by-proficiency": 66,
+              "index-by-task-regardless-of-frequency": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "layer-by-proficiency": 48,
+              "index-by-task-regardless-of-frequency": 17,
+              "intensity": 48
+            }
+          },
+          "flex0036": {
+            "advocacy": {
+              "tie-to-app-build": 24,
+              "maintain-a-current-guide": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "tie-to-app-build": 17,
+              "maintain-a-current-guide": 48,
+              "intensity": 48
+            }
+          },
+          "flex0037": {
+            "advocacy": {
+              "portable-packs": 24,
+              "managed-shared-roster": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "portable-packs": 17,
+              "managed-shared-roster": 48,
+              "intensity": 48
+            }
+          },
+          "flex0038": {
+            "advocacy": {
+              "improve-current-comparison": 66,
+              "prototype-dedicated-facilitation": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "improve-current-comparison": 48,
+              "prototype-dedicated-facilitation": 17,
+              "intensity": 48
+            }
+          },
+          "flex0039": {
+            "advocacy": {
+              "repair-proven-gaps": 24,
+              "prototype-a-new-domain": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repair-proven-gaps": 17,
+              "prototype-a-new-domain": 48,
+              "intensity": 48
+            }
+          },
+          "flex0040": {
+            "advocacy": {
+              "prioritize-parallel-text": 66,
+              "improve-visual-interaction-first": 24,
+              "intensity": 66
+            },
+            "receptivity": {
+              "prioritize-parallel-text": 48,
+              "improve-visual-interaction-first": 17,
+              "intensity": 48
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a walkthrough or advisory conversation anchored to one documented app task.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Identify which statements are documented behavior, usability proposals or unresolved design questions.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a walkthrough or advisory conversation anchored to one documented app task using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Identify which statements are documented behavior, usability proposals or unresolved design questions.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

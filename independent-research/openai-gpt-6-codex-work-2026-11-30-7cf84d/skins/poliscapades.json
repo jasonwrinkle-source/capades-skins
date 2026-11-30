@@ -1,0 +1,5595 @@
+{
+  "name": "Poliscapades",
+  "skin": "poliscapades",
+  "domain": "Political economy, civic allocation, and governance",
+  "meter": "commitment",
+  "about": "Compare how people allocate resources and public authority when they face a concrete institutional decision. Each question names a practical choice and the assumptions under which its options make sense.",
+  "categories": [
+    {
+      "id": "cat-revenue-and-economic-security",
+      "name": "Revenue and economic security",
+      "topics": [
+        {
+          "id": "polis0001",
+          "name": "Tax-rate progression",
+          "question": "How sharply should income tax rates rise as taxable income increases?",
+          "poles": [
+            {
+              "key": "steeper-brackets",
+              "label": "Steeper brackets (rising marginal rates)"
+            },
+            {
+              "key": "flatter-schedule",
+              "label": "Flatter schedule (narrower rate differences)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How sharply should income tax rates rise as taxable income increases?",
+            "poles": [
+              {
+                "label": "Steeper brackets (rising marginal rates)",
+                "text": "Higher taxable income enters brackets with materially higher marginal rates."
+              },
+              {
+                "label": "Flatter schedule (narrower rate differences)",
+                "text": "Use a narrower range of marginal rates while preserving a tax-free floor if desired."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0001",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0002",
+          "name": "Cash eligibility",
+          "question": "Which rule should determine eligibility for a recurring income floor?",
+          "poles": [
+            {
+              "key": "universal-eligibility",
+              "label": "Universal eligibility (shared baseline)"
+            },
+            {
+              "key": "means-testing",
+              "label": "Means testing (income-based access)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which rule should determine eligibility for a recurring income floor?",
+            "poles": [
+              {
+                "label": "Universal eligibility (shared baseline)",
+                "text": "Pay the same initial benefit to everyone in the defined population."
+              },
+              {
+                "label": "Means testing (income-based access)",
+                "text": "Taper eligibility or benefits as household resources rise."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0002",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0003",
+          "name": "Benefit medium",
+          "question": "What should the default medium of basic assistance be when local markets function?",
+          "poles": [
+            {
+              "key": "cash",
+              "label": "Cash (recipient discretion)"
+            },
+            {
+              "key": "guaranteed-service",
+              "label": "Guaranteed service (direct provision)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should the default medium of basic assistance be when local markets function?",
+            "poles": [
+              {
+                "label": "Cash (recipient discretion)",
+                "text": "Provide purchasing power with broad recipient discretion over spending."
+              },
+              {
+                "label": "Guaranteed service (direct provision)",
+                "text": "Provide access to a defined service through public funding."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0003",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0004",
+          "name": "Unemployment support",
+          "question": "Should initial unemployment payments track past earnings or provide an equal flat floor for eligible workers?",
+          "poles": [
+            {
+              "key": "earnings-replacement",
+              "label": "Earnings replacement (prior-wage share)"
+            },
+            {
+              "key": "flat-payment",
+              "label": "Flat payment (equal eligible amount)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should initial unemployment payments track past earnings or provide an equal flat floor for eligible workers?",
+            "poles": [
+              {
+                "label": "Earnings replacement (prior-wage share)",
+                "text": "Set payments as a share of covered past earnings subject to a cap."
+              },
+              {
+                "label": "Flat payment (equal eligible amount)",
+                "text": "Set a common payment independent of prior covered earnings."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0004",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0005",
+          "name": "Fiscal rule flexibility",
+          "question": "How much authority should legislatures have to relax borrowing rules during a downturn?",
+          "poles": [
+            {
+              "key": "bounded-escape-clause",
+              "label": "Bounded escape clause (temporary exception)"
+            },
+            {
+              "key": "tight-borrowing-rule",
+              "label": "Tight borrowing rule (narrow exemptions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How much authority should legislatures have to relax borrowing rules during a downturn?",
+            "poles": [
+              {
+                "label": "Bounded escape clause (temporary exception)",
+                "text": "Allow a temporary departure against published triggers and a return path."
+              },
+              {
+                "label": "Tight borrowing rule (narrow exemptions)",
+                "text": "Keep departures from a fixed constraint rare and difficult."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0005",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0006",
+          "name": "Interregional equalization",
+          "question": "What should determine transfers to places with weak local revenue bases?",
+          "poles": [
+            {
+              "key": "capacity-formula",
+              "label": "Capacity formula (equalization)"
+            },
+            {
+              "key": "own-source-reliance",
+              "label": "Own-source reliance (local fiscal link)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should determine transfers to places with weak local revenue bases?",
+            "poles": [
+              {
+                "label": "Capacity formula (equalization)",
+                "text": "Allocate grants using comparable fiscal capacity and service-need measures."
+              },
+              {
+                "label": "Own-source reliance (local fiscal link)",
+                "text": "Rely principally on revenue raised by the jurisdiction spending it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0006",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0007",
+          "name": "Public investment timing",
+          "question": "What should happen to durable public-capital spending when governments consolidate budgets?",
+          "poles": [
+            {
+              "key": "protect-screened-projects",
+              "label": "Protect screened projects (capital continuity)"
+            },
+            {
+              "key": "apply-broad-restraint",
+              "label": "Apply broad restraint (common spending constraint)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should happen to durable public-capital spending when governments consolidate budgets?",
+            "poles": [
+              {
+                "label": "Protect screened projects (capital continuity)",
+                "text": "Retain projects with credible lifecycle value through the adjustment."
+              },
+              {
+                "label": "Apply broad restraint (common spending constraint)",
+                "text": "Subject capital and current budgets to a shared top-level spending constraint."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0007",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0008",
+          "name": "Tax-base design",
+          "question": "Which margin should usually carry the burden when increasing recurring revenue from an existing broad tax?",
+          "poles": [
+            {
+              "key": "widen-the-base",
+              "label": "Widen the base (fewer exemptions)"
+            },
+            {
+              "key": "raise-the-rate",
+              "label": "Raise the rate (retain preferences)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which margin should usually carry the burden when increasing recurring revenue from an existing broad tax?",
+            "poles": [
+              {
+                "label": "Widen the base (fewer exemptions)",
+                "text": "Remove selected preferences while leaving the standard rate broadly unchanged."
+              },
+              {
+                "label": "Raise the rate (retain preferences)",
+                "text": "Increase the standard rate while preserving existing targeted exemptions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0008",
+          "archetype": "polis-price-discovery-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-work-and-production",
+      "name": "Work and production",
+      "subcategories": [
+        {
+          "id": "sub-work-and-production-1",
+          "name": "Work and production (Bargaining level to Procurement award)",
+          "topics": [
+            {
+              "id": "polis0009",
+              "name": "Bargaining level",
+              "question": "Where should minimum conditions negotiated by unions and employers normally be established?",
+              "poles": [
+                {
+                  "key": "sector-bargaining",
+                  "label": "Sector bargaining (common floor)"
+                },
+                {
+                  "key": "enterprise-bargaining",
+                  "label": "Enterprise bargaining (workplace agreement)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where should minimum conditions negotiated by unions and employers normally be established?",
+                "poles": [
+                  {
+                    "label": "Sector bargaining (common floor)",
+                    "text": "Negotiate baseline conditions across a sector with scope for local supplements."
+                  },
+                  {
+                    "label": "Enterprise bargaining (workplace agreement)",
+                    "text": "Let each employer and its workers negotiate their own baseline agreement."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0009",
+              "archetype": "polis-price-discovery-steward"
+            },
+            {
+              "id": "polis0010",
+              "name": "Workplace representation",
+              "question": "Should workers hold formal seats in the governance of large employers?",
+              "poles": [
+                {
+                  "key": "board-voice",
+                  "label": "Board voice (employee directors)"
+                },
+                {
+                  "key": "bargaining-outside-board",
+                  "label": "Bargaining outside board (separate channels)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should workers hold formal seats in the governance of large employers?",
+                "poles": [
+                  {
+                    "label": "Board voice (employee directors)",
+                    "text": "Give employees a defined route to select some members of the governing board."
+                  },
+                  {
+                    "label": "Bargaining outside board (separate channels)",
+                    "text": "Keep corporate oversight and employee bargaining institutionally distinct."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0010",
+              "archetype": "polis-social-insurance-builder"
+            },
+            {
+              "id": "polis0011",
+              "name": "Industrial upgrading",
+              "question": "Which public approach should dominate when new industries face uncertain barriers?",
+              "poles": [
+                {
+                  "key": "joint-discovery",
+                  "label": "Joint discovery (reviewable targeted support)"
+                },
+                {
+                  "key": "horizontal-capability",
+                  "label": "Horizontal capability (open infrastructure and skills)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which public approach should dominate when new industries face uncertain barriers?",
+                "poles": [
+                  {
+                    "label": "Joint discovery (reviewable targeted support)",
+                    "text": "Run conditional trials with firms, explicit benchmarks and a sunset."
+                  },
+                  {
+                    "label": "Horizontal capability (open infrastructure and skills)",
+                    "text": "Invest in capabilities available across firms without picking recipients by industry."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0011",
+              "archetype": "polis-price-discovery-steward"
+            },
+            {
+              "id": "polis0012",
+              "name": "Competition remedies",
+              "question": "What remedy should regulators prefer when a durable platform controls an adjacent competitive market?",
+              "poles": [
+                {
+                  "key": "structural-separation",
+                  "label": "Structural separation (split business roles)"
+                },
+                {
+                  "key": "conduct-obligations",
+                  "label": "Conduct obligations (enforce nondiscrimination)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What remedy should regulators prefer when a durable platform controls an adjacent competitive market?",
+                "poles": [
+                  {
+                    "label": "Structural separation (split business roles)",
+                    "text": "Require the controlling intermediary and competing business to be separate."
+                  },
+                  {
+                    "label": "Conduct obligations (enforce nondiscrimination)",
+                    "text": "Retain integration while requiring equal access and monitorable conduct."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0012",
+              "archetype": "polis-social-insurance-builder"
+            },
+            {
+              "id": "polis0013",
+              "name": "Innovation rewards",
+              "question": "What should fund work on a well-specified socially valuable invention with uncertain private demand?",
+              "poles": [
+                {
+                  "key": "public-prize",
+                  "label": "Public prize (benchmark reward)"
+                },
+                {
+                  "key": "temporary-exclusivity",
+                  "label": "Temporary exclusivity (licensing revenue)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should fund work on a well-specified socially valuable invention with uncertain private demand?",
+                "poles": [
+                  {
+                    "label": "Public prize (benchmark reward)",
+                    "text": "Pay for independently verified results and permit broad downstream access."
+                  },
+                  {
+                    "label": "Temporary exclusivity (licensing revenue)",
+                    "text": "Grant a time-limited exclusive right within defined claims."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0013",
+              "archetype": "polis-price-discovery-steward"
+            },
+            {
+              "id": "polis0014",
+              "name": "Utility ownership",
+              "question": "What should govern a local network with substantial natural-monopoly features?",
+              "poles": [
+                {
+                  "key": "public-utility",
+                  "label": "Public utility (civic ownership)"
+                },
+                {
+                  "key": "regulated-concession",
+                  "label": "Regulated concession (private operation)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should govern a local network with substantial natural-monopoly features?",
+                "poles": [
+                  {
+                    "label": "Public utility (civic ownership)",
+                    "text": "A public body retains residual control and appoints accountable management."
+                  },
+                  {
+                    "label": "Regulated concession (private operation)",
+                    "text": "A time-limited contract with published tariffs and performance obligations grants operating rights."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0014",
+              "archetype": "polis-price-discovery-steward"
+            },
+            {
+              "id": "polis0015",
+              "name": "Supply resilience",
+              "question": "How should public institutions prioritize resilience for an essential imported input?",
+              "poles": [
+                {
+                  "key": "domestic-reserve",
+                  "label": "Domestic reserve (local stock or capacity)"
+                },
+                {
+                  "key": "supplier-diversity",
+                  "label": "Supplier diversity (redundant sourcing)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should public institutions prioritize resilience for an essential imported input?",
+                "poles": [
+                  {
+                    "label": "Domestic reserve (local stock or capacity)",
+                    "text": "Hold an emergency inventory or preserve standby domestic output."
+                  },
+                  {
+                    "label": "Supplier diversity (redundant sourcing)",
+                    "text": "Qualify multiple suppliers that depend on different transport and production systems."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0015",
+              "archetype": "polis-price-discovery-steward"
+            },
+            {
+              "id": "polis0016",
+              "name": "Procurement award",
+              "question": "What should a public buyer emphasize when awarding a contract for a durable service?",
+              "poles": [
+                {
+                  "key": "lowest-qualifying-bid",
+                  "label": "Lowest qualifying bid (price after a threshold)"
+                },
+                {
+                  "key": "lifecycle-value",
+                  "label": "Lifecycle value (quality and cost)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should a public buyer emphasize when awarding a contract for a durable service?",
+                "poles": [
+                  {
+                    "label": "Lowest qualifying bid (price after a threshold)",
+                    "text": "Award to the cheapest offer among providers meeting the published specification."
+                  },
+                  {
+                    "label": "Lifecycle value (quality and cost)",
+                    "text": "Score total cost and demonstrable quality over the expected service life."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0016",
+              "archetype": "polis-social-insurance-builder"
+            }
+          ]
+        },
+        {
+          "id": "sub-work-and-production-2",
+          "name": "Work and production (Entry into occupations to Entry into occupations)",
+          "topics": [
+            {
+              "id": "polis0017",
+              "name": "Entry into occupations",
+              "question": "How should routine service markets handle uncertainty about provider quality?",
+              "poles": [
+                {
+                  "key": "mandatory-license",
+                  "label": "Mandatory license (enforceable minimum)"
+                },
+                {
+                  "key": "transparent-certification",
+                  "label": "Transparent certification (disclosed credentials)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should routine service markets handle uncertainty about provider quality?",
+                "poles": [
+                  {
+                    "label": "Mandatory license (enforceable minimum)",
+                    "text": "Require verification of a minimum qualification before practice within a defined scope."
+                  },
+                  {
+                    "label": "Transparent certification (disclosed credentials)",
+                    "text": "Permit entry while making qualification and performance differences visible."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/polis-research.md#polis0017",
+              "archetype": "polis-price-discovery-steward"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-land-networks-and-environmental-services",
+      "name": "Land, networks and environmental services",
+      "topics": [
+        {
+          "id": "polis0018",
+          "name": "Housing growth rules",
+          "question": "How should neighborhoods near frequent transit accommodate additional homes?",
+          "poles": [
+            {
+              "key": "build-by-rule",
+              "label": "Build by rule (predictable entitlement)"
+            },
+            {
+              "key": "review-by-project",
+              "label": "Review by project (negotiated permission)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should neighborhoods near frequent transit accommodate additional homes?",
+            "poles": [
+              {
+                "label": "Build by rule (predictable entitlement)",
+                "text": "Permit qualifying additional homes under published form and safety rules."
+              },
+              {
+                "label": "Review by project (negotiated permission)",
+                "text": "Require discretionary review for substantial density changes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0018",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0019",
+          "name": "Tenant displacement",
+          "question": "What should be the first defense against abrupt rent-driven displacement for existing tenants?",
+          "poles": [
+            {
+              "key": "rent-smoothing",
+              "label": "Rent smoothing (limit annual increases)"
+            },
+            {
+              "key": "portable-subsidy",
+              "label": "Portable subsidy (tenant-side support)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should be the first defense against abrupt rent-driven displacement for existing tenants?",
+            "poles": [
+              {
+                "label": "Rent smoothing (limit annual increases)",
+                "text": "Limit increases for continuing tenancies under defined circumstances."
+              },
+              {
+                "label": "Portable subsidy (tenant-side support)",
+                "text": "Provide household assistance that can follow a tenant to eligible properties."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0019",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0020",
+          "name": "Street space",
+          "question": "What should have first claim on scarce street capacity near dense destinations?",
+          "poles": [
+            {
+              "key": "person-throughput",
+              "label": "Person throughput (move more travelers)"
+            },
+            {
+              "key": "mixed-access",
+              "label": "Mixed access (accommodate trip diversity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should have first claim on scarce street capacity near dense destinations?",
+            "poles": [
+              {
+                "label": "Person throughput (move more travelers)",
+                "text": "Allocate space for modes moving more people per unit of space at peak use."
+              },
+              {
+                "label": "Mixed access (accommodate trip diversity)",
+                "text": "Reserve practical access for driving, service deliveries and passenger collection alongside other modes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0020",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0021",
+          "name": "Congestion management",
+          "question": "How should a heavily congested urban corridor ration peak-period road use?",
+          "poles": [
+            {
+              "key": "peak-charge",
+              "label": "Peak charge (pay for scarce capacity)"
+            },
+            {
+              "key": "priority-access",
+              "label": "Priority access (published categories)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a heavily congested urban corridor ration peak-period road use?",
+            "poles": [
+              {
+                "label": "Peak charge (pay for scarce capacity)",
+                "text": "Charge more for use when and where delay costs are high."
+              },
+              {
+                "label": "Priority access (published categories)",
+                "text": "Allocate limited access by publicly defined trip or vehicle classes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0021",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0022",
+          "name": "Climate instrument",
+          "question": "Which instrument should do most work in reducing emissions across dispersed sources?",
+          "poles": [
+            {
+              "key": "emissions-price",
+              "label": "Emissions price (common incentive)"
+            },
+            {
+              "key": "performance-standard",
+              "label": "Performance standard (minimum requirement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which instrument should do most work in reducing emissions across dispersed sources?",
+            "poles": [
+              {
+                "label": "Emissions price (common incentive)",
+                "text": "Make covered emissions carry a predictable cost per unit."
+              },
+              {
+                "label": "Performance standard (minimum requirement)",
+                "text": "Require specified outcomes from covered activities with defined compliance options."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0022",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0023",
+          "name": "Water withdrawal",
+          "question": "How should a drought-prone shared basin divide temporary withdrawal rights?",
+          "poles": [
+            {
+              "key": "conditional-trading",
+              "label": "Conditional trading (exchangeable allotments)"
+            },
+            {
+              "key": "user-council",
+              "label": "User council (negotiated cuts)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a drought-prone shared basin divide temporary withdrawal rights?",
+            "poles": [
+              {
+                "label": "Conditional trading (exchangeable allotments)",
+                "text": "Permit transfers within a publicly enforced basin cap and ecological safeguards."
+              },
+              {
+                "label": "User council (negotiated cuts)",
+                "text": "Give basin users a bounded process to agree and enforce a rationing schedule."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0023",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0024",
+          "name": "Flood exposure",
+          "question": "Which should anchor public policy where repeated flooding makes long-term occupancy costly?",
+          "poles": [
+            {
+              "key": "invest-in-protection",
+              "label": "Invest in protection (defend where people live)"
+            },
+            {
+              "key": "supported-relocation",
+              "label": "Supported relocation (reduce future exposure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which should anchor public policy where repeated flooding makes long-term occupancy costly?",
+            "poles": [
+              {
+                "label": "Invest in protection (defend where people live)",
+                "text": "Prioritize protective works and building adaptation where feasible."
+              },
+              {
+                "label": "Supported relocation (reduce future exposure)",
+                "text": "Offer planned, adequately funded pathways to move people and services."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0024",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0025",
+          "name": "Grid reliability",
+          "question": "How should an electricity system acquire dependable capacity for scarce hours?",
+          "poles": [
+            {
+              "key": "capacity-procurement",
+              "label": "Capacity procurement (buy availability)"
+            },
+            {
+              "key": "scarcity-payments",
+              "label": "Scarcity payments (pay when scarce)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should an electricity system acquire dependable capacity for scarce hours?",
+            "poles": [
+              {
+                "label": "Capacity procurement (buy availability)",
+                "text": "Contract separately for verified availability or load reduction during system stress."
+              },
+              {
+                "label": "Scarcity payments (pay when scarce)",
+                "text": "Let defined energy-price spikes reward resources and users that respond in scarce hours."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0025",
+          "archetype": "polis-price-discovery-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-representation-and-public-authority",
+      "name": "Representation and public authority",
+      "topics": [
+        {
+          "id": "polis0026",
+          "name": "Election translation",
+          "question": "What should electoral rules primarily preserve when turning votes into legislative seats?",
+          "poles": [
+            {
+              "key": "proportional-seats",
+              "label": "Proportional seats (reflect vote shares)"
+            },
+            {
+              "key": "geographic-districts",
+              "label": "Geographic districts (identifiable constituency)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should electoral rules primarily preserve when turning votes into legislative seats?",
+            "poles": [
+              {
+                "label": "Proportional seats (reflect vote shares)",
+                "text": "Allocate seats to approximate parties' or lists' shares of votes in each electoral unit."
+              },
+              {
+                "label": "Geographic districts (identifiable constituency)",
+                "text": "Use single-member areas with a published method for choosing the local representative."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0026",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0027",
+          "name": "Citizens' assemblies",
+          "question": "What place should randomly recruited citizens' panels occupy in deciding contested long-horizon questions?",
+          "poles": [
+            {
+              "key": "formal-advisory-role",
+              "label": "Formal advisory role (structured deliberation)"
+            },
+            {
+              "key": "elected-agenda-control",
+              "label": "Elected agenda control (discretionary consultation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What place should randomly recruited citizens' panels occupy in deciding contested long-horizon questions?",
+            "poles": [
+              {
+                "label": "Formal advisory role (structured deliberation)",
+                "text": "Require a representative panel and a published government response when defined triggers apply."
+              },
+              {
+                "label": "Elected agenda control (discretionary consultation)",
+                "text": "Let accountable officeholders decide when and how to consult public panels."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0027",
+          "archetype": "polis-commons-convener"
+        },
+        {
+          "id": "polis0028",
+          "name": "Constitutional review",
+          "question": "How should a rights conflict be resolved after a legislature enacts a contested law?",
+          "poles": [
+            {
+              "key": "court-invalidation",
+              "label": "Court invalidation (enforceable rights limit)"
+            },
+            {
+              "key": "legislative-resolution",
+              "label": "Legislative resolution (elected final say)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a rights conflict be resolved after a legislature enacts a contested law?",
+            "poles": [
+              {
+                "label": "Court invalidation (enforceable rights limit)",
+                "text": "Permit an independent court to set aside legislation under defined constitutional grounds."
+              },
+              {
+                "label": "Legislative resolution (elected final say)",
+                "text": "Allow the legislature to retain or amend the law after an open rights examination."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0028",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0029",
+          "name": "Delegated rulemaking",
+          "question": "How much discretion should a specialized regulator receive over technical standards?",
+          "poles": [
+            {
+              "key": "bounded-expert-discretion",
+              "label": "Bounded expert discretion (statutory objectives)"
+            },
+            {
+              "key": "detailed-legislation",
+              "label": "Detailed legislation (major choices in statute)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How much discretion should a specialized regulator receive over technical standards?",
+            "poles": [
+              {
+                "label": "Bounded expert discretion (statutory objectives)",
+                "text": "Delegate method selection under defined goals, evidence rules and review."
+              },
+              {
+                "label": "Detailed legislation (major choices in statute)",
+                "text": "Write major requirements in law and leave implementation details to agencies."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0029",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0030",
+          "name": "Emergency authority",
+          "question": "When immediate action is necessary, how should extraordinary civilian executive powers expire?",
+          "poles": [
+            {
+              "key": "short-automatic-sunset",
+              "label": "Short automatic sunset (renewal required)"
+            },
+            {
+              "key": "condition-linked-expiry",
+              "label": "Condition-linked expiry (declared recovery conditions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When immediate action is necessary, how should extraordinary civilian executive powers expire?",
+            "poles": [
+              {
+                "label": "Short automatic sunset (renewal required)",
+                "text": "End extraordinary authority after a fixed period without affirmative renewal."
+              },
+              {
+                "label": "Condition-linked expiry (declared recovery conditions)",
+                "text": "End authority when predefined conditions cease, with periodic outside review."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0030",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0031",
+          "name": "Local autonomy",
+          "question": "Which level should usually set public service standards when capacity differs widely by place?",
+          "poles": [
+            {
+              "key": "national-baseline",
+              "label": "National baseline (common floor)"
+            },
+            {
+              "key": "local-discretion",
+              "label": "Local discretion (contextual standards)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which level should usually set public service standards when capacity differs widely by place?",
+            "poles": [
+              {
+                "label": "National baseline (common floor)",
+                "text": "Set a common minimum while allowing local delivery choices above it."
+              },
+              {
+                "label": "Local discretion (contextual standards)",
+                "text": "Authorize local bodies to set levels and methods subject to core legal protections."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0031",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0032",
+          "name": "Budget participation",
+          "question": "Who should directly choose which eligible neighborhood improvement projects receive a small appropriated budget?",
+          "poles": [
+            {
+              "key": "resident-selection",
+              "label": "Resident selection (delegated project choice)"
+            },
+            {
+              "key": "council-selection",
+              "label": "Council selection (elected accountability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Who should directly choose which eligible neighborhood improvement projects receive a small appropriated budget?",
+            "poles": [
+              {
+                "label": "Resident selection (delegated project choice)",
+                "text": "Give residents a binding selection role within a funded and screened envelope."
+              },
+              {
+                "label": "Council selection (elected accountability)",
+                "text": "Keep final project choice with elected representatives following public input."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0032",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0033",
+          "name": "Administrative appeal",
+          "question": "What should someone have access to before exhausting ordinary appeal options for significant public service denials?",
+          "poles": [
+            {
+              "key": "independent-tribunal",
+              "label": "Independent tribunal (outside first review)"
+            },
+            {
+              "key": "internal-reconsideration",
+              "label": "Internal reconsideration (rapid self-correction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should someone have access to before exhausting ordinary appeal options for significant public service denials?",
+            "poles": [
+              {
+                "label": "Independent tribunal (outside first review)",
+                "text": "Provide accessible outside review as the first appeal on the merits."
+              },
+              {
+                "label": "Internal reconsideration (rapid self-correction)",
+                "text": "Require prompt review by a different official within the responsible body before external appeal."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0033",
+          "archetype": "polis-price-discovery-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-public-integrity-and-service-design",
+      "name": "Public integrity and service design",
+      "topics": [
+        {
+          "id": "polis0034",
+          "name": "Public records",
+          "question": "How should agencies handle routine requests for information on decisions and spending?",
+          "poles": [
+            {
+              "key": "proactive-publication",
+              "label": "Proactive publication (accessible by default)"
+            },
+            {
+              "key": "case-review",
+              "label": "Case review (adjudicate requests)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should agencies handle routine requests for information on decisions and spending?",
+            "poles": [
+              {
+                "label": "Proactive publication (accessible by default)",
+                "text": "Publish records routinely after narrow protections are applied."
+              },
+              {
+                "label": "Case review (adjudicate requests)",
+                "text": "Decide requests individually under reviewable public-interest tests."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0034",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0035",
+          "name": "Revolving-door restrictions",
+          "question": "How should conflicts from movement between regulated firms and agencies be controlled?",
+          "poles": [
+            {
+              "key": "cooling-off-period",
+              "label": "Cooling-off period (delay selected transitions)"
+            },
+            {
+              "key": "disclosure-and-recusal",
+              "label": "Disclosure and recusal (manage specific conflicts)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should conflicts from movement between regulated firms and agencies be controlled?",
+            "poles": [
+              {
+                "label": "Cooling-off period (delay selected transitions)",
+                "text": "Bar recent officials temporarily from designated roles tied to their former decisions."
+              },
+              {
+                "label": "Disclosure and recusal (manage specific conflicts)",
+                "text": "Allow transition with disclosure and restrictions on matters involving prior contacts."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0035",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0036",
+          "name": "Policy evaluation",
+          "question": "What should trigger wider adoption of a promising civic intervention?",
+          "poles": [
+            {
+              "key": "causal-testing",
+              "label": "Causal testing (measure attributable impact)"
+            },
+            {
+              "key": "staged-field-learning",
+              "label": "Staged field learning (deploy and adapt)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should trigger wider adoption of a promising civic intervention?",
+            "poles": [
+              {
+                "label": "Causal testing (measure attributable impact)",
+                "text": "Require a comparison design where practicable and describe limits to generalization."
+              },
+              {
+                "label": "Staged field learning (deploy and adapt)",
+                "text": "Expand in stages using process feedback, outcome tracking and stop rules."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0036",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0037",
+          "name": "Service entry",
+          "question": "How should people first access a public benefit when government already holds relevant data?",
+          "poles": [
+            {
+              "key": "automatic-enrollment",
+              "label": "Automatic enrollment (presumptive access)"
+            },
+            {
+              "key": "application-on-request",
+              "label": "Application on request (affirmative enrollment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should people first access a public benefit when government already holds relevant data?",
+            "poles": [
+              {
+                "label": "Automatic enrollment (presumptive access)",
+                "text": "Use verified records to enroll eligible people with clear correction and exit routes."
+              },
+              {
+                "label": "Application on request (affirmative enrollment)",
+                "text": "Offer accessible application channels with a clear consent and proof process."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0037",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0038",
+          "name": "Performance accountability",
+          "question": "How should managers use public performance measures for frontline service teams?",
+          "poles": [
+            {
+              "key": "published-benchmarks",
+              "label": "Published benchmarks (consequences for outcomes)"
+            },
+            {
+              "key": "diagnostic-measures",
+              "label": "Diagnostic measures (learn before sanction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should managers use public performance measures for frontline service teams?",
+            "poles": [
+              {
+                "label": "Published benchmarks (consequences for outcomes)",
+                "text": "Make defined performance statistics public and attach consequences to persistent misses."
+              },
+              {
+                "label": "Diagnostic measures (learn before sanction)",
+                "text": "Use multiple indicators for improvement and investigate in context before attaching consequences."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0038",
+          "archetype": "polis-social-insurance-builder"
+        },
+        {
+          "id": "polis0039",
+          "name": "Civic data custody",
+          "question": "Who should hold administrative data used across public service agencies?",
+          "poles": [
+            {
+              "key": "shared-public-custodian",
+              "label": "Shared public custodian (audited linkage)"
+            },
+            {
+              "key": "federated-records",
+              "label": "Federated records (limited exchange)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Who should hold administrative data used across public service agencies?",
+            "poles": [
+              {
+                "label": "Shared public custodian (audited linkage)",
+                "text": "Keep a controlled shared service for approved uses across agencies with audit and correction."
+              },
+              {
+                "label": "Federated records (limited exchange)",
+                "text": "Keep data within each responsible body and exchange specific fields under narrow authorizations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0039",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0040",
+          "name": "Public service delivery",
+          "question": "Who should provide a routine public service once financing and eligibility are fixed?",
+          "poles": [
+            {
+              "key": "in-house-delivery",
+              "label": "In-house delivery (public workforce)"
+            },
+            {
+              "key": "contracted-delivery",
+              "label": "Contracted delivery (contestable provision)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Who should provide a routine public service once financing and eligibility are fixed?",
+            "poles": [
+              {
+                "label": "In-house delivery (public workforce)",
+                "text": "Provide the service within an agency under a public service mandate."
+              },
+              {
+                "label": "Contracted delivery (contestable provision)",
+                "text": "Commission providers under enforceable access and performance rules."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0040",
+          "archetype": "polis-price-discovery-steward"
+        },
+        {
+          "id": "polis0041",
+          "name": "Integrity oversight",
+          "question": "Where should the principal anti-corruption investigation capability sit within civilian government?",
+          "poles": [
+            {
+              "key": "independent-inspector",
+              "label": "Independent inspector (separate mandate)"
+            },
+            {
+              "key": "department-integrity-unit",
+              "label": "Department integrity unit (embedded oversight)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Where should the principal anti-corruption investigation capability sit within civilian government?",
+            "poles": [
+              {
+                "label": "Independent inspector (separate mandate)",
+                "text": "Fund an oversight body outside the line management of agencies it investigates."
+              },
+              {
+                "label": "Department integrity unit (embedded oversight)",
+                "text": "Put specialized detection and correction inside agencies subject to outside appeal and audit."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/polis-research.md#polis0041",
+          "archetype": "polis-price-discovery-steward"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "polis-price-discovery-steward": {
+      "name": "Price Discovery Steward",
+      "kind": "archetype",
+      "count": 41,
+      "about": "A pro-entry and competition ideal type. Prefers contestable provision, broadly available capabilities and scarcity signals, with clear exceptions for bounded harms.",
+      "skin": "poliscapades",
+      "stack": "Price Discovery Steward",
+      "stackKey": "polis-price-discovery-steward",
+      "date": "2026",
+      "emblem": "images/emblems/polis-price-discovery-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Price Discovery Steward",
+        "archetype": "Price Discovery Steward",
+        "aboutMe": "I favor rules that let people adjust to changing information and let newcomers demonstrate a better offer.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": -42,
+              "flatter-schedule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "steeper-brackets": -27,
+              "flatter-schedule": 56,
+              "intensity": 56
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": -42,
+              "means-testing": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": -27,
+              "means-testing": 56,
+              "intensity": 56
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": 87,
+              "guaranteed-service": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cash": 56,
+              "guaranteed-service": -27,
+              "intensity": 56
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": -42,
+              "flat-payment": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "earnings-replacement": -27,
+              "flat-payment": 42,
+              "intensity": 42
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": -42,
+              "tight-borrowing-rule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "bounded-escape-clause": -27,
+              "tight-borrowing-rule": 42,
+              "intensity": 42
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": -42,
+              "own-source-reliance": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": -27,
+              "own-source-reliance": 56,
+              "intensity": 56
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": -65,
+              "apply-broad-restraint": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": -42,
+              "apply-broad-restraint": 56,
+              "intensity": 56
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 87,
+              "raise-the-rate": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": 56,
+              "raise-the-rate": -27,
+              "intensity": 56
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": -42,
+              "enterprise-bargaining": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": -27,
+              "enterprise-bargaining": 56,
+              "intensity": 56
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": -42,
+              "bargaining-outside-board": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "board-voice": -27,
+              "bargaining-outside-board": 42,
+              "intensity": 42
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": -42,
+              "horizontal-capability": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": -27,
+              "horizontal-capability": 56,
+              "intensity": 56
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": -42,
+              "conduct-obligations": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "structural-separation": -27,
+              "conduct-obligations": 42,
+              "intensity": 42
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": -42,
+              "temporary-exclusivity": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-prize": -27,
+              "temporary-exclusivity": 56,
+              "intensity": 56
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": -42,
+              "regulated-concession": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": -27,
+              "regulated-concession": 56,
+              "intensity": 56
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": -42,
+              "supplier-diversity": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": -27,
+              "supplier-diversity": 56,
+              "intensity": 56
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": -42,
+              "lifecycle-value": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": -27,
+              "lifecycle-value": 42,
+              "intensity": 42
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": -42,
+              "transparent-certification": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "mandatory-license": -27,
+              "transparent-certification": 56,
+              "intensity": 56
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 87,
+              "review-by-project": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": 56,
+              "review-by-project": -27,
+              "intensity": 56
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": -42,
+              "portable-subsidy": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "rent-smoothing": -27,
+              "portable-subsidy": 56,
+              "intensity": 56
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 65,
+              "mixed-access": -42,
+              "intensity": 65
+            },
+            "receptivity": {
+              "person-throughput": 42,
+              "mixed-access": -27,
+              "intensity": 42
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": 87,
+              "priority-access": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": 56,
+              "priority-access": -27,
+              "intensity": 56
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": 87,
+              "performance-standard": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "emissions-price": 56,
+              "performance-standard": -27,
+              "intensity": 56
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": 87,
+              "user-council": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": 56,
+              "user-council": -27,
+              "intensity": 56
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": -42,
+              "supported-relocation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": -27,
+              "supported-relocation": 56,
+              "intensity": 56
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": -42,
+              "scarcity-payments": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": -27,
+              "scarcity-payments": 56,
+              "intensity": 56
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 65,
+              "geographic-districts": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "proportional-seats": 42,
+              "geographic-districts": 42,
+              "intensity": 42
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 65,
+              "elected-agenda-control": -42,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formal-advisory-role": 42,
+              "elected-agenda-control": -27,
+              "intensity": 42
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 87,
+              "legislative-resolution": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": 56,
+              "legislative-resolution": -27,
+              "intensity": 56
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": -65,
+              "detailed-legislation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": -42,
+              "detailed-legislation": 56,
+              "intensity": 56
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 56,
+              "condition-linked-expiry": -27,
+              "intensity": 56
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": -42,
+              "local-discretion": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": -27,
+              "local-discretion": 56,
+              "intensity": 56
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": -42,
+              "council-selection": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "resident-selection": -27,
+              "council-selection": 42,
+              "intensity": 42
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": 87,
+              "internal-reconsideration": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": 56,
+              "internal-reconsideration": -27,
+              "intensity": 56
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 56,
+              "case-review": -27,
+              "intensity": 56
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": -42,
+              "disclosure-and-recusal": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cooling-off-period": -27,
+              "disclosure-and-recusal": 56,
+              "intensity": 56
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": 87,
+              "staged-field-learning": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": 56,
+              "staged-field-learning": -27,
+              "intensity": 56
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": -65,
+              "application-on-request": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "automatic-enrollment": -42,
+              "application-on-request": 56,
+              "intensity": 56
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": 65,
+              "diagnostic-measures": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "published-benchmarks": 42,
+              "diagnostic-measures": 42,
+              "intensity": 42
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -27,
+              "federated-records": 56,
+              "intensity": 56
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": -42,
+              "contracted-delivery": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": -27,
+              "contracted-delivery": 56,
+              "intensity": 56
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 87,
+              "department-integrity-unit": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": 56,
+              "department-integrity-unit": -27,
+              "intensity": 56
+            }
+          }
+        }
+      }
+    },
+    "polis-social-insurance-builder": {
+      "name": "Social Insurance Builder",
+      "kind": "archetype",
+      "count": 41,
+      "about": "An ideal type emphasizing jointly financed protection, coverage and service floors. Favors sector bargaining and capital continuity when projects meet a credible threshold.",
+      "skin": "poliscapades",
+      "stack": "Social Insurance Builder",
+      "stackKey": "polis-social-insurance-builder",
+      "date": "2026",
+      "emblem": "images/emblems/polis-social-insurance-builder.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Social Insurance Builder",
+        "archetype": "Social Insurance Builder",
+        "aboutMe": "I want shared institutions to soften income shocks and make indispensable services reachable in every place.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": 87,
+              "flatter-schedule": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "steeper-brackets": 54,
+              "flatter-schedule": -26,
+              "intensity": 54
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": 87,
+              "means-testing": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": 54,
+              "means-testing": -26,
+              "intensity": 54
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": -42,
+              "guaranteed-service": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cash": -26,
+              "guaranteed-service": 54,
+              "intensity": 54
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": 87,
+              "flat-payment": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "earnings-replacement": 54,
+              "flat-payment": -26,
+              "intensity": 54
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": 87,
+              "tight-borrowing-rule": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": 54,
+              "tight-borrowing-rule": -26,
+              "intensity": 54
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 87,
+              "own-source-reliance": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": 54,
+              "own-source-reliance": -26,
+              "intensity": 54
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 87,
+              "apply-broad-restraint": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": 54,
+              "apply-broad-restraint": -26,
+              "intensity": 54
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": -65,
+              "raise-the-rate": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": -40,
+              "raise-the-rate": 54,
+              "intensity": 54
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": 87,
+              "enterprise-bargaining": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": 54,
+              "enterprise-bargaining": -26,
+              "intensity": 54
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 87,
+              "bargaining-outside-board": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "board-voice": 54,
+              "bargaining-outside-board": -26,
+              "intensity": 54
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": 87,
+              "horizontal-capability": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": 54,
+              "horizontal-capability": -40,
+              "intensity": 54
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 87,
+              "conduct-obligations": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "structural-separation": 54,
+              "conduct-obligations": -26,
+              "intensity": 54
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 87,
+              "temporary-exclusivity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-prize": 54,
+              "temporary-exclusivity": -26,
+              "intensity": 54
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": 87,
+              "regulated-concession": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": 54,
+              "regulated-concession": -26,
+              "intensity": 54
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 87,
+              "supplier-diversity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": 54,
+              "supplier-diversity": -26,
+              "intensity": 54
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": 87,
+              "lifecycle-value": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": 54,
+              "lifecycle-value": -26,
+              "intensity": 54
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": 87,
+              "transparent-certification": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "mandatory-license": 54,
+              "transparent-certification": -26,
+              "intensity": 54
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 87,
+              "review-by-project": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": 54,
+              "review-by-project": -26,
+              "intensity": 54
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 87,
+              "portable-subsidy": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "rent-smoothing": 54,
+              "portable-subsidy": -26,
+              "intensity": 54
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 87,
+              "mixed-access": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "person-throughput": 54,
+              "mixed-access": -26,
+              "intensity": 54
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -42,
+              "priority-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": -26,
+              "priority-access": 54,
+              "intensity": 54
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": -42,
+              "performance-standard": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "emissions-price": -26,
+              "performance-standard": 54,
+              "intensity": 54
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": -42,
+              "user-council": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": -26,
+              "user-council": 54,
+              "intensity": 54
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": 87,
+              "supported-relocation": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": 54,
+              "supported-relocation": -40,
+              "intensity": 54
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": 87,
+              "scarcity-payments": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": 54,
+              "scarcity-payments": -26,
+              "intensity": 54
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 87,
+              "geographic-districts": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proportional-seats": 54,
+              "geographic-districts": -26,
+              "intensity": 54
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 65,
+              "elected-agenda-control": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formal-advisory-role": 40,
+              "elected-agenda-control": 40,
+              "intensity": 40
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 87,
+              "legislative-resolution": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": 54,
+              "legislative-resolution": -26,
+              "intensity": 54
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": 87,
+              "detailed-legislation": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": 54,
+              "detailed-legislation": -26,
+              "intensity": 54
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 54,
+              "condition-linked-expiry": -26,
+              "intensity": 54
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": 87,
+              "local-discretion": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": 54,
+              "local-discretion": -26,
+              "intensity": 54
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": -65,
+              "council-selection": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "resident-selection": -40,
+              "council-selection": 54,
+              "intensity": 54
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": 87,
+              "internal-reconsideration": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": 54,
+              "internal-reconsideration": -26,
+              "intensity": 54
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 54,
+              "case-review": -26,
+              "intensity": 54
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": 87,
+              "disclosure-and-recusal": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cooling-off-period": 54,
+              "disclosure-and-recusal": -26,
+              "intensity": 54
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": 65,
+              "staged-field-learning": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "causal-testing": 40,
+              "staged-field-learning": 40,
+              "intensity": 40
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 87,
+              "application-on-request": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "automatic-enrollment": 54,
+              "application-on-request": -26,
+              "intensity": 54
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": -65,
+              "diagnostic-measures": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": -40,
+              "diagnostic-measures": 54,
+              "intensity": 54
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": 87,
+              "federated-records": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": 54,
+              "federated-records": -26,
+              "intensity": 54
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": 87,
+              "contracted-delivery": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": 54,
+              "contracted-delivery": -26,
+              "intensity": 54
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 87,
+              "department-integrity-unit": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": 54,
+              "department-integrity-unit": -26,
+              "intensity": 54
+            }
+          }
+        }
+      }
+    },
+    "polis-commons-convener": {
+      "name": "Commons Convener",
+      "kind": "archetype",
+      "count": 41,
+      "about": "An ideal type emphasizing negotiated stewardship, resident control and institutional nesting. Supports outside rights safeguards when local control leaves some residents unheard.",
+      "skin": "poliscapades",
+      "stack": "Commons Convener",
+      "stackKey": "polis-commons-convener",
+      "date": "2026",
+      "emblem": "images/emblems/polis-commons-convener.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Commons Convener",
+        "archetype": "Commons Convener",
+        "aboutMe": "I want people who rely on a shared institution to be able to change its rules and see who is accountable.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": 65,
+              "flatter-schedule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "steeper-brackets": 51,
+              "flatter-schedule": 51,
+              "intensity": 51
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": 87,
+              "means-testing": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": 69,
+              "means-testing": -33,
+              "intensity": 69
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": -42,
+              "guaranteed-service": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cash": -33,
+              "guaranteed-service": 69,
+              "intensity": 69
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": 65,
+              "flat-payment": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "earnings-replacement": 51,
+              "flat-payment": 51,
+              "intensity": 51
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": 87,
+              "tight-borrowing-rule": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": 69,
+              "tight-borrowing-rule": -33,
+              "intensity": 69
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 87,
+              "own-source-reliance": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": 69,
+              "own-source-reliance": -51,
+              "intensity": 69
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 87,
+              "apply-broad-restraint": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": 69,
+              "apply-broad-restraint": -33,
+              "intensity": 69
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 87,
+              "raise-the-rate": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": 69,
+              "raise-the-rate": -33,
+              "intensity": 69
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": 87,
+              "enterprise-bargaining": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": 69,
+              "enterprise-bargaining": -51,
+              "intensity": 69
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 87,
+              "bargaining-outside-board": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "board-voice": 69,
+              "bargaining-outside-board": -33,
+              "intensity": 69
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": 65,
+              "horizontal-capability": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-discovery": 51,
+              "horizontal-capability": 51,
+              "intensity": 51
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 87,
+              "conduct-obligations": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "structural-separation": 69,
+              "conduct-obligations": -33,
+              "intensity": 69
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 87,
+              "temporary-exclusivity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-prize": 69,
+              "temporary-exclusivity": -33,
+              "intensity": 69
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": 87,
+              "regulated-concession": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": 69,
+              "regulated-concession": -33,
+              "intensity": 69
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 65,
+              "supplier-diversity": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "domestic-reserve": 51,
+              "supplier-diversity": 51,
+              "intensity": 51
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": -65,
+              "lifecycle-value": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": -51,
+              "lifecycle-value": 69,
+              "intensity": 69
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": -42,
+              "transparent-certification": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "mandatory-license": -33,
+              "transparent-certification": 69,
+              "intensity": 69
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": -42,
+              "review-by-project": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": -33,
+              "review-by-project": 69,
+              "intensity": 69
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 87,
+              "portable-subsidy": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "rent-smoothing": 69,
+              "portable-subsidy": -33,
+              "intensity": 69
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 87,
+              "mixed-access": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "person-throughput": 69,
+              "mixed-access": -33,
+              "intensity": 69
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -42,
+              "priority-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": -33,
+              "priority-access": 69,
+              "intensity": 69
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": -65,
+              "performance-standard": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "emissions-price": -51,
+              "performance-standard": 69,
+              "intensity": 69
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": -42,
+              "user-council": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": -33,
+              "user-council": 69,
+              "intensity": 69
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": 65,
+              "supported-relocation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "invest-in-protection": 51,
+              "supported-relocation": 51,
+              "intensity": 51
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": -65,
+              "scarcity-payments": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": -51,
+              "scarcity-payments": 69,
+              "intensity": 69
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 65,
+              "geographic-districts": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "proportional-seats": 51,
+              "geographic-districts": 51,
+              "intensity": 51
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 87,
+              "elected-agenda-control": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "formal-advisory-role": 69,
+              "elected-agenda-control": -33,
+              "intensity": 69
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 87,
+              "legislative-resolution": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": 69,
+              "legislative-resolution": -33,
+              "intensity": 69
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": -65,
+              "detailed-legislation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": -51,
+              "detailed-legislation": 69,
+              "intensity": 69
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 69,
+              "condition-linked-expiry": -33,
+              "intensity": 69
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": -42,
+              "local-discretion": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": -33,
+              "local-discretion": 69,
+              "intensity": 69
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": 87,
+              "council-selection": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "resident-selection": 69,
+              "council-selection": -33,
+              "intensity": 69
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": 87,
+              "internal-reconsideration": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": 69,
+              "internal-reconsideration": -33,
+              "intensity": 69
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 69,
+              "case-review": -33,
+              "intensity": 69
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": 65,
+              "disclosure-and-recusal": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cooling-off-period": 51,
+              "disclosure-and-recusal": 51,
+              "intensity": 51
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": -42,
+              "staged-field-learning": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": -33,
+              "staged-field-learning": 69,
+              "intensity": 69
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 87,
+              "application-on-request": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "automatic-enrollment": 69,
+              "application-on-request": -33,
+              "intensity": 69
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": -42,
+              "diagnostic-measures": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": -33,
+              "diagnostic-measures": 69,
+              "intensity": 69
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -33,
+              "federated-records": 69,
+              "intensity": 69
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": 87,
+              "contracted-delivery": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": 69,
+              "contracted-delivery": -33,
+              "intensity": 69
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": -42,
+              "department-integrity-unit": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": -33,
+              "department-integrity-unit": 69,
+              "intensity": 69
+            }
+          }
+        }
+      }
+    },
+    "polis-capacity-strategist": {
+      "name": "Capacity Strategist",
+      "kind": "archetype",
+      "count": 41,
+      "about": "An ideal type prioritizing implementation capability, resilience and mission-oriented coordination. Accepts bounded discretion when review and exit are available.",
+      "skin": "poliscapades",
+      "stack": "Capacity Strategist",
+      "stackKey": "polis-capacity-strategist",
+      "date": "2026",
+      "emblem": "images/emblems/polis-capacity-strategist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Capacity Strategist",
+        "archetype": "Capacity Strategist",
+        "aboutMe": "I ask who can actually deliver the policy and whether they can learn before mistakes become permanent.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": -65,
+              "flatter-schedule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "steeper-brackets": -44,
+              "flatter-schedule": 58,
+              "intensity": 58
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": -42,
+              "means-testing": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": -28,
+              "means-testing": 58,
+              "intensity": 58
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": -42,
+              "guaranteed-service": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cash": -28,
+              "guaranteed-service": 58,
+              "intensity": 58
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": 65,
+              "flat-payment": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "earnings-replacement": 44,
+              "flat-payment": 44,
+              "intensity": 44
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": 87,
+              "tight-borrowing-rule": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": 58,
+              "tight-borrowing-rule": -28,
+              "intensity": 58
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 87,
+              "own-source-reliance": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": 58,
+              "own-source-reliance": -28,
+              "intensity": 58
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 87,
+              "apply-broad-restraint": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": 58,
+              "apply-broad-restraint": -28,
+              "intensity": 58
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 87,
+              "raise-the-rate": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": 58,
+              "raise-the-rate": -28,
+              "intensity": 58
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": 65,
+              "enterprise-bargaining": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "sector-bargaining": 44,
+              "enterprise-bargaining": 44,
+              "intensity": 44
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": -65,
+              "bargaining-outside-board": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "board-voice": -44,
+              "bargaining-outside-board": 58,
+              "intensity": 58
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": 87,
+              "horizontal-capability": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": 58,
+              "horizontal-capability": -28,
+              "intensity": 58
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 65,
+              "conduct-obligations": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "structural-separation": 44,
+              "conduct-obligations": 44,
+              "intensity": 44
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 87,
+              "temporary-exclusivity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-prize": 58,
+              "temporary-exclusivity": -28,
+              "intensity": 58
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": 87,
+              "regulated-concession": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": 58,
+              "regulated-concession": -44,
+              "intensity": 58
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 87,
+              "supplier-diversity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": 58,
+              "supplier-diversity": -28,
+              "intensity": 58
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": 87,
+              "lifecycle-value": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": 58,
+              "lifecycle-value": -28,
+              "intensity": 58
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": 87,
+              "transparent-certification": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "mandatory-license": 58,
+              "transparent-certification": -28,
+              "intensity": 58
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 87,
+              "review-by-project": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": 58,
+              "review-by-project": -28,
+              "intensity": 58
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 65,
+              "portable-subsidy": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "rent-smoothing": 44,
+              "portable-subsidy": 44,
+              "intensity": 44
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 87,
+              "mixed-access": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "person-throughput": 58,
+              "mixed-access": -28,
+              "intensity": 58
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": 87,
+              "priority-access": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": 58,
+              "priority-access": -28,
+              "intensity": 58
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": -42,
+              "performance-standard": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "emissions-price": -28,
+              "performance-standard": 58,
+              "intensity": 58
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": 65,
+              "user-council": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "conditional-trading": 44,
+              "user-council": 44,
+              "intensity": 44
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": -65,
+              "supported-relocation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": -44,
+              "supported-relocation": 58,
+              "intensity": 58
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": 87,
+              "scarcity-payments": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": 58,
+              "scarcity-payments": -28,
+              "intensity": 58
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 65,
+              "geographic-districts": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "proportional-seats": 44,
+              "geographic-districts": 44,
+              "intensity": 44
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": -65,
+              "elected-agenda-control": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "formal-advisory-role": -44,
+              "elected-agenda-control": 58,
+              "intensity": 58
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 65,
+              "legislative-resolution": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "court-invalidation": 44,
+              "legislative-resolution": 44,
+              "intensity": 44
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": 87,
+              "detailed-legislation": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": 58,
+              "detailed-legislation": -28,
+              "intensity": 58
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": -42,
+              "condition-linked-expiry": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": -28,
+              "condition-linked-expiry": 58,
+              "intensity": 58
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": 87,
+              "local-discretion": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": 58,
+              "local-discretion": -28,
+              "intensity": 58
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": 65,
+              "council-selection": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "resident-selection": 44,
+              "council-selection": 44,
+              "intensity": 44
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": -65,
+              "internal-reconsideration": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": -44,
+              "internal-reconsideration": 58,
+              "intensity": 58
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": -65,
+              "case-review": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": -44,
+              "case-review": 58,
+              "intensity": 58
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": -65,
+              "disclosure-and-recusal": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cooling-off-period": -44,
+              "disclosure-and-recusal": 58,
+              "intensity": 58
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": -42,
+              "staged-field-learning": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": -28,
+              "staged-field-learning": 58,
+              "intensity": 58
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 87,
+              "application-on-request": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "automatic-enrollment": 58,
+              "application-on-request": -28,
+              "intensity": 58
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": 65,
+              "diagnostic-measures": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "published-benchmarks": 44,
+              "diagnostic-measures": 44,
+              "intensity": 44
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": 87,
+              "federated-records": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": 58,
+              "federated-records": -28,
+              "intensity": 58
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": 87,
+              "contracted-delivery": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": 58,
+              "contracted-delivery": -28,
+              "intensity": 58
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 65,
+              "department-integrity-unit": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "independent-inspector": 44,
+              "department-integrity-unit": 44,
+              "intensity": 44
+            }
+          }
+        }
+      }
+    },
+    "polis-constitutional-monitor": {
+      "name": "Constitutional Monitor",
+      "kind": "archetype",
+      "count": 41,
+      "about": "An ideal type concerned with power, reviewability and predictable limits. Favors accessible outside review, disclosure and constrained executive authority.",
+      "skin": "poliscapades",
+      "stack": "Constitutional Monitor",
+      "stackKey": "polis-constitutional-monitor",
+      "date": "2026",
+      "emblem": "images/emblems/polis-constitutional-monitor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Constitutional Monitor",
+        "archetype": "Constitutional Monitor",
+        "aboutMe": "I want rules that people can inspect, officials can follow, and an outside body can enforce.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": -65,
+              "flatter-schedule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "steeper-brackets": -45,
+              "flatter-schedule": 60,
+              "intensity": 60
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": -42,
+              "means-testing": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "universal-eligibility": -29,
+              "means-testing": 45,
+              "intensity": 45
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": 65,
+              "guaranteed-service": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cash": 45,
+              "guaranteed-service": 45,
+              "intensity": 45
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": -42,
+              "flat-payment": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "earnings-replacement": -29,
+              "flat-payment": 45,
+              "intensity": 45
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": -42,
+              "tight-borrowing-rule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": -29,
+              "tight-borrowing-rule": 60,
+              "intensity": 60
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 65,
+              "own-source-reliance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "capacity-formula": 45,
+              "own-source-reliance": 45,
+              "intensity": 45
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": -42,
+              "apply-broad-restraint": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": -29,
+              "apply-broad-restraint": 60,
+              "intensity": 60
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 87,
+              "raise-the-rate": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": 60,
+              "raise-the-rate": -29,
+              "intensity": 60
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": 65,
+              "enterprise-bargaining": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "sector-bargaining": 45,
+              "enterprise-bargaining": 45,
+              "intensity": 45
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 65,
+              "bargaining-outside-board": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "board-voice": 45,
+              "bargaining-outside-board": 45,
+              "intensity": 45
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": -42,
+              "horizontal-capability": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": -29,
+              "horizontal-capability": 60,
+              "intensity": 60
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 87,
+              "conduct-obligations": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "structural-separation": 60,
+              "conduct-obligations": -29,
+              "intensity": 60
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 65,
+              "temporary-exclusivity": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "public-prize": 45,
+              "temporary-exclusivity": 45,
+              "intensity": 45
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": -65,
+              "regulated-concession": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": -45,
+              "regulated-concession": 60,
+              "intensity": 60
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 65,
+              "supplier-diversity": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "domestic-reserve": 45,
+              "supplier-diversity": 45,
+              "intensity": 45
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": 87,
+              "lifecycle-value": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": 60,
+              "lifecycle-value": -29,
+              "intensity": 60
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": 65,
+              "transparent-certification": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mandatory-license": 45,
+              "transparent-certification": 45,
+              "intensity": 45
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 87,
+              "review-by-project": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": 60,
+              "review-by-project": -29,
+              "intensity": 60
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 65,
+              "portable-subsidy": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "rent-smoothing": 45,
+              "portable-subsidy": 45,
+              "intensity": 45
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 65,
+              "mixed-access": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "person-throughput": 45,
+              "mixed-access": 45,
+              "intensity": 45
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -42,
+              "priority-access": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "peak-charge": -29,
+              "priority-access": 45,
+              "intensity": 45
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": 65,
+              "performance-standard": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "emissions-price": 45,
+              "performance-standard": 45,
+              "intensity": 45
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": 87,
+              "user-council": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": 60,
+              "user-council": -29,
+              "intensity": 60
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": 65,
+              "supported-relocation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "invest-in-protection": 45,
+              "supported-relocation": 45,
+              "intensity": 45
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": -65,
+              "scarcity-payments": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": -45,
+              "scarcity-payments": 60,
+              "intensity": 60
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 65,
+              "geographic-districts": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "proportional-seats": 45,
+              "geographic-districts": 45,
+              "intensity": 45
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 65,
+              "elected-agenda-control": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formal-advisory-role": 45,
+              "elected-agenda-control": 45,
+              "intensity": 45
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 87,
+              "legislative-resolution": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": 60,
+              "legislative-resolution": -29,
+              "intensity": 60
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": -42,
+              "detailed-legislation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": -29,
+              "detailed-legislation": 60,
+              "intensity": 60
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 60,
+              "condition-linked-expiry": -29,
+              "intensity": 60
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": 87,
+              "local-discretion": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": 60,
+              "local-discretion": -29,
+              "intensity": 60
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": 65,
+              "council-selection": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "resident-selection": 45,
+              "council-selection": 45,
+              "intensity": 45
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": 87,
+              "internal-reconsideration": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": 60,
+              "internal-reconsideration": -29,
+              "intensity": 60
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 60,
+              "case-review": -29,
+              "intensity": 60
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": 87,
+              "disclosure-and-recusal": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cooling-off-period": 60,
+              "disclosure-and-recusal": -29,
+              "intensity": 60
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": 87,
+              "staged-field-learning": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": 60,
+              "staged-field-learning": -29,
+              "intensity": 60
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": -42,
+              "application-on-request": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "automatic-enrollment": -29,
+              "application-on-request": 45,
+              "intensity": 45
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": 87,
+              "diagnostic-measures": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": 60,
+              "diagnostic-measures": -29,
+              "intensity": 60
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -29,
+              "federated-records": 60,
+              "intensity": 60
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": -65,
+              "contracted-delivery": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": -45,
+              "contracted-delivery": 60,
+              "intensity": 60
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 87,
+              "department-integrity-unit": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": 60,
+              "department-integrity-unit": -29,
+              "intensity": 60
+            }
+          }
+        }
+      }
+    },
+    "polis-district-mandate-organizer": {
+      "name": "District Mandate Organizer",
+      "kind": "archetype",
+      "count": 41,
+      "about": "An ideal type prioritizing geographic representation, visible elected responsibility and local amendment. Uses consultation to inform electoral mandates.",
+      "skin": "poliscapades",
+      "stack": "District Mandate Organizer",
+      "stackKey": "polis-district-mandate-organizer",
+      "date": "2026",
+      "emblem": "images/emblems/polis-district-mandate-organizer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "District Mandate Organizer",
+        "archetype": "District Mandate Organizer",
+        "aboutMe": "I want residents to know which officeholder can answer for a decision and which choices they can change.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": 65,
+              "flatter-schedule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "steeper-brackets": 36,
+              "flatter-schedule": 36,
+              "intensity": 36
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": -65,
+              "means-testing": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": -36,
+              "means-testing": 49,
+              "intensity": 49
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": 65,
+              "guaranteed-service": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cash": 36,
+              "guaranteed-service": 36,
+              "intensity": 36
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": -65,
+              "flat-payment": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "earnings-replacement": -36,
+              "flat-payment": 49,
+              "intensity": 49
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": -65,
+              "tight-borrowing-rule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": -36,
+              "tight-borrowing-rule": 49,
+              "intensity": 49
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": -42,
+              "own-source-reliance": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": -24,
+              "own-source-reliance": 49,
+              "intensity": 49
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 65,
+              "apply-broad-restraint": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "protect-screened-projects": 36,
+              "apply-broad-restraint": 36,
+              "intensity": 36
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": -65,
+              "raise-the-rate": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widen-the-base": -36,
+              "raise-the-rate": 49,
+              "intensity": 49
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": -65,
+              "enterprise-bargaining": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": -36,
+              "enterprise-bargaining": 49,
+              "intensity": 49
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 65,
+              "bargaining-outside-board": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "board-voice": 36,
+              "bargaining-outside-board": 36,
+              "intensity": 36
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": -42,
+              "horizontal-capability": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": -24,
+              "horizontal-capability": 49,
+              "intensity": 49
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": -65,
+              "conduct-obligations": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "structural-separation": -36,
+              "conduct-obligations": 49,
+              "intensity": 49
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 65,
+              "temporary-exclusivity": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "public-prize": 36,
+              "temporary-exclusivity": 36,
+              "intensity": 36
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": 65,
+              "regulated-concession": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "public-utility": 36,
+              "regulated-concession": 36,
+              "intensity": 36
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 87,
+              "supplier-diversity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": 49,
+              "supplier-diversity": -24,
+              "intensity": 49
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": 87,
+              "lifecycle-value": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": 49,
+              "lifecycle-value": -24,
+              "intensity": 49
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": 65,
+              "transparent-certification": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mandatory-license": 36,
+              "transparent-certification": 36,
+              "intensity": 36
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": -42,
+              "review-by-project": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": -24,
+              "review-by-project": 49,
+              "intensity": 49
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 87,
+              "portable-subsidy": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "rent-smoothing": 49,
+              "portable-subsidy": -24,
+              "intensity": 49
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": -42,
+              "mixed-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "person-throughput": -24,
+              "mixed-access": 49,
+              "intensity": 49
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -42,
+              "priority-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": -24,
+              "priority-access": 49,
+              "intensity": 49
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": -42,
+              "performance-standard": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "emissions-price": -24,
+              "performance-standard": 49,
+              "intensity": 49
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": -42,
+              "user-council": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": -24,
+              "user-council": 49,
+              "intensity": 49
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": 87,
+              "supported-relocation": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": 49,
+              "supported-relocation": -24,
+              "intensity": 49
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": 87,
+              "scarcity-payments": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": 49,
+              "scarcity-payments": -24,
+              "intensity": 49
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": -42,
+              "geographic-districts": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proportional-seats": -24,
+              "geographic-districts": 49,
+              "intensity": 49
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": -42,
+              "elected-agenda-control": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "formal-advisory-role": -24,
+              "elected-agenda-control": 49,
+              "intensity": 49
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": -42,
+              "legislative-resolution": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": -24,
+              "legislative-resolution": 49,
+              "intensity": 49
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": -42,
+              "detailed-legislation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": -24,
+              "detailed-legislation": 49,
+              "intensity": 49
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 49,
+              "condition-linked-expiry": -24,
+              "intensity": 49
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": -42,
+              "local-discretion": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": -24,
+              "local-discretion": 49,
+              "intensity": 49
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": -42,
+              "council-selection": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "resident-selection": -24,
+              "council-selection": 49,
+              "intensity": 49
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": -42,
+              "internal-reconsideration": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": -24,
+              "internal-reconsideration": 49,
+              "intensity": 49
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 49,
+              "case-review": -24,
+              "intensity": 49
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": 65,
+              "disclosure-and-recusal": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cooling-off-period": 36,
+              "disclosure-and-recusal": 36,
+              "intensity": 36
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": -65,
+              "staged-field-learning": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": -36,
+              "staged-field-learning": 49,
+              "intensity": 49
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 65,
+              "application-on-request": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "automatic-enrollment": 36,
+              "application-on-request": 36,
+              "intensity": 36
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": 87,
+              "diagnostic-measures": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": 49,
+              "diagnostic-measures": -24,
+              "intensity": 49
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -24,
+              "federated-records": 49,
+              "intensity": 49
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": 87,
+              "contracted-delivery": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": 49,
+              "contracted-delivery": -24,
+              "intensity": 49
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": -42,
+              "department-integrity-unit": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": -24,
+              "department-integrity-unit": 49,
+              "intensity": 49
+            }
+          }
+        }
+      }
+    },
+    "polis-talia-mora-canal-ward-councillor": {
+      "name": "Talia Mora, canal ward councillor",
+      "kind": "sample",
+      "count": 41,
+      "about": "Fictional councillor in a flood-prone ward with constrained transport access. Supports safer relocation where necessary, targeted assistance and preservation of doorstep access.",
+      "skin": "poliscapades",
+      "stack": "Talia Mora, canal ward councillor",
+      "stackKey": "polis-talia-mora-canal-ward-councillor",
+      "date": "2026",
+      "emblem": "images/emblems/polis-talia-mora-canal-ward-councillor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Talia Mora, canal ward councillor",
+        "archetype": "",
+        "aboutMe": "The flood costs are real, but residents need somewhere affordable to go before we agree to move.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": 65,
+              "flatter-schedule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "steeper-brackets": 47,
+              "flatter-schedule": 47,
+              "intensity": 47
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": -42,
+              "means-testing": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "universal-eligibility": -30,
+              "means-testing": 63,
+              "intensity": 63
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": 87,
+              "guaranteed-service": -65,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cash": 63,
+              "guaranteed-service": -47,
+              "intensity": 63
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": -65,
+              "flat-payment": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "earnings-replacement": -47,
+              "flat-payment": 63,
+              "intensity": 63
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": 87,
+              "tight-borrowing-rule": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": 63,
+              "tight-borrowing-rule": -30,
+              "intensity": 63
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 87,
+              "own-source-reliance": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-formula": 63,
+              "own-source-reliance": -30,
+              "intensity": 63
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 87,
+              "apply-broad-restraint": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": 63,
+              "apply-broad-restraint": -30,
+              "intensity": 63
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 65,
+              "raise-the-rate": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "widen-the-base": 47,
+              "raise-the-rate": 47,
+              "intensity": 47
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": -65,
+              "enterprise-bargaining": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": -47,
+              "enterprise-bargaining": 63,
+              "intensity": 63
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 65,
+              "bargaining-outside-board": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "board-voice": 47,
+              "bargaining-outside-board": 47,
+              "intensity": 47
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": 65,
+              "horizontal-capability": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-discovery": 47,
+              "horizontal-capability": 47,
+              "intensity": 47
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 65,
+              "conduct-obligations": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "structural-separation": 47,
+              "conduct-obligations": 47,
+              "intensity": 47
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": 0,
+              "temporary-exclusivity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "public-prize": 0,
+              "temporary-exclusivity": 0,
+              "intensity": 0
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": 87,
+              "regulated-concession": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": 63,
+              "regulated-concession": -30,
+              "intensity": 63
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": -65,
+              "supplier-diversity": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": -47,
+              "supplier-diversity": 63,
+              "intensity": 63
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": 87,
+              "lifecycle-value": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": 63,
+              "lifecycle-value": -30,
+              "intensity": 63
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": -42,
+              "transparent-certification": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "mandatory-license": -30,
+              "transparent-certification": 63,
+              "intensity": 63
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 87,
+              "review-by-project": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "build-by-rule": 63,
+              "review-by-project": -30,
+              "intensity": 63
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 87,
+              "portable-subsidy": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "rent-smoothing": 63,
+              "portable-subsidy": -30,
+              "intensity": 63
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": -42,
+              "mixed-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "person-throughput": -30,
+              "mixed-access": 63,
+              "intensity": 63
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -42,
+              "priority-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": -30,
+              "priority-access": 63,
+              "intensity": 63
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": 65,
+              "performance-standard": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "emissions-price": 47,
+              "performance-standard": 47,
+              "intensity": 47
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": -42,
+              "user-council": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "conditional-trading": -30,
+              "user-council": 63,
+              "intensity": 63
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": -42,
+              "supported-relocation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": -30,
+              "supported-relocation": 63,
+              "intensity": 63
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": -65,
+              "scarcity-payments": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": -47,
+              "scarcity-payments": 63,
+              "intensity": 63
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": -65,
+              "geographic-districts": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proportional-seats": -47,
+              "geographic-districts": 63,
+              "intensity": 63
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 87,
+              "elected-agenda-control": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "formal-advisory-role": 63,
+              "elected-agenda-control": -30,
+              "intensity": 63
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 65,
+              "legislative-resolution": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "court-invalidation": 47,
+              "legislative-resolution": 47,
+              "intensity": 47
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": 87,
+              "detailed-legislation": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": 63,
+              "detailed-legislation": -30,
+              "intensity": 63
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 63,
+              "condition-linked-expiry": -30,
+              "intensity": 63
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": 87,
+              "local-discretion": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": 63,
+              "local-discretion": -30,
+              "intensity": 63
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": 87,
+              "council-selection": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "resident-selection": 63,
+              "council-selection": -30,
+              "intensity": 63
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": 87,
+              "internal-reconsideration": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": 63,
+              "internal-reconsideration": -30,
+              "intensity": 63
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 63,
+              "case-review": -30,
+              "intensity": 63
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": -42,
+              "disclosure-and-recusal": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cooling-off-period": -30,
+              "disclosure-and-recusal": 47,
+              "intensity": 47
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": -65,
+              "staged-field-learning": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": -47,
+              "staged-field-learning": 63,
+              "intensity": 63
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 87,
+              "application-on-request": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "automatic-enrollment": 63,
+              "application-on-request": -30,
+              "intensity": 63
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": -65,
+              "diagnostic-measures": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": -47,
+              "diagnostic-measures": 63,
+              "intensity": 63
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -30,
+              "federated-records": 63,
+              "intensity": 63
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": 87,
+              "contracted-delivery": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": 63,
+              "contracted-delivery": -30,
+              "intensity": 63
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 87,
+              "department-integrity-unit": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": 63,
+              "department-integrity-unit": -30,
+              "intensity": 63
+            }
+          }
+        }
+      }
+    },
+    "polis-ivo-sen-regional-purchasing-director": {
+      "name": "Ivo Sen, regional purchasing director",
+      "kind": "sample",
+      "count": 41,
+      "about": "Fictional procurement manager with legacy infrastructure and an unreliable upstream supplier. Supports costed lifecycle contracts and independent scrutiny without choosing strong views on unrelated subjects.",
+      "skin": "poliscapades",
+      "stack": "Ivo Sen, regional purchasing director",
+      "stackKey": "polis-ivo-sen-regional-purchasing-director",
+      "date": "2026",
+      "emblem": "images/emblems/polis-ivo-sen-regional-purchasing-director.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Ivo Sen, regional purchasing director",
+        "archetype": "",
+        "aboutMe": "I need the equipment to work years after award and a record good enough for someone else to check.",
+        "skin": "poliscapades",
+        "ratings": {
+          "polis0001": {
+            "advocacy": {
+              "steeper-brackets": 0,
+              "flatter-schedule": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "steeper-brackets": 0,
+              "flatter-schedule": 0,
+              "intensity": 0
+            }
+          },
+          "polis0002": {
+            "advocacy": {
+              "universal-eligibility": 0,
+              "means-testing": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "universal-eligibility": 0,
+              "means-testing": 0,
+              "intensity": 0
+            }
+          },
+          "polis0003": {
+            "advocacy": {
+              "cash": 0,
+              "guaranteed-service": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "cash": 0,
+              "guaranteed-service": 0,
+              "intensity": 0
+            }
+          },
+          "polis0004": {
+            "advocacy": {
+              "earnings-replacement": 0,
+              "flat-payment": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "earnings-replacement": 0,
+              "flat-payment": 0,
+              "intensity": 0
+            }
+          },
+          "polis0005": {
+            "advocacy": {
+              "bounded-escape-clause": -42,
+              "tight-borrowing-rule": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-escape-clause": -31,
+              "tight-borrowing-rule": 64,
+              "intensity": 64
+            }
+          },
+          "polis0006": {
+            "advocacy": {
+              "capacity-formula": 65,
+              "own-source-reliance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "capacity-formula": 48,
+              "own-source-reliance": 48,
+              "intensity": 48
+            }
+          },
+          "polis0007": {
+            "advocacy": {
+              "protect-screened-projects": 87,
+              "apply-broad-restraint": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "protect-screened-projects": 64,
+              "apply-broad-restraint": -31,
+              "intensity": 64
+            }
+          },
+          "polis0008": {
+            "advocacy": {
+              "widen-the-base": 0,
+              "raise-the-rate": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "widen-the-base": 0,
+              "raise-the-rate": 0,
+              "intensity": 0
+            }
+          },
+          "polis0009": {
+            "advocacy": {
+              "sector-bargaining": -65,
+              "enterprise-bargaining": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "sector-bargaining": -48,
+              "enterprise-bargaining": 64,
+              "intensity": 64
+            }
+          },
+          "polis0010": {
+            "advocacy": {
+              "board-voice": 65,
+              "bargaining-outside-board": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "board-voice": 48,
+              "bargaining-outside-board": 48,
+              "intensity": 48
+            }
+          },
+          "polis0011": {
+            "advocacy": {
+              "joint-discovery": -42,
+              "horizontal-capability": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "joint-discovery": -31,
+              "horizontal-capability": 64,
+              "intensity": 64
+            }
+          },
+          "polis0012": {
+            "advocacy": {
+              "structural-separation": 87,
+              "conduct-obligations": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "structural-separation": 64,
+              "conduct-obligations": -31,
+              "intensity": 64
+            }
+          },
+          "polis0013": {
+            "advocacy": {
+              "public-prize": -65,
+              "temporary-exclusivity": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-prize": -48,
+              "temporary-exclusivity": 64,
+              "intensity": 64
+            }
+          },
+          "polis0014": {
+            "advocacy": {
+              "public-utility": -42,
+              "regulated-concession": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "public-utility": -31,
+              "regulated-concession": 64,
+              "intensity": 64
+            }
+          },
+          "polis0015": {
+            "advocacy": {
+              "domestic-reserve": 87,
+              "supplier-diversity": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "domestic-reserve": 64,
+              "supplier-diversity": -31,
+              "intensity": 64
+            }
+          },
+          "polis0016": {
+            "advocacy": {
+              "lowest-qualifying-bid": -42,
+              "lifecycle-value": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "lowest-qualifying-bid": -31,
+              "lifecycle-value": 64,
+              "intensity": 64
+            }
+          },
+          "polis0017": {
+            "advocacy": {
+              "mandatory-license": 65,
+              "transparent-certification": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mandatory-license": 48,
+              "transparent-certification": 48,
+              "intensity": 48
+            }
+          },
+          "polis0018": {
+            "advocacy": {
+              "build-by-rule": 0,
+              "review-by-project": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "build-by-rule": 0,
+              "review-by-project": 0,
+              "intensity": 0
+            }
+          },
+          "polis0019": {
+            "advocacy": {
+              "rent-smoothing": 0,
+              "portable-subsidy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "rent-smoothing": 0,
+              "portable-subsidy": 0,
+              "intensity": 0
+            }
+          },
+          "polis0020": {
+            "advocacy": {
+              "person-throughput": 65,
+              "mixed-access": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "person-throughput": 48,
+              "mixed-access": 48,
+              "intensity": 48
+            }
+          },
+          "polis0021": {
+            "advocacy": {
+              "peak-charge": -65,
+              "priority-access": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "peak-charge": -48,
+              "priority-access": 64,
+              "intensity": 64
+            }
+          },
+          "polis0022": {
+            "advocacy": {
+              "emissions-price": 65,
+              "performance-standard": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "emissions-price": 48,
+              "performance-standard": 48,
+              "intensity": 48
+            }
+          },
+          "polis0023": {
+            "advocacy": {
+              "conditional-trading": 65,
+              "user-council": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "conditional-trading": 48,
+              "user-council": 48,
+              "intensity": 48
+            }
+          },
+          "polis0024": {
+            "advocacy": {
+              "invest-in-protection": -65,
+              "supported-relocation": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "invest-in-protection": -48,
+              "supported-relocation": 64,
+              "intensity": 64
+            }
+          },
+          "polis0025": {
+            "advocacy": {
+              "capacity-procurement": 87,
+              "scarcity-payments": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "capacity-procurement": 64,
+              "scarcity-payments": -31,
+              "intensity": 64
+            }
+          },
+          "polis0026": {
+            "advocacy": {
+              "proportional-seats": 0,
+              "geographic-districts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "proportional-seats": 0,
+              "geographic-districts": 0,
+              "intensity": 0
+            }
+          },
+          "polis0027": {
+            "advocacy": {
+              "formal-advisory-role": 65,
+              "elected-agenda-control": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formal-advisory-role": 48,
+              "elected-agenda-control": 48,
+              "intensity": 48
+            }
+          },
+          "polis0028": {
+            "advocacy": {
+              "court-invalidation": 87,
+              "legislative-resolution": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "court-invalidation": 64,
+              "legislative-resolution": -31,
+              "intensity": 64
+            }
+          },
+          "polis0029": {
+            "advocacy": {
+              "bounded-expert-discretion": 87,
+              "detailed-legislation": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "bounded-expert-discretion": 64,
+              "detailed-legislation": -31,
+              "intensity": 64
+            }
+          },
+          "polis0030": {
+            "advocacy": {
+              "short-automatic-sunset": 87,
+              "condition-linked-expiry": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "short-automatic-sunset": 64,
+              "condition-linked-expiry": -31,
+              "intensity": 64
+            }
+          },
+          "polis0031": {
+            "advocacy": {
+              "national-baseline": 87,
+              "local-discretion": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "national-baseline": 64,
+              "local-discretion": -31,
+              "intensity": 64
+            }
+          },
+          "polis0032": {
+            "advocacy": {
+              "resident-selection": -65,
+              "council-selection": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "resident-selection": -48,
+              "council-selection": 64,
+              "intensity": 64
+            }
+          },
+          "polis0033": {
+            "advocacy": {
+              "independent-tribunal": -42,
+              "internal-reconsideration": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-tribunal": -31,
+              "internal-reconsideration": 64,
+              "intensity": 64
+            }
+          },
+          "polis0034": {
+            "advocacy": {
+              "proactive-publication": 87,
+              "case-review": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "proactive-publication": 64,
+              "case-review": -31,
+              "intensity": 64
+            }
+          },
+          "polis0035": {
+            "advocacy": {
+              "cooling-off-period": 87,
+              "disclosure-and-recusal": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "cooling-off-period": 64,
+              "disclosure-and-recusal": -31,
+              "intensity": 64
+            }
+          },
+          "polis0036": {
+            "advocacy": {
+              "causal-testing": 87,
+              "staged-field-learning": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "causal-testing": 64,
+              "staged-field-learning": -31,
+              "intensity": 64
+            }
+          },
+          "polis0037": {
+            "advocacy": {
+              "automatic-enrollment": 65,
+              "application-on-request": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "automatic-enrollment": 48,
+              "application-on-request": 48,
+              "intensity": 48
+            }
+          },
+          "polis0038": {
+            "advocacy": {
+              "published-benchmarks": -65,
+              "diagnostic-measures": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "published-benchmarks": -48,
+              "diagnostic-measures": 64,
+              "intensity": 64
+            }
+          },
+          "polis0039": {
+            "advocacy": {
+              "shared-public-custodian": -42,
+              "federated-records": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "shared-public-custodian": -31,
+              "federated-records": 64,
+              "intensity": 64
+            }
+          },
+          "polis0040": {
+            "advocacy": {
+              "in-house-delivery": -42,
+              "contracted-delivery": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "in-house-delivery": -31,
+              "contracted-delivery": 64,
+              "intensity": 64
+            }
+          },
+          "polis0041": {
+            "advocacy": {
+              "independent-inspector": 87,
+              "department-integrity-unit": -42,
+              "intensity": 87
+            },
+            "receptivity": {
+              "independent-inspector": 64,
+              "department-integrity-unit": -31,
+              "intensity": 64
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a civic conversation that identifies affected groups and consequential institutional constraints.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a civic conversation that identifies affected groups and consequential institutional constraints using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

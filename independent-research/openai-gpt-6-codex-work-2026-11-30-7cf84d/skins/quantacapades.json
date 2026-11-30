@@ -1,0 +1,5453 @@
+{
+  "name": "Quantacapades",
+  "skin": "quantacapades",
+  "domain": "theoretical physics",
+  "meter": "commitment",
+  "about": "Map choices in how theorists represent quantum systems, relate scales, describe spacetime, and discriminate among models.",
+  "categories": [
+    {
+      "id": "cat-quantum-foundations",
+      "name": "Quantum foundations",
+      "topics": [
+        {
+          "id": "quanta0001",
+          "name": "State meaning",
+          "question": "In the foundations of quantum mechanics, what role should the state have?",
+          "poles": [
+            {
+              "key": "physical-state",
+              "label": "Physical state (describes reality)"
+            },
+            {
+              "key": "operational-state",
+              "label": "Operational state (probability assignment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "In the foundations of quantum mechanics, what role should the state have?",
+            "poles": [
+              {
+                "label": "Physical state (describes reality)",
+                "text": "Treat the quantum state as part of the physical account."
+              },
+              {
+                "label": "Operational state (probability assignment)",
+                "text": "Treat the state chiefly as a compact assignment of experimental probabilities."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0001",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0002",
+          "name": "Measurement account",
+          "question": "Which burden should a measurement theory take on first?",
+          "poles": [
+            {
+              "key": "outcome-primitive",
+              "label": "Outcome primitive (take outcome as given)"
+            },
+            {
+              "key": "dynamical-account",
+              "label": "Dynamical account (derive the record structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which burden should a measurement theory take on first?",
+            "poles": [
+              {
+                "label": "Outcome primitive (take outcome as given)",
+                "text": "Use an explicit predictive rule for recorded results."
+              },
+              {
+                "label": "Dynamical account (derive the record structure)",
+                "text": "Explain the emergence of stable records using physical processes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0002",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0003",
+          "name": "Collapse commitment",
+          "question": "Which hypothesis should a foundations program scrutinize as its working model?",
+          "poles": [
+            {
+              "key": "unitary-continuity",
+              "label": "Unitary continuity (preserve the dynamics)"
+            },
+            {
+              "key": "physical-collapse",
+              "label": "Physical collapse (modify the dynamics)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which hypothesis should a foundations program scrutinize as its working model?",
+            "poles": [
+              {
+                "label": "Unitary continuity (preserve the dynamics)",
+                "text": "Retain unitary closed-system evolution and explain apparent definiteness."
+              },
+              {
+                "label": "Physical collapse (modify the dynamics)",
+                "text": "Explore objective dynamics producing localized outcomes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0003",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0004",
+          "name": "Decoherence role",
+          "question": "Should decoherence primarily be treated as emergent classical structure or a constraint on further explanation?",
+          "poles": [
+            {
+              "key": "emergent-structure",
+              "label": "Emergent structure (explain stable records)"
+            },
+            {
+              "key": "further-explanation",
+              "label": "Further explanation (bound its role)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should decoherence primarily be treated as emergent classical structure or a constraint on further explanation?",
+            "poles": [
+              {
+                "label": "Emergent structure (explain stable records)",
+                "text": "Use system-environment interaction to account for robust record variables."
+              },
+              {
+                "label": "Further explanation (bound its role)",
+                "text": "Use decoherence while retaining the separate outcome and probability questions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0004",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0005",
+          "name": "Bell constraint",
+          "question": "What should a theory program stress first when accounting for Bell results?",
+          "poles": [
+            {
+              "key": "operational-constraint",
+              "label": "Operational constraint (observed correlation bounds)"
+            },
+            {
+              "key": "dynamical-explanation",
+              "label": "Dynamical explanation (account for correlations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should a theory program stress first when accounting for Bell results?",
+            "poles": [
+              {
+                "label": "Operational constraint (observed correlation bounds)",
+                "text": "Assess theories by which correlations and independence assumptions they permit."
+              },
+              {
+                "label": "Dynamical explanation (account for correlations)",
+                "text": "Ask how a theory generates the observed correlations under stated physical assumptions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0005",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0006",
+          "name": "Theory reconstruction",
+          "question": "Should the framework start from operational axioms or a Hilbert-space postulate?",
+          "poles": [
+            {
+              "key": "operational-axioms",
+              "label": "Operational axioms (reconstruct structure)"
+            },
+            {
+              "key": "hilbert-space-postulate",
+              "label": "Hilbert-space postulate (start with formalism)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the framework start from operational axioms or a Hilbert-space postulate?",
+            "poles": [
+              {
+                "label": "Operational axioms (reconstruct structure)",
+                "text": "Start with statements about preparations, transformations and observations."
+              },
+              {
+                "label": "Hilbert-space postulate (start with formalism)",
+                "text": "Adopt the working mathematical framework and deduce its implications."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0006",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0007",
+          "name": "Subsystem description",
+          "question": "Should the explanation use a subsystem state or the joint state?",
+          "poles": [
+            {
+              "key": "reduced-state",
+              "label": "Reduced state (local predictions)"
+            },
+            {
+              "key": "joint-state",
+              "label": "Joint state (retain correlations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the explanation use a subsystem state or the joint state?",
+            "poles": [
+              {
+                "label": "Reduced state (local predictions)",
+                "text": "Trace out degrees of freedom inaccessible to the local observer."
+              },
+              {
+                "label": "Joint state (retain correlations)",
+                "text": "Represent the coupled system before restricting to local observations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0007",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0008",
+          "name": "Classical limit",
+          "question": "Which test should lead in a claim that quantum dynamics becomes classical?",
+          "poles": [
+            {
+              "key": "observable-correspondence",
+              "label": "Observable correspondence (match chosen predictions)"
+            },
+            {
+              "key": "record-emergence",
+              "label": "Record emergence (explain stable classical descriptions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which test should lead in a claim that quantum dynamics becomes classical?",
+            "poles": [
+              {
+                "label": "Observable correspondence (match chosen predictions)",
+                "text": "Check specified classical observables in a stated parameter regime."
+              },
+              {
+                "label": "Record emergence (explain stable classical descriptions)",
+                "text": "Study why histories or observables remain mutually consistent under realistic coupling."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0008",
+          "archetype": "quanta-cosmological-comparator"
+        }
+      ]
+    },
+    {
+      "id": "cat-fields-and-scales",
+      "name": "Fields and scales",
+      "topics": [
+        {
+          "id": "quanta0009",
+          "name": "Field representation",
+          "question": "For relativistic interactions, should field operators or particle amplitudes lead the explanation?",
+          "poles": [
+            {
+              "key": "local-fields",
+              "label": "Local fields (space-time structure)"
+            },
+            {
+              "key": "scattering-amplitudes",
+              "label": "Scattering amplitudes (asymptotic observables)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For relativistic interactions, should field operators or particle amplitudes lead the explanation?",
+            "poles": [
+              {
+                "label": "Local fields (space-time structure)",
+                "text": "Begin with local fields, dynamics and symmetries."
+              },
+              {
+                "label": "Scattering amplitudes (asymptotic observables)",
+                "text": "Begin with transitions among asymptotic states."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0009",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0010",
+          "name": "Expansion strategy",
+          "question": "When interactions are weak in a relevant regime, should theory favor a series or a model retaining full coupling?",
+          "poles": [
+            {
+              "key": "perturbative-expansion",
+              "label": "Perturbative expansion (order-by-order control)"
+            },
+            {
+              "key": "full-coupling-treatment",
+              "label": "Full-coupling treatment (seek beyond series)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When interactions are weak in a relevant regime, should theory favor a series or a model retaining full coupling?",
+            "poles": [
+              {
+                "label": "Perturbative expansion (order-by-order control)",
+                "text": "Calculate in powers of a demonstrably small quantity."
+              },
+              {
+                "label": "Full-coupling treatment (seek beyond series)",
+                "text": "Use a representation that includes effects missed at all finite perturbative orders."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0010",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0011",
+          "name": "Scale separation",
+          "question": "Should a low-energy program integrate out heavy degrees of freedom or retain them explicitly?",
+          "poles": [
+            {
+              "key": "effective-fields",
+              "label": "Effective fields (retain accessible modes)"
+            },
+            {
+              "key": "explicit-modes",
+              "label": "Explicit modes (resolve heavy dynamics)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a low-energy program integrate out heavy degrees of freedom or retain them explicitly?",
+            "poles": [
+              {
+                "label": "Effective fields (retain accessible modes)",
+                "text": "Represent heavy physics by local operators where separation applies."
+              },
+              {
+                "label": "Explicit modes (resolve heavy dynamics)",
+                "text": "Retain degrees of freedom important at or near the target scale."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0011",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0012",
+          "name": "Coefficient strategy",
+          "question": "Should effective coefficients be matched to a microscopic theory or inferred from target-regime observations?",
+          "poles": [
+            {
+              "key": "theory-matching",
+              "label": "Theory matching (transfer microscopic structure)"
+            },
+            {
+              "key": "empirical-coefficients",
+              "label": "Empirical coefficients (estimate from data)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should effective coefficients be matched to a microscopic theory or inferred from target-regime observations?",
+            "poles": [
+              {
+                "label": "Theory matching (transfer microscopic structure)",
+                "text": "Calculate effective coefficients by joining descriptions in their overlap."
+              },
+              {
+                "label": "Empirical coefficients (estimate from data)",
+                "text": "Fit permitted coefficients to chosen low-energy observations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0012",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0013",
+          "name": "Order justification",
+          "question": "Should truncation be selected by power counting alone or by observed order behavior too?",
+          "poles": [
+            {
+              "key": "power-counting",
+              "label": "Power counting (prioritize formal hierarchy)"
+            },
+            {
+              "key": "observed-convergence",
+              "label": "Observed convergence (audit the hierarchy)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should truncation be selected by power counting alone or by observed order behavior too?",
+            "poles": [
+              {
+                "label": "Power counting (prioritize formal hierarchy)",
+                "text": "Use a small parameter to order the retained operators."
+              },
+              {
+                "label": "Observed convergence (audit the hierarchy)",
+                "text": "Check size and behavior of successive contributions in the intended range."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0013",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0014",
+          "name": "Regulator strategy",
+          "question": "What should a cutoff-dependent calculation emphasize?",
+          "poles": [
+            {
+              "key": "symmetry-preserving-regulator",
+              "label": "Symmetry-preserving regulator (protect identities)"
+            },
+            {
+              "key": "explicit-cutoff",
+              "label": "Explicit cutoff (track domain of description)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should a cutoff-dependent calculation emphasize?",
+            "poles": [
+              {
+                "label": "Symmetry-preserving regulator (protect identities)",
+                "text": "Prefer a regulator preserving key constraints when practical."
+              },
+              {
+                "label": "Explicit cutoff (track domain of description)",
+                "text": "Use a cutoff tied to the effective domain and check physical sensitivity."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0014",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0015",
+          "name": "Symmetry use",
+          "question": "When building an interaction model, should the first approximation enforce a symmetry or include small breaking from the outset?",
+          "poles": [
+            {
+              "key": "symmetric-baseline",
+              "label": "Symmetric baseline (start with invariance)"
+            },
+            {
+              "key": "broken-baseline",
+              "label": "Broken baseline (model the violation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When building an interaction model, should the first approximation enforce a symmetry or include small breaking from the outset?",
+            "poles": [
+              {
+                "label": "Symmetric baseline (start with invariance)",
+                "text": "Derive organization and selection rules in the symmetric limit."
+              },
+              {
+                "label": "Broken baseline (model the violation)",
+                "text": "Include specified symmetry-breaking terms in the working model."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0015",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0016",
+          "name": "Prediction test",
+          "question": "Should an effective theory be judged mainly by fit quality or by its successful independent relations?",
+          "poles": [
+            {
+              "key": "fit-adequacy",
+              "label": "Fit adequacy (reproduce target data)"
+            },
+            {
+              "key": "independent-relations",
+              "label": "Independent relations (test unused implications)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an effective theory be judged mainly by fit quality or by its successful independent relations?",
+            "poles": [
+              {
+                "label": "Fit adequacy (reproduce target data)",
+                "text": "Evaluate residuals and model limitations against calibration observations."
+              },
+              {
+                "label": "Independent relations (test unused implications)",
+                "text": "Test new observables or relations after fixing coefficients."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0016",
+          "archetype": "quanta-operational-reconstructor"
+        }
+      ]
+    },
+    {
+      "id": "cat-gravitation",
+      "name": "Gravitation",
+      "topics": [
+        {
+          "id": "quanta0017",
+          "name": "Gravitational starting point",
+          "question": "Should a gravity argument begin with local inertial behavior or curvature observables?",
+          "poles": [
+            {
+              "key": "local-inertial-start",
+              "label": "Local inertial start (equivalence principle)"
+            },
+            {
+              "key": "curvature-start",
+              "label": "Curvature start (tidal invariants)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a gravity argument begin with local inertial behavior or curvature observables?",
+            "poles": [
+              {
+                "label": "Local inertial start (equivalence principle)",
+                "text": "Start from behavior in a freely falling local frame."
+              },
+              {
+                "label": "Curvature start (tidal invariants)",
+                "text": "Start with quantities measuring geometric variation across a region."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0017",
+          "archetype": "quanta-geometric-relativist"
+        },
+        {
+          "id": "quanta0018",
+          "name": "Relativistic approximation",
+          "question": "Should a calculation start with small perturbations or a fully nonlinear metric?",
+          "poles": [
+            {
+              "key": "perturbative-metric",
+              "label": "Perturbative metric (small deviations)"
+            },
+            {
+              "key": "nonlinear-metric",
+              "label": "Nonlinear metric (retain full coupling)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a calculation start with small perturbations or a fully nonlinear metric?",
+            "poles": [
+              {
+                "label": "Perturbative metric (small deviations)",
+                "text": "Linearize around an explicit background in a controlled regime."
+              },
+              {
+                "label": "Nonlinear metric (retain full coupling)",
+                "text": "Keep the nonlinear field equations for regimes outside a controlled expansion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0018",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0019",
+          "name": "Geometric claim",
+          "question": "Should a claim about a relativistic spacetime be phrased through coordinates or invariants?",
+          "poles": [
+            {
+              "key": "coordinate-description",
+              "label": "Coordinate description (work in a chosen chart)"
+            },
+            {
+              "key": "invariant-description",
+              "label": "Invariant description (coordinate-independent test)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a claim about a relativistic spacetime be phrased through coordinates or invariants?",
+            "poles": [
+              {
+                "label": "Coordinate description (work in a chosen chart)",
+                "text": "Use quantities in a declared chart when explaining a computation."
+              },
+              {
+                "label": "Invariant description (coordinate-independent test)",
+                "text": "Lead with geometric quantities independent of relabeling."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0019",
+          "archetype": "quanta-geometric-relativist"
+        },
+        {
+          "id": "quanta0020",
+          "name": "Background choice",
+          "question": "Should a relativistic model prioritize a symmetric exact solution or a less ideal geometry?",
+          "poles": [
+            {
+              "key": "exact-symmetry",
+              "label": "Exact symmetry (solvable baseline)"
+            },
+            {
+              "key": "less-ideal-geometry",
+              "label": "Less ideal geometry (include asymmetry)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a relativistic model prioritize a symmetric exact solution or a less ideal geometry?",
+            "poles": [
+              {
+                "label": "Exact symmetry (solvable baseline)",
+                "text": "Build the central model from an exactly symmetric spacetime."
+              },
+              {
+                "label": "Less ideal geometry (include asymmetry)",
+                "text": "Represent departures that plausibly influence the target."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0020",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0021",
+          "name": "Horizon description",
+          "question": "What should anchor a claim about a horizon in evolving geometry?",
+          "poles": [
+            {
+              "key": "global-horizon",
+              "label": "Global horizon (causal boundary)"
+            },
+            {
+              "key": "local-diagnostic",
+              "label": "Local diagnostic (finite-region evidence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should anchor a claim about a horizon in evolving geometry?",
+            "poles": [
+              {
+                "label": "Global horizon (causal boundary)",
+                "text": "Define the horizon using causal accessibility across the spacetime."
+              },
+              {
+                "label": "Local diagnostic (finite-region evidence)",
+                "text": "Use a declared local or quasi-local trapping criterion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0021",
+          "archetype": "quanta-geometric-relativist"
+        },
+        {
+          "id": "quanta0022",
+          "name": "Source model",
+          "question": "Should a gravity calculation start with idealized matter or detailed material response?",
+          "poles": [
+            {
+              "key": "ideal-source",
+              "label": "Ideal source (minimal stress model)"
+            },
+            {
+              "key": "detailed-stress",
+              "label": "Detailed stress (model material response)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a gravity calculation start with idealized matter or detailed material response?",
+            "poles": [
+              {
+                "label": "Ideal source (minimal stress model)",
+                "text": "Use a fluid or vacuum stress approximation within a stated regime."
+              },
+              {
+                "label": "Detailed stress (model material response)",
+                "text": "Represent relevant pressure, anisotropy or dissipative effects."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0022",
+          "archetype": "quanta-geometric-relativist"
+        },
+        {
+          "id": "quanta0023",
+          "name": "Gravity theory test",
+          "question": "Should a test compare one complete alternative or constrain departures phenomenologically?",
+          "poles": [
+            {
+              "key": "specified-alternative",
+              "label": "Specified alternative (test a full model)"
+            },
+            {
+              "key": "parametrized-departures",
+              "label": "Parametrized departures (bound classes of effects)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a test compare one complete alternative or constrain departures phenomenologically?",
+            "poles": [
+              {
+                "label": "Specified alternative (test a full model)",
+                "text": "Evaluate a particular alternative and its linked predictions."
+              },
+              {
+                "label": "Parametrized departures (bound classes of effects)",
+                "text": "Measure permitted deviations within a declared phenomenological framework."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0023",
+          "archetype": "quanta-geometric-relativist"
+        },
+        {
+          "id": "quanta0024",
+          "name": "Relativity regime",
+          "question": "Should a calculation lead with an observed effect or the assumptions of its low-speed limit?",
+          "poles": [
+            {
+              "key": "limit-first",
+              "label": "Limit first (establish the expansion)"
+            },
+            {
+              "key": "effect-first",
+              "label": "Effect first (organize by observation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a calculation lead with an observed effect or the assumptions of its low-speed limit?",
+            "poles": [
+              {
+                "label": "Limit first (establish the expansion)",
+                "text": "Specify the weak-field and slow-motion assumptions before applying a reduced theory."
+              },
+              {
+                "label": "Effect first (organize by observation)",
+                "text": "Lead with the measurable difference and then state which approximation resolves it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0024",
+          "archetype": "quanta-effective-field-modeler"
+        }
+      ]
+    },
+    {
+      "id": "cat-cosmological-inference",
+      "name": "Cosmological inference",
+      "topics": [
+        {
+          "id": "quanta0025",
+          "name": "Model baseline",
+          "question": "When inferring a cosmological parameter, should the baseline be tightly specified or extend the model family?",
+          "poles": [
+            {
+              "key": "tight-baseline",
+              "label": "Tight baseline (reference cosmology)"
+            },
+            {
+              "key": "extended-family",
+              "label": "Extended family (test structural dependence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When inferring a cosmological parameter, should the baseline be tightly specified or extend the model family?",
+            "poles": [
+              {
+                "label": "Tight baseline (reference cosmology)",
+                "text": "Infer parameters inside an explicitly declared calibrated baseline."
+              },
+              {
+                "label": "Extended family (test structural dependence)",
+                "text": "Allow plausible departures in a controlled model comparison."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0025",
+          "archetype": "quanta-phenomenologist"
+        },
+        {
+          "id": "quanta0026",
+          "name": "Probe combination",
+          "question": "Should a cosmology claim combine probes immediately or compare them first?",
+          "poles": [
+            {
+              "key": "joint-probes",
+              "label": "Joint probes (infer together)"
+            },
+            {
+              "key": "separate-probes",
+              "label": "Separate probes (check consistency)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a cosmology claim combine probes immediately or compare them first?",
+            "poles": [
+              {
+                "label": "Joint probes (infer together)",
+                "text": "Combine probes with stated covariance and common model."
+              },
+              {
+                "label": "Separate probes (check consistency)",
+                "text": "Compare parameter constraints separately before pooling."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0026",
+          "archetype": "quanta-phenomenologist"
+        },
+        {
+          "id": "quanta0027",
+          "name": "Perturbation seeded",
+          "question": "Which first model should describe primordial variations?",
+          "poles": [
+            {
+              "key": "compact-spectrum",
+              "label": "Compact spectrum (few spectral parameters)"
+            },
+            {
+              "key": "flexible-spectrum",
+              "label": "Flexible spectrum (search for features)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which first model should describe primordial variations?",
+            "poles": [
+              {
+                "label": "Compact spectrum (few spectral parameters)",
+                "text": "Use a smooth low-dimensional form justified as a baseline."
+              },
+              {
+                "label": "Flexible spectrum (search for features)",
+                "text": "Permit scoped departures from the simple spectral form."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0027",
+          "archetype": "quanta-phenomenologist"
+        },
+        {
+          "id": "quanta0028",
+          "name": "Parameter tension",
+          "question": "Should a cosmological discrepancy prompt a new physical model or targeted systematics checks first?",
+          "poles": [
+            {
+              "key": "new-physics-test",
+              "label": "New physics test (expand model structure)"
+            },
+            {
+              "key": "systematics-checks",
+              "label": "Systematics checks (challenge the inference chain)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a cosmological discrepancy prompt a new physical model or targeted systematics checks first?",
+            "poles": [
+              {
+                "label": "New physics test (expand model structure)",
+                "text": "Compare an explicit modification with multiple linked observations."
+              },
+              {
+                "label": "Systematics checks (challenge the inference chain)",
+                "text": "Audit sample, calibration and foreground sensitivity before adding physics."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0028",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0029",
+          "name": "Foreground strategy",
+          "question": "Should an analysis use a stricter mask or model foregrounds more explicitly?",
+          "poles": [
+            {
+              "key": "restrictive-mask",
+              "label": "Restrictive mask (exclude contaminated regions)"
+            },
+            {
+              "key": "foreground-model",
+              "label": "Foreground model (retain data conditionally)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an analysis use a stricter mask or model foregrounds more explicitly?",
+            "poles": [
+              {
+                "label": "Restrictive mask (exclude contaminated regions)",
+                "text": "Remove regions with strong or poorly understood foregrounds."
+              },
+              {
+                "label": "Foreground model (retain data conditionally)",
+                "text": "Represent nuisance emission and propagate its uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0029",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0030",
+          "name": "Early and late evidence",
+          "question": "Should parameter reporting foreground a shared fit or explicitly distinguish early and late inference?",
+          "poles": [
+            {
+              "key": "shared-evolution-fit",
+              "label": "Shared evolution fit (connect epochs)"
+            },
+            {
+              "key": "epoch-separated-fits",
+              "label": "Epoch-separated fits (inspect the bridges)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should parameter reporting foreground a shared fit or explicitly distinguish early and late inference?",
+            "poles": [
+              {
+                "label": "Shared evolution fit (connect epochs)",
+                "text": "Assume a stated evolution model linking measurements across epochs."
+              },
+              {
+                "label": "Epoch-separated fits (inspect the bridges)",
+                "text": "Keep inferences separated by observation and intervening assumptions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0030",
+          "archetype": "quanta-cosmological-comparator"
+        },
+        {
+          "id": "quanta0031",
+          "name": "Forecast criterion",
+          "question": "Should a new observable be prioritized for precision or for model discrimination?",
+          "poles": [
+            {
+              "key": "precision-probe",
+              "label": "Precision probe (tighten known parameters)"
+            },
+            {
+              "key": "discriminating-probe",
+              "label": "Discriminating probe (separate explanations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a new observable be prioritized for precision or for model discrimination?",
+            "poles": [
+              {
+                "label": "Precision probe (tighten known parameters)",
+                "text": "Target an observable with strong sensitivity inside the reference model."
+              },
+              {
+                "label": "Discriminating probe (separate explanations)",
+                "text": "Target observables predicted to differ across credible models."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0031",
+          "archetype": "quanta-operational-reconstructor"
+        },
+        {
+          "id": "quanta0032",
+          "name": "Initial condition role",
+          "question": "Should early-universe theory prioritize dynamical generation of a state or characterization of constraints on it?",
+          "poles": [
+            {
+              "key": "generative-mechanism",
+              "label": "Generative mechanism (explain origins)"
+            },
+            {
+              "key": "constraint-program",
+              "label": "Constraint program (bound permitted initial states)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should early-universe theory prioritize dynamical generation of a state or characterization of constraints on it?",
+            "poles": [
+              {
+                "label": "Generative mechanism (explain origins)",
+                "text": "Seek dynamics producing initial conditions and further consequences."
+              },
+              {
+                "label": "Constraint program (bound permitted initial states)",
+                "text": "Infer the classes of initial states compatible with observations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0032",
+          "archetype": "quanta-operational-reconstructor"
+        }
+      ]
+    },
+    {
+      "id": "cat-theoretical-standards",
+      "name": "Theoretical standards",
+      "topics": [
+        {
+          "id": "quanta0033",
+          "name": "Novelty criterion",
+          "question": "Should a new theory be valued first for unification or for precise discriminating predictions?",
+          "poles": [
+            {
+              "key": "unification",
+              "label": "Unification (shared explanation)"
+            },
+            {
+              "key": "discrimination",
+              "label": "Discrimination (separate rivals)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a new theory be valued first for unification or for precise discriminating predictions?",
+            "poles": [
+              {
+                "label": "Unification (shared explanation)",
+                "text": "Prioritize connecting phenomena through a common structure."
+              },
+              {
+                "label": "Discrimination (separate rivals)",
+                "text": "Prioritize a calculation or observation where plausible accounts differ."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0033",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0034",
+          "name": "Mechanism detail",
+          "question": "Should a universal-looking result be explained through microscopic specifics or a scale argument?",
+          "poles": [
+            {
+              "key": "microscopic-route",
+              "label": "Microscopic route (track underlying dynamics)"
+            },
+            {
+              "key": "scale-route",
+              "label": "Scale route (explain robust relations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a universal-looking result be explained through microscopic specifics or a scale argument?",
+            "poles": [
+              {
+                "label": "Microscopic route (track underlying dynamics)",
+                "text": "Derive the result from specific constituents and interactions."
+              },
+              {
+                "label": "Scale route (explain robust relations)",
+                "text": "Show which changes become irrelevant at the target scale."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0034",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0035",
+          "name": "Model economy",
+          "question": "Should a theory interpolate all known cases or restrict itself to a transparent domain?",
+          "poles": [
+            {
+              "key": "broad-model",
+              "label": "Broad model (cover many cases)"
+            },
+            {
+              "key": "scoped-model",
+              "label": "Scoped model (declare validity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a theory interpolate all known cases or restrict itself to a transparent domain?",
+            "poles": [
+              {
+                "label": "Broad model (cover many cases)",
+                "text": "Use one parameterized description across related regimes."
+              },
+              {
+                "label": "Scoped model (declare validity)",
+                "text": "Use a simpler description only where its expansion or assumptions are controlled."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0035",
+          "archetype": "quanta-unitary-realist"
+        },
+        {
+          "id": "quanta0036",
+          "name": "Approximation comparison",
+          "question": "Should two models be compared with shared observables or by equivalence of formal representation?",
+          "poles": [
+            {
+              "key": "observable-agreement",
+              "label": "Observable agreement (test predictions)"
+            },
+            {
+              "key": "formal-equivalence",
+              "label": "Formal equivalence (construct the mapping)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should two models be compared with shared observables or by equivalence of formal representation?",
+            "poles": [
+              {
+                "label": "Observable agreement (test predictions)",
+                "text": "Compare prediction of specified quantities in corresponding regimes."
+              },
+              {
+                "label": "Formal equivalence (construct the mapping)",
+                "text": "Seek a principled mapping of states and quantities between descriptions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0036",
+          "archetype": "quanta-cosmological-comparator"
+        },
+        {
+          "id": "quanta0037",
+          "name": "Idealization status",
+          "question": "When a model uses an unattainable limit, should the result be taken as a mechanism or a guide?",
+          "poles": [
+            {
+              "key": "mechanism-claim",
+              "label": "Mechanism claim (defend controlled persistence)"
+            },
+            {
+              "key": "heuristic-guide",
+              "label": "Heuristic guide (limit explanatory scope)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When a model uses an unattainable limit, should the result be taken as a mechanism or a guide?",
+            "poles": [
+              {
+                "label": "Mechanism claim (defend controlled persistence)",
+                "text": "Use an ideal limit to explain behavior if the resulting mechanism persists under corrections."
+              },
+              {
+                "label": "Heuristic guide (limit explanatory scope)",
+                "text": "Use the limit to generate contrasts and check completed cases separately."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0037",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0038",
+          "name": "Research benchmark",
+          "question": "When introducing a calculation, should a known exact case or a difficult empirical case receive priority?",
+          "poles": [
+            {
+              "key": "exact-case",
+              "label": "Exact case (control the answer)"
+            },
+            {
+              "key": "measured-case",
+              "label": "Measured case (test physical scope)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When introducing a calculation, should a known exact case or a difficult empirical case receive priority?",
+            "poles": [
+              {
+                "label": "Exact case (control the answer)",
+                "text": "Benchmark against an exactly known theoretical case."
+              },
+              {
+                "label": "Measured case (test physical scope)",
+                "text": "Benchmark on a well described observable with uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0038",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0039",
+          "name": "Anomaly threshold",
+          "question": "When a robust mismatch appears, should a program first refine the approximation or reconsider assumptions?",
+          "poles": [
+            {
+              "key": "refine-expansion",
+              "label": "Refine expansion (test neglected terms)"
+            },
+            {
+              "key": "revisit-premises",
+              "label": "Revisit premises (challenge structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When a robust mismatch appears, should a program first refine the approximation or reconsider assumptions?",
+            "poles": [
+              {
+                "label": "Refine expansion (test neglected terms)",
+                "text": "Audit omitted terms and parameters inside the theory's declared scope."
+              },
+              {
+                "label": "Revisit premises (challenge structure)",
+                "text": "Change or compare assumptions generating the predictions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0039",
+          "archetype": "quanta-effective-field-modeler"
+        },
+        {
+          "id": "quanta0040",
+          "name": "Explanation finish",
+          "question": "What should close a theoretical argument for an unresolved question?",
+          "poles": [
+            {
+              "key": "conditional-result",
+              "label": "Conditional result (state what follows)"
+            },
+            {
+              "key": "open-discrimination",
+              "label": "Open discrimination (state what would decide)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should close a theoretical argument for an unresolved question?",
+            "poles": [
+              {
+                "label": "Conditional result (state what follows)",
+                "text": "Close with a precise claim within stated assumptions."
+              },
+              {
+                "label": "Open discrimination (state what would decide)",
+                "text": "Close with observable or formal checks separating viable cases."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/quanta-research.md#quanta0040",
+          "archetype": "quanta-geometric-relativist"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "quanta-operational-reconstructor": {
+      "name": "Operational reconstructor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type asking which experimentally interpretable premises yield the formalism.",
+      "skin": "quantacapades",
+      "stack": "Operational reconstructor",
+      "stackKey": "quanta-operational-reconstructor",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-operational-reconstructor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Operational reconstructor",
+        "archetype": "Operational reconstructor",
+        "aboutMe": "Give me preparations, transformations and testable restrictions before an account of what the symbols are.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": -59,
+              "operational-state": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "physical-state": -48,
+              "operational-state": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 91,
+              "dynamical-account": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "outcome-primitive": 74,
+              "dynamical-account": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 91,
+              "physical-collapse": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unitary-continuity": 74,
+              "physical-collapse": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": -59,
+              "further-explanation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "emergent-structure": -48,
+              "further-explanation": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 91,
+              "dynamical-explanation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-constraint": 74,
+              "dynamical-explanation": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 91,
+              "hilbert-space-postulate": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-axioms": 74,
+              "hilbert-space-postulate": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 91,
+              "joint-state": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduced-state": 74,
+              "joint-state": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 58,
+              "record-emergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "observable-correspondence": 47,
+              "record-emergence": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 20,
+              "scattering-amplitudes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-fields": 16,
+              "scattering-amplitudes": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 58,
+              "full-coupling-treatment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-expansion": 47,
+              "full-coupling-treatment": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 20,
+              "explicit-modes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "effective-fields": 16,
+              "explicit-modes": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": -59,
+              "empirical-coefficients": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "theory-matching": -48,
+              "empirical-coefficients": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 20,
+              "observed-convergence": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "power-counting": 16,
+              "observed-convergence": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 58,
+              "explicit-cutoff": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 47,
+              "explicit-cutoff": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 58,
+              "broken-baseline": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetric-baseline": 47,
+              "broken-baseline": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": -59,
+              "independent-relations": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fit-adequacy": -48,
+              "independent-relations": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 58,
+              "curvature-start": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-inertial-start": 47,
+              "curvature-start": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 58,
+              "nonlinear-metric": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-metric": 47,
+              "nonlinear-metric": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 58,
+              "invariant-description": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "coordinate-description": 47,
+              "invariant-description": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 91,
+              "less-ideal-geometry": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exact-symmetry": 74,
+              "less-ideal-geometry": -50,
+              "intensity": 74
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 20,
+              "local-diagnostic": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-horizon": 16,
+              "local-diagnostic": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 58,
+              "detailed-stress": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ideal-source": 47,
+              "detailed-stress": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": 58,
+              "parametrized-departures": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "specified-alternative": 47,
+              "parametrized-departures": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": 20,
+              "effect-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "limit-first": 16,
+              "effect-first": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 20,
+              "extended-family": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "tight-baseline": 16,
+              "extended-family": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": -59,
+              "separate-probes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-probes": -48,
+              "separate-probes": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 58,
+              "flexible-spectrum": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "compact-spectrum": 47,
+              "flexible-spectrum": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": 20,
+              "systematics-checks": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "new-physics-test": 16,
+              "systematics-checks": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": -59,
+              "foreground-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "restrictive-mask": -48,
+              "foreground-model": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 58,
+              "epoch-separated-fits": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "shared-evolution-fit": 47,
+              "epoch-separated-fits": 15,
+              "intensity": 47
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": -59,
+              "discriminating-probe": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "precision-probe": -48,
+              "discriminating-probe": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": -59,
+              "constraint-program": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "generative-mechanism": -48,
+              "constraint-program": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -48,
+              "discrimination": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": -59,
+              "scale-route": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "microscopic-route": -48,
+              "scale-route": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 20,
+              "scoped-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "broad-model": 16,
+              "scoped-model": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": -59,
+              "formal-equivalence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "observable-agreement": -48,
+              "formal-equivalence": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 20,
+              "heuristic-guide": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanism-claim": 16,
+              "heuristic-guide": 46,
+              "intensity": 46
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -48,
+              "measured-case": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": -59,
+              "revisit-premises": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "refine-expansion": -48,
+              "revisit-premises": 72,
+              "intensity": 72
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": -59,
+              "open-discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-result": -48,
+              "open-discrimination": 72,
+              "intensity": 72
+            }
+          }
+        }
+      }
+    },
+    "quanta-unitary-realist": {
+      "name": "Unitary realist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type favoring uninterrupted quantum dynamics and physically interpreted states.",
+      "skin": "quantacapades",
+      "stack": "Unitary realist",
+      "stackKey": "quanta-unitary-realist",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-unitary-realist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Unitary realist",
+        "archetype": "Unitary realist",
+        "aboutMe": "I want to account for stable records within the dynamics before rewriting the laws.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 91,
+              "operational-state": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "physical-state": 66,
+              "operational-state": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": -59,
+              "dynamical-account": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "outcome-primitive": -43,
+              "dynamical-account": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 91,
+              "physical-collapse": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unitary-continuity": 66,
+              "physical-collapse": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": 91,
+              "further-explanation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "emergent-structure": 66,
+              "further-explanation": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": -59,
+              "dynamical-explanation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "operational-constraint": -43,
+              "dynamical-explanation": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": -59,
+              "hilbert-space-postulate": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "operational-axioms": -43,
+              "hilbert-space-postulate": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": -59,
+              "joint-state": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "reduced-state": -43,
+              "joint-state": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": -59,
+              "record-emergence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "observable-correspondence": -43,
+              "record-emergence": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 91,
+              "scattering-amplitudes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-fields": 66,
+              "scattering-amplitudes": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 58,
+              "full-coupling-treatment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-expansion": 42,
+              "full-coupling-treatment": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 91,
+              "explicit-modes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effective-fields": 66,
+              "explicit-modes": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 58,
+              "empirical-coefficients": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "theory-matching": 42,
+              "empirical-coefficients": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 58,
+              "observed-convergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "power-counting": 42,
+              "observed-convergence": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 91,
+              "explicit-cutoff": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 66,
+              "explicit-cutoff": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 58,
+              "broken-baseline": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetric-baseline": 42,
+              "broken-baseline": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": 20,
+              "independent-relations": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fit-adequacy": 15,
+              "independent-relations": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 58,
+              "curvature-start": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-inertial-start": 42,
+              "curvature-start": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 20,
+              "nonlinear-metric": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "perturbative-metric": 15,
+              "nonlinear-metric": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 20,
+              "invariant-description": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coordinate-description": 15,
+              "invariant-description": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": -59,
+              "less-ideal-geometry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-symmetry": -43,
+              "less-ideal-geometry": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 20,
+              "local-diagnostic": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-horizon": 15,
+              "local-diagnostic": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 58,
+              "detailed-stress": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ideal-source": 42,
+              "detailed-stress": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": 58,
+              "parametrized-departures": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "specified-alternative": 42,
+              "parametrized-departures": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": 20,
+              "effect-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "limit-first": 15,
+              "effect-first": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 58,
+              "extended-family": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "tight-baseline": 42,
+              "extended-family": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": 20,
+              "separate-probes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "joint-probes": 15,
+              "separate-probes": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 58,
+              "flexible-spectrum": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "compact-spectrum": 42,
+              "flexible-spectrum": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": -59,
+              "systematics-checks": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "new-physics-test": -43,
+              "systematics-checks": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": 58,
+              "foreground-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "restrictive-mask": 42,
+              "foreground-model": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 20,
+              "epoch-separated-fits": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-evolution-fit": 15,
+              "epoch-separated-fits": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": 58,
+              "discriminating-probe": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "precision-probe": 42,
+              "discriminating-probe": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": 58,
+              "constraint-program": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "generative-mechanism": 42,
+              "constraint-program": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": 91,
+              "discrimination": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unification": 66,
+              "discrimination": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": 91,
+              "scale-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "microscopic-route": 66,
+              "scale-route": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 91,
+              "scoped-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "broad-model": 66,
+              "scoped-model": -45,
+              "intensity": 66
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": -59,
+              "formal-equivalence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "observable-agreement": -43,
+              "formal-equivalence": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": -59,
+              "heuristic-guide": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "mechanism-claim": -43,
+              "heuristic-guide": 65,
+              "intensity": 65
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": 58,
+              "measured-case": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "exact-case": 42,
+              "measured-case": 14,
+              "intensity": 42
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": 20,
+              "revisit-premises": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "refine-expansion": 15,
+              "revisit-premises": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": 58,
+              "open-discrimination": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-result": 42,
+              "open-discrimination": 14,
+              "intensity": 42
+            }
+          }
+        }
+      }
+    },
+    "quanta-effective-field-modeler": {
+      "name": "Effective-field modeler",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type using scale-separated descriptions with auditable truncation.",
+      "skin": "quantacapades",
+      "stack": "Effective-field modeler",
+      "stackKey": "quanta-effective-field-modeler",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-effective-field-modeler.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Effective-field modeler",
+        "archetype": "Effective-field modeler",
+        "aboutMe": "Show me the expansion parameter and tell me what is left out at the next order.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 20,
+              "operational-state": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "physical-state": 15,
+              "operational-state": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 58,
+              "dynamical-account": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "outcome-primitive": 43,
+              "dynamical-account": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 58,
+              "physical-collapse": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "unitary-continuity": 43,
+              "physical-collapse": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": 20,
+              "further-explanation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "emergent-structure": 15,
+              "further-explanation": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 58,
+              "dynamical-explanation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "operational-constraint": 43,
+              "dynamical-explanation": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 58,
+              "hilbert-space-postulate": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "operational-axioms": 43,
+              "hilbert-space-postulate": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 58,
+              "joint-state": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "reduced-state": 43,
+              "joint-state": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 0,
+              "record-emergence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "observable-correspondence": 0,
+              "record-emergence": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 91,
+              "scattering-amplitudes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-fields": 67,
+              "scattering-amplitudes": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 91,
+              "full-coupling-treatment": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "perturbative-expansion": 67,
+              "full-coupling-treatment": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 91,
+              "explicit-modes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effective-fields": 67,
+              "explicit-modes": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 91,
+              "empirical-coefficients": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "theory-matching": 67,
+              "empirical-coefficients": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": -59,
+              "observed-convergence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "power-counting": -44,
+              "observed-convergence": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": -59,
+              "explicit-cutoff": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": -44,
+              "explicit-cutoff": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 91,
+              "broken-baseline": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "symmetric-baseline": 67,
+              "broken-baseline": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": -59,
+              "independent-relations": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fit-adequacy": -44,
+              "independent-relations": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 58,
+              "curvature-start": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-inertial-start": 43,
+              "curvature-start": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 91,
+              "nonlinear-metric": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "perturbative-metric": 67,
+              "nonlinear-metric": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 58,
+              "invariant-description": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "coordinate-description": 43,
+              "invariant-description": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 91,
+              "less-ideal-geometry": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exact-symmetry": 67,
+              "less-ideal-geometry": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 58,
+              "local-diagnostic": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "global-horizon": 43,
+              "local-diagnostic": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 58,
+              "detailed-stress": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ideal-source": 43,
+              "detailed-stress": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": -59,
+              "parametrized-departures": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "specified-alternative": -44,
+              "parametrized-departures": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": 91,
+              "effect-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-first": 67,
+              "effect-first": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 58,
+              "extended-family": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "tight-baseline": 43,
+              "extended-family": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": 20,
+              "separate-probes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "joint-probes": 15,
+              "separate-probes": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 58,
+              "flexible-spectrum": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "compact-spectrum": 43,
+              "flexible-spectrum": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": -59,
+              "systematics-checks": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "new-physics-test": -44,
+              "systematics-checks": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": 58,
+              "foreground-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "restrictive-mask": 43,
+              "foreground-model": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 20,
+              "epoch-separated-fits": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-evolution-fit": 15,
+              "epoch-separated-fits": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": 58,
+              "discriminating-probe": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "precision-probe": 43,
+              "discriminating-probe": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": 58,
+              "constraint-program": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "generative-mechanism": 43,
+              "constraint-program": 14,
+              "intensity": 43
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -44,
+              "discrimination": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": -59,
+              "scale-route": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "microscopic-route": -44,
+              "scale-route": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": -59,
+              "scoped-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "broad-model": -44,
+              "scoped-model": 66,
+              "intensity": 66
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": 20,
+              "formal-equivalence": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "observable-agreement": 15,
+              "formal-equivalence": 42,
+              "intensity": 42
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 91,
+              "heuristic-guide": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mechanism-claim": 67,
+              "heuristic-guide": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": 91,
+              "measured-case": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exact-case": 67,
+              "measured-case": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": 91,
+              "revisit-premises": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "refine-expansion": 67,
+              "revisit-premises": -46,
+              "intensity": 67
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": 58,
+              "open-discrimination": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-result": 43,
+              "open-discrimination": 14,
+              "intensity": 43
+            }
+          }
+        }
+      }
+    },
+    "quanta-geometric-relativist": {
+      "name": "Geometric relativist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type focusing on invariant structures and the scope of approximations.",
+      "skin": "quantacapades",
+      "stack": "Geometric relativist",
+      "stackKey": "quanta-geometric-relativist",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-geometric-relativist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Geometric relativist",
+        "archetype": "Geometric relativist",
+        "aboutMe": "I want the result to survive relabeling and to know when the geometry ceases to be perturbative.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 58,
+              "operational-state": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "physical-state": 44,
+              "operational-state": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 0,
+              "dynamical-account": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "outcome-primitive": 0,
+              "dynamical-account": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 0,
+              "physical-collapse": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "unitary-continuity": 0,
+              "physical-collapse": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": 0,
+              "further-explanation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "emergent-structure": 0,
+              "further-explanation": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 0,
+              "dynamical-explanation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "operational-constraint": 0,
+              "dynamical-explanation": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 20,
+              "hilbert-space-postulate": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "operational-axioms": 15,
+              "hilbert-space-postulate": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 20,
+              "joint-state": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "reduced-state": 15,
+              "joint-state": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 20,
+              "record-emergence": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "observable-correspondence": 15,
+              "record-emergence": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 91,
+              "scattering-amplitudes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-fields": 69,
+              "scattering-amplitudes": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 20,
+              "full-coupling-treatment": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "perturbative-expansion": 15,
+              "full-coupling-treatment": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": -59,
+              "explicit-modes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "effective-fields": -45,
+              "explicit-modes": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 58,
+              "empirical-coefficients": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "theory-matching": 44,
+              "empirical-coefficients": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 58,
+              "observed-convergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "power-counting": 44,
+              "observed-convergence": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 58,
+              "explicit-cutoff": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 44,
+              "explicit-cutoff": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 91,
+              "broken-baseline": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "symmetric-baseline": 69,
+              "broken-baseline": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": 58,
+              "independent-relations": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fit-adequacy": 44,
+              "independent-relations": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": -59,
+              "curvature-start": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-inertial-start": -45,
+              "curvature-start": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": -59,
+              "nonlinear-metric": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "perturbative-metric": -45,
+              "nonlinear-metric": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": -59,
+              "invariant-description": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "coordinate-description": -45,
+              "invariant-description": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 20,
+              "less-ideal-geometry": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exact-symmetry": 15,
+              "less-ideal-geometry": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 91,
+              "local-diagnostic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-horizon": 69,
+              "local-diagnostic": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": -59,
+              "detailed-stress": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-source": -45,
+              "detailed-stress": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": 91,
+              "parametrized-departures": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "specified-alternative": 69,
+              "parametrized-departures": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": 91,
+              "effect-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-first": 69,
+              "effect-first": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 58,
+              "extended-family": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "tight-baseline": 44,
+              "extended-family": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": 20,
+              "separate-probes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "joint-probes": 15,
+              "separate-probes": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 58,
+              "flexible-spectrum": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "compact-spectrum": 44,
+              "flexible-spectrum": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": 58,
+              "systematics-checks": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "new-physics-test": 44,
+              "systematics-checks": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": 58,
+              "foreground-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "restrictive-mask": 44,
+              "foreground-model": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 20,
+              "epoch-separated-fits": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-evolution-fit": 15,
+              "epoch-separated-fits": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": -59,
+              "discriminating-probe": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "precision-probe": -45,
+              "discriminating-probe": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": 20,
+              "constraint-program": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "generative-mechanism": 15,
+              "constraint-program": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": 91,
+              "discrimination": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unification": 69,
+              "discrimination": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": 58,
+              "scale-route": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "microscopic-route": 44,
+              "scale-route": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 91,
+              "scoped-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "broad-model": 69,
+              "scoped-model": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": -59,
+              "formal-equivalence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "observable-agreement": -45,
+              "formal-equivalence": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 91,
+              "heuristic-guide": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mechanism-claim": 69,
+              "heuristic-guide": -47,
+              "intensity": 69
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -45,
+              "measured-case": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": -59,
+              "revisit-premises": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "refine-expansion": -45,
+              "revisit-premises": 68,
+              "intensity": 68
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": 91,
+              "open-discrimination": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "conditional-result": 69,
+              "open-discrimination": -47,
+              "intensity": 69
+            }
+          }
+        }
+      }
+    },
+    "quanta-cosmological-comparator": {
+      "name": "Cosmological comparator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type evaluating conclusions against different probes and model bridges.",
+      "skin": "quantacapades",
+      "stack": "Cosmological comparator",
+      "stackKey": "quanta-cosmological-comparator",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-cosmological-comparator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Cosmological comparator",
+        "archetype": "Cosmological comparator",
+        "aboutMe": "Separate the probes before explaining a parameter tension with new ingredients.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 20,
+              "operational-state": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "physical-state": 16,
+              "operational-state": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 58,
+              "dynamical-account": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "outcome-primitive": 48,
+              "dynamical-account": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 20,
+              "physical-collapse": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "unitary-continuity": 16,
+              "physical-collapse": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": 58,
+              "further-explanation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "emergent-structure": 48,
+              "further-explanation": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 58,
+              "dynamical-explanation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "operational-constraint": 48,
+              "dynamical-explanation": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 20,
+              "hilbert-space-postulate": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "operational-axioms": 16,
+              "hilbert-space-postulate": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 58,
+              "joint-state": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "reduced-state": 48,
+              "joint-state": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 91,
+              "record-emergence": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "observable-correspondence": 75,
+              "record-emergence": -51,
+              "intensity": 75
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 20,
+              "scattering-amplitudes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-fields": 16,
+              "scattering-amplitudes": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 58,
+              "full-coupling-treatment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-expansion": 48,
+              "full-coupling-treatment": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 58,
+              "explicit-modes": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "effective-fields": 48,
+              "explicit-modes": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 20,
+              "empirical-coefficients": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "theory-matching": 16,
+              "empirical-coefficients": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 20,
+              "observed-convergence": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "power-counting": 16,
+              "observed-convergence": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 58,
+              "explicit-cutoff": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 48,
+              "explicit-cutoff": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 58,
+              "broken-baseline": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetric-baseline": 48,
+              "broken-baseline": 16,
+              "intensity": 48
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": -59,
+              "independent-relations": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fit-adequacy": -48,
+              "independent-relations": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 20,
+              "curvature-start": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-inertial-start": 16,
+              "curvature-start": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 20,
+              "nonlinear-metric": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "perturbative-metric": 16,
+              "nonlinear-metric": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 20,
+              "invariant-description": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coordinate-description": 16,
+              "invariant-description": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": -59,
+              "less-ideal-geometry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-symmetry": -48,
+              "less-ideal-geometry": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 91,
+              "local-diagnostic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-horizon": 75,
+              "local-diagnostic": -51,
+              "intensity": 75
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 20,
+              "detailed-stress": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ideal-source": 16,
+              "detailed-stress": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": -59,
+              "parametrized-departures": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "specified-alternative": -48,
+              "parametrized-departures": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": -59,
+              "effect-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "limit-first": -48,
+              "effect-first": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": -59,
+              "extended-family": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tight-baseline": -48,
+              "extended-family": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": -59,
+              "separate-probes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-probes": -48,
+              "separate-probes": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": -59,
+              "flexible-spectrum": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "compact-spectrum": -48,
+              "flexible-spectrum": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": -59,
+              "systematics-checks": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "new-physics-test": -48,
+              "systematics-checks": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": -59,
+              "foreground-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "restrictive-mask": -48,
+              "foreground-model": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": -59,
+              "epoch-separated-fits": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-evolution-fit": -48,
+              "epoch-separated-fits": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": -59,
+              "discriminating-probe": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "precision-probe": -48,
+              "discriminating-probe": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": -59,
+              "constraint-program": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "generative-mechanism": -48,
+              "constraint-program": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -48,
+              "discrimination": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": 20,
+              "scale-route": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "microscopic-route": 16,
+              "scale-route": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": -59,
+              "scoped-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "broad-model": -48,
+              "scoped-model": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": 91,
+              "formal-equivalence": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "observable-agreement": 75,
+              "formal-equivalence": -51,
+              "intensity": 75
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 20,
+              "heuristic-guide": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanism-claim": 16,
+              "heuristic-guide": 47,
+              "intensity": 47
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -48,
+              "measured-case": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": -59,
+              "revisit-premises": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "refine-expansion": -48,
+              "revisit-premises": 73,
+              "intensity": 73
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": -59,
+              "open-discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-result": -48,
+              "open-discrimination": 73,
+              "intensity": 73
+            }
+          }
+        }
+      }
+    },
+    "quanta-phenomenologist": {
+      "name": "Phenomenologist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type deriving scoped predictions and experimental discriminators without settling the full theory.",
+      "skin": "quantacapades",
+      "stack": "Phenomenologist",
+      "stackKey": "quanta-phenomenologist",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-phenomenologist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Phenomenologist",
+        "archetype": "Phenomenologist",
+        "aboutMe": "I start at the observable, calculate the controlled terms, and ask what would discriminate between alternatives.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 20,
+              "operational-state": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "physical-state": 16,
+              "operational-state": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 58,
+              "dynamical-account": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "outcome-primitive": 46,
+              "dynamical-account": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 20,
+              "physical-collapse": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "unitary-continuity": 16,
+              "physical-collapse": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": -59,
+              "further-explanation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "emergent-structure": -47,
+              "further-explanation": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 91,
+              "dynamical-explanation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-constraint": 72,
+              "dynamical-explanation": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 91,
+              "hilbert-space-postulate": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-axioms": 72,
+              "hilbert-space-postulate": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 91,
+              "joint-state": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduced-state": 72,
+              "joint-state": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 58,
+              "record-emergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "observable-correspondence": 46,
+              "record-emergence": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": -59,
+              "scattering-amplitudes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-fields": -47,
+              "scattering-amplitudes": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 91,
+              "full-coupling-treatment": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "perturbative-expansion": 72,
+              "full-coupling-treatment": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": -59,
+              "explicit-modes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "effective-fields": -47,
+              "explicit-modes": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": -59,
+              "empirical-coefficients": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "theory-matching": -47,
+              "empirical-coefficients": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": -59,
+              "observed-convergence": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "power-counting": -47,
+              "observed-convergence": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": -59,
+              "explicit-cutoff": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": -47,
+              "explicit-cutoff": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 91,
+              "broken-baseline": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "symmetric-baseline": 72,
+              "broken-baseline": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": -59,
+              "independent-relations": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fit-adequacy": -47,
+              "independent-relations": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 58,
+              "curvature-start": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-inertial-start": 46,
+              "curvature-start": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 91,
+              "nonlinear-metric": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "perturbative-metric": 72,
+              "nonlinear-metric": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": -59,
+              "invariant-description": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "coordinate-description": -47,
+              "invariant-description": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 20,
+              "less-ideal-geometry": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exact-symmetry": 16,
+              "less-ideal-geometry": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 20,
+              "local-diagnostic": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-horizon": 16,
+              "local-diagnostic": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 58,
+              "detailed-stress": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ideal-source": 46,
+              "detailed-stress": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": -59,
+              "parametrized-departures": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "specified-alternative": -47,
+              "parametrized-departures": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": -59,
+              "effect-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "limit-first": -47,
+              "effect-first": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 91,
+              "extended-family": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "tight-baseline": 72,
+              "extended-family": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": 91,
+              "separate-probes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "joint-probes": 72,
+              "separate-probes": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 91,
+              "flexible-spectrum": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "compact-spectrum": 72,
+              "flexible-spectrum": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": -59,
+              "systematics-checks": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "new-physics-test": -47,
+              "systematics-checks": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": 58,
+              "foreground-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "restrictive-mask": 46,
+              "foreground-model": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 20,
+              "epoch-separated-fits": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-evolution-fit": 16,
+              "epoch-separated-fits": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": -59,
+              "discriminating-probe": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "precision-probe": -47,
+              "discriminating-probe": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": -59,
+              "constraint-program": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "generative-mechanism": -47,
+              "constraint-program": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -47,
+              "discrimination": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": 91,
+              "scale-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "microscopic-route": 72,
+              "scale-route": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 20,
+              "scoped-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "broad-model": 16,
+              "scoped-model": 45,
+              "intensity": 45
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": 91,
+              "formal-equivalence": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "observable-agreement": 72,
+              "formal-equivalence": -49,
+              "intensity": 72
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 58,
+              "heuristic-guide": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "mechanism-claim": 46,
+              "heuristic-guide": 15,
+              "intensity": 46
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -47,
+              "measured-case": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": -59,
+              "revisit-premises": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "refine-expansion": -47,
+              "revisit-premises": 70,
+              "intensity": 70
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": 91,
+              "open-discrimination": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "conditional-result": 72,
+              "open-discrimination": -49,
+              "intensity": 72
+            }
+          }
+        }
+      }
+    },
+    "quanta-fara-at-the-tabletop-seminar": {
+      "name": "Fara at the tabletop seminar",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional research student comparing interpretations against a Bell-test paper.",
+      "skin": "quantacapades",
+      "stack": "Fara at the tabletop seminar",
+      "stackKey": "quanta-fara-at-the-tabletop-seminar",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-fara-at-the-tabletop-seminar.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Fara at the tabletop seminar",
+        "archetype": "",
+        "aboutMe": "I can describe the correlation constraint while keeping separate what it says about any particular interpretation.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": -59,
+              "operational-state": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "physical-state": -41,
+              "operational-state": 62,
+              "intensity": 62
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 91,
+              "dynamical-account": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "outcome-primitive": 64,
+              "dynamical-account": -43,
+              "intensity": 64
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": -59,
+              "physical-collapse": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unitary-continuity": -41,
+              "physical-collapse": 62,
+              "intensity": 62
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": -59,
+              "further-explanation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "emergent-structure": -41,
+              "further-explanation": 62,
+              "intensity": 62
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 91,
+              "dynamical-explanation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-constraint": 64,
+              "dynamical-explanation": -43,
+              "intensity": 64
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 91,
+              "hilbert-space-postulate": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-axioms": 64,
+              "hilbert-space-postulate": -43,
+              "intensity": 64
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 91,
+              "joint-state": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduced-state": 64,
+              "joint-state": -43,
+              "intensity": 64
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 58,
+              "record-emergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "observable-correspondence": 41,
+              "record-emergence": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 20,
+              "scattering-amplitudes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-fields": 14,
+              "scattering-amplitudes": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 58,
+              "full-coupling-treatment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-expansion": 41,
+              "full-coupling-treatment": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 58,
+              "explicit-modes": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "effective-fields": 41,
+              "explicit-modes": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 20,
+              "empirical-coefficients": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "theory-matching": 14,
+              "empirical-coefficients": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 58,
+              "observed-convergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "power-counting": 41,
+              "observed-convergence": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 20,
+              "explicit-cutoff": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 14,
+              "explicit-cutoff": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 58,
+              "broken-baseline": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "symmetric-baseline": 41,
+              "broken-baseline": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": 58,
+              "independent-relations": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fit-adequacy": 41,
+              "independent-relations": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 0,
+              "curvature-start": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-inertial-start": 0,
+              "curvature-start": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 0,
+              "nonlinear-metric": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "perturbative-metric": 0,
+              "nonlinear-metric": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 58,
+              "invariant-description": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "coordinate-description": 41,
+              "invariant-description": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 0,
+              "less-ideal-geometry": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "exact-symmetry": 0,
+              "less-ideal-geometry": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 0,
+              "local-diagnostic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "global-horizon": 0,
+              "local-diagnostic": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 0,
+              "detailed-stress": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ideal-source": 0,
+              "detailed-stress": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": 20,
+              "parametrized-departures": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "specified-alternative": 14,
+              "parametrized-departures": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": 58,
+              "effect-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "limit-first": 41,
+              "effect-first": 13,
+              "intensity": 41
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 0,
+              "extended-family": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "tight-baseline": 0,
+              "extended-family": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": 0,
+              "separate-probes": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "joint-probes": 0,
+              "separate-probes": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 0,
+              "flexible-spectrum": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "compact-spectrum": 0,
+              "flexible-spectrum": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": 0,
+              "systematics-checks": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "new-physics-test": 0,
+              "systematics-checks": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": 0,
+              "foreground-model": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "restrictive-mask": 0,
+              "foreground-model": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": 0,
+              "epoch-separated-fits": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-evolution-fit": 0,
+              "epoch-separated-fits": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": 0,
+              "discriminating-probe": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "precision-probe": 0,
+              "discriminating-probe": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": 0,
+              "constraint-program": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "generative-mechanism": 0,
+              "constraint-program": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -41,
+              "discrimination": 62,
+              "intensity": 62
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": 20,
+              "scale-route": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "microscopic-route": 14,
+              "scale-route": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 20,
+              "scoped-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "broad-model": 14,
+              "scoped-model": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": 91,
+              "formal-equivalence": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "observable-agreement": 64,
+              "formal-equivalence": -43,
+              "intensity": 64
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 20,
+              "heuristic-guide": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanism-claim": 14,
+              "heuristic-guide": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -41,
+              "measured-case": 62,
+              "intensity": 62
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": 20,
+              "revisit-premises": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "refine-expansion": 14,
+              "revisit-premises": 40,
+              "intensity": 40
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": -59,
+              "open-discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-result": -41,
+              "open-discrimination": 62,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    },
+    "quanta-leo-on-the-shared-inference-team": {
+      "name": "Leo on the shared inference team",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional trainee checking an early-to-late cosmology comparison.",
+      "skin": "quantacapades",
+      "stack": "Leo on the shared inference team",
+      "stackKey": "quanta-leo-on-the-shared-inference-team",
+      "date": "2026",
+      "emblem": "images/emblems/quanta-leo-on-the-shared-inference-team.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Leo on the shared inference team",
+        "archetype": "",
+        "aboutMe": "I want the baseline for reference and the separate probe fits for the discrepancy.",
+        "skin": "quantacapades",
+        "ratings": {
+          "quanta0001": {
+            "advocacy": {
+              "physical-state": 0,
+              "operational-state": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "physical-state": 0,
+              "operational-state": 0,
+              "intensity": 0
+            }
+          },
+          "quanta0002": {
+            "advocacy": {
+              "outcome-primitive": 58,
+              "dynamical-account": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "outcome-primitive": 44,
+              "dynamical-account": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0003": {
+            "advocacy": {
+              "unitary-continuity": 20,
+              "physical-collapse": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "unitary-continuity": 15,
+              "physical-collapse": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0004": {
+            "advocacy": {
+              "emergent-structure": 58,
+              "further-explanation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "emergent-structure": 44,
+              "further-explanation": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0005": {
+            "advocacy": {
+              "operational-constraint": 91,
+              "dynamical-explanation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "operational-constraint": 68,
+              "dynamical-explanation": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0006": {
+            "advocacy": {
+              "operational-axioms": 20,
+              "hilbert-space-postulate": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "operational-axioms": 15,
+              "hilbert-space-postulate": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0007": {
+            "advocacy": {
+              "reduced-state": 58,
+              "joint-state": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "reduced-state": 44,
+              "joint-state": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0008": {
+            "advocacy": {
+              "observable-correspondence": 58,
+              "record-emergence": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "observable-correspondence": 44,
+              "record-emergence": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0009": {
+            "advocacy": {
+              "local-fields": 20,
+              "scattering-amplitudes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-fields": 15,
+              "scattering-amplitudes": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0010": {
+            "advocacy": {
+              "perturbative-expansion": 58,
+              "full-coupling-treatment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "perturbative-expansion": 44,
+              "full-coupling-treatment": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0011": {
+            "advocacy": {
+              "effective-fields": 58,
+              "explicit-modes": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "effective-fields": 44,
+              "explicit-modes": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0012": {
+            "advocacy": {
+              "theory-matching": 20,
+              "empirical-coefficients": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "theory-matching": 15,
+              "empirical-coefficients": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0013": {
+            "advocacy": {
+              "power-counting": 20,
+              "observed-convergence": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "power-counting": 15,
+              "observed-convergence": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0014": {
+            "advocacy": {
+              "symmetry-preserving-regulator": 20,
+              "explicit-cutoff": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "symmetry-preserving-regulator": 15,
+              "explicit-cutoff": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0015": {
+            "advocacy": {
+              "symmetric-baseline": 20,
+              "broken-baseline": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "symmetric-baseline": 15,
+              "broken-baseline": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0016": {
+            "advocacy": {
+              "fit-adequacy": -59,
+              "independent-relations": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fit-adequacy": -44,
+              "independent-relations": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0017": {
+            "advocacy": {
+              "local-inertial-start": 58,
+              "curvature-start": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-inertial-start": 44,
+              "curvature-start": 14,
+              "intensity": 44
+            }
+          },
+          "quanta0018": {
+            "advocacy": {
+              "perturbative-metric": 91,
+              "nonlinear-metric": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "perturbative-metric": 68,
+              "nonlinear-metric": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0019": {
+            "advocacy": {
+              "coordinate-description": 20,
+              "invariant-description": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coordinate-description": 15,
+              "invariant-description": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0020": {
+            "advocacy": {
+              "exact-symmetry": 91,
+              "less-ideal-geometry": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exact-symmetry": 68,
+              "less-ideal-geometry": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0021": {
+            "advocacy": {
+              "global-horizon": 20,
+              "local-diagnostic": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-horizon": 15,
+              "local-diagnostic": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0022": {
+            "advocacy": {
+              "ideal-source": 91,
+              "detailed-stress": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "ideal-source": 68,
+              "detailed-stress": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0023": {
+            "advocacy": {
+              "specified-alternative": 20,
+              "parametrized-departures": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "specified-alternative": 15,
+              "parametrized-departures": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0024": {
+            "advocacy": {
+              "limit-first": -59,
+              "effect-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "limit-first": -44,
+              "effect-first": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0025": {
+            "advocacy": {
+              "tight-baseline": 91,
+              "extended-family": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "tight-baseline": 68,
+              "extended-family": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0026": {
+            "advocacy": {
+              "joint-probes": -59,
+              "separate-probes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-probes": -44,
+              "separate-probes": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0027": {
+            "advocacy": {
+              "compact-spectrum": 91,
+              "flexible-spectrum": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "compact-spectrum": 68,
+              "flexible-spectrum": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0028": {
+            "advocacy": {
+              "new-physics-test": 20,
+              "systematics-checks": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "new-physics-test": 15,
+              "systematics-checks": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0029": {
+            "advocacy": {
+              "restrictive-mask": -59,
+              "foreground-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "restrictive-mask": -44,
+              "foreground-model": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0030": {
+            "advocacy": {
+              "shared-evolution-fit": -59,
+              "epoch-separated-fits": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-evolution-fit": -44,
+              "epoch-separated-fits": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0031": {
+            "advocacy": {
+              "precision-probe": -59,
+              "discriminating-probe": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "precision-probe": -44,
+              "discriminating-probe": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0032": {
+            "advocacy": {
+              "generative-mechanism": 91,
+              "constraint-program": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "generative-mechanism": 68,
+              "constraint-program": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0033": {
+            "advocacy": {
+              "unification": -59,
+              "discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unification": -44,
+              "discrimination": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0034": {
+            "advocacy": {
+              "microscopic-route": -59,
+              "scale-route": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "microscopic-route": -44,
+              "scale-route": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0035": {
+            "advocacy": {
+              "broad-model": 20,
+              "scoped-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "broad-model": 15,
+              "scoped-model": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0036": {
+            "advocacy": {
+              "observable-agreement": 91,
+              "formal-equivalence": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "observable-agreement": 68,
+              "formal-equivalence": -46,
+              "intensity": 68
+            }
+          },
+          "quanta0037": {
+            "advocacy": {
+              "mechanism-claim": 20,
+              "heuristic-guide": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanism-claim": 15,
+              "heuristic-guide": 43,
+              "intensity": 43
+            }
+          },
+          "quanta0038": {
+            "advocacy": {
+              "exact-case": -59,
+              "measured-case": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exact-case": -44,
+              "measured-case": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0039": {
+            "advocacy": {
+              "refine-expansion": -59,
+              "revisit-premises": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "refine-expansion": -44,
+              "revisit-premises": 67,
+              "intensity": 67
+            }
+          },
+          "quanta0040": {
+            "advocacy": {
+              "conditional-result": -59,
+              "open-discrimination": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-result": -44,
+              "open-discrimination": 67,
+              "intensity": 67
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a conversation that distinguishes theoretical formalism, interpretation and empirical tests.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a conversation that distinguishes theoretical formalism, interpretation and empirical tests using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

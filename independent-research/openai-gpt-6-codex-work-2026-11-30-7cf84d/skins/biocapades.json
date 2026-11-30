@@ -1,0 +1,5473 @@
+{
+  "name": "Biocapades",
+  "skin": "biocapades",
+  "domain": "Evolution, heredity and living systems",
+  "meter": "emphasis",
+  "about": "Explore how biologists choose explanatory scales, evidence and useful boundaries around living systems.",
+  "categories": [
+    {
+      "id": "cat-living-boundaries",
+      "name": "Living boundaries",
+      "topics": [
+        {
+          "id": "bio0001",
+          "name": "Operational life criterion",
+          "question": "What criterion should guide a comparison at the boundary of life?",
+          "poles": [
+            {
+              "key": "cellular-autonomy",
+              "label": "Cellular autonomy (bounded maintenance)"
+            },
+            {
+              "key": "evolving-lineage",
+              "label": "Evolving lineage (heritable change)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What criterion should guide a comparison at the boundary of life?",
+            "poles": [
+              {
+                "label": "Cellular autonomy (bounded maintenance)",
+                "text": "Look first for a bounded system that maintains its organization."
+              },
+              {
+                "label": "Evolving lineage (heritable change)",
+                "text": "Look first for populations capable of inherited change across generations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0001",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0002",
+          "name": "Organizational unit",
+          "question": "When studying a closely integrated association, where should the explanation begin?",
+          "poles": [
+            {
+              "key": "constituent",
+              "label": "Constituent (member first)"
+            },
+            {
+              "key": "association",
+              "label": "Association (integrated whole)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When studying a closely integrated association, where should the explanation begin?",
+            "poles": [
+              {
+                "label": "Constituent (member first)",
+                "text": "Trace each member's functions separately before describing the whole."
+              },
+              {
+                "label": "Association (integrated whole)",
+                "text": "Start with stable functions that arise from interactions among members."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0002",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0003",
+          "name": "Life stage boundary",
+          "question": "Should temporary dormancy be interpreted from current function or from continuity across stages?",
+          "poles": [
+            {
+              "key": "current-function",
+              "label": "Current function (activity now)"
+            },
+            {
+              "key": "lifecycle-continuity",
+              "label": "Lifecycle continuity (persistence through stages)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should temporary dormancy be interpreted from current function or from continuity across stages?",
+            "poles": [
+              {
+                "label": "Current function (activity now)",
+                "text": "Describe what the organism actively maintains at the observed stage."
+              },
+              {
+                "label": "Lifecycle continuity (persistence through stages)",
+                "text": "Use the relation among active, dormant and reactivated stages."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0003",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0004",
+          "name": "Reproductive scope",
+          "question": "At what level should reproduction be assessed when describing life?",
+          "poles": [
+            {
+              "key": "individual-process",
+              "label": "Individual process (local accounting)"
+            },
+            {
+              "key": "lineage-capacity",
+              "label": "Lineage capacity (cross-generation accounting)"
+            }
+          ],
+          "hovertip": {
+            "issue": "At what level should reproduction be assessed when describing life?",
+            "poles": [
+              {
+                "label": "Individual process (local accounting)",
+                "text": "Record reproductive capacity where it occurs in individuals."
+              },
+              {
+                "label": "Lineage capacity (cross-generation accounting)",
+                "text": "Apply reproductive persistence to the lineage rather than every member."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0004",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0005",
+          "name": "Homeostatic emphasis",
+          "question": "When comparing living systems, should stable outcomes or compensatory responses lead?",
+          "poles": [
+            {
+              "key": "stability",
+              "label": "Stability (observable range)"
+            },
+            {
+              "key": "regulation",
+              "label": "Regulation (response to change)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When comparing living systems, should stable outcomes or compensatory responses lead?",
+            "poles": [
+              {
+                "label": "Stability (observable range)",
+                "text": "Describe the range within which an organism maintains a condition."
+              },
+              {
+                "label": "Regulation (response to change)",
+                "text": "Examine how the organism adjusts as conditions vary."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0005",
+          "archetype": "bio-boundary-pluralist"
+        }
+      ]
+    },
+    {
+      "id": "cat-inheritance",
+      "name": "Inheritance",
+      "topics": [
+        {
+          "id": "bio0006",
+          "name": "Segregation baseline",
+          "question": "Should a family resemblance study begin with discrete inheritance or aggregate resemblance?",
+          "poles": [
+            {
+              "key": "discrete-model",
+              "label": "Discrete model (segregating factors)"
+            },
+            {
+              "key": "aggregate-model",
+              "label": "Aggregate model (trait distribution)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a family resemblance study begin with discrete inheritance or aggregate resemblance?",
+            "poles": [
+              {
+                "label": "Discrete model (segregating factors)",
+                "text": "Start with a tractable hypothesis about discrete inherited factors."
+              },
+              {
+                "label": "Aggregate model (trait distribution)",
+                "text": "Compare distributions of resemblance before identifying discrete factors."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0006",
+          "archetype": "bio-inheritance-modeler"
+        },
+        {
+          "id": "bio0007",
+          "name": "Independent assortment",
+          "question": "When comparing transmission of two traits, what should be the starting hypothesis?",
+          "poles": [
+            {
+              "key": "independent-baseline",
+              "label": "Independent baseline (separable transmission)"
+            },
+            {
+              "key": "linked-transmission",
+              "label": "Linked transmission (joint inheritance)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When comparing transmission of two traits, what should be the starting hypothesis?",
+            "poles": [
+              {
+                "label": "Independent baseline (separable transmission)",
+                "text": "Start by checking whether joint outcomes follow independent assortment."
+              },
+              {
+                "label": "Linked transmission (joint inheritance)",
+                "text": "Start by allowing the inherited factors to travel together more often than expected independently."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0007",
+          "archetype": "bio-inheritance-modeler"
+        },
+        {
+          "id": "bio0008",
+          "name": "Trait description",
+          "question": "Should classes or continuous measures take priority when both are workable?",
+          "poles": [
+            {
+              "key": "classes",
+              "label": "Classes (clear categories)"
+            },
+            {
+              "key": "continuum",
+              "label": "Continuum (graded measurements)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should classes or continuous measures take priority when both are workable?",
+            "poles": [
+              {
+                "label": "Classes (clear categories)",
+                "text": "Define a small number of repeatable trait categories."
+              },
+              {
+                "label": "Continuum (graded measurements)",
+                "text": "Record a graded measure and retain its distribution."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0008",
+          "archetype": "bio-inheritance-modeler"
+        },
+        {
+          "id": "bio0009",
+          "name": "Environmental context",
+          "question": "Should a trait comparison prioritize common conditions or naturally variable settings?",
+          "poles": [
+            {
+              "key": "common-conditions",
+              "label": "Common conditions (controlled comparison)"
+            },
+            {
+              "key": "natural-settings",
+              "label": "Natural settings (field variation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a trait comparison prioritize common conditions or naturally variable settings?",
+            "poles": [
+              {
+                "label": "Common conditions (controlled comparison)",
+                "text": "Compare trait expression in a shared setting where feasible."
+              },
+              {
+                "label": "Natural settings (field variation)",
+                "text": "Compare expression across the environments populations actually experience."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0009",
+          "archetype": "bio-inheritance-modeler"
+        },
+        {
+          "id": "bio0010",
+          "name": "Genotype or phenotype first",
+          "question": "Which description should organize initial evidence about heritable variation?",
+          "poles": [
+            {
+              "key": "inherited-variation",
+              "label": "Inherited variation (genotype focus)"
+            },
+            {
+              "key": "expressed-variation",
+              "label": "Expressed variation (phenotype focus)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which description should organize initial evidence about heritable variation?",
+            "poles": [
+              {
+                "label": "Inherited variation (genotype focus)",
+                "text": "Begin with documented inherited differences."
+              },
+              {
+                "label": "Expressed variation (phenotype focus)",
+                "text": "Begin with properties organisms express in a specified context."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0010",
+          "archetype": "bio-inheritance-modeler"
+        }
+      ]
+    },
+    {
+      "id": "cat-population-processes",
+      "name": "Population processes",
+      "topics": [
+        {
+          "id": "bio0011",
+          "name": "Change baseline",
+          "question": "How should a researcher begin interpreting an allele-frequency shift?",
+          "poles": [
+            {
+              "key": "null-first",
+              "label": "Null first (check sampling)"
+            },
+            {
+              "key": "mechanism-first",
+              "label": "Mechanism first (test a prediction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a researcher begin interpreting an allele-frequency shift?",
+            "poles": [
+              {
+                "label": "Null first (check sampling)",
+                "text": "Compare the shift with plausible sampling variability and baseline assumptions."
+              },
+              {
+                "label": "Mechanism first (test a prediction)",
+                "text": "Begin from a documented ecological contrast with a directional prediction."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0011",
+          "archetype": "bio-population-mechanist"
+        },
+        {
+          "id": "bio0012",
+          "name": "Bottleneck interpretation",
+          "question": "What should have priority after abrupt population decline?",
+          "poles": [
+            {
+              "key": "survivor-sampling",
+              "label": "Survivor sampling (chance emphasis)"
+            },
+            {
+              "key": "selective-survival",
+              "label": "Selective survival (trait emphasis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should have priority after abrupt population decline?",
+            "poles": [
+              {
+                "label": "Survivor sampling (chance emphasis)",
+                "text": "Compare composition with variation expected from a smaller set of survivors."
+              },
+              {
+                "label": "Selective survival (trait emphasis)",
+                "text": "Test whether traits were consistently linked to survival through the decline."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0012",
+          "archetype": "bio-population-mechanist"
+        },
+        {
+          "id": "bio0013",
+          "name": "Migration and local change",
+          "question": "What should lead when comparing nearby populations with changing traits?",
+          "poles": [
+            {
+              "key": "connectivity",
+              "label": "Connectivity (movement emphasis)"
+            },
+            {
+              "key": "local-fitness",
+              "label": "Local fitness (context emphasis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should lead when comparing nearby populations with changing traits?",
+            "poles": [
+              {
+                "label": "Connectivity (movement emphasis)",
+                "text": "Study whether exchange among populations accounts for convergence."
+              },
+              {
+                "label": "Local fitness (context emphasis)",
+                "text": "Test if the local trait distribution tracks differences in success among environments."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0013",
+          "archetype": "bio-population-mechanist"
+        },
+        {
+          "id": "bio0014",
+          "name": "Mating patterns",
+          "question": "Should mating outcomes be interpreted first as variable opportunity or selective pairing?",
+          "poles": [
+            {
+              "key": "exposure",
+              "label": "Exposure (encounter structure)"
+            },
+            {
+              "key": "assortment",
+              "label": "Assortment (nonrandom pairing)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should mating outcomes be interpreted first as variable opportunity or selective pairing?",
+            "poles": [
+              {
+                "label": "Exposure (encounter structure)",
+                "text": "Model partner availability and encounters first."
+              },
+              {
+                "label": "Assortment (nonrandom pairing)",
+                "text": "Investigate whether some pairings occur more often than chance conditional on encounters."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0014",
+          "archetype": "bio-population-mechanist"
+        },
+        {
+          "id": "bio0015",
+          "name": "Rare variant changes",
+          "question": "Should fluctuations in a rare inherited variant be interpreted from counts or relative success?",
+          "poles": [
+            {
+              "key": "counts",
+              "label": "Counts (sampling sensitivity)"
+            },
+            {
+              "key": "performance",
+              "label": "Performance (trait consequence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should fluctuations in a rare inherited variant be interpreted from counts or relative success?",
+            "poles": [
+              {
+                "label": "Counts (sampling sensitivity)",
+                "text": "Start with uncertainty from small counts."
+              },
+              {
+                "label": "Performance (trait consequence)",
+                "text": "Use a specific hypothesis about relative outcomes for carriers in context."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0015",
+          "archetype": "bio-population-mechanist"
+        }
+      ]
+    },
+    {
+      "id": "cat-adaptation-and-constraints",
+      "name": "Adaptation and constraints",
+      "topics": [
+        {
+          "id": "bio0016",
+          "name": "Fitness measurement",
+          "question": "Should a study prioritize one outcome or a composite trajectory of reproductive contribution?",
+          "poles": [
+            {
+              "key": "component-outcome",
+              "label": "Component outcome (focused measure)"
+            },
+            {
+              "key": "lifetime-trajectory",
+              "label": "Lifetime trajectory (combined contribution)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a study prioritize one outcome or a composite trajectory of reproductive contribution?",
+            "poles": [
+              {
+                "label": "Component outcome (focused measure)",
+                "text": "Measure a separately identified component such as survival."
+              },
+              {
+                "label": "Lifetime trajectory (combined contribution)",
+                "text": "Follow contributions through multiple stages where data permit."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0016",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0017",
+          "name": "Adaptation inference",
+          "question": "Should a functional fit be investigated from current benefit or historical origin?",
+          "poles": [
+            {
+              "key": "current-effect",
+              "label": "Current effect (present function)"
+            },
+            {
+              "key": "historical-test",
+              "label": "Historical test (origin reconstruction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a functional fit be investigated from current benefit or historical origin?",
+            "poles": [
+              {
+                "label": "Current effect (present function)",
+                "text": "Ask how the feature affects outcomes in current settings."
+              },
+              {
+                "label": "Historical test (origin reconstruction)",
+                "text": "Ask whether the feature arose in the context now proposed to explain it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0017",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0018",
+          "name": "Environmental time scale",
+          "question": "What time horizon should guide a prediction of trait change?",
+          "poles": [
+            {
+              "key": "immediate-conditions",
+              "label": "Immediate conditions (short horizon)"
+            },
+            {
+              "key": "variable-history",
+              "label": "Variable history (long horizon)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What time horizon should guide a prediction of trait change?",
+            "poles": [
+              {
+                "label": "Immediate conditions (short horizon)",
+                "text": "Predict near-term change from current trait–environment relations."
+              },
+              {
+                "label": "Variable history (long horizon)",
+                "text": "Track how different conditions alter selection over time."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0018",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0019",
+          "name": "Trade-off hypotheses",
+          "question": "Should the starting hypothesis focus on a single bottleneck or opposing trait effects?",
+          "poles": [
+            {
+              "key": "bottleneck",
+              "label": "Bottleneck (dominant limitation)"
+            },
+            {
+              "key": "trade-offs",
+              "label": "Trade-offs (multiple components)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the starting hypothesis focus on a single bottleneck or opposing trait effects?",
+            "poles": [
+              {
+                "label": "Bottleneck (dominant limitation)",
+                "text": "Start with the component most likely to limit successful reproduction in context."
+              },
+              {
+                "label": "Trade-offs (multiple components)",
+                "text": "Model competing contributions before summarizing the trait’s value."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0019",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0020",
+          "name": "Convergence explanation",
+          "question": "When unrelated organisms share a feature, what should lead interpretation?",
+          "poles": [
+            {
+              "key": "shared-pressures",
+              "label": "Shared pressures (function first)"
+            },
+            {
+              "key": "different-routes",
+              "label": "Different routes (history first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When unrelated organisms share a feature, what should lead interpretation?",
+            "poles": [
+              {
+                "label": "Shared pressures (function first)",
+                "text": "Investigate whether similar environments favor similar outcomes."
+              },
+              {
+                "label": "Different routes (history first)",
+                "text": "Investigate which inherited structures were modified in each lineage."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0020",
+          "archetype": "bio-field-ecologist"
+        }
+      ]
+    },
+    {
+      "id": "cat-species-boundaries",
+      "name": "Species boundaries",
+      "topics": [
+        {
+          "id": "bio0021",
+          "name": "Living sexual populations",
+          "question": "Should classification give priority to reproduction or independently evolving lineages?",
+          "poles": [
+            {
+              "key": "reproductive-criterion",
+              "label": "Reproductive criterion (interbreeding boundary)"
+            },
+            {
+              "key": "lineage-criterion",
+              "label": "Lineage criterion (independent history)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should classification give priority to reproduction or independently evolving lineages?",
+            "poles": [
+              {
+                "label": "Reproductive criterion (interbreeding boundary)",
+                "text": "Prioritize whether populations exchange genes through successful reproduction in nature."
+              },
+              {
+                "label": "Lineage criterion (independent history)",
+                "text": "Prioritize durable evidence of separately evolving populations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0021",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0022",
+          "name": "Geographic isolation",
+          "question": "In physically separated populations, should divergence or contact evidence lead?",
+          "poles": [
+            {
+              "key": "divergence-during-separation",
+              "label": "Divergence during separation (historical evidence)"
+            },
+            {
+              "key": "contact-behavior",
+              "label": "Contact behavior (boundary persistence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "In physically separated populations, should divergence or contact evidence lead?",
+            "poles": [
+              {
+                "label": "Divergence during separation (historical evidence)",
+                "text": "Use consistent differences across separated populations to formulate a split hypothesis."
+              },
+              {
+                "label": "Contact behavior (boundary persistence)",
+                "text": "Prioritize whether differences persist where populations meet."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0022",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0023",
+          "name": "Reproductive barriers",
+          "question": "When reduced exchange is observed, should early or late barriers organize evidence?",
+          "poles": [
+            {
+              "key": "before-fertilization",
+              "label": "Before fertilization (early boundary)"
+            },
+            {
+              "key": "after-fertilization",
+              "label": "After fertilization (late boundary)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When reduced exchange is observed, should early or late barriers organize evidence?",
+            "poles": [
+              {
+                "label": "Before fertilization (early boundary)",
+                "text": "Look first at habitat use, timing or mating behavior that affects encounter and fertilization."
+              },
+              {
+                "label": "After fertilization (late boundary)",
+                "text": "Examine hybrid viability or reproduction where evidence is available."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0023",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0024",
+          "name": "Hybrid boundary cases",
+          "question": "Should hybrid descendants be treated as boundary noise or possible lineage founders?",
+          "poles": [
+            {
+              "key": "ongoing-exchange",
+              "label": "Ongoing exchange (boundary permeability)"
+            },
+            {
+              "key": "new-lineage",
+              "label": "New lineage (independent trajectory)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should hybrid descendants be treated as boundary noise or possible lineage founders?",
+            "poles": [
+              {
+                "label": "Ongoing exchange (boundary permeability)",
+                "text": "Interpret repeated crossings as evidence about gene exchange between established populations."
+              },
+              {
+                "label": "New lineage (independent trajectory)",
+                "text": "Test whether hybrid descendants form a durable isolated population."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0024",
+          "archetype": "bio-boundary-pluralist"
+        },
+        {
+          "id": "bio0025",
+          "name": "Radiation in islands",
+          "question": "Should a set of related island forms be explained from colonization sequence or ecological contrasts?",
+          "poles": [
+            {
+              "key": "colonization-sequence",
+              "label": "Colonization sequence (historical opportunity)"
+            },
+            {
+              "key": "ecological-contrasts",
+              "label": "Ecological contrasts (local opportunity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a set of related island forms be explained from colonization sequence or ecological contrasts?",
+            "poles": [
+              {
+                "label": "Colonization sequence (historical opportunity)",
+                "text": "Reconstruct when and where related populations became established."
+              },
+              {
+                "label": "Ecological contrasts (local opportunity)",
+                "text": "Compare traits with resource and habitat differences among sites."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0025",
+          "archetype": "bio-boundary-pluralist"
+        }
+      ]
+    },
+    {
+      "id": "cat-reading-evolutionary-evidence",
+      "name": "Reading evolutionary evidence",
+      "topics": [
+        {
+          "id": "bio0026",
+          "name": "Chronology or similarity",
+          "question": "What evidence should lead when fossils and living traits tell different partial stories?",
+          "poles": [
+            {
+              "key": "chronology",
+              "label": "Chronology (sequence through time)"
+            },
+            {
+              "key": "character-comparison",
+              "label": "Character comparison (descent signals)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What evidence should lead when fossils and living traits tell different partial stories?",
+            "poles": [
+              {
+                "label": "Chronology (sequence through time)",
+                "text": "Use documented succession and dates as the first constraint."
+              },
+              {
+                "label": "Character comparison (descent signals)",
+                "text": "Use character similarities with an explicit homology account."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0026",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0027",
+          "name": "Anatomical or molecular characters",
+          "question": "Which character source should be emphasized in a poorly resolved branch?",
+          "poles": [
+            {
+              "key": "anatomical",
+              "label": "Anatomical (observable organization)"
+            },
+            {
+              "key": "molecular",
+              "label": "Molecular (sequence comparisons)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which character source should be emphasized in a poorly resolved branch?",
+            "poles": [
+              {
+                "label": "Anatomical (observable organization)",
+                "text": "Start with defensibly comparable structures."
+              },
+              {
+                "label": "Molecular (sequence comparisons)",
+                "text": "Use comparable sequence characters where available."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0027",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0028",
+          "name": "Homology test",
+          "question": "Should similarity be assessed first from position or from developmental history?",
+          "poles": [
+            {
+              "key": "structural-position",
+              "label": "Structural position (relative arrangement)"
+            },
+            {
+              "key": "developmental-origin",
+              "label": "Developmental origin (formation history)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should similarity be assessed first from position or from developmental history?",
+            "poles": [
+              {
+                "label": "Structural position (relative arrangement)",
+                "text": "Compare relationships to adjacent structures and larger body plan."
+              },
+              {
+                "label": "Developmental origin (formation history)",
+                "text": "Use evidence of how structures arise during development."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0028",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0029",
+          "name": "Missing fossils",
+          "question": "How should a major fossil gap be displayed in an evolutionary account?",
+          "poles": [
+            {
+              "key": "conservative-bounds",
+              "label": "Conservative bounds (direct record)"
+            },
+            {
+              "key": "modeled-range",
+              "label": "Modeled range (explicit inference)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a major fossil gap be displayed in an evolutionary account?",
+            "poles": [
+              {
+                "label": "Conservative bounds (direct record)",
+                "text": "Display the earliest and latest supported occurrences without filling gaps."
+              },
+              {
+                "label": "Modeled range (explicit inference)",
+                "text": "Combine direct observations with conditional estimates of missing history."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0029",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0030",
+          "name": "Tree disagreement",
+          "question": "When sources imply different relationships, should one consensus or competing trees lead?",
+          "poles": [
+            {
+              "key": "consensus",
+              "label": "Consensus (shared branches)"
+            },
+            {
+              "key": "competing-trees",
+              "label": "Competing trees (explicit alternatives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When sources imply different relationships, should one consensus or competing trees lead?",
+            "poles": [
+              {
+                "label": "Consensus (shared branches)",
+                "text": "Present relationships that recur across defensible analyses."
+              },
+              {
+                "label": "Competing trees (explicit alternatives)",
+                "text": "Present rival relationships with their evidential bases."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0030",
+          "archetype": "bio-historical-systematist"
+        }
+      ]
+    },
+    {
+      "id": "cat-research-and-explanation",
+      "name": "Research and explanation",
+      "topics": [
+        {
+          "id": "bio0031",
+          "name": "Scale of inference",
+          "question": "Should the explanatory claim be local or transferable across populations?",
+          "poles": [
+            {
+              "key": "local-estimate",
+              "label": "Local estimate (specified setting)"
+            },
+            {
+              "key": "transfer-model",
+              "label": "Transfer model (cross-setting prediction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the explanatory claim be local or transferable across populations?",
+            "poles": [
+              {
+                "label": "Local estimate (specified setting)",
+                "text": "Report the relationship for the measured population and interval."
+              },
+              {
+                "label": "Transfer model (cross-setting prediction)",
+                "text": "Specify conditions under which a relationship should generalize."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0031",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0032",
+          "name": "Mechanism or pattern",
+          "question": "What should a first explanatory claim prioritize when only population observations exist?",
+          "poles": [
+            {
+              "key": "description",
+              "label": "Description (established pattern)"
+            },
+            {
+              "key": "mechanistic-conjecture",
+              "label": "Mechanistic conjecture (testable narrative)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should a first explanatory claim prioritize when only population observations exist?",
+            "poles": [
+              {
+                "label": "Description (established pattern)",
+                "text": "State the change and uncertainty before claiming a process."
+              },
+              {
+                "label": "Mechanistic conjecture (testable narrative)",
+                "text": "Offer a clearly labeled account of a process with distinguishing predictions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0032",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0033",
+          "name": "Replication design",
+          "question": "Should a study repeat the same setting or use a deliberately different setting?",
+          "poles": [
+            {
+              "key": "matched-repeat",
+              "label": "Matched repeat (same conditions)"
+            },
+            {
+              "key": "contextual-repeat",
+              "label": "Contextual repeat (conditions varied)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a study repeat the same setting or use a deliberately different setting?",
+            "poles": [
+              {
+                "label": "Matched repeat (same conditions)",
+                "text": "Repeat a specified comparison under similar conditions."
+              },
+              {
+                "label": "Contextual repeat (conditions varied)",
+                "text": "Test predictions under a meaningful environmental contrast."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0033",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0034",
+          "name": "Evidence display",
+          "question": "Should an evolution exhibit organize around predictions or actual specimens?",
+          "poles": [
+            {
+              "key": "prediction-trail",
+              "label": "Prediction trail (hypothesis emphasis)"
+            },
+            {
+              "key": "specimen-trail",
+              "label": "Specimen trail (observation emphasis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an evolution exhibit organize around predictions or actual specimens?",
+            "poles": [
+              {
+                "label": "Prediction trail (hypothesis emphasis)",
+                "text": "Present explicit predictions and the observations relevant to each."
+              },
+              {
+                "label": "Specimen trail (observation emphasis)",
+                "text": "Begin with dated, documented specimens and what is directly visible."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0034",
+          "archetype": "bio-field-ecologist"
+        },
+        {
+          "id": "bio0035",
+          "name": "Confidence in classifications",
+          "question": "Should an uncertain classification be described as provisional or left unassigned?",
+          "poles": [
+            {
+              "key": "provisional-assignment",
+              "label": "Provisional assignment (revisable grouping)"
+            },
+            {
+              "key": "unassigned-record",
+              "label": "Unassigned record (reserve judgment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an uncertain classification be described as provisional or left unassigned?",
+            "poles": [
+              {
+                "label": "Provisional assignment (revisable grouping)",
+                "text": "Use a labeled working classification with an evidence threshold and review date."
+              },
+              {
+                "label": "Unassigned record (reserve judgment)",
+                "text": "Keep the record outside the grouping until distinguishing evidence arrives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0035",
+          "archetype": "bio-field-ecologist"
+        }
+      ]
+    },
+    {
+      "id": "cat-integration-and-communication",
+      "name": "Integration and communication",
+      "topics": [
+        {
+          "id": "bio0036",
+          "name": "Population versus individual language",
+          "question": "How should selection be introduced to newcomers?",
+          "poles": [
+            {
+              "key": "organism-entry",
+              "label": "Organism entry (concrete outcomes)"
+            },
+            {
+              "key": "population-entry",
+              "label": "Population entry (frequency change)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should selection be introduced to newcomers?",
+            "poles": [
+              {
+                "label": "Organism entry (concrete outcomes)",
+                "text": "Begin with observed differences in individual performance and connect them to inheritance."
+              },
+              {
+                "label": "Population entry (frequency change)",
+                "text": "Begin with inherited variation and intergenerational frequencies."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0036",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0037",
+          "name": "Lineage diagram emphasis",
+          "question": "Should a tree illustration emphasize branching order or elapsed time?",
+          "poles": [
+            {
+              "key": "topology",
+              "label": "Topology (descent relationships)"
+            },
+            {
+              "key": "elapsed-time",
+              "label": "Elapsed time (dated branches)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a tree illustration emphasize branching order or elapsed time?",
+            "poles": [
+              {
+                "label": "Topology (descent relationships)",
+                "text": "Show branching order with explicit notice that lengths are schematic."
+              },
+              {
+                "label": "Elapsed time (dated branches)",
+                "text": "Use time-calibrated branches with stated uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0037",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0038",
+          "name": "Common ancestor explanation",
+          "question": "Should teaching begin from widely shared characters or nested derived characters?",
+          "poles": [
+            {
+              "key": "widely-shared",
+              "label": "Widely shared (continuity first)"
+            },
+            {
+              "key": "nested-derived",
+              "label": "Nested derived (branch detail first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should teaching begin from widely shared characters or nested derived characters?",
+            "poles": [
+              {
+                "label": "Widely shared (continuity first)",
+                "text": "Introduce inherited features spread across distant lineages."
+              },
+              {
+                "label": "Nested derived (branch detail first)",
+                "text": "Start with characters that distinguish particular sets of relatives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0038",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0039",
+          "name": "Model organisms",
+          "question": "Should a teaching example favor a simplified model or a natural diversity comparison?",
+          "poles": [
+            {
+              "key": "simplified-case",
+              "label": "Simplified case (isolate mechanism)"
+            },
+            {
+              "key": "diverse-cases",
+              "label": "Diverse cases (show boundaries)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a teaching example favor a simplified model or a natural diversity comparison?",
+            "poles": [
+              {
+                "label": "Simplified case (isolate mechanism)",
+                "text": "Use a case where the key relationship is easy to isolate."
+              },
+              {
+                "label": "Diverse cases (show boundaries)",
+                "text": "Compare systems where the relationship holds differently or only conditionally."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0039",
+          "archetype": "bio-historical-systematist"
+        },
+        {
+          "id": "bio0040",
+          "name": "Evidence consensus",
+          "question": "How should a map discuss open questions within established evolution?",
+          "poles": [
+            {
+              "key": "consensus-anchors",
+              "label": "Consensus anchors (established findings)"
+            },
+            {
+              "key": "open-case-anchors",
+              "label": "Open-case anchors (specific live question)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a map discuss open questions within established evolution?",
+            "poles": [
+              {
+                "label": "Consensus anchors (established findings)",
+                "text": "Set out common descent and evolutionary change before comparing explanatory choices."
+              },
+              {
+                "label": "Open-case anchors (specific live question)",
+                "text": "Begin with a bounded case where different methods illuminate distinct uncertainties."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/bio-research.md#bio0040",
+          "archetype": "bio-historical-systematist"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "bio-cell-boundary-analyst": {
+      "name": "Cell Boundary Analyst",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Defines living individuals through bounded self-maintenance and observable cellular function.",
+      "skin": "biocapades",
+      "stack": "Cell Boundary Analyst",
+      "stackKey": "bio-cell-boundary-analyst",
+      "date": "2026",
+      "emblem": "images/emblems/bio-cell-boundary-analyst.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Cell Boundary Analyst",
+        "archetype": "Cell Boundary Analyst",
+        "aboutMe": "I start with what maintains an individual through time.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 88,
+              "evolving-lineage": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cellular-autonomy": 39,
+              "evolving-lineage": 0,
+              "intensity": 39
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 88,
+              "association": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constituent": 39,
+              "association": 0,
+              "intensity": 39
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 88,
+              "lifecycle-continuity": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "current-function": 39,
+              "lifecycle-continuity": 0,
+              "intensity": 39
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 88,
+              "lineage-capacity": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "individual-process": 39,
+              "lineage-capacity": 0,
+              "intensity": 39
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 88,
+              "regulation": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stability": 39,
+              "regulation": 0,
+              "intensity": 39
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 0,
+              "aggregate-model": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "discrete-model": 0,
+              "aggregate-model": 24,
+              "intensity": 24
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 47,
+              "linked-transmission": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "independent-baseline": 21,
+              "linked-transmission": 24,
+              "intensity": 24
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 54,
+              "continuum": 0,
+              "intensity": 54
+            },
+            "receptivity": {
+              "classes": 24,
+              "continuum": 0,
+              "intensity": 24
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 0,
+              "natural-settings": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "common-conditions": 0,
+              "natural-settings": 24,
+              "intensity": 24
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 0,
+              "expressed-variation": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "inherited-variation": 0,
+              "expressed-variation": 24,
+              "intensity": 24
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 62,
+              "mechanism-first": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "null-first": 27,
+              "mechanism-first": 0,
+              "intensity": 27
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 62,
+              "selective-survival": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "survivor-sampling": 27,
+              "selective-survival": 0,
+              "intensity": 27
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 0,
+              "local-fitness": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "local-fitness": 27,
+              "intensity": 27
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 27,
+              "intensity": 27
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 55,
+              "performance": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "counts": 24,
+              "performance": 27,
+              "intensity": 27
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 44,
+              "intensity": 44
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 19,
+              "intensity": 19
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 37,
+              "historical-test": 44,
+              "intensity": 44
+            },
+            "receptivity": {
+              "current-effect": 16,
+              "historical-test": 19,
+              "intensity": 19
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 37,
+              "variable-history": 44,
+              "intensity": 44
+            },
+            "receptivity": {
+              "immediate-conditions": 16,
+              "variable-history": 19,
+              "intensity": 19
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 44,
+              "intensity": 44
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 19,
+              "intensity": 19
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 0,
+              "different-routes": 44,
+              "intensity": 44
+            },
+            "receptivity": {
+              "shared-pressures": 0,
+              "different-routes": 19,
+              "intensity": 19
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 57,
+              "lineage-criterion": 0,
+              "intensity": 57
+            },
+            "receptivity": {
+              "reproductive-criterion": 25,
+              "lineage-criterion": 0,
+              "intensity": 25
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 25,
+              "intensity": 25
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 50,
+              "after-fertilization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "before-fertilization": 22,
+              "after-fertilization": 25,
+              "intensity": 25
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 57,
+              "new-lineage": 0,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ongoing-exchange": 25,
+              "new-lineage": 0,
+              "intensity": 25
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 25,
+              "intensity": 25
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 0,
+              "character-comparison": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "chronology": 0,
+              "character-comparison": 30,
+              "intensity": 30
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 0,
+              "molecular": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "anatomical": 0,
+              "molecular": 30,
+              "intensity": 30
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 0,
+              "developmental-origin": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "structural-position": 0,
+              "developmental-origin": 30,
+              "intensity": 30
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 0,
+              "modeled-range": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "conservative-bounds": 0,
+              "modeled-range": 30,
+              "intensity": 30
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 0,
+              "competing-trees": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "consensus": 0,
+              "competing-trees": 30,
+              "intensity": 30
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 0,
+              "transfer-model": 52,
+              "intensity": 52
+            },
+            "receptivity": {
+              "local-estimate": 0,
+              "transfer-model": 23,
+              "intensity": 23
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 0,
+              "mechanistic-conjecture": 52,
+              "intensity": 52
+            },
+            "receptivity": {
+              "description": 0,
+              "mechanistic-conjecture": 23,
+              "intensity": 23
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 52,
+              "contextual-repeat": 0,
+              "intensity": 52
+            },
+            "receptivity": {
+              "matched-repeat": 23,
+              "contextual-repeat": 0,
+              "intensity": 23
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 0,
+              "specimen-trail": 52,
+              "intensity": 52
+            },
+            "receptivity": {
+              "prediction-trail": 0,
+              "specimen-trail": 23,
+              "intensity": 23
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 52,
+              "unassigned-record": 0,
+              "intensity": 52
+            },
+            "receptivity": {
+              "provisional-assignment": 23,
+              "unassigned-record": 0,
+              "intensity": 23
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 26,
+              "intensity": 26
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 59,
+              "elapsed-time": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "topology": 26,
+              "elapsed-time": 0,
+              "intensity": 26
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 59,
+              "nested-derived": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "widely-shared": 26,
+              "nested-derived": 0,
+              "intensity": 26
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 26,
+              "intensity": 26
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 59,
+              "open-case-anchors": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "consensus-anchors": 26,
+              "open-case-anchors": 0,
+              "intensity": 26
+            }
+          }
+        }
+      }
+    },
+    "bio-population-mechanist": {
+      "name": "Population Mechanist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Starts with allele-frequency change and explicit null hypotheses.",
+      "skin": "biocapades",
+      "stack": "Population Mechanist",
+      "stackKey": "bio-population-mechanist",
+      "date": "2026",
+      "emblem": "images/emblems/bio-population-mechanist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Population Mechanist",
+        "archetype": "Population Mechanist",
+        "aboutMe": "I distinguish change in the population from an explanation of its cause.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 64,
+              "evolving-lineage": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "cellular-autonomy": 31,
+              "evolving-lineage": 0,
+              "intensity": 31
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 64,
+              "association": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "constituent": 31,
+              "association": 0,
+              "intensity": 31
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 0,
+              "lifecycle-continuity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "current-function": 0,
+              "lifecycle-continuity": 0,
+              "intensity": 0
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 64,
+              "lineage-capacity": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "individual-process": 31,
+              "lineage-capacity": 0,
+              "intensity": 31
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 64,
+              "regulation": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "stability": 31,
+              "regulation": 0,
+              "intensity": 31
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 78,
+              "aggregate-model": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "discrete-model": 38,
+              "aggregate-model": 0,
+              "intensity": 38
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 78,
+              "linked-transmission": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "independent-baseline": 38,
+              "linked-transmission": 0,
+              "intensity": 38
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 78,
+              "continuum": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "classes": 38,
+              "continuum": 0,
+              "intensity": 38
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 78,
+              "natural-settings": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "common-conditions": 38,
+              "natural-settings": 0,
+              "intensity": 38
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 78,
+              "expressed-variation": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "inherited-variation": 38,
+              "expressed-variation": 0,
+              "intensity": 38
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 0,
+              "mechanism-first": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "null-first": 0,
+              "mechanism-first": 45,
+              "intensity": 45
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 92,
+              "selective-survival": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "survivor-sampling": 45,
+              "selective-survival": 0,
+              "intensity": 45
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 0,
+              "local-fitness": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "local-fitness": 45,
+              "intensity": 45
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 45,
+              "intensity": 45
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 0,
+              "performance": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "counts": 0,
+              "performance": 45,
+              "intensity": 45
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 36,
+              "intensity": 36
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 36,
+              "intensity": 36
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 36,
+              "intensity": 36
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 36,
+              "intensity": 36
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 73,
+              "different-routes": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "shared-pressures": 36,
+              "different-routes": 0,
+              "intensity": 36
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 58,
+              "lineage-criterion": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "reproductive-criterion": 28,
+              "lineage-criterion": 0,
+              "intensity": 28
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 58,
+              "contact-behavior": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "divergence-during-separation": 28,
+              "contact-behavior": 0,
+              "intensity": 28
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 58,
+              "after-fertilization": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "before-fertilization": 28,
+              "after-fertilization": 0,
+              "intensity": 28
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 28,
+              "intensity": 28
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 28,
+              "intensity": 28
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 0,
+              "character-comparison": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "chronology": 0,
+              "character-comparison": 33,
+              "intensity": 33
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 68,
+              "molecular": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "anatomical": 33,
+              "molecular": 0,
+              "intensity": 33
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 0,
+              "developmental-origin": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "structural-position": 0,
+              "developmental-origin": 33,
+              "intensity": 33
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 0,
+              "modeled-range": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "conservative-bounds": 0,
+              "modeled-range": 33,
+              "intensity": 33
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 0,
+              "competing-trees": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "consensus": 0,
+              "competing-trees": 33,
+              "intensity": 33
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 0,
+              "transfer-model": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "local-estimate": 0,
+              "transfer-model": 38,
+              "intensity": 38
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 0,
+              "mechanistic-conjecture": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "description": 0,
+              "mechanistic-conjecture": 38,
+              "intensity": 38
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 78,
+              "contextual-repeat": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "matched-repeat": 38,
+              "contextual-repeat": 0,
+              "intensity": 38
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 0,
+              "specimen-trail": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "prediction-trail": 0,
+              "specimen-trail": 38,
+              "intensity": 38
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 78,
+              "unassigned-record": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "provisional-assignment": 38,
+              "unassigned-record": 0,
+              "intensity": 38
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 27,
+              "intensity": 27
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 55,
+              "elapsed-time": 0,
+              "intensity": 55
+            },
+            "receptivity": {
+              "topology": 27,
+              "elapsed-time": 0,
+              "intensity": 27
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 55,
+              "nested-derived": 0,
+              "intensity": 55
+            },
+            "receptivity": {
+              "widely-shared": 27,
+              "nested-derived": 0,
+              "intensity": 27
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 27,
+              "intensity": 27
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 27,
+              "intensity": 27
+            }
+          }
+        }
+      }
+    },
+    "bio-field-ecologist": {
+      "name": "Field Ecologist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Uses natural context, demographic observation and environmental variation to explain outcomes.",
+      "skin": "biocapades",
+      "stack": "Field Ecologist",
+      "stackKey": "bio-field-ecologist",
+      "date": "2026",
+      "emblem": "images/emblems/bio-field-ecologist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Field Ecologist",
+        "archetype": "Field Ecologist",
+        "aboutMe": "I ask where and when a proposed mechanism matters.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 62,
+              "evolving-lineage": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "cellular-autonomy": 38,
+              "evolving-lineage": 0,
+              "intensity": 38
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 62,
+              "association": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "constituent": 38,
+              "association": 0,
+              "intensity": 38
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 62,
+              "lifecycle-continuity": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "current-function": 38,
+              "lifecycle-continuity": 0,
+              "intensity": 38
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 62,
+              "lineage-capacity": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "individual-process": 38,
+              "lineage-capacity": 0,
+              "intensity": 38
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 0,
+              "regulation": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "stability": 0,
+              "regulation": 38,
+              "intensity": 38
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 62,
+              "aggregate-model": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "discrete-model": 38,
+              "aggregate-model": 0,
+              "intensity": 38
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 62,
+              "linked-transmission": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "independent-baseline": 38,
+              "linked-transmission": 0,
+              "intensity": 38
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 62,
+              "continuum": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "classes": 38,
+              "continuum": 0,
+              "intensity": 38
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 62,
+              "natural-settings": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "common-conditions": 38,
+              "natural-settings": 0,
+              "intensity": 38
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 62,
+              "expressed-variation": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "inherited-variation": 38,
+              "expressed-variation": 0,
+              "intensity": 38
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 0,
+              "mechanism-first": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "null-first": 0,
+              "mechanism-first": 47,
+              "intensity": 47
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 0,
+              "selective-survival": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "survivor-sampling": 0,
+              "selective-survival": 47,
+              "intensity": 47
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 70,
+              "local-fitness": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "connectivity": 43,
+              "local-fitness": 47,
+              "intensity": 47
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 47,
+              "intensity": 47
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 77,
+              "performance": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "counts": 47,
+              "performance": 0,
+              "intensity": 47
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 57,
+              "intensity": 57
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 57,
+              "intensity": 57
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 57,
+              "intensity": 57
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 57,
+              "intensity": 57
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 0,
+              "different-routes": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "shared-pressures": 0,
+              "different-routes": 57,
+              "intensity": 57
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 76,
+              "lineage-criterion": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "reproductive-criterion": 46,
+              "lineage-criterion": 0,
+              "intensity": 46
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 46,
+              "intensity": 46
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 76,
+              "after-fertilization": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "before-fertilization": 46,
+              "after-fertilization": 0,
+              "intensity": 46
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 46,
+              "intensity": 46
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 76,
+              "ecological-contrasts": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "colonization-sequence": 46,
+              "ecological-contrasts": 0,
+              "intensity": 46
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 0,
+              "character-comparison": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "chronology": 0,
+              "character-comparison": 39,
+              "intensity": 39
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 0,
+              "molecular": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "anatomical": 0,
+              "molecular": 39,
+              "intensity": 39
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 64,
+              "developmental-origin": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "structural-position": 39,
+              "developmental-origin": 0,
+              "intensity": 39
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 0,
+              "modeled-range": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "conservative-bounds": 0,
+              "modeled-range": 39,
+              "intensity": 39
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 0,
+              "competing-trees": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "consensus": 0,
+              "competing-trees": 39,
+              "intensity": 39
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 90,
+              "transfer-model": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "local-estimate": 55,
+              "transfer-model": 0,
+              "intensity": 55
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 0,
+              "mechanistic-conjecture": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "description": 0,
+              "mechanistic-conjecture": 55,
+              "intensity": 55
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 0,
+              "contextual-repeat": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "matched-repeat": 0,
+              "contextual-repeat": 55,
+              "intensity": 55
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 90,
+              "specimen-trail": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "prediction-trail": 55,
+              "specimen-trail": 0,
+              "intensity": 55
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 90,
+              "unassigned-record": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "provisional-assignment": 55,
+              "unassigned-record": 0,
+              "intensity": 55
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 39,
+              "intensity": 39
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 0,
+              "elapsed-time": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "topology": 0,
+              "elapsed-time": 39,
+              "intensity": 39
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 64,
+              "nested-derived": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "widely-shared": 39,
+              "nested-derived": 0,
+              "intensity": 39
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 64,
+              "diverse-cases": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "simplified-case": 39,
+              "diverse-cases": 0,
+              "intensity": 39
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 64,
+              "open-case-anchors": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "consensus-anchors": 39,
+              "open-case-anchors": 0,
+              "intensity": 39
+            }
+          }
+        }
+      }
+    },
+    "bio-historical-systematist": {
+      "name": "Historical Systematist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Uses time, shared characters and geological context to reconstruct descent.",
+      "skin": "biocapades",
+      "stack": "Historical Systematist",
+      "stackKey": "bio-historical-systematist",
+      "date": "2026",
+      "emblem": "images/emblems/bio-historical-systematist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Historical Systematist",
+        "archetype": "Historical Systematist",
+        "aboutMe": "I work from traces of descent and compare alternative histories.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 61,
+              "evolving-lineage": 0,
+              "intensity": 61
+            },
+            "receptivity": {
+              "cellular-autonomy": 32,
+              "evolving-lineage": 0,
+              "intensity": 32
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 0,
+              "association": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "constituent": 0,
+              "association": 32,
+              "intensity": 32
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 61,
+              "lifecycle-continuity": 0,
+              "intensity": 61
+            },
+            "receptivity": {
+              "current-function": 32,
+              "lifecycle-continuity": 0,
+              "intensity": 32
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 0,
+              "lineage-capacity": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "individual-process": 0,
+              "lineage-capacity": 32,
+              "intensity": 32
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 0,
+              "regulation": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "stability": 0,
+              "regulation": 32,
+              "intensity": 32
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 0,
+              "aggregate-model": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "discrete-model": 0,
+              "aggregate-model": 31,
+              "intensity": 31
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 0,
+              "linked-transmission": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "independent-baseline": 0,
+              "linked-transmission": 31,
+              "intensity": 31
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 0,
+              "continuum": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "classes": 0,
+              "continuum": 31,
+              "intensity": 31
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 0,
+              "natural-settings": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "common-conditions": 0,
+              "natural-settings": 31,
+              "intensity": 31
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 0,
+              "expressed-variation": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "inherited-variation": 0,
+              "expressed-variation": 31,
+              "intensity": 31
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 0,
+              "mechanism-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "null-first": 0,
+              "mechanism-first": 0,
+              "intensity": 0
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 58,
+              "selective-survival": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "survivor-sampling": 31,
+              "selective-survival": 0,
+              "intensity": 31
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 0,
+              "local-fitness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "local-fitness": 0,
+              "intensity": 0
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 58,
+              "assortment": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "exposure": 31,
+              "assortment": 0,
+              "intensity": 31
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 0,
+              "performance": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "counts": 0,
+              "performance": 31,
+              "intensity": 31
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 69,
+              "lifetime-trajectory": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "component-outcome": 37,
+              "lifetime-trajectory": 0,
+              "intensity": 37
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 37,
+              "intensity": 37
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 69,
+              "variable-history": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "immediate-conditions": 37,
+              "variable-history": 0,
+              "intensity": 37
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 37,
+              "intensity": 37
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 0,
+              "different-routes": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "shared-pressures": 0,
+              "different-routes": 37,
+              "intensity": 37
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 47,
+              "intensity": 47
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 47,
+              "intensity": 47
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 0,
+              "after-fertilization": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "before-fertilization": 0,
+              "after-fertilization": 47,
+              "intensity": 47
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 47,
+              "intensity": 47
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 88,
+              "ecological-contrasts": 0,
+              "intensity": 88
+            },
+            "receptivity": {
+              "colonization-sequence": 47,
+              "ecological-contrasts": 0,
+              "intensity": 47
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 96,
+              "character-comparison": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "chronology": 51,
+              "character-comparison": 0,
+              "intensity": 51
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 0,
+              "molecular": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "anatomical": 0,
+              "molecular": 51,
+              "intensity": 51
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 96,
+              "developmental-origin": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "structural-position": 51,
+              "developmental-origin": 0,
+              "intensity": 51
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 96,
+              "modeled-range": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "conservative-bounds": 51,
+              "modeled-range": 0,
+              "intensity": 51
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 0,
+              "competing-trees": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "consensus": 0,
+              "competing-trees": 51,
+              "intensity": 51
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 0,
+              "transfer-model": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "local-estimate": 0,
+              "transfer-model": 41,
+              "intensity": 41
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 78,
+              "mechanistic-conjecture": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "description": 41,
+              "mechanistic-conjecture": 0,
+              "intensity": 41
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 78,
+              "contextual-repeat": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "matched-repeat": 41,
+              "contextual-repeat": 0,
+              "intensity": 41
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 0,
+              "specimen-trail": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "prediction-trail": 0,
+              "specimen-trail": 41,
+              "intensity": 41
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 0,
+              "unassigned-record": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "provisional-assignment": 0,
+              "unassigned-record": 41,
+              "intensity": 41
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 87,
+              "population-entry": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "organism-entry": 46,
+              "population-entry": 0,
+              "intensity": 46
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 0,
+              "elapsed-time": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "topology": 0,
+              "elapsed-time": 46,
+              "intensity": 46
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 87,
+              "nested-derived": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "widely-shared": 46,
+              "nested-derived": 0,
+              "intensity": 46
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 46,
+              "intensity": 46
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 87,
+              "open-case-anchors": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "consensus-anchors": 46,
+              "open-case-anchors": 0,
+              "intensity": 46
+            }
+          }
+        }
+      }
+    },
+    "bio-inheritance-modeler": {
+      "name": "Inheritance Modeler",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Starts with simple nuclear inheritance models and tests identifiable departures.",
+      "skin": "biocapades",
+      "stack": "Inheritance Modeler",
+      "stackKey": "bio-inheritance-modeler",
+      "date": "2026",
+      "emblem": "images/emblems/bio-inheritance-modeler.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Inheritance Modeler",
+        "archetype": "Inheritance Modeler",
+        "aboutMe": "I like a baseline that can fail in informative ways.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 57,
+              "evolving-lineage": 0,
+              "intensity": 57
+            },
+            "receptivity": {
+              "cellular-autonomy": 22,
+              "evolving-lineage": 0,
+              "intensity": 22
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 57,
+              "association": 0,
+              "intensity": 57
+            },
+            "receptivity": {
+              "constituent": 22,
+              "association": 0,
+              "intensity": 22
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 0,
+              "lifecycle-continuity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "current-function": 0,
+              "lifecycle-continuity": 22,
+              "intensity": 22
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 0,
+              "lineage-capacity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "individual-process": 0,
+              "lineage-capacity": 22,
+              "intensity": 22
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 57,
+              "regulation": 0,
+              "intensity": 57
+            },
+            "receptivity": {
+              "stability": 22,
+              "regulation": 0,
+              "intensity": 22
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 96,
+              "aggregate-model": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "discrete-model": 37,
+              "aggregate-model": 0,
+              "intensity": 37
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 96,
+              "linked-transmission": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "independent-baseline": 37,
+              "linked-transmission": 0,
+              "intensity": 37
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 96,
+              "continuum": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "classes": 37,
+              "continuum": 0,
+              "intensity": 37
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 96,
+              "natural-settings": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "common-conditions": 37,
+              "natural-settings": 0,
+              "intensity": 37
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 0,
+              "expressed-variation": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "inherited-variation": 0,
+              "expressed-variation": 37,
+              "intensity": 37
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 84,
+              "mechanism-first": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "null-first": 33,
+              "mechanism-first": 0,
+              "intensity": 33
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 84,
+              "selective-survival": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "survivor-sampling": 33,
+              "selective-survival": 0,
+              "intensity": 33
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 84,
+              "local-fitness": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "connectivity": 33,
+              "local-fitness": 0,
+              "intensity": 33
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 33,
+              "intensity": 33
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 84,
+              "performance": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "counts": 33,
+              "performance": 0,
+              "intensity": 33
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 67,
+              "lifetime-trajectory": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "component-outcome": 26,
+              "lifetime-trajectory": 0,
+              "intensity": 26
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 67,
+              "historical-test": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "current-effect": 26,
+              "historical-test": 0,
+              "intensity": 26
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 67,
+              "intensity": 67
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 26,
+              "intensity": 26
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 67,
+              "trade-offs": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "bottleneck": 26,
+              "trade-offs": 0,
+              "intensity": 26
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 67,
+              "different-routes": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "shared-pressures": 26,
+              "different-routes": 0,
+              "intensity": 26
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 63,
+              "lineage-criterion": 0,
+              "intensity": 63
+            },
+            "receptivity": {
+              "reproductive-criterion": 25,
+              "lineage-criterion": 0,
+              "intensity": 25
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 0,
+              "intensity": 0
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 63,
+              "after-fertilization": 0,
+              "intensity": 63
+            },
+            "receptivity": {
+              "before-fertilization": 25,
+              "after-fertilization": 0,
+              "intensity": 25
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 0,
+              "intensity": 0
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 63,
+              "ecological-contrasts": 0,
+              "intensity": 63
+            },
+            "receptivity": {
+              "colonization-sequence": 25,
+              "ecological-contrasts": 0,
+              "intensity": 25
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 0,
+              "character-comparison": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "chronology": 0,
+              "character-comparison": 23,
+              "intensity": 23
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 58,
+              "molecular": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "anatomical": 23,
+              "molecular": 0,
+              "intensity": 23
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 58,
+              "developmental-origin": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "structural-position": 23,
+              "developmental-origin": 0,
+              "intensity": 23
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 0,
+              "modeled-range": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "conservative-bounds": 0,
+              "modeled-range": 0,
+              "intensity": 0
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 58,
+              "competing-trees": 0,
+              "intensity": 58
+            },
+            "receptivity": {
+              "consensus": 23,
+              "competing-trees": 0,
+              "intensity": 23
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 71,
+              "transfer-model": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "local-estimate": 28,
+              "transfer-model": 0,
+              "intensity": 28
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 71,
+              "mechanistic-conjecture": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "description": 28,
+              "mechanistic-conjecture": 0,
+              "intensity": 28
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 71,
+              "contextual-repeat": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "matched-repeat": 28,
+              "contextual-repeat": 0,
+              "intensity": 28
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 0,
+              "specimen-trail": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "prediction-trail": 0,
+              "specimen-trail": 28,
+              "intensity": 28
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 71,
+              "unassigned-record": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "provisional-assignment": 28,
+              "unassigned-record": 0,
+              "intensity": 28
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 25,
+              "intensity": 25
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 64,
+              "elapsed-time": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "topology": 25,
+              "elapsed-time": 0,
+              "intensity": 25
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 64,
+              "nested-derived": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "widely-shared": 25,
+              "nested-derived": 0,
+              "intensity": 25
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 64,
+              "intensity": 64
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 25,
+              "intensity": 25
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 64,
+              "open-case-anchors": 0,
+              "intensity": 64
+            },
+            "receptivity": {
+              "consensus-anchors": 25,
+              "open-case-anchors": 0,
+              "intensity": 25
+            }
+          }
+        }
+      }
+    },
+    "bio-boundary-pluralist": {
+      "name": "Boundary Pluralist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Treats organism, lineage and species criteria as serving distinct questions.",
+      "skin": "biocapades",
+      "stack": "Boundary Pluralist",
+      "stackKey": "bio-boundary-pluralist",
+      "date": "2026",
+      "emblem": "images/emblems/bio-boundary-pluralist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Boundary Pluralist",
+        "archetype": "Boundary Pluralist",
+        "aboutMe": "I want the criterion and the job it performs to be explicit.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 0,
+              "evolving-lineage": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "cellular-autonomy": 0,
+              "evolving-lineage": 70,
+              "intensity": 70
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 94,
+              "association": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "constituent": 70,
+              "association": 0,
+              "intensity": 70
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 0,
+              "lifecycle-continuity": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "current-function": 0,
+              "lifecycle-continuity": 70,
+              "intensity": 70
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 0,
+              "lineage-capacity": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "individual-process": 0,
+              "lineage-capacity": 70,
+              "intensity": 70
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 0,
+              "regulation": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "stability": 0,
+              "regulation": 70,
+              "intensity": 70
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 0,
+              "aggregate-model": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "discrete-model": 0,
+              "aggregate-model": 44,
+              "intensity": 44
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 52,
+              "linked-transmission": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "independent-baseline": 38,
+              "linked-transmission": 44,
+              "intensity": 44
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 0,
+              "continuum": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "classes": 0,
+              "continuum": 44,
+              "intensity": 44
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 0,
+              "natural-settings": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "common-conditions": 0,
+              "natural-settings": 44,
+              "intensity": 44
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 59,
+              "expressed-variation": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "inherited-variation": 44,
+              "expressed-variation": 0,
+              "intensity": 44
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 61,
+              "mechanism-first": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "null-first": 45,
+              "mechanism-first": 50,
+              "intensity": 50
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 0,
+              "selective-survival": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "survivor-sampling": 0,
+              "selective-survival": 50,
+              "intensity": 50
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 61,
+              "local-fitness": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "connectivity": 45,
+              "local-fitness": 50,
+              "intensity": 50
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 68,
+              "assortment": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "exposure": 50,
+              "assortment": 0,
+              "intensity": 50
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 0,
+              "performance": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "counts": 0,
+              "performance": 50,
+              "intensity": 50
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 55,
+              "intensity": 55
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 55,
+              "intensity": 55
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 55,
+              "intensity": 55
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 55,
+              "intensity": 55
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 67,
+              "different-routes": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "shared-pressures": 50,
+              "different-routes": 55,
+              "intensity": 55
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 70,
+              "intensity": 70
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 70,
+              "intensity": 70
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 0,
+              "after-fertilization": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "before-fertilization": 0,
+              "after-fertilization": 70,
+              "intensity": 70
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 70,
+              "intensity": 70
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 70,
+              "intensity": 70
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 67,
+              "character-comparison": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "chronology": 50,
+              "character-comparison": 55,
+              "intensity": 55
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 67,
+              "molecular": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "anatomical": 50,
+              "molecular": 55,
+              "intensity": 55
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 67,
+              "developmental-origin": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "structural-position": 50,
+              "developmental-origin": 55,
+              "intensity": 55
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 67,
+              "modeled-range": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "conservative-bounds": 50,
+              "modeled-range": 55,
+              "intensity": 55
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 67,
+              "competing-trees": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "consensus": 50,
+              "competing-trees": 55,
+              "intensity": 55
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 70,
+              "transfer-model": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "local-estimate": 52,
+              "transfer-model": 57,
+              "intensity": 57
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 70,
+              "mechanistic-conjecture": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "description": 52,
+              "mechanistic-conjecture": 57,
+              "intensity": 57
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 0,
+              "contextual-repeat": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "matched-repeat": 0,
+              "contextual-repeat": 57,
+              "intensity": 57
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 70,
+              "specimen-trail": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "prediction-trail": 52,
+              "specimen-trail": 57,
+              "intensity": 57
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 70,
+              "unassigned-record": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "provisional-assignment": 52,
+              "unassigned-record": 57,
+              "intensity": 57
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 60,
+              "intensity": 60
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 74,
+              "elapsed-time": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "topology": 55,
+              "elapsed-time": 60,
+              "intensity": 60
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 0,
+              "nested-derived": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "widely-shared": 0,
+              "nested-derived": 60,
+              "intensity": 60
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 60,
+              "intensity": 60
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 60,
+              "intensity": 60
+            }
+          }
+        }
+      }
+    },
+    "bio-estuary-survey-notebook": {
+      "name": "Estuary Survey Notebook",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional field technician comparing shell forms across an environmental gradient.",
+      "skin": "biocapades",
+      "stack": "Estuary Survey Notebook",
+      "stackKey": "bio-estuary-survey-notebook",
+      "date": "2026",
+      "emblem": "images/emblems/bio-estuary-survey-notebook.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Estuary Survey Notebook",
+        "archetype": "",
+        "aboutMe": "I want a classification that survives another field season.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 62,
+              "evolving-lineage": 0,
+              "intensity": 62
+            },
+            "receptivity": {
+              "cellular-autonomy": 40,
+              "evolving-lineage": 0,
+              "intensity": 40
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 0,
+              "association": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "constituent": 0,
+              "association": 40,
+              "intensity": 40
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 0,
+              "lifecycle-continuity": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "current-function": 0,
+              "lifecycle-continuity": 40,
+              "intensity": 40
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 0,
+              "lineage-capacity": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "individual-process": 0,
+              "lineage-capacity": 40,
+              "intensity": 40
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 0,
+              "regulation": 62,
+              "intensity": 62
+            },
+            "receptivity": {
+              "stability": 0,
+              "regulation": 40,
+              "intensity": 40
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 0,
+              "aggregate-model": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "discrete-model": 0,
+              "aggregate-model": 37,
+              "intensity": 37
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 0,
+              "linked-transmission": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "independent-baseline": 0,
+              "linked-transmission": 37,
+              "intensity": 37
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 51,
+              "continuum": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "classes": 33,
+              "continuum": 37,
+              "intensity": 37
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 0,
+              "natural-settings": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "common-conditions": 0,
+              "natural-settings": 37,
+              "intensity": 37
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 0,
+              "expressed-variation": 58,
+              "intensity": 58
+            },
+            "receptivity": {
+              "inherited-variation": 0,
+              "expressed-variation": 37,
+              "intensity": 37
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 0,
+              "mechanism-first": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "null-first": 0,
+              "mechanism-first": 46,
+              "intensity": 46
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 72,
+              "selective-survival": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "survivor-sampling": 46,
+              "selective-survival": 0,
+              "intensity": 46
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 72,
+              "local-fitness": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "connectivity": 46,
+              "local-fitness": 0,
+              "intensity": 46
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 46,
+              "intensity": 46
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 72,
+              "performance": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "counts": 46,
+              "performance": 0,
+              "intensity": 46
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 53,
+              "intensity": 53
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 53,
+              "intensity": 53
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 53,
+              "intensity": 53
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 53,
+              "intensity": 53
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 83,
+              "different-routes": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "shared-pressures": 53,
+              "different-routes": 0,
+              "intensity": 53
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 52,
+              "intensity": 52
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 81,
+              "contact-behavior": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "divergence-during-separation": 52,
+              "contact-behavior": 0,
+              "intensity": 52
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 0,
+              "after-fertilization": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "before-fertilization": 0,
+              "after-fertilization": 52,
+              "intensity": 52
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 81,
+              "new-lineage": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "ongoing-exchange": 52,
+              "new-lineage": 0,
+              "intensity": 52
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 52,
+              "intensity": 52
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 0,
+              "character-comparison": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "chronology": 0,
+              "character-comparison": 49,
+              "intensity": 49
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 76,
+              "molecular": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "anatomical": 49,
+              "molecular": 0,
+              "intensity": 49
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 0,
+              "developmental-origin": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "structural-position": 0,
+              "developmental-origin": 49,
+              "intensity": 49
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 0,
+              "modeled-range": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "conservative-bounds": 0,
+              "modeled-range": 49,
+              "intensity": 49
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 0,
+              "competing-trees": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "consensus": 0,
+              "competing-trees": 49,
+              "intensity": 49
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 79,
+              "transfer-model": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "local-estimate": 51,
+              "transfer-model": 0,
+              "intensity": 51
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 79,
+              "mechanistic-conjecture": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "description": 51,
+              "mechanistic-conjecture": 0,
+              "intensity": 51
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 0,
+              "contextual-repeat": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "matched-repeat": 0,
+              "contextual-repeat": 51,
+              "intensity": 51
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 79,
+              "specimen-trail": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "prediction-trail": 51,
+              "specimen-trail": 0,
+              "intensity": 51
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 79,
+              "unassigned-record": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "provisional-assignment": 51,
+              "unassigned-record": 0,
+              "intensity": 51
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 56,
+              "intensity": 56
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 36,
+              "intensity": 36
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 0,
+              "elapsed-time": 56,
+              "intensity": 56
+            },
+            "receptivity": {
+              "topology": 0,
+              "elapsed-time": 36,
+              "intensity": 36
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 56,
+              "nested-derived": 0,
+              "intensity": 56
+            },
+            "receptivity": {
+              "widely-shared": 36,
+              "nested-derived": 0,
+              "intensity": 36
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 56,
+              "diverse-cases": 0,
+              "intensity": 56
+            },
+            "receptivity": {
+              "simplified-case": 36,
+              "diverse-cases": 0,
+              "intensity": 36
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 56,
+              "open-case-anchors": 0,
+              "intensity": 56
+            },
+            "receptivity": {
+              "consensus-anchors": 36,
+              "open-case-anchors": 0,
+              "intensity": 36
+            }
+          }
+        }
+      }
+    },
+    "bio-island-museum-curator": {
+      "name": "Island Museum Curator",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional curator integrating fossil exhibits and living species records.",
+      "skin": "biocapades",
+      "stack": "Island Museum Curator",
+      "stackKey": "bio-island-museum-curator",
+      "date": "2026",
+      "emblem": "images/emblems/bio-island-museum-curator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Island Museum Curator",
+        "archetype": "",
+        "aboutMe": "I trace what each specimen can show and what remains inferred.",
+        "skin": "biocapades",
+        "ratings": {
+          "bio0001": {
+            "advocacy": {
+              "cellular-autonomy": 61,
+              "evolving-lineage": 0,
+              "intensity": 61
+            },
+            "receptivity": {
+              "cellular-autonomy": 35,
+              "evolving-lineage": 0,
+              "intensity": 35
+            }
+          },
+          "bio0002": {
+            "advocacy": {
+              "constituent": 54,
+              "association": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "constituent": 31,
+              "association": 35,
+              "intensity": 35
+            }
+          },
+          "bio0003": {
+            "advocacy": {
+              "current-function": 0,
+              "lifecycle-continuity": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "current-function": 0,
+              "lifecycle-continuity": 35,
+              "intensity": 35
+            }
+          },
+          "bio0004": {
+            "advocacy": {
+              "individual-process": 61,
+              "lineage-capacity": 0,
+              "intensity": 61
+            },
+            "receptivity": {
+              "individual-process": 35,
+              "lineage-capacity": 0,
+              "intensity": 35
+            }
+          },
+          "bio0005": {
+            "advocacy": {
+              "stability": 0,
+              "regulation": 61,
+              "intensity": 61
+            },
+            "receptivity": {
+              "stability": 0,
+              "regulation": 35,
+              "intensity": 35
+            }
+          },
+          "bio0006": {
+            "advocacy": {
+              "discrete-model": 0,
+              "aggregate-model": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "discrete-model": 0,
+              "aggregate-model": 31,
+              "intensity": 31
+            }
+          },
+          "bio0007": {
+            "advocacy": {
+              "independent-baseline": 47,
+              "linked-transmission": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "independent-baseline": 27,
+              "linked-transmission": 31,
+              "intensity": 31
+            }
+          },
+          "bio0008": {
+            "advocacy": {
+              "classes": 0,
+              "continuum": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "classes": 0,
+              "continuum": 31,
+              "intensity": 31
+            }
+          },
+          "bio0009": {
+            "advocacy": {
+              "common-conditions": 0,
+              "natural-settings": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "common-conditions": 0,
+              "natural-settings": 31,
+              "intensity": 31
+            }
+          },
+          "bio0010": {
+            "advocacy": {
+              "inherited-variation": 0,
+              "expressed-variation": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "inherited-variation": 0,
+              "expressed-variation": 31,
+              "intensity": 31
+            }
+          },
+          "bio0011": {
+            "advocacy": {
+              "null-first": 0,
+              "mechanism-first": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "null-first": 0,
+              "mechanism-first": 31,
+              "intensity": 31
+            }
+          },
+          "bio0012": {
+            "advocacy": {
+              "survivor-sampling": 54,
+              "selective-survival": 0,
+              "intensity": 54
+            },
+            "receptivity": {
+              "survivor-sampling": 31,
+              "selective-survival": 0,
+              "intensity": 31
+            }
+          },
+          "bio0013": {
+            "advocacy": {
+              "connectivity": 0,
+              "local-fitness": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "local-fitness": 0,
+              "intensity": 0
+            }
+          },
+          "bio0014": {
+            "advocacy": {
+              "exposure": 0,
+              "assortment": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "exposure": 0,
+              "assortment": 31,
+              "intensity": 31
+            }
+          },
+          "bio0015": {
+            "advocacy": {
+              "counts": 0,
+              "performance": 54,
+              "intensity": 54
+            },
+            "receptivity": {
+              "counts": 0,
+              "performance": 31,
+              "intensity": 31
+            }
+          },
+          "bio0016": {
+            "advocacy": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "component-outcome": 0,
+              "lifetime-trajectory": 38,
+              "intensity": 38
+            }
+          },
+          "bio0017": {
+            "advocacy": {
+              "current-effect": 0,
+              "historical-test": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "current-effect": 0,
+              "historical-test": 38,
+              "intensity": 38
+            }
+          },
+          "bio0018": {
+            "advocacy": {
+              "immediate-conditions": 0,
+              "variable-history": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "immediate-conditions": 0,
+              "variable-history": 38,
+              "intensity": 38
+            }
+          },
+          "bio0019": {
+            "advocacy": {
+              "bottleneck": 0,
+              "trade-offs": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "bottleneck": 0,
+              "trade-offs": 38,
+              "intensity": 38
+            }
+          },
+          "bio0020": {
+            "advocacy": {
+              "shared-pressures": 0,
+              "different-routes": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "shared-pressures": 0,
+              "different-routes": 38,
+              "intensity": 38
+            }
+          },
+          "bio0021": {
+            "advocacy": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "reproductive-criterion": 0,
+              "lineage-criterion": 47,
+              "intensity": 47
+            }
+          },
+          "bio0022": {
+            "advocacy": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "divergence-during-separation": 0,
+              "contact-behavior": 47,
+              "intensity": 47
+            }
+          },
+          "bio0023": {
+            "advocacy": {
+              "before-fertilization": 0,
+              "after-fertilization": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "before-fertilization": 0,
+              "after-fertilization": 47,
+              "intensity": 47
+            }
+          },
+          "bio0024": {
+            "advocacy": {
+              "ongoing-exchange": 0,
+              "new-lineage": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "ongoing-exchange": 0,
+              "new-lineage": 47,
+              "intensity": 47
+            }
+          },
+          "bio0025": {
+            "advocacy": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "colonization-sequence": 0,
+              "ecological-contrasts": 47,
+              "intensity": 47
+            }
+          },
+          "bio0026": {
+            "advocacy": {
+              "chronology": 94,
+              "character-comparison": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "chronology": 55,
+              "character-comparison": 0,
+              "intensity": 55
+            }
+          },
+          "bio0027": {
+            "advocacy": {
+              "anatomical": 94,
+              "molecular": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "anatomical": 55,
+              "molecular": 0,
+              "intensity": 55
+            }
+          },
+          "bio0028": {
+            "advocacy": {
+              "structural-position": 94,
+              "developmental-origin": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "structural-position": 55,
+              "developmental-origin": 0,
+              "intensity": 55
+            }
+          },
+          "bio0029": {
+            "advocacy": {
+              "conservative-bounds": 94,
+              "modeled-range": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "conservative-bounds": 55,
+              "modeled-range": 0,
+              "intensity": 55
+            }
+          },
+          "bio0030": {
+            "advocacy": {
+              "consensus": 94,
+              "competing-trees": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "consensus": 55,
+              "competing-trees": 0,
+              "intensity": 55
+            }
+          },
+          "bio0031": {
+            "advocacy": {
+              "local-estimate": 69,
+              "transfer-model": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "local-estimate": 40,
+              "transfer-model": 0,
+              "intensity": 40
+            }
+          },
+          "bio0032": {
+            "advocacy": {
+              "description": 69,
+              "mechanistic-conjecture": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "description": 40,
+              "mechanistic-conjecture": 0,
+              "intensity": 40
+            }
+          },
+          "bio0033": {
+            "advocacy": {
+              "matched-repeat": 69,
+              "contextual-repeat": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "matched-repeat": 40,
+              "contextual-repeat": 0,
+              "intensity": 40
+            }
+          },
+          "bio0034": {
+            "advocacy": {
+              "prediction-trail": 0,
+              "specimen-trail": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "prediction-trail": 0,
+              "specimen-trail": 40,
+              "intensity": 40
+            }
+          },
+          "bio0035": {
+            "advocacy": {
+              "provisional-assignment": 0,
+              "unassigned-record": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "provisional-assignment": 0,
+              "unassigned-record": 40,
+              "intensity": 40
+            }
+          },
+          "bio0036": {
+            "advocacy": {
+              "organism-entry": 0,
+              "population-entry": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "organism-entry": 0,
+              "population-entry": 52,
+              "intensity": 52
+            }
+          },
+          "bio0037": {
+            "advocacy": {
+              "topology": 0,
+              "elapsed-time": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "topology": 0,
+              "elapsed-time": 52,
+              "intensity": 52
+            }
+          },
+          "bio0038": {
+            "advocacy": {
+              "widely-shared": 0,
+              "nested-derived": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "widely-shared": 0,
+              "nested-derived": 52,
+              "intensity": 52
+            }
+          },
+          "bio0039": {
+            "advocacy": {
+              "simplified-case": 0,
+              "diverse-cases": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "simplified-case": 0,
+              "diverse-cases": 52,
+              "intensity": 52
+            }
+          },
+          "bio0040": {
+            "advocacy": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "consensus-anchors": 0,
+              "open-case-anchors": 52,
+              "intensity": 52
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as an explanation of how the selected profiles interpret living systems and evolutionary evidence.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep explanation at the conceptual level and avoid actionable biological manipulation.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up an explanation of how the selected profiles interpret living systems and evolutionary evidence using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep explanation at the conceptual level and avoid actionable biological manipulation.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

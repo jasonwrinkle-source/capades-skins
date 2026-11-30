@@ -1,0 +1,5453 @@
+{
+  "name": "Mattercapades",
+  "skin": "mattercapades",
+  "domain": "applied physics of materials and quantum technologies",
+  "meter": "priority",
+  "about": "Compare how evidence about physical response, manufacturing, and quantum hardware translates into design and deployment choices.",
+  "categories": [
+    {
+      "id": "cat-load-and-response",
+      "name": "Load and response",
+      "topics": [
+        {
+          "id": "matter0001",
+          "name": "Lightweight design",
+          "question": "Should a mass-limited bending member be designed first for stiffness or strength?",
+          "poles": [
+            {
+              "key": "stiffness-first",
+              "label": "Stiffness first (limit deflection)"
+            },
+            {
+              "key": "strength-first",
+              "label": "Strength first (avoid yielding)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a mass-limited bending member be designed first for stiffness or strength?",
+            "poles": [
+              {
+                "label": "Stiffness first (limit deflection)",
+                "text": "Screen materials by the stiffness objective for the specified geometry."
+              },
+              {
+                "label": "Strength first (avoid yielding)",
+                "text": "Screen by the stress or load the component must withstand."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0001",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0002",
+          "name": "Flaw tolerance",
+          "question": "For an inspection-limited structural part, which performance should anchor selection?",
+          "poles": [
+            {
+              "key": "flaw-resistance",
+              "label": "Flaw resistance (tolerate cracks)"
+            },
+            {
+              "key": "nominal-strength",
+              "label": "Nominal strength (smooth specimen limit)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For an inspection-limited structural part, which performance should anchor selection?",
+            "poles": [
+              {
+                "label": "Flaw resistance (tolerate cracks)",
+                "text": "Rank candidates by relevant fracture resistance and defects in use."
+              },
+              {
+                "label": "Nominal strength (smooth specimen limit)",
+                "text": "Use yield or tensile strength first where flaw risks are adequately controlled."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0002",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0003",
+          "name": "Repeated loading",
+          "question": "What should define the primary requirement for a repeatedly loaded part?",
+          "poles": [
+            {
+              "key": "peak-load-margin",
+              "label": "Peak-load margin (limit single-event stress)"
+            },
+            {
+              "key": "fatigue-performance",
+              "label": "Fatigue performance (track cyclic damage)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should define the primary requirement for a repeatedly loaded part?",
+            "poles": [
+              {
+                "label": "Peak-load margin (limit single-event stress)",
+                "text": "Set a documented margin for maximum expected loading."
+              },
+              {
+                "label": "Fatigue performance (track cyclic damage)",
+                "text": "Test against a representative spectrum of repeated loads."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0003",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0004",
+          "name": "Vibration control",
+          "question": "Should a vibration-prone component prioritize stiffness or material damping?",
+          "poles": [
+            {
+              "key": "shift-resonance",
+              "label": "Shift resonance (stiffness or mass change)"
+            },
+            {
+              "key": "dissipate-motion",
+              "label": "Dissipate motion (use loss mechanisms)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a vibration-prone component prioritize stiffness or material damping?",
+            "poles": [
+              {
+                "label": "Shift resonance (stiffness or mass change)",
+                "text": "Move key natural frequencies away from service excitation."
+              },
+              {
+                "label": "Dissipate motion (use loss mechanisms)",
+                "text": "Choose a material or layer that increases mechanical energy dissipation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0004",
+          "archetype": "matter-circular-service-designer"
+        },
+        {
+          "id": "matter0005",
+          "name": "Heat transport",
+          "question": "Should a thermally constrained enclosure favor spreading heat or resisting heat flow?",
+          "poles": [
+            {
+              "key": "heat-spreading",
+              "label": "Heat spreading (conduct away)"
+            },
+            {
+              "key": "heat-isolation",
+              "label": "Heat isolation (reduce transfer)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a thermally constrained enclosure favor spreading heat or resisting heat flow?",
+            "poles": [
+              {
+                "label": "Heat spreading (conduct away)",
+                "text": "Use a high-conductivity path from a local source to an effective sink."
+              },
+              {
+                "label": "Heat isolation (reduce transfer)",
+                "text": "Use a lower-conductivity separation to limit through-flow."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0005",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0006",
+          "name": "Expansion mismatch",
+          "question": "Should a layered component match expansion coefficients or accommodate mismatch mechanically?",
+          "poles": [
+            {
+              "key": "match-expansion",
+              "label": "Match expansion (materials compatibility)"
+            },
+            {
+              "key": "accommodate-mismatch",
+              "label": "Accommodate mismatch (mechanical relief)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a layered component match expansion coefficients or accommodate mismatch mechanically?",
+            "poles": [
+              {
+                "label": "Match expansion (materials compatibility)",
+                "text": "Select joined materials that expand comparably over the operating range."
+              },
+              {
+                "label": "Accommodate mismatch (mechanical relief)",
+                "text": "Use geometry or a compliant layer to permit relative motion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0006",
+          "archetype": "matter-circular-service-designer"
+        },
+        {
+          "id": "matter0007",
+          "name": "Response direction",
+          "question": "Should design exploit directional properties or prefer approximate isotropy?",
+          "poles": [
+            {
+              "key": "directional-response",
+              "label": "Directional response (align to duties)"
+            },
+            {
+              "key": "isotropic-response",
+              "label": "Isotropic response (uniform directions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should design exploit directional properties or prefer approximate isotropy?",
+            "poles": [
+              {
+                "label": "Directional response (align to duties)",
+                "text": "Place directional stiffness or transport along known service axes."
+              },
+              {
+                "label": "Isotropic response (uniform directions)",
+                "text": "Use a materially similar response in all relevant directions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0007",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0008",
+          "name": "Test analogue",
+          "question": "Should initial screening use standard coupons or geometry-matched test pieces?",
+          "poles": [
+            {
+              "key": "standard-coupon",
+              "label": "Standard coupon (comparable property)"
+            },
+            {
+              "key": "geometry-matched-piece",
+              "label": "Geometry-matched piece (service mechanism)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should initial screening use standard coupons or geometry-matched test pieces?",
+            "poles": [
+              {
+                "label": "Standard coupon (comparable property)",
+                "text": "Measure standardized specimens to compare batches and materials."
+              },
+              {
+                "label": "Geometry-matched piece (service mechanism)",
+                "text": "Test representative shapes made by the intended route."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0008",
+          "archetype": "matter-circular-service-designer"
+        }
+      ]
+    },
+    {
+      "id": "cat-materials-discovery",
+      "name": "Materials discovery",
+      "topics": [
+        {
+          "id": "matter0009",
+          "name": "Screening basis",
+          "question": "Should a discovery campaign start from a computation or a measured candidate library?",
+          "poles": [
+            {
+              "key": "computed-screen",
+              "label": "Computed screen (rapid ranking)"
+            },
+            {
+              "key": "measured-screen",
+              "label": "Measured screen (direct properties)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a discovery campaign start from a computation or a measured candidate library?",
+            "poles": [
+              {
+                "label": "Computed screen (rapid ranking)",
+                "text": "Rank candidates by validated computed descriptors and record assumptions."
+              },
+              {
+                "label": "Measured screen (direct properties)",
+                "text": "Test a designed library of physical candidates."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0009",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0010",
+          "name": "Design direction",
+          "question": "Should candidate selection start from a target application or a material with an unusual useful response?",
+          "poles": [
+            {
+              "key": "requirement-first",
+              "label": "Requirement first (application-led)"
+            },
+            {
+              "key": "property-first",
+              "label": "Property first (discovery-led)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should candidate selection start from a target application or a material with an unusual useful response?",
+            "poles": [
+              {
+                "label": "Requirement first (application-led)",
+                "text": "Translate intended use into constraints before ranking candidates."
+              },
+              {
+                "label": "Property first (discovery-led)",
+                "text": "Explore uses of a measured unusual response before fixing one design."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0010",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0011",
+          "name": "Descriptor choice",
+          "question": "Should a candidate model prioritize physically interpretable descriptors or broader multivariate fit?",
+          "poles": [
+            {
+              "key": "interpretable-descriptors",
+              "label": "Interpretable descriptors (mechanism-linked)"
+            },
+            {
+              "key": "multivariate-fit",
+              "label": "Multivariate fit (learn interactions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a candidate model prioritize physically interpretable descriptors or broader multivariate fit?",
+            "poles": [
+              {
+                "label": "Interpretable descriptors (mechanism-linked)",
+                "text": "Choose features tied to specified physical mechanisms."
+              },
+              {
+                "label": "Multivariate fit (learn interactions)",
+                "text": "Use varied descriptors and compare against independent test cases."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0011",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0012",
+          "name": "Structure representation",
+          "question": "What structure should be primary for screening a crystalline solid?",
+          "poles": [
+            {
+              "key": "ideal-periodic-solid",
+              "label": "Ideal periodic solid (simulate ordered reference)"
+            },
+            {
+              "key": "defect-aware-solid",
+              "label": "Defect-aware solid (represent service structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What structure should be primary for screening a crystalline solid?",
+            "poles": [
+              {
+                "label": "Ideal periodic solid (simulate ordered reference)",
+                "text": "Use a specified periodic structure as the screening baseline."
+              },
+              {
+                "label": "Defect-aware solid (represent service structure)",
+                "text": "Model measured departures from ideal structure where relevant."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0012",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0013",
+          "name": "Composition choice",
+          "question": "Should a materials portfolio prioritize incremental variants or distant candidate families?",
+          "poles": [
+            {
+              "key": "adjacent-variants",
+              "label": "Adjacent variants (explore known family)"
+            },
+            {
+              "key": "family-diversification",
+              "label": "Family diversification (sample distant classes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a materials portfolio prioritize incremental variants or distant candidate families?",
+            "poles": [
+              {
+                "label": "Adjacent variants (explore known family)",
+                "text": "Modify candidates within a validated structural or compositional family."
+              },
+              {
+                "label": "Family diversification (sample distant classes)",
+                "text": "Allocate tests to structurally or chemically distinct materials."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0013",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0014",
+          "name": "Data standard",
+          "question": "Should shared property data impose tight test harmonization or retain heterogeneity with detailed provenance?",
+          "poles": [
+            {
+              "key": "harmonized-dataset",
+              "label": "Harmonized dataset (one test envelope)"
+            },
+            {
+              "key": "provenance-rich-dataset",
+              "label": "Provenance-rich dataset (different declared envelopes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should shared property data impose tight test harmonization or retain heterogeneity with detailed provenance?",
+            "poles": [
+              {
+                "label": "Harmonized dataset (one test envelope)",
+                "text": "Include only observations satisfying a common measurement protocol."
+              },
+              {
+                "label": "Provenance-rich dataset (different declared envelopes)",
+                "text": "Retain multiple protocols with their conditions and uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0014",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0015",
+          "name": "Spread criterion",
+          "question": "Should early selection compare the best observed result or reproducible across-batch properties?",
+          "poles": [
+            {
+              "key": "best-specimen",
+              "label": "Best specimen (show potential)"
+            },
+            {
+              "key": "batch-reproducibility",
+              "label": "Batch reproducibility (show deployability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should early selection compare the best observed result or reproducible across-batch properties?",
+            "poles": [
+              {
+                "label": "Best specimen (show potential)",
+                "text": "Use the strongest verified observed response as a discovery signal."
+              },
+              {
+                "label": "Batch reproducibility (show deployability)",
+                "text": "Rank candidates by repeatable results across representative batches."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0015",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0016",
+          "name": "Candidate advancement",
+          "question": "Should follow-up optimize one property or a feasible tradeoff frontier?",
+          "poles": [
+            {
+              "key": "single-property-target",
+              "label": "Single-property target (focus the improvement)"
+            },
+            {
+              "key": "tradeoff-frontier",
+              "label": "Tradeoff frontier (compare feasible combinations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should follow-up optimize one property or a feasible tradeoff frontier?",
+            "poles": [
+              {
+                "label": "Single-property target (focus the improvement)",
+                "text": "Improve a demonstrated bottleneck while checking hard constraints."
+              },
+              {
+                "label": "Tradeoff frontier (compare feasible combinations)",
+                "text": "Evaluate multiple objectives and surface dominated candidates."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0016",
+          "archetype": "matter-structural-pragmatist"
+        }
+      ]
+    },
+    {
+      "id": "cat-manufacture-and-service",
+      "name": "Manufacture and service",
+      "topics": [
+        {
+          "id": "matter0017",
+          "name": "Process choice",
+          "question": "Should early component research use a mature route or a novel route promising a distinct microstructure?",
+          "poles": [
+            {
+              "key": "mature-route",
+              "label": "Mature route (known process window)"
+            },
+            {
+              "key": "novel-route",
+              "label": "Novel route (enable new structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should early component research use a mature route or a novel route promising a distinct microstructure?",
+            "poles": [
+              {
+                "label": "Mature route (known process window)",
+                "text": "Start from a process with qualified tools and known variation."
+              },
+              {
+                "label": "Novel route (enable new structure)",
+                "text": "Investigate manufacturing with a new structure-control capability."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0017",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0018",
+          "name": "Surface strategy",
+          "question": "Should a service problem be addressed in the bulk or at the surface?",
+          "poles": [
+            {
+              "key": "bulk-selection",
+              "label": "Bulk selection (whole material response)"
+            },
+            {
+              "key": "surface-strategy",
+              "label": "Surface strategy (engineer the interface)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a service problem be addressed in the bulk or at the surface?",
+            "poles": [
+              {
+                "label": "Bulk selection (whole material response)",
+                "text": "Choose a bulk material addressing the service environment."
+              },
+              {
+                "label": "Surface strategy (engineer the interface)",
+                "text": "Modify only the surface where the interaction is localized."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0018",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0019",
+          "name": "Join design",
+          "question": "Should a multi-material component prioritize fewer joins or specialized functional parts?",
+          "poles": [
+            {
+              "key": "reduce-joins",
+              "label": "Reduce joins (simplify interfaces)"
+            },
+            {
+              "key": "specialize-parts",
+              "label": "Specialize parts (separate functions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a multi-material component prioritize fewer joins or specialized functional parts?",
+            "poles": [
+              {
+                "label": "Reduce joins (simplify interfaces)",
+                "text": "Favor an integral part with fewer material boundaries."
+              },
+              {
+                "label": "Specialize parts (separate functions)",
+                "text": "Assign distinct tasks to materials and qualify their interface."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0019",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0020",
+          "name": "Tolerance allocation",
+          "question": "Should a manufacturer tighten geometry tolerance or design around its measured variation?",
+          "poles": [
+            {
+              "key": "tighter-tolerance",
+              "label": "Tighter tolerance (reduce variation)"
+            },
+            {
+              "key": "variation-tolerant-design",
+              "label": "Variation-tolerant design (robust geometry)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a manufacturer tighten geometry tolerance or design around its measured variation?",
+            "poles": [
+              {
+                "label": "Tighter tolerance (reduce variation)",
+                "text": "Narrow production limits for a critical physical dimension."
+              },
+              {
+                "label": "Variation-tolerant design (robust geometry)",
+                "text": "Change geometry to reduce response sensitivity across measured tolerances."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0020",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0021",
+          "name": "Inspection scheduling",
+          "question": "Should service checks occur on a fixed cycle or respond to condition signals?",
+          "poles": [
+            {
+              "key": "fixed-schedule",
+              "label": "Fixed schedule (routine inspections)"
+            },
+            {
+              "key": "condition-monitoring",
+              "label": "Condition monitoring (follow degradation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should service checks occur on a fixed cycle or respond to condition signals?",
+            "poles": [
+              {
+                "label": "Fixed schedule (routine inspections)",
+                "text": "Inspect at defined service or use intervals."
+              },
+              {
+                "label": "Condition monitoring (follow degradation)",
+                "text": "Use qualified indicators to trigger inspection or replacement."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0021",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0022",
+          "name": "Maintenance posture",
+          "question": "Should degradation response emphasize retesting or replacement?",
+          "poles": [
+            {
+              "key": "retest-for-service",
+              "label": "Retest for service (qualify continued use)"
+            },
+            {
+              "key": "replace-on-policy",
+              "label": "Replace on policy (renew capacity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should degradation response emphasize retesting or replacement?",
+            "poles": [
+              {
+                "label": "Retest for service (qualify continued use)",
+                "text": "Assess actual degradation against a declared service criterion."
+              },
+              {
+                "label": "Replace on policy (renew capacity)",
+                "text": "Replace components on a conservative schedule while examining causes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0022",
+          "archetype": "matter-circular-service-designer"
+        },
+        {
+          "id": "matter0023",
+          "name": "End-of-life design",
+          "question": "Should a multi-material design prioritize separation or longer uninterrupted service?",
+          "poles": [
+            {
+              "key": "separation",
+              "label": "Separation (recover constituents)"
+            },
+            {
+              "key": "service-extension",
+              "label": "Service extension (retain function longer)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a multi-material design prioritize separation or longer uninterrupted service?",
+            "poles": [
+              {
+                "label": "Separation (recover constituents)",
+                "text": "Design joins and labeling for disassembly and material recovery."
+              },
+              {
+                "label": "Service extension (retain function longer)",
+                "text": "Prioritize long life and durable joins where service dominates total use."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0023",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0024",
+          "name": "Supply qualification",
+          "question": "Should a specification require one exact material route or qualify equivalent routes?",
+          "poles": [
+            {
+              "key": "fixed-specification",
+              "label": "Fixed specification (preserve known route)"
+            },
+            {
+              "key": "equivalent-routes",
+              "label": "Equivalent routes (qualify substitutes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a specification require one exact material route or qualify equivalent routes?",
+            "poles": [
+              {
+                "label": "Fixed specification (preserve known route)",
+                "text": "Use a narrow process and material specification for a demanding function."
+              },
+              {
+                "label": "Equivalent routes (qualify substitutes)",
+                "text": "Accept alternatives that pass independent target tests."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0024",
+          "archetype": "matter-structural-pragmatist"
+        }
+      ]
+    },
+    {
+      "id": "cat-quantum-hardware",
+      "name": "Quantum hardware",
+      "topics": [
+        {
+          "id": "matter0025",
+          "name": "Hardware starting point",
+          "question": "Should a gate demonstrator prioritize lithographic integration or identical natural emitters?",
+          "poles": [
+            {
+              "key": "engineered-circuits",
+              "label": "Engineered circuits (integrated device route)"
+            },
+            {
+              "key": "atomic-elements",
+              "label": "Atomic elements (natural transition route)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a gate demonstrator prioritize lithographic integration or identical natural emitters?",
+            "poles": [
+              {
+                "label": "Engineered circuits (integrated device route)",
+                "text": "Use patterned solid-state quantum elements with on-chip control."
+              },
+              {
+                "label": "Atomic elements (natural transition route)",
+                "text": "Use controlled natural quantum transitions as the device states."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0025",
+          "archetype": "matter-fault-tolerance-engineer"
+        },
+        {
+          "id": "matter0026",
+          "name": "Qubit protection",
+          "question": "Should a hardware milestone prioritize physical coherence or measured error suppression at logical scale?",
+          "poles": [
+            {
+              "key": "physical-coherence",
+              "label": "Physical coherence (improve device layer)"
+            },
+            {
+              "key": "logical-suppression",
+              "label": "Logical suppression (test protected behavior)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a hardware milestone prioritize physical coherence or measured error suppression at logical scale?",
+            "poles": [
+              {
+                "label": "Physical coherence (improve device layer)",
+                "text": "Reduce material and control noise before expanding coding overhead."
+              },
+              {
+                "label": "Logical suppression (test protected behavior)",
+                "text": "Demonstrate improvement as a code is enlarged under specified cycles."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0026",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0027",
+          "name": "Connectivity",
+          "question": "Should a quantum project prefer dense fixed nearest-neighbor links or configurable links over greater distance?",
+          "poles": [
+            {
+              "key": "fixed-local-links",
+              "label": "Fixed local links (regular topology)"
+            },
+            {
+              "key": "configurable-links",
+              "label": "Configurable links (select distant interaction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a quantum project prefer dense fixed nearest-neighbor links or configurable links over greater distance?",
+            "poles": [
+              {
+                "label": "Fixed local links (regular topology)",
+                "text": "Use stable interactions primarily between nearby units."
+              },
+              {
+                "label": "Configurable links (select distant interaction)",
+                "text": "Support links that can address farther-separated units selectively."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0027",
+          "archetype": "matter-fault-tolerance-engineer"
+        },
+        {
+          "id": "matter0028",
+          "name": "Hardware yield",
+          "question": "Should installation target a few exceptional components or many similarly reliable components?",
+          "poles": [
+            {
+              "key": "exception-targets",
+              "label": "Exception targets (push a device limit)"
+            },
+            {
+              "key": "uniform-array",
+              "label": "Uniform array (control distribution)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should installation target a few exceptional components or many similarly reliable components?",
+            "poles": [
+              {
+                "label": "Exception targets (push a device limit)",
+                "text": "Select high-performing devices to test a specific mechanism."
+              },
+              {
+                "label": "Uniform array (control distribution)",
+                "text": "Prioritize distribution and stable performance across a device stack."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0028",
+          "archetype": "matter-discovery-screener"
+        },
+        {
+          "id": "matter0029",
+          "name": "Benchmark choice",
+          "question": "Should a quantum benchmark lead with component fidelity or a whole-task metric?",
+          "poles": [
+            {
+              "key": "component-benchmark",
+              "label": "Component benchmark (localized performance)"
+            },
+            {
+              "key": "task-benchmark",
+              "label": "Task benchmark (integrated result)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a quantum benchmark lead with component fidelity or a whole-task metric?",
+            "poles": [
+              {
+                "label": "Component benchmark (localized performance)",
+                "text": "Measure individual gate, readout or memory quality in defined conditions."
+              },
+              {
+                "label": "Task benchmark (integrated result)",
+                "text": "Report the quality and resources of a defined complete task."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0029",
+          "archetype": "matter-production-custodian"
+        },
+        {
+          "id": "matter0030",
+          "name": "Control placement",
+          "question": "Should engineering prioritize local control interfaces or centralized high-level orchestration?",
+          "poles": [
+            {
+              "key": "local-control",
+              "label": "Local control (near-die operation)"
+            },
+            {
+              "key": "central-orchestration",
+              "label": "Central orchestration (remote coordination)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should engineering prioritize local control interfaces or centralized high-level orchestration?",
+            "poles": [
+              {
+                "label": "Local control (near-die operation)",
+                "text": "Move relevant control closer to hardware where feasible."
+              },
+              {
+                "label": "Central orchestration (remote coordination)",
+                "text": "Keep substantial control and decision logic in a coordinated external system."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0030",
+          "archetype": "matter-fault-tolerance-engineer"
+        },
+        {
+          "id": "matter0031",
+          "name": "Noise handling",
+          "question": "Should a testbed improve passive shielding or exploit active calibration and compensation?",
+          "poles": [
+            {
+              "key": "passive-isolation",
+              "label": "Passive isolation (reduce coupling)"
+            },
+            {
+              "key": "active-compensation",
+              "label": "Active compensation (track and respond)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a testbed improve passive shielding or exploit active calibration and compensation?",
+            "poles": [
+              {
+                "label": "Passive isolation (reduce coupling)",
+                "text": "Change the environment to reduce unwanted disturbances."
+              },
+              {
+                "label": "Active compensation (track and respond)",
+                "text": "Measure disturbance and apply a calibrated correction."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0031",
+          "archetype": "matter-production-custodian"
+        },
+        {
+          "id": "matter0032",
+          "name": "Prototype objective",
+          "question": "Should early hardware demonstrate a protected primitive or deliver an unprotected useful-scale experiment?",
+          "poles": [
+            {
+              "key": "protected-primitive",
+              "label": "Protected primitive (scalability gate)"
+            },
+            {
+              "key": "unprotected-task",
+              "label": "Unprotected task (near-term evidence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should early hardware demonstrate a protected primitive or deliver an unprotected useful-scale experiment?",
+            "poles": [
+              {
+                "label": "Protected primitive (scalability gate)",
+                "text": "Demonstrate a small controlled primitive with an error-corrected path."
+              },
+              {
+                "label": "Unprotected task (near-term evidence)",
+                "text": "Run a scoped experiment without full correction and compare it with qualified baselines."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0032",
+          "archetype": "matter-fault-tolerance-engineer"
+        }
+      ]
+    },
+    {
+      "id": "cat-sensing-and-technology-choices",
+      "name": "Sensing and technology choices",
+      "topics": [
+        {
+          "id": "matter0033",
+          "name": "Sensing priority",
+          "question": "Should a quantum sensor be selected chiefly for coherence time or strength of signal coupling?",
+          "poles": [
+            {
+              "key": "long-coherence",
+              "label": "Long coherence (extend interrogation)"
+            },
+            {
+              "key": "strong-transduction",
+              "label": "Strong transduction (increase response)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a quantum sensor be selected chiefly for coherence time or strength of signal coupling?",
+            "poles": [
+              {
+                "label": "Long coherence (extend interrogation)",
+                "text": "Suppress environmental processes that erase usable phase information."
+              },
+              {
+                "label": "Strong transduction (increase response)",
+                "text": "Increase the response of the sensor to the target quantity."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0033",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0034",
+          "name": "Sensor format",
+          "question": "Should a spatial sensing task prioritize an ensemble or an individual quantum element?",
+          "poles": [
+            {
+              "key": "ensemble-sensor",
+              "label": "Ensemble sensor (many emitters)"
+            },
+            {
+              "key": "individual-element",
+              "label": "Individual element (local probe)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a spatial sensing task prioritize an ensemble or an individual quantum element?",
+            "poles": [
+              {
+                "label": "Ensemble sensor (many emitters)",
+                "text": "Use jointly interrogated elements to estimate an aggregate response."
+              },
+              {
+                "label": "Individual element (local probe)",
+                "text": "Use one controllable element to interrogate a narrowly defined region."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0034",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0035",
+          "name": "Readout improvement",
+          "question": "Should sensor work seek stronger readout per shot or collect more repeated shots?",
+          "poles": [
+            {
+              "key": "readout-quality",
+              "label": "Readout quality (more information per shot)"
+            },
+            {
+              "key": "repeated-shots",
+              "label": "Repeated shots (average stable results)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should sensor work seek stronger readout per shot or collect more repeated shots?",
+            "poles": [
+              {
+                "label": "Readout quality (more information per shot)",
+                "text": "Improve the distinguishability of outputs under a specified measurement."
+              },
+              {
+                "label": "Repeated shots (average stable results)",
+                "text": "Collect more trials under verified similar conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0035",
+          "archetype": "matter-fault-tolerance-engineer"
+        },
+        {
+          "id": "matter0036",
+          "name": "Probe waveform",
+          "question": "Should sensing emphasize a static field measurement or selected time-varying components?",
+          "poles": [
+            {
+              "key": "static-response",
+              "label": "Static response (quasi-steady target)"
+            },
+            {
+              "key": "frequency-selectivity",
+              "label": "Frequency selectivity (oscillating target)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should sensing emphasize a static field measurement or selected time-varying components?",
+            "poles": [
+              {
+                "label": "Static response (quasi-steady target)",
+                "text": "Use a protocol aimed at constant or slowly varying inputs."
+              },
+              {
+                "label": "Frequency selectivity (oscillating target)",
+                "text": "Use a protocol tuned to input variations in a specified band."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0036",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0037",
+          "name": "Advantage metric",
+          "question": "Should a technology demonstration report intrinsic sensitivity or deployed total performance?",
+          "poles": [
+            {
+              "key": "intrinsic-metric",
+              "label": "Intrinsic metric (bench instrument performance)"
+            },
+            {
+              "key": "system-metric",
+              "label": "System metric (end-to-end utility)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a technology demonstration report intrinsic sensitivity or deployed total performance?",
+            "poles": [
+              {
+                "label": "Intrinsic metric (bench instrument performance)",
+                "text": "Compare sensitivity, stability or error under documented controlled conditions."
+              },
+              {
+                "label": "System metric (end-to-end utility)",
+                "text": "Compare results including time, calibration, support and classical baseline."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0037",
+          "archetype": "matter-quantum-sensor-developer"
+        },
+        {
+          "id": "matter0038",
+          "name": "Operating environment",
+          "question": "Should technology development prioritize a controlled enclosure or robustness under changing field conditions?",
+          "poles": [
+            {
+              "key": "controlled-enclosure",
+              "label": "Controlled enclosure (isolate and characterize)"
+            },
+            {
+              "key": "field-robustness",
+              "label": "Field robustness (tolerate changing conditions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should technology development prioritize a controlled enclosure or robustness under changing field conditions?",
+            "poles": [
+              {
+                "label": "Controlled enclosure (isolate and characterize)",
+                "text": "Use stabilized conditions where the physical mechanism can be isolated."
+              },
+              {
+                "label": "Field robustness (tolerate changing conditions)",
+                "text": "Qualify performance across plausible operating disturbances."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0038",
+          "archetype": "matter-structural-pragmatist"
+        },
+        {
+          "id": "matter0039",
+          "name": "Technology portfolio",
+          "question": "Should a program specialize in one hardware platform or preserve multiple options?",
+          "poles": [
+            {
+              "key": "platform-focus",
+              "label": "Platform focus (deepen one route)"
+            },
+            {
+              "key": "platform-diversity",
+              "label": "Platform diversity (keep comparison open)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a program specialize in one hardware platform or preserve multiple options?",
+            "poles": [
+              {
+                "label": "Platform focus (deepen one route)",
+                "text": "Concentrate research on the platform best matched to a scoped task."
+              },
+              {
+                "label": "Platform diversity (keep comparison open)",
+                "text": "Keep distinct platforms active against task-specific milestones."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0039",
+          "archetype": "matter-production-custodian"
+        },
+        {
+          "id": "matter0040",
+          "name": "Release assertion",
+          "question": "Should an applied physics report emphasize a benchmark milestone or verified usefulness?",
+          "poles": [
+            {
+              "key": "benchmark-milestone",
+              "label": "Benchmark milestone (claim scoped advance)"
+            },
+            {
+              "key": "verified-usefulness",
+              "label": "Verified usefulness (demonstrate task fit)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an applied physics report emphasize a benchmark milestone or verified usefulness?",
+            "poles": [
+              {
+                "label": "Benchmark milestone (claim scoped advance)",
+                "text": "State the exact device or material limit that improved and its conditions."
+              },
+              {
+                "label": "Verified usefulness (demonstrate task fit)",
+                "text": "Show a qualified advantage on a defined practical task against a good baseline."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/matter-research.md#matter0040",
+          "archetype": "matter-discovery-screener"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "matter-structural-pragmatist": {
+      "name": "Structural pragmatist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type responsible for reliable in-service mechanical behavior.",
+      "skin": "mattercapades",
+      "stack": "Structural pragmatist",
+      "stackKey": "matter-structural-pragmatist",
+      "date": "2026",
+      "emblem": "images/emblems/matter-structural-pragmatist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Structural pragmatist",
+        "archetype": "Structural pragmatist",
+        "aboutMe": "Give me the real load and flaw envelope before telling me which material wins.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 91,
+              "strength-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stiffness-first": 63,
+              "strength-first": -43,
+              "intensity": 63
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 91,
+              "nominal-strength": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "flaw-resistance": 63,
+              "nominal-strength": -43,
+              "intensity": 63
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": -59,
+              "fatigue-performance": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "peak-load-margin": -41,
+              "fatigue-performance": 61,
+              "intensity": 61
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 58,
+              "dissipate-motion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "shift-resonance": 40,
+              "dissipate-motion": 13,
+              "intensity": 40
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 58,
+              "heat-isolation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "heat-spreading": 40,
+              "heat-isolation": 13,
+              "intensity": 40
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 20,
+              "accommodate-mismatch": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "match-expansion": 14,
+              "accommodate-mismatch": 39,
+              "intensity": 39
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": -59,
+              "isotropic-response": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "directional-response": -41,
+              "isotropic-response": 61,
+              "intensity": 61
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": -59,
+              "geometry-matched-piece": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "standard-coupon": -41,
+              "geometry-matched-piece": 61,
+              "intensity": 61
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": -59,
+              "measured-screen": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "computed-screen": -41,
+              "measured-screen": 61,
+              "intensity": 61
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 91,
+              "property-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "requirement-first": 63,
+              "property-first": -43,
+              "intensity": 63
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 91,
+              "multivariate-fit": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interpretable-descriptors": 63,
+              "multivariate-fit": -43,
+              "intensity": 63
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": 20,
+              "defect-aware-solid": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ideal-periodic-solid": 14,
+              "defect-aware-solid": 39,
+              "intensity": 39
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 91,
+              "family-diversification": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "adjacent-variants": 63,
+              "family-diversification": -43,
+              "intensity": 63
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -41,
+              "provenance-rich-dataset": 61,
+              "intensity": 61
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -41,
+              "batch-reproducibility": 61,
+              "intensity": 61
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -41,
+              "tradeoff-frontier": 61,
+              "intensity": 61
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 91,
+              "novel-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mature-route": 63,
+              "novel-route": -43,
+              "intensity": 63
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": -59,
+              "surface-strategy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bulk-selection": -41,
+              "surface-strategy": 61,
+              "intensity": 61
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 91,
+              "specialize-parts": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduce-joins": 63,
+              "specialize-parts": -43,
+              "intensity": 63
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": 20,
+              "variation-tolerant-design": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "tighter-tolerance": 14,
+              "variation-tolerant-design": 39,
+              "intensity": 39
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": 91,
+              "condition-monitoring": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "fixed-schedule": 63,
+              "condition-monitoring": -43,
+              "intensity": 63
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": -59,
+              "replace-on-policy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "retest-for-service": -41,
+              "replace-on-policy": 61,
+              "intensity": 61
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": -59,
+              "service-extension": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "separation": -41,
+              "service-extension": 61,
+              "intensity": 61
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": 91,
+              "equivalent-routes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "fixed-specification": 63,
+              "equivalent-routes": -43,
+              "intensity": 63
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 0,
+              "logical-suppression": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "physical-coherence": 0,
+              "logical-suppression": 0,
+              "intensity": 0
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": 0,
+              "uniform-array": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "exception-targets": 0,
+              "uniform-array": 0,
+              "intensity": 0
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": 58,
+              "task-benchmark": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "component-benchmark": 40,
+              "task-benchmark": 13,
+              "intensity": 40
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 0,
+              "central-orchestration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-control": 0,
+              "central-orchestration": 0,
+              "intensity": 0
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 0,
+              "active-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "passive-isolation": 0,
+              "active-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": 0,
+              "unprotected-task": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-primitive": 0,
+              "unprotected-task": 0,
+              "intensity": 0
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 0,
+              "strong-transduction": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "long-coherence": 0,
+              "strong-transduction": 0,
+              "intensity": 0
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 0,
+              "individual-element": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ensemble-sensor": 0,
+              "individual-element": 0,
+              "intensity": 0
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": 0,
+              "repeated-shots": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "readout-quality": 0,
+              "repeated-shots": 0,
+              "intensity": 0
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 0,
+              "frequency-selectivity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "static-response": 0,
+              "frequency-selectivity": 0,
+              "intensity": 0
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": 20,
+              "system-metric": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "intrinsic-metric": 14,
+              "system-metric": 39,
+              "intensity": 39
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -41,
+              "field-robustness": 61,
+              "intensity": 61
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": 20,
+              "platform-diversity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "platform-focus": 14,
+              "platform-diversity": 39,
+              "intensity": 39
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -41,
+              "verified-usefulness": 61,
+              "intensity": 61
+            }
+          }
+        }
+      }
+    },
+    "matter-discovery-screener": {
+      "name": "Discovery screener",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type building diverse material candidate portfolios from tractable descriptors.",
+      "skin": "mattercapades",
+      "stack": "Discovery screener",
+      "stackKey": "matter-discovery-screener",
+      "date": "2026",
+      "emblem": "images/emblems/matter-discovery-screener.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Discovery screener",
+        "archetype": "Discovery screener",
+        "aboutMe": "I search broadly in a comparable representation, then make the specimens that would change the ranking.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 58,
+              "strength-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "stiffness-first": 45,
+              "strength-first": 15,
+              "intensity": 45
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 20,
+              "nominal-strength": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "flaw-resistance": 16,
+              "nominal-strength": 44,
+              "intensity": 44
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": 58,
+              "fatigue-performance": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "peak-load-margin": 45,
+              "fatigue-performance": 15,
+              "intensity": 45
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 58,
+              "dissipate-motion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "shift-resonance": 45,
+              "dissipate-motion": 15,
+              "intensity": 45
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 20,
+              "heat-isolation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "heat-spreading": 16,
+              "heat-isolation": 44,
+              "intensity": 44
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 58,
+              "accommodate-mismatch": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "match-expansion": 45,
+              "accommodate-mismatch": 15,
+              "intensity": 45
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": 20,
+              "isotropic-response": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "directional-response": 16,
+              "isotropic-response": 44,
+              "intensity": 44
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": 58,
+              "geometry-matched-piece": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "standard-coupon": 45,
+              "geometry-matched-piece": 15,
+              "intensity": 45
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": 91,
+              "measured-screen": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "computed-screen": 71,
+              "measured-screen": -48,
+              "intensity": 71
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": -59,
+              "property-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "requirement-first": -46,
+              "property-first": 69,
+              "intensity": 69
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": -59,
+              "multivariate-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interpretable-descriptors": -46,
+              "multivariate-fit": 69,
+              "intensity": 69
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": 91,
+              "defect-aware-solid": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "ideal-periodic-solid": 71,
+              "defect-aware-solid": -48,
+              "intensity": 71
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": -59,
+              "family-diversification": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "adjacent-variants": -46,
+              "family-diversification": 69,
+              "intensity": 69
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -46,
+              "provenance-rich-dataset": 69,
+              "intensity": 69
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": 91,
+              "batch-reproducibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "best-specimen": 71,
+              "batch-reproducibility": -48,
+              "intensity": 71
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -46,
+              "tradeoff-frontier": 69,
+              "intensity": 69
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": -59,
+              "novel-route": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "mature-route": -46,
+              "novel-route": 69,
+              "intensity": 69
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": 58,
+              "surface-strategy": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "bulk-selection": 45,
+              "surface-strategy": 15,
+              "intensity": 45
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 20,
+              "specialize-parts": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "reduce-joins": 16,
+              "specialize-parts": 44,
+              "intensity": 44
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": -59,
+              "variation-tolerant-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tighter-tolerance": -46,
+              "variation-tolerant-design": 69,
+              "intensity": 69
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": 58,
+              "condition-monitoring": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fixed-schedule": 45,
+              "condition-monitoring": 15,
+              "intensity": 45
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": -59,
+              "replace-on-policy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "retest-for-service": -46,
+              "replace-on-policy": 69,
+              "intensity": 69
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": 91,
+              "service-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "separation": 71,
+              "service-extension": -48,
+              "intensity": 71
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": 20,
+              "equivalent-routes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-specification": 16,
+              "equivalent-routes": 44,
+              "intensity": 44
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 58,
+              "atomic-elements": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "engineered-circuits": 45,
+              "atomic-elements": 15,
+              "intensity": 45
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 58,
+              "logical-suppression": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "physical-coherence": 45,
+              "logical-suppression": 15,
+              "intensity": 45
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": 91,
+              "uniform-array": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exception-targets": 71,
+              "uniform-array": -48,
+              "intensity": 71
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": 58,
+              "task-benchmark": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "component-benchmark": 45,
+              "task-benchmark": 15,
+              "intensity": 45
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 20,
+              "central-orchestration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-control": 16,
+              "central-orchestration": 44,
+              "intensity": 44
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 20,
+              "active-compensation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "passive-isolation": 16,
+              "active-compensation": 44,
+              "intensity": 44
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": 20,
+              "unprotected-task": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "protected-primitive": 16,
+              "unprotected-task": 44,
+              "intensity": 44
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 20,
+              "strong-transduction": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "long-coherence": 16,
+              "strong-transduction": 44,
+              "intensity": 44
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 58,
+              "individual-element": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ensemble-sensor": 45,
+              "individual-element": 15,
+              "intensity": 45
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": 20,
+              "repeated-shots": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "readout-quality": 16,
+              "repeated-shots": 44,
+              "intensity": 44
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 58,
+              "frequency-selectivity": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "static-response": 45,
+              "frequency-selectivity": 15,
+              "intensity": 45
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": 58,
+              "system-metric": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "intrinsic-metric": 45,
+              "system-metric": 15,
+              "intensity": 45
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": 58,
+              "field-robustness": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "controlled-enclosure": 45,
+              "field-robustness": 15,
+              "intensity": 45
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": 20,
+              "platform-diversity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "platform-focus": 16,
+              "platform-diversity": 44,
+              "intensity": 44
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": 91,
+              "verified-usefulness": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "benchmark-milestone": 71,
+              "verified-usefulness": -48,
+              "intensity": 71
+            }
+          }
+        }
+      }
+    },
+    "matter-production-custodian": {
+      "name": "Production custodian",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type making an observed material response repeatable across batches.",
+      "skin": "mattercapades",
+      "stack": "Production custodian",
+      "stackKey": "matter-production-custodian",
+      "date": "2026",
+      "emblem": "images/emblems/matter-production-custodian.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Production custodian",
+        "archetype": "Production custodian",
+        "aboutMe": "My material property includes the spread from the real route, and my design has to live with it.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 58,
+              "strength-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "stiffness-first": 44,
+              "strength-first": 14,
+              "intensity": 44
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 58,
+              "nominal-strength": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "flaw-resistance": 44,
+              "nominal-strength": 14,
+              "intensity": 44
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": -59,
+              "fatigue-performance": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "peak-load-margin": -44,
+              "fatigue-performance": 67,
+              "intensity": 67
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 20,
+              "dissipate-motion": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shift-resonance": 15,
+              "dissipate-motion": 43,
+              "intensity": 43
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 58,
+              "heat-isolation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "heat-spreading": 44,
+              "heat-isolation": 14,
+              "intensity": 44
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 58,
+              "accommodate-mismatch": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "match-expansion": 44,
+              "accommodate-mismatch": 14,
+              "intensity": 44
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": -59,
+              "isotropic-response": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "directional-response": -44,
+              "isotropic-response": 67,
+              "intensity": 67
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": -59,
+              "geometry-matched-piece": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "standard-coupon": -44,
+              "geometry-matched-piece": 67,
+              "intensity": 67
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": -59,
+              "measured-screen": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "computed-screen": -44,
+              "measured-screen": 67,
+              "intensity": 67
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 91,
+              "property-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "requirement-first": 68,
+              "property-first": -46,
+              "intensity": 68
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 91,
+              "multivariate-fit": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interpretable-descriptors": 68,
+              "multivariate-fit": -46,
+              "intensity": 68
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": -59,
+              "defect-aware-solid": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-periodic-solid": -44,
+              "defect-aware-solid": 67,
+              "intensity": 67
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 91,
+              "family-diversification": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "adjacent-variants": 68,
+              "family-diversification": -46,
+              "intensity": 68
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -44,
+              "provenance-rich-dataset": 67,
+              "intensity": 67
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -44,
+              "batch-reproducibility": 67,
+              "intensity": 67
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -44,
+              "tradeoff-frontier": 67,
+              "intensity": 67
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 91,
+              "novel-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mature-route": 68,
+              "novel-route": -46,
+              "intensity": 68
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": -59,
+              "surface-strategy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bulk-selection": -44,
+              "surface-strategy": 67,
+              "intensity": 67
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 91,
+              "specialize-parts": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduce-joins": 68,
+              "specialize-parts": -46,
+              "intensity": 68
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": -59,
+              "variation-tolerant-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tighter-tolerance": -44,
+              "variation-tolerant-design": 67,
+              "intensity": 67
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": -59,
+              "condition-monitoring": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-schedule": -44,
+              "condition-monitoring": 67,
+              "intensity": 67
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": 58,
+              "replace-on-policy": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retest-for-service": 44,
+              "replace-on-policy": 14,
+              "intensity": 44
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": -59,
+              "service-extension": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "separation": -44,
+              "service-extension": 67,
+              "intensity": 67
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": 91,
+              "equivalent-routes": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "fixed-specification": 68,
+              "equivalent-routes": -46,
+              "intensity": 68
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 20,
+              "atomic-elements": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "engineered-circuits": 15,
+              "atomic-elements": 43,
+              "intensity": 43
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 58,
+              "logical-suppression": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "physical-coherence": 44,
+              "logical-suppression": 14,
+              "intensity": 44
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 20,
+              "configurable-links": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-local-links": 15,
+              "configurable-links": 43,
+              "intensity": 43
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": -59,
+              "uniform-array": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exception-targets": -44,
+              "uniform-array": 67,
+              "intensity": 67
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": 91,
+              "task-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "component-benchmark": 68,
+              "task-benchmark": -46,
+              "intensity": 68
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": -59,
+              "central-orchestration": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-control": -44,
+              "central-orchestration": 67,
+              "intensity": 67
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 91,
+              "active-compensation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "passive-isolation": 68,
+              "active-compensation": -46,
+              "intensity": 68
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": -59,
+              "unprotected-task": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "protected-primitive": -44,
+              "unprotected-task": 67,
+              "intensity": 67
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 20,
+              "strong-transduction": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "long-coherence": 15,
+              "strong-transduction": 43,
+              "intensity": 43
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 58,
+              "individual-element": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ensemble-sensor": 44,
+              "individual-element": 14,
+              "intensity": 44
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": 20,
+              "repeated-shots": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "readout-quality": 15,
+              "repeated-shots": 43,
+              "intensity": 43
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 58,
+              "frequency-selectivity": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "static-response": 44,
+              "frequency-selectivity": 14,
+              "intensity": 44
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": 58,
+              "system-metric": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "intrinsic-metric": 44,
+              "system-metric": 14,
+              "intensity": 44
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -44,
+              "field-robustness": 67,
+              "intensity": 67
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": -59,
+              "platform-diversity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "platform-focus": -44,
+              "platform-diversity": 67,
+              "intensity": 67
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -44,
+              "verified-usefulness": 67,
+              "intensity": 67
+            }
+          }
+        }
+      }
+    },
+    "matter-fault-tolerance-engineer": {
+      "name": "Fault-tolerance engineer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type comparing component performance against measured logical protection.",
+      "skin": "mattercapades",
+      "stack": "Fault-tolerance engineer",
+      "stackKey": "matter-fault-tolerance-engineer",
+      "date": "2026",
+      "emblem": "images/emblems/matter-fault-tolerance-engineer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Fault-tolerance engineer",
+        "archetype": "Fault-tolerance engineer",
+        "aboutMe": "Better components matter, but the scaling trend has to survive the full correction cycle.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 0,
+              "strength-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "stiffness-first": 0,
+              "strength-first": 0,
+              "intensity": 0
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 0,
+              "nominal-strength": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "flaw-resistance": 0,
+              "nominal-strength": 0,
+              "intensity": 0
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": 0,
+              "fatigue-performance": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peak-load-margin": 0,
+              "fatigue-performance": 0,
+              "intensity": 0
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 0,
+              "dissipate-motion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shift-resonance": 0,
+              "dissipate-motion": 0,
+              "intensity": 0
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 0,
+              "heat-isolation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "heat-spreading": 0,
+              "heat-isolation": 0,
+              "intensity": 0
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 0,
+              "accommodate-mismatch": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "match-expansion": 0,
+              "accommodate-mismatch": 0,
+              "intensity": 0
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": 0,
+              "isotropic-response": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "directional-response": 0,
+              "isotropic-response": 0,
+              "intensity": 0
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": 0,
+              "geometry-matched-piece": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "standard-coupon": 0,
+              "geometry-matched-piece": 0,
+              "intensity": 0
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": 91,
+              "measured-screen": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "computed-screen": 66,
+              "measured-screen": -45,
+              "intensity": 66
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 58,
+              "property-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "requirement-first": 42,
+              "property-first": 14,
+              "intensity": 42
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 58,
+              "multivariate-fit": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interpretable-descriptors": 42,
+              "multivariate-fit": 14,
+              "intensity": 42
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": 58,
+              "defect-aware-solid": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "ideal-periodic-solid": 42,
+              "defect-aware-solid": 14,
+              "intensity": 42
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 20,
+              "family-diversification": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "adjacent-variants": 15,
+              "family-diversification": 42,
+              "intensity": 42
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -43,
+              "provenance-rich-dataset": 65,
+              "intensity": 65
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": 20,
+              "batch-reproducibility": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "best-specimen": 15,
+              "batch-reproducibility": 42,
+              "intensity": 42
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -43,
+              "tradeoff-frontier": 65,
+              "intensity": 65
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 91,
+              "novel-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mature-route": 66,
+              "novel-route": -45,
+              "intensity": 66
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": 58,
+              "surface-strategy": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "bulk-selection": 42,
+              "surface-strategy": 14,
+              "intensity": 42
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 58,
+              "specialize-parts": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "reduce-joins": 42,
+              "specialize-parts": 14,
+              "intensity": 42
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": -59,
+              "variation-tolerant-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tighter-tolerance": -43,
+              "variation-tolerant-design": 65,
+              "intensity": 65
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": 20,
+              "condition-monitoring": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-schedule": 15,
+              "condition-monitoring": 42,
+              "intensity": 42
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": -59,
+              "replace-on-policy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "retest-for-service": -43,
+              "replace-on-policy": 65,
+              "intensity": 65
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": 20,
+              "service-extension": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "separation": 15,
+              "service-extension": 42,
+              "intensity": 42
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": -59,
+              "equivalent-routes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-specification": -43,
+              "equivalent-routes": 65,
+              "intensity": 65
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 91,
+              "atomic-elements": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "engineered-circuits": 66,
+              "atomic-elements": -45,
+              "intensity": 66
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": -59,
+              "logical-suppression": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "physical-coherence": -43,
+              "logical-suppression": 65,
+              "intensity": 65
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 91,
+              "configurable-links": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "fixed-local-links": 66,
+              "configurable-links": -45,
+              "intensity": 66
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": -59,
+              "uniform-array": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exception-targets": -43,
+              "uniform-array": 65,
+              "intensity": 65
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": -59,
+              "task-benchmark": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "component-benchmark": -43,
+              "task-benchmark": 65,
+              "intensity": 65
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 91,
+              "central-orchestration": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-control": 66,
+              "central-orchestration": -45,
+              "intensity": 66
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": -59,
+              "active-compensation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "passive-isolation": -43,
+              "active-compensation": 65,
+              "intensity": 65
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": 91,
+              "unprotected-task": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "protected-primitive": 66,
+              "unprotected-task": -45,
+              "intensity": 66
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 58,
+              "strong-transduction": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "long-coherence": 42,
+              "strong-transduction": 14,
+              "intensity": 42
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 20,
+              "individual-element": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ensemble-sensor": 15,
+              "individual-element": 42,
+              "intensity": 42
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": -59,
+              "repeated-shots": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "readout-quality": -43,
+              "repeated-shots": 65,
+              "intensity": 65
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 20,
+              "frequency-selectivity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "static-response": 15,
+              "frequency-selectivity": 42,
+              "intensity": 42
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": -59,
+              "system-metric": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "intrinsic-metric": -43,
+              "system-metric": 65,
+              "intensity": 65
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -43,
+              "field-robustness": 65,
+              "intensity": 65
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": -59,
+              "platform-diversity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "platform-focus": -43,
+              "platform-diversity": 65,
+              "intensity": 65
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": 91,
+              "verified-usefulness": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "benchmark-milestone": 66,
+              "verified-usefulness": -45,
+              "intensity": 66
+            }
+          }
+        }
+      }
+    },
+    "matter-quantum-sensor-developer": {
+      "name": "Quantum sensor developer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type translating transduction and coherence into reproducible measurement.",
+      "skin": "mattercapades",
+      "stack": "Quantum sensor developer",
+      "stackKey": "matter-quantum-sensor-developer",
+      "date": "2026",
+      "emblem": "images/emblems/matter-quantum-sensor-developer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Quantum sensor developer",
+        "archetype": "Quantum sensor developer",
+        "aboutMe": "I judge sensitivity for the input we actually seek and under the surroundings that we can control.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 58,
+              "strength-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "stiffness-first": 46,
+              "strength-first": 15,
+              "intensity": 46
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 58,
+              "nominal-strength": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "flaw-resistance": 46,
+              "nominal-strength": 15,
+              "intensity": 46
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": 20,
+              "fatigue-performance": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "peak-load-margin": 16,
+              "fatigue-performance": 46,
+              "intensity": 46
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 58,
+              "dissipate-motion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "shift-resonance": 46,
+              "dissipate-motion": 15,
+              "intensity": 46
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 91,
+              "heat-isolation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "heat-spreading": 73,
+              "heat-isolation": -50,
+              "intensity": 73
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 20,
+              "accommodate-mismatch": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "match-expansion": 16,
+              "accommodate-mismatch": 46,
+              "intensity": 46
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": 20,
+              "isotropic-response": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "directional-response": 16,
+              "isotropic-response": 46,
+              "intensity": 46
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": 58,
+              "geometry-matched-piece": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "standard-coupon": 46,
+              "geometry-matched-piece": 15,
+              "intensity": 46
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": 20,
+              "measured-screen": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "computed-screen": 16,
+              "measured-screen": 46,
+              "intensity": 46
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 91,
+              "property-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "requirement-first": 73,
+              "property-first": -50,
+              "intensity": 73
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 20,
+              "multivariate-fit": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "interpretable-descriptors": 16,
+              "multivariate-fit": 46,
+              "intensity": 46
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": -59,
+              "defect-aware-solid": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-periodic-solid": -47,
+              "defect-aware-solid": 71,
+              "intensity": 71
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 20,
+              "family-diversification": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "adjacent-variants": 16,
+              "family-diversification": 46,
+              "intensity": 46
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -47,
+              "provenance-rich-dataset": 71,
+              "intensity": 71
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -47,
+              "batch-reproducibility": 71,
+              "intensity": 71
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -47,
+              "tradeoff-frontier": 71,
+              "intensity": 71
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 20,
+              "novel-route": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mature-route": 16,
+              "novel-route": 46,
+              "intensity": 46
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": -59,
+              "surface-strategy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bulk-selection": -47,
+              "surface-strategy": 71,
+              "intensity": 71
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": -59,
+              "specialize-parts": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "reduce-joins": -47,
+              "specialize-parts": 71,
+              "intensity": 71
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": 20,
+              "variation-tolerant-design": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "tighter-tolerance": 16,
+              "variation-tolerant-design": 46,
+              "intensity": 46
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": -59,
+              "condition-monitoring": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-schedule": -47,
+              "condition-monitoring": 71,
+              "intensity": 71
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": 20,
+              "replace-on-policy": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "retest-for-service": 16,
+              "replace-on-policy": 46,
+              "intensity": 46
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": 58,
+              "service-extension": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "separation": 46,
+              "service-extension": 15,
+              "intensity": 46
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": 20,
+              "equivalent-routes": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-specification": 16,
+              "equivalent-routes": 46,
+              "intensity": 46
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": -59,
+              "atomic-elements": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "engineered-circuits": -47,
+              "atomic-elements": 71,
+              "intensity": 71
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 91,
+              "logical-suppression": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "physical-coherence": 73,
+              "logical-suppression": -50,
+              "intensity": 73
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 91,
+              "configurable-links": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "fixed-local-links": 73,
+              "configurable-links": -50,
+              "intensity": 73
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": 20,
+              "uniform-array": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exception-targets": 16,
+              "uniform-array": 46,
+              "intensity": 46
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": 91,
+              "task-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "component-benchmark": 73,
+              "task-benchmark": -50,
+              "intensity": 73
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 20,
+              "central-orchestration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-control": 16,
+              "central-orchestration": 46,
+              "intensity": 46
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 91,
+              "active-compensation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "passive-isolation": 73,
+              "active-compensation": -50,
+              "intensity": 73
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": 91,
+              "unprotected-task": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "protected-primitive": 73,
+              "unprotected-task": -50,
+              "intensity": 73
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": -59,
+              "strong-transduction": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "long-coherence": -47,
+              "strong-transduction": 71,
+              "intensity": 71
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": -59,
+              "individual-element": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ensemble-sensor": -47,
+              "individual-element": 71,
+              "intensity": 71
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": -59,
+              "repeated-shots": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "readout-quality": -47,
+              "repeated-shots": 71,
+              "intensity": 71
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": -59,
+              "frequency-selectivity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "static-response": -47,
+              "frequency-selectivity": 71,
+              "intensity": 71
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": 91,
+              "system-metric": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "intrinsic-metric": 73,
+              "system-metric": -50,
+              "intensity": 73
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -47,
+              "field-robustness": 71,
+              "intensity": 71
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": 20,
+              "platform-diversity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "platform-focus": 16,
+              "platform-diversity": 46,
+              "intensity": 46
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -47,
+              "verified-usefulness": 71,
+              "intensity": 71
+            }
+          }
+        }
+      }
+    },
+    "matter-circular-service-designer": {
+      "name": "Circular service designer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type evaluating maintenance and material recovery over the intended service life.",
+      "skin": "mattercapades",
+      "stack": "Circular service designer",
+      "stackKey": "matter-circular-service-designer",
+      "date": "2026",
+      "emblem": "images/emblems/matter-circular-service-designer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Circular service designer",
+        "archetype": "Circular service designer",
+        "aboutMe": "I compare the whole product life before locking in interfaces or a feedstock.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 58,
+              "strength-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "stiffness-first": 49,
+              "strength-first": 16,
+              "intensity": 49
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": -59,
+              "nominal-strength": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "flaw-resistance": -50,
+              "nominal-strength": 75,
+              "intensity": 75
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": 20,
+              "fatigue-performance": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "peak-load-margin": 17,
+              "fatigue-performance": 48,
+              "intensity": 48
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": -59,
+              "dissipate-motion": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shift-resonance": -50,
+              "dissipate-motion": 75,
+              "intensity": 75
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 58,
+              "heat-isolation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "heat-spreading": 49,
+              "heat-isolation": 16,
+              "intensity": 49
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": -59,
+              "accommodate-mismatch": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "match-expansion": -50,
+              "accommodate-mismatch": 75,
+              "intensity": 75
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": -59,
+              "isotropic-response": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "directional-response": -50,
+              "isotropic-response": 75,
+              "intensity": 75
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": 91,
+              "geometry-matched-piece": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "standard-coupon": 76,
+              "geometry-matched-piece": -52,
+              "intensity": 76
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": -59,
+              "measured-screen": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "computed-screen": -50,
+              "measured-screen": 75,
+              "intensity": 75
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 91,
+              "property-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "requirement-first": 76,
+              "property-first": -52,
+              "intensity": 76
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": -59,
+              "multivariate-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interpretable-descriptors": -50,
+              "multivariate-fit": 75,
+              "intensity": 75
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": -59,
+              "defect-aware-solid": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-periodic-solid": -50,
+              "defect-aware-solid": 75,
+              "intensity": 75
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": -59,
+              "family-diversification": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "adjacent-variants": -50,
+              "family-diversification": 75,
+              "intensity": 75
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -50,
+              "provenance-rich-dataset": 75,
+              "intensity": 75
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -50,
+              "batch-reproducibility": 75,
+              "intensity": 75
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -50,
+              "tradeoff-frontier": 75,
+              "intensity": 75
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 91,
+              "novel-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mature-route": 76,
+              "novel-route": -52,
+              "intensity": 76
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": -59,
+              "surface-strategy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bulk-selection": -50,
+              "surface-strategy": 75,
+              "intensity": 75
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 91,
+              "specialize-parts": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduce-joins": 76,
+              "specialize-parts": -52,
+              "intensity": 76
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": -59,
+              "variation-tolerant-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tighter-tolerance": -50,
+              "variation-tolerant-design": 75,
+              "intensity": 75
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": -59,
+              "condition-monitoring": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-schedule": -50,
+              "condition-monitoring": 75,
+              "intensity": 75
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": 91,
+              "replace-on-policy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "retest-for-service": 76,
+              "replace-on-policy": -52,
+              "intensity": 76
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": 91,
+              "service-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "separation": 76,
+              "service-extension": -52,
+              "intensity": 76
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": -59,
+              "equivalent-routes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-specification": -50,
+              "equivalent-routes": 75,
+              "intensity": 75
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 20,
+              "logical-suppression": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "physical-coherence": 17,
+              "logical-suppression": 48,
+              "intensity": 48
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 20,
+              "configurable-links": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-local-links": 17,
+              "configurable-links": 48,
+              "intensity": 48
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": 20,
+              "uniform-array": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exception-targets": 17,
+              "uniform-array": 48,
+              "intensity": 48
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": -59,
+              "task-benchmark": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "component-benchmark": -50,
+              "task-benchmark": 75,
+              "intensity": 75
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 20,
+              "central-orchestration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-control": 17,
+              "central-orchestration": 48,
+              "intensity": 48
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 20,
+              "active-compensation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "passive-isolation": 17,
+              "active-compensation": 48,
+              "intensity": 48
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": -59,
+              "unprotected-task": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "protected-primitive": -50,
+              "unprotected-task": 75,
+              "intensity": 75
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 20,
+              "strong-transduction": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "long-coherence": 17,
+              "strong-transduction": 48,
+              "intensity": 48
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 20,
+              "individual-element": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ensemble-sensor": 17,
+              "individual-element": 48,
+              "intensity": 48
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": 20,
+              "repeated-shots": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "readout-quality": 17,
+              "repeated-shots": 48,
+              "intensity": 48
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": -59,
+              "frequency-selectivity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "static-response": -50,
+              "frequency-selectivity": 75,
+              "intensity": 75
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": -59,
+              "system-metric": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "intrinsic-metric": -50,
+              "system-metric": 75,
+              "intensity": 75
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -50,
+              "field-robustness": 75,
+              "intensity": 75
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": -59,
+              "platform-diversity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "platform-focus": -50,
+              "platform-diversity": 75,
+              "intensity": 75
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -50,
+              "verified-usefulness": 75,
+              "intensity": 75
+            }
+          }
+        }
+      }
+    },
+    "matter-cleo-at-the-repair-lab": {
+      "name": "Cleo at the repair lab",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional engineer qualifying an enclosure with a brittle interface and recurrent heat cycling.",
+      "skin": "mattercapades",
+      "stack": "Cleo at the repair lab",
+      "stackKey": "matter-cleo-at-the-repair-lab",
+      "date": "2026",
+      "emblem": "images/emblems/matter-cleo-at-the-repair-lab.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Cleo at the repair lab",
+        "archetype": "",
+        "aboutMe": "I start from the joint and keep alternatives available if the aging test agrees.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 20,
+              "strength-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "stiffness-first": 15,
+              "strength-first": 43,
+              "intensity": 43
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": -59,
+              "nominal-strength": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "flaw-resistance": -45,
+              "nominal-strength": 68,
+              "intensity": 68
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": -59,
+              "fatigue-performance": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "peak-load-margin": -45,
+              "fatigue-performance": 68,
+              "intensity": 68
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": -59,
+              "dissipate-motion": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shift-resonance": -45,
+              "dissipate-motion": 68,
+              "intensity": 68
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 91,
+              "heat-isolation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "heat-spreading": 69,
+              "heat-isolation": -47,
+              "intensity": 69
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 20,
+              "accommodate-mismatch": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "match-expansion": 15,
+              "accommodate-mismatch": 43,
+              "intensity": 43
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": -59,
+              "isotropic-response": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "directional-response": -45,
+              "isotropic-response": 68,
+              "intensity": 68
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": -59,
+              "geometry-matched-piece": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "standard-coupon": -45,
+              "geometry-matched-piece": 68,
+              "intensity": 68
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": -59,
+              "measured-screen": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "computed-screen": -45,
+              "measured-screen": 68,
+              "intensity": 68
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 91,
+              "property-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "requirement-first": 69,
+              "property-first": -47,
+              "intensity": 69
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 91,
+              "multivariate-fit": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interpretable-descriptors": 69,
+              "multivariate-fit": -47,
+              "intensity": 69
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": -59,
+              "defect-aware-solid": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-periodic-solid": -45,
+              "defect-aware-solid": 68,
+              "intensity": 68
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 91,
+              "family-diversification": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "adjacent-variants": 69,
+              "family-diversification": -47,
+              "intensity": 69
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": -59,
+              "provenance-rich-dataset": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "harmonized-dataset": -45,
+              "provenance-rich-dataset": 68,
+              "intensity": 68
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -45,
+              "batch-reproducibility": 68,
+              "intensity": 68
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -45,
+              "tradeoff-frontier": 68,
+              "intensity": 68
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 91,
+              "novel-route": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mature-route": 69,
+              "novel-route": -47,
+              "intensity": 69
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": -59,
+              "surface-strategy": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bulk-selection": -45,
+              "surface-strategy": 68,
+              "intensity": 68
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": 91,
+              "specialize-parts": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "reduce-joins": 69,
+              "specialize-parts": -47,
+              "intensity": 69
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": -59,
+              "variation-tolerant-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tighter-tolerance": -45,
+              "variation-tolerant-design": 68,
+              "intensity": 68
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": -59,
+              "condition-monitoring": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-schedule": -45,
+              "condition-monitoring": 68,
+              "intensity": 68
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": 91,
+              "replace-on-policy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "retest-for-service": 69,
+              "replace-on-policy": -47,
+              "intensity": 69
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": 91,
+              "service-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "separation": 69,
+              "service-extension": -47,
+              "intensity": 69
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": -59,
+              "equivalent-routes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-specification": -45,
+              "equivalent-routes": 68,
+              "intensity": 68
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "engineered-circuits": 0,
+              "atomic-elements": 0,
+              "intensity": 0
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 0,
+              "logical-suppression": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "physical-coherence": 0,
+              "logical-suppression": 0,
+              "intensity": 0
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "fixed-local-links": 0,
+              "configurable-links": 0,
+              "intensity": 0
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": 0,
+              "uniform-array": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "exception-targets": 0,
+              "uniform-array": 0,
+              "intensity": 0
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": 0,
+              "task-benchmark": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "component-benchmark": 0,
+              "task-benchmark": 0,
+              "intensity": 0
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 0,
+              "central-orchestration": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-control": 0,
+              "central-orchestration": 0,
+              "intensity": 0
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": 0,
+              "active-compensation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "passive-isolation": 0,
+              "active-compensation": 0,
+              "intensity": 0
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": 0,
+              "unprotected-task": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "protected-primitive": 0,
+              "unprotected-task": 0,
+              "intensity": 0
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 58,
+              "strong-transduction": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "long-coherence": 44,
+              "strong-transduction": 14,
+              "intensity": 44
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": 0,
+              "individual-element": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ensemble-sensor": 0,
+              "individual-element": 0,
+              "intensity": 0
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": 20,
+              "repeated-shots": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "readout-quality": 15,
+              "repeated-shots": 43,
+              "intensity": 43
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 0,
+              "frequency-selectivity": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "static-response": 0,
+              "frequency-selectivity": 0,
+              "intensity": 0
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": -59,
+              "system-metric": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "intrinsic-metric": -45,
+              "system-metric": 68,
+              "intensity": 68
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -45,
+              "field-robustness": 68,
+              "intensity": 68
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": 20,
+              "platform-diversity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "platform-focus": 15,
+              "platform-diversity": 43,
+              "intensity": 43
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -45,
+              "verified-usefulness": 68,
+              "intensity": 68
+            }
+          }
+        }
+      }
+    },
+    "matter-sam-at-the-clock-prototype": {
+      "name": "Sam at the clock prototype",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional researcher comparing a stabilized bench sensor to a planned small field system.",
+      "skin": "mattercapades",
+      "stack": "Sam at the clock prototype",
+      "stackKey": "matter-sam-at-the-clock-prototype",
+      "date": "2026",
+      "emblem": "images/emblems/matter-sam-at-the-clock-prototype.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Sam at the clock prototype",
+        "archetype": "",
+        "aboutMe": "I keep the intrinsic benchmark and also budget for support and plausible drift.",
+        "skin": "mattercapades",
+        "ratings": {
+          "matter0001": {
+            "advocacy": {
+              "stiffness-first": 0,
+              "strength-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "stiffness-first": 0,
+              "strength-first": 0,
+              "intensity": 0
+            }
+          },
+          "matter0002": {
+            "advocacy": {
+              "flaw-resistance": 0,
+              "nominal-strength": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "flaw-resistance": 0,
+              "nominal-strength": 0,
+              "intensity": 0
+            }
+          },
+          "matter0003": {
+            "advocacy": {
+              "peak-load-margin": 0,
+              "fatigue-performance": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "peak-load-margin": 0,
+              "fatigue-performance": 0,
+              "intensity": 0
+            }
+          },
+          "matter0004": {
+            "advocacy": {
+              "shift-resonance": 0,
+              "dissipate-motion": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shift-resonance": 0,
+              "dissipate-motion": 0,
+              "intensity": 0
+            }
+          },
+          "matter0005": {
+            "advocacy": {
+              "heat-spreading": 91,
+              "heat-isolation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "heat-spreading": 70,
+              "heat-isolation": -48,
+              "intensity": 70
+            }
+          },
+          "matter0006": {
+            "advocacy": {
+              "match-expansion": 20,
+              "accommodate-mismatch": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "match-expansion": 15,
+              "accommodate-mismatch": 44,
+              "intensity": 44
+            }
+          },
+          "matter0007": {
+            "advocacy": {
+              "directional-response": 58,
+              "isotropic-response": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "directional-response": 45,
+              "isotropic-response": 15,
+              "intensity": 45
+            }
+          },
+          "matter0008": {
+            "advocacy": {
+              "standard-coupon": 20,
+              "geometry-matched-piece": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "standard-coupon": 15,
+              "geometry-matched-piece": 44,
+              "intensity": 44
+            }
+          },
+          "matter0009": {
+            "advocacy": {
+              "computed-screen": 91,
+              "measured-screen": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "computed-screen": 70,
+              "measured-screen": -48,
+              "intensity": 70
+            }
+          },
+          "matter0010": {
+            "advocacy": {
+              "requirement-first": 58,
+              "property-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "requirement-first": 45,
+              "property-first": 15,
+              "intensity": 45
+            }
+          },
+          "matter0011": {
+            "advocacy": {
+              "interpretable-descriptors": 58,
+              "multivariate-fit": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interpretable-descriptors": 45,
+              "multivariate-fit": 15,
+              "intensity": 45
+            }
+          },
+          "matter0012": {
+            "advocacy": {
+              "ideal-periodic-solid": -59,
+              "defect-aware-solid": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ideal-periodic-solid": -45,
+              "defect-aware-solid": 69,
+              "intensity": 69
+            }
+          },
+          "matter0013": {
+            "advocacy": {
+              "adjacent-variants": 58,
+              "family-diversification": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "adjacent-variants": 45,
+              "family-diversification": 15,
+              "intensity": 45
+            }
+          },
+          "matter0014": {
+            "advocacy": {
+              "harmonized-dataset": 20,
+              "provenance-rich-dataset": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "harmonized-dataset": 15,
+              "provenance-rich-dataset": 44,
+              "intensity": 44
+            }
+          },
+          "matter0015": {
+            "advocacy": {
+              "best-specimen": -59,
+              "batch-reproducibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "best-specimen": -45,
+              "batch-reproducibility": 69,
+              "intensity": 69
+            }
+          },
+          "matter0016": {
+            "advocacy": {
+              "single-property-target": -59,
+              "tradeoff-frontier": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-property-target": -45,
+              "tradeoff-frontier": 69,
+              "intensity": 69
+            }
+          },
+          "matter0017": {
+            "advocacy": {
+              "mature-route": 58,
+              "novel-route": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "mature-route": 45,
+              "novel-route": 15,
+              "intensity": 45
+            }
+          },
+          "matter0018": {
+            "advocacy": {
+              "bulk-selection": 20,
+              "surface-strategy": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "bulk-selection": 15,
+              "surface-strategy": 44,
+              "intensity": 44
+            }
+          },
+          "matter0019": {
+            "advocacy": {
+              "reduce-joins": -59,
+              "specialize-parts": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "reduce-joins": -45,
+              "specialize-parts": 69,
+              "intensity": 69
+            }
+          },
+          "matter0020": {
+            "advocacy": {
+              "tighter-tolerance": 20,
+              "variation-tolerant-design": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "tighter-tolerance": 15,
+              "variation-tolerant-design": 44,
+              "intensity": 44
+            }
+          },
+          "matter0021": {
+            "advocacy": {
+              "fixed-schedule": -59,
+              "condition-monitoring": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-schedule": -45,
+              "condition-monitoring": 69,
+              "intensity": 69
+            }
+          },
+          "matter0022": {
+            "advocacy": {
+              "retest-for-service": 20,
+              "replace-on-policy": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "retest-for-service": 15,
+              "replace-on-policy": 44,
+              "intensity": 44
+            }
+          },
+          "matter0023": {
+            "advocacy": {
+              "separation": -59,
+              "service-extension": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "separation": -45,
+              "service-extension": 69,
+              "intensity": 69
+            }
+          },
+          "matter0024": {
+            "advocacy": {
+              "fixed-specification": -59,
+              "equivalent-routes": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-specification": -45,
+              "equivalent-routes": 69,
+              "intensity": 69
+            }
+          },
+          "matter0025": {
+            "advocacy": {
+              "engineered-circuits": -59,
+              "atomic-elements": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "engineered-circuits": -45,
+              "atomic-elements": 69,
+              "intensity": 69
+            }
+          },
+          "matter0026": {
+            "advocacy": {
+              "physical-coherence": 58,
+              "logical-suppression": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "physical-coherence": 45,
+              "logical-suppression": 15,
+              "intensity": 45
+            }
+          },
+          "matter0027": {
+            "advocacy": {
+              "fixed-local-links": 20,
+              "configurable-links": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-local-links": 15,
+              "configurable-links": 44,
+              "intensity": 44
+            }
+          },
+          "matter0028": {
+            "advocacy": {
+              "exception-targets": -59,
+              "uniform-array": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exception-targets": -45,
+              "uniform-array": 69,
+              "intensity": 69
+            }
+          },
+          "matter0029": {
+            "advocacy": {
+              "component-benchmark": -59,
+              "task-benchmark": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "component-benchmark": -45,
+              "task-benchmark": 69,
+              "intensity": 69
+            }
+          },
+          "matter0030": {
+            "advocacy": {
+              "local-control": 20,
+              "central-orchestration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-control": 15,
+              "central-orchestration": 44,
+              "intensity": 44
+            }
+          },
+          "matter0031": {
+            "advocacy": {
+              "passive-isolation": -59,
+              "active-compensation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "passive-isolation": -45,
+              "active-compensation": 69,
+              "intensity": 69
+            }
+          },
+          "matter0032": {
+            "advocacy": {
+              "protected-primitive": -59,
+              "unprotected-task": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "protected-primitive": -45,
+              "unprotected-task": 69,
+              "intensity": 69
+            }
+          },
+          "matter0033": {
+            "advocacy": {
+              "long-coherence": 91,
+              "strong-transduction": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "long-coherence": 70,
+              "strong-transduction": -48,
+              "intensity": 70
+            }
+          },
+          "matter0034": {
+            "advocacy": {
+              "ensemble-sensor": -59,
+              "individual-element": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ensemble-sensor": -45,
+              "individual-element": 69,
+              "intensity": 69
+            }
+          },
+          "matter0035": {
+            "advocacy": {
+              "readout-quality": -59,
+              "repeated-shots": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "readout-quality": -45,
+              "repeated-shots": 69,
+              "intensity": 69
+            }
+          },
+          "matter0036": {
+            "advocacy": {
+              "static-response": 91,
+              "frequency-selectivity": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "static-response": 70,
+              "frequency-selectivity": -48,
+              "intensity": 70
+            }
+          },
+          "matter0037": {
+            "advocacy": {
+              "intrinsic-metric": -59,
+              "system-metric": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "intrinsic-metric": -45,
+              "system-metric": 69,
+              "intensity": 69
+            }
+          },
+          "matter0038": {
+            "advocacy": {
+              "controlled-enclosure": -59,
+              "field-robustness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "controlled-enclosure": -45,
+              "field-robustness": 69,
+              "intensity": 69
+            }
+          },
+          "matter0039": {
+            "advocacy": {
+              "platform-focus": -59,
+              "platform-diversity": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "platform-focus": -45,
+              "platform-diversity": 69,
+              "intensity": 69
+            }
+          },
+          "matter0040": {
+            "advocacy": {
+              "benchmark-milestone": -59,
+              "verified-usefulness": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "benchmark-milestone": -45,
+              "verified-usefulness": 69,
+              "intensity": 69
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a discussion of material or device choices under stated performance and lifecycle constraints.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a discussion of material or device choices under stated performance and lifecycle constraints using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}
