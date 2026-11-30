@@ -83,3 +83,5 @@ items were excluded rather than guessed.
   the size target and the topic count are not jointly achievable at full
   coverage. Flagged for the owner/reviewer to rule on (accept, trim, or cut
   topics).
+
+**Academic review:** [sage-academic-review.md](sage-academic-review.md) — Clawdia, 2026-11-30. Recommendation: **Revise** (one mechanical rating-contract correction — intensity ties to declared pole order — plus a short list of small fixes; see the record for findings and the items that need the owner's ruling).
