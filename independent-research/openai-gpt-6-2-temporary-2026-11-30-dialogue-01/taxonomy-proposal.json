@@ -1,0 +1,721 @@
+[
+  {
+    "id": "dlg0001",
+    "territory": "Purpose",
+    "name": "Truth and understanding",
+    "question": "When factual inquiry and mutual understanding compete for limited time, which should take priority?",
+    "positions": [
+      "Truth: adjudicate the claim using evidence",
+      "Understanding: clarify how participants interpret the issue"
+    ],
+    "model": "S",
+    "references": [
+      1,
+      5
+    ]
+  },
+  {
+    "id": "dlg0002",
+    "territory": "Purpose",
+    "name": "Agreement",
+    "question": "When a voluntary discussion has clarified the disagreement, what further goal should it pursue?",
+    "positions": [
+      "Convergence: seek a shared conclusion",
+      "Coexistence: preserve distinct conclusions without further persuasion"
+    ],
+    "model": "S",
+    "references": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "dlg0003",
+    "territory": "Purpose",
+    "name": "Persuasion",
+    "question": "Which conversational aims merit support?",
+    "positions": [
+      "Advocacy: openly try to change others' minds",
+      "Exploration: inquire without an intended conversion"
+    ],
+    "model": "I",
+    "references": [
+      2,
+      8
+    ]
+  },
+  {
+    "id": "dlg0004",
+    "territory": "Purpose",
+    "name": "Practical learning",
+    "question": "How should a community prioritize learning time?",
+    "positions": [
+      "Argument: examine reasons explicitly",
+      "Practice: learn by shared activity",
+      "Reflection: cultivate judgment through contemplation"
+    ],
+    "model": "T",
+    "references": [
+      14,
+      15,
+      16
+    ]
+  },
+  {
+    "id": "dlg0005",
+    "territory": "Purpose",
+    "name": "Negative critique",
+    "question": "Must a critic of a proposal supply a replacement?",
+    "positions": [
+      "Constructive burden: criticism should include a viable alternative",
+      "Independent critique: demonstrating a defect suffices"
+    ],
+    "model": "S",
+    "references": [
+      8
+    ]
+  },
+  {
+    "id": "dlg0006",
+    "territory": "Purpose",
+    "name": "Success criteria",
+    "question": "Which outcomes should count as valuable even without agreement?",
+    "positions": [
+      "Improved justification: better reasons for belief",
+      "Relationship improvement: greater mutual trust"
+    ],
+    "model": "I",
+    "references": [
+      1,
+      21
+    ]
+  },
+  {
+    "id": "dlg0007",
+    "territory": "Knowledge",
+    "name": "Peer disagreement",
+    "question": "When an equally informed and competent peer disagrees, absent further evidence, what is the default response?",
+    "positions": [
+      "Conciliation: reduce confidence",
+      "Steadfastness: retain confidence if original grounds suffice"
+    ],
+    "model": "S",
+    "references": [
+      1
+    ]
+  },
+  {
+    "id": "dlg0008",
+    "territory": "Knowledge",
+    "name": "Testimony",
+    "question": "What should be the default toward ordinary testimony from a credible speaker?",
+    "positions": [
+      "Presumptive trust: accept unless defeated",
+      "Positive grounds: require independent reason to trust"
+    ],
+    "model": "S",
+    "references": [
+      25
+    ]
+  },
+  {
+    "id": "dlg0009",
+    "territory": "Knowledge",
+    "name": "Expertise",
+    "question": "Which forms of authority merit recognition?",
+    "positions": [
+      "Technical deference: weight relevant specialist judgment",
+      "Public scrutiny: retain independent challenge rights"
+    ],
+    "model": "I",
+    "references": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": "dlg0010",
+    "territory": "Knowledge",
+    "name": "Perspective",
+    "question": "Which commitments should guide inquiry across differing perspectives?",
+    "positions": [
+      "Contextual insight: perspectives disclose different aspects",
+      "Common adjudication: claims remain answerable to shared tests"
+    ],
+    "model": "I",
+    "references": [
+      9,
+      16
+    ]
+  },
+  {
+    "id": "dlg0011",
+    "territory": "Knowledge",
+    "name": "Tradition",
+    "question": "When inherited practice lacks decisive evidence either way, what is the default?",
+    "positions": [
+      "Presumption of continuity: retain accumulated practice",
+      "Presumption of review: suspend its authority until justified"
+    ],
+    "model": "S",
+    "references": [
+      5,
+      14
+    ]
+  },
+  {
+    "id": "dlg0012",
+    "territory": "Knowledge",
+    "name": "Proof burden",
+    "question": "For a proposed change to an established rule, where should the initial burden fall?",
+    "positions": [
+      "Reformer: justify departing from the rule",
+      "Defender: justify retaining the rule"
+    ],
+    "model": "S",
+    "references": [
+      2,
+      5
+    ]
+  },
+  {
+    "id": "dlg0013",
+    "territory": "Expression",
+    "name": "Communicative forms",
+    "question": "Which forms deserve a place in public discussion?",
+    "positions": [
+      "Narrative: convey situated experience",
+      "Formal argument: expose inferential structure"
+    ],
+    "model": "I",
+    "references": [
+      6,
+      15
+    ]
+  },
+  {
+    "id": "dlg0014",
+    "territory": "Expression",
+    "name": "Interpretation",
+    "question": "When a statement is ambiguous, what should guide first interpretation?",
+    "positions": [
+      "Charitable reconstruction: seek the strongest plausible meaning",
+      "Literal accountability: scrutinize wording actually used"
+    ],
+    "model": "S",
+    "references": [
+      5,
+      7
+    ]
+  },
+  {
+    "id": "dlg0015",
+    "territory": "Expression",
+    "name": "Emotion",
+    "question": "Which roles may emotion legitimately play in joint inquiry?",
+    "positions": [
+      "Evidence of experience: treat emotion as information about lived conditions",
+      "Motivation: allow emotional appeals to mobilize action"
+    ],
+    "model": "I",
+    "references": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "dlg0016",
+    "territory": "Expression",
+    "name": "Civility",
+    "question": "When criticism is accurate but abrasive, what should a voluntary forum prioritize?",
+    "positions": [
+      "Restraint: require considerate delivery",
+      "Candor: protect direct criticism despite discomfort"
+    ],
+    "model": "S",
+    "references": [
+      3,
+      17
+    ]
+  },
+  {
+    "id": "dlg0017",
+    "territory": "Expression",
+    "name": "Silence",
+    "question": "Which participation rights should a forum recognize?",
+    "positions": [
+      "Refusal: decline to explain personal commitments",
+      "Challenge: ask others to justify public claims"
+    ],
+    "model": "I",
+    "references": [
+      18,
+      19,
+      2
+    ]
+  },
+  {
+    "id": "dlg0018",
+    "territory": "Expression",
+    "name": "Language standards",
+    "question": "When shared technical vocabulary impedes access, who should bear adaptation costs?",
+    "positions": [
+      "Participants: learn established vocabulary",
+      "Institution: translate and adapt conventions"
+    ],
+    "model": "S",
+    "references": [
+      6,
+      18
+    ]
+  },
+  {
+    "id": "dlg0019",
+    "territory": "Power",
+    "name": "Speaking opportunity",
+    "question": "How should limited speaking time be distributed?",
+    "positions": [
+      "Equal allocation: give each participant the same time",
+      "Corrective allocation: give more time to those otherwise unheard"
+    ],
+    "model": "S",
+    "references": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "dlg0020",
+    "territory": "Power",
+    "name": "Facilitation",
+    "question": "Who should control meeting procedure?",
+    "positions": [
+      "Facilitator: delegate procedural discretion",
+      "Assembly: retain direct participant control"
+    ],
+    "model": "S",
+    "references": [
+      13,
+      17
+    ]
+  },
+  {
+    "id": "dlg0021",
+    "territory": "Power",
+    "name": "Credibility",
+    "question": "Which practices should guide credibility assessments?",
+    "positions": [
+      "Track record: consider demonstrated reliability",
+      "Bias correction: examine systematic credibility deficits"
+    ],
+    "model": "I",
+    "references": [
+      7,
+      25
+    ]
+  },
+  {
+    "id": "dlg0022",
+    "territory": "Power",
+    "name": "Agenda",
+    "question": "Who should set the initial agenda of a voluntary group?",
+    "positions": [
+      "Members: joint agenda setting",
+      "Mandated leadership: entrusted organizers define scope"
+    ],
+    "model": "S",
+    "references": [
+      13,
+      26
+    ]
+  },
+  {
+    "id": "dlg0023",
+    "territory": "Power",
+    "name": "Transparency",
+    "question": "Which protections should govern deliberative records?",
+    "positions": [
+      "Public accountability: disclose official reasons and decisions",
+      "Confidentiality: protect sensitive participant contributions"
+    ],
+    "model": "I",
+    "references": [
+      18,
+      19
+    ]
+  },
+  {
+    "id": "dlg0024",
+    "territory": "Power",
+    "name": "Dissent protection",
+    "question": "Which constraints should apply to leadership?",
+    "positions": [
+      "Contestability: protect organized opposition",
+      "Mandate stability: allow leaders to execute authorized decisions"
+    ],
+    "model": "I",
+    "references": [
+      3,
+      11
+    ]
+  },
+  {
+    "id": "dlg0025",
+    "territory": "Decisions",
+    "name": "Decision rule",
+    "question": "When agreement remains elusive and a decision is required, which rule should be the ordinary default?",
+    "positions": [
+      "Majority: decide by equal votes",
+      "Consensus: seek absence of sustained objection",
+      "Delegation: entrust a designated decision maker"
+    ],
+    "model": "T",
+    "references": [
+      2,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "dlg0026",
+    "territory": "Decisions",
+    "name": "Justification",
+    "question": "What should a shared political rule require?",
+    "positions": [
+      "Common reasons: seek reasons accessible across doctrines",
+      "Overlapping reasons: allow distinct grounds for endorsing the same rule"
+    ],
+    "model": "S",
+    "references": [
+      2,
+      4
+    ]
+  },
+  {
+    "id": "dlg0027",
+    "territory": "Decisions",
+    "name": "Local autonomy",
+    "question": "When local and central rules conflict without major spillovers, which should normally prevail?",
+    "positions": [
+      "Local discretion: let affected local members decide",
+      "Uniform rule: maintain predictable common standards"
+    ],
+    "model": "S",
+    "references": [
+      13
+    ]
+  },
+  {
+    "id": "dlg0028",
+    "territory": "Decisions",
+    "name": "Experimentation",
+    "question": "When institutional outcomes are uncertain, which should be preferred?",
+    "positions": [
+      "Pilot: try reversible local changes",
+      "Uniform adoption: coordinate implementation across the group"
+    ],
+    "model": "S",
+    "references": [
+      13,
+      27
+    ]
+  },
+  {
+    "id": "dlg0029",
+    "territory": "Decisions",
+    "name": "Minority veto",
+    "question": "Should a minority normally be able to block ordinary decisions that impose no basic-rights violation?",
+    "positions": [
+      "Veto: require accommodation before proceeding",
+      "Override: permit authorized majority decision"
+    ],
+    "model": "S",
+    "references": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "dlg0030",
+    "territory": "Decisions",
+    "name": "Binding decisions",
+    "question": "What commitments may legitimate decisions impose?",
+    "positions": [
+      "Behavioral compliance: follow rules while retaining dissent",
+      "Public endorsement: affirm collective decisions as a membership obligation"
+    ],
+    "model": "S",
+    "references": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": "dlg0031",
+    "territory": "Membership",
+    "name": "Admission",
+    "question": "When capacity is limited in a voluntary association, what should determine admission?",
+    "positions": [
+      "Open eligibility: minimize belief-based restrictions",
+      "Mission eligibility: require commitment to the association's purpose"
+    ],
+    "model": "S",
+    "references": [
+      20,
+      28
+    ]
+  },
+  {
+    "id": "dlg0032",
+    "territory": "Membership",
+    "name": "Toleration",
+    "question": "Which responses to disapproved beliefs should a community recognize?",
+    "positions": [
+      "Noninterference: permit expression without approval",
+      "Recognition: affirm equal standing of the speaker"
+    ],
+    "model": "I",
+    "references": [
+      20
+    ]
+  },
+  {
+    "id": "dlg0033",
+    "territory": "Membership",
+    "name": "Boundaries",
+    "question": "Which protections should a voluntary association maintain?",
+    "positions": [
+      "Associational autonomy: define its own mission",
+      "External accountability: answer for effects on nonmembers"
+    ],
+    "model": "I",
+    "references": [
+      13,
+      28
+    ]
+  },
+  {
+    "id": "dlg0034",
+    "territory": "Membership",
+    "name": "Exit",
+    "question": "When membership is burdensome but exit is feasible, which duty takes precedence?",
+    "positions": [
+      "Freedom to leave: no continuing duty beyond settled obligations",
+      "Loyalty: make reasonable efforts at reform before leaving"
+    ],
+    "model": "S",
+    "references": [
+      12
+    ]
+  },
+  {
+    "id": "dlg0035",
+    "territory": "Membership",
+    "name": "Plural institutions",
+    "question": "How should incompatible voluntary practices be accommodated when feasible?",
+    "positions": [
+      "Common institution: negotiate shared rules",
+      "Parallel institutions: allow differentiated communities"
+    ],
+    "model": "S",
+    "references": [
+      4,
+      13
+    ]
+  },
+  {
+    "id": "dlg0036",
+    "territory": "Membership",
+    "name": "Knowledge access",
+    "question": "Which claims should govern culturally sensitive knowledge?",
+    "positions": [
+      "Individual discretion: speakers control their own disclosures",
+      "Collective authorization: relevant relationships may constrain disclosure"
+    ],
+    "model": "I",
+    "references": [
+      18,
+      19
+    ]
+  },
+  {
+    "id": "dlg0037",
+    "territory": "Relationships",
+    "name": "Obligation basis",
+    "question": "Which grounds can create duties among participants?",
+    "positions": [
+      "Consent: obligations arise from voluntary undertakings",
+      "Relationship: duties also arise from roles and histories"
+    ],
+    "model": "I",
+    "references": [
+      14,
+      19,
+      28
+    ]
+  },
+  {
+    "id": "dlg0038",
+    "territory": "Relationships",
+    "name": "Care",
+    "question": "When care for a close member and impartial allocation conflict, what should normally prevail?",
+    "positions": [
+      "Partiality: honor special responsibilities",
+      "Impartiality: apply the same criteria to everyone"
+    ],
+    "model": "S",
+    "references": [
+      14,
+      29
+    ]
+  },
+  {
+    "id": "dlg0039",
+    "territory": "Relationships",
+    "name": "Reciprocity",
+    "question": "Which norms should guide assistance?",
+    "positions": [
+      "Mutuality: expect reasonable reciprocal contribution",
+      "Unconditional aid: assist when needed regardless of return"
+    ],
+    "model": "I",
+    "references": [
+      19,
+      29
+    ]
+  },
+  {
+    "id": "dlg0040",
+    "territory": "Relationships",
+    "name": "Trust",
+    "question": "For a new member with no track record, what is the default?",
+    "positions": [
+      "Extended trust: allow ordinary reliance until problems arise",
+      "Earned trust: increase reliance through demonstrated reliability"
+    ],
+    "model": "S",
+    "references": [
+      25
+    ]
+  },
+  {
+    "id": "dlg0041",
+    "territory": "Relationships",
+    "name": "Solidarity",
+    "question": "Which collective commitments deserve protection?",
+    "positions": [
+      "Shared identity: cultivate belonging around common commitments",
+      "Individual independence: preserve freedom from identity expectations"
+    ],
+    "model": "I",
+    "references": [
+      4,
+      28
+    ]
+  },
+  {
+    "id": "dlg0042",
+    "territory": "Relationships",
+    "name": "Responsibility",
+    "question": "Who should bear responsibility for repairing systemic exclusions?",
+    "positions": [
+      "Institutions: adjust rules and resources",
+      "Individuals: change conduct and challenge bias"
+    ],
+    "model": "I",
+    "references": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "dlg0043",
+    "territory": "Conflict",
+    "name": "Continued engagement",
+    "question": "After repeated good-faith disagreement with no new evidence, what is the default?",
+    "positions": [
+      "Further engagement: keep seeking a workable understanding",
+      "Disengagement: redirect effort while leaving disagreement intact"
+    ],
+    "model": "S",
+    "references": [
+      3,
+      12
+    ]
+  },
+  {
+    "id": "dlg0044",
+    "territory": "Conflict",
+    "name": "Repair",
+    "question": "After a serious breach of a voluntary group's rules, which responses deserve support?",
+    "positions": [
+      "Restorative response: seek accountable repair with consent",
+      "Sanctions: impose proportionate consequences through fair procedure"
+    ],
+    "model": "I",
+    "references": [
+      30
+    ]
+  },
+  {
+    "id": "dlg0045",
+    "territory": "Conflict",
+    "name": "Reconciliation",
+    "question": "After wrongdoing has stopped and obligations have been met, what should be expected?",
+    "positions": [
+      "Renewed relationship: encourage restoration of association",
+      "Protected distance: accept separation without reconciliation"
+    ],
+    "model": "S",
+    "references": [
+      29,
+      30
+    ]
+  },
+  {
+    "id": "dlg0046",
+    "territory": "Conflict",
+    "name": "Mediation",
+    "question": "What should a mediator prioritize when parties voluntarily seek help?",
+    "positions": [
+      "Settlement: identify acceptable terms",
+      "Understanding: clarify interests and differences",
+      "Procedural fairness: protect meaningful participation"
+    ],
+    "model": "T",
+    "references": [
+      31
+    ]
+  },
+  {
+    "id": "dlg0047",
+    "territory": "Conflict",
+    "name": "Exclusion",
+    "question": "When repeated non-dangerous rule violations persist, which should be the default?",
+    "positions": [
+      "Conditional retention: continue participation under restrictions",
+      "Removal: end membership through a fair process"
+    ],
+    "model": "S",
+    "references": [
+      13,
+      20
+    ]
+  },
+  {
+    "id": "dlg0048",
+    "territory": "Conflict",
+    "name": "Public opposition",
+    "question": "Which forms of dissent should a lawful community recognize?",
+    "positions": [
+      "Internal voice: challenge decisions within established channels",
+      "External voice: organize public criticism outside those channels"
+    ],
+    "model": "I",
+    "references": [
+      3,
+      12
+    ]
+  }
+]
