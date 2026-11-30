@@ -49,10 +49,14 @@ re-apply Shel's edits on the fresh file, and push again.
    renamed category can break the map's painting.
 5. **Leave `defaultLayout` alone.** It is machine-generated map geometry
    maintained from the main repo; the bridge overwrites edits to it.
-6. **Keep the byte format:** JSON, two-space indent, UTF-8 (no `\u`
-   escapes for ordinary characters), one trailing newline. The bridge
-   normalizes format on copy, so a differently formatted file still lands,
-   but matching the format keeps diffs readable.
+6. **Byte format:** valid JSON, UTF-8 (no `\u` escapes for ordinary
+   characters). Indentation is *not* uniform across this repo — some
+   skins are two-space indented, others are minified single-line like
+   the app copies — and the bridge normalizes format on copy into the
+   app, so either lands. Keep one format consistently within a file,
+   and match the existing format of a file you are editing so diffs
+   stay readable. (Owner-ruled 2026-11-30: this page now describes
+   practice as it is, not as it was first written.)
 
 ## Soft guidance
 
@@ -71,11 +75,14 @@ re-apply Shel's edits on the fresh file, and push again.
 
 ## Creating a new skin whole-cloth
 
-A new skin starts here as a **proposal**: one JSON file plus one short
-markdown note. Nothing you push goes live by itself — YoBiche checks the
-structure, Jason approves the concept, and only then is it wired into the
-main repo (routing, icon catalog, install manifests, guide) and shipped
-in a deploy. Design freely; the approval gate is Jason, not the format.
+A new skin starts here as a **proposal package**: the JSON file, a
+short proposal note, the research document, and the emblems — the full
+deliverable set the whole-cloth guide and the academic review spec call
+for. Nothing you push goes live by itself — the skin is academically
+reviewed (the review is the gate), Jason approves the concept, and only
+then is it wired into the main repo (routing, icon catalog, install
+manifests, guide) and shipped in a deploy. Design freely; the approval
+gate is Jason, not the format.
 
 ### The proposal note
 
@@ -196,4 +203,5 @@ maps the Scribe writes an informed discussion between the stances and
 the Scene Setter is a discussion moderator; on action maps they follow
 the Dance/Quest pattern instead. Keep the field structure identical.
 
-One new skin per commit: the JSON, the proposal note, nothing else.
+One new skin per commit: the whole package (JSON, proposal note,
+research, emblems).
