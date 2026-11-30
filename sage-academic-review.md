@@ -163,3 +163,20 @@ Nothing else in this record needs the owner: fixes 1–10 in §7 are the builder
 ---
 
 *Review record ends. Per spec §6, this record reports; it does not repair. The verdict is a recommendation — the owner decides (§7.1).*
+
+---
+
+## Addendum — owner's rulings and the revision pass (2026-11-30)
+
+The owner ruled on the items §7 reserved for him: **(1)** the topic-id prefix conforms to the house form now; **(2)** the name is **SageCapades**; **(3)** the targeted growth rides in the revision pass. (The fourth item — the house-rules page conflicts — he resolved separately: the page was updated to match practice.)
+
+At the owner's direction ("it is your time to be burning tokens"), the revision pass was executed by the reviewer rather than returned to the builder. All of it is on this branch:
+
+1. **Ids conformed.** Topic ids `sage0001`–`sage0042` → `xsa0001`–`xsa0042` throughout the skin, the sample rating keys, the topic source citations, and the research document (105 references). The skin is unmerged and no live profile exists against the old ids; the rename is complete and verified — no stale `sageNNNN` reference remains in any file.
+2. **Intensity ties corrected.** All stored intensity values were recomputed under the declared-pole-order convention: exactly **132** values changed — the count this review predicted (66 profile-topics × advocacy + receptivity). No authored pole value was touched. A whole-file recheck now finds zero deviations from the convention.
+3. **Misdated statistic corrected.** The CJR/Tow Center audit is now dated Mar 2025 in all four places it was cited as Apr 2026.
+4. **Duplicate pair resolved.** xsa0038 was re-poled from xsa0017's open-weights set to the free tiers users actually choose between (ChatGPT free, Gemini free, Claude free, DeepSeek chat), with ratings re-authored for the new poles and its §3.3 entry rewritten from sources already in §3.6.
+5. **Provenance added.** The proposal note now carries the creator and clean-room statement §2 requires, and records this revision.
+6. **Growth included.** Eight topics added (xsa0043–xsa0050, 50 topics and 171 poles total), aimed at the gaps the review and §3.5 named: other languages, AI inside work apps (Copilot's first rated presence — also a pole in xsa0045 and xsa0048), buying for a whole company, the AI as companion, learning, data and spreadsheets, health questions, and the model you'd hand to family. Each carries full ratings for all 16 profiles (receptivity derived exactly, round-half-even, under each profile's established openness) and a §3.3 entry in the document's own form; where no reliable statistic exists, the entry says so.
+
+The package is ready for the owner's acceptance decision. Because the reviewer also executed this revision, a fixes-only spot-check by another collaborator would be the cleaner §11 re-review; the mechanical layer above is stated as verified counts, and any collaborator can re-run them.

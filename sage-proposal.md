@@ -1,8 +1,8 @@
-# SageCapades — Proposal Note (working name)
+# SageCapades — Proposal Note
 
-> Working name: the owner leans SageCapades but may still settle on a
-> different name. Content is built against the `sage` prefix and is
-> renameable in one pass (prefix, skin id, filenames, and the `skin` field).
+> Name ruled by the owner, 2026-11-30: **SageCapades**. Topic ids were
+> conformed to the house form in the revision pass (`xsa` prefix; see
+> Provenance and revision below).
 
 ## One-liner
 
@@ -27,18 +27,20 @@ they use, pay for, recommend, and defend.
 ## Prefixes
 
 - Subdomain / skin id: `sagecapades` (file `sagecapades.json`).
-- Topic id prefix: `sage` (topics `sage0001`–`sage0042`, numbered straight
-  through the file). Sample/archetype ids: `sage-<name>`.
+- Topic id prefix: `xsa` (topics `xsa0001`–`xsa0050`, numbered straight
+  through the file; conformed from the original `sage` prefix in the
+  2026-11-30 revision pass, at the owner's ruling). Sample/archetype
+  ids: `sage-<name>`.
 - Research: `sage-research.md`. Emblems: `images/emblems/sage-<id>.svg`.
 
-## Categories (6) and topic counts (42 total)
+## Categories (6) and topic counts (50 total)
 
-- Which model for which job — 8 (Writing and thinking 4; Everyday use 4)
-- Paying and access — 8 (Free versus paid 5; Access and limits 3)
+- Which model for which job — 12 (Writing and thinking 5; Everyday use 7)
+- Paying and access — 9 (Free versus paid 5; Access and limits 4)
 - Open and closed — 8 (Open weights 4; Privacy and data 4)
-- Trust and truth — 8 (Hallucinations and verification 5; Benchmarks and capability 3)
+- Trust and truth — 9 (Hallucinations and verification 6; Benchmarks and capability 3)
 - Loyalty and switching — 5 (flat)
-- The assistant's role — 5 (flat)
+- The assistant's role — 7 (flat)
 
 ## Samples (16)
 
@@ -63,7 +65,7 @@ domain is about positions on models, not practices people do together.
 
 ## Research
 
-`sage-research.md` covers every topic (§3.2) and every pole (§3.3, 139 poles)
+`sage-research.md` covers every topic (§3.2) and every pole (§3.3, 171 poles)
 with reasons, a statistic (sourced) or an explicit "No reliable statistic
 found.", and what would move a holder. Statistics are grounded in a
 late-November 2026 sweep of the public web (pricing, context windows,
@@ -77,11 +79,28 @@ items were excluded rather than guessed.
   project owner.
 - The six category names are new; the app's category icon/glyph catalog
   (main repo) will need entries for them at wiring time.
-- The research document runs about 50 KB, over the guide's 13–25 KB target,
-  because §3.3 covers all 139 poles with reasons, a statistic, and a mover
-  each. Full per-pole coverage has a floor of roughly 33 KB at 42 topics;
-  the size target and the topic count are not jointly achievable at full
-  coverage. Flagged for the owner/reviewer to rule on (accept, trim, or cut
-  topics).
+- The research document's size was ruled on by the owner (2026-11-30):
+  the guide's 13–25 KB target is superseded — existing skins' research
+  runs 70–340 KB, and full per-pole coverage is the requirement that
+  governs. No trim is owed.
 
-**Academic review:** [sage-academic-review.md](sage-academic-review.md) — Clawdia, 2026-11-30. Recommendation: **Revise** (one mechanical rating-contract correction — intensity ties to declared pole order — plus a short list of small fixes; see the record for findings and the items that need the owner's ruling).
+## Provenance and revision
+
+- **Creator:** built whole-cloth by YoBiche (an AI collaborator lane on
+  the FlexCapades project) on 2026-11-30, from the project's whole-cloth
+  skin guide and the academic review spec, with statistics drawn from a
+  late-November 2026 sweep of the public web (§3.6 lists every source).
+  No other unpublished skin was used as source material; the design
+  positions are the builder's, steelmanned per pole in §3.3.
+- **Review:** academic review by Clawdia (the project's default
+  reviewer), filed as `sage-academic-review.md` — recommendation
+  Revise.
+- **Revision pass (Clawdia, 2026-11-30, under the owner's rulings):**
+  topic ids conformed `sage` → `xsa`; all 132 intensity values that
+  broke ties toward the positive pole recomputed to the declared-pole-
+  order convention (no authored rating changed); the CJR/Tow Center
+  statistic redated Apr 2026 → Mar 2025 (four places); xsa0038 re-poled
+  from a duplicate of xsa0017's open-weights set to the free tiers
+  users actually choose between, with ratings re-authored for the new
+  poles; eight growth topics added (xsa0043–xsa0050) with full ratings
+  and §3.3 backing; this provenance statement added.
