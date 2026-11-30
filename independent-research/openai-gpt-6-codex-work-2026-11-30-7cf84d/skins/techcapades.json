@@ -1,0 +1,5473 @@
+{
+  "name": "Techcapades",
+  "skin": "techcapades",
+  "domain": "Digital life, governance of technology, AI and privacy",
+  "meter": "preference",
+  "about": "Map the choices people and institutions make about digital services, automation, personal data, platform power and material costs.",
+  "categories": [
+    {
+      "id": "cat-privacy-and-data-governance",
+      "name": "Privacy and data governance",
+      "topics": [
+        {
+          "id": "tech0001",
+          "name": "Collection defaults",
+          "question": "Should an ordinary service start with minimal collection or offer richer optional personalization?",
+          "poles": [
+            {
+              "key": "minimal-default",
+              "label": "Minimal default (small footprint)"
+            },
+            {
+              "key": "optional-enrichment",
+              "label": "Optional enrichment (chosen additional data)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an ordinary service start with minimal collection or offer richer optional personalization?",
+            "poles": [
+              {
+                "label": "Minimal default (small footprint)",
+                "text": "Collect only information needed for the requested task by default."
+              },
+              {
+                "label": "Optional enrichment (chosen additional data)",
+                "text": "Offer a clearly scoped personalization option requiring a voluntary choice."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0001",
+          "archetype": "tech-minimal-data-steward"
+        },
+        {
+          "id": "tech0002",
+          "name": "Retention policy",
+          "question": "Should routine records be short-lived or retained through a defined accountability period?",
+          "poles": [
+            {
+              "key": "short-retention",
+              "label": "Short retention (reduce accumulation)"
+            },
+            {
+              "key": "purpose-bounded-retention",
+              "label": "Purpose-bounded retention (accountability interval)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should routine records be short-lived or retained through a defined accountability period?",
+            "poles": [
+              {
+                "label": "Short retention (reduce accumulation)",
+                "text": "Delete routine identifiable records when their immediate purpose ends."
+              },
+              {
+                "label": "Purpose-bounded retention (accountability interval)",
+                "text": "Keep specifically justified records long enough for review, then remove them."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0002",
+          "archetype": "tech-minimal-data-steward"
+        },
+        {
+          "id": "tech0003",
+          "name": "Visibility of data choices",
+          "question": "Should privacy options appear at the point of action or in a comprehensive control center?",
+          "poles": [
+            {
+              "key": "at-the-point-of-use",
+              "label": "At the point of use (contextual choice)"
+            },
+            {
+              "key": "central-control",
+              "label": "Central control (review across uses)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should privacy options appear at the point of action or in a comprehensive control center?",
+            "poles": [
+              {
+                "label": "At the point of use (contextual choice)",
+                "text": "Put a narrow data choice next to the action that needs it."
+              },
+              {
+                "label": "Central control (review across uses)",
+                "text": "Provide a navigable place to inspect and revise choices across the service."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0003",
+          "archetype": "tech-minimal-data-steward"
+        },
+        {
+          "id": "tech0004",
+          "name": "Secondary use",
+          "question": "When a separate purpose arises, should a service seek renewed permission or decline by default?",
+          "poles": [
+            {
+              "key": "decline-by-default",
+              "label": "Decline by default (purpose boundary)"
+            },
+            {
+              "key": "renewed-choice",
+              "label": "Renewed choice (explicit separation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When a separate purpose arises, should a service seek renewed permission or decline by default?",
+            "poles": [
+              {
+                "label": "Decline by default (purpose boundary)",
+                "text": "Restrict processing to the original justified purpose unless the narrow case for change is strong."
+              },
+              {
+                "label": "Renewed choice (explicit separation)",
+                "text": "Present a genuinely optional request that states the new purpose and consequences."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0004",
+          "archetype": "tech-minimal-data-steward"
+        },
+        {
+          "id": "tech0005",
+          "name": "Data safeguarding emphasis",
+          "question": "Should risk review emphasize collection and misuse or protective handling first?",
+          "poles": [
+            {
+              "key": "use-scrutiny",
+              "label": "Use scrutiny (authority and purpose)"
+            },
+            {
+              "key": "handling-scrutiny",
+              "label": "Handling scrutiny (protection and accountability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should risk review emphasize collection and misuse or protective handling first?",
+            "poles": [
+              {
+                "label": "Use scrutiny (authority and purpose)",
+                "text": "Start by identifying who collects information, why and what later uses are possible."
+              },
+              {
+                "label": "Handling scrutiny (protection and accountability)",
+                "text": "Start with access, disclosure controls and recoverability for information already held."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0005",
+          "archetype": "tech-minimal-data-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-ai-authority-and-evidence",
+      "name": "AI authority and evidence",
+      "topics": [
+        {
+          "id": "tech0006",
+          "name": "Delegation level",
+          "question": "Should a consequential workflow use AI for preparation or allow bounded automated steps?",
+          "poles": [
+            {
+              "key": "preparing-only",
+              "label": "Preparing only (human action)"
+            },
+            {
+              "key": "bounded-automation",
+              "label": "Bounded automation (reversible step)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a consequential workflow use AI for preparation or allow bounded automated steps?",
+            "poles": [
+              {
+                "label": "Preparing only (human action)",
+                "text": "Use AI to organize information while a person makes the consequential decision."
+              },
+              {
+                "label": "Bounded automation (reversible step)",
+                "text": "Allow a tightly specified low-impact step to run automatically with review and rollback."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0006",
+          "archetype": "tech-human-review-advocate"
+        },
+        {
+          "id": "tech0007",
+          "name": "Human review evidence",
+          "question": "Should a reviewer see a recommendation first or make an initial independent judgment?",
+          "poles": [
+            {
+              "key": "independent-judgment",
+              "label": "Independent judgment (review before suggestion)"
+            },
+            {
+              "key": "suggestion-visible",
+              "label": "Suggestion visible (guided review)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a reviewer see a recommendation first or make an initial independent judgment?",
+            "poles": [
+              {
+                "label": "Independent judgment (review before suggestion)",
+                "text": "Ask the reviewer to record an initial assessment when the risk and workload justify it."
+              },
+              {
+                "label": "Suggestion visible (guided review)",
+                "text": "Present the recommendation along with uncertainty and grounds for review."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0007",
+          "archetype": "tech-human-review-advocate"
+        },
+        {
+          "id": "tech0008",
+          "name": "Evaluation grain",
+          "question": "Should a deployment decision start with average task performance or specific failure contexts?",
+          "poles": [
+            {
+              "key": "overall-comparison",
+              "label": "Overall comparison (broad baseline)"
+            },
+            {
+              "key": "context-testing",
+              "label": "Context testing (where error matters)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a deployment decision start with average task performance or specific failure contexts?",
+            "poles": [
+              {
+                "label": "Overall comparison (broad baseline)",
+                "text": "Compare average performance against a clearly defined alternative first."
+              },
+              {
+                "label": "Context testing (where error matters)",
+                "text": "Evaluate representative settings and affected groups before relying on an aggregate."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0008",
+          "archetype": "tech-human-review-advocate"
+        },
+        {
+          "id": "tech0009",
+          "name": "Generative drafting",
+          "question": "Should a low-stakes drafting workflow start with a human outline or a model draft?",
+          "poles": [
+            {
+              "key": "human-outline",
+              "label": "Human outline (purpose before output)"
+            },
+            {
+              "key": "model-draft",
+              "label": "Model draft (optional starting proposal)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a low-stakes drafting workflow start with a human outline or a model draft?",
+            "poles": [
+              {
+                "label": "Human outline (purpose before output)",
+                "text": "Set structure, factual sources and goals before generating suggestions."
+              },
+              {
+                "label": "Model draft (optional starting proposal)",
+                "text": "Use an initial model draft as material a person can freely revise and verify."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0009",
+          "archetype": "tech-human-review-advocate"
+        },
+        {
+          "id": "tech0010",
+          "name": "Uncertain model output",
+          "question": "Should uncertain cases be visibly flagged or withheld pending review?",
+          "poles": [
+            {
+              "key": "flag-visibly",
+              "label": "Flag visibly (conditional use)"
+            },
+            {
+              "key": "withhold-for-review",
+              "label": "Withhold for review (escalation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should uncertain cases be visibly flagged or withheld pending review?",
+            "poles": [
+              {
+                "label": "Flag visibly (conditional use)",
+                "text": "Display a limited proposal with meaningful uncertainty and review guidance in low-impact contexts."
+              },
+              {
+                "label": "Withhold for review (escalation)",
+                "text": "Route cases that exceed a risk threshold to a qualified review path."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0010",
+          "archetype": "tech-human-review-advocate"
+        }
+      ]
+    },
+    {
+      "id": "cat-platforms-and-participation",
+      "name": "Platforms and participation",
+      "topics": [
+        {
+          "id": "tech0011",
+          "name": "Rule detail",
+          "question": "Should a platform lead with simple general rules or detailed decision examples?",
+          "poles": [
+            {
+              "key": "general-rules",
+              "label": "General rules (short common terms)"
+            },
+            {
+              "key": "decision-examples",
+              "label": "Decision examples (concrete interpretation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a platform lead with simple general rules or detailed decision examples?",
+            "poles": [
+              {
+                "label": "General rules (short common terms)",
+                "text": "Lead with concise rules and explain the principle underlying each."
+              },
+              {
+                "label": "Decision examples (concrete interpretation)",
+                "text": "Lead with diverse cases, especially disputed boundaries, then show the underlying rule."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0011",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0012",
+          "name": "Moderation notice",
+          "question": "Should sanctions be communicated with a concise reason or with a fuller case summary?",
+          "poles": [
+            {
+              "key": "concise-reason",
+              "label": "Concise reason (minimum facts)"
+            },
+            {
+              "key": "case-summary",
+              "label": "Case summary (reviewable context)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should sanctions be communicated with a concise reason or with a fuller case summary?",
+            "poles": [
+              {
+                "label": "Concise reason (minimum facts)",
+                "text": "State the action, applicable policy and next step in a short notice."
+              },
+              {
+                "label": "Case summary (reviewable context)",
+                "text": "Provide relevant evidence and reasoning in an accessible form, within privacy limits."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0012",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0013",
+          "name": "Appeal capacity",
+          "question": "Should limited review capacity prioritize severe actions or common low-severity cases?",
+          "poles": [
+            {
+              "key": "severity-priority",
+              "label": "Severity priority (highest stakes first)"
+            },
+            {
+              "key": "pattern-priority",
+              "label": "Pattern priority (learn from repeated cases)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should limited review capacity prioritize severe actions or common low-severity cases?",
+            "poles": [
+              {
+                "label": "Severity priority (highest stakes first)",
+                "text": "Review cases with lasting or serious consequences first."
+              },
+              {
+                "label": "Pattern priority (learn from repeated cases)",
+                "text": "Reserve review capacity for frequent reversible actions that may expose a systemic issue."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0013",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0014",
+          "name": "Enforcement scope",
+          "question": "Should ambiguous localized harms be handled by central rules or culturally competent local review?",
+          "poles": [
+            {
+              "key": "central-rules",
+              "label": "Central rules (consistency)"
+            },
+            {
+              "key": "context-review",
+              "label": "Context review (language and culture)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should ambiguous localized harms be handled by central rules or culturally competent local review?",
+            "poles": [
+              {
+                "label": "Central rules (consistency)",
+                "text": "Apply a core rule uniformly with documented exceptions."
+              },
+              {
+                "label": "Context review (language and culture)",
+                "text": "Refer ambiguous cases to reviewers familiar with the relevant setting and language."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0014",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0015",
+          "name": "Public reporting",
+          "question": "Should transparency reporting start with aggregate metrics or illustrative decisions?",
+          "poles": [
+            {
+              "key": "aggregate-metrics",
+              "label": "Aggregate metrics (system overview)"
+            },
+            {
+              "key": "illustrative-decisions",
+              "label": "Illustrative decisions (process explanation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should transparency reporting start with aggregate metrics or illustrative decisions?",
+            "poles": [
+              {
+                "label": "Aggregate metrics (system overview)",
+                "text": "Publish consistent action and appeal summaries with thresholds that protect privacy."
+              },
+              {
+                "label": "Illustrative decisions (process explanation)",
+                "text": "Publish carefully selected and anonymized decision examples."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0015",
+          "archetype": "tech-platform-procedure-defender"
+        }
+      ]
+    },
+    {
+      "id": "cat-accessible-digital-services",
+      "name": "Accessible digital services",
+      "topics": [
+        {
+          "id": "tech0016",
+          "name": "Service channel",
+          "question": "Should a public service have a digital entry point with support or equally prominent non-digital access?",
+          "poles": [
+            {
+              "key": "digital-with-support",
+              "label": "Digital with support (convenient primary route)"
+            },
+            {
+              "key": "parallel-access",
+              "label": "Parallel access (non-digital route retained)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a public service have a digital entry point with support or equally prominent non-digital access?",
+            "poles": [
+              {
+                "label": "Digital with support (convenient primary route)",
+                "text": "Offer a tested digital route with accessible support for users who need it."
+              },
+              {
+                "label": "Parallel access (non-digital route retained)",
+                "text": "Maintain a comparably workable non-digital route alongside the digital service."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0016",
+          "archetype": "tech-accessible-service-designer"
+        },
+        {
+          "id": "tech0017",
+          "name": "Accessibility assessment",
+          "question": "Should launch assessment emphasize criterion conformance or observed task completion?",
+          "poles": [
+            {
+              "key": "criterion-conformance",
+              "label": "Criterion conformance (reproducible standard)"
+            },
+            {
+              "key": "observed-tasks",
+              "label": "Observed tasks (usable outcomes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should launch assessment emphasize criterion conformance or observed task completion?",
+            "poles": [
+              {
+                "label": "Criterion conformance (reproducible standard)",
+                "text": "Check applicable accessibility criteria systematically before launch."
+              },
+              {
+                "label": "Observed tasks (usable outcomes)",
+                "text": "Observe task attempts with people using varied access methods, while meeting applicable standards."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0017",
+          "archetype": "tech-accessible-service-designer"
+        },
+        {
+          "id": "tech0018",
+          "name": "Low-bandwidth access",
+          "question": "Should a service prioritize a lean default interface or richer opt-in views?",
+          "poles": [
+            {
+              "key": "lean-default",
+              "label": "Lean default (essential task first)"
+            },
+            {
+              "key": "richer-view",
+              "label": "Richer view (optional detail)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a service prioritize a lean default interface or richer opt-in views?",
+            "poles": [
+              {
+                "label": "Lean default (essential task first)",
+                "text": "Make the essential task accessible through a small dependable interface."
+              },
+              {
+                "label": "Richer view (optional detail)",
+                "text": "Provide additional visual or interactive context when users request it and can access it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0018",
+          "archetype": "tech-accessible-service-designer"
+        },
+        {
+          "id": "tech0019",
+          "name": "Authentication burden",
+          "question": "Should account verification prioritize smoother access or stronger barriers for sensitive actions?",
+          "poles": [
+            {
+              "key": "lower-friction-access",
+              "label": "Lower-friction access (proportionate effort)"
+            },
+            {
+              "key": "sensitive-step-checks",
+              "label": "Sensitive-step checks (risk-based protection)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should account verification prioritize smoother access or stronger barriers for sensitive actions?",
+            "poles": [
+              {
+                "label": "Lower-friction access (proportionate effort)",
+                "text": "Reduce avoidable hurdles for ordinary actions while preserving justified controls."
+              },
+              {
+                "label": "Sensitive-step checks (risk-based protection)",
+                "text": "Apply additional accessible verification to actions with important consequences."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0019",
+          "archetype": "tech-accessible-service-designer"
+        },
+        {
+          "id": "tech0020",
+          "name": "Assistive and plain language",
+          "question": "Should information appear in layered versions or a single carefully structured explanation?",
+          "poles": [
+            {
+              "key": "layered-versions",
+              "label": "Layered versions (optional detail)"
+            },
+            {
+              "key": "single-structure",
+              "label": "Single structure (consistent source)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should information appear in layered versions or a single carefully structured explanation?",
+            "poles": [
+              {
+                "label": "Layered versions (optional detail)",
+                "text": "Offer plain essentials and a clearly linked detailed account where the topic warrants it."
+              },
+              {
+                "label": "Single structure (consistent source)",
+                "text": "Use one accessible account with predictable organization and precise terms."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0020",
+          "archetype": "tech-accessible-service-designer"
+        }
+      ]
+    },
+    {
+      "id": "cat-attention-and-interaction",
+      "name": "Attention and interaction",
+      "topics": [
+        {
+          "id": "tech0021",
+          "name": "Notifications",
+          "question": "Should an app lead with selective alerts or rich updates under user control?",
+          "poles": [
+            {
+              "key": "selective-alerts",
+              "label": "Selective alerts (quiet default)"
+            },
+            {
+              "key": "rich-updates",
+              "label": "Rich updates (customizable visibility)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an app lead with selective alerts or rich updates under user control?",
+            "poles": [
+              {
+                "label": "Selective alerts (quiet default)",
+                "text": "Limit routine alerts to action-relevant updates by default."
+              },
+              {
+                "label": "Rich updates (customizable visibility)",
+                "text": "Offer an accessible choice for more timely updates where users want them."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0021",
+          "archetype": "tech-selective-digital-adopter"
+        },
+        {
+          "id": "tech0022",
+          "name": "Feed ordering",
+          "question": "Should a social feed default to chronological or relevance-ranked presentation?",
+          "poles": [
+            {
+              "key": "chronology",
+              "label": "Chronology (time ordered)"
+            },
+            {
+              "key": "ranked-relevance",
+              "label": "Ranked relevance (task or interest selection)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a social feed default to chronological or relevance-ranked presentation?",
+            "poles": [
+              {
+                "label": "Chronology (time ordered)",
+                "text": "Make time the primary order where coverage of followed sources matters."
+              },
+              {
+                "label": "Ranked relevance (task or interest selection)",
+                "text": "Use a visibly explained ranking when filtering volume is part of the user’s goal."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0022",
+          "archetype": "tech-selective-digital-adopter"
+        },
+        {
+          "id": "tech0023",
+          "name": "Attention measurement",
+          "question": "Should a service evaluate engagement time or successful completion of a user's task?",
+          "poles": [
+            {
+              "key": "engagement-measure",
+              "label": "Engagement measure (frequency and duration)"
+            },
+            {
+              "key": "task-completion",
+              "label": "Task completion (stated objective)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a service evaluate engagement time or successful completion of a user's task?",
+            "poles": [
+              {
+                "label": "Engagement measure (frequency and duration)",
+                "text": "Track a narrow engagement indicator where continued use is a relevant goal."
+              },
+              {
+                "label": "Task completion (stated objective)",
+                "text": "Assess whether people achieved the goal they came to accomplish."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0023",
+          "archetype": "tech-selective-digital-adopter"
+        },
+        {
+          "id": "tech0024",
+          "name": "Availability expectations",
+          "question": "Should teams set common responsiveness windows or allow individualized boundaries?",
+          "poles": [
+            {
+              "key": "common-windows",
+              "label": "Common windows (predictable coordination)"
+            },
+            {
+              "key": "individual-boundaries",
+              "label": "Individual boundaries (local control)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should teams set common responsiveness windows or allow individualized boundaries?",
+            "poles": [
+              {
+                "label": "Common windows (predictable coordination)",
+                "text": "Agree when people should expect a response on shared tasks."
+              },
+              {
+                "label": "Individual boundaries (local control)",
+                "text": "Let people communicate availability for their particular roles and circumstances."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0024",
+          "archetype": "tech-selective-digital-adopter"
+        },
+        {
+          "id": "tech0025",
+          "name": "Screen-time conversation",
+          "question": "Should frequency evidence lead a conversation or follow distinctions among activities?",
+          "poles": [
+            {
+              "key": "frequency-first",
+              "label": "Frequency first (measurement anchor)"
+            },
+            {
+              "key": "activity-first",
+              "label": "Activity first (purpose and context)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should frequency evidence lead a conversation or follow distinctions among activities?",
+            "poles": [
+              {
+                "label": "Frequency first (measurement anchor)",
+                "text": "Start from a clearly defined frequency measure when discussing population trends."
+              },
+              {
+                "label": "Activity first (purpose and context)",
+                "text": "Start by distinguishing kinds of activities and their place in daily life."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0025",
+          "archetype": "tech-selective-digital-adopter"
+        }
+      ]
+    },
+    {
+      "id": "cat-reliability-and-ownership",
+      "name": "Reliability and ownership",
+      "topics": [
+        {
+          "id": "tech0026",
+          "name": "Cloud dependence",
+          "question": "Should everyday tools prioritize networked access or usable local copies?",
+          "poles": [
+            {
+              "key": "networked-access",
+              "label": "Networked access (cross-device continuity)"
+            },
+            {
+              "key": "local-availability",
+              "label": "Local availability (offline resilience)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should everyday tools prioritize networked access or usable local copies?",
+            "poles": [
+              {
+                "label": "Networked access (cross-device continuity)",
+                "text": "Use a dependable networked service where shared or remote access is essential."
+              },
+              {
+                "label": "Local availability (offline resilience)",
+                "text": "Keep essential work accessible without continuous network access."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0026",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0027",
+          "name": "Portability",
+          "question": "Should a service prioritize standardized export or tightly integrated native workflow?",
+          "poles": [
+            {
+              "key": "standardized-export",
+              "label": "Standardized export (usable exit)"
+            },
+            {
+              "key": "native-workflow",
+              "label": "Native workflow (integrated features)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a service prioritize standardized export or tightly integrated native workflow?",
+            "poles": [
+              {
+                "label": "Standardized export (usable exit)",
+                "text": "Supply export that preserves essential information in well-supported formats."
+              },
+              {
+                "label": "Native workflow (integrated features)",
+                "text": "Emphasize functions internal to the service where they improve the task, with a credible exit route."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0027",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0028",
+          "name": "Incident communication",
+          "question": "Should a service communicate quickly with limited certainty or wait for verified details?",
+          "poles": [
+            {
+              "key": "early-update",
+              "label": "Early update (bounded facts)"
+            },
+            {
+              "key": "verified-update",
+              "label": "Verified update (confirmed information)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a service communicate quickly with limited certainty or wait for verified details?",
+            "poles": [
+              {
+                "label": "Early update (bounded facts)",
+                "text": "Notify affected users promptly with clearly labeled unknowns when action matters."
+              },
+              {
+                "label": "Verified update (confirmed information)",
+                "text": "Lead with confirmed impact, scope and support details when delay has low cost."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0028",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0029",
+          "name": "Service fallback",
+          "question": "Should a fallback closely mimic the main service or guarantee only essential tasks?",
+          "poles": [
+            {
+              "key": "familiar-fallback",
+              "label": "Familiar fallback (similar interaction)"
+            },
+            {
+              "key": "essential-fallback",
+              "label": "Essential fallback (core tasks first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a fallback closely mimic the main service or guarantee only essential tasks?",
+            "poles": [
+              {
+                "label": "Familiar fallback (similar interaction)",
+                "text": "Preserve recognizable actions in the alternate channel where possible."
+              },
+              {
+                "label": "Essential fallback (core tasks first)",
+                "text": "Preserve key obligations through a deliberately narrower route."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0029",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0030",
+          "name": "Verification ownership",
+          "question": "Should a small technology team centralize review or distribute responsibility across roles?",
+          "poles": [
+            {
+              "key": "central-responsibility",
+              "label": "Central responsibility (designated owner)"
+            },
+            {
+              "key": "distributed-responsibility",
+              "label": "Distributed responsibility (role-specific checks)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a small technology team centralize review or distribute responsibility across roles?",
+            "poles": [
+              {
+                "label": "Central responsibility (designated owner)",
+                "text": "Give a designated role the authority and resources to resolve review questions."
+              },
+              {
+                "label": "Distributed responsibility (role-specific checks)",
+                "text": "Assign visible responsibilities to the people closest to different kinds of risk."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0030",
+          "archetype": "tech-lifecycle-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-equipment-and-environment",
+      "name": "Equipment and environment",
+      "topics": [
+        {
+          "id": "tech0031",
+          "name": "Replacement decision",
+          "question": "Should a device decision begin with extending its life or reconsidering total impact?",
+          "poles": [
+            {
+              "key": "life-extension",
+              "label": "Life extension (repair and support)"
+            },
+            {
+              "key": "total-impact",
+              "label": "Total impact (compare alternatives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a device decision begin with extending its life or reconsidering total impact?",
+            "poles": [
+              {
+                "label": "Life extension (repair and support)",
+                "text": "Assess continued supported use and repair before replacement."
+              },
+              {
+                "label": "Total impact (compare alternatives)",
+                "text": "Compare ongoing use and replacement over a specified period where credible evidence exists."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0031",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0032",
+          "name": "Procurement review",
+          "question": "Should purchasing emphasize repairability or verified lifecycle documentation?",
+          "poles": [
+            {
+              "key": "repairability",
+              "label": "Repairability (recover use)"
+            },
+            {
+              "key": "lifecycle-evidence",
+              "label": "Lifecycle evidence (transparent footprint)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should purchasing emphasize repairability or verified lifecycle documentation?",
+            "poles": [
+              {
+                "label": "Repairability (recover use)",
+                "text": "Give weight to repair access, parts availability and expected support."
+              },
+              {
+                "label": "Lifecycle evidence (transparent footprint)",
+                "text": "Compare documented impacts with consistent scope and uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0032",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0033",
+          "name": "Waste tracking",
+          "question": "Should disposal reports emphasize the volume collected or documented downstream treatment?",
+          "poles": [
+            {
+              "key": "collection-volume",
+              "label": "Collection volume (participation reach)"
+            },
+            {
+              "key": "documented-treatment",
+              "label": "Documented treatment (verified pathway)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should disposal reports emphasize the volume collected or documented downstream treatment?",
+            "poles": [
+              {
+                "label": "Collection volume (participation reach)",
+                "text": "Report how much equipment enters a collection program."
+              },
+              {
+                "label": "Documented treatment (verified pathway)",
+                "text": "Prioritize evidence about where and how collected equipment is processed."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0033",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0034",
+          "name": "Sharing equipment",
+          "question": "Should a community invest in shared provision or facilitate individually held access?",
+          "poles": [
+            {
+              "key": "shared-provision",
+              "label": "Shared provision (community access)"
+            },
+            {
+              "key": "individual-provision",
+              "label": "Individual provision (independent availability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a community invest in shared provision or facilitate individually held access?",
+            "poles": [
+              {
+                "label": "Shared provision (community access)",
+                "text": "Provide accessible equipment in settings people can reasonably reach."
+              },
+              {
+                "label": "Individual provision (independent availability)",
+                "text": "Support individuals having a dependable device when task frequency or privacy requires it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0034",
+          "archetype": "tech-lifecycle-steward"
+        },
+        {
+          "id": "tech0035",
+          "name": "Keeping legacy access",
+          "question": "Should an institution preserve older supported devices or target consistency across equipment?",
+          "poles": [
+            {
+              "key": "supported-legacy-access",
+              "label": "Supported legacy access (wide compatibility)"
+            },
+            {
+              "key": "standard-environment",
+              "label": "Standard environment (predictable support)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an institution preserve older supported devices or target consistency across equipment?",
+            "poles": [
+              {
+                "label": "Supported legacy access (wide compatibility)",
+                "text": "Preserve compatibility with older devices where essential access remains safe and usable."
+              },
+              {
+                "label": "Standard environment (predictable support)",
+                "text": "Use a narrower supported environment for tasks where dependable behavior matters."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0035",
+          "archetype": "tech-lifecycle-steward"
+        }
+      ]
+    },
+    {
+      "id": "cat-collective-choice-and-trust",
+      "name": "Collective choice and trust",
+      "topics": [
+        {
+          "id": "tech0036",
+          "name": "Decision participation",
+          "question": "Should affected users give feedback after a trial or help set the design requirements first?",
+          "poles": [
+            {
+              "key": "pilot-feedback",
+              "label": "Pilot feedback (experience before review)"
+            },
+            {
+              "key": "requirements-participation",
+              "label": "Requirements participation (influence before build)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should affected users give feedback after a trial or help set the design requirements first?",
+            "poles": [
+              {
+                "label": "Pilot feedback (experience before review)",
+                "text": "Invite feedback on an accessible pilot before committing to deployment."
+              },
+              {
+                "label": "Requirements participation (influence before build)",
+                "text": "Give affected people opportunities to shape goals and constraints early."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0036",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0037",
+          "name": "Audit evidence release",
+          "question": "Should a public audit report detailed findings or counterbalance detail with privacy and misuse risk?",
+          "poles": [
+            {
+              "key": "detailed-findings",
+              "label": "Detailed findings (independent scrutiny)"
+            },
+            {
+              "key": "protected-detail",
+              "label": "Protected detail (tiered transparency)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a public audit report detailed findings or counterbalance detail with privacy and misuse risk?",
+            "poles": [
+              {
+                "label": "Detailed findings (independent scrutiny)",
+                "text": "Publish enough method and outcome detail for meaningful external review."
+              },
+              {
+                "label": "Protected detail (tiered transparency)",
+                "text": "Share public conclusions and provide sensitive evidence only to qualified independent reviewers with appropriate controls."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0037",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0038",
+          "name": "Measuring digital inclusion",
+          "question": "Should an inclusion report lead with connection rates or successful access to essential tasks?",
+          "poles": [
+            {
+              "key": "connection-rates",
+              "label": "Connection rates (population access baseline)"
+            },
+            {
+              "key": "successful-tasks",
+              "label": "Successful tasks (meaningful access)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an inclusion report lead with connection rates or successful access to essential tasks?",
+            "poles": [
+              {
+                "label": "Connection rates (population access baseline)",
+                "text": "Start with transparent access estimates when reach is the question."
+              },
+              {
+                "label": "Successful tasks (meaningful access)",
+                "text": "Assess whether people can complete important tasks with their actual resources."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0038",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0039",
+          "name": "Automation benefits review",
+          "question": "Should deployment evaluation focus on gains for users or gains for staff with safeguards for both?",
+          "poles": [
+            {
+              "key": "user-outcomes",
+              "label": "User outcomes (effect on recipients)"
+            },
+            {
+              "key": "staff-outcomes",
+              "label": "Staff outcomes (work conditions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should deployment evaluation focus on gains for users or gains for staff with safeguards for both?",
+            "poles": [
+              {
+                "label": "User outcomes (effect on recipients)",
+                "text": "Prioritize accessibility, wait and error outcomes for the people receiving the service."
+              },
+              {
+                "label": "Staff outcomes (work conditions)",
+                "text": "Measure staff workload and judgment opportunities alongside service safeguards."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0039",
+          "archetype": "tech-platform-procedure-defender"
+        },
+        {
+          "id": "tech0040",
+          "name": "Common ground",
+          "question": "Should technology discussions seek one service model or shared protections across models?",
+          "poles": [
+            {
+              "key": "common-model",
+              "label": "Common model (coordinated choice)"
+            },
+            {
+              "key": "shared-protections",
+              "label": "Shared protections (plural implementation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should technology discussions seek one service model or shared protections across models?",
+            "poles": [
+              {
+                "label": "Common model (coordinated choice)",
+                "text": "Agree on one approach when needs align and independent alternatives remain available."
+              },
+              {
+                "label": "Shared protections (plural implementation)",
+                "text": "Agree on baseline safeguards and access while allowing different workable tools."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/tech-research.md#tech0040",
+          "archetype": "tech-platform-procedure-defender"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "tech-minimal-data-steward": {
+      "name": "Minimal Data Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Defaults to narrow processing and makes additional uses separately accountable.",
+      "skin": "techcapades",
+      "stack": "Minimal Data Steward",
+      "stackKey": "tech-minimal-data-steward",
+      "date": "2026",
+      "emblem": "images/emblems/tech-minimal-data-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Minimal Data Steward",
+        "archetype": "Minimal Data Steward",
+        "aboutMe": "I start by asking which information this job really needs.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 95,
+              "optional-enrichment": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "minimal-default": 49,
+              "optional-enrichment": 0,
+              "intensity": 49
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 95,
+              "purpose-bounded-retention": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "short-retention": 49,
+              "purpose-bounded-retention": 0,
+              "intensity": 49
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 95,
+              "central-control": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "at-the-point-of-use": 49,
+              "central-control": 0,
+              "intensity": 49
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 95,
+              "renewed-choice": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "decline-by-default": 49,
+              "renewed-choice": 0,
+              "intensity": 49
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 95,
+              "handling-scrutiny": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "use-scrutiny": 49,
+              "handling-scrutiny": 0,
+              "intensity": 49
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 83,
+              "bounded-automation": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "preparing-only": 43,
+              "bounded-automation": 0,
+              "intensity": 43
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 83,
+              "suggestion-visible": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "independent-judgment": 43,
+              "suggestion-visible": 0,
+              "intensity": 43
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 43,
+              "intensity": 43
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 83,
+              "model-draft": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "human-outline": 43,
+              "model-draft": 0,
+              "intensity": 43
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 83,
+              "withhold-for-review": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "flag-visibly": 43,
+              "withhold-for-review": 0,
+              "intensity": 43
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 73,
+              "decision-examples": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "general-rules": 38,
+              "decision-examples": 0,
+              "intensity": 38
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 73,
+              "case-summary": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "concise-reason": 38,
+              "case-summary": 0,
+              "intensity": 38
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 38,
+              "intensity": 38
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 73,
+              "context-review": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "central-rules": 38,
+              "context-review": 0,
+              "intensity": 38
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 73,
+              "illustrative-decisions": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "aggregate-metrics": 38,
+              "illustrative-decisions": 0,
+              "intensity": 38
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 0,
+              "parallel-access": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "digital-with-support": 0,
+              "parallel-access": 38,
+              "intensity": 38
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 0,
+              "observed-tasks": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "criterion-conformance": 0,
+              "observed-tasks": 38,
+              "intensity": 38
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 74,
+              "richer-view": 0,
+              "intensity": 74
+            },
+            "receptivity": {
+              "lean-default": 38,
+              "richer-view": 0,
+              "intensity": 38
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 38,
+              "intensity": 38
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 0,
+              "single-structure": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "layered-versions": 0,
+              "single-structure": 38,
+              "intensity": 38
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 59,
+              "rich-updates": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "selective-alerts": 31,
+              "rich-updates": 0,
+              "intensity": 31
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 59,
+              "ranked-relevance": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "chronology": 31,
+              "ranked-relevance": 0,
+              "intensity": 31
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 59,
+              "task-completion": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "engagement-measure": 31,
+              "task-completion": 0,
+              "intensity": 31
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 31,
+              "intensity": 31
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 59,
+              "activity-first": 0,
+              "intensity": 59
+            },
+            "receptivity": {
+              "frequency-first": 31,
+              "activity-first": 0,
+              "intensity": 31
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 43,
+              "intensity": 43
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 83,
+              "native-workflow": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "standardized-export": 43,
+              "native-workflow": 0,
+              "intensity": 43
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 83,
+              "verified-update": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "early-update": 43,
+              "verified-update": 0,
+              "intensity": 43
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 83,
+              "essential-fallback": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "familiar-fallback": 43,
+              "essential-fallback": 0,
+              "intensity": 43
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 83,
+              "distributed-responsibility": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "central-responsibility": 43,
+              "distributed-responsibility": 0,
+              "intensity": 43
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 0,
+              "total-impact": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "life-extension": 0,
+              "total-impact": 0,
+              "intensity": 0
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 66,
+              "lifecycle-evidence": 0,
+              "intensity": 66
+            },
+            "receptivity": {
+              "repairability": 34,
+              "lifecycle-evidence": 0,
+              "intensity": 34
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 66,
+              "documented-treatment": 0,
+              "intensity": 66
+            },
+            "receptivity": {
+              "collection-volume": 34,
+              "documented-treatment": 0,
+              "intensity": 34
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 0,
+              "individual-provision": 66,
+              "intensity": 66
+            },
+            "receptivity": {
+              "shared-provision": 0,
+              "individual-provision": 34,
+              "intensity": 34
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 66,
+              "standard-environment": 0,
+              "intensity": 66
+            },
+            "receptivity": {
+              "supported-legacy-access": 34,
+              "standard-environment": 0,
+              "intensity": 34
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 40,
+              "intensity": 40
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 76,
+              "protected-detail": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "detailed-findings": 40,
+              "protected-detail": 0,
+              "intensity": 40
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 40,
+              "intensity": 40
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 0,
+              "staff-outcomes": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "user-outcomes": 0,
+              "staff-outcomes": 40,
+              "intensity": 40
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 40,
+              "intensity": 40
+            }
+          }
+        }
+      }
+    },
+    "tech-human-review-advocate": {
+      "name": "Human Review Advocate",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Values meaningful human authority over consequential automated proposals.",
+      "skin": "techcapades",
+      "stack": "Human Review Advocate",
+      "stackKey": "tech-human-review-advocate",
+      "date": "2026",
+      "emblem": "images/emblems/tech-human-review-advocate.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Human Review Advocate",
+        "archetype": "Human Review Advocate",
+        "aboutMe": "I want a person who can explain, change and own the decision.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 0,
+              "optional-enrichment": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "minimal-default": 0,
+              "optional-enrichment": 48,
+              "intensity": 48
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 48,
+              "intensity": 48
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 76,
+              "central-control": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "at-the-point-of-use": 48,
+              "central-control": 0,
+              "intensity": 48
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 0,
+              "renewed-choice": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "decline-by-default": 0,
+              "renewed-choice": 48,
+              "intensity": 48
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 48,
+              "intensity": 48
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 97,
+              "bounded-automation": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "preparing-only": 61,
+              "bounded-automation": 0,
+              "intensity": 61
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 97,
+              "suggestion-visible": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "independent-judgment": 61,
+              "suggestion-visible": 0,
+              "intensity": 61
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 97,
+              "context-testing": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "overall-comparison": 61,
+              "context-testing": 0,
+              "intensity": 61
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 97,
+              "model-draft": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "human-outline": 61,
+              "model-draft": 0,
+              "intensity": 61
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 0,
+              "withhold-for-review": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "flag-visibly": 0,
+              "withhold-for-review": 61,
+              "intensity": 61
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 76,
+              "decision-examples": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "general-rules": 48,
+              "decision-examples": 0,
+              "intensity": 48
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 48,
+              "intensity": 48
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 48,
+              "intensity": 48
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 0,
+              "context-review": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "central-rules": 0,
+              "context-review": 48,
+              "intensity": 48
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 48,
+              "intensity": 48
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 69,
+              "parallel-access": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "digital-with-support": 43,
+              "parallel-access": 0,
+              "intensity": 43
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 69,
+              "observed-tasks": 0,
+              "intensity": 69
+            },
+            "receptivity": {
+              "criterion-conformance": 43,
+              "observed-tasks": 0,
+              "intensity": 43
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 0,
+              "richer-view": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "lean-default": 0,
+              "richer-view": 43,
+              "intensity": 43
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 43,
+              "intensity": 43
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 0,
+              "single-structure": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "layered-versions": 0,
+              "single-structure": 43,
+              "intensity": 43
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 55,
+              "rich-updates": 0,
+              "intensity": 55
+            },
+            "receptivity": {
+              "selective-alerts": 35,
+              "rich-updates": 0,
+              "intensity": 35
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 0,
+              "ranked-relevance": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "chronology": 0,
+              "ranked-relevance": 35,
+              "intensity": 35
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 0,
+              "task-completion": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "engagement-measure": 0,
+              "task-completion": 35,
+              "intensity": 35
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 35,
+              "intensity": 35
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 0,
+              "activity-first": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "frequency-first": 0,
+              "activity-first": 35,
+              "intensity": 35
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 71,
+              "local-availability": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "networked-access": 45,
+              "local-availability": 0,
+              "intensity": 45
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 0,
+              "native-workflow": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "standardized-export": 0,
+              "native-workflow": 45,
+              "intensity": 45
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 0,
+              "verified-update": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "early-update": 0,
+              "verified-update": 45,
+              "intensity": 45
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 71,
+              "essential-fallback": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "familiar-fallback": 45,
+              "essential-fallback": 0,
+              "intensity": 45
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 71,
+              "distributed-responsibility": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "central-responsibility": 45,
+              "distributed-responsibility": 0,
+              "intensity": 45
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 0,
+              "total-impact": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "life-extension": 0,
+              "total-impact": 49,
+              "intensity": 49
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 78,
+              "lifecycle-evidence": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "repairability": 49,
+              "lifecycle-evidence": 0,
+              "intensity": 49
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 49,
+              "intensity": 49
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 78,
+              "individual-provision": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "shared-provision": 49,
+              "individual-provision": 0,
+              "intensity": 49
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 0,
+              "standard-environment": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "supported-legacy-access": 0,
+              "standard-environment": 49,
+              "intensity": 49
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 52,
+              "intensity": 52
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 0,
+              "protected-detail": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "detailed-findings": 0,
+              "protected-detail": 52,
+              "intensity": 52
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 52,
+              "intensity": 52
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 83,
+              "staff-outcomes": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "user-outcomes": 52,
+              "staff-outcomes": 0,
+              "intensity": 52
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 83,
+              "shared-protections": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "common-model": 52,
+              "shared-protections": 0,
+              "intensity": 52
+            }
+          }
+        }
+      }
+    },
+    "tech-accessible-service-designer": {
+      "name": "Accessible Service Designer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Prioritizes usable, low-friction access across devices and abilities.",
+      "skin": "techcapades",
+      "stack": "Accessible Service Designer",
+      "stackKey": "tech-accessible-service-designer",
+      "date": "2026",
+      "emblem": "images/emblems/tech-accessible-service-designer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Accessible Service Designer",
+        "archetype": "Accessible Service Designer",
+        "aboutMe": "I test whether a task is available to the people who actually need it.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 0,
+              "optional-enrichment": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "minimal-default": 0,
+              "optional-enrichment": 56,
+              "intensity": 56
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 56,
+              "intensity": 56
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 80,
+              "central-control": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "at-the-point-of-use": 56,
+              "central-control": 0,
+              "intensity": 56
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 0,
+              "renewed-choice": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "decline-by-default": 0,
+              "renewed-choice": 56,
+              "intensity": 56
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 56,
+              "intensity": 56
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 0,
+              "bounded-automation": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "preparing-only": 0,
+              "bounded-automation": 57,
+              "intensity": 57
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 81,
+              "suggestion-visible": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "independent-judgment": 57,
+              "suggestion-visible": 0,
+              "intensity": 57
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 57,
+              "intensity": 57
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 0,
+              "model-draft": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "human-outline": 0,
+              "model-draft": 57,
+              "intensity": 57
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 0,
+              "withhold-for-review": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "flag-visibly": 0,
+              "withhold-for-review": 57,
+              "intensity": 57
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 0,
+              "decision-examples": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "general-rules": 0,
+              "decision-examples": 52,
+              "intensity": 52
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 52,
+              "intensity": 52
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 52,
+              "intensity": 52
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 0,
+              "context-review": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "central-rules": 0,
+              "context-review": 52,
+              "intensity": 52
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 52,
+              "intensity": 52
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 0,
+              "parallel-access": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "digital-with-support": 0,
+              "parallel-access": 69,
+              "intensity": 69
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 0,
+              "observed-tasks": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "criterion-conformance": 0,
+              "observed-tasks": 69,
+              "intensity": 69
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 0,
+              "richer-view": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "lean-default": 0,
+              "richer-view": 69,
+              "intensity": 69
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 69,
+              "intensity": 69
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 98,
+              "single-structure": 0,
+              "intensity": 98
+            },
+            "receptivity": {
+              "layered-versions": 69,
+              "single-structure": 0,
+              "intensity": 69
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 82,
+              "rich-updates": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "selective-alerts": 57,
+              "rich-updates": 0,
+              "intensity": 57
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 0,
+              "ranked-relevance": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "chronology": 0,
+              "ranked-relevance": 57,
+              "intensity": 57
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 0,
+              "task-completion": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "engagement-measure": 0,
+              "task-completion": 57,
+              "intensity": 57
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 57,
+              "intensity": 57
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 0,
+              "activity-first": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "frequency-first": 0,
+              "activity-first": 57,
+              "intensity": 57
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 62,
+              "intensity": 62
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 0,
+              "native-workflow": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "standardized-export": 0,
+              "native-workflow": 62,
+              "intensity": 62
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 0,
+              "verified-update": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-update": 0,
+              "verified-update": 62,
+              "intensity": 62
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 0,
+              "essential-fallback": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "familiar-fallback": 0,
+              "essential-fallback": 62,
+              "intensity": 62
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 62,
+              "intensity": 62
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 0,
+              "total-impact": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "life-extension": 0,
+              "total-impact": 55,
+              "intensity": 55
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 0,
+              "lifecycle-evidence": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "repairability": 0,
+              "lifecycle-evidence": 55,
+              "intensity": 55
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 78,
+              "documented-treatment": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "collection-volume": 55,
+              "documented-treatment": 0,
+              "intensity": 55
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 0,
+              "individual-provision": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "shared-provision": 0,
+              "individual-provision": 55,
+              "intensity": 55
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 0,
+              "standard-environment": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "supported-legacy-access": 0,
+              "standard-environment": 55,
+              "intensity": 55
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 63,
+              "intensity": 63
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 0,
+              "protected-detail": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "detailed-findings": 0,
+              "protected-detail": 63,
+              "intensity": 63
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 63,
+              "intensity": 63
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 0,
+              "staff-outcomes": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "user-outcomes": 0,
+              "staff-outcomes": 63,
+              "intensity": 63
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 63,
+              "intensity": 63
+            }
+          }
+        }
+      }
+    },
+    "tech-platform-procedure-defender": {
+      "name": "Platform Procedure Defender",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Emphasizes appeal, interpretable rules and accountable enforcement.",
+      "skin": "techcapades",
+      "stack": "Platform Procedure Defender",
+      "stackKey": "tech-platform-procedure-defender",
+      "date": "2026",
+      "emblem": "images/emblems/tech-platform-procedure-defender.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Platform Procedure Defender",
+        "archetype": "Platform Procedure Defender",
+        "aboutMe": "I want people to understand a decision and have a real way to challenge it.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 0,
+              "optional-enrichment": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "minimal-default": 0,
+              "optional-enrichment": 49,
+              "intensity": 49
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 49,
+              "intensity": 49
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 0,
+              "central-control": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "at-the-point-of-use": 0,
+              "central-control": 49,
+              "intensity": 49
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 81,
+              "renewed-choice": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "decline-by-default": 49,
+              "renewed-choice": 0,
+              "intensity": 49
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 49,
+              "intensity": 49
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 81,
+              "bounded-automation": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "preparing-only": 49,
+              "bounded-automation": 0,
+              "intensity": 49
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 81,
+              "suggestion-visible": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "independent-judgment": 49,
+              "suggestion-visible": 0,
+              "intensity": 49
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 49,
+              "intensity": 49
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 81,
+              "model-draft": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "human-outline": 49,
+              "model-draft": 0,
+              "intensity": 49
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 0,
+              "withhold-for-review": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "flag-visibly": 0,
+              "withhold-for-review": 49,
+              "intensity": 49
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 0,
+              "decision-examples": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "general-rules": 0,
+              "decision-examples": 59,
+              "intensity": 59
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 59,
+              "intensity": 59
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 59,
+              "intensity": 59
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 0,
+              "context-review": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "central-rules": 0,
+              "context-review": 59,
+              "intensity": 59
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 97,
+              "illustrative-decisions": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "aggregate-metrics": 59,
+              "illustrative-decisions": 0,
+              "intensity": 59
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 82,
+              "parallel-access": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "digital-with-support": 50,
+              "parallel-access": 0,
+              "intensity": 50
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 0,
+              "observed-tasks": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "criterion-conformance": 0,
+              "observed-tasks": 50,
+              "intensity": 50
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 82,
+              "richer-view": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "lean-default": 50,
+              "richer-view": 0,
+              "intensity": 50
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 50,
+              "intensity": 50
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 0,
+              "single-structure": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "layered-versions": 0,
+              "single-structure": 50,
+              "intensity": 50
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 0,
+              "rich-updates": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "selective-alerts": 0,
+              "rich-updates": 45,
+              "intensity": 45
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 73,
+              "ranked-relevance": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "chronology": 45,
+              "ranked-relevance": 0,
+              "intensity": 45
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 0,
+              "task-completion": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "engagement-measure": 0,
+              "task-completion": 45,
+              "intensity": 45
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 45,
+              "intensity": 45
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 0,
+              "activity-first": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "frequency-first": 0,
+              "activity-first": 45,
+              "intensity": 45
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 45,
+              "intensity": 45
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 73,
+              "native-workflow": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "standardized-export": 45,
+              "native-workflow": 0,
+              "intensity": 45
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 0,
+              "verified-update": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "early-update": 0,
+              "verified-update": 45,
+              "intensity": 45
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 73,
+              "essential-fallback": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "familiar-fallback": 45,
+              "essential-fallback": 0,
+              "intensity": 45
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 45,
+              "intensity": 45
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 83,
+              "total-impact": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "life-extension": 51,
+              "total-impact": 0,
+              "intensity": 51
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 0,
+              "lifecycle-evidence": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "repairability": 0,
+              "lifecycle-evidence": 51,
+              "intensity": 51
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 51,
+              "intensity": 51
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 0,
+              "individual-provision": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "shared-provision": 0,
+              "individual-provision": 51,
+              "intensity": 51
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 83,
+              "standard-environment": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "supported-legacy-access": 51,
+              "standard-environment": 0,
+              "intensity": 51
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 57,
+              "intensity": 57
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 0,
+              "protected-detail": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "detailed-findings": 0,
+              "protected-detail": 57,
+              "intensity": 57
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 93,
+              "successful-tasks": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "connection-rates": 57,
+              "successful-tasks": 0,
+              "intensity": 57
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 93,
+              "staff-outcomes": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "user-outcomes": 57,
+              "staff-outcomes": 0,
+              "intensity": 57
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 57,
+              "intensity": 57
+            }
+          }
+        }
+      }
+    },
+    "tech-selective-digital-adopter": {
+      "name": "Selective Digital Adopter",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Adopts useful services while preserving alternatives and discretionary attention.",
+      "skin": "techcapades",
+      "stack": "Selective Digital Adopter",
+      "stackKey": "tech-selective-digital-adopter",
+      "date": "2026",
+      "emblem": "images/emblems/tech-selective-digital-adopter.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Selective Digital Adopter",
+        "archetype": "Selective Digital Adopter",
+        "aboutMe": "I ask which problems are better solved without another dependency.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 71,
+              "optional-enrichment": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "minimal-default": 40,
+              "optional-enrichment": 0,
+              "intensity": 40
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 71,
+              "purpose-bounded-retention": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "short-retention": 40,
+              "purpose-bounded-retention": 0,
+              "intensity": 40
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 71,
+              "central-control": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "at-the-point-of-use": 40,
+              "central-control": 0,
+              "intensity": 40
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 71,
+              "renewed-choice": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "decline-by-default": 40,
+              "renewed-choice": 0,
+              "intensity": 40
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 71,
+              "handling-scrutiny": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "use-scrutiny": 40,
+              "handling-scrutiny": 0,
+              "intensity": 40
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 65,
+              "bounded-automation": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "preparing-only": 36,
+              "bounded-automation": 0,
+              "intensity": 36
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 0,
+              "suggestion-visible": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "independent-judgment": 0,
+              "suggestion-visible": 36,
+              "intensity": 36
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 65,
+              "context-testing": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "overall-comparison": 36,
+              "context-testing": 0,
+              "intensity": 36
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 65,
+              "model-draft": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "human-outline": 36,
+              "model-draft": 0,
+              "intensity": 36
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 0,
+              "withhold-for-review": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "flag-visibly": 0,
+              "withhold-for-review": 36,
+              "intensity": 36
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 68,
+              "decision-examples": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "general-rules": 38,
+              "decision-examples": 0,
+              "intensity": 38
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 68,
+              "case-summary": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "concise-reason": 38,
+              "case-summary": 0,
+              "intensity": 38
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 38,
+              "intensity": 38
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 68,
+              "context-review": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "central-rules": 38,
+              "context-review": 0,
+              "intensity": 38
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 68,
+              "illustrative-decisions": 0,
+              "intensity": 68
+            },
+            "receptivity": {
+              "aggregate-metrics": 38,
+              "illustrative-decisions": 0,
+              "intensity": 38
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 0,
+              "parallel-access": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "digital-with-support": 0,
+              "parallel-access": 43,
+              "intensity": 43
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 76,
+              "observed-tasks": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "criterion-conformance": 43,
+              "observed-tasks": 0,
+              "intensity": 43
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 76,
+              "richer-view": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "lean-default": 43,
+              "richer-view": 0,
+              "intensity": 43
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 43,
+              "intensity": 43
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 76,
+              "single-structure": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "layered-versions": 43,
+              "single-structure": 0,
+              "intensity": 43
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 96,
+              "rich-updates": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "selective-alerts": 54,
+              "rich-updates": 0,
+              "intensity": 54
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 96,
+              "ranked-relevance": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "chronology": 54,
+              "ranked-relevance": 0,
+              "intensity": 54
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 96,
+              "task-completion": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "engagement-measure": 54,
+              "task-completion": 0,
+              "intensity": 54
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 54,
+              "intensity": 54
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 0,
+              "activity-first": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "frequency-first": 0,
+              "activity-first": 54,
+              "intensity": 54
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 49,
+              "intensity": 49
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 0,
+              "native-workflow": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "standardized-export": 0,
+              "native-workflow": 49,
+              "intensity": 49
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 0,
+              "verified-update": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "early-update": 0,
+              "verified-update": 49,
+              "intensity": 49
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 0,
+              "essential-fallback": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "familiar-fallback": 0,
+              "essential-fallback": 49,
+              "intensity": 49
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 49,
+              "intensity": 49
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 79,
+              "total-impact": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "life-extension": 44,
+              "total-impact": 0,
+              "intensity": 44
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 79,
+              "lifecycle-evidence": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "repairability": 44,
+              "lifecycle-evidence": 0,
+              "intensity": 44
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 44,
+              "intensity": 44
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 79,
+              "individual-provision": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "shared-provision": 44,
+              "individual-provision": 0,
+              "intensity": 44
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 79,
+              "standard-environment": 0,
+              "intensity": 79
+            },
+            "receptivity": {
+              "supported-legacy-access": 44,
+              "standard-environment": 0,
+              "intensity": 44
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 44,
+              "intensity": 44
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 78,
+              "protected-detail": 0,
+              "intensity": 78
+            },
+            "receptivity": {
+              "detailed-findings": 44,
+              "protected-detail": 0,
+              "intensity": 44
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 44,
+              "intensity": 44
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 0,
+              "staff-outcomes": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "user-outcomes": 0,
+              "staff-outcomes": 44,
+              "intensity": 44
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 44,
+              "intensity": 44
+            }
+          }
+        }
+      }
+    },
+    "tech-lifecycle-steward": {
+      "name": "Lifecycle Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Values durable hardware, support continuity and recoverable data.",
+      "skin": "techcapades",
+      "stack": "Lifecycle Steward",
+      "stackKey": "tech-lifecycle-steward",
+      "date": "2026",
+      "emblem": "images/emblems/tech-lifecycle-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Lifecycle Steward",
+        "archetype": "Lifecycle Steward",
+        "aboutMe": "I look at the full lifetime and the cost of moving on.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 80,
+              "optional-enrichment": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "minimal-default": 47,
+              "optional-enrichment": 0,
+              "intensity": 47
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 80,
+              "purpose-bounded-retention": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "short-retention": 47,
+              "purpose-bounded-retention": 0,
+              "intensity": 47
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 80,
+              "central-control": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "at-the-point-of-use": 47,
+              "central-control": 0,
+              "intensity": 47
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 80,
+              "renewed-choice": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "decline-by-default": 47,
+              "renewed-choice": 0,
+              "intensity": 47
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 47,
+              "intensity": 47
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 75,
+              "bounded-automation": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "preparing-only": 44,
+              "bounded-automation": 0,
+              "intensity": 44
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 0,
+              "suggestion-visible": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "independent-judgment": 0,
+              "suggestion-visible": 44,
+              "intensity": 44
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 44,
+              "intensity": 44
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 75,
+              "model-draft": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "human-outline": 44,
+              "model-draft": 0,
+              "intensity": 44
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 75,
+              "withhold-for-review": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "flag-visibly": 44,
+              "withhold-for-review": 0,
+              "intensity": 44
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 0,
+              "decision-examples": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "general-rules": 0,
+              "decision-examples": 0,
+              "intensity": 0
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 43,
+              "intensity": 43
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 43,
+              "intensity": 43
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 73,
+              "context-review": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "central-rules": 43,
+              "context-review": 0,
+              "intensity": 43
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 73,
+              "illustrative-decisions": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "aggregate-metrics": 43,
+              "illustrative-decisions": 0,
+              "intensity": 43
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 0,
+              "parallel-access": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "digital-with-support": 0,
+              "parallel-access": 42,
+              "intensity": 42
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 72,
+              "observed-tasks": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "criterion-conformance": 42,
+              "observed-tasks": 0,
+              "intensity": 42
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 0,
+              "richer-view": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "lean-default": 0,
+              "richer-view": 42,
+              "intensity": 42
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 72,
+              "sensitive-step-checks": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "lower-friction-access": 42,
+              "sensitive-step-checks": 0,
+              "intensity": 42
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 72,
+              "single-structure": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "layered-versions": 42,
+              "single-structure": 0,
+              "intensity": 42
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 72,
+              "rich-updates": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "selective-alerts": 42,
+              "rich-updates": 0,
+              "intensity": 42
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 72,
+              "ranked-relevance": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "chronology": 42,
+              "ranked-relevance": 0,
+              "intensity": 42
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 72,
+              "task-completion": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "engagement-measure": 42,
+              "task-completion": 0,
+              "intensity": 42
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 72,
+              "individual-boundaries": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "common-windows": 42,
+              "individual-boundaries": 0,
+              "intensity": 42
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 72,
+              "activity-first": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "frequency-first": 42,
+              "activity-first": 0,
+              "intensity": 42
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 56,
+              "intensity": 56
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 0,
+              "native-workflow": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "standardized-export": 0,
+              "native-workflow": 56,
+              "intensity": 56
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 0,
+              "verified-update": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "early-update": 0,
+              "verified-update": 56,
+              "intensity": 56
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 0,
+              "essential-fallback": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "familiar-fallback": 0,
+              "essential-fallback": 56,
+              "intensity": 56
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 56,
+              "intensity": 56
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 0,
+              "total-impact": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "life-extension": 0,
+              "total-impact": 58,
+              "intensity": 58
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 98,
+              "lifecycle-evidence": 0,
+              "intensity": 98
+            },
+            "receptivity": {
+              "repairability": 58,
+              "lifecycle-evidence": 0,
+              "intensity": 58
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 58,
+              "intensity": 58
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 98,
+              "individual-provision": 0,
+              "intensity": 98
+            },
+            "receptivity": {
+              "shared-provision": 58,
+              "individual-provision": 0,
+              "intensity": 58
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 0,
+              "standard-environment": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "supported-legacy-access": 0,
+              "standard-environment": 58,
+              "intensity": 58
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 82,
+              "requirements-participation": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "pilot-feedback": 48,
+              "requirements-participation": 0,
+              "intensity": 48
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 82,
+              "protected-detail": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "detailed-findings": 48,
+              "protected-detail": 0,
+              "intensity": 48
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 48,
+              "intensity": 48
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 0,
+              "staff-outcomes": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "user-outcomes": 0,
+              "staff-outcomes": 48,
+              "intensity": 48
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 82,
+              "shared-protections": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "common-model": 48,
+              "shared-protections": 0,
+              "intensity": 48
+            }
+          }
+        }
+      }
+    },
+    "tech-rina-at-the-library": {
+      "name": "Rina at the Library",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional community librarian choosing how patrons can reach local services.",
+      "skin": "techcapades",
+      "stack": "Rina at the Library",
+      "stackKey": "tech-rina-at-the-library",
+      "date": "2026",
+      "emblem": "images/emblems/tech-rina-at-the-library.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Rina at the Library",
+        "archetype": "",
+        "aboutMe": "I need an accessible route even when a patron has limited connectivity.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 84,
+              "optional-enrichment": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "minimal-default": 55,
+              "optional-enrichment": 0,
+              "intensity": 55
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 84,
+              "purpose-bounded-retention": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "short-retention": 55,
+              "purpose-bounded-retention": 0,
+              "intensity": 55
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 84,
+              "central-control": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "at-the-point-of-use": 55,
+              "central-control": 0,
+              "intensity": 55
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 84,
+              "renewed-choice": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "decline-by-default": 55,
+              "renewed-choice": 0,
+              "intensity": 55
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 55,
+              "intensity": 55
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 71,
+              "bounded-automation": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "preparing-only": 47,
+              "bounded-automation": 0,
+              "intensity": 47
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 71,
+              "suggestion-visible": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "independent-judgment": 47,
+              "suggestion-visible": 0,
+              "intensity": 47
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 47,
+              "intensity": 47
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 71,
+              "model-draft": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "human-outline": 47,
+              "model-draft": 0,
+              "intensity": 47
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 0,
+              "withhold-for-review": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "flag-visibly": 0,
+              "withhold-for-review": 47,
+              "intensity": 47
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 72,
+              "decision-examples": 0,
+              "intensity": 72
+            },
+            "receptivity": {
+              "general-rules": 48,
+              "decision-examples": 0,
+              "intensity": 48
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 0,
+              "intensity": 0
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 0,
+              "pattern-priority": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "severity-priority": 0,
+              "pattern-priority": 48,
+              "intensity": 48
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 0,
+              "context-review": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "central-rules": 0,
+              "context-review": 48,
+              "intensity": 48
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 72,
+              "intensity": 72
+            },
+            "receptivity": {
+              "aggregate-metrics": 0,
+              "illustrative-decisions": 48,
+              "intensity": 48
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 0,
+              "parallel-access": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "digital-with-support": 0,
+              "parallel-access": 65,
+              "intensity": 65
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 0,
+              "observed-tasks": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "criterion-conformance": 0,
+              "observed-tasks": 65,
+              "intensity": 65
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 0,
+              "richer-view": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "lean-default": 0,
+              "richer-view": 65,
+              "intensity": 65
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 98,
+              "intensity": 98
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 65,
+              "intensity": 65
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 98,
+              "single-structure": 0,
+              "intensity": 98
+            },
+            "receptivity": {
+              "layered-versions": 65,
+              "single-structure": 0,
+              "intensity": 65
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 80,
+              "rich-updates": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "selective-alerts": 53,
+              "rich-updates": 0,
+              "intensity": 53
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 80,
+              "ranked-relevance": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "chronology": 53,
+              "ranked-relevance": 0,
+              "intensity": 53
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 0,
+              "task-completion": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "engagement-measure": 0,
+              "task-completion": 53,
+              "intensity": 53
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 0,
+              "individual-boundaries": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "common-windows": 0,
+              "individual-boundaries": 53,
+              "intensity": 53
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 80,
+              "activity-first": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "frequency-first": 53,
+              "activity-first": 0,
+              "intensity": 53
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 0,
+              "local-availability": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "networked-access": 0,
+              "local-availability": 56,
+              "intensity": 56
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 0,
+              "native-workflow": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "standardized-export": 0,
+              "native-workflow": 56,
+              "intensity": 56
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 85,
+              "verified-update": 0,
+              "intensity": 85
+            },
+            "receptivity": {
+              "early-update": 56,
+              "verified-update": 0,
+              "intensity": 56
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 0,
+              "essential-fallback": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "familiar-fallback": 0,
+              "essential-fallback": 56,
+              "intensity": 56
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "central-responsibility": 0,
+              "distributed-responsibility": 56,
+              "intensity": 56
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 84,
+              "total-impact": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "life-extension": 55,
+              "total-impact": 0,
+              "intensity": 55
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 84,
+              "lifecycle-evidence": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "repairability": 55,
+              "lifecycle-evidence": 0,
+              "intensity": 55
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 55,
+              "intensity": 55
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 84,
+              "individual-provision": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "shared-provision": 55,
+              "individual-provision": 0,
+              "intensity": 55
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 84,
+              "standard-environment": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "supported-legacy-access": 55,
+              "standard-environment": 0,
+              "intensity": 55
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 62,
+              "intensity": 62
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 0,
+              "protected-detail": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "detailed-findings": 0,
+              "protected-detail": 62,
+              "intensity": 62
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 62,
+              "intensity": 62
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 0,
+              "staff-outcomes": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "user-outcomes": 0,
+              "staff-outcomes": 62,
+              "intensity": 62
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 62,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    },
+    "tech-alex-coordinating-a-forum": {
+      "name": "Alex Coordinating a Forum",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional volunteer who wants usable moderation and minimal administrative overhead.",
+      "skin": "techcapades",
+      "stack": "Alex Coordinating a Forum",
+      "stackKey": "tech-alex-coordinating-a-forum",
+      "date": "2026",
+      "emblem": "images/emblems/tech-alex-coordinating-a-forum.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Alex Coordinating a Forum",
+        "archetype": "",
+        "aboutMe": "I seek rules we can actually follow and explain when someone appeals.",
+        "skin": "techcapades",
+        "ratings": {
+          "tech0001": {
+            "advocacy": {
+              "minimal-default": 74,
+              "optional-enrichment": 0,
+              "intensity": 74
+            },
+            "receptivity": {
+              "minimal-default": 53,
+              "optional-enrichment": 0,
+              "intensity": 53
+            }
+          },
+          "tech0002": {
+            "advocacy": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "short-retention": 0,
+              "purpose-bounded-retention": 53,
+              "intensity": 53
+            }
+          },
+          "tech0003": {
+            "advocacy": {
+              "at-the-point-of-use": 0,
+              "central-control": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "at-the-point-of-use": 0,
+              "central-control": 53,
+              "intensity": 53
+            }
+          },
+          "tech0004": {
+            "advocacy": {
+              "decline-by-default": 0,
+              "renewed-choice": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "decline-by-default": 0,
+              "renewed-choice": 53,
+              "intensity": 53
+            }
+          },
+          "tech0005": {
+            "advocacy": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "use-scrutiny": 0,
+              "handling-scrutiny": 53,
+              "intensity": 53
+            }
+          },
+          "tech0006": {
+            "advocacy": {
+              "preparing-only": 0,
+              "bounded-automation": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "preparing-only": 0,
+              "bounded-automation": 59,
+              "intensity": 59
+            }
+          },
+          "tech0007": {
+            "advocacy": {
+              "independent-judgment": 0,
+              "suggestion-visible": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "independent-judgment": 0,
+              "suggestion-visible": 59,
+              "intensity": 59
+            }
+          },
+          "tech0008": {
+            "advocacy": {
+              "overall-comparison": 0,
+              "context-testing": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "overall-comparison": 0,
+              "context-testing": 59,
+              "intensity": 59
+            }
+          },
+          "tech0009": {
+            "advocacy": {
+              "human-outline": 83,
+              "model-draft": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "human-outline": 59,
+              "model-draft": 0,
+              "intensity": 59
+            }
+          },
+          "tech0010": {
+            "advocacy": {
+              "flag-visibly": 83,
+              "withhold-for-review": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "flag-visibly": 59,
+              "withhold-for-review": 0,
+              "intensity": 59
+            }
+          },
+          "tech0011": {
+            "advocacy": {
+              "general-rules": 0,
+              "decision-examples": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "general-rules": 0,
+              "decision-examples": 67,
+              "intensity": 67
+            }
+          },
+          "tech0012": {
+            "advocacy": {
+              "concise-reason": 0,
+              "case-summary": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "concise-reason": 0,
+              "case-summary": 67,
+              "intensity": 67
+            }
+          },
+          "tech0013": {
+            "advocacy": {
+              "severity-priority": 94,
+              "pattern-priority": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "severity-priority": 67,
+              "pattern-priority": 0,
+              "intensity": 67
+            }
+          },
+          "tech0014": {
+            "advocacy": {
+              "central-rules": 0,
+              "context-review": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "central-rules": 0,
+              "context-review": 67,
+              "intensity": 67
+            }
+          },
+          "tech0015": {
+            "advocacy": {
+              "aggregate-metrics": 94,
+              "illustrative-decisions": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "aggregate-metrics": 67,
+              "illustrative-decisions": 0,
+              "intensity": 67
+            }
+          },
+          "tech0016": {
+            "advocacy": {
+              "digital-with-support": 76,
+              "parallel-access": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "digital-with-support": 54,
+              "parallel-access": 0,
+              "intensity": 54
+            }
+          },
+          "tech0017": {
+            "advocacy": {
+              "criterion-conformance": 76,
+              "observed-tasks": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "criterion-conformance": 54,
+              "observed-tasks": 0,
+              "intensity": 54
+            }
+          },
+          "tech0018": {
+            "advocacy": {
+              "lean-default": 0,
+              "richer-view": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "lean-default": 0,
+              "richer-view": 54,
+              "intensity": 54
+            }
+          },
+          "tech0019": {
+            "advocacy": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "lower-friction-access": 0,
+              "sensitive-step-checks": 54,
+              "intensity": 54
+            }
+          },
+          "tech0020": {
+            "advocacy": {
+              "layered-versions": 76,
+              "single-structure": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "layered-versions": 54,
+              "single-structure": 0,
+              "intensity": 54
+            }
+          },
+          "tech0021": {
+            "advocacy": {
+              "selective-alerts": 0,
+              "rich-updates": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "selective-alerts": 0,
+              "rich-updates": 53,
+              "intensity": 53
+            }
+          },
+          "tech0022": {
+            "advocacy": {
+              "chronology": 75,
+              "ranked-relevance": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "chronology": 53,
+              "ranked-relevance": 0,
+              "intensity": 53
+            }
+          },
+          "tech0023": {
+            "advocacy": {
+              "engagement-measure": 75,
+              "task-completion": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "engagement-measure": 53,
+              "task-completion": 0,
+              "intensity": 53
+            }
+          },
+          "tech0024": {
+            "advocacy": {
+              "common-windows": 75,
+              "individual-boundaries": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "common-windows": 53,
+              "individual-boundaries": 0,
+              "intensity": 53
+            }
+          },
+          "tech0025": {
+            "advocacy": {
+              "frequency-first": 75,
+              "activity-first": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "frequency-first": 53,
+              "activity-first": 0,
+              "intensity": 53
+            }
+          },
+          "tech0026": {
+            "advocacy": {
+              "networked-access": 80,
+              "local-availability": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "networked-access": 57,
+              "local-availability": 0,
+              "intensity": 57
+            }
+          },
+          "tech0027": {
+            "advocacy": {
+              "standardized-export": 80,
+              "native-workflow": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "standardized-export": 57,
+              "native-workflow": 0,
+              "intensity": 57
+            }
+          },
+          "tech0028": {
+            "advocacy": {
+              "early-update": 80,
+              "verified-update": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "early-update": 57,
+              "verified-update": 0,
+              "intensity": 57
+            }
+          },
+          "tech0029": {
+            "advocacy": {
+              "familiar-fallback": 80,
+              "essential-fallback": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "familiar-fallback": 57,
+              "essential-fallback": 0,
+              "intensity": 57
+            }
+          },
+          "tech0030": {
+            "advocacy": {
+              "central-responsibility": 80,
+              "distributed-responsibility": 0,
+              "intensity": 80
+            },
+            "receptivity": {
+              "central-responsibility": 57,
+              "distributed-responsibility": 0,
+              "intensity": 57
+            }
+          },
+          "tech0031": {
+            "advocacy": {
+              "life-extension": 0,
+              "total-impact": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "life-extension": 0,
+              "total-impact": 43,
+              "intensity": 43
+            }
+          },
+          "tech0032": {
+            "advocacy": {
+              "repairability": 60,
+              "lifecycle-evidence": 0,
+              "intensity": 60
+            },
+            "receptivity": {
+              "repairability": 43,
+              "lifecycle-evidence": 0,
+              "intensity": 43
+            }
+          },
+          "tech0033": {
+            "advocacy": {
+              "collection-volume": 0,
+              "documented-treatment": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "collection-volume": 0,
+              "documented-treatment": 43,
+              "intensity": 43
+            }
+          },
+          "tech0034": {
+            "advocacy": {
+              "shared-provision": 60,
+              "individual-provision": 0,
+              "intensity": 60
+            },
+            "receptivity": {
+              "shared-provision": 43,
+              "individual-provision": 0,
+              "intensity": 43
+            }
+          },
+          "tech0035": {
+            "advocacy": {
+              "supported-legacy-access": 0,
+              "standard-environment": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "supported-legacy-access": 0,
+              "standard-environment": 43,
+              "intensity": 43
+            }
+          },
+          "tech0036": {
+            "advocacy": {
+              "pilot-feedback": 0,
+              "requirements-participation": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "pilot-feedback": 0,
+              "requirements-participation": 66,
+              "intensity": 66
+            }
+          },
+          "tech0037": {
+            "advocacy": {
+              "detailed-findings": 93,
+              "protected-detail": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "detailed-findings": 66,
+              "protected-detail": 0,
+              "intensity": 66
+            }
+          },
+          "tech0038": {
+            "advocacy": {
+              "connection-rates": 0,
+              "successful-tasks": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "connection-rates": 0,
+              "successful-tasks": 66,
+              "intensity": 66
+            }
+          },
+          "tech0039": {
+            "advocacy": {
+              "user-outcomes": 93,
+              "staff-outcomes": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "user-outcomes": 66,
+              "staff-outcomes": 0,
+              "intensity": 66
+            }
+          },
+          "tech0040": {
+            "advocacy": {
+              "common-model": 0,
+              "shared-protections": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "common-model": 0,
+              "shared-protections": 66,
+              "intensity": 66
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a discussion of a digital decision with an explicit account of affected users and data.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep technical suggestions defensive and omit instructions for intrusion or exploitation.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a discussion of a digital decision with an explicit account of affected users and data using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep technical suggestions defensive and omit instructions for intrusion or exploitation.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

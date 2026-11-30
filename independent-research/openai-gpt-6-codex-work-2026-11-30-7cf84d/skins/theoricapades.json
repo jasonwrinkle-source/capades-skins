@@ -1,0 +1,5453 @@
+{
+  "name": "Theoricapades",
+  "skin": "theoricapades",
+  "domain": "Pure and theoretical mathematics",
+  "meter": "commitment",
+  "about": "Compare ways mathematicians choose proof methods, axioms, representations, topologies and combinatorial constructions.",
+  "categories": [
+    {
+      "id": "cat-proof-and-discovery",
+      "name": "Proof and discovery",
+      "topics": [
+        {
+          "id": "theori0001",
+          "name": "Proof route",
+          "question": "Should a theorem first be attacked directly or through a contrapositive?",
+          "poles": [
+            {
+              "key": "direct-route",
+              "label": "Direct route (derive the conclusion from its hypotheses)"
+            },
+            {
+              "key": "contrapositive-route",
+              "label": "Contrapositive route (show that the negated conclusion defeats a hypothesis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a theorem first be attacked directly or through a contrapositive?",
+            "poles": [
+              {
+                "label": "Direct route (derive the conclusion from its hypotheses)",
+                "text": "Derive the conclusion from its hypotheses."
+              },
+              {
+                "label": "Contrapositive route (show that the negated conclusion defeats a hypothesis)",
+                "text": "Show that the negated conclusion defeats a hypothesis."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0001",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0002",
+          "name": "Existence proof",
+          "question": "Should an existence claim seek an explicit witness or use a nonconstructive argument?",
+          "poles": [
+            {
+              "key": "constructive-witness",
+              "label": "Constructive witness (produce or define an object with the required property)"
+            },
+            {
+              "key": "nonconstructive-existence",
+              "label": "Nonconstructive existence (prove existence without constructing the object)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an existence claim seek an explicit witness or use a nonconstructive argument?",
+            "poles": [
+              {
+                "label": "Constructive witness (produce or define an object with the required property)",
+                "text": "Produce or define an object with the required property."
+              },
+              {
+                "label": "Nonconstructive existence (prove existence without constructing the object)",
+                "text": "Prove existence without constructing the object."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0002",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0003",
+          "name": "Proof by induction",
+          "question": "Should recurring structure be handled by induction on size or by a direct decomposition?",
+          "poles": [
+            {
+              "key": "induction",
+              "label": "Induction (use a base case and controlled hereditary step)"
+            },
+            {
+              "key": "decomposition",
+              "label": "Decomposition (partition or match objects directly)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should recurring structure be handled by induction on size or by a direct decomposition?",
+            "poles": [
+              {
+                "label": "Induction (use a base case and controlled hereditary step)",
+                "text": "Use a base case and controlled hereditary step."
+              },
+              {
+                "label": "Decomposition (partition or match objects directly)",
+                "text": "Partition or match objects directly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0003",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0004",
+          "name": "Counterexample strategy",
+          "question": "Should a conjecture be challenged first with boundary cases or generic model selection?",
+          "poles": [
+            {
+              "key": "boundary-cases",
+              "label": "Boundary cases (inspect degeneracies and minima before typical cases)"
+            },
+            {
+              "key": "generic-models",
+              "label": "Generic models (test varied well-formed members of the intended class)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a conjecture be challenged first with boundary cases or generic model selection?",
+            "poles": [
+              {
+                "label": "Boundary cases (inspect degeneracies and minima before typical cases)",
+                "text": "Inspect degeneracies and minima before typical cases."
+              },
+              {
+                "label": "Generic models (test varied well-formed members of the intended class)",
+                "text": "Test varied well-formed members of the intended class."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0004",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0005",
+          "name": "Lemma granularity",
+          "question": "Should a proof be organized around reusable lemmas or a single tightly local chain?",
+          "poles": [
+            {
+              "key": "reusable-lemmas",
+              "label": "Reusable lemmas (separate results that support multiple arguments)"
+            },
+            {
+              "key": "local-chain",
+              "label": "Local chain (keep a short derivation inside the theorem)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a proof be organized around reusable lemmas or a single tightly local chain?",
+            "poles": [
+              {
+                "label": "Reusable lemmas (separate results that support multiple arguments)",
+                "text": "Separate results that support multiple arguments."
+              },
+              {
+                "label": "Local chain (keep a short derivation inside the theorem)",
+                "text": "Keep a short derivation inside the theorem."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0005",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0006",
+          "name": "Equality method",
+          "question": "Should an identity be shown by formal manipulation or by establishing that both expressions count the same objects?",
+          "poles": [
+            {
+              "key": "symbolic-identity",
+              "label": "Symbolic identity (derive equivalence by allowed transformations)"
+            },
+            {
+              "key": "counting-identity",
+              "label": "Counting identity (identify two descriptions of a finite collection)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an identity be shown by formal manipulation or by establishing that both expressions count the same objects?",
+            "poles": [
+              {
+                "label": "Symbolic identity (derive equivalence by allowed transformations)",
+                "text": "Derive equivalence by allowed transformations."
+              },
+              {
+                "label": "Counting identity (identify two descriptions of a finite collection)",
+                "text": "Identify two descriptions of a finite collection."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0006",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0007",
+          "name": "Equivalence strategy",
+          "question": "Should an equivalence use two implications or an explicit shared invariant?",
+          "poles": [
+            {
+              "key": "two-implications",
+              "label": "Two implications (prove both directions separately)"
+            },
+            {
+              "key": "shared-invariant",
+              "label": "Shared invariant (characterize both sides through one criterion)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an equivalence use two implications or an explicit shared invariant?",
+            "poles": [
+              {
+                "label": "Two implications (prove both directions separately)",
+                "text": "Prove both directions separately."
+              },
+              {
+                "label": "Shared invariant (characterize both sides through one criterion)",
+                "text": "Characterize both sides through one criterion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0007",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0008",
+          "name": "Formalization target",
+          "question": "Should a first proof prioritize formal checkability or expert-readable explanation?",
+          "poles": [
+            {
+              "key": "formal-trace",
+              "label": "Formal trace (make dependencies machine-checkable or mechanically clear)"
+            },
+            {
+              "key": "expert-exposition",
+              "label": "Expert exposition (make the reason and key estimate legible first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first proof prioritize formal checkability or expert-readable explanation?",
+            "poles": [
+              {
+                "label": "Formal trace (make dependencies machine-checkable or mechanically clear)",
+                "text": "Make dependencies machine-checkable or mechanically clear."
+              },
+              {
+                "label": "Expert exposition (make the reason and key estimate legible first)",
+                "text": "Make the reason and key estimate legible first."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0008",
+          "archetype": "theori-structural-unifier"
+        }
+      ]
+    },
+    {
+      "id": "cat-foundations-and-logic",
+      "name": "Foundations and logic",
+      "topics": [
+        {
+          "id": "theori0009",
+          "name": "Logic choice",
+          "question": "Should a development use classical reasoning or preserve constructive content throughout?",
+          "poles": [
+            {
+              "key": "classical-logic",
+              "label": "Classical logic (allow unrestricted excluded middle)"
+            },
+            {
+              "key": "constructive-logic",
+              "label": "Constructive logic (use proof rules supporting explicit meaning of existence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a development use classical reasoning or preserve constructive content throughout?",
+            "poles": [
+              {
+                "label": "Classical logic (allow unrestricted excluded middle)",
+                "text": "Allow unrestricted excluded middle."
+              },
+              {
+                "label": "Constructive logic (use proof rules supporting explicit meaning of existence)",
+                "text": "Use proof rules supporting explicit meaning of existence."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0009",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0010",
+          "name": "Choice principles",
+          "question": "Should an infinite construction use full choice or isolate a weaker principle?",
+          "poles": [
+            {
+              "key": "full-choice",
+              "label": "Full choice (allow the general selector axiom)"
+            },
+            {
+              "key": "choice-minimization",
+              "label": "Choice minimization (identify only the selection strength required)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an infinite construction use full choice or isolate a weaker principle?",
+            "poles": [
+              {
+                "label": "Full choice (allow the general selector axiom)",
+                "text": "Allow the general selector axiom."
+              },
+              {
+                "label": "Choice minimization (identify only the selection strength required)",
+                "text": "Identify only the selection strength required."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0010",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0011",
+          "name": "Independence response",
+          "question": "Should an independent statement prompt a new axiom or comparison of models?",
+          "poles": [
+            {
+              "key": "axiom-candidate",
+              "label": "Axiom candidate (evaluate extension by a well-motivated principle)"
+            },
+            {
+              "key": "model-comparison",
+              "label": "Model comparison (catalog what changes across admissible extensions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an independent statement prompt a new axiom or comparison of models?",
+            "poles": [
+              {
+                "label": "Axiom candidate (evaluate extension by a well-motivated principle)",
+                "text": "Evaluate extension by a well-motivated principle."
+              },
+              {
+                "label": "Model comparison (catalog what changes across admissible extensions)",
+                "text": "Catalog what changes across admissible extensions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0011",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0012",
+          "name": "Consistency evidence",
+          "question": "Should foundational confidence emphasize relative consistency or concrete interpretations?",
+          "poles": [
+            {
+              "key": "relative-consistency",
+              "label": "Relative consistency (compare contradiction risks across explicit systems)"
+            },
+            {
+              "key": "concrete-interpretation",
+              "label": "Concrete interpretation (realize symbols in a background structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should foundational confidence emphasize relative consistency or concrete interpretations?",
+            "poles": [
+              {
+                "label": "Relative consistency (compare contradiction risks across explicit systems)",
+                "text": "Compare contradiction risks across explicit systems."
+              },
+              {
+                "label": "Concrete interpretation (realize symbols in a background structure)",
+                "text": "Realize symbols in a background structure."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0012",
+          "archetype": "theori-axiom-minimalist"
+        },
+        {
+          "id": "theori0013",
+          "name": "Axiomatization scale",
+          "question": "Should an exposition lead with a minimal axiom set or redundant but intelligible principles?",
+          "poles": [
+            {
+              "key": "minimal-basis",
+              "label": "Minimal basis (remove consequences from the axioms)"
+            },
+            {
+              "key": "intelligible-basis",
+              "label": "Intelligible basis (state useful equivalent postulates explicitly)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an exposition lead with a minimal axiom set or redundant but intelligible principles?",
+            "poles": [
+              {
+                "label": "Minimal basis (remove consequences from the axioms)",
+                "text": "Remove consequences from the axioms."
+              },
+              {
+                "label": "Intelligible basis (state useful equivalent postulates explicitly)",
+                "text": "State useful equivalent postulates explicitly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0013",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0014",
+          "name": "Formal systems and truth",
+          "question": "Should a foundational introduction emphasize derivability or validity in structures?",
+          "poles": [
+            {
+              "key": "derivability-first",
+              "label": "Derivability first (organize judgments around formal proof rules)"
+            },
+            {
+              "key": "validity-first",
+              "label": "Validity first (organize judgments around satisfaction in interpretations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a foundational introduction emphasize derivability or validity in structures?",
+            "poles": [
+              {
+                "label": "Derivability first (organize judgments around formal proof rules)",
+                "text": "Organize judgments around formal proof rules."
+              },
+              {
+                "label": "Validity first (organize judgments around satisfaction in interpretations)",
+                "text": "Organize judgments around satisfaction in interpretations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0014",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0015",
+          "name": "Infinity treatment",
+          "question": "Should an argument stress completed infinite totalities or finite approximations?",
+          "poles": [
+            {
+              "key": "infinite-totality",
+              "label": "Infinite totality (reason with completed infinite structures)"
+            },
+            {
+              "key": "finite-approximation",
+              "label": "Finite approximation (build finite stages with explicit limiting requirements)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an argument stress completed infinite totalities or finite approximations?",
+            "poles": [
+              {
+                "label": "Infinite totality (reason with completed infinite structures)",
+                "text": "Reason with completed infinite structures."
+              },
+              {
+                "label": "Finite approximation (build finite stages with explicit limiting requirements)",
+                "text": "Build finite stages with explicit limiting requirements."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0015",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0016",
+          "name": "Foundational portability",
+          "question": "Should a development be optimized for its home axiom system or translated across foundations?",
+          "poles": [
+            {
+              "key": "home-system-proof",
+              "label": "Home-system proof (develop results efficiently under explicit assumptions)"
+            },
+            {
+              "key": "cross-foundation-proof",
+              "label": "Cross-foundation proof (compare what survives in other systems)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a development be optimized for its home axiom system or translated across foundations?",
+            "poles": [
+              {
+                "label": "Home-system proof (develop results efficiently under explicit assumptions)",
+                "text": "Develop results efficiently under explicit assumptions."
+              },
+              {
+                "label": "Cross-foundation proof (compare what survives in other systems)",
+                "text": "Compare what survives in other systems."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0016",
+          "archetype": "theori-witness-constructor"
+        }
+      ]
+    },
+    {
+      "id": "cat-algebra-and-structure",
+      "name": "Algebra and structure",
+      "topics": [
+        {
+          "id": "theori0017",
+          "name": "Classification method",
+          "question": "Should classification lead with normal forms or complete invariants?",
+          "poles": [
+            {
+              "key": "normal-form",
+              "label": "Normal form (choose canonical representatives)"
+            },
+            {
+              "key": "complete-invariant",
+              "label": "Complete invariant (assign a distinguishing property or tuple)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should classification lead with normal forms or complete invariants?",
+            "poles": [
+              {
+                "label": "Normal form (choose canonical representatives)",
+                "text": "Choose canonical representatives."
+              },
+              {
+                "label": "Complete invariant (assign a distinguishing property or tuple)",
+                "text": "Assign a distinguishing property or tuple."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0017",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0018",
+          "name": "Structures and maps",
+          "question": "Should the account begin with elements and operations or with maps between objects?",
+          "poles": [
+            {
+              "key": "elements-and-operations",
+              "label": "Elements and operations (inspect what members do under operations)"
+            },
+            {
+              "key": "maps-first",
+              "label": "Maps first (use structure-preserving transformations to compare objects)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the account begin with elements and operations or with maps between objects?",
+            "poles": [
+              {
+                "label": "Elements and operations (inspect what members do under operations)",
+                "text": "Inspect what members do under operations."
+              },
+              {
+                "label": "Maps first (use structure-preserving transformations to compare objects)",
+                "text": "Use structure-preserving transformations to compare objects."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0018",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0019",
+          "name": "Universal description",
+          "question": "Should a familiar construction be defined by coordinates or by a universal property?",
+          "poles": [
+            {
+              "key": "coordinate-construction",
+              "label": "Coordinate construction (give an explicit realization)"
+            },
+            {
+              "key": "universal-property",
+              "label": "Universal property (characterize the object by maps it admits)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a familiar construction be defined by coordinates or by a universal property?",
+            "poles": [
+              {
+                "label": "Coordinate construction (give an explicit realization)",
+                "text": "Give an explicit realization."
+              },
+              {
+                "label": "Universal property (characterize the object by maps it admits)",
+                "text": "Characterize the object by maps it admits."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0019",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0020",
+          "name": "Quotient use",
+          "question": "Should one identify equivalent objects early or preserve representatives with an equivalence record?",
+          "poles": [
+            {
+              "key": "early-quotient",
+              "label": "Early quotient (work directly with equivalence classes)"
+            },
+            {
+              "key": "representative-record",
+              "label": "Representative record (retain presentations and maps relating them)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should one identify equivalent objects early or preserve representatives with an equivalence record?",
+            "poles": [
+              {
+                "label": "Early quotient (work directly with equivalence classes)",
+                "text": "Work directly with equivalence classes."
+              },
+              {
+                "label": "Representative record (retain presentations and maps relating them)",
+                "text": "Retain presentations and maps relating them."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0020",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0021",
+          "name": "Generality scale",
+          "question": "Should a theorem be proved in the most general known category or a setting close to its motivating examples?",
+          "poles": [
+            {
+              "key": "general-proof",
+              "label": "General proof (abstract to the weakest useful structural assumptions)"
+            },
+            {
+              "key": "focused-proof",
+              "label": "Focused proof (prove the theorem first in its natural motivating setting)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a theorem be proved in the most general known category or a setting close to its motivating examples?",
+            "poles": [
+              {
+                "label": "General proof (abstract to the weakest useful structural assumptions)",
+                "text": "Abstract to the weakest useful structural assumptions."
+              },
+              {
+                "label": "Focused proof (prove the theorem first in its natural motivating setting)",
+                "text": "Prove the theorem first in its natural motivating setting."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0021",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0022",
+          "name": "Equivalence criterion",
+          "question": "Should models be compared by strict isomorphism or a weaker categorical equivalence?",
+          "poles": [
+            {
+              "key": "isomorphism-criterion",
+              "label": "Isomorphism criterion (require a structure-preserving inverse exactly)"
+            },
+            {
+              "key": "categorical-equivalence",
+              "label": "Categorical equivalence (preserve relevant structure up to coherent isomorphism)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should models be compared by strict isomorphism or a weaker categorical equivalence?",
+            "poles": [
+              {
+                "label": "Isomorphism criterion (require a structure-preserving inverse exactly)",
+                "text": "Require a structure-preserving inverse exactly."
+              },
+              {
+                "label": "Categorical equivalence (preserve relevant structure up to coherent isomorphism)",
+                "text": "Preserve relevant structure up to coherent isomorphism."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0022",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0023",
+          "name": "Symmetry evidence",
+          "question": "Should symmetry be revealed by explicit group action or by invariants under anticipated transformations?",
+          "poles": [
+            {
+              "key": "action-first",
+              "label": "Action first (identify how transformations act on the objects)"
+            },
+            {
+              "key": "invariants-first",
+              "label": "Invariants first (look for quantities preserved across representations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should symmetry be revealed by explicit group action or by invariants under anticipated transformations?",
+            "poles": [
+              {
+                "label": "Action first (identify how transformations act on the objects)",
+                "text": "Identify how transformations act on the objects."
+              },
+              {
+                "label": "Invariants first (look for quantities preserved across representations)",
+                "text": "Look for quantities preserved across representations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0023",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0024",
+          "name": "Generators and relations",
+          "question": "Should a structural proof begin with a presentation or with a faithful realization?",
+          "poles": [
+            {
+              "key": "presentation-first",
+              "label": "Presentation first (describe generators and constraining relations)"
+            },
+            {
+              "key": "realization-first",
+              "label": "Realization first (instantiate the structure inside familiar objects)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a structural proof begin with a presentation or with a faithful realization?",
+            "poles": [
+              {
+                "label": "Presentation first (describe generators and constraining relations)",
+                "text": "Describe generators and constraining relations."
+              },
+              {
+                "label": "Realization first (instantiate the structure inside familiar objects)",
+                "text": "Instantiate the structure inside familiar objects."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0024",
+          "archetype": "theori-witness-constructor"
+        }
+      ]
+    },
+    {
+      "id": "cat-analysis-and-topology",
+      "name": "Analysis and topology",
+      "topics": [
+        {
+          "id": "theori0025",
+          "name": "Convergence mode",
+          "question": "Should a family of functions be analyzed pointwise or uniformly first?",
+          "poles": [
+            {
+              "key": "pointwise-analysis",
+              "label": "Pointwise analysis (fix an input and study its sequence)"
+            },
+            {
+              "key": "uniform-analysis",
+              "label": "Uniform analysis (seek a bound that applies across the domain)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a family of functions be analyzed pointwise or uniformly first?",
+            "poles": [
+              {
+                "label": "Pointwise analysis (fix an input and study its sequence)",
+                "text": "Fix an input and study its sequence."
+              },
+              {
+                "label": "Uniform analysis (seek a bound that applies across the domain)",
+                "text": "Seek a bound that applies across the domain."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0025",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0026",
+          "name": "Continuity setting",
+          "question": "Should continuity be expressed through distance or through open sets?",
+          "poles": [
+            {
+              "key": "metric-form",
+              "label": "Metric form (express continuity through distance and tolerances)"
+            },
+            {
+              "key": "open-set-form",
+              "label": "Open-set form (express continuity through preservation of open preimages)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should continuity be expressed through distance or through open sets?",
+            "poles": [
+              {
+                "label": "Metric form (express continuity through distance and tolerances)",
+                "text": "Express continuity through distance and tolerances."
+              },
+              {
+                "label": "Open-set form (express continuity through preservation of open preimages)",
+                "text": "Express continuity through preservation of open preimages."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0026",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0027",
+          "name": "Compactness method",
+          "question": "Should compactness be exploited using finite subcovers or convergent subsequences?",
+          "poles": [
+            {
+              "key": "finite-subcovers",
+              "label": "Finite subcovers (compress an open cover to a finite one)"
+            },
+            {
+              "key": "subsequence-argument",
+              "label": "Subsequence argument (extract convergent subsequences where the setting allows)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should compactness be exploited using finite subcovers or convergent subsequences?",
+            "poles": [
+              {
+                "label": "Finite subcovers (compress an open cover to a finite one)",
+                "text": "Compress an open cover to a finite one."
+              },
+              {
+                "label": "Subsequence argument (extract convergent subsequences where the setting allows)",
+                "text": "Extract convergent subsequences where the setting allows."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0027",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0028",
+          "name": "Completeness argument",
+          "question": "Should existence be sought through convergence of approximants or through order bounds?",
+          "poles": [
+            {
+              "key": "approximation-sequence",
+              "label": "Approximation sequence (construct an approaching sequence with control)"
+            },
+            {
+              "key": "order-completeness",
+              "label": "Order completeness (use a least upper bound or similar order principle)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should existence be sought through convergence of approximants or through order bounds?",
+            "poles": [
+              {
+                "label": "Approximation sequence (construct an approaching sequence with control)",
+                "text": "Construct an approaching sequence with control."
+              },
+              {
+                "label": "Order completeness (use a least upper bound or similar order principle)",
+                "text": "Use a least upper bound or similar order principle."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0028",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0029",
+          "name": "Topology choice",
+          "question": "Should a function-space problem use a strong topology or a weaker one supporting compactness?",
+          "poles": [
+            {
+              "key": "stronger-topology",
+              "label": "Stronger topology (require richer control in convergence)"
+            },
+            {
+              "key": "weaker-topology",
+              "label": "Weaker topology (retain only convergence information essential to the result)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a function-space problem use a strong topology or a weaker one supporting compactness?",
+            "poles": [
+              {
+                "label": "Stronger topology (require richer control in convergence)",
+                "text": "Require richer control in convergence."
+              },
+              {
+                "label": "Weaker topology (retain only convergence information essential to the result)",
+                "text": "Retain only convergence information essential to the result."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0029",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0030",
+          "name": "Local to global",
+          "question": "Should a proof proceed through local charts and gluing or start with a global invariant?",
+          "poles": [
+            {
+              "key": "local-construction",
+              "label": "Local construction (build compatible solutions in neighborhoods)"
+            },
+            {
+              "key": "global-invariant",
+              "label": "Global invariant (calculate an obstruction or classification before construction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a proof proceed through local charts and gluing or start with a global invariant?",
+            "poles": [
+              {
+                "label": "Local construction (build compatible solutions in neighborhoods)",
+                "text": "Build compatible solutions in neighborhoods."
+              },
+              {
+                "label": "Global invariant (calculate an obstruction or classification before construction)",
+                "text": "Calculate an obstruction or classification before construction."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0030",
+          "archetype": "theori-structural-unifier"
+        },
+        {
+          "id": "theori0031",
+          "name": "Path dependence",
+          "question": "Should a space be studied through paths or open-set separation first?",
+          "poles": [
+            {
+              "key": "path-emphasis",
+              "label": "Path emphasis (study continuous routes within the space)"
+            },
+            {
+              "key": "separation-emphasis",
+              "label": "Separation emphasis (test decomposition into disjoint relatively open pieces)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a space be studied through paths or open-set separation first?",
+            "poles": [
+              {
+                "label": "Path emphasis (study continuous routes within the space)",
+                "text": "Study continuous routes within the space."
+              },
+              {
+                "label": "Separation emphasis (test decomposition into disjoint relatively open pieces)",
+                "text": "Test decomposition into disjoint relatively open pieces."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0031",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0032",
+          "name": "Example selection",
+          "question": "Should a limit theorem be explained with regular examples or sharp counterexamples?",
+          "poles": [
+            {
+              "key": "regular-examples",
+              "label": "Regular examples (show the theorem under transparent conditions)"
+            },
+            {
+              "key": "sharp-counterexamples",
+              "label": "Sharp counterexamples (show what breaks when a hypothesis is dropped)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a limit theorem be explained with regular examples or sharp counterexamples?",
+            "poles": [
+              {
+                "label": "Regular examples (show the theorem under transparent conditions)",
+                "text": "Show the theorem under transparent conditions."
+              },
+              {
+                "label": "Sharp counterexamples (show what breaks when a hypothesis is dropped)",
+                "text": "Show what breaks when a hypothesis is dropped."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0032",
+          "archetype": "theori-axiom-minimalist"
+        }
+      ]
+    },
+    {
+      "id": "cat-combinatorial-reasoning",
+      "name": "Combinatorial reasoning",
+      "topics": [
+        {
+          "id": "theori0033",
+          "name": "Counting style",
+          "question": "Should enumeration start from an explicit bijection or a recurrence?",
+          "poles": [
+            {
+              "key": "bijection",
+              "label": "Bijection (give a reversible pairing of objects)"
+            },
+            {
+              "key": "recurrence",
+              "label": "Recurrence (express counts via controlled smaller cases)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should enumeration start from an explicit bijection or a recurrence?",
+            "poles": [
+              {
+                "label": "Bijection (give a reversible pairing of objects)",
+                "text": "Give a reversible pairing of objects."
+              },
+              {
+                "label": "Recurrence (express counts via controlled smaller cases)",
+                "text": "Express counts via controlled smaller cases."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0033",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0034",
+          "name": "Overlap bookkeeping",
+          "question": "Should a count be organized by disjoint cases or inclusion-exclusion?",
+          "poles": [
+            {
+              "key": "disjoint-cases",
+              "label": "Disjoint cases (split the objects into nonoverlapping classes)"
+            },
+            {
+              "key": "inclusion-exclusion",
+              "label": "Inclusion-exclusion (correct for overlaps algebraically)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a count be organized by disjoint cases or inclusion-exclusion?",
+            "poles": [
+              {
+                "label": "Disjoint cases (split the objects into nonoverlapping classes)",
+                "text": "Split the objects into nonoverlapping classes."
+              },
+              {
+                "label": "Inclusion-exclusion (correct for overlaps algebraically)",
+                "text": "Correct for overlaps algebraically."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0034",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0035",
+          "name": "Existence versus enumeration",
+          "question": "Should a finite combinatorial question first ask whether an object exists or count all admissible objects?",
+          "poles": [
+            {
+              "key": "existence-first",
+              "label": "Existence first (seek a witness or an impossibility proof)"
+            },
+            {
+              "key": "enumeration-first",
+              "label": "Enumeration first (measure the full size or distribution of feasible objects)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a finite combinatorial question first ask whether an object exists or count all admissible objects?",
+            "poles": [
+              {
+                "label": "Existence first (seek a witness or an impossibility proof)",
+                "text": "Seek a witness or an impossibility proof."
+              },
+              {
+                "label": "Enumeration first (measure the full size or distribution of feasible objects)",
+                "text": "Measure the full size or distribution of feasible objects."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0035",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0036",
+          "name": "Symmetric double count",
+          "question": "Should a finite relation be summed by its sources or its targets?",
+          "poles": [
+            {
+              "key": "source-total",
+              "label": "Source total (sum each source's contributions)"
+            },
+            {
+              "key": "target-total",
+              "label": "Target total (sum the number of origins for each target)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a finite relation be summed by its sources or its targets?",
+            "poles": [
+              {
+                "label": "Source total (sum each source's contributions)",
+                "text": "Sum each source's contributions."
+              },
+              {
+                "label": "Target total (sum the number of origins for each target)",
+                "text": "Sum the number of origins for each target."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0036",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0037",
+          "name": "Finite constructions",
+          "question": "Should a construction start with a greedy invariant or a full search of possibilities?",
+          "poles": [
+            {
+              "key": "greedy-construction",
+              "label": "Greedy construction (extend a partial object under a verified invariant)"
+            },
+            {
+              "key": "full-comparison",
+              "label": "Full comparison (explore alternatives using explicit constraints)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a construction start with a greedy invariant or a full search of possibilities?",
+            "poles": [
+              {
+                "label": "Greedy construction (extend a partial object under a verified invariant)",
+                "text": "Extend a partial object under a verified invariant."
+              },
+              {
+                "label": "Full comparison (explore alternatives using explicit constraints)",
+                "text": "Explore alternatives using explicit constraints."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0037",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0038",
+          "name": "Pigeonhole framing",
+          "question": "Should an unavoidable collision be proved by cardinality or by identifying a concrete collision structure?",
+          "poles": [
+            {
+              "key": "cardinality-argument",
+              "label": "Cardinality argument (compare the numbers of objects and available classes)"
+            },
+            {
+              "key": "structural-collision",
+              "label": "Structural collision (derive a particular witness or its properties)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an unavoidable collision be proved by cardinality or by identifying a concrete collision structure?",
+            "poles": [
+              {
+                "label": "Cardinality argument (compare the numbers of objects and available classes)",
+                "text": "Compare the numbers of objects and available classes."
+              },
+              {
+                "label": "Structural collision (derive a particular witness or its properties)",
+                "text": "Derive a particular witness or its properties."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0038",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0039",
+          "name": "Graph interpretation",
+          "question": "Should a network theorem lead with combinatorial adjacency or an algebraic representation?",
+          "poles": [
+            {
+              "key": "adjacency-reasoning",
+              "label": "Adjacency reasoning (argue directly about vertices, edges and paths)"
+            },
+            {
+              "key": "algebraic-representation",
+              "label": "Algebraic representation (encode graph structure in matrices or algebraic quantities)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a network theorem lead with combinatorial adjacency or an algebraic representation?",
+            "poles": [
+              {
+                "label": "Adjacency reasoning (argue directly about vertices, edges and paths)",
+                "text": "Argue directly about vertices, edges and paths."
+              },
+              {
+                "label": "Algebraic representation (encode graph structure in matrices or algebraic quantities)",
+                "text": "Encode graph structure in matrices or algebraic quantities."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0039",
+          "archetype": "theori-witness-constructor"
+        },
+        {
+          "id": "theori0040",
+          "name": "Asymptotic comparison",
+          "question": "Should finite combinatorial growth be explained with sharp asymptotics or explicit finite bounds?",
+          "poles": [
+            {
+              "key": "asymptotic-form",
+              "label": "Asymptotic form (seek dominant growth for large size)"
+            },
+            {
+              "key": "finite-bounds",
+              "label": "Finite bounds (give usable guarantees for specified sizes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should finite combinatorial growth be explained with sharp asymptotics or explicit finite bounds?",
+            "poles": [
+              {
+                "label": "Asymptotic form (seek dominant growth for large size)",
+                "text": "Seek dominant growth for large size."
+              },
+              {
+                "label": "Finite bounds (give usable guarantees for specified sizes)",
+                "text": "Give usable guarantees for specified sizes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/theori-research.md#theori0040",
+          "archetype": "theori-witness-constructor"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "theori-witness-constructor": {
+      "name": "Witness Constructor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type seeking objects and extraction over bare existence.",
+      "skin": "theoricapades",
+      "stack": "Witness Constructor",
+      "stackKey": "theori-witness-constructor",
+      "date": "2026",
+      "emblem": "images/emblems/theori-witness-constructor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Witness Constructor",
+        "archetype": "Witness Constructor",
+        "aboutMe": "I want the argument to give me something I can use in the next proof.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 88,
+              "contrapositive-route": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-route": 68,
+              "contrapositive-route": -23,
+              "intensity": 68
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 88,
+              "nonconstructive-existence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": 77,
+              "nonconstructive-existence": -26,
+              "intensity": 77
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 88,
+              "decomposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": 68,
+              "decomposition": -23,
+              "intensity": 68
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": -30,
+              "generic-models": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "boundary-cases": -23,
+              "generic-models": 68,
+              "intensity": 68
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": 65,
+              "local-chain": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "reusable-lemmas": 50,
+              "local-chain": 15,
+              "intensity": 50
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 65,
+              "counting-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "symbolic-identity": 50,
+              "counting-identity": 15,
+              "intensity": 50
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 88,
+              "shared-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": 68,
+              "shared-invariant": -23,
+              "intensity": 68
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": 65,
+              "expert-exposition": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formal-trace": 50,
+              "expert-exposition": 15,
+              "intensity": 50
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": -30,
+              "constructive-logic": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "classical-logic": -21,
+              "constructive-logic": 61,
+              "intensity": 61
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": -30,
+              "choice-minimization": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "full-choice": -23,
+              "choice-minimization": 68,
+              "intensity": 68
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 20,
+              "model-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "axiom-candidate": 15,
+              "model-comparison": 50,
+              "intensity": 50
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 20,
+              "concrete-interpretation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relative-consistency": 15,
+              "concrete-interpretation": 50,
+              "intensity": 50
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": -30,
+              "intelligible-basis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "minimal-basis": -23,
+              "intelligible-basis": 68,
+              "intensity": 68
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": 65,
+              "validity-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "derivability-first": 50,
+              "validity-first": 15,
+              "intensity": 50
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": -30,
+              "finite-approximation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": -23,
+              "finite-approximation": 68,
+              "intensity": 68
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": -30,
+              "cross-foundation-proof": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "home-system-proof": -23,
+              "cross-foundation-proof": 68,
+              "intensity": 68
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": 65,
+              "complete-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "normal-form": 50,
+              "complete-invariant": 15,
+              "intensity": 50
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": 65,
+              "maps-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elements-and-operations": 50,
+              "maps-first": 15,
+              "intensity": 50
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": 65,
+              "universal-property": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "coordinate-construction": 50,
+              "universal-property": 15,
+              "intensity": 50
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": -30,
+              "representative-record": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": -23,
+              "representative-record": 68,
+              "intensity": 68
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 20,
+              "focused-proof": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "general-proof": 15,
+              "focused-proof": 50,
+              "intensity": 50
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": 88,
+              "categorical-equivalence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": 68,
+              "categorical-equivalence": -23,
+              "intensity": 68
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 65,
+              "invariants-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "action-first": 50,
+              "invariants-first": 15,
+              "intensity": 50
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": -30,
+              "realization-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "presentation-first": -23,
+              "realization-first": 68,
+              "intensity": 68
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": 88,
+              "uniform-analysis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pointwise-analysis": 68,
+              "uniform-analysis": -23,
+              "intensity": 68
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": 88,
+              "open-set-form": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": 68,
+              "open-set-form": -23,
+              "intensity": 68
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": -30,
+              "subsequence-argument": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": -23,
+              "subsequence-argument": 68,
+              "intensity": 68
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": 88,
+              "order-completeness": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "approximation-sequence": 68,
+              "order-completeness": -23,
+              "intensity": 68
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": 88,
+              "weaker-topology": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": 68,
+              "weaker-topology": -23,
+              "intensity": 68
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 20,
+              "global-invariant": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 15,
+              "global-invariant": 50,
+              "intensity": 50
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 88,
+              "separation-emphasis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": 68,
+              "separation-emphasis": -23,
+              "intensity": 68
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": 65,
+              "sharp-counterexamples": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "regular-examples": 50,
+              "sharp-counterexamples": 15,
+              "intensity": 50
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 88,
+              "recurrence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "bijection": 68,
+              "recurrence": -23,
+              "intensity": 68
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": -30,
+              "inclusion-exclusion": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "disjoint-cases": -23,
+              "inclusion-exclusion": 68,
+              "intensity": 68
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 88,
+              "enumeration-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "existence-first": 68,
+              "enumeration-first": -23,
+              "intensity": 68
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": 88,
+              "target-total": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "source-total": 68,
+              "target-total": -23,
+              "intensity": 68
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": -30,
+              "full-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "greedy-construction": -23,
+              "full-comparison": 68,
+              "intensity": 68
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": -30,
+              "structural-collision": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cardinality-argument": -23,
+              "structural-collision": 68,
+              "intensity": 68
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": 88,
+              "algebraic-representation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": 68,
+              "algebraic-representation": -23,
+              "intensity": 68
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": 88,
+              "finite-bounds": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "asymptotic-form": 68,
+              "finite-bounds": -23,
+              "intensity": 68
+            }
+          }
+        }
+      }
+    },
+    "theori-structural-unifier": {
+      "name": "Structural Unifier",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type seeking invariant accounts through maps and universal properties.",
+      "skin": "theoricapades",
+      "stack": "Structural Unifier",
+      "stackKey": "theori-structural-unifier",
+      "date": "2026",
+      "emblem": "images/emblems/theori-structural-unifier.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Structural Unifier",
+        "archetype": "Structural Unifier",
+        "aboutMe": "When a proof survives every presentation, I ask what structure it really uses.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 65,
+              "contrapositive-route": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "direct-route": 47,
+              "contrapositive-route": 15,
+              "intensity": 47
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 20,
+              "nonconstructive-existence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "constructive-witness": 15,
+              "nonconstructive-existence": 47,
+              "intensity": 47
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": -30,
+              "decomposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": -22,
+              "decomposition": 64,
+              "intensity": 64
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 20,
+              "generic-models": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "boundary-cases": 15,
+              "generic-models": 47,
+              "intensity": 47
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": -30,
+              "local-chain": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": -22,
+              "local-chain": 64,
+              "intensity": 64
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 88,
+              "counting-identity": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "symbolic-identity": 64,
+              "counting-identity": -22,
+              "intensity": 64
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": -30,
+              "shared-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": -22,
+              "shared-invariant": 64,
+              "intensity": 64
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": -30,
+              "expert-exposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": -22,
+              "expert-exposition": 64,
+              "intensity": 64
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 88,
+              "constructive-logic": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "classical-logic": 64,
+              "constructive-logic": -22,
+              "intensity": 64
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 20,
+              "choice-minimization": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "full-choice": 15,
+              "choice-minimization": 47,
+              "intensity": 47
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 88,
+              "model-comparison": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "axiom-candidate": 64,
+              "model-comparison": -22,
+              "intensity": 64
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 65,
+              "concrete-interpretation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relative-consistency": 47,
+              "concrete-interpretation": 15,
+              "intensity": 47
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 65,
+              "intelligible-basis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "minimal-basis": 47,
+              "intelligible-basis": 15,
+              "intensity": 47
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": -30,
+              "validity-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "derivability-first": -22,
+              "validity-first": 64,
+              "intensity": 64
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": 88,
+              "finite-approximation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": 64,
+              "finite-approximation": -22,
+              "intensity": 64
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 65,
+              "cross-foundation-proof": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "home-system-proof": 47,
+              "cross-foundation-proof": 15,
+              "intensity": 47
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": -30,
+              "complete-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "normal-form": -22,
+              "complete-invariant": 64,
+              "intensity": 64
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": -30,
+              "maps-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elements-and-operations": -22,
+              "maps-first": 64,
+              "intensity": 64
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": -30,
+              "universal-property": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "coordinate-construction": -24,
+              "universal-property": 70,
+              "intensity": 70
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": 88,
+              "representative-record": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": 64,
+              "representative-record": -22,
+              "intensity": 64
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 88,
+              "focused-proof": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "general-proof": 64,
+              "focused-proof": -22,
+              "intensity": 64
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": -30,
+              "categorical-equivalence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": -18,
+              "categorical-equivalence": 53,
+              "intensity": 53
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 88,
+              "invariants-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "action-first": 64,
+              "invariants-first": -22,
+              "intensity": 64
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": -30,
+              "realization-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "presentation-first": -22,
+              "realization-first": 64,
+              "intensity": 64
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": 20,
+              "uniform-analysis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pointwise-analysis": 15,
+              "uniform-analysis": 47,
+              "intensity": 47
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": -30,
+              "open-set-form": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": -22,
+              "open-set-form": 64,
+              "intensity": 64
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": -30,
+              "subsequence-argument": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": -22,
+              "subsequence-argument": 64,
+              "intensity": 64
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": 65,
+              "order-completeness": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "approximation-sequence": 47,
+              "order-completeness": 15,
+              "intensity": 47
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": -30,
+              "weaker-topology": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": -22,
+              "weaker-topology": 64,
+              "intensity": 64
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": -30,
+              "global-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "local-construction": -22,
+              "global-invariant": 64,
+              "intensity": 64
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": -30,
+              "separation-emphasis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": -22,
+              "separation-emphasis": 64,
+              "intensity": 64
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": 20,
+              "sharp-counterexamples": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "regular-examples": 15,
+              "sharp-counterexamples": 47,
+              "intensity": 47
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 88,
+              "recurrence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "bijection": 64,
+              "recurrence": -22,
+              "intensity": 64
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 20,
+              "inclusion-exclusion": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "disjoint-cases": 15,
+              "inclusion-exclusion": 47,
+              "intensity": 47
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 20,
+              "enumeration-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "existence-first": 15,
+              "enumeration-first": 47,
+              "intensity": 47
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": -30,
+              "target-total": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "source-total": -22,
+              "target-total": 64,
+              "intensity": 64
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 20,
+              "full-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "greedy-construction": 15,
+              "full-comparison": 47,
+              "intensity": 47
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 88,
+              "structural-collision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cardinality-argument": 64,
+              "structural-collision": -22,
+              "intensity": 64
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": -30,
+              "algebraic-representation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": -22,
+              "algebraic-representation": 64,
+              "intensity": 64
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": 88,
+              "finite-bounds": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "asymptotic-form": 64,
+              "finite-bounds": -22,
+              "intensity": 64
+            }
+          }
+        }
+      }
+    },
+    "theori-axiom-minimalist": {
+      "name": "Axiom Minimalist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type tracking the exact strength of assumptions behind theorems.",
+      "skin": "theoricapades",
+      "stack": "Axiom Minimalist",
+      "stackKey": "theori-axiom-minimalist",
+      "date": "2026",
+      "emblem": "images/emblems/theori-axiom-minimalist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Axiom Minimalist",
+        "archetype": "Axiom Minimalist",
+        "aboutMe": "I want each proof to state what it owes to the foundations.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": -30,
+              "contrapositive-route": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-route": -24,
+              "contrapositive-route": 70,
+              "intensity": 70
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 65,
+              "nonconstructive-existence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "constructive-witness": 52,
+              "nonconstructive-existence": 16,
+              "intensity": 52
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 88,
+              "decomposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": 70,
+              "decomposition": -24,
+              "intensity": 70
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 65,
+              "generic-models": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "boundary-cases": 52,
+              "generic-models": 16,
+              "intensity": 52
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": -30,
+              "local-chain": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": -24,
+              "local-chain": 70,
+              "intensity": 70
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": -30,
+              "counting-identity": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "symbolic-identity": -24,
+              "counting-identity": 70,
+              "intensity": 70
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 88,
+              "shared-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": 70,
+              "shared-invariant": -24,
+              "intensity": 70
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": 88,
+              "expert-exposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": 70,
+              "expert-exposition": -24,
+              "intensity": 70
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": -30,
+              "constructive-logic": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "classical-logic": -24,
+              "constructive-logic": 70,
+              "intensity": 70
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": -30,
+              "choice-minimization": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "full-choice": -27,
+              "choice-minimization": 78,
+              "intensity": 78
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": -30,
+              "model-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "axiom-candidate": -23,
+              "model-comparison": 68,
+              "intensity": 68
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": -30,
+              "concrete-interpretation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "relative-consistency": -24,
+              "concrete-interpretation": 70,
+              "intensity": 70
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 88,
+              "intelligible-basis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "minimal-basis": 70,
+              "intelligible-basis": -24,
+              "intensity": 70
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": -30,
+              "validity-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "derivability-first": -24,
+              "validity-first": 70,
+              "intensity": 70
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": -30,
+              "finite-approximation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": -24,
+              "finite-approximation": 70,
+              "intensity": 70
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": -30,
+              "cross-foundation-proof": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "home-system-proof": -24,
+              "cross-foundation-proof": 70,
+              "intensity": 70
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": -30,
+              "complete-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "normal-form": -24,
+              "complete-invariant": 70,
+              "intensity": 70
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": 20,
+              "maps-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elements-and-operations": 16,
+              "maps-first": 52,
+              "intensity": 52
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": 20,
+              "universal-property": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "coordinate-construction": 16,
+              "universal-property": 52,
+              "intensity": 52
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": -30,
+              "representative-record": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": -24,
+              "representative-record": 70,
+              "intensity": 70
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": -30,
+              "focused-proof": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "general-proof": -24,
+              "focused-proof": 70,
+              "intensity": 70
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": 20,
+              "categorical-equivalence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "isomorphism-criterion": 16,
+              "categorical-equivalence": 52,
+              "intensity": 52
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 65,
+              "invariants-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "action-first": 52,
+              "invariants-first": 16,
+              "intensity": 52
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": 65,
+              "realization-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "presentation-first": 52,
+              "realization-first": 16,
+              "intensity": 52
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": 65,
+              "uniform-analysis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pointwise-analysis": 52,
+              "uniform-analysis": 16,
+              "intensity": 52
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": -30,
+              "open-set-form": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": -24,
+              "open-set-form": 70,
+              "intensity": 70
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": 88,
+              "subsequence-argument": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": 70,
+              "subsequence-argument": -24,
+              "intensity": 70
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": 20,
+              "order-completeness": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "approximation-sequence": 16,
+              "order-completeness": 52,
+              "intensity": 52
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": -30,
+              "weaker-topology": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": -24,
+              "weaker-topology": 70,
+              "intensity": 70
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 65,
+              "global-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 52,
+              "global-invariant": 16,
+              "intensity": 52
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": -30,
+              "separation-emphasis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": -24,
+              "separation-emphasis": 70,
+              "intensity": 70
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": -30,
+              "sharp-counterexamples": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "regular-examples": -24,
+              "sharp-counterexamples": 70,
+              "intensity": 70
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 65,
+              "recurrence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "bijection": 52,
+              "recurrence": 16,
+              "intensity": 52
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 88,
+              "inclusion-exclusion": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "disjoint-cases": 70,
+              "inclusion-exclusion": -24,
+              "intensity": 70
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 65,
+              "enumeration-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "existence-first": 52,
+              "enumeration-first": 16,
+              "intensity": 52
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": -30,
+              "target-total": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "source-total": -24,
+              "target-total": 70,
+              "intensity": 70
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 88,
+              "full-comparison": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "greedy-construction": 70,
+              "full-comparison": -24,
+              "intensity": 70
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 65,
+              "structural-collision": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cardinality-argument": 52,
+              "structural-collision": 16,
+              "intensity": 52
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": -30,
+              "algebraic-representation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": -24,
+              "algebraic-representation": 70,
+              "intensity": 70
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": 65,
+              "finite-bounds": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "asymptotic-form": 52,
+              "finite-bounds": 16,
+              "intensity": 52
+            }
+          }
+        }
+      }
+    },
+    "theori-analytic-estimator": {
+      "name": "Analytic Estimator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type favoring quantitative control and explicit hypotheses.",
+      "skin": "theoricapades",
+      "stack": "Analytic Estimator",
+      "stackKey": "theori-analytic-estimator",
+      "date": "2026",
+      "emblem": "images/emblems/theori-analytic-estimator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Analytic Estimator",
+        "archetype": "Analytic Estimator",
+        "aboutMe": "I look for the norm, the error bound and the hypothesis that keeps each limit legal.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 65,
+              "contrapositive-route": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "direct-route": 47,
+              "contrapositive-route": 14,
+              "intensity": 47
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 88,
+              "nonconstructive-existence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": 63,
+              "nonconstructive-existence": -22,
+              "intensity": 63
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 20,
+              "decomposition": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "induction": 14,
+              "decomposition": 47,
+              "intensity": 47
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 88,
+              "generic-models": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "boundary-cases": 63,
+              "generic-models": -22,
+              "intensity": 63
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": 88,
+              "local-chain": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": 63,
+              "local-chain": -22,
+              "intensity": 63
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 65,
+              "counting-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "symbolic-identity": 47,
+              "counting-identity": 14,
+              "intensity": 47
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 88,
+              "shared-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": 63,
+              "shared-invariant": -22,
+              "intensity": 63
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": -30,
+              "expert-exposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": -22,
+              "expert-exposition": 63,
+              "intensity": 63
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 88,
+              "constructive-logic": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "classical-logic": 63,
+              "constructive-logic": -22,
+              "intensity": 63
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 20,
+              "choice-minimization": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "full-choice": 14,
+              "choice-minimization": 47,
+              "intensity": 47
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 42,
+              "model-comparison": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "axiom-candidate": 30,
+              "model-comparison": 30,
+              "intensity": 30
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 20,
+              "concrete-interpretation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relative-consistency": 14,
+              "concrete-interpretation": 47,
+              "intensity": 47
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 65,
+              "intelligible-basis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "minimal-basis": 47,
+              "intelligible-basis": 14,
+              "intensity": 47
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": 88,
+              "validity-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "derivability-first": 63,
+              "validity-first": -22,
+              "intensity": 63
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": 88,
+              "finite-approximation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": 63,
+              "finite-approximation": -22,
+              "intensity": 63
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 65,
+              "cross-foundation-proof": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "home-system-proof": 47,
+              "cross-foundation-proof": 14,
+              "intensity": 47
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": 88,
+              "complete-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "normal-form": 63,
+              "complete-invariant": -22,
+              "intensity": 63
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": -30,
+              "maps-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elements-and-operations": -22,
+              "maps-first": 63,
+              "intensity": 63
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": 65,
+              "universal-property": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "coordinate-construction": 47,
+              "universal-property": 14,
+              "intensity": 47
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": -30,
+              "representative-record": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": -22,
+              "representative-record": 63,
+              "intensity": 63
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 65,
+              "focused-proof": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "general-proof": 47,
+              "focused-proof": 14,
+              "intensity": 47
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": -30,
+              "categorical-equivalence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": -22,
+              "categorical-equivalence": 63,
+              "intensity": 63
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 88,
+              "invariants-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "action-first": 63,
+              "invariants-first": -22,
+              "intensity": 63
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": 65,
+              "realization-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "presentation-first": 47,
+              "realization-first": 14,
+              "intensity": 47
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": -30,
+              "uniform-analysis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pointwise-analysis": -18,
+              "uniform-analysis": 54,
+              "intensity": 54
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": 88,
+              "open-set-form": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": 63,
+              "open-set-form": -22,
+              "intensity": 63
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": 88,
+              "subsequence-argument": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": 63,
+              "subsequence-argument": -22,
+              "intensity": 63
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": -30,
+              "order-completeness": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "approximation-sequence": -22,
+              "order-completeness": 63,
+              "intensity": 63
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": 88,
+              "weaker-topology": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": 78,
+              "weaker-topology": -27,
+              "intensity": 78
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 20,
+              "global-invariant": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 14,
+              "global-invariant": 47,
+              "intensity": 47
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 88,
+              "separation-emphasis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": 63,
+              "separation-emphasis": -22,
+              "intensity": 63
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": -30,
+              "sharp-counterexamples": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "regular-examples": -22,
+              "sharp-counterexamples": 63,
+              "intensity": 63
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 65,
+              "recurrence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "bijection": 47,
+              "recurrence": 14,
+              "intensity": 47
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 65,
+              "inclusion-exclusion": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "disjoint-cases": 47,
+              "inclusion-exclusion": 14,
+              "intensity": 47
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": -30,
+              "enumeration-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "existence-first": -22,
+              "enumeration-first": 63,
+              "intensity": 63
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": 65,
+              "target-total": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "source-total": 47,
+              "target-total": 14,
+              "intensity": 47
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 88,
+              "full-comparison": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "greedy-construction": 63,
+              "full-comparison": -22,
+              "intensity": 63
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 88,
+              "structural-collision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cardinality-argument": 63,
+              "structural-collision": -22,
+              "intensity": 63
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": 88,
+              "algebraic-representation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": 63,
+              "algebraic-representation": -22,
+              "intensity": 63
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": -30,
+              "finite-bounds": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "asymptotic-form": -22,
+              "finite-bounds": 63,
+              "intensity": 63
+            }
+          }
+        }
+      }
+    },
+    "theori-combinatorial-builder": {
+      "name": "Combinatorial Builder",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type seeing instances, bijections and invariants through finite structure.",
+      "skin": "theoricapades",
+      "stack": "Combinatorial Builder",
+      "stackKey": "theori-combinatorial-builder",
+      "date": "2026",
+      "emblem": "images/emblems/theori-combinatorial-builder.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Combinatorial Builder",
+        "archetype": "Combinatorial Builder",
+        "aboutMe": "I look for a pairing, a witness or a recursion I can inspect on examples.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 88,
+              "contrapositive-route": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-route": 66,
+              "contrapositive-route": -22,
+              "intensity": 66
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 88,
+              "nonconstructive-existence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": 66,
+              "nonconstructive-existence": -22,
+              "intensity": 66
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": -30,
+              "decomposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": -22,
+              "decomposition": 66,
+              "intensity": 66
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 88,
+              "generic-models": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "boundary-cases": 66,
+              "generic-models": -22,
+              "intensity": 66
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": 20,
+              "local-chain": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "reusable-lemmas": 15,
+              "local-chain": 49,
+              "intensity": 49
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": -30,
+              "counting-identity": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "symbolic-identity": -22,
+              "counting-identity": 66,
+              "intensity": 66
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 65,
+              "shared-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "two-implications": 49,
+              "shared-invariant": 15,
+              "intensity": 49
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": -30,
+              "expert-exposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": -22,
+              "expert-exposition": 66,
+              "intensity": 66
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 65,
+              "constructive-logic": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "classical-logic": 49,
+              "constructive-logic": 15,
+              "intensity": 49
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 65,
+              "choice-minimization": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "full-choice": 49,
+              "choice-minimization": 15,
+              "intensity": 49
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 0,
+              "model-comparison": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "axiom-candidate": 0,
+              "model-comparison": 0,
+              "intensity": 0
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 20,
+              "concrete-interpretation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relative-consistency": 15,
+              "concrete-interpretation": 49,
+              "intensity": 49
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": -30,
+              "intelligible-basis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "minimal-basis": -22,
+              "intelligible-basis": 66,
+              "intensity": 66
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": 65,
+              "validity-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "derivability-first": 49,
+              "validity-first": 15,
+              "intensity": 49
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": -30,
+              "finite-approximation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": -22,
+              "finite-approximation": 66,
+              "intensity": 66
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 88,
+              "cross-foundation-proof": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "home-system-proof": 66,
+              "cross-foundation-proof": -22,
+              "intensity": 66
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": 88,
+              "complete-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "normal-form": 66,
+              "complete-invariant": -22,
+              "intensity": 66
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": 88,
+              "maps-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elements-and-operations": 66,
+              "maps-first": -22,
+              "intensity": 66
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": 65,
+              "universal-property": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "coordinate-construction": 49,
+              "universal-property": 15,
+              "intensity": 49
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": -30,
+              "representative-record": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": -22,
+              "representative-record": 66,
+              "intensity": 66
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 88,
+              "focused-proof": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "general-proof": 66,
+              "focused-proof": -22,
+              "intensity": 66
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": 88,
+              "categorical-equivalence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": 66,
+              "categorical-equivalence": -22,
+              "intensity": 66
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": -30,
+              "invariants-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "action-first": -22,
+              "invariants-first": 66,
+              "intensity": 66
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": 88,
+              "realization-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "presentation-first": 66,
+              "realization-first": -22,
+              "intensity": 66
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": 65,
+              "uniform-analysis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pointwise-analysis": 49,
+              "uniform-analysis": 15,
+              "intensity": 49
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": 65,
+              "open-set-form": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "metric-form": 49,
+              "open-set-form": 15,
+              "intensity": 49
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": 65,
+              "subsequence-argument": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finite-subcovers": 49,
+              "subsequence-argument": 15,
+              "intensity": 49
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": -30,
+              "order-completeness": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "approximation-sequence": -22,
+              "order-completeness": 66,
+              "intensity": 66
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": 65,
+              "weaker-topology": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "stronger-topology": 49,
+              "weaker-topology": 15,
+              "intensity": 49
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 65,
+              "global-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 49,
+              "global-invariant": 15,
+              "intensity": 49
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 88,
+              "separation-emphasis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": 66,
+              "separation-emphasis": -22,
+              "intensity": 66
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": 20,
+              "sharp-counterexamples": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "regular-examples": 15,
+              "sharp-counterexamples": 49,
+              "intensity": 49
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 88,
+              "recurrence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "bijection": 77,
+              "recurrence": -26,
+              "intensity": 77
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": -30,
+              "inclusion-exclusion": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "disjoint-cases": -22,
+              "inclusion-exclusion": 66,
+              "intensity": 66
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 88,
+              "enumeration-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "existence-first": 66,
+              "enumeration-first": -22,
+              "intensity": 66
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": -30,
+              "target-total": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "source-total": -22,
+              "target-total": 66,
+              "intensity": 66
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 88,
+              "full-comparison": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "greedy-construction": 55,
+              "full-comparison": -19,
+              "intensity": 55
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": -30,
+              "structural-collision": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cardinality-argument": -22,
+              "structural-collision": 66,
+              "intensity": 66
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": 88,
+              "algebraic-representation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": 66,
+              "algebraic-representation": -22,
+              "intensity": 66
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": -30,
+              "finite-bounds": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "asymptotic-form": -22,
+              "finite-bounds": 66,
+              "intensity": 66
+            }
+          }
+        }
+      }
+    },
+    "theori-classical-model-explorer": {
+      "name": "Classical Model Explorer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type comfortable with richer classical foundations and contrasting interpretations.",
+      "skin": "theoricapades",
+      "stack": "Classical Model Explorer",
+      "stackKey": "theori-classical-model-explorer",
+      "date": "2026",
+      "emblem": "images/emblems/theori-classical-model-explorer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Classical Model Explorer",
+        "archetype": "Classical Model Explorer",
+        "aboutMe": "I am willing to compare whole structures and see which claims survive.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": -30,
+              "contrapositive-route": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-route": -21,
+              "contrapositive-route": 62,
+              "intensity": 62
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": -30,
+              "nonconstructive-existence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": -21,
+              "nonconstructive-existence": 62,
+              "intensity": 62
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 88,
+              "decomposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": 62,
+              "decomposition": -21,
+              "intensity": 62
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 65,
+              "generic-models": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "boundary-cases": 46,
+              "generic-models": 14,
+              "intensity": 46
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": 88,
+              "local-chain": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": 62,
+              "local-chain": -21,
+              "intensity": 62
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 65,
+              "counting-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "symbolic-identity": 46,
+              "counting-identity": 14,
+              "intensity": 46
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": -30,
+              "shared-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": -21,
+              "shared-invariant": 62,
+              "intensity": 62
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": 88,
+              "expert-exposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": 62,
+              "expert-exposition": -21,
+              "intensity": 62
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 88,
+              "constructive-logic": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "classical-logic": 62,
+              "constructive-logic": -21,
+              "intensity": 62
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 88,
+              "choice-minimization": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "full-choice": 62,
+              "choice-minimization": -21,
+              "intensity": 62
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 88,
+              "model-comparison": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "axiom-candidate": 62,
+              "model-comparison": -21,
+              "intensity": 62
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": -30,
+              "concrete-interpretation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "relative-consistency": -21,
+              "concrete-interpretation": 62,
+              "intensity": 62
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 88,
+              "intelligible-basis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "minimal-basis": 62,
+              "intelligible-basis": -21,
+              "intensity": 62
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": -30,
+              "validity-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "derivability-first": -18,
+              "validity-first": 53,
+              "intensity": 53
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": 88,
+              "finite-approximation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "infinite-totality": 70,
+              "finite-approximation": -24,
+              "intensity": 70
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 65,
+              "cross-foundation-proof": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "home-system-proof": 46,
+              "cross-foundation-proof": 14,
+              "intensity": 46
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": 20,
+              "complete-invariant": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "normal-form": 14,
+              "complete-invariant": 46,
+              "intensity": 46
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": -30,
+              "maps-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elements-and-operations": -21,
+              "maps-first": 62,
+              "intensity": 62
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": -30,
+              "universal-property": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "coordinate-construction": -21,
+              "universal-property": 62,
+              "intensity": 62
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": 65,
+              "representative-record": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "early-quotient": 46,
+              "representative-record": 14,
+              "intensity": 46
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 88,
+              "focused-proof": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "general-proof": 62,
+              "focused-proof": -21,
+              "intensity": 62
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": -30,
+              "categorical-equivalence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": -21,
+              "categorical-equivalence": 62,
+              "intensity": 62
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": -30,
+              "invariants-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "action-first": -21,
+              "invariants-first": 62,
+              "intensity": 62
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": -30,
+              "realization-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "presentation-first": -21,
+              "realization-first": 62,
+              "intensity": 62
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": -30,
+              "uniform-analysis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pointwise-analysis": -21,
+              "uniform-analysis": 62,
+              "intensity": 62
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": -30,
+              "open-set-form": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": -21,
+              "open-set-form": 62,
+              "intensity": 62
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": -30,
+              "subsequence-argument": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": -21,
+              "subsequence-argument": 62,
+              "intensity": 62
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": 20,
+              "order-completeness": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "approximation-sequence": 14,
+              "order-completeness": 46,
+              "intensity": 46
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": -30,
+              "weaker-topology": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": -21,
+              "weaker-topology": 62,
+              "intensity": 62
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": -30,
+              "global-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "local-construction": -21,
+              "global-invariant": 62,
+              "intensity": 62
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 20,
+              "separation-emphasis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "path-emphasis": 14,
+              "separation-emphasis": 46,
+              "intensity": 46
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": -30,
+              "sharp-counterexamples": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "regular-examples": -21,
+              "sharp-counterexamples": 62,
+              "intensity": 62
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": -30,
+              "recurrence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "bijection": -21,
+              "recurrence": 62,
+              "intensity": 62
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 65,
+              "inclusion-exclusion": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "disjoint-cases": 46,
+              "inclusion-exclusion": 14,
+              "intensity": 46
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": -30,
+              "enumeration-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "existence-first": -21,
+              "enumeration-first": 62,
+              "intensity": 62
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": 20,
+              "target-total": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "source-total": 14,
+              "target-total": 46,
+              "intensity": 46
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 20,
+              "full-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "greedy-construction": 14,
+              "full-comparison": 46,
+              "intensity": 46
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 88,
+              "structural-collision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "cardinality-argument": 62,
+              "structural-collision": -21,
+              "intensity": 62
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": -30,
+              "algebraic-representation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": -21,
+              "algebraic-representation": 62,
+              "intensity": 62
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": 65,
+              "finite-bounds": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "asymptotic-form": 46,
+              "finite-bounds": 14,
+              "intensity": 46
+            }
+          }
+        }
+      }
+    },
+    "theori-uma-checking-a-limit-argument": {
+      "name": "Uma Checking a Limit Argument",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional student who finds a moving peak contradicting an attempted uniform conclusion.",
+      "skin": "theoricapades",
+      "stack": "Uma Checking a Limit Argument",
+      "stackKey": "theori-uma-checking-a-limit-argument",
+      "date": "2026",
+      "emblem": "images/emblems/theori-uma-checking-a-limit-argument.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Uma Checking a Limit Argument",
+        "archetype": "",
+        "aboutMe": "I will specify the mode of convergence and check the exact limit operation.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 65,
+              "contrapositive-route": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "direct-route": 57,
+              "contrapositive-route": 18,
+              "intensity": 57
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 88,
+              "nonconstructive-existence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": 77,
+              "nonconstructive-existence": -26,
+              "intensity": 77
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 88,
+              "decomposition": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "induction": 77,
+              "decomposition": -26,
+              "intensity": 77
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 88,
+              "generic-models": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "boundary-cases": 77,
+              "generic-models": -26,
+              "intensity": 77
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": -30,
+              "local-chain": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": -26,
+              "local-chain": 77,
+              "intensity": 77
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 88,
+              "counting-identity": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "symbolic-identity": 77,
+              "counting-identity": -26,
+              "intensity": 77
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 88,
+              "shared-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": 77,
+              "shared-invariant": -26,
+              "intensity": 77
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": -30,
+              "expert-exposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": -26,
+              "expert-exposition": 77,
+              "intensity": 77
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 65,
+              "constructive-logic": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "classical-logic": 57,
+              "constructive-logic": 18,
+              "intensity": 57
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 42,
+              "choice-minimization": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "full-choice": 37,
+              "choice-minimization": 37,
+              "intensity": 37
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 42,
+              "model-comparison": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "axiom-candidate": 37,
+              "model-comparison": 37,
+              "intensity": 37
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 42,
+              "concrete-interpretation": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "relative-consistency": 37,
+              "concrete-interpretation": 37,
+              "intensity": 37
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 42,
+              "intelligible-basis": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "minimal-basis": 37,
+              "intelligible-basis": 37,
+              "intensity": 37
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": 42,
+              "validity-first": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "derivability-first": 37,
+              "validity-first": 37,
+              "intensity": 37
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": 20,
+              "finite-approximation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "infinite-totality": 18,
+              "finite-approximation": 57,
+              "intensity": 57
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 65,
+              "cross-foundation-proof": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "home-system-proof": 57,
+              "cross-foundation-proof": 18,
+              "intensity": 57
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": 65,
+              "complete-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "normal-form": 57,
+              "complete-invariant": 18,
+              "intensity": 57
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": 65,
+              "maps-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elements-and-operations": 57,
+              "maps-first": 18,
+              "intensity": 57
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": 42,
+              "universal-property": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "coordinate-construction": 37,
+              "universal-property": 37,
+              "intensity": 37
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": 42,
+              "representative-record": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "early-quotient": 37,
+              "representative-record": 37,
+              "intensity": 37
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 42,
+              "focused-proof": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "general-proof": 37,
+              "focused-proof": 37,
+              "intensity": 37
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": 42,
+              "categorical-equivalence": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "isomorphism-criterion": 37,
+              "categorical-equivalence": 37,
+              "intensity": 37
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 65,
+              "invariants-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "action-first": 57,
+              "invariants-first": 18,
+              "intensity": 57
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": 42,
+              "realization-first": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "presentation-first": 37,
+              "realization-first": 37,
+              "intensity": 37
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": -30,
+              "uniform-analysis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pointwise-analysis": -19,
+              "uniform-analysis": 56,
+              "intensity": 56
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": 88,
+              "open-set-form": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "metric-form": 77,
+              "open-set-form": -26,
+              "intensity": 77
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": 88,
+              "subsequence-argument": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finite-subcovers": 82,
+              "subsequence-argument": -28,
+              "intensity": 82
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": -30,
+              "order-completeness": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "approximation-sequence": -26,
+              "order-completeness": 77,
+              "intensity": 77
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": 88,
+              "weaker-topology": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "stronger-topology": 77,
+              "weaker-topology": -26,
+              "intensity": 77
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 20,
+              "global-invariant": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 18,
+              "global-invariant": 57,
+              "intensity": 57
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 88,
+              "separation-emphasis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "path-emphasis": 77,
+              "separation-emphasis": -26,
+              "intensity": 77
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": -30,
+              "sharp-counterexamples": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "regular-examples": -26,
+              "sharp-counterexamples": 77,
+              "intensity": 77
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 42,
+              "recurrence": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "bijection": 37,
+              "recurrence": 37,
+              "intensity": 37
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 65,
+              "inclusion-exclusion": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "disjoint-cases": 57,
+              "inclusion-exclusion": 18,
+              "intensity": 57
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 65,
+              "enumeration-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "existence-first": 57,
+              "enumeration-first": 18,
+              "intensity": 57
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": 42,
+              "target-total": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "source-total": 37,
+              "target-total": 37,
+              "intensity": 37
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 65,
+              "full-comparison": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "greedy-construction": 57,
+              "full-comparison": 18,
+              "intensity": 57
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 65,
+              "structural-collision": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cardinality-argument": 57,
+              "structural-collision": 18,
+              "intensity": 57
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": 65,
+              "algebraic-representation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "adjacency-reasoning": 57,
+              "algebraic-representation": 18,
+              "intensity": 57
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": 65,
+              "finite-bounds": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "asymptotic-form": 57,
+              "finite-bounds": 18,
+              "intensity": 57
+            }
+          }
+        }
+      }
+    },
+    "theori-yaron-moving-between-algebra-texts": {
+      "name": "Yaron Moving Between Algebra Texts",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional reader reconciling a coordinate construction with an invariant characterization.",
+      "skin": "theoricapades",
+      "stack": "Yaron Moving Between Algebra Texts",
+      "stackKey": "theori-yaron-moving-between-algebra-texts",
+      "date": "2026",
+      "emblem": "images/emblems/theori-yaron-moving-between-algebra-texts.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Yaron Moving Between Algebra Texts",
+        "archetype": "",
+        "aboutMe": "I will compute an example and then identify the mapping property shared by both presentations.",
+        "skin": "theoricapades",
+        "ratings": {
+          "theori0001": {
+            "advocacy": {
+              "direct-route": 88,
+              "contrapositive-route": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "direct-route": 73,
+              "contrapositive-route": -25,
+              "intensity": 73
+            }
+          },
+          "theori0002": {
+            "advocacy": {
+              "constructive-witness": 88,
+              "nonconstructive-existence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "constructive-witness": 73,
+              "nonconstructive-existence": -25,
+              "intensity": 73
+            }
+          },
+          "theori0003": {
+            "advocacy": {
+              "induction": 65,
+              "decomposition": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "induction": 54,
+              "decomposition": 17,
+              "intensity": 54
+            }
+          },
+          "theori0004": {
+            "advocacy": {
+              "boundary-cases": 88,
+              "generic-models": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "boundary-cases": 73,
+              "generic-models": -25,
+              "intensity": 73
+            }
+          },
+          "theori0005": {
+            "advocacy": {
+              "reusable-lemmas": -30,
+              "local-chain": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reusable-lemmas": -25,
+              "local-chain": 73,
+              "intensity": 73
+            }
+          },
+          "theori0006": {
+            "advocacy": {
+              "symbolic-identity": 88,
+              "counting-identity": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "symbolic-identity": 73,
+              "counting-identity": -25,
+              "intensity": 73
+            }
+          },
+          "theori0007": {
+            "advocacy": {
+              "two-implications": 88,
+              "shared-invariant": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "two-implications": 73,
+              "shared-invariant": -25,
+              "intensity": 73
+            }
+          },
+          "theori0008": {
+            "advocacy": {
+              "formal-trace": -30,
+              "expert-exposition": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formal-trace": -25,
+              "expert-exposition": 73,
+              "intensity": 73
+            }
+          },
+          "theori0009": {
+            "advocacy": {
+              "classical-logic": 65,
+              "constructive-logic": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "classical-logic": 54,
+              "constructive-logic": 17,
+              "intensity": 54
+            }
+          },
+          "theori0010": {
+            "advocacy": {
+              "full-choice": 65,
+              "choice-minimization": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "full-choice": 54,
+              "choice-minimization": 17,
+              "intensity": 54
+            }
+          },
+          "theori0011": {
+            "advocacy": {
+              "axiom-candidate": 42,
+              "model-comparison": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "axiom-candidate": 35,
+              "model-comparison": 35,
+              "intensity": 35
+            }
+          },
+          "theori0012": {
+            "advocacy": {
+              "relative-consistency": 42,
+              "concrete-interpretation": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "relative-consistency": 35,
+              "concrete-interpretation": 35,
+              "intensity": 35
+            }
+          },
+          "theori0013": {
+            "advocacy": {
+              "minimal-basis": 65,
+              "intelligible-basis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "minimal-basis": 54,
+              "intelligible-basis": 17,
+              "intensity": 54
+            }
+          },
+          "theori0014": {
+            "advocacy": {
+              "derivability-first": 88,
+              "validity-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "derivability-first": 73,
+              "validity-first": -25,
+              "intensity": 73
+            }
+          },
+          "theori0015": {
+            "advocacy": {
+              "infinite-totality": 65,
+              "finite-approximation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "infinite-totality": 54,
+              "finite-approximation": 17,
+              "intensity": 54
+            }
+          },
+          "theori0016": {
+            "advocacy": {
+              "home-system-proof": 20,
+              "cross-foundation-proof": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "home-system-proof": 17,
+              "cross-foundation-proof": 54,
+              "intensity": 54
+            }
+          },
+          "theori0017": {
+            "advocacy": {
+              "normal-form": -30,
+              "complete-invariant": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "normal-form": -25,
+              "complete-invariant": 73,
+              "intensity": 73
+            }
+          },
+          "theori0018": {
+            "advocacy": {
+              "elements-and-operations": -30,
+              "maps-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elements-and-operations": -25,
+              "maps-first": 73,
+              "intensity": 73
+            }
+          },
+          "theori0019": {
+            "advocacy": {
+              "coordinate-construction": -30,
+              "universal-property": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "coordinate-construction": -28,
+              "universal-property": 83,
+              "intensity": 83
+            }
+          },
+          "theori0020": {
+            "advocacy": {
+              "early-quotient": 88,
+              "representative-record": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "early-quotient": 73,
+              "representative-record": -25,
+              "intensity": 73
+            }
+          },
+          "theori0021": {
+            "advocacy": {
+              "general-proof": 88,
+              "focused-proof": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "general-proof": 73,
+              "focused-proof": -25,
+              "intensity": 73
+            }
+          },
+          "theori0022": {
+            "advocacy": {
+              "isomorphism-criterion": -30,
+              "categorical-equivalence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "isomorphism-criterion": -20,
+              "categorical-equivalence": 57,
+              "intensity": 57
+            }
+          },
+          "theori0023": {
+            "advocacy": {
+              "action-first": 88,
+              "invariants-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "action-first": 73,
+              "invariants-first": -25,
+              "intensity": 73
+            }
+          },
+          "theori0024": {
+            "advocacy": {
+              "presentation-first": -30,
+              "realization-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "presentation-first": -25,
+              "realization-first": 73,
+              "intensity": 73
+            }
+          },
+          "theori0025": {
+            "advocacy": {
+              "pointwise-analysis": 65,
+              "uniform-analysis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pointwise-analysis": 54,
+              "uniform-analysis": 17,
+              "intensity": 54
+            }
+          },
+          "theori0026": {
+            "advocacy": {
+              "metric-form": 20,
+              "open-set-form": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "metric-form": 17,
+              "open-set-form": 54,
+              "intensity": 54
+            }
+          },
+          "theori0027": {
+            "advocacy": {
+              "finite-subcovers": 65,
+              "subsequence-argument": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finite-subcovers": 54,
+              "subsequence-argument": 17,
+              "intensity": 54
+            }
+          },
+          "theori0028": {
+            "advocacy": {
+              "approximation-sequence": 65,
+              "order-completeness": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "approximation-sequence": 54,
+              "order-completeness": 17,
+              "intensity": 54
+            }
+          },
+          "theori0029": {
+            "advocacy": {
+              "stronger-topology": 20,
+              "weaker-topology": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "stronger-topology": 17,
+              "weaker-topology": 54,
+              "intensity": 54
+            }
+          },
+          "theori0030": {
+            "advocacy": {
+              "local-construction": 65,
+              "global-invariant": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-construction": 54,
+              "global-invariant": 17,
+              "intensity": 54
+            }
+          },
+          "theori0031": {
+            "advocacy": {
+              "path-emphasis": 65,
+              "separation-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "path-emphasis": 54,
+              "separation-emphasis": 17,
+              "intensity": 54
+            }
+          },
+          "theori0032": {
+            "advocacy": {
+              "regular-examples": 65,
+              "sharp-counterexamples": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "regular-examples": 54,
+              "sharp-counterexamples": 17,
+              "intensity": 54
+            }
+          },
+          "theori0033": {
+            "advocacy": {
+              "bijection": 88,
+              "recurrence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "bijection": 73,
+              "recurrence": -25,
+              "intensity": 73
+            }
+          },
+          "theori0034": {
+            "advocacy": {
+              "disjoint-cases": 65,
+              "inclusion-exclusion": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "disjoint-cases": 54,
+              "inclusion-exclusion": 17,
+              "intensity": 54
+            }
+          },
+          "theori0035": {
+            "advocacy": {
+              "existence-first": 20,
+              "enumeration-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "existence-first": 17,
+              "enumeration-first": 54,
+              "intensity": 54
+            }
+          },
+          "theori0036": {
+            "advocacy": {
+              "source-total": -30,
+              "target-total": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "source-total": -25,
+              "target-total": 73,
+              "intensity": 73
+            }
+          },
+          "theori0037": {
+            "advocacy": {
+              "greedy-construction": 20,
+              "full-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "greedy-construction": 17,
+              "full-comparison": 54,
+              "intensity": 54
+            }
+          },
+          "theori0038": {
+            "advocacy": {
+              "cardinality-argument": 65,
+              "structural-collision": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "cardinality-argument": 54,
+              "structural-collision": 17,
+              "intensity": 54
+            }
+          },
+          "theori0039": {
+            "advocacy": {
+              "adjacency-reasoning": -30,
+              "algebraic-representation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "adjacency-reasoning": -25,
+              "algebraic-representation": 73,
+              "intensity": 73
+            }
+          },
+          "theori0040": {
+            "advocacy": {
+              "asymptotic-form": -30,
+              "finite-bounds": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "asymptotic-form": -25,
+              "finite-bounds": 73,
+              "intensity": 73
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a mathematical conversation that distinguishes hypotheses, proof and examples.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a mathematical conversation that distinguishes hypotheses, proof and examples using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

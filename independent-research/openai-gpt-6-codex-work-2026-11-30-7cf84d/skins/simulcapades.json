@@ -1,0 +1,5453 @@
+{
+  "name": "Simulcapades",
+  "skin": "simulcapades",
+  "domain": "computational physics",
+  "meter": "confidence",
+  "about": "Map the choices that make a simulation useful as a virtual laboratory, from discrete representation to numerical and physical checks.",
+  "categories": [
+    {
+      "id": "cat-representations",
+      "name": "Representations",
+      "topics": [
+        {
+          "id": "simul0001",
+          "name": "Grid topology",
+          "question": "Which mesh organization should anchor a spatial solver?",
+          "poles": [
+            {
+              "key": "structured-grid",
+              "label": "Structured grid (regular connectivity)"
+            },
+            {
+              "key": "unstructured-grid",
+              "label": "Unstructured grid (geometry-led connectivity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which mesh organization should anchor a spatial solver?",
+            "poles": [
+              {
+                "label": "Structured grid (regular connectivity)",
+                "text": "Index neighboring cells on a fixed coordinate lattice."
+              },
+              {
+                "label": "Unstructured grid (geometry-led connectivity)",
+                "text": "Allow spatially varying cell shapes and neighbor relations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0001",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0002",
+          "name": "Spatial conservation",
+          "question": "What should dominate scheme choice at sharp fronts?",
+          "poles": [
+            {
+              "key": "flux-balance",
+              "label": "Flux balance (preserve integral budgets)"
+            },
+            {
+              "key": "pointwise-accuracy",
+              "label": "Pointwise accuracy (approximate local derivatives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should dominate scheme choice at sharp fronts?",
+            "poles": [
+              {
+                "label": "Flux balance (preserve integral budgets)",
+                "text": "Represent cell changes by shared interface fluxes."
+              },
+              {
+                "label": "Pointwise accuracy (approximate local derivatives)",
+                "text": "Use a derivative approximation at selected nodes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0002",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0003",
+          "name": "Spatial resolution",
+          "question": "Should the mesh be uniform or adapt during a run?",
+          "poles": [
+            {
+              "key": "uniform-resolution",
+              "label": "Uniform resolution (fixed spacing policy)"
+            },
+            {
+              "key": "adaptive-resolution",
+              "label": "Adaptive resolution (selective refinement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the mesh be uniform or adapt during a run?",
+            "poles": [
+              {
+                "label": "Uniform resolution (fixed spacing policy)",
+                "text": "Use one broadly comparable spatial scale."
+              },
+              {
+                "label": "Adaptive resolution (selective refinement)",
+                "text": "Refine regions flagged by a stated criterion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0003",
+          "archetype": "simul-throughput-builder"
+        },
+        {
+          "id": "simul0004",
+          "name": "State representation",
+          "question": "What should the code evolve for a transport problem with a moving interface?",
+          "poles": [
+            {
+              "key": "eulerian-field",
+              "label": "Eulerian field (fixed locations)"
+            },
+            {
+              "key": "lagrangian-markers",
+              "label": "Lagrangian markers (follow material)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should the code evolve for a transport problem with a moving interface?",
+            "poles": [
+              {
+                "label": "Eulerian field (fixed locations)",
+                "text": "Evolve fields at fixed spatial locations."
+              },
+              {
+                "label": "Lagrangian markers (follow material)",
+                "text": "Evolve positions and states carried by moving markers."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0004",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0005",
+          "name": "Scale closure",
+          "question": "Should an unresolved process enter through a closure or receive direct resolution?",
+          "poles": [
+            {
+              "key": "modeled-closure",
+              "label": "Modeled closure (coarse representation)"
+            },
+            {
+              "key": "resolve-scales",
+              "label": "Resolve scales (compute fine dynamics)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an unresolved process enter through a closure or receive direct resolution?",
+            "poles": [
+              {
+                "label": "Modeled closure (coarse representation)",
+                "text": "Approximate unresolved contributions with a stated relation."
+              },
+              {
+                "label": "Resolve scales (compute fine dynamics)",
+                "text": "Represent the relevant smaller scales explicitly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0005",
+          "archetype": "simul-throughput-builder"
+        },
+        {
+          "id": "simul0006",
+          "name": "Boundary placement",
+          "question": "Should a finite simulation enlarge its domain or improve the boundary approximation?",
+          "poles": [
+            {
+              "key": "expanded-domain",
+              "label": "Expanded domain (distance from boundary)"
+            },
+            {
+              "key": "refined-boundary",
+              "label": "Refined boundary (better outer relation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a finite simulation enlarge its domain or improve the boundary approximation?",
+            "poles": [
+              {
+                "label": "Expanded domain (distance from boundary)",
+                "text": "Place artificial boundaries farther from the region of interest."
+              },
+              {
+                "label": "Refined boundary (better outer relation)",
+                "text": "Represent the missing exterior by a tested boundary condition."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0006",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0007",
+          "name": "Time integration",
+          "question": "Should a method use an explicit or implicit advance in a stiff regime?",
+          "poles": [
+            {
+              "key": "explicit-advance",
+              "label": "Explicit advance (known stages)"
+            },
+            {
+              "key": "implicit-advance",
+              "label": "Implicit advance (coupled solve)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a method use an explicit or implicit advance in a stiff regime?",
+            "poles": [
+              {
+                "label": "Explicit advance (known stages)",
+                "text": "Advance from previously determined states with a stability-aware step."
+              },
+              {
+                "label": "Implicit advance (coupled solve)",
+                "text": "Advance by solving equations involving the new state."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0007",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0008",
+          "name": "Error emphasis",
+          "question": "Should convergence work emphasize the solution field or a declared output functional?",
+          "poles": [
+            {
+              "key": "field-norm",
+              "label": "Field norm (global solution quality)"
+            },
+            {
+              "key": "output-error",
+              "label": "Output error (quantity of interest)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should convergence work emphasize the solution field or a declared output functional?",
+            "poles": [
+              {
+                "label": "Field norm (global solution quality)",
+                "text": "Check a norm across the simulated domain."
+              },
+              {
+                "label": "Output error (quantity of interest)",
+                "text": "Track convergence of the reported functional directly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0008",
+          "archetype": "simul-conservation-auditor"
+        }
+      ]
+    },
+    {
+      "id": "cat-random-methods",
+      "name": "Random methods",
+      "topics": [
+        {
+          "id": "simul0009",
+          "name": "Sampling strategy",
+          "question": "Where an expectation is needed, should the baseline be random samples or deterministic quadrature?",
+          "poles": [
+            {
+              "key": "random-samples",
+              "label": "Random samples (Monte Carlo)"
+            },
+            {
+              "key": "deterministic-quadrature",
+              "label": "Deterministic quadrature (fixed evaluation nodes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Where an expectation is needed, should the baseline be random samples or deterministic quadrature?",
+            "poles": [
+              {
+                "label": "Random samples (Monte Carlo)",
+                "text": "Estimate the expectation using random draws."
+              },
+              {
+                "label": "Deterministic quadrature (fixed evaluation nodes)",
+                "text": "Evaluate selected nodes with fixed weights."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0009",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0010",
+          "name": "Chain proposal",
+          "question": "For a correlated target, should proposals move a few coordinates or jointly across them?",
+          "poles": [
+            {
+              "key": "local-proposal",
+              "label": "Local proposal (few coordinates)"
+            },
+            {
+              "key": "joint-proposal",
+              "label": "Joint proposal (coordinated movement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For a correlated target, should proposals move a few coordinates or jointly across them?",
+            "poles": [
+              {
+                "label": "Local proposal (few coordinates)",
+                "text": "Update small pieces of the state at each transition."
+              },
+              {
+                "label": "Joint proposal (coordinated movement)",
+                "text": "Generate proposals spanning strongly coupled coordinates."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0010",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0011",
+          "name": "Initialization",
+          "question": "Should a difficult chain budget start-up with one initialized trajectory or dispersed starts?",
+          "poles": [
+            {
+              "key": "single-chain",
+              "label": "Single chain (one long trajectory)"
+            },
+            {
+              "key": "dispersed-starts",
+              "label": "Dispersed starts (several trajectories)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a difficult chain budget start-up with one initialized trajectory or dispersed starts?",
+            "poles": [
+              {
+                "label": "Single chain (one long trajectory)",
+                "text": "Use one long trace with explicit checks for stationarity."
+              },
+              {
+                "label": "Dispersed starts (several trajectories)",
+                "text": "Start multiple chains in materially different plausible states."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0011",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0012",
+          "name": "Correlated error",
+          "question": "Which uncertainty assessment should lead for a stationary sampled mean?",
+          "poles": [
+            {
+              "key": "batch-variance",
+              "label": "Batch variance (block averages)"
+            },
+            {
+              "key": "replicated-estimates",
+              "label": "Replicated estimates (independent runs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which uncertainty assessment should lead for a stationary sampled mean?",
+            "poles": [
+              {
+                "label": "Batch variance (block averages)",
+                "text": "Estimate error across blocks long enough to reduce dependence."
+              },
+              {
+                "label": "Replicated estimates (independent runs)",
+                "text": "Use differences among repeated independent runs with stated durations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0012",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0013",
+          "name": "Rare contributions",
+          "question": "Should a stochastic run sample its target ordinarily or bias draws with correction?",
+          "poles": [
+            {
+              "key": "ordinary-draws",
+              "label": "Ordinary draws (native distribution)"
+            },
+            {
+              "key": "corrected-targeting",
+              "label": "Corrected targeting (importance weighting)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a stochastic run sample its target ordinarily or bias draws with correction?",
+            "poles": [
+              {
+                "label": "Ordinary draws (native distribution)",
+                "text": "Draw from the target and estimate contributions directly."
+              },
+              {
+                "label": "Corrected targeting (importance weighting)",
+                "text": "Use a proposal emphasizing consequential states and account for the proposal in the estimator."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0013",
+          "archetype": "simul-mechanism-explorer"
+        },
+        {
+          "id": "simul0014",
+          "name": "Random streams",
+          "question": "Should a changed simulation reuse random streams for comparison or use independent ones?",
+          "poles": [
+            {
+              "key": "shared-randomness",
+              "label": "Shared randomness (paired comparison)"
+            },
+            {
+              "key": "independent-streams",
+              "label": "Independent streams (separate evidence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a changed simulation reuse random streams for comparison or use independent ones?",
+            "poles": [
+              {
+                "label": "Shared randomness (paired comparison)",
+                "text": "Use deliberately coupled random inputs when estimating a difference."
+              },
+              {
+                "label": "Independent streams (separate evidence)",
+                "text": "Use recorded independent random streams for distinct runs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0014",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0015",
+          "name": "Stopping criterion",
+          "question": "Should run length be fixed in advance or triggered by an audited precision rule?",
+          "poles": [
+            {
+              "key": "fixed-budget",
+              "label": "Fixed budget (preset effort)"
+            },
+            {
+              "key": "precision-target",
+              "label": "Precision target (audited adaptation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should run length be fixed in advance or triggered by an audited precision rule?",
+            "poles": [
+              {
+                "label": "Fixed budget (preset effort)",
+                "text": "Choose steps and replicates before observing the result."
+              },
+              {
+                "label": "Precision target (audited adaptation)",
+                "text": "Continue until a prespecified uncertainty diagnostic meets a criterion."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0015",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0016",
+          "name": "Estimator objective",
+          "question": "Should algorithm choice prioritize many raw draws or independent information per effort?",
+          "poles": [
+            {
+              "key": "raw-throughput",
+              "label": "Raw throughput (cheap transitions)"
+            },
+            {
+              "key": "effective-information",
+              "label": "Effective information (precision per cost)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should algorithm choice prioritize many raw draws or independent information per effort?",
+            "poles": [
+              {
+                "label": "Raw throughput (cheap transitions)",
+                "text": "Optimize updates per unit time as a preliminary screen."
+              },
+              {
+                "label": "Effective information (precision per cost)",
+                "text": "Rank by uncertainty for the actual observable and resources."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0016",
+          "archetype": "simul-sampler-diagnostician"
+        }
+      ]
+    },
+    {
+      "id": "cat-verification-and-validation",
+      "name": "Verification and validation",
+      "topics": [
+        {
+          "id": "simul0017",
+          "name": "Implementation reference",
+          "question": "Should the primary code check use an analytic solution or an independent solver?",
+          "poles": [
+            {
+              "key": "analytic-reference",
+              "label": "Analytic reference (known solution)"
+            },
+            {
+              "key": "independent-solver",
+              "label": "Independent solver (different implementation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the primary code check use an analytic solution or an independent solver?",
+            "poles": [
+              {
+                "label": "Analytic reference (known solution)",
+                "text": "Compare results with a solved or constructed mathematical case."
+              },
+              {
+                "label": "Independent solver (different implementation)",
+                "text": "Compare with a substantially different verified numerical implementation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0017",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0018",
+          "name": "Physical benchmark",
+          "question": "Should validation begin with a simple dedicated experiment or a full-system observation?",
+          "poles": [
+            {
+              "key": "isolated-benchmark",
+              "label": "Isolated benchmark (controlled phenomenon)"
+            },
+            {
+              "key": "system-benchmark",
+              "label": "System benchmark (integrated test)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should validation begin with a simple dedicated experiment or a full-system observation?",
+            "poles": [
+              {
+                "label": "Isolated benchmark (controlled phenomenon)",
+                "text": "Compare a chosen mechanism with targeted physical measurements."
+              },
+              {
+                "label": "System benchmark (integrated test)",
+                "text": "Compare the complete model with a realistic measured system."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0018",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0019",
+          "name": "Calibration split",
+          "question": "Should parameter fit and predictive check use a holdout or a new experiment?",
+          "poles": [
+            {
+              "key": "held-out-subset",
+              "label": "Held-out subset (divide available records)"
+            },
+            {
+              "key": "independent-experiment",
+              "label": "Independent experiment (separate acquisition)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should parameter fit and predictive check use a holdout or a new experiment?",
+            "poles": [
+              {
+                "label": "Held-out subset (divide available records)",
+                "text": "Reserve part of existing records for prediction checks."
+              },
+              {
+                "label": "Independent experiment (separate acquisition)",
+                "text": "Use a separately collected physical dataset for validation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0019",
+          "archetype": "simul-validation-architect"
+        },
+        {
+          "id": "simul0020",
+          "name": "Refinement plan",
+          "question": "Should spatial and temporal errors be explored independently or with coupled refinement?",
+          "poles": [
+            {
+              "key": "independent-sweeps",
+              "label": "Independent sweeps (identify components)"
+            },
+            {
+              "key": "coupled-sweep",
+              "label": "Coupled sweep (follow operating regime)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should spatial and temporal errors be explored independently or with coupled refinement?",
+            "poles": [
+              {
+                "label": "Independent sweeps (identify components)",
+                "text": "Refine space and time separately while monitoring other errors."
+              },
+              {
+                "label": "Coupled sweep (follow operating regime)",
+                "text": "Refine the space-time pair according to a documented relation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0020",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0021",
+          "name": "Iteration convergence",
+          "question": "Should solver termination use an algebraic residual or stabilize the output itself?",
+          "poles": [
+            {
+              "key": "residual-tolerance",
+              "label": "Residual tolerance (equation defect)"
+            },
+            {
+              "key": "output-stabilization",
+              "label": "Output stabilization (functional stability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should solver termination use an algebraic residual or stabilize the output itself?",
+            "poles": [
+              {
+                "label": "Residual tolerance (equation defect)",
+                "text": "Terminate when a scaled residual criterion is satisfied."
+              },
+              {
+                "label": "Output stabilization (functional stability)",
+                "text": "Track changes in a reported physical output with iterations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0021",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0022",
+          "name": "Error reporting",
+          "question": "Should a numerical result lead with discretization error or an uncertainty decomposition?",
+          "poles": [
+            {
+              "key": "discretization-band",
+              "label": "Discretization band (numerical scope)"
+            },
+            {
+              "key": "decomposed-budget",
+              "label": "Decomposed budget (separate origins)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a numerical result lead with discretization error or an uncertainty decomposition?",
+            "poles": [
+              {
+                "label": "Discretization band (numerical scope)",
+                "text": "Lead with a convergence-based numerical error assessment."
+              },
+              {
+                "label": "Decomposed budget (separate origins)",
+                "text": "Report numerical, parameter, and model-discrepancy components explicitly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0022",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0023",
+          "name": "Transfer decision",
+          "question": "Should a previously validated model be used outside its test range?",
+          "poles": [
+            {
+              "key": "limit-deployment",
+              "label": "Limit deployment (stay in tested regime)"
+            },
+            {
+              "key": "conditional-extension",
+              "label": "Conditional extension (explicit domain shift)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a previously validated model be used outside its test range?",
+            "poles": [
+              {
+                "label": "Limit deployment (stay in tested regime)",
+                "text": "Restrict decision use to validated conditions."
+              },
+              {
+                "label": "Conditional extension (explicit domain shift)",
+                "text": "Offer a forecast outside the range with transparent limitations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0023",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0024",
+          "name": "Defect diagnosis",
+          "question": "After a mismatch, should work first examine software or physical modeling?",
+          "poles": [
+            {
+              "key": "code-first",
+              "label": "Code first (check calculation)"
+            },
+            {
+              "key": "model-first",
+              "label": "Model first (check physical scope)"
+            }
+          ],
+          "hovertip": {
+            "issue": "After a mismatch, should work first examine software or physical modeling?",
+            "poles": [
+              {
+                "label": "Code first (check calculation)",
+                "text": "Start by testing discrete implementation and convergence."
+              },
+              {
+                "label": "Model first (check physical scope)",
+                "text": "Start by challenging boundary conditions and missing mechanisms."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0024",
+          "archetype": "simul-conservation-auditor"
+        }
+      ]
+    },
+    {
+      "id": "cat-workflow-and-performance",
+      "name": "Workflow and performance",
+      "topics": [
+        {
+          "id": "simul0025",
+          "name": "Optimization timing",
+          "question": "Should performance be optimized before or after a verified baseline?",
+          "poles": [
+            {
+              "key": "baseline-first",
+              "label": "Baseline first (establish a reference)"
+            },
+            {
+              "key": "early-optimization",
+              "label": "Early optimization (enable feasible trials)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should performance be optimized before or after a verified baseline?",
+            "poles": [
+              {
+                "label": "Baseline first (establish a reference)",
+                "text": "Build a plain verified version before extensive optimization."
+              },
+              {
+                "label": "Early optimization (enable feasible trials)",
+                "text": "Optimize necessary kernels while preserving a test reference."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0025",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0026",
+          "name": "Floating precision",
+          "question": "Which numerical precision should anchor a production experiment?",
+          "poles": [
+            {
+              "key": "higher-precision",
+              "label": "Higher precision (rounding headroom)"
+            },
+            {
+              "key": "mixed-precision",
+              "label": "Mixed precision (targeted precision assignment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which numerical precision should anchor a production experiment?",
+            "poles": [
+              {
+                "label": "Higher precision (rounding headroom)",
+                "text": "Use a wider numerical type in sensitive stages."
+              },
+              {
+                "label": "Mixed precision (targeted precision assignment)",
+                "text": "Use wider types only where sensitivity demands."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0026",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0027",
+          "name": "Work decomposition",
+          "question": "Should parallel work split domains inside a run or distribute many independent runs?",
+          "poles": [
+            {
+              "key": "within-run-decomposition",
+              "label": "Within-run decomposition (parallel domains)"
+            },
+            {
+              "key": "between-run-parallelism",
+              "label": "Between-run parallelism (independent cases)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should parallel work split domains inside a run or distribute many independent runs?",
+            "poles": [
+              {
+                "label": "Within-run decomposition (parallel domains)",
+                "text": "Divide a large simulation across cooperating processes."
+              },
+              {
+                "label": "Between-run parallelism (independent cases)",
+                "text": "Assign distinct cases or replicates to workers."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0027",
+          "archetype": "simul-throughput-builder"
+        },
+        {
+          "id": "simul0028",
+          "name": "Reuse strategy",
+          "question": "Should a project extend a common framework or maintain focused code?",
+          "poles": [
+            {
+              "key": "common-framework",
+              "label": "Common framework (reuse infrastructure)"
+            },
+            {
+              "key": "focused-implementation",
+              "label": "Focused implementation (own the target path)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a project extend a common framework or maintain focused code?",
+            "poles": [
+              {
+                "label": "Common framework (reuse infrastructure)",
+                "text": "Build on an established solver and tested components."
+              },
+              {
+                "label": "Focused implementation (own the target path)",
+                "text": "Write a small solver around the exact model needed."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0028",
+          "archetype": "simul-reproducibility-maintainer"
+        },
+        {
+          "id": "simul0029",
+          "name": "Restart policy",
+          "question": "Should long runs write full restart checkpoints or lean output checkpoints?",
+          "poles": [
+            {
+              "key": "full-checkpoints",
+              "label": "Full checkpoints (resume solver state)"
+            },
+            {
+              "key": "lean-checkpoints",
+              "label": "Lean checkpoints (preserve key outputs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should long runs write full restart checkpoints or lean output checkpoints?",
+            "poles": [
+              {
+                "label": "Full checkpoints (resume solver state)",
+                "text": "Capture sufficient state to resume a run under stated dependencies."
+              },
+              {
+                "label": "Lean checkpoints (preserve key outputs)",
+                "text": "Keep the minimal data needed for analysis and diagnostic reconstruction."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0029",
+          "archetype": "simul-reproducibility-maintainer"
+        },
+        {
+          "id": "simul0030",
+          "name": "Runtime reproducibility",
+          "question": "Should target reproducibility require bit-identical output or agreement within declared tolerances?",
+          "poles": [
+            {
+              "key": "bit-identical-output",
+              "label": "Bit-identical output (strong deterministic check)"
+            },
+            {
+              "key": "qualified-agreement",
+              "label": "Qualified agreement (numerical equivalence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should target reproducibility require bit-identical output or agreement within declared tolerances?",
+            "poles": [
+              {
+                "label": "Bit-identical output (strong deterministic check)",
+                "text": "Require exact equality within a locked execution setting."
+              },
+              {
+                "label": "Qualified agreement (numerical equivalence)",
+                "text": "Use prespecified tolerances and physical invariants across environments."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0030",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0031",
+          "name": "Artifact packaging",
+          "question": "Should an archive center on a runnable snapshot or portable source and inputs?",
+          "poles": [
+            {
+              "key": "runnable-snapshot",
+              "label": "Runnable snapshot (locked environment)"
+            },
+            {
+              "key": "portable-source",
+              "label": "Portable source (explicit build path)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an archive center on a runnable snapshot or portable source and inputs?",
+            "poles": [
+              {
+                "label": "Runnable snapshot (locked environment)",
+                "text": "Archive a tested runtime plus the inputs to rerun it."
+              },
+              {
+                "label": "Portable source (explicit build path)",
+                "text": "Archive source and inputs with documented dependencies and commands."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0031",
+          "archetype": "simul-reproducibility-maintainer"
+        },
+        {
+          "id": "simul0032",
+          "name": "Test allocation",
+          "question": "Should testing emphasize unit-level checks or end-to-end scientific cases?",
+          "poles": [
+            {
+              "key": "unit-tests",
+              "label": "Unit tests (small behavior checks)"
+            },
+            {
+              "key": "end-to-end-cases",
+              "label": "End-to-end cases (scientific regression)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should testing emphasize unit-level checks or end-to-end scientific cases?",
+            "poles": [
+              {
+                "label": "Unit tests (small behavior checks)",
+                "text": "Test algorithms and utilities independently."
+              },
+              {
+                "label": "End-to-end cases (scientific regression)",
+                "text": "Check observables from complete project runs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0032",
+          "archetype": "simul-sampler-diagnostician"
+        }
+      ]
+    },
+    {
+      "id": "cat-scientific-use",
+      "name": "Scientific use",
+      "topics": [
+        {
+          "id": "simul0033",
+          "name": "Parameter sweep",
+          "question": "Should a study grid a small number of factors or sample a wider design?",
+          "poles": [
+            {
+              "key": "focused-grid",
+              "label": "Focused grid (mesh over key factors)"
+            },
+            {
+              "key": "broad-design",
+              "label": "Broad design (cover factor combinations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a study grid a small number of factors or sample a wider design?",
+            "poles": [
+              {
+                "label": "Focused grid (mesh over key factors)",
+                "text": "Evaluate intentionally spaced values of a few important inputs."
+              },
+              {
+                "label": "Broad design (cover factor combinations)",
+                "text": "Sample diverse points across the multivariate input range."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0033",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0034",
+          "name": "Surrogate use",
+          "question": "When should an expensive solver hand off to a surrogate?",
+          "poles": [
+            {
+              "key": "mechanistic-solver",
+              "label": "Mechanistic solver (compute the model)"
+            },
+            {
+              "key": "validated-surrogate",
+              "label": "Validated surrogate (approximate selected outputs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should an expensive solver hand off to a surrogate?",
+            "poles": [
+              {
+                "label": "Mechanistic solver (compute the model)",
+                "text": "Keep the main result grounded in the verified expensive solver."
+              },
+              {
+                "label": "Validated surrogate (approximate selected outputs)",
+                "text": "Fit a substitute within a stated input and output region."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0034",
+          "archetype": "simul-validation-architect"
+        },
+        {
+          "id": "simul0035",
+          "name": "Calibration strategy",
+          "question": "Should calibration fit a selected physical feature or several outputs at once?",
+          "poles": [
+            {
+              "key": "selected-feature",
+              "label": "Selected feature (prioritize a target)"
+            },
+            {
+              "key": "joint-observable-fit",
+              "label": "Joint observable fit (several targets)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should calibration fit a selected physical feature or several outputs at once?",
+            "poles": [
+              {
+                "label": "Selected feature (prioritize a target)",
+                "text": "Calibrate to the observable most germane to the planned use."
+              },
+              {
+                "label": "Joint observable fit (several targets)",
+                "text": "Estimate parameters from multiple agreed observables and modeled errors."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0035",
+          "archetype": "simul-sampler-diagnostician"
+        },
+        {
+          "id": "simul0036",
+          "name": "Scenario policy",
+          "question": "Should a paper retain implausible parameter runs for stress testing or focus on supported regimes?",
+          "poles": [
+            {
+              "key": "stress-cases",
+              "label": "Stress cases (challenge boundaries)"
+            },
+            {
+              "key": "supported-cases",
+              "label": "Supported cases (respect plausible conditions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a paper retain implausible parameter runs for stress testing or focus on supported regimes?",
+            "poles": [
+              {
+                "label": "Stress cases (challenge boundaries)",
+                "text": "Run edge cases selected to reveal breakpoints."
+              },
+              {
+                "label": "Supported cases (respect plausible conditions)",
+                "text": "Constrain central forecasts to empirically credible inputs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0036",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0037",
+          "name": "Figure strategy",
+          "question": "Should visualization prioritize selected fields or ensemble summaries?",
+          "poles": [
+            {
+              "key": "field-views",
+              "label": "Field views (inspect structure)"
+            },
+            {
+              "key": "ensemble-views",
+              "label": "Ensemble views (inspect variation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should visualization prioritize selected fields or ensemble summaries?",
+            "poles": [
+              {
+                "label": "Field views (inspect structure)",
+                "text": "Present concrete fields with labeled scale and conditions."
+              },
+              {
+                "label": "Ensemble views (inspect variation)",
+                "text": "Present distributions or intervals across qualified realizations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0037",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0038",
+          "name": "Claim threshold",
+          "question": "Should a numerical phenomenon be reported as established or as a candidate for independent test?",
+          "poles": [
+            {
+              "key": "within-model-claim",
+              "label": "Within-model claim (state qualified result)"
+            },
+            {
+              "key": "candidate-phenomenon",
+              "label": "Candidate phenomenon (seek an external test)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a numerical phenomenon be reported as established or as a candidate for independent test?",
+            "poles": [
+              {
+                "label": "Within-model claim (state qualified result)",
+                "text": "Make a strong claim conditioned on verified equations and parameter ranges."
+              },
+              {
+                "label": "Candidate phenomenon (seek an external test)",
+                "text": "Present a simulation pattern as a proposal for observational or experimental checks."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0038",
+          "archetype": "simul-conservation-auditor"
+        },
+        {
+          "id": "simul0039",
+          "name": "Effective result",
+          "question": "Should computation replace a planned experiment or prioritize it?",
+          "poles": [
+            {
+              "key": "conditional-substitution",
+              "label": "Conditional substitution (answer in validated regime)"
+            },
+            {
+              "key": "experimental-targeting",
+              "label": "Experimental targeting (choose measurements)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should computation replace a planned experiment or prioritize it?",
+            "poles": [
+              {
+                "label": "Conditional substitution (answer in validated regime)",
+                "text": "Use verified computation for scenarios demonstrably covered by validation."
+              },
+              {
+                "label": "Experimental targeting (choose measurements)",
+                "text": "Use computation to find cases that separate rival explanations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0039",
+          "archetype": "simul-validation-architect"
+        },
+        {
+          "id": "simul0040",
+          "name": "Reporting failure",
+          "question": "Should numerical failures lead with diagnostics or an aggregate feasibility result?",
+          "poles": [
+            {
+              "key": "case-diagnostics",
+              "label": "Case diagnostics (show counterexamples)"
+            },
+            {
+              "key": "aggregate-feasibility",
+              "label": "Aggregate feasibility (summarize failed regions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should numerical failures lead with diagnostics or an aggregate feasibility result?",
+            "poles": [
+              {
+                "label": "Case diagnostics (show counterexamples)",
+                "text": "Release representative failed cases with observed error signatures."
+              },
+              {
+                "label": "Aggregate feasibility (summarize failed regions)",
+                "text": "Report the distribution of outcomes across a documented case space."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/simul-research.md#simul0040",
+          "archetype": "simul-conservation-auditor"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "simul-conservation-auditor": {
+      "name": "Conservation auditor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type checking fluxes, boundaries and orders before accepting an output.",
+      "skin": "simulcapades",
+      "stack": "Conservation auditor",
+      "stackKey": "simul-conservation-auditor",
+      "date": "2026",
+      "emblem": "images/emblems/simul-conservation-auditor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Conservation auditor",
+        "archetype": "Conservation auditor",
+        "aboutMe": "Show me where the flux goes and whether the discrepancy falls as the mesh changes.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 91,
+              "unstructured-grid": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "structured-grid": 66,
+              "unstructured-grid": -45,
+              "intensity": 66
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 91,
+              "pointwise-accuracy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "flux-balance": 66,
+              "pointwise-accuracy": -45,
+              "intensity": 66
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": 58,
+              "adaptive-resolution": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "uniform-resolution": 42,
+              "adaptive-resolution": 14,
+              "intensity": 42
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 91,
+              "lagrangian-markers": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "eulerian-field": 66,
+              "lagrangian-markers": -45,
+              "intensity": 66
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 58,
+              "resolve-scales": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "modeled-closure": 42,
+              "resolve-scales": 14,
+              "intensity": 42
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 91,
+              "refined-boundary": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "expanded-domain": 66,
+              "refined-boundary": -45,
+              "intensity": 66
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 91,
+              "implicit-advance": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "explicit-advance": 66,
+              "implicit-advance": -45,
+              "intensity": 66
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": 91,
+              "output-error": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-norm": 66,
+              "output-error": -45,
+              "intensity": 66
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 0,
+              "deterministic-quadrature": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "random-samples": 0,
+              "deterministic-quadrature": 0,
+              "intensity": 0
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": 0,
+              "joint-proposal": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-proposal": 0,
+              "joint-proposal": 0,
+              "intensity": 0
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": 0,
+              "dispersed-starts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "single-chain": 0,
+              "dispersed-starts": 0,
+              "intensity": 0
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 0,
+              "replicated-estimates": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "batch-variance": 0,
+              "replicated-estimates": 0,
+              "intensity": 0
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 0,
+              "corrected-targeting": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ordinary-draws": 0,
+              "corrected-targeting": 0,
+              "intensity": 0
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": 0,
+              "independent-streams": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-randomness": 0,
+              "independent-streams": 0,
+              "intensity": 0
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": 0,
+              "precision-target": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "fixed-budget": 0,
+              "precision-target": 0,
+              "intensity": 0
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": 0,
+              "effective-information": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "raw-throughput": 0,
+              "effective-information": 0,
+              "intensity": 0
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 91,
+              "independent-solver": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "analytic-reference": 66,
+              "independent-solver": -45,
+              "intensity": 66
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 91,
+              "system-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "isolated-benchmark": 66,
+              "system-benchmark": -45,
+              "intensity": 66
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": 58,
+              "independent-experiment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "held-out-subset": 42,
+              "independent-experiment": 14,
+              "intensity": 42
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 91,
+              "coupled-sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-sweeps": 66,
+              "coupled-sweep": -45,
+              "intensity": 66
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": 91,
+              "output-stabilization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "residual-tolerance": 66,
+              "output-stabilization": -45,
+              "intensity": 66
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": 58,
+              "decomposed-budget": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "discretization-band": 42,
+              "decomposed-budget": 14,
+              "intensity": 42
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 91,
+              "conditional-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-deployment": 66,
+              "conditional-extension": -45,
+              "intensity": 66
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 91,
+              "model-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "code-first": 66,
+              "model-first": -45,
+              "intensity": 66
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 91,
+              "early-optimization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "baseline-first": 66,
+              "early-optimization": -45,
+              "intensity": 66
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 91,
+              "mixed-precision": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "higher-precision": 66,
+              "mixed-precision": -45,
+              "intensity": 66
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": 58,
+              "between-run-parallelism": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "within-run-decomposition": 42,
+              "between-run-parallelism": 14,
+              "intensity": 42
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 58,
+              "focused-implementation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "common-framework": 42,
+              "focused-implementation": 14,
+              "intensity": 42
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 20,
+              "lean-checkpoints": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "full-checkpoints": 14,
+              "lean-checkpoints": 41,
+              "intensity": 41
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": 91,
+              "qualified-agreement": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "bit-identical-output": 66,
+              "qualified-agreement": -45,
+              "intensity": 66
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 20,
+              "portable-source": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "runnable-snapshot": 14,
+              "portable-source": 41,
+              "intensity": 41
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": -59,
+              "end-to-end-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unit-tests": -42,
+              "end-to-end-cases": 64,
+              "intensity": 64
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": 91,
+              "broad-design": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "focused-grid": 66,
+              "broad-design": -45,
+              "intensity": 66
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 58,
+              "validated-surrogate": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "mechanistic-solver": 42,
+              "validated-surrogate": 14,
+              "intensity": 42
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": 58,
+              "joint-observable-fit": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "selected-feature": 42,
+              "joint-observable-fit": 14,
+              "intensity": 42
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 91,
+              "supported-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stress-cases": 66,
+              "supported-cases": -45,
+              "intensity": 66
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": 91,
+              "ensemble-views": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-views": 66,
+              "ensemble-views": -45,
+              "intensity": 66
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": 91,
+              "candidate-phenomenon": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "within-model-claim": 66,
+              "candidate-phenomenon": -45,
+              "intensity": 66
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": 58,
+              "experimental-targeting": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-substitution": 42,
+              "experimental-targeting": 14,
+              "intensity": 42
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 66,
+              "aggregate-feasibility": -45,
+              "intensity": 66
+            }
+          }
+        }
+      }
+    },
+    "simul-sampler-diagnostician": {
+      "name": "Sampler diagnostician",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type choosing estimators from independent information rather than raw draw counts.",
+      "skin": "simulcapades",
+      "stack": "Sampler diagnostician",
+      "stackKey": "simul-sampler-diagnostician",
+      "date": "2026",
+      "emblem": "images/emblems/simul-sampler-diagnostician.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Sampler diagnostician",
+        "archetype": "Sampler diagnostician",
+        "aboutMe": "I will pay for slower transitions if the resulting estimate has smaller verified uncertainty.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 0,
+              "unstructured-grid": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "structured-grid": 0,
+              "unstructured-grid": 0,
+              "intensity": 0
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 0,
+              "pointwise-accuracy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "flux-balance": 0,
+              "pointwise-accuracy": 0,
+              "intensity": 0
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": 58,
+              "adaptive-resolution": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "uniform-resolution": 45,
+              "adaptive-resolution": 15,
+              "intensity": 45
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": -59,
+              "lagrangian-markers": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "eulerian-field": -45,
+              "lagrangian-markers": 69,
+              "intensity": 69
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 0,
+              "resolve-scales": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "modeled-closure": 0,
+              "resolve-scales": 0,
+              "intensity": 0
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 0,
+              "refined-boundary": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "expanded-domain": 0,
+              "refined-boundary": 0,
+              "intensity": 0
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 0,
+              "implicit-advance": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "explicit-advance": 0,
+              "implicit-advance": 0,
+              "intensity": 0
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": -59,
+              "output-error": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-norm": -45,
+              "output-error": 69,
+              "intensity": 69
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 91,
+              "deterministic-quadrature": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "random-samples": 70,
+              "deterministic-quadrature": -48,
+              "intensity": 70
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": -59,
+              "joint-proposal": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-proposal": -45,
+              "joint-proposal": 69,
+              "intensity": 69
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": -59,
+              "dispersed-starts": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-chain": -45,
+              "dispersed-starts": 69,
+              "intensity": 69
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": -59,
+              "replicated-estimates": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "batch-variance": -45,
+              "replicated-estimates": 69,
+              "intensity": 69
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": -59,
+              "corrected-targeting": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ordinary-draws": -45,
+              "corrected-targeting": 69,
+              "intensity": 69
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": -59,
+              "independent-streams": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-randomness": -45,
+              "independent-streams": 69,
+              "intensity": 69
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": -59,
+              "precision-target": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-budget": -45,
+              "precision-target": 69,
+              "intensity": 69
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": -59,
+              "effective-information": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "raw-throughput": -45,
+              "effective-information": 69,
+              "intensity": 69
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 58,
+              "independent-solver": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "analytic-reference": 45,
+              "independent-solver": 15,
+              "intensity": 45
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 91,
+              "system-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "isolated-benchmark": 70,
+              "system-benchmark": -48,
+              "intensity": 70
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": 58,
+              "independent-experiment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "held-out-subset": 45,
+              "independent-experiment": 15,
+              "intensity": 45
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 20,
+              "coupled-sweep": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "independent-sweeps": 15,
+              "coupled-sweep": 44,
+              "intensity": 44
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": -59,
+              "output-stabilization": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "residual-tolerance": -45,
+              "output-stabilization": 69,
+              "intensity": 69
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": -59,
+              "decomposed-budget": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "discretization-band": -45,
+              "decomposed-budget": 69,
+              "intensity": 69
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 20,
+              "conditional-extension": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "limit-deployment": 15,
+              "conditional-extension": 44,
+              "intensity": 44
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 58,
+              "model-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "code-first": 45,
+              "model-first": 15,
+              "intensity": 45
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 58,
+              "early-optimization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "baseline-first": 45,
+              "early-optimization": 15,
+              "intensity": 45
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 20,
+              "mixed-precision": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "higher-precision": 15,
+              "mixed-precision": 44,
+              "intensity": 44
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": 20,
+              "between-run-parallelism": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "within-run-decomposition": 15,
+              "between-run-parallelism": 44,
+              "intensity": 44
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 58,
+              "focused-implementation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "common-framework": 45,
+              "focused-implementation": 15,
+              "intensity": 45
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 20,
+              "lean-checkpoints": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "full-checkpoints": 15,
+              "lean-checkpoints": 44,
+              "intensity": 44
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": 20,
+              "qualified-agreement": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "bit-identical-output": 15,
+              "qualified-agreement": 44,
+              "intensity": 44
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 58,
+              "portable-source": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "runnable-snapshot": 45,
+              "portable-source": 15,
+              "intensity": 45
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": 91,
+              "end-to-end-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unit-tests": 70,
+              "end-to-end-cases": -48,
+              "intensity": 70
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": -59,
+              "broad-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "focused-grid": -45,
+              "broad-design": 69,
+              "intensity": 69
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 20,
+              "validated-surrogate": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanistic-solver": 15,
+              "validated-surrogate": 44,
+              "intensity": 44
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": -59,
+              "joint-observable-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "selected-feature": -45,
+              "joint-observable-fit": 69,
+              "intensity": 69
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": -59,
+              "supported-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "stress-cases": -45,
+              "supported-cases": 69,
+              "intensity": 69
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": -59,
+              "ensemble-views": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-views": -45,
+              "ensemble-views": 69,
+              "intensity": 69
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": -59,
+              "candidate-phenomenon": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-model-claim": -45,
+              "candidate-phenomenon": 69,
+              "intensity": 69
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": 20,
+              "experimental-targeting": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "conditional-substitution": 15,
+              "experimental-targeting": 44,
+              "intensity": 44
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 70,
+              "aggregate-feasibility": -48,
+              "intensity": 70
+            }
+          }
+        }
+      }
+    },
+    "simul-validation-architect": {
+      "name": "Validation architect",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type assembling physical comparisons across a hierarchy of experiments.",
+      "skin": "simulcapades",
+      "stack": "Validation architect",
+      "stackKey": "simul-validation-architect",
+      "date": "2026",
+      "emblem": "images/emblems/simul-validation-architect.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Validation architect",
+        "archetype": "Validation architect",
+        "aboutMe": "I want to know which claim actually traveled from a verified equation to a measured system.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 20,
+              "unstructured-grid": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "structured-grid": 16,
+              "unstructured-grid": 46,
+              "intensity": 46
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 58,
+              "pointwise-accuracy": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "flux-balance": 46,
+              "pointwise-accuracy": 15,
+              "intensity": 46
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": 20,
+              "adaptive-resolution": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "uniform-resolution": 16,
+              "adaptive-resolution": 46,
+              "intensity": 46
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 58,
+              "lagrangian-markers": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "eulerian-field": 46,
+              "lagrangian-markers": 15,
+              "intensity": 46
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 58,
+              "resolve-scales": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "modeled-closure": 46,
+              "resolve-scales": 15,
+              "intensity": 46
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 20,
+              "refined-boundary": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "expanded-domain": 16,
+              "refined-boundary": 46,
+              "intensity": 46
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 20,
+              "implicit-advance": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "explicit-advance": 16,
+              "implicit-advance": 46,
+              "intensity": 46
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": -59,
+              "output-error": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-norm": -47,
+              "output-error": 71,
+              "intensity": 71
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 58,
+              "deterministic-quadrature": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "random-samples": 46,
+              "deterministic-quadrature": 15,
+              "intensity": 46
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": 58,
+              "joint-proposal": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-proposal": 46,
+              "joint-proposal": 15,
+              "intensity": 46
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": 58,
+              "dispersed-starts": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "single-chain": 46,
+              "dispersed-starts": 15,
+              "intensity": 46
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 20,
+              "replicated-estimates": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "batch-variance": 16,
+              "replicated-estimates": 46,
+              "intensity": 46
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 20,
+              "corrected-targeting": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ordinary-draws": 16,
+              "corrected-targeting": 46,
+              "intensity": 46
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": 58,
+              "independent-streams": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "shared-randomness": 46,
+              "independent-streams": 15,
+              "intensity": 46
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": 20,
+              "precision-target": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "fixed-budget": 16,
+              "precision-target": 46,
+              "intensity": 46
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": 20,
+              "effective-information": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "raw-throughput": 16,
+              "effective-information": 46,
+              "intensity": 46
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 91,
+              "independent-solver": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "analytic-reference": 73,
+              "independent-solver": -50,
+              "intensity": 73
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": -59,
+              "system-benchmark": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "isolated-benchmark": -47,
+              "system-benchmark": 71,
+              "intensity": 71
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": -59,
+              "independent-experiment": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "held-out-subset": -47,
+              "independent-experiment": 71,
+              "intensity": 71
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 91,
+              "coupled-sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-sweeps": 73,
+              "coupled-sweep": -50,
+              "intensity": 73
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": 58,
+              "output-stabilization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "residual-tolerance": 46,
+              "output-stabilization": 15,
+              "intensity": 46
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": -59,
+              "decomposed-budget": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "discretization-band": -47,
+              "decomposed-budget": 71,
+              "intensity": 71
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 91,
+              "conditional-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-deployment": 73,
+              "conditional-extension": -50,
+              "intensity": 73
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": -59,
+              "model-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "code-first": -47,
+              "model-first": 71,
+              "intensity": 71
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 58,
+              "early-optimization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "baseline-first": 46,
+              "early-optimization": 15,
+              "intensity": 46
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 58,
+              "mixed-precision": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "higher-precision": 46,
+              "mixed-precision": 15,
+              "intensity": 46
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": 58,
+              "between-run-parallelism": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "within-run-decomposition": 46,
+              "between-run-parallelism": 15,
+              "intensity": 46
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 58,
+              "focused-implementation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "common-framework": 46,
+              "focused-implementation": 15,
+              "intensity": 46
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 20,
+              "lean-checkpoints": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "full-checkpoints": 16,
+              "lean-checkpoints": 46,
+              "intensity": 46
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": -59,
+              "qualified-agreement": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bit-identical-output": -47,
+              "qualified-agreement": 71,
+              "intensity": 71
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 20,
+              "portable-source": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "runnable-snapshot": 16,
+              "portable-source": 46,
+              "intensity": 46
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": -59,
+              "end-to-end-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unit-tests": -47,
+              "end-to-end-cases": 71,
+              "intensity": 71
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": 20,
+              "broad-design": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "focused-grid": 16,
+              "broad-design": 46,
+              "intensity": 46
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 91,
+              "validated-surrogate": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mechanistic-solver": 73,
+              "validated-surrogate": -50,
+              "intensity": 73
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": -59,
+              "joint-observable-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "selected-feature": -47,
+              "joint-observable-fit": 71,
+              "intensity": 71
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 58,
+              "supported-cases": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "stress-cases": 46,
+              "supported-cases": 15,
+              "intensity": 46
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": -59,
+              "ensemble-views": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-views": -47,
+              "ensemble-views": 71,
+              "intensity": 71
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": -59,
+              "candidate-phenomenon": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-model-claim": -47,
+              "candidate-phenomenon": 71,
+              "intensity": 71
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": -59,
+              "experimental-targeting": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-substitution": -47,
+              "experimental-targeting": 71,
+              "intensity": 71
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 73,
+              "aggregate-feasibility": -50,
+              "intensity": 73
+            }
+          }
+        }
+      }
+    },
+    "simul-throughput-builder": {
+      "name": "Throughput builder",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type making a checked pipeline cover realistic scales.",
+      "skin": "simulcapades",
+      "stack": "Throughput builder",
+      "stackKey": "simul-throughput-builder",
+      "date": "2026",
+      "emblem": "images/emblems/simul-throughput-builder.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Throughput builder",
+        "archetype": "Throughput builder",
+        "aboutMe": "I keep a slow reference, then make the expensive parts fit the machine.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 91,
+              "unstructured-grid": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "structured-grid": 61,
+              "unstructured-grid": -42,
+              "intensity": 61
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 91,
+              "pointwise-accuracy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "flux-balance": 61,
+              "pointwise-accuracy": -42,
+              "intensity": 61
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": -59,
+              "adaptive-resolution": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "uniform-resolution": -40,
+              "adaptive-resolution": 60,
+              "intensity": 60
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 58,
+              "lagrangian-markers": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "eulerian-field": 39,
+              "lagrangian-markers": 13,
+              "intensity": 39
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 91,
+              "resolve-scales": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "modeled-closure": 61,
+              "resolve-scales": -42,
+              "intensity": 61
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": -59,
+              "refined-boundary": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "expanded-domain": -40,
+              "refined-boundary": 60,
+              "intensity": 60
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": -59,
+              "implicit-advance": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "explicit-advance": -40,
+              "implicit-advance": 60,
+              "intensity": 60
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": -59,
+              "output-error": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-norm": -40,
+              "output-error": 60,
+              "intensity": 60
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 91,
+              "deterministic-quadrature": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "random-samples": 61,
+              "deterministic-quadrature": -42,
+              "intensity": 61
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": 20,
+              "joint-proposal": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-proposal": 13,
+              "joint-proposal": 38,
+              "intensity": 38
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": 20,
+              "dispersed-starts": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "single-chain": 13,
+              "dispersed-starts": 38,
+              "intensity": 38
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 58,
+              "replicated-estimates": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "batch-variance": 39,
+              "replicated-estimates": 13,
+              "intensity": 39
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 20,
+              "corrected-targeting": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ordinary-draws": 13,
+              "corrected-targeting": 38,
+              "intensity": 38
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": 20,
+              "independent-streams": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-randomness": 13,
+              "independent-streams": 38,
+              "intensity": 38
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": 58,
+              "precision-target": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fixed-budget": 39,
+              "precision-target": 13,
+              "intensity": 39
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": 20,
+              "effective-information": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "raw-throughput": 13,
+              "effective-information": 38,
+              "intensity": 38
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 20,
+              "independent-solver": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-reference": 13,
+              "independent-solver": 38,
+              "intensity": 38
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 58,
+              "system-benchmark": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "isolated-benchmark": 39,
+              "system-benchmark": 13,
+              "intensity": 39
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": 58,
+              "independent-experiment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "held-out-subset": 39,
+              "independent-experiment": 13,
+              "intensity": 39
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": -59,
+              "coupled-sweep": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "independent-sweeps": -40,
+              "coupled-sweep": 60,
+              "intensity": 60
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": 20,
+              "output-stabilization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "residual-tolerance": 13,
+              "output-stabilization": 38,
+              "intensity": 38
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": 20,
+              "decomposed-budget": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "discretization-band": 13,
+              "decomposed-budget": 38,
+              "intensity": 38
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 20,
+              "conditional-extension": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "limit-deployment": 13,
+              "conditional-extension": 38,
+              "intensity": 38
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 58,
+              "model-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "code-first": 39,
+              "model-first": 13,
+              "intensity": 39
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": -59,
+              "early-optimization": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "baseline-first": -40,
+              "early-optimization": 60,
+              "intensity": 60
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": -59,
+              "mixed-precision": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "higher-precision": -40,
+              "mixed-precision": 60,
+              "intensity": 60
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": 91,
+              "between-run-parallelism": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "within-run-decomposition": 61,
+              "between-run-parallelism": -42,
+              "intensity": 61
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": -59,
+              "focused-implementation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "common-framework": -40,
+              "focused-implementation": 60,
+              "intensity": 60
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 20,
+              "lean-checkpoints": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "full-checkpoints": 13,
+              "lean-checkpoints": 38,
+              "intensity": 38
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": -59,
+              "qualified-agreement": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bit-identical-output": -40,
+              "qualified-agreement": 60,
+              "intensity": 60
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 20,
+              "portable-source": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "runnable-snapshot": 13,
+              "portable-source": 38,
+              "intensity": 38
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": 58,
+              "end-to-end-cases": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "unit-tests": 39,
+              "end-to-end-cases": 13,
+              "intensity": 39
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": -59,
+              "broad-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "focused-grid": -40,
+              "broad-design": 60,
+              "intensity": 60
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": -59,
+              "validated-surrogate": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "mechanistic-solver": -40,
+              "validated-surrogate": 60,
+              "intensity": 60
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": -59,
+              "joint-observable-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "selected-feature": -40,
+              "joint-observable-fit": 60,
+              "intensity": 60
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 20,
+              "supported-cases": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "stress-cases": 13,
+              "supported-cases": 38,
+              "intensity": 38
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": -59,
+              "ensemble-views": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-views": -40,
+              "ensemble-views": 60,
+              "intensity": 60
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": 58,
+              "candidate-phenomenon": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "within-model-claim": 39,
+              "candidate-phenomenon": 13,
+              "intensity": 39
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": 58,
+              "experimental-targeting": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-substitution": 39,
+              "experimental-targeting": 13,
+              "intensity": 39
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 58,
+              "aggregate-feasibility": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "case-diagnostics": 39,
+              "aggregate-feasibility": 13,
+              "intensity": 39
+            }
+          }
+        }
+      }
+    },
+    "simul-reproducibility-maintainer": {
+      "name": "Reproducibility maintainer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type preserving auditable working numerical artifacts.",
+      "skin": "simulcapades",
+      "stack": "Reproducibility maintainer",
+      "stackKey": "simul-reproducibility-maintainer",
+      "date": "2026",
+      "emblem": "images/emblems/simul-reproducibility-maintainer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Reproducibility maintainer",
+        "archetype": "Reproducibility maintainer",
+        "aboutMe": "Someone should be able to rerun the checks after my group changes machines.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 58,
+              "unstructured-grid": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "structured-grid": 44,
+              "unstructured-grid": 14,
+              "intensity": 44
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 58,
+              "pointwise-accuracy": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "flux-balance": 44,
+              "pointwise-accuracy": 14,
+              "intensity": 44
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": 20,
+              "adaptive-resolution": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "uniform-resolution": 15,
+              "adaptive-resolution": 43,
+              "intensity": 43
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 58,
+              "lagrangian-markers": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "eulerian-field": 44,
+              "lagrangian-markers": 14,
+              "intensity": 44
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 58,
+              "resolve-scales": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "modeled-closure": 44,
+              "resolve-scales": 14,
+              "intensity": 44
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 58,
+              "refined-boundary": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "expanded-domain": 44,
+              "refined-boundary": 14,
+              "intensity": 44
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 20,
+              "implicit-advance": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "explicit-advance": 15,
+              "implicit-advance": 43,
+              "intensity": 43
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": 91,
+              "output-error": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-norm": 68,
+              "output-error": -46,
+              "intensity": 68
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 58,
+              "deterministic-quadrature": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "random-samples": 44,
+              "deterministic-quadrature": 14,
+              "intensity": 44
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": 20,
+              "joint-proposal": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "local-proposal": 15,
+              "joint-proposal": 43,
+              "intensity": 43
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": 20,
+              "dispersed-starts": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "single-chain": 15,
+              "dispersed-starts": 43,
+              "intensity": 43
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 58,
+              "replicated-estimates": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "batch-variance": 44,
+              "replicated-estimates": 14,
+              "intensity": 44
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 20,
+              "corrected-targeting": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "ordinary-draws": 15,
+              "corrected-targeting": 43,
+              "intensity": 43
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": 20,
+              "independent-streams": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "shared-randomness": 15,
+              "independent-streams": 43,
+              "intensity": 43
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": 58,
+              "precision-target": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fixed-budget": 44,
+              "precision-target": 14,
+              "intensity": 44
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": 20,
+              "effective-information": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "raw-throughput": 15,
+              "effective-information": 43,
+              "intensity": 43
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 91,
+              "independent-solver": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "analytic-reference": 68,
+              "independent-solver": -46,
+              "intensity": 68
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 91,
+              "system-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "isolated-benchmark": 68,
+              "system-benchmark": -46,
+              "intensity": 68
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": 58,
+              "independent-experiment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "held-out-subset": 44,
+              "independent-experiment": 14,
+              "intensity": 44
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 91,
+              "coupled-sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-sweeps": 68,
+              "coupled-sweep": -46,
+              "intensity": 68
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": 91,
+              "output-stabilization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "residual-tolerance": 68,
+              "output-stabilization": -46,
+              "intensity": 68
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": 20,
+              "decomposed-budget": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "discretization-band": 15,
+              "decomposed-budget": 43,
+              "intensity": 43
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 91,
+              "conditional-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-deployment": 68,
+              "conditional-extension": -46,
+              "intensity": 68
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 58,
+              "model-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "code-first": 44,
+              "model-first": 14,
+              "intensity": 44
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 91,
+              "early-optimization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "baseline-first": 68,
+              "early-optimization": -46,
+              "intensity": 68
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": -59,
+              "mixed-precision": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "higher-precision": -44,
+              "mixed-precision": 67,
+              "intensity": 67
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": 20,
+              "between-run-parallelism": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "within-run-decomposition": 15,
+              "between-run-parallelism": 43,
+              "intensity": 43
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 91,
+              "focused-implementation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "common-framework": 68,
+              "focused-implementation": -46,
+              "intensity": 68
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 91,
+              "lean-checkpoints": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "full-checkpoints": 68,
+              "lean-checkpoints": -46,
+              "intensity": 68
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": -59,
+              "qualified-agreement": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bit-identical-output": -44,
+              "qualified-agreement": 67,
+              "intensity": 67
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": -59,
+              "portable-source": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "runnable-snapshot": -44,
+              "portable-source": 67,
+              "intensity": 67
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": -59,
+              "end-to-end-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unit-tests": -44,
+              "end-to-end-cases": 67,
+              "intensity": 67
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": 58,
+              "broad-design": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "focused-grid": 44,
+              "broad-design": 14,
+              "intensity": 44
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 20,
+              "validated-surrogate": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "mechanistic-solver": 15,
+              "validated-surrogate": 43,
+              "intensity": 43
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": 58,
+              "joint-observable-fit": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "selected-feature": 44,
+              "joint-observable-fit": 14,
+              "intensity": 44
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 20,
+              "supported-cases": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "stress-cases": 15,
+              "supported-cases": 43,
+              "intensity": 43
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": 91,
+              "ensemble-views": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-views": 68,
+              "ensemble-views": -46,
+              "intensity": 68
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": 20,
+              "candidate-phenomenon": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "within-model-claim": 15,
+              "candidate-phenomenon": 43,
+              "intensity": 43
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": 58,
+              "experimental-targeting": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-substitution": 44,
+              "experimental-targeting": 14,
+              "intensity": 44
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 68,
+              "aggregate-feasibility": -46,
+              "intensity": 68
+            }
+          }
+        }
+      }
+    },
+    "simul-mechanism-explorer": {
+      "name": "Mechanism explorer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type using numerical experiments to expose unexpected causes and suggest physical measurements.",
+      "skin": "simulcapades",
+      "stack": "Mechanism explorer",
+      "stackKey": "simul-mechanism-explorer",
+      "date": "2026",
+      "emblem": "images/emblems/simul-mechanism-explorer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Mechanism explorer",
+        "archetype": "Mechanism explorer",
+        "aboutMe": "I use computation to find the experiment where plausible mechanisms give different results.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 20,
+              "unstructured-grid": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "structured-grid": 17,
+              "unstructured-grid": 48,
+              "intensity": 48
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 91,
+              "pointwise-accuracy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "flux-balance": 76,
+              "pointwise-accuracy": -52,
+              "intensity": 76
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": -59,
+              "adaptive-resolution": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "uniform-resolution": -50,
+              "adaptive-resolution": 75,
+              "intensity": 75
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": -59,
+              "lagrangian-markers": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "eulerian-field": -50,
+              "lagrangian-markers": 75,
+              "intensity": 75
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": -59,
+              "resolve-scales": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "modeled-closure": -50,
+              "resolve-scales": 75,
+              "intensity": 75
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 58,
+              "refined-boundary": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "expanded-domain": 49,
+              "refined-boundary": 16,
+              "intensity": 49
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 20,
+              "implicit-advance": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "explicit-advance": 17,
+              "implicit-advance": 48,
+              "intensity": 48
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": 91,
+              "output-error": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-norm": 76,
+              "output-error": -52,
+              "intensity": 76
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 58,
+              "deterministic-quadrature": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "random-samples": 49,
+              "deterministic-quadrature": 16,
+              "intensity": 49
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": -59,
+              "joint-proposal": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-proposal": -50,
+              "joint-proposal": 75,
+              "intensity": 75
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": -59,
+              "dispersed-starts": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-chain": -50,
+              "dispersed-starts": 75,
+              "intensity": 75
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 58,
+              "replicated-estimates": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "batch-variance": 49,
+              "replicated-estimates": 16,
+              "intensity": 49
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 91,
+              "corrected-targeting": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "ordinary-draws": 76,
+              "corrected-targeting": -52,
+              "intensity": 76
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": -59,
+              "independent-streams": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-randomness": -50,
+              "independent-streams": 75,
+              "intensity": 75
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": -59,
+              "precision-target": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-budget": -50,
+              "precision-target": 75,
+              "intensity": 75
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": -59,
+              "effective-information": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "raw-throughput": -50,
+              "effective-information": 75,
+              "intensity": 75
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 20,
+              "independent-solver": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-reference": 17,
+              "independent-solver": 48,
+              "intensity": 48
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 91,
+              "system-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "isolated-benchmark": 76,
+              "system-benchmark": -52,
+              "intensity": 76
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": -59,
+              "independent-experiment": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "held-out-subset": -50,
+              "independent-experiment": 75,
+              "intensity": 75
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 91,
+              "coupled-sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-sweeps": 76,
+              "coupled-sweep": -52,
+              "intensity": 76
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": -59,
+              "output-stabilization": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "residual-tolerance": -50,
+              "output-stabilization": 75,
+              "intensity": 75
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": -59,
+              "decomposed-budget": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "discretization-band": -50,
+              "decomposed-budget": 75,
+              "intensity": 75
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": -59,
+              "conditional-extension": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "limit-deployment": -50,
+              "conditional-extension": 75,
+              "intensity": 75
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": -59,
+              "model-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "code-first": -50,
+              "model-first": 75,
+              "intensity": 75
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 58,
+              "early-optimization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "baseline-first": 49,
+              "early-optimization": 16,
+              "intensity": 49
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 20,
+              "mixed-precision": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "higher-precision": 17,
+              "mixed-precision": 48,
+              "intensity": 48
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": -59,
+              "between-run-parallelism": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-run-decomposition": -50,
+              "between-run-parallelism": 75,
+              "intensity": 75
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 20,
+              "focused-implementation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "common-framework": 17,
+              "focused-implementation": 48,
+              "intensity": 48
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 91,
+              "lean-checkpoints": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "full-checkpoints": 76,
+              "lean-checkpoints": -52,
+              "intensity": 76
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": 20,
+              "qualified-agreement": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "bit-identical-output": 17,
+              "qualified-agreement": 48,
+              "intensity": 48
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 58,
+              "portable-source": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "runnable-snapshot": 49,
+              "portable-source": 16,
+              "intensity": 49
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": -59,
+              "end-to-end-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unit-tests": -50,
+              "end-to-end-cases": 75,
+              "intensity": 75
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": -59,
+              "broad-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "focused-grid": -50,
+              "broad-design": 75,
+              "intensity": 75
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 91,
+              "validated-surrogate": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "mechanistic-solver": 76,
+              "validated-surrogate": -52,
+              "intensity": 76
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": -59,
+              "joint-observable-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "selected-feature": -50,
+              "joint-observable-fit": 75,
+              "intensity": 75
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 91,
+              "supported-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stress-cases": 76,
+              "supported-cases": -52,
+              "intensity": 76
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": 91,
+              "ensemble-views": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-views": 76,
+              "ensemble-views": -52,
+              "intensity": 76
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": -59,
+              "candidate-phenomenon": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-model-claim": -50,
+              "candidate-phenomenon": 75,
+              "intensity": 75
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": -59,
+              "experimental-targeting": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-substitution": -50,
+              "experimental-targeting": 75,
+              "intensity": 75
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": -59,
+              "aggregate-feasibility": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "case-diagnostics": -50,
+              "aggregate-feasibility": 75,
+              "intensity": 75
+            }
+          }
+        }
+      }
+    },
+    "simul-mika-on-the-coarse-mesh": {
+      "name": "Mika on the coarse mesh",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional student comparing transport across a sharp interface on a laptop.",
+      "skin": "simulcapades",
+      "stack": "Mika on the coarse mesh",
+      "stackKey": "simul-mika-on-the-coarse-mesh",
+      "date": "2026",
+      "emblem": "images/emblems/simul-mika-on-the-coarse-mesh.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Mika on the coarse mesh",
+        "archetype": "",
+        "aboutMe": "I can afford only a few runs, so I choose the budget check and a small exact case.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 91,
+              "unstructured-grid": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "structured-grid": 62,
+              "unstructured-grid": -42,
+              "intensity": 62
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 91,
+              "pointwise-accuracy": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "flux-balance": 62,
+              "pointwise-accuracy": -42,
+              "intensity": 62
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": 58,
+              "adaptive-resolution": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "uniform-resolution": 39,
+              "adaptive-resolution": 13,
+              "intensity": 39
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 91,
+              "lagrangian-markers": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "eulerian-field": 62,
+              "lagrangian-markers": -42,
+              "intensity": 62
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 58,
+              "resolve-scales": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "modeled-closure": 39,
+              "resolve-scales": 13,
+              "intensity": 39
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": 20,
+              "refined-boundary": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "expanded-domain": 14,
+              "refined-boundary": 39,
+              "intensity": 39
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 91,
+              "implicit-advance": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "explicit-advance": 62,
+              "implicit-advance": -42,
+              "intensity": 62
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": 91,
+              "output-error": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-norm": 62,
+              "output-error": -42,
+              "intensity": 62
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 91,
+              "deterministic-quadrature": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "random-samples": 62,
+              "deterministic-quadrature": -42,
+              "intensity": 62
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": 58,
+              "joint-proposal": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-proposal": 39,
+              "joint-proposal": 13,
+              "intensity": 39
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": 0,
+              "dispersed-starts": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "single-chain": 0,
+              "dispersed-starts": 0,
+              "intensity": 0
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": 0,
+              "replicated-estimates": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "batch-variance": 0,
+              "replicated-estimates": 0,
+              "intensity": 0
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": 0,
+              "corrected-targeting": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "ordinary-draws": 0,
+              "corrected-targeting": 0,
+              "intensity": 0
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": 91,
+              "independent-streams": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "shared-randomness": 62,
+              "independent-streams": -42,
+              "intensity": 62
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": 58,
+              "precision-target": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "fixed-budget": 39,
+              "precision-target": 13,
+              "intensity": 39
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": 58,
+              "effective-information": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "raw-throughput": 39,
+              "effective-information": 13,
+              "intensity": 39
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 91,
+              "independent-solver": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "analytic-reference": 62,
+              "independent-solver": -42,
+              "intensity": 62
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": 91,
+              "system-benchmark": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "isolated-benchmark": 62,
+              "system-benchmark": -42,
+              "intensity": 62
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": 58,
+              "independent-experiment": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "held-out-subset": 39,
+              "independent-experiment": 13,
+              "intensity": 39
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 91,
+              "coupled-sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-sweeps": 62,
+              "coupled-sweep": -42,
+              "intensity": 62
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": 91,
+              "output-stabilization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "residual-tolerance": 62,
+              "output-stabilization": -42,
+              "intensity": 62
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": 58,
+              "decomposed-budget": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "discretization-band": 39,
+              "decomposed-budget": 13,
+              "intensity": 39
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 91,
+              "conditional-extension": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "limit-deployment": 62,
+              "conditional-extension": -42,
+              "intensity": 62
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 58,
+              "model-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "code-first": 39,
+              "model-first": 13,
+              "intensity": 39
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 91,
+              "early-optimization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "baseline-first": 62,
+              "early-optimization": -42,
+              "intensity": 62
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 91,
+              "mixed-precision": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "higher-precision": 62,
+              "mixed-precision": -42,
+              "intensity": 62
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": -59,
+              "between-run-parallelism": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-run-decomposition": -40,
+              "between-run-parallelism": 61,
+              "intensity": 61
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 20,
+              "focused-implementation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "common-framework": 14,
+              "focused-implementation": 39,
+              "intensity": 39
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 58,
+              "lean-checkpoints": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "full-checkpoints": 39,
+              "lean-checkpoints": 13,
+              "intensity": 39
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": 58,
+              "qualified-agreement": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "bit-identical-output": 39,
+              "qualified-agreement": 13,
+              "intensity": 39
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": 20,
+              "portable-source": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "runnable-snapshot": 14,
+              "portable-source": 39,
+              "intensity": 39
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": 91,
+              "end-to-end-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "unit-tests": 62,
+              "end-to-end-cases": -42,
+              "intensity": 62
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": 91,
+              "broad-design": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "focused-grid": 62,
+              "broad-design": -42,
+              "intensity": 62
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": 58,
+              "validated-surrogate": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "mechanistic-solver": 39,
+              "validated-surrogate": 13,
+              "intensity": 39
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": 91,
+              "joint-observable-fit": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "selected-feature": 62,
+              "joint-observable-fit": -42,
+              "intensity": 62
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 91,
+              "supported-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stress-cases": 62,
+              "supported-cases": -42,
+              "intensity": 62
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": 58,
+              "ensemble-views": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "field-views": 39,
+              "ensemble-views": 13,
+              "intensity": 39
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": 91,
+              "candidate-phenomenon": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "within-model-claim": 62,
+              "candidate-phenomenon": -42,
+              "intensity": 62
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": 58,
+              "experimental-targeting": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "conditional-substitution": 39,
+              "experimental-targeting": 13,
+              "intensity": 39
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 62,
+              "aggregate-feasibility": -42,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    },
+    "simul-ada-at-the-shared-cluster": {
+      "name": "Ada at the shared cluster",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional analyst commissioning an ensemble after prior single-run agreement.",
+      "skin": "simulcapades",
+      "stack": "Ada at the shared cluster",
+      "stackKey": "simul-ada-at-the-shared-cluster",
+      "date": "2026",
+      "emblem": "images/emblems/simul-ada-at-the-shared-cluster.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Ada at the shared cluster",
+        "archetype": "",
+        "aboutMe": "I can spread independent cases across machines and check whether our old agreement was accidental.",
+        "skin": "simulcapades",
+        "ratings": {
+          "simul0001": {
+            "advocacy": {
+              "structured-grid": 58,
+              "unstructured-grid": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "structured-grid": 45,
+              "unstructured-grid": 15,
+              "intensity": 45
+            }
+          },
+          "simul0002": {
+            "advocacy": {
+              "flux-balance": 20,
+              "pointwise-accuracy": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "flux-balance": 16,
+              "pointwise-accuracy": 44,
+              "intensity": 44
+            }
+          },
+          "simul0003": {
+            "advocacy": {
+              "uniform-resolution": -59,
+              "adaptive-resolution": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "uniform-resolution": -46,
+              "adaptive-resolution": 69,
+              "intensity": 69
+            }
+          },
+          "simul0004": {
+            "advocacy": {
+              "eulerian-field": 20,
+              "lagrangian-markers": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "eulerian-field": 16,
+              "lagrangian-markers": 44,
+              "intensity": 44
+            }
+          },
+          "simul0005": {
+            "advocacy": {
+              "modeled-closure": 91,
+              "resolve-scales": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "modeled-closure": 71,
+              "resolve-scales": -48,
+              "intensity": 71
+            }
+          },
+          "simul0006": {
+            "advocacy": {
+              "expanded-domain": -59,
+              "refined-boundary": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "expanded-domain": -46,
+              "refined-boundary": 69,
+              "intensity": 69
+            }
+          },
+          "simul0007": {
+            "advocacy": {
+              "explicit-advance": 58,
+              "implicit-advance": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "explicit-advance": 45,
+              "implicit-advance": 15,
+              "intensity": 45
+            }
+          },
+          "simul0008": {
+            "advocacy": {
+              "field-norm": -59,
+              "output-error": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-norm": -46,
+              "output-error": 69,
+              "intensity": 69
+            }
+          },
+          "simul0009": {
+            "advocacy": {
+              "random-samples": 91,
+              "deterministic-quadrature": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "random-samples": 71,
+              "deterministic-quadrature": -48,
+              "intensity": 71
+            }
+          },
+          "simul0010": {
+            "advocacy": {
+              "local-proposal": -59,
+              "joint-proposal": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-proposal": -46,
+              "joint-proposal": 69,
+              "intensity": 69
+            }
+          },
+          "simul0011": {
+            "advocacy": {
+              "single-chain": -59,
+              "dispersed-starts": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "single-chain": -46,
+              "dispersed-starts": 69,
+              "intensity": 69
+            }
+          },
+          "simul0012": {
+            "advocacy": {
+              "batch-variance": -59,
+              "replicated-estimates": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "batch-variance": -46,
+              "replicated-estimates": 69,
+              "intensity": 69
+            }
+          },
+          "simul0013": {
+            "advocacy": {
+              "ordinary-draws": -59,
+              "corrected-targeting": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "ordinary-draws": -46,
+              "corrected-targeting": 69,
+              "intensity": 69
+            }
+          },
+          "simul0014": {
+            "advocacy": {
+              "shared-randomness": -59,
+              "independent-streams": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "shared-randomness": -46,
+              "independent-streams": 69,
+              "intensity": 69
+            }
+          },
+          "simul0015": {
+            "advocacy": {
+              "fixed-budget": -59,
+              "precision-target": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "fixed-budget": -46,
+              "precision-target": 69,
+              "intensity": 69
+            }
+          },
+          "simul0016": {
+            "advocacy": {
+              "raw-throughput": -59,
+              "effective-information": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "raw-throughput": -46,
+              "effective-information": 69,
+              "intensity": 69
+            }
+          },
+          "simul0017": {
+            "advocacy": {
+              "analytic-reference": 20,
+              "independent-solver": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-reference": 16,
+              "independent-solver": 44,
+              "intensity": 44
+            }
+          },
+          "simul0018": {
+            "advocacy": {
+              "isolated-benchmark": -59,
+              "system-benchmark": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "isolated-benchmark": -46,
+              "system-benchmark": 69,
+              "intensity": 69
+            }
+          },
+          "simul0019": {
+            "advocacy": {
+              "held-out-subset": -59,
+              "independent-experiment": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "held-out-subset": -46,
+              "independent-experiment": 69,
+              "intensity": 69
+            }
+          },
+          "simul0020": {
+            "advocacy": {
+              "independent-sweeps": 58,
+              "coupled-sweep": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "independent-sweeps": 45,
+              "coupled-sweep": 15,
+              "intensity": 45
+            }
+          },
+          "simul0021": {
+            "advocacy": {
+              "residual-tolerance": -59,
+              "output-stabilization": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "residual-tolerance": -46,
+              "output-stabilization": 69,
+              "intensity": 69
+            }
+          },
+          "simul0022": {
+            "advocacy": {
+              "discretization-band": -59,
+              "decomposed-budget": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "discretization-band": -46,
+              "decomposed-budget": 69,
+              "intensity": 69
+            }
+          },
+          "simul0023": {
+            "advocacy": {
+              "limit-deployment": 20,
+              "conditional-extension": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "limit-deployment": 16,
+              "conditional-extension": 44,
+              "intensity": 44
+            }
+          },
+          "simul0024": {
+            "advocacy": {
+              "code-first": 20,
+              "model-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "code-first": 16,
+              "model-first": 44,
+              "intensity": 44
+            }
+          },
+          "simul0025": {
+            "advocacy": {
+              "baseline-first": 20,
+              "early-optimization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "baseline-first": 16,
+              "early-optimization": 44,
+              "intensity": 44
+            }
+          },
+          "simul0026": {
+            "advocacy": {
+              "higher-precision": 20,
+              "mixed-precision": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "higher-precision": 16,
+              "mixed-precision": 44,
+              "intensity": 44
+            }
+          },
+          "simul0027": {
+            "advocacy": {
+              "within-run-decomposition": -59,
+              "between-run-parallelism": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-run-decomposition": -46,
+              "between-run-parallelism": 69,
+              "intensity": 69
+            }
+          },
+          "simul0028": {
+            "advocacy": {
+              "common-framework": 91,
+              "focused-implementation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "common-framework": 71,
+              "focused-implementation": -48,
+              "intensity": 71
+            }
+          },
+          "simul0029": {
+            "advocacy": {
+              "full-checkpoints": 20,
+              "lean-checkpoints": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "full-checkpoints": 16,
+              "lean-checkpoints": 44,
+              "intensity": 44
+            }
+          },
+          "simul0030": {
+            "advocacy": {
+              "bit-identical-output": -59,
+              "qualified-agreement": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "bit-identical-output": -46,
+              "qualified-agreement": 69,
+              "intensity": 69
+            }
+          },
+          "simul0031": {
+            "advocacy": {
+              "runnable-snapshot": -59,
+              "portable-source": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "runnable-snapshot": -46,
+              "portable-source": 69,
+              "intensity": 69
+            }
+          },
+          "simul0032": {
+            "advocacy": {
+              "unit-tests": -59,
+              "end-to-end-cases": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "unit-tests": -46,
+              "end-to-end-cases": 69,
+              "intensity": 69
+            }
+          },
+          "simul0033": {
+            "advocacy": {
+              "focused-grid": -59,
+              "broad-design": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "focused-grid": -46,
+              "broad-design": 69,
+              "intensity": 69
+            }
+          },
+          "simul0034": {
+            "advocacy": {
+              "mechanistic-solver": -59,
+              "validated-surrogate": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "mechanistic-solver": -46,
+              "validated-surrogate": 69,
+              "intensity": 69
+            }
+          },
+          "simul0035": {
+            "advocacy": {
+              "selected-feature": -59,
+              "joint-observable-fit": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "selected-feature": -46,
+              "joint-observable-fit": 69,
+              "intensity": 69
+            }
+          },
+          "simul0036": {
+            "advocacy": {
+              "stress-cases": 91,
+              "supported-cases": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stress-cases": 71,
+              "supported-cases": -48,
+              "intensity": 71
+            }
+          },
+          "simul0037": {
+            "advocacy": {
+              "field-views": -59,
+              "ensemble-views": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-views": -46,
+              "ensemble-views": 69,
+              "intensity": 69
+            }
+          },
+          "simul0038": {
+            "advocacy": {
+              "within-model-claim": -59,
+              "candidate-phenomenon": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "within-model-claim": -46,
+              "candidate-phenomenon": 69,
+              "intensity": 69
+            }
+          },
+          "simul0039": {
+            "advocacy": {
+              "conditional-substitution": -59,
+              "experimental-targeting": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-substitution": -46,
+              "experimental-targeting": 69,
+              "intensity": 69
+            }
+          },
+          "simul0040": {
+            "advocacy": {
+              "case-diagnostics": 91,
+              "aggregate-feasibility": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "case-diagnostics": 71,
+              "aggregate-feasibility": -48,
+              "intensity": 71
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a discussion about the assumptions and verification of a virtual experiment.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a discussion about the assumptions and verification of a virtual experiment using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

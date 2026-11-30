@@ -1,0 +1,5473 @@
+{
+  "name": "Fastcapades",
+  "skin": "fastcapades",
+  "domain": "Fasting as practice, physiology and religious observance",
+  "meter": "priority",
+  "about": "Explore the goals, interpretations, constraints and evidence behind decisions about fasting and observance.",
+  "categories": [
+    {
+      "id": "cat-purpose-and-identity",
+      "name": "Purpose and identity",
+      "topics": [
+        {
+          "id": "fast0001",
+          "name": "First reason to discuss fasting",
+          "question": "Which goal should lead when someone raises fasting in a mixed group?",
+          "poles": [
+            {
+              "key": "observance",
+              "label": "Observance (shared or personal meaning)"
+            },
+            {
+              "key": "health-question",
+              "label": "Health question (defined outcome)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which goal should lead when someone raises fasting in a mixed group?",
+            "poles": [
+              {
+                "label": "Observance (shared or personal meaning)",
+                "text": "Start with the practice’s religious, moral or reflective significance."
+              },
+              {
+                "label": "Health question (defined outcome)",
+                "text": "Identify the specific claimed physiological or well-being outcome and its comparator."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0001",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0002",
+          "name": "Ritual intention",
+          "question": "Should a discussion of ritual success emphasize inward orientation or participation in a shared form?",
+          "poles": [
+            {
+              "key": "inward-intention",
+              "label": "Inward intention (private orientation)"
+            },
+            {
+              "key": "shared-form",
+              "label": "Shared form (common ritual)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a discussion of ritual success emphasize inward orientation or participation in a shared form?",
+            "poles": [
+              {
+                "label": "Inward intention (private orientation)",
+                "text": "Prioritize what the person understands themself to be doing."
+              },
+              {
+                "label": "Shared form (common ritual)",
+                "text": "Prioritize recognizable participation in a practice a community sustains together."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0002",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0003",
+          "name": "Meaning across traditions",
+          "question": "How should a comparison of fasting observances be organized?",
+          "poles": [
+            {
+              "key": "tradition-first",
+              "label": "Tradition first (specific meanings)"
+            },
+            {
+              "key": "common-themes-first",
+              "label": "Common themes first (bounded comparison)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a comparison of fasting observances be organized?",
+            "poles": [
+              {
+                "label": "Tradition first (specific meanings)",
+                "text": "Describe each observance using its distinct history and commitments before comparing."
+              },
+              {
+                "label": "Common themes first (bounded comparison)",
+                "text": "Start with shared questions such as repentance, reflection or solidarity, then describe differences."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0003",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0004",
+          "name": "Identity and action",
+          "question": "Should map users frame fasting as a named identity or a situated action?",
+          "poles": [
+            {
+              "key": "identity-vocabulary",
+              "label": "Identity vocabulary (durable commitments)"
+            },
+            {
+              "key": "situational-vocabulary",
+              "label": "Situational vocabulary (specific occasion)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should map users frame fasting as a named identity or a situated action?",
+            "poles": [
+              {
+                "label": "Identity vocabulary (durable commitments)",
+                "text": "Use a self-chosen label when it names enduring belonging or commitment."
+              },
+              {
+                "label": "Situational vocabulary (specific occasion)",
+                "text": "Describe purpose and occasion without requiring a standing label."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0004",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0005",
+          "name": "Ordinary practice and exceptional period",
+          "question": "Should a one-off observance be interpreted by routine habits or by its exceptional character?",
+          "poles": [
+            {
+              "key": "routine-lens",
+              "label": "Routine lens (continuity)"
+            },
+            {
+              "key": "exceptional-lens",
+              "label": "Exceptional lens (deliberate interruption)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a one-off observance be interpreted by routine habits or by its exceptional character?",
+            "poles": [
+              {
+                "label": "Routine lens (continuity)",
+                "text": "Interpret the observance against the person’s ordinary routines and responsibilities."
+              },
+              {
+                "label": "Exceptional lens (deliberate interruption)",
+                "text": "Begin with why this period is set apart."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0005",
+          "archetype": "fast-calendar-observer"
+        }
+      ]
+    },
+    {
+      "id": "cat-tradition-and-accommodation",
+      "name": "Tradition and accommodation",
+      "topics": [
+        {
+          "id": "fast0006",
+          "name": "Shared timing",
+          "question": "Should an organizer emphasize synchronized participation or flexible forms of inclusion?",
+          "poles": [
+            {
+              "key": "synchronized-timing",
+              "label": "Synchronized timing (shared anchor)"
+            },
+            {
+              "key": "flexible-forms",
+              "label": "Flexible forms (multiple entry points)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an organizer emphasize synchronized participation or flexible forms of inclusion?",
+            "poles": [
+              {
+                "label": "Synchronized timing (shared anchor)",
+                "text": "Offer a shared point of participation aligned with the observance."
+              },
+              {
+                "label": "Flexible forms (multiple entry points)",
+                "text": "Offer different ways to connect at times that people can manage."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0006",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0007",
+          "name": "Explaining exemptions",
+          "question": "Should a host lead with general information or confidential individual conversation?",
+          "poles": [
+            {
+              "key": "general-information",
+              "label": "General information (public defaults)"
+            },
+            {
+              "key": "private-conversation",
+              "label": "Private conversation (individual arrangement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a host lead with general information or confidential individual conversation?",
+            "poles": [
+              {
+                "label": "General information (public defaults)",
+                "text": "Share an inclusion policy covering different choices without asking who qualifies."
+              },
+              {
+                "label": "Private conversation (individual arrangement)",
+                "text": "Offer a confidential route for people who request an accommodation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0007",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0008",
+          "name": "Ritual accompaniment",
+          "question": "Should non-fasting activities have a central or supporting place in a group observance?",
+          "poles": [
+            {
+              "key": "center-accompaniment",
+              "label": "Center accompaniment (alternative participation)"
+            },
+            {
+              "key": "support-the-core",
+              "label": "Support the core (preserve stated emphasis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should non-fasting activities have a central or supporting place in a group observance?",
+            "poles": [
+              {
+                "label": "Center accompaniment (alternative participation)",
+                "text": "Foreground reflection, service or shared non-dietary activity as meaningful parts of the occasion."
+              },
+              {
+                "label": "Support the core (preserve stated emphasis)",
+                "text": "Keep accompanying activities visible while respecting the rite’s stated central action."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0008",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0009",
+          "name": "Invitation wording",
+          "question": "Should a public invitation name the tradition explicitly or emphasize shared hospitality?",
+          "poles": [
+            {
+              "key": "tradition-named",
+              "label": "Tradition named (context up front)"
+            },
+            {
+              "key": "hospitality-first",
+              "label": "Hospitality first (access up front)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a public invitation name the tradition explicitly or emphasize shared hospitality?",
+            "poles": [
+              {
+                "label": "Tradition named (context up front)",
+                "text": "Name the tradition and briefly state what people are invited to join."
+              },
+              {
+                "label": "Hospitality first (access up front)",
+                "text": "Lead with what a newcomer can comfortably do, then describe the tradition."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0009",
+          "archetype": "fast-calendar-observer"
+        },
+        {
+          "id": "fast0010",
+          "name": "Religious authority and personal circumstance",
+          "question": "What should lead when a participant asks how collective norms relate to their situation?",
+          "poles": [
+            {
+              "key": "tradition-context",
+              "label": "Tradition context (norm interpretation)"
+            },
+            {
+              "key": "personal-circumstance",
+              "label": "Personal circumstance (situated agency)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should lead when a participant asks how collective norms relate to their situation?",
+            "poles": [
+              {
+                "label": "Tradition context (norm interpretation)",
+                "text": "Begin by clarifying what the participant’s own tradition recognizes and who can explain it."
+              },
+              {
+                "label": "Personal circumstance (situated agency)",
+                "text": "Begin with the participant’s circumstances, preferences and choice about guidance."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0010",
+          "archetype": "fast-calendar-observer"
+        }
+      ]
+    },
+    {
+      "id": "cat-routine-and-logistics",
+      "name": "Routine and logistics",
+      "topics": [
+        {
+          "id": "fast0011",
+          "name": "Calendar and workload",
+          "question": "Should event scheduling prioritize the established timetable or adjust around varied responsibilities?",
+          "poles": [
+            {
+              "key": "stable-timetable",
+              "label": "Stable timetable (predictability)"
+            },
+            {
+              "key": "adjustable-timetable",
+              "label": "Adjustable timetable (responsibility fit)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should event scheduling prioritize the established timetable or adjust around varied responsibilities?",
+            "poles": [
+              {
+                "label": "Stable timetable (predictability)",
+                "text": "Keep a known timetable and make participation flexible."
+              },
+              {
+                "label": "Adjustable timetable (responsibility fit)",
+                "text": "Make substantive scheduling changes after learning when people can participate."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0011",
+          "archetype": "fast-feasibility-planner"
+        },
+        {
+          "id": "fast0012",
+          "name": "Social planning",
+          "question": "Should an event center a shared meal or include equal-status roles around it?",
+          "poles": [
+            {
+              "key": "shared-meal",
+              "label": "Shared meal (communal anchor)"
+            },
+            {
+              "key": "multiple-roles",
+              "label": "Multiple roles (flexible belonging)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an event center a shared meal or include equal-status roles around it?",
+            "poles": [
+              {
+                "label": "Shared meal (communal anchor)",
+                "text": "Give the shared meal a central, clearly described place."
+              },
+              {
+                "label": "Multiple roles (flexible belonging)",
+                "text": "Design meaningful participation regardless of meal choices."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0012",
+          "archetype": "fast-feasibility-planner"
+        },
+        {
+          "id": "fast0013",
+          "name": "Routine conflict",
+          "question": "When considering any optional routine, should compatibility or consistency guide the conversation?",
+          "poles": [
+            {
+              "key": "compatibility",
+              "label": "Compatibility (fit first)"
+            },
+            {
+              "key": "consistency",
+              "label": "Consistency (stable pattern)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When considering any optional routine, should compatibility or consistency guide the conversation?",
+            "poles": [
+              {
+                "label": "Compatibility (fit first)",
+                "text": "Begin by considering what the person’s ordinary commitments can sustain."
+              },
+              {
+                "label": "Consistency (stable pattern)",
+                "text": "Prefer a predictable pattern where the person can safely and freely maintain it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0013",
+          "archetype": "fast-feasibility-planner"
+        },
+        {
+          "id": "fast0014",
+          "name": "Disclosing routines",
+          "question": "Should shared planning invite personal routine details or ask only about practical needs?",
+          "poles": [
+            {
+              "key": "optional-detail",
+              "label": "Optional detail (context shared voluntarily)"
+            },
+            {
+              "key": "practical-needs",
+              "label": "Practical needs (minimum disclosure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should shared planning invite personal routine details or ask only about practical needs?",
+            "poles": [
+              {
+                "label": "Optional detail (context shared voluntarily)",
+                "text": "Make room for people who wish to explain their practices."
+              },
+              {
+                "label": "Practical needs (minimum disclosure)",
+                "text": "Ask what arrangement would help without requesting reasons."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0014",
+          "archetype": "fast-feasibility-planner"
+        },
+        {
+          "id": "fast0015",
+          "name": "Changes in plan",
+          "question": "Should organizers advertise fallback choices up front or communicate changes individually?",
+          "poles": [
+            {
+              "key": "public-alternatives",
+              "label": "Public alternatives (normalized fallback)"
+            },
+            {
+              "key": "private-alternatives",
+              "label": "Private alternatives (tailored fallback)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should organizers advertise fallback choices up front or communicate changes individually?",
+            "poles": [
+              {
+                "label": "Public alternatives (normalized fallback)",
+                "text": "Announce standard alternatives to all participants."
+              },
+              {
+                "label": "Private alternatives (tailored fallback)",
+                "text": "Offer confidential ways to adjust plans when a person asks."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0015",
+          "archetype": "fast-feasibility-planner"
+        }
+      ]
+    },
+    {
+      "id": "cat-mechanisms-and-endpoints",
+      "name": "Mechanisms and endpoints",
+      "topics": [
+        {
+          "id": "fast0016",
+          "name": "Interpreting timing effects",
+          "question": "Should a health claim be framed first as a timing hypothesis or as an intake hypothesis?",
+          "poles": [
+            {
+              "key": "timing-hypothesis",
+              "label": "Timing hypothesis (schedule contribution)"
+            },
+            {
+              "key": "intake-hypothesis",
+              "label": "Intake hypothesis (overall exposure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a health claim be framed first as a timing hypothesis or as an intake hypothesis?",
+            "poles": [
+              {
+                "label": "Timing hypothesis (schedule contribution)",
+                "text": "Ask whether timing has an effect under a comparable intake contrast."
+              },
+              {
+                "label": "Intake hypothesis (overall exposure)",
+                "text": "Begin with whether observed outcomes reflect differences in intake or the comparison group."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0016",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0017",
+          "name": "Biomarkers and outcomes",
+          "question": "What should lead a public summary of fasting research?",
+          "poles": [
+            {
+              "key": "measured-marker",
+              "label": "Measured marker (mechanism clue)"
+            },
+            {
+              "key": "participant-outcome",
+              "label": "Participant outcome (lived consequence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should lead a public summary of fasting research?",
+            "poles": [
+              {
+                "label": "Measured marker (mechanism clue)",
+                "text": "Summarize a defined laboratory measure when the question concerns physiology."
+              },
+              {
+                "label": "Participant outcome (lived consequence)",
+                "text": "Lead with outcomes people experience and the uncertainty around them."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0017",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0018",
+          "name": "Scale weight and other outcomes",
+          "question": "Should weight change lead or should a broader outcome set lead?",
+          "poles": [
+            {
+              "key": "weight-endpoint",
+              "label": "Weight endpoint (defined question)"
+            },
+            {
+              "key": "broader-endpoints",
+              "label": "Broader endpoints (multiple dimensions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should weight change lead or should a broader outcome set lead?",
+            "poles": [
+              {
+                "label": "Weight endpoint (defined question)",
+                "text": "Report weight change first when it is the explicit research question."
+              },
+              {
+                "label": "Broader endpoints (multiple dimensions)",
+                "text": "Present relevant patient outcomes and well-being alongside physiological measures."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0018",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0019",
+          "name": "Safety data",
+          "question": "When a trial reports little about experienced harms, how should this be communicated?",
+          "poles": [
+            {
+              "key": "reporting-limits",
+              "label": "Reporting limits (uncertainty front and center)"
+            },
+            {
+              "key": "known-observations",
+              "label": "Known observations (observations before caveats)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When a trial reports little about experienced harms, how should this be communicated?",
+            "poles": [
+              {
+                "label": "Reporting limits (uncertainty front and center)",
+                "text": "State what was sought and which adverse outcomes were incompletely documented."
+              },
+              {
+                "label": "Known observations (observations before caveats)",
+                "text": "Lead with observed events while specifying what the study was able to detect."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0019",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0020",
+          "name": "Acute changes and persistence",
+          "question": "Should near-term outcomes or sustained effects guide interpretation?",
+          "poles": [
+            {
+              "key": "near-term-response",
+              "label": "Near-term response (early evidence)"
+            },
+            {
+              "key": "persistence",
+              "label": "Persistence (longer follow-up)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should near-term outcomes or sustained effects guide interpretation?",
+            "poles": [
+              {
+                "label": "Near-term response (early evidence)",
+                "text": "Use early measures to test a narrowly defined effect within the study period."
+              },
+              {
+                "label": "Persistence (longer follow-up)",
+                "text": "Give priority to outcomes and feasibility measured beyond the immediate period."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0020",
+          "archetype": "fast-clinical-caution-advocate"
+        }
+      ]
+    },
+    {
+      "id": "cat-research-design",
+      "name": "Research design",
+      "topics": [
+        {
+          "id": "fast0021",
+          "name": "Comparator choice",
+          "question": "What comparison should lead an evaluation of an intermittent fasting claim?",
+          "poles": [
+            {
+              "key": "inactive-comparator",
+              "label": "Inactive comparator (effect against baseline)"
+            },
+            {
+              "key": "active-comparator",
+              "label": "Active comparator (incremental effect)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What comparison should lead an evaluation of an intermittent fasting claim?",
+            "poles": [
+              {
+                "label": "Inactive comparator (effect against baseline)",
+                "text": "Compare the supported practice with no analogous routine change when studying the whole intervention."
+              },
+              {
+                "label": "Active comparator (incremental effect)",
+                "text": "Compare with a relevant established alternative rather than assuming no change."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0021",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0022",
+          "name": "Trial synthesis",
+          "question": "Should reviews combine fasting formats or analyze them separately?",
+          "poles": [
+            {
+              "key": "combined-estimate",
+              "label": "Combined estimate (overview across formats)"
+            },
+            {
+              "key": "separate-formats",
+              "label": "Separate formats (protocol-specific inference)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should reviews combine fasting formats or analyze them separately?",
+            "poles": [
+              {
+                "label": "Combined estimate (overview across formats)",
+                "text": "Combine sufficiently comparable comparisons and describe variation explicitly."
+              },
+              {
+                "label": "Separate formats (protocol-specific inference)",
+                "text": "Analyze materially different formats separately when their distinctions matter."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0022",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0023",
+          "name": "Statistical signal and practical significance",
+          "question": "Should a small statistically resolved average lead a summary?",
+          "poles": [
+            {
+              "key": "magnitude-with-uncertainty",
+              "label": "Magnitude with uncertainty (report an estimate)"
+            },
+            {
+              "key": "practical-meaning",
+              "label": "Practical meaning (decision context)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a small statistically resolved average lead a summary?",
+            "poles": [
+              {
+                "label": "Magnitude with uncertainty (report an estimate)",
+                "text": "Report quantitative differences and the uncertainty interval for the precise comparison."
+              },
+              {
+                "label": "Practical meaning (decision context)",
+                "text": "Lead with whether the observed difference is likely to matter for the stated decision."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0023",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0024",
+          "name": "Sample applicability",
+          "question": "Should a review present an overall adult average first or specify applicability first?",
+          "poles": [
+            {
+              "key": "population-average",
+              "label": "Population average (overview)"
+            },
+            {
+              "key": "applicability",
+              "label": "Applicability (population limits)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a review present an overall adult average first or specify applicability first?",
+            "poles": [
+              {
+                "label": "Population average (overview)",
+                "text": "Lead with the mean for the clearly defined included population."
+              },
+              {
+                "label": "Applicability (population limits)",
+                "text": "Lead with who was included and who was rarely represented."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0024",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0025",
+          "name": "Narrative and trial evidence",
+          "question": "Should a report on observance use trial outcomes or participant accounts first?",
+          "poles": [
+            {
+              "key": "trial-outcomes",
+              "label": "Trial outcomes (effect question)"
+            },
+            {
+              "key": "participant-meaning",
+              "label": "Participant meaning (experience question)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a report on observance use trial outcomes or participant accounts first?",
+            "poles": [
+              {
+                "label": "Trial outcomes (effect question)",
+                "text": "Use randomized comparisons first to assess a specified intervention effect."
+              },
+              {
+                "label": "Participant meaning (experience question)",
+                "text": "Use testimony and situated interpretation first to explain lived purpose or burden."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0025",
+          "archetype": "fast-evidence-synthesist"
+        }
+      ]
+    },
+    {
+      "id": "cat-safety-and-autonomy",
+      "name": "Safety and autonomy",
+      "topics": [
+        {
+          "id": "fast0026",
+          "name": "Boundaries of advice",
+          "question": "How should a public discussion respond to an individual safety question?",
+          "poles": [
+            {
+              "key": "population-explanation",
+              "label": "Population explanation (context only)"
+            },
+            {
+              "key": "clinical-referral",
+              "label": "Clinical referral (personal assessment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a public discussion respond to an individual safety question?",
+            "poles": [
+              {
+                "label": "Population explanation (context only)",
+                "text": "Explain what a specified study can tell a reader while keeping personal applicability open."
+              },
+              {
+                "label": "Clinical referral (personal assessment)",
+                "text": "Make qualified individual assessment the first point of response."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0026",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0027",
+          "name": "Recognition of pressure",
+          "question": "Should a host address external pressure directly or foreground a private route for concerns?",
+          "poles": [
+            {
+              "key": "public-norm",
+              "label": "Public norm (clear non-coercion)"
+            },
+            {
+              "key": "private-route",
+              "label": "Private route (confidential discussion)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a host address external pressure directly or foreground a private route for concerns?",
+            "poles": [
+              {
+                "label": "Public norm (clear non-coercion)",
+                "text": "State publicly that participation and disclosure are voluntary."
+              },
+              {
+                "label": "Private route (confidential discussion)",
+                "text": "Offer a trusted confidential route for raising concerns."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0027",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0028",
+          "name": "Individual baseline",
+          "question": "Should discussions start from what is generally reported or the participant’s existing circumstances?",
+          "poles": [
+            {
+              "key": "published-generalization",
+              "label": "Published generalization (contextual reference)"
+            },
+            {
+              "key": "individual-context",
+              "label": "Individual context (personal relevance)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should discussions start from what is generally reported or the participant’s existing circumstances?",
+            "poles": [
+              {
+                "label": "Published generalization (contextual reference)",
+                "text": "Begin with a clearly delimited result from a comparison group."
+              },
+              {
+                "label": "Individual context (personal relevance)",
+                "text": "Begin with the fact that turning averages into personal decisions requires context."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0028",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0029",
+          "name": "Measuring burden",
+          "question": "Should assessment foreground immediate burden or disruptions across roles?",
+          "poles": [
+            {
+              "key": "experienced-burden",
+              "label": "Experienced burden (participant report)"
+            },
+            {
+              "key": "role-disruption",
+              "label": "Role disruption (social feasibility)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should assessment foreground immediate burden or disruptions across roles?",
+            "poles": [
+              {
+                "label": "Experienced burden (participant report)",
+                "text": "Ask which burdens participants actually report in a specified study or situation."
+              },
+              {
+                "label": "Role disruption (social feasibility)",
+                "text": "Assess how work, caregiving and social roles alter the experience and participation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0029",
+          "archetype": "fast-clinical-caution-advocate"
+        },
+        {
+          "id": "fast0030",
+          "name": "Nonparticipation",
+          "question": "Should optional nonparticipation be explicitly mentioned or supported through neutral design?",
+          "poles": [
+            {
+              "key": "explicit-permission",
+              "label": "Explicit permission (named choice)"
+            },
+            {
+              "key": "neutral-design",
+              "label": "Neutral design (choice without labels)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should optional nonparticipation be explicitly mentioned or supported through neutral design?",
+            "poles": [
+              {
+                "label": "Explicit permission (named choice)",
+                "text": "State that abstaining from the event practice is an acceptable option."
+              },
+              {
+                "label": "Neutral design (choice without labels)",
+                "text": "Design several ordinary participation options without publicly classifying attendees."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0030",
+          "archetype": "fast-clinical-caution-advocate"
+        }
+      ]
+    },
+    {
+      "id": "cat-evidence-communication",
+      "name": "Evidence communication",
+      "topics": [
+        {
+          "id": "fast0031",
+          "name": "Headlines and nuance",
+          "question": "Should a public headline emphasize a narrow result or a broad evidence summary?",
+          "poles": [
+            {
+              "key": "named-comparison",
+              "label": "Named comparison (specific finding)"
+            },
+            {
+              "key": "overall-evidence",
+              "label": "Overall evidence (bounded synthesis)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a public headline emphasize a narrow result or a broad evidence summary?",
+            "poles": [
+              {
+                "label": "Named comparison (specific finding)",
+                "text": "Lead with intervention, comparison and endpoint for the most relevant finding."
+              },
+              {
+                "label": "Overall evidence (bounded synthesis)",
+                "text": "Lead with the overall finding and state important exceptions in the body."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0031",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0032",
+          "name": "Relative and absolute language",
+          "question": "Should an intervention’s relative result or its absolute size lead?",
+          "poles": [
+            {
+              "key": "absolute-size",
+              "label": "Absolute size (scale and units)"
+            },
+            {
+              "key": "relative-contrast",
+              "label": "Relative contrast (comparable framing)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an intervention’s relative result or its absolute size lead?",
+            "poles": [
+              {
+                "label": "Absolute size (scale and units)",
+                "text": "Report the estimate in interpretable units with a reference point."
+              },
+              {
+                "label": "Relative contrast (comparable framing)",
+                "text": "Give a relative contrast where comparison across groups is the actual question."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0032",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0033",
+          "name": "Uncertain findings",
+          "question": "How should a mixed or low-certainty result be presented?",
+          "poles": [
+            {
+              "key": "certainty-first",
+              "label": "Certainty first (limits stated)"
+            },
+            {
+              "key": "estimate-first",
+              "label": "Estimate first (bounded quantitative claim)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should a mixed or low-certainty result be presented?",
+            "poles": [
+              {
+                "label": "Certainty first (limits stated)",
+                "text": "Begin with what the evidence cannot currently distinguish."
+              },
+              {
+                "label": "Estimate first (bounded quantitative claim)",
+                "text": "Start with the specific estimate and immediately give its uncertainty and scope."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0033",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0034",
+          "name": "Observance and health outcomes",
+          "question": "Should a community brochure combine ritual context with evidence or separate the readings?",
+          "poles": [
+            {
+              "key": "joined-discussion",
+              "label": "Joined discussion (explicit distinctions)"
+            },
+            {
+              "key": "separate-purposes",
+              "label": "Separate purposes (independent materials)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a community brochure combine ritual context with evidence or separate the readings?",
+            "poles": [
+              {
+                "label": "Joined discussion (explicit distinctions)",
+                "text": "Present ritual context and evidence together with visible differences between the claims."
+              },
+              {
+                "label": "Separate purposes (independent materials)",
+                "text": "Use distinct materials for ritual participation and physiological evidence."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0034",
+          "archetype": "fast-evidence-synthesist"
+        },
+        {
+          "id": "fast0035",
+          "name": "Role of numbers in dialogue",
+          "question": "Should a group start with measured evidence or each person’s practical goals?",
+          "poles": [
+            {
+              "key": "measurements-first",
+              "label": "Measurements first (evidence anchor)"
+            },
+            {
+              "key": "goals-first",
+              "label": "Goals first (question alignment)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a group start with measured evidence or each person’s practical goals?",
+            "poles": [
+              {
+                "label": "Measurements first (evidence anchor)",
+                "text": "Start with clearly supported data when a causal claim drives disagreement."
+              },
+              {
+                "label": "Goals first (question alignment)",
+                "text": "Start by naming what each participant cares about before bringing evidence in."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0035",
+          "archetype": "fast-evidence-synthesist"
+        }
+      ]
+    },
+    {
+      "id": "cat-community-design",
+      "name": "Community design",
+      "topics": [
+        {
+          "id": "fast0036",
+          "name": "Host accountability",
+          "question": "Should an organizer solicit structured feedback or maintain informal conversations?",
+          "poles": [
+            {
+              "key": "structured-input",
+              "label": "Structured input (consistent opportunity)"
+            },
+            {
+              "key": "informal-listening",
+              "label": "Informal listening (relationship-centered feedback)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an organizer solicit structured feedback or maintain informal conversations?",
+            "poles": [
+              {
+                "label": "Structured input (consistent opportunity)",
+                "text": "Invite optional standardized feedback that avoids private health details."
+              },
+              {
+                "label": "Informal listening (relationship-centered feedback)",
+                "text": "Use trusted conversations when guests offer feedback voluntarily."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0036",
+          "archetype": "fast-communal-host"
+        },
+        {
+          "id": "fast0037",
+          "name": "Participation examples",
+          "question": "Should planning examples foreground observant participants or show varied forms of belonging?",
+          "poles": [
+            {
+              "key": "observant-example",
+              "label": "Observant example (rite in focus)"
+            },
+            {
+              "key": "varied-examples",
+              "label": "Varied examples (several legitimate roles)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should planning examples foreground observant participants or show varied forms of belonging?",
+            "poles": [
+              {
+                "label": "Observant example (rite in focus)",
+                "text": "Show how a person takes part in the practice as described by its community."
+              },
+              {
+                "label": "Varied examples (several legitimate roles)",
+                "text": "Show observance, accompaniment and other participation forms together."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0037",
+          "archetype": "fast-communal-host"
+        },
+        {
+          "id": "fast0038",
+          "name": "Shared event evaluation",
+          "question": "Should evaluation focus on attendance or the quality of inclusion?",
+          "poles": [
+            {
+              "key": "attendance",
+              "label": "Attendance (reach measure)"
+            },
+            {
+              "key": "inclusion-experience",
+              "label": "Inclusion experience (quality measure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should evaluation focus on attendance or the quality of inclusion?",
+            "poles": [
+              {
+                "label": "Attendance (reach measure)",
+                "text": "Track non-sensitive participation totals where appropriate."
+              },
+              {
+                "label": "Inclusion experience (quality measure)",
+                "text": "Ask whether people felt welcome and had meaningful choices."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0038",
+          "archetype": "fast-communal-host"
+        },
+        {
+          "id": "fast0039",
+          "name": "When consensus stops",
+          "question": "Should a facilitator seek a shared recommendation or agreement on procedures for disagreement?",
+          "poles": [
+            {
+              "key": "shared-recommendation",
+              "label": "Shared recommendation (common choice where warranted)"
+            },
+            {
+              "key": "shared-process",
+              "label": "Shared process (plural outcomes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a facilitator seek a shared recommendation or agreement on procedures for disagreement?",
+            "poles": [
+              {
+                "label": "Shared recommendation (common choice where warranted)",
+                "text": "Seek a common arrangement if it fits the evidence and everyone’s stated needs."
+              },
+              {
+                "label": "Shared process (plural outcomes)",
+                "text": "Agree how to respect choices and handle questions while decisions remain individual."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": true,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0039",
+          "archetype": "fast-communal-host"
+        },
+        {
+          "id": "fast0040",
+          "name": "Source of improvement",
+          "question": "What should change the map first, better clinical data or better representation of practices?",
+          "poles": [
+            {
+              "key": "clinical-data",
+              "label": "Clinical data (better comparison)"
+            },
+            {
+              "key": "representation",
+              "label": "Representation (practice-specific accounts)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should change the map first, better clinical data or better representation of practices?",
+            "poles": [
+              {
+                "label": "Clinical data (better comparison)",
+                "text": "Prioritize studies addressing comparator, harms and follow-up gaps."
+              },
+              {
+                "label": "Representation (practice-specific accounts)",
+                "text": "Prioritize more varied first-person and tradition-specific accounts of observance."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/fast-research.md#fast0040",
+          "archetype": "fast-communal-host"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "fast-calendar-observer": {
+      "name": "Calendar Observer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Treats the ritual calendar and its communal practices as the central frame.",
+      "skin": "fastcapades",
+      "stack": "Calendar Observer",
+      "stackKey": "fast-calendar-observer",
+      "date": "2026",
+      "emblem": "images/emblems/fast-calendar-observer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Calendar Observer",
+        "archetype": "Calendar Observer",
+        "aboutMe": "I join a shared observance whose meaning exceeds dietary habits.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 93,
+              "health-question": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "observance": 53,
+              "health-question": 0,
+              "intensity": 53
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 0,
+              "shared-form": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "inward-intention": 0,
+              "shared-form": 53,
+              "intensity": 53
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 93,
+              "common-themes-first": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "tradition-first": 53,
+              "common-themes-first": 0,
+              "intensity": 53
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 53,
+              "intensity": 53
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 93,
+              "exceptional-lens": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "routine-lens": 53,
+              "exceptional-lens": 0,
+              "intensity": 53
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 94,
+              "flexible-forms": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "synchronized-timing": 54,
+              "flexible-forms": 0,
+              "intensity": 54
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 54,
+              "intensity": 54
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 94,
+              "support-the-core": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "center-accompaniment": 54,
+              "support-the-core": 0,
+              "intensity": 54
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 94,
+              "hospitality-first": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "tradition-named": 54,
+              "hospitality-first": 0,
+              "intensity": 54
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 94,
+              "personal-circumstance": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "tradition-context": 54,
+              "personal-circumstance": 0,
+              "intensity": 54
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 73,
+              "adjustable-timetable": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "stable-timetable": 42,
+              "adjustable-timetable": 0,
+              "intensity": 42
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 73,
+              "multiple-roles": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "shared-meal": 42,
+              "multiple-roles": 0,
+              "intensity": 42
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 73,
+              "consistency": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "compatibility": 42,
+              "consistency": 0,
+              "intensity": 42
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 73,
+              "intensity": 73
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 42,
+              "intensity": 42
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 73,
+              "private-alternatives": 0,
+              "intensity": 73
+            },
+            "receptivity": {
+              "public-alternatives": 42,
+              "private-alternatives": 0,
+              "intensity": 42
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 39,
+              "intensity": 39
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 22,
+              "intensity": 22
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 39,
+              "intensity": 39
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 22,
+              "intensity": 22
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 0,
+              "intensity": 0
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 0,
+              "private-route": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "public-norm": 0,
+              "private-route": 0,
+              "intensity": 0
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 0,
+              "intensity": 0
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 65,
+              "role-disruption": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "experienced-burden": 37,
+              "role-disruption": 0,
+              "intensity": 37
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 65,
+              "neutral-design": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "explicit-permission": 37,
+              "neutral-design": 0,
+              "intensity": 37
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 0,
+              "overall-evidence": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "named-comparison": 0,
+              "overall-evidence": 31,
+              "intensity": 31
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 31,
+              "intensity": 31
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 0,
+              "estimate-first": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "certainty-first": 0,
+              "estimate-first": 31,
+              "intensity": 31
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 31,
+              "intensity": 31
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 0,
+              "goals-first": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "measurements-first": 0,
+              "goals-first": 31,
+              "intensity": 31
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 44,
+              "intensity": 44
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 44,
+              "intensity": 44
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 77,
+              "inclusion-experience": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "attendance": 44,
+              "inclusion-experience": 0,
+              "intensity": 44
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 44,
+              "intensity": 44
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 77,
+              "representation": 0,
+              "intensity": 77
+            },
+            "receptivity": {
+              "clinical-data": 44,
+              "representation": 0,
+              "intensity": 44
+            }
+          }
+        }
+      }
+    },
+    "fast-conscience-observer": {
+      "name": "Conscience Observer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Emphasizes private intention and compatibility with personal commitments.",
+      "skin": "fastcapades",
+      "stack": "Conscience Observer",
+      "stackKey": "fast-conscience-observer",
+      "date": "2026",
+      "emblem": "images/emblems/fast-conscience-observer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Conscience Observer",
+        "archetype": "Conscience Observer",
+        "aboutMe": "I keep the meaning of observance close and explain it only when I wish.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 92,
+              "health-question": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "observance": 57,
+              "health-question": 0,
+              "intensity": 57
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 92,
+              "shared-form": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "inward-intention": 57,
+              "shared-form": 0,
+              "intensity": 57
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 92,
+              "common-themes-first": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "tradition-first": 57,
+              "common-themes-first": 0,
+              "intensity": 57
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 92,
+              "situational-vocabulary": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "identity-vocabulary": 57,
+              "situational-vocabulary": 0,
+              "intensity": 57
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 92,
+              "exceptional-lens": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "routine-lens": 57,
+              "exceptional-lens": 0,
+              "intensity": 57
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 50,
+              "intensity": 50
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 50,
+              "intensity": 50
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 50,
+              "intensity": 50
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 50,
+              "intensity": 50
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 50,
+              "intensity": 50
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 40,
+              "intensity": 40
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 65,
+              "multiple-roles": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "shared-meal": 40,
+              "multiple-roles": 0,
+              "intensity": 40
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 40,
+              "intensity": 40
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 40,
+              "intensity": 40
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 0,
+              "private-alternatives": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "public-alternatives": 0,
+              "private-alternatives": 40,
+              "intensity": 40
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 31,
+              "intensity": 31
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 51,
+              "intensity": 51
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 32,
+              "intensity": 32
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 48,
+              "intensity": 48
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 0,
+              "private-route": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "public-norm": 0,
+              "private-route": 48,
+              "intensity": 48
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 48,
+              "intensity": 48
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 0,
+              "role-disruption": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "experienced-burden": 0,
+              "role-disruption": 48,
+              "intensity": 48
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 0,
+              "neutral-design": 77,
+              "intensity": 77
+            },
+            "receptivity": {
+              "explicit-permission": 0,
+              "neutral-design": 48,
+              "intensity": 48
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 0,
+              "overall-evidence": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "named-comparison": 0,
+              "overall-evidence": 37,
+              "intensity": 37
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 0,
+              "estimate-first": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "certainty-first": 0,
+              "estimate-first": 37,
+              "intensity": 37
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 37,
+              "intensity": 37
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 0,
+              "goals-first": 59,
+              "intensity": 59
+            },
+            "receptivity": {
+              "measurements-first": 0,
+              "goals-first": 37,
+              "intensity": 37
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 44,
+              "intensity": 44
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 44,
+              "intensity": 44
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 44,
+              "intensity": 44
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 44,
+              "intensity": 44
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 0,
+              "representation": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "clinical-data": 0,
+              "representation": 44,
+              "intensity": 44
+            }
+          }
+        }
+      }
+    },
+    "fast-evidence-synthesist": {
+      "name": "Evidence Synthesist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Separates comparators, endpoints and populations before interpreting research.",
+      "skin": "fastcapades",
+      "stack": "Evidence Synthesist",
+      "stackKey": "fast-evidence-synthesist",
+      "date": "2026",
+      "emblem": "images/emblems/fast-evidence-synthesist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Evidence Synthesist",
+        "archetype": "Evidence Synthesist",
+        "aboutMe": "I compare what was actually tested and how certain the estimate is.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 0,
+              "health-question": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "observance": 0,
+              "health-question": 51,
+              "intensity": 51
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 0,
+              "shared-form": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "inward-intention": 0,
+              "shared-form": 51,
+              "intensity": 51
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 0,
+              "common-themes-first": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "tradition-first": 0,
+              "common-themes-first": 51,
+              "intensity": 51
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 70,
+              "situational-vocabulary": 0,
+              "intensity": 70
+            },
+            "receptivity": {
+              "identity-vocabulary": 51,
+              "situational-vocabulary": 0,
+              "intensity": 51
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 0,
+              "exceptional-lens": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "routine-lens": 0,
+              "exceptional-lens": 51,
+              "intensity": 51
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 0,
+              "intensity": 0
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 56,
+              "private-conversation": 0,
+              "intensity": 56
+            },
+            "receptivity": {
+              "general-information": 41,
+              "private-conversation": 0,
+              "intensity": 41
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 56,
+              "intensity": 56
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 41,
+              "intensity": 41
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 0,
+              "intensity": 0
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 56,
+              "intensity": 56
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 41,
+              "intensity": 41
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 0,
+              "intensity": 0
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 0,
+              "multiple-roles": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "shared-meal": 0,
+              "multiple-roles": 0,
+              "intensity": 0
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 0,
+              "intensity": 0
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 0,
+              "intensity": 0
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 0,
+              "private-alternatives": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "public-alternatives": 0,
+              "private-alternatives": 0,
+              "intensity": 0
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 64,
+              "intensity": 64
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 64,
+              "intensity": 64
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 87,
+              "broader-endpoints": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "weight-endpoint": 64,
+              "broader-endpoints": 0,
+              "intensity": 64
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 87,
+              "known-observations": 0,
+              "intensity": 87
+            },
+            "receptivity": {
+              "reporting-limits": 64,
+              "known-observations": 0,
+              "intensity": 64
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 87,
+              "intensity": 87
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 64,
+              "intensity": 64
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 69,
+              "intensity": 69
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 69,
+              "intensity": 69
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 69,
+              "intensity": 69
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 69,
+              "intensity": 69
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 95,
+              "participant-meaning": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "trial-outcomes": 69,
+              "participant-meaning": 0,
+              "intensity": 69
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 83,
+              "clinical-referral": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "population-explanation": 61,
+              "clinical-referral": 0,
+              "intensity": 61
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 83,
+              "private-route": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "public-norm": 61,
+              "private-route": 0,
+              "intensity": 61
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 83,
+              "individual-context": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "published-generalization": 61,
+              "individual-context": 0,
+              "intensity": 61
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 83,
+              "role-disruption": 0,
+              "intensity": 83
+            },
+            "receptivity": {
+              "experienced-burden": 61,
+              "role-disruption": 0,
+              "intensity": 61
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 0,
+              "neutral-design": 83,
+              "intensity": 83
+            },
+            "receptivity": {
+              "explicit-permission": 0,
+              "neutral-design": 61,
+              "intensity": 61
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 94,
+              "overall-evidence": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "named-comparison": 69,
+              "overall-evidence": 0,
+              "intensity": 69
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 94,
+              "relative-contrast": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "absolute-size": 69,
+              "relative-contrast": 0,
+              "intensity": 69
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 94,
+              "estimate-first": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "certainty-first": 69,
+              "estimate-first": 0,
+              "intensity": 69
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 94,
+              "separate-purposes": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "joined-discussion": 69,
+              "separate-purposes": 0,
+              "intensity": 69
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 94,
+              "goals-first": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "measurements-first": 69,
+              "goals-first": 0,
+              "intensity": 69
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 47,
+              "intensity": 47
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 65,
+              "varied-examples": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "observant-example": 47,
+              "varied-examples": 0,
+              "intensity": 47
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 0,
+              "intensity": 0
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 47,
+              "intensity": 47
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 65,
+              "representation": 0,
+              "intensity": 65
+            },
+            "receptivity": {
+              "clinical-data": 47,
+              "representation": 0,
+              "intensity": 47
+            }
+          }
+        }
+      }
+    },
+    "fast-feasibility-planner": {
+      "name": "Feasibility Planner",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Looks for routines compatible with work, care and ordinary social obligations.",
+      "skin": "fastcapades",
+      "stack": "Feasibility Planner",
+      "stackKey": "fast-feasibility-planner",
+      "date": "2026",
+      "emblem": "images/emblems/fast-feasibility-planner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Feasibility Planner",
+        "archetype": "Feasibility Planner",
+        "aboutMe": "I first ask how this fits real days with competing responsibilities.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 0,
+              "health-question": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "observance": 0,
+              "health-question": 49,
+              "intensity": 49
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 0,
+              "shared-form": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "inward-intention": 0,
+              "shared-form": 49,
+              "intensity": 49
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 0,
+              "common-themes-first": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "tradition-first": 0,
+              "common-themes-first": 49,
+              "intensity": 49
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 76,
+              "situational-vocabulary": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "identity-vocabulary": 49,
+              "situational-vocabulary": 0,
+              "intensity": 49
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 0,
+              "exceptional-lens": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "routine-lens": 0,
+              "exceptional-lens": 49,
+              "intensity": 49
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 51,
+              "intensity": 51
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 51,
+              "intensity": 51
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 51,
+              "intensity": 51
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 51,
+              "intensity": 51
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 79,
+              "intensity": 79
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 51,
+              "intensity": 51
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 61,
+              "intensity": 61
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 0,
+              "multiple-roles": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "shared-meal": 0,
+              "multiple-roles": 61,
+              "intensity": 61
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 61,
+              "intensity": 61
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 61,
+              "intensity": 61
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 96,
+              "private-alternatives": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "public-alternatives": 61,
+              "private-alternatives": 0,
+              "intensity": 61
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 44,
+              "intensity": 44
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 44,
+              "intensity": 44
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 44,
+              "intensity": 44
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 44,
+              "intensity": 44
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 69,
+              "intensity": 69
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 44,
+              "intensity": 44
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 44,
+              "intensity": 44
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 44,
+              "intensity": 44
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 44,
+              "intensity": 44
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 44,
+              "intensity": 44
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 68,
+              "intensity": 68
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 44,
+              "intensity": 44
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 54,
+              "intensity": 54
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 84,
+              "private-route": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "public-norm": 54,
+              "private-route": 0,
+              "intensity": 54
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 54,
+              "intensity": 54
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 0,
+              "role-disruption": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "experienced-burden": 0,
+              "role-disruption": 54,
+              "intensity": 54
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 0,
+              "neutral-design": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "explicit-permission": 0,
+              "neutral-design": 54,
+              "intensity": 54
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 0,
+              "overall-evidence": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "named-comparison": 0,
+              "overall-evidence": 47,
+              "intensity": 47
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 47,
+              "intensity": 47
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 0,
+              "estimate-first": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "certainty-first": 0,
+              "estimate-first": 47,
+              "intensity": 47
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 47,
+              "intensity": 47
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 0,
+              "goals-first": 74,
+              "intensity": 74
+            },
+            "receptivity": {
+              "measurements-first": 0,
+              "goals-first": 47,
+              "intensity": 47
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 56,
+              "intensity": 56
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 56,
+              "intensity": 56
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 56,
+              "intensity": 56
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 56,
+              "intensity": 56
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 0,
+              "representation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "clinical-data": 0,
+              "representation": 56,
+              "intensity": 56
+            }
+          }
+        }
+      }
+    },
+    "fast-clinical-caution-advocate": {
+      "name": "Clinical Caution Advocate",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Starts with safety, clinical context and a right to change course.",
+      "skin": "fastcapades",
+      "stack": "Clinical Caution Advocate",
+      "stackKey": "fast-clinical-caution-advocate",
+      "date": "2026",
+      "emblem": "images/emblems/fast-clinical-caution-advocate.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Clinical Caution Advocate",
+        "archetype": "Clinical Caution Advocate",
+        "aboutMe": "I keep medical uncertainty visible and preserve people’s choices.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 0,
+              "health-question": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "observance": 0,
+              "health-question": 39,
+              "intensity": 39
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 75,
+              "shared-form": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "inward-intention": 39,
+              "shared-form": 0,
+              "intensity": 39
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 0,
+              "common-themes-first": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "tradition-first": 0,
+              "common-themes-first": 39,
+              "intensity": 39
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 75,
+              "situational-vocabulary": 0,
+              "intensity": 75
+            },
+            "receptivity": {
+              "identity-vocabulary": 39,
+              "situational-vocabulary": 0,
+              "intensity": 39
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 0,
+              "exceptional-lens": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "routine-lens": 0,
+              "exceptional-lens": 39,
+              "intensity": 39
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 46,
+              "intensity": 46
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 46,
+              "intensity": 46
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 46,
+              "intensity": 46
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 46,
+              "intensity": 46
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 46,
+              "intensity": 46
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 41,
+              "intensity": 41
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 0,
+              "multiple-roles": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "shared-meal": 0,
+              "multiple-roles": 41,
+              "intensity": 41
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 41,
+              "intensity": 41
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 41,
+              "intensity": 41
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 0,
+              "private-alternatives": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "public-alternatives": 0,
+              "private-alternatives": 41,
+              "intensity": 41
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 48,
+              "intensity": 48
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 48,
+              "intensity": 48
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 48,
+              "intensity": 48
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 93,
+              "known-observations": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "reporting-limits": 48,
+              "known-observations": 0,
+              "intensity": 48
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 93,
+              "intensity": 93
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 48,
+              "intensity": 48
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 46,
+              "intensity": 46
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 46,
+              "intensity": 46
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 46,
+              "intensity": 46
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 89,
+              "applicability": 0,
+              "intensity": 89
+            },
+            "receptivity": {
+              "population-average": 46,
+              "applicability": 0,
+              "intensity": 46
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 46,
+              "intensity": 46
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 50,
+              "intensity": 50
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 0,
+              "private-route": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "public-norm": 0,
+              "private-route": 50,
+              "intensity": 50
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 50,
+              "intensity": 50
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 0,
+              "role-disruption": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "experienced-burden": 0,
+              "role-disruption": 50,
+              "intensity": 50
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 97,
+              "neutral-design": 0,
+              "intensity": 97
+            },
+            "receptivity": {
+              "explicit-permission": 50,
+              "neutral-design": 0,
+              "intensity": 50
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 92,
+              "overall-evidence": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "named-comparison": 48,
+              "overall-evidence": 0,
+              "intensity": 48
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 48,
+              "intensity": 48
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 92,
+              "estimate-first": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "certainty-first": 48,
+              "estimate-first": 0,
+              "intensity": 48
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 92,
+              "intensity": 92
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 48,
+              "intensity": 48
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 92,
+              "goals-first": 0,
+              "intensity": 92
+            },
+            "receptivity": {
+              "measurements-first": 48,
+              "goals-first": 0,
+              "intensity": 48
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 44,
+              "intensity": 44
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 44,
+              "intensity": 44
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 44,
+              "intensity": 44
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 84,
+              "intensity": 84
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 44,
+              "intensity": 44
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 84,
+              "representation": 0,
+              "intensity": 84
+            },
+            "receptivity": {
+              "clinical-data": 44,
+              "representation": 0,
+              "intensity": 44
+            }
+          }
+        }
+      }
+    },
+    "fast-communal-host": {
+      "name": "Communal Host",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Prioritizes belonging with flexible parts for observers and nonobservers.",
+      "skin": "fastcapades",
+      "stack": "Communal Host",
+      "stackKey": "fast-communal-host",
+      "date": "2026",
+      "emblem": "images/emblems/fast-communal-host.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Communal Host",
+        "archetype": "Communal Host",
+        "aboutMe": "I design gatherings people can join without explaining private decisions.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 76,
+              "health-question": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "observance": 55,
+              "health-question": 0,
+              "intensity": 55
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 0,
+              "shared-form": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "inward-intention": 0,
+              "shared-form": 55,
+              "intensity": 55
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 76,
+              "common-themes-first": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "tradition-first": 55,
+              "common-themes-first": 0,
+              "intensity": 55
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 76,
+              "intensity": 76
+            },
+            "receptivity": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 55,
+              "intensity": 55
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 76,
+              "exceptional-lens": 0,
+              "intensity": 76
+            },
+            "receptivity": {
+              "routine-lens": 55,
+              "exceptional-lens": 0,
+              "intensity": 55
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 68,
+              "intensity": 68
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 94,
+              "private-conversation": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "general-information": 68,
+              "private-conversation": 0,
+              "intensity": 68
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 94,
+              "support-the-core": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "center-accompaniment": 68,
+              "support-the-core": 0,
+              "intensity": 68
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 94,
+              "hospitality-first": 0,
+              "intensity": 94
+            },
+            "receptivity": {
+              "tradition-named": 68,
+              "hospitality-first": 0,
+              "intensity": 68
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 68,
+              "intensity": 68
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 66,
+              "intensity": 66
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 91,
+              "multiple-roles": 0,
+              "intensity": 91
+            },
+            "receptivity": {
+              "shared-meal": 66,
+              "multiple-roles": 0,
+              "intensity": 66
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 66,
+              "intensity": 66
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 91,
+              "intensity": 91
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 66,
+              "intensity": 66
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 91,
+              "private-alternatives": 0,
+              "intensity": 91
+            },
+            "receptivity": {
+              "public-alternatives": 66,
+              "private-alternatives": 0,
+              "intensity": 66
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 36,
+              "intensity": 36
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 65,
+              "intensity": 65
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 90,
+              "private-route": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "public-norm": 65,
+              "private-route": 0,
+              "intensity": 65
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 65,
+              "intensity": 65
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 0,
+              "role-disruption": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "experienced-burden": 0,
+              "role-disruption": 65,
+              "intensity": 65
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 0,
+              "neutral-design": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "explicit-permission": 0,
+              "neutral-design": 65,
+              "intensity": 65
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 0,
+              "overall-evidence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "named-comparison": 0,
+              "overall-evidence": 0,
+              "intensity": 0
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 0,
+              "estimate-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "certainty-first": 0,
+              "estimate-first": 0,
+              "intensity": 0
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 67,
+              "intensity": 67
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 48,
+              "intensity": 48
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 0,
+              "goals-first": 67,
+              "intensity": 67
+            },
+            "receptivity": {
+              "measurements-first": 0,
+              "goals-first": 48,
+              "intensity": 48
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 96,
+              "informal-listening": 0,
+              "intensity": 96
+            },
+            "receptivity": {
+              "structured-input": 69,
+              "informal-listening": 0,
+              "intensity": 69
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 69,
+              "intensity": 69
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 69,
+              "intensity": 69
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 69,
+              "intensity": 69
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 0,
+              "representation": 96,
+              "intensity": 96
+            },
+            "receptivity": {
+              "clinical-data": 0,
+              "representation": 69,
+              "intensity": 69
+            }
+          }
+        }
+      }
+    },
+    "fast-nadia-at-arts-weekend": {
+      "name": "Nadia at Arts Weekend",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional volunteer coordinating a community event during a religious observance.",
+      "skin": "fastcapades",
+      "stack": "Nadia at Arts Weekend",
+      "stackKey": "fast-nadia-at-arts-weekend",
+      "date": "2026",
+      "emblem": "images/emblems/fast-nadia-at-arts-weekend.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Nadia at Arts Weekend",
+        "archetype": "",
+        "aboutMe": "I can preserve a shared invitation and let each person choose their role.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 81,
+              "health-question": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "observance": 54,
+              "health-question": 0,
+              "intensity": 54
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 0,
+              "shared-form": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "inward-intention": 0,
+              "shared-form": 54,
+              "intensity": 54
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 81,
+              "common-themes-first": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "tradition-first": 54,
+              "common-themes-first": 0,
+              "intensity": 54
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "identity-vocabulary": 0,
+              "situational-vocabulary": 54,
+              "intensity": 54
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 81,
+              "exceptional-lens": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "routine-lens": 54,
+              "exceptional-lens": 0,
+              "intensity": 54
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 64,
+              "intensity": 64
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 64,
+              "intensity": 64
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 64,
+              "intensity": 64
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 64,
+              "intensity": 64
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 95,
+              "personal-circumstance": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "tradition-context": 64,
+              "personal-circumstance": 0,
+              "intensity": 64
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 64,
+              "intensity": 64
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 0,
+              "multiple-roles": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "shared-meal": 0,
+              "multiple-roles": 64,
+              "intensity": 64
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 64,
+              "intensity": 64
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 64,
+              "intensity": 64
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 95,
+              "private-alternatives": 0,
+              "intensity": 95
+            },
+            "receptivity": {
+              "public-alternatives": 64,
+              "private-alternatives": 0,
+              "intensity": 64
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 0,
+              "intensity": 0
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 0,
+              "intensity": 0
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 0,
+              "intensity": 0
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 0,
+              "intensity": 0
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 0,
+              "intensity": 0
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 0,
+              "intensity": 0
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 0,
+              "intensity": 0
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 0,
+              "intensity": 0
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 0,
+              "intensity": 0
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 0,
+              "participant-meaning": 39,
+              "intensity": 39
+            },
+            "receptivity": {
+              "trial-outcomes": 0,
+              "participant-meaning": 26,
+              "intensity": 26
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 0,
+              "clinical-referral": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "population-explanation": 0,
+              "clinical-referral": 55,
+              "intensity": 55
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 82,
+              "private-route": 0,
+              "intensity": 82
+            },
+            "receptivity": {
+              "public-norm": 55,
+              "private-route": 0,
+              "intensity": 55
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 0,
+              "individual-context": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "published-generalization": 0,
+              "individual-context": 55,
+              "intensity": 55
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 0,
+              "role-disruption": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "experienced-burden": 0,
+              "role-disruption": 55,
+              "intensity": 55
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 0,
+              "neutral-design": 82,
+              "intensity": 82
+            },
+            "receptivity": {
+              "explicit-permission": 0,
+              "neutral-design": 55,
+              "intensity": 55
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 0,
+              "overall-evidence": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "named-comparison": 0,
+              "overall-evidence": 0,
+              "intensity": 0
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 0,
+              "intensity": 0
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 0,
+              "estimate-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "certainty-first": 0,
+              "estimate-first": 0,
+              "intensity": 0
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 49,
+              "intensity": 49
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 33,
+              "intensity": 33
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 0,
+              "goals-first": 49,
+              "intensity": 49
+            },
+            "receptivity": {
+              "measurements-first": 0,
+              "goals-first": 33,
+              "intensity": 33
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 64,
+              "intensity": 64
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 64,
+              "intensity": 64
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 0,
+              "inclusion-experience": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "attendance": 0,
+              "inclusion-experience": 64,
+              "intensity": 64
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 64,
+              "intensity": 64
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 0,
+              "representation": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "clinical-data": 0,
+              "representation": 64,
+              "intensity": 64
+            }
+          }
+        }
+      }
+    },
+    "fast-daniel-reading-headlines": {
+      "name": "Daniel Reading Headlines",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional caregiver deciding how to interpret nutrition headlines for himself.",
+      "skin": "fastcapades",
+      "stack": "Daniel Reading Headlines",
+      "stackKey": "fast-daniel-reading-headlines",
+      "date": "2026",
+      "emblem": "images/emblems/fast-daniel-reading-headlines.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Daniel Reading Headlines",
+        "archetype": "",
+        "aboutMe": "I want a supported interpretation and a workable ordinary life.",
+        "skin": "fastcapades",
+        "ratings": {
+          "fast0001": {
+            "advocacy": {
+              "observance": 0,
+              "health-question": 71,
+              "intensity": 71
+            },
+            "receptivity": {
+              "observance": 0,
+              "health-question": 41,
+              "intensity": 41
+            }
+          },
+          "fast0002": {
+            "advocacy": {
+              "inward-intention": 71,
+              "shared-form": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "inward-intention": 41,
+              "shared-form": 0,
+              "intensity": 41
+            }
+          },
+          "fast0003": {
+            "advocacy": {
+              "tradition-first": 71,
+              "common-themes-first": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "tradition-first": 41,
+              "common-themes-first": 0,
+              "intensity": 41
+            }
+          },
+          "fast0004": {
+            "advocacy": {
+              "identity-vocabulary": 71,
+              "situational-vocabulary": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "identity-vocabulary": 41,
+              "situational-vocabulary": 0,
+              "intensity": 41
+            }
+          },
+          "fast0005": {
+            "advocacy": {
+              "routine-lens": 71,
+              "exceptional-lens": 0,
+              "intensity": 71
+            },
+            "receptivity": {
+              "routine-lens": 41,
+              "exceptional-lens": 0,
+              "intensity": 41
+            }
+          },
+          "fast0006": {
+            "advocacy": {
+              "synchronized-timing": 0,
+              "flexible-forms": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "synchronized-timing": 0,
+              "flexible-forms": 0,
+              "intensity": 0
+            }
+          },
+          "fast0007": {
+            "advocacy": {
+              "general-information": 0,
+              "private-conversation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "general-information": 0,
+              "private-conversation": 0,
+              "intensity": 0
+            }
+          },
+          "fast0008": {
+            "advocacy": {
+              "center-accompaniment": 0,
+              "support-the-core": 53,
+              "intensity": 53
+            },
+            "receptivity": {
+              "center-accompaniment": 0,
+              "support-the-core": 31,
+              "intensity": 31
+            }
+          },
+          "fast0009": {
+            "advocacy": {
+              "tradition-named": 0,
+              "hospitality-first": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "tradition-named": 0,
+              "hospitality-first": 0,
+              "intensity": 0
+            }
+          },
+          "fast0010": {
+            "advocacy": {
+              "tradition-context": 0,
+              "personal-circumstance": 53,
+              "intensity": 53
+            },
+            "receptivity": {
+              "tradition-context": 0,
+              "personal-circumstance": 31,
+              "intensity": 31
+            }
+          },
+          "fast0011": {
+            "advocacy": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "stable-timetable": 0,
+              "adjustable-timetable": 50,
+              "intensity": 50
+            }
+          },
+          "fast0012": {
+            "advocacy": {
+              "shared-meal": 0,
+              "multiple-roles": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "shared-meal": 0,
+              "multiple-roles": 50,
+              "intensity": 50
+            }
+          },
+          "fast0013": {
+            "advocacy": {
+              "compatibility": 0,
+              "consistency": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "compatibility": 0,
+              "consistency": 50,
+              "intensity": 50
+            }
+          },
+          "fast0014": {
+            "advocacy": {
+              "optional-detail": 0,
+              "practical-needs": 86,
+              "intensity": 86
+            },
+            "receptivity": {
+              "optional-detail": 0,
+              "practical-needs": 50,
+              "intensity": 50
+            }
+          },
+          "fast0015": {
+            "advocacy": {
+              "public-alternatives": 86,
+              "private-alternatives": 0,
+              "intensity": 86
+            },
+            "receptivity": {
+              "public-alternatives": 50,
+              "private-alternatives": 0,
+              "intensity": 50
+            }
+          },
+          "fast0016": {
+            "advocacy": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "timing-hypothesis": 0,
+              "intake-hypothesis": 45,
+              "intensity": 45
+            }
+          },
+          "fast0017": {
+            "advocacy": {
+              "measured-marker": 0,
+              "participant-outcome": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "measured-marker": 0,
+              "participant-outcome": 45,
+              "intensity": 45
+            }
+          },
+          "fast0018": {
+            "advocacy": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "weight-endpoint": 0,
+              "broader-endpoints": 45,
+              "intensity": 45
+            }
+          },
+          "fast0019": {
+            "advocacy": {
+              "reporting-limits": 0,
+              "known-observations": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "reporting-limits": 0,
+              "known-observations": 45,
+              "intensity": 45
+            }
+          },
+          "fast0020": {
+            "advocacy": {
+              "near-term-response": 0,
+              "persistence": 78,
+              "intensity": 78
+            },
+            "receptivity": {
+              "near-term-response": 0,
+              "persistence": 45,
+              "intensity": 45
+            }
+          },
+          "fast0021": {
+            "advocacy": {
+              "inactive-comparator": 0,
+              "active-comparator": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "inactive-comparator": 0,
+              "active-comparator": 47,
+              "intensity": 47
+            }
+          },
+          "fast0022": {
+            "advocacy": {
+              "combined-estimate": 0,
+              "separate-formats": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "combined-estimate": 0,
+              "separate-formats": 47,
+              "intensity": 47
+            }
+          },
+          "fast0023": {
+            "advocacy": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "magnitude-with-uncertainty": 0,
+              "practical-meaning": 47,
+              "intensity": 47
+            }
+          },
+          "fast0024": {
+            "advocacy": {
+              "population-average": 0,
+              "applicability": 81,
+              "intensity": 81
+            },
+            "receptivity": {
+              "population-average": 0,
+              "applicability": 47,
+              "intensity": 47
+            }
+          },
+          "fast0025": {
+            "advocacy": {
+              "trial-outcomes": 81,
+              "participant-meaning": 0,
+              "intensity": 81
+            },
+            "receptivity": {
+              "trial-outcomes": 47,
+              "participant-meaning": 0,
+              "intensity": 47
+            }
+          },
+          "fast0026": {
+            "advocacy": {
+              "population-explanation": 93,
+              "clinical-referral": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "population-explanation": 54,
+              "clinical-referral": 0,
+              "intensity": 54
+            }
+          },
+          "fast0027": {
+            "advocacy": {
+              "public-norm": 93,
+              "private-route": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "public-norm": 54,
+              "private-route": 0,
+              "intensity": 54
+            }
+          },
+          "fast0028": {
+            "advocacy": {
+              "published-generalization": 93,
+              "individual-context": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "published-generalization": 54,
+              "individual-context": 0,
+              "intensity": 54
+            }
+          },
+          "fast0029": {
+            "advocacy": {
+              "experienced-burden": 93,
+              "role-disruption": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "experienced-burden": 54,
+              "role-disruption": 0,
+              "intensity": 54
+            }
+          },
+          "fast0030": {
+            "advocacy": {
+              "explicit-permission": 93,
+              "neutral-design": 0,
+              "intensity": 93
+            },
+            "receptivity": {
+              "explicit-permission": 54,
+              "neutral-design": 0,
+              "intensity": 54
+            }
+          },
+          "fast0031": {
+            "advocacy": {
+              "named-comparison": 90,
+              "overall-evidence": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "named-comparison": 52,
+              "overall-evidence": 0,
+              "intensity": 52
+            }
+          },
+          "fast0032": {
+            "advocacy": {
+              "absolute-size": 0,
+              "relative-contrast": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "absolute-size": 0,
+              "relative-contrast": 52,
+              "intensity": 52
+            }
+          },
+          "fast0033": {
+            "advocacy": {
+              "certainty-first": 90,
+              "estimate-first": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "certainty-first": 52,
+              "estimate-first": 0,
+              "intensity": 52
+            }
+          },
+          "fast0034": {
+            "advocacy": {
+              "joined-discussion": 0,
+              "separate-purposes": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "joined-discussion": 0,
+              "separate-purposes": 52,
+              "intensity": 52
+            }
+          },
+          "fast0035": {
+            "advocacy": {
+              "measurements-first": 90,
+              "goals-first": 0,
+              "intensity": 90
+            },
+            "receptivity": {
+              "measurements-first": 52,
+              "goals-first": 0,
+              "intensity": 52
+            }
+          },
+          "fast0036": {
+            "advocacy": {
+              "structured-input": 0,
+              "informal-listening": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "structured-input": 0,
+              "informal-listening": 0,
+              "intensity": 0
+            }
+          },
+          "fast0037": {
+            "advocacy": {
+              "observant-example": 0,
+              "varied-examples": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "observant-example": 0,
+              "varied-examples": 0,
+              "intensity": 0
+            }
+          },
+          "fast0038": {
+            "advocacy": {
+              "attendance": 67,
+              "inclusion-experience": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "attendance": 39,
+              "inclusion-experience": 0,
+              "intensity": 39
+            }
+          },
+          "fast0039": {
+            "advocacy": {
+              "shared-recommendation": 0,
+              "shared-process": 67,
+              "intensity": 67
+            },
+            "receptivity": {
+              "shared-recommendation": 0,
+              "shared-process": 39,
+              "intensity": 39
+            }
+          },
+          "fast0040": {
+            "advocacy": {
+              "clinical-data": 67,
+              "representation": 0,
+              "intensity": 67
+            },
+            "receptivity": {
+              "clinical-data": 39,
+              "representation": 0,
+              "intensity": 39
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a discussion of fasting practices, ethical context and limits of the relevant evidence.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Avoid regimen or medical instructions. Describe the scope of studies and religious exemptions where relevant.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a discussion of fasting practices, ethical context and limits of the relevant evidence using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Avoid regimen or medical instructions. Describe the scope of studies and religious exemptions where relevant.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

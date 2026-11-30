@@ -1,0 +1,3257 @@
+{
+  "name": "Questcapades",
+  "skin": "questcapades",
+  "domain": "Tabletop roleplaying systems, narratives and groups",
+  "meter": "preference",
+  "about": "Compare how a table shares fictional authority, resolves uncertainty, supports participation and chooses the kind of story play it enjoys.",
+  "categories": [
+    {
+      "id": "cat-authority-and-fiction",
+      "name": "Authority and fiction",
+      "subcategories": [
+        {
+          "id": "sub-authority-and-fiction-1",
+          "name": "Authority and fiction (Scenario preparation to Character backstories)",
+          "topics": [
+            {
+              "id": "quest0001",
+              "name": "Scenario preparation",
+              "question": "What prep gives you a useful start to a session?",
+              "poles": [
+                {
+                  "key": "prepare-a-sequence",
+                  "label": "Prepare a sequence (Build a set of likely scenes in a loose order)"
+                },
+                {
+                  "key": "prepare-moving-parts",
+                  "label": "Prepare moving parts (Build motives and locations before deciding scene order)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What prep gives you a useful start to a session?",
+                "poles": [
+                  {
+                    "label": "Prepare a sequence (Build a set of likely scenes in a loose order)",
+                    "text": "Build a set of likely scenes in a loose order."
+                  },
+                  {
+                    "label": "Prepare moving parts (Build motives and locations before deciding scene order)",
+                    "text": "Build motives and locations before deciding scene order."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0001",
+              "archetype": "quest-emergent-worldkeeper"
+            },
+            {
+              "id": "quest0002",
+              "name": "Scene framing",
+              "question": "Who should usually say where an active scene begins?",
+              "poles": [
+                {
+                  "key": "facilitator-opens",
+                  "label": "Facilitator opens (Let a designated person establish the next scene's immediate situation)"
+                },
+                {
+                  "key": "players-propose-scenes",
+                  "label": "Players propose scenes (Give participants a clear way to request a scene and say what interests them)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should usually say where an active scene begins?",
+                "poles": [
+                  {
+                    "label": "Facilitator opens (Let a designated person establish the next scene's immediate situation)",
+                    "text": "Let a designated person establish the next scene's immediate situation."
+                  },
+                  {
+                    "label": "Players propose scenes (Give participants a clear way to request a scene and say what interests them)",
+                    "text": "Give participants a clear way to request a scene and say what interests them."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0002",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0003",
+              "name": "Setting facts",
+              "question": "Who should be able to establish an unprepared setting detail?",
+              "poles": [
+                {
+                  "key": "assigned-worldkeeper",
+                  "label": "Assigned worldkeeper (Have a designated keeper adjudicate consequential setting details)"
+                },
+                {
+                  "key": "bounded-player-additions",
+                  "label": "Bounded player additions (Invite players to establish details within a shared scope)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should be able to establish an unprepared setting detail?",
+                "poles": [
+                  {
+                    "label": "Assigned worldkeeper (Have a designated keeper adjudicate consequential setting details)",
+                    "text": "Have a designated keeper adjudicate consequential setting details."
+                  },
+                  {
+                    "label": "Bounded player additions (Invite players to establish details within a shared scope)",
+                    "text": "Invite players to establish details within a shared scope."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0003",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0004",
+              "name": "Rule disputes",
+              "question": "How should a short session handle an unclear rule?",
+              "poles": [
+                {
+                  "key": "provisional-ruling",
+                  "label": "Provisional ruling (Make a reversible call and revisit it later)"
+                },
+                {
+                  "key": "pause-for-precedent",
+                  "label": "Pause for precedent (Check the usual rule before deciding when its effect matters)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a short session handle an unclear rule?",
+                "poles": [
+                  {
+                    "label": "Provisional ruling (Make a reversible call and revisit it later)",
+                    "text": "Make a reversible call and revisit it later."
+                  },
+                  {
+                    "label": "Pause for precedent (Check the usual rule before deciding when its effect matters)",
+                    "text": "Check the usual rule before deciding when its effect matters."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0004",
+              "archetype": "quest-workflow-referee"
+            },
+            {
+              "id": "quest0005",
+              "name": "Decision ownership",
+              "question": "How should major group choices be reached inside play?",
+              "poles": [
+                {
+                  "key": "open-player-deliberation",
+                  "label": "Open player deliberation (Solicit each player's view before committing the group)"
+                },
+                {
+                  "key": "agreed-character-delegation",
+                  "label": "Agreed character delegation (Let an agreed fictional decision-maker choose within a bounded remit)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should major group choices be reached inside play?",
+                "poles": [
+                  {
+                    "label": "Open player deliberation (Solicit each player's view before committing the group)",
+                    "text": "Solicit each player's view before committing the group."
+                  },
+                  {
+                    "label": "Agreed character delegation (Let an agreed fictional decision-maker choose within a bounded remit)",
+                    "text": "Let an agreed fictional decision-maker choose within a bounded remit."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0005",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0006",
+              "name": "Character secrets",
+              "question": "How should a secret character motivation be distributed at the table?",
+              "poles": [
+                {
+                  "key": "player-transparency",
+                  "label": "Player transparency (Tell the players while keeping characters unaware)"
+                },
+                {
+                  "key": "bounded-secrecy",
+                  "label": "Bounded secrecy (Keep selected motivations private with prior group agreement about the device)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a secret character motivation be distributed at the table?",
+                "poles": [
+                  {
+                    "label": "Player transparency (Tell the players while keeping characters unaware)",
+                    "text": "Tell the players while keeping characters unaware."
+                  },
+                  {
+                    "label": "Bounded secrecy (Keep selected motivations private with prior group agreement about the device)",
+                    "text": "Keep selected motivations private with prior group agreement about the device."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0006",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0007",
+              "name": "Campaign premise",
+              "question": "When should main campaign goals become shared?",
+              "poles": [
+                {
+                  "key": "agree-a-direction-early",
+                  "label": "Agree a direction early (Choose an initial shared objective before play)"
+                },
+                {
+                  "key": "find-an-objective-in-play",
+                  "label": "Find an objective in play (Start with a situation that can support several agreed directions)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should main campaign goals become shared?",
+                "poles": [
+                  {
+                    "label": "Agree a direction early (Choose an initial shared objective before play)",
+                    "text": "Choose an initial shared objective before play."
+                  },
+                  {
+                    "label": "Find an objective in play (Start with a situation that can support several agreed directions)",
+                    "text": "Start with a situation that can support several agreed directions."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0007",
+              "archetype": "quest-emergent-worldkeeper"
+            },
+            {
+              "id": "quest0008",
+              "name": "Character backstories",
+              "question": "How much backstory should carry consequences at the beginning?",
+              "poles": [
+                {
+                  "key": "anchor-with-ties",
+                  "label": "Anchor with ties (Establish a small number of specific named ties before play)"
+                },
+                {
+                  "key": "discover-ties-later",
+                  "label": "Discover ties later (Leave parts of personal history available to define during play)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much backstory should carry consequences at the beginning?",
+                "poles": [
+                  {
+                    "label": "Anchor with ties (Establish a small number of specific named ties before play)",
+                    "text": "Establish a small number of specific named ties before play."
+                  },
+                  {
+                    "label": "Discover ties later (Leave parts of personal history available to define during play)",
+                    "text": "Leave parts of personal history available to define during play."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0008",
+              "archetype": "quest-character-dramatist"
+            }
+          ]
+        },
+        {
+          "id": "sub-authority-and-fiction-2",
+          "name": "Authority and fiction (Canon conflicts to Narrating outcomes)",
+          "topics": [
+            {
+              "id": "quest0009",
+              "name": "Canon conflicts",
+              "question": "What should happen when a remembered fact conflicts with the notes?",
+              "poles": [
+                {
+                  "key": "prefer-logged-canon",
+                  "label": "Prefer logged canon (Use an openly kept record to settle conflicting recollections)"
+                },
+                {
+                  "key": "agree-a-small-repair",
+                  "label": "Agree a small repair (Choose a minimal reconciliation explicitly as a group)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should happen when a remembered fact conflicts with the notes?",
+                "poles": [
+                  {
+                    "label": "Prefer logged canon (Use an openly kept record to settle conflicting recollections)",
+                    "text": "Use an openly kept record to settle conflicting recollections."
+                  },
+                  {
+                    "label": "Agree a small repair (Choose a minimal reconciliation explicitly as a group)",
+                    "text": "Choose a minimal reconciliation explicitly as a group."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0009",
+              "archetype": "quest-workflow-referee"
+            },
+            {
+              "id": "quest0010",
+              "name": "Narrating outcomes",
+              "question": "Who should give the first fictional description after an outcome is known?",
+              "poles": [
+                {
+                  "key": "referee-narrates",
+                  "label": "Referee narrates (Have the assigned adjudicator describe immediate results)"
+                },
+                {
+                  "key": "acting-player-narrates",
+                  "label": "Acting player narrates (Invite the acting player to describe within the settled outcome)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Who should give the first fictional description after an outcome is known?",
+                "poles": [
+                  {
+                    "label": "Referee narrates (Have the assigned adjudicator describe immediate results)",
+                    "text": "Have the assigned adjudicator describe immediate results."
+                  },
+                  {
+                    "label": "Acting player narrates (Invite the acting player to describe within the settled outcome)",
+                    "text": "Invite the acting player to describe within the settled outcome."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0010",
+              "archetype": "quest-prompt-led-improviser"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-systems-and-stakes",
+      "name": "Systems and stakes",
+      "subcategories": [
+        {
+          "id": "sub-systems-and-stakes-1",
+          "name": "Systems and stakes (When to roll to Character advancement)",
+          "topics": [
+            {
+              "id": "quest0011",
+              "name": "When to roll",
+              "question": "Which uncertain events deserve random resolution?",
+              "poles": [
+                {
+                  "key": "roll-at-consequential-uncertainty",
+                  "label": "Roll at consequential uncertainty (Roll where multiple plausible outcomes change play)"
+                },
+                {
+                  "key": "roll-for-texture-too",
+                  "label": "Roll for texture too (Use occasional low-stakes random prompts to vary results)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Which uncertain events deserve random resolution?",
+                "poles": [
+                  {
+                    "label": "Roll at consequential uncertainty (Roll where multiple plausible outcomes change play)",
+                    "text": "Roll where multiple plausible outcomes change play."
+                  },
+                  {
+                    "label": "Roll for texture too (Use occasional low-stakes random prompts to vary results)",
+                    "text": "Use occasional low-stakes random prompts to vary results."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0011",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0012",
+              "name": "Outcome granularity",
+              "question": "What should mechanics return from one attempt?",
+              "poles": [
+                {
+                  "key": "clear-binary-result",
+                  "label": "Clear binary result (Resolve an attempt as achieved or not achieved when fiction can continue)"
+                },
+                {
+                  "key": "graded-consequence",
+                  "label": "Graded consequence (Allow combinations of progress and cost)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should mechanics return from one attempt?",
+                "poles": [
+                  {
+                    "label": "Clear binary result (Resolve an attempt as achieved or not achieved when fiction can continue)",
+                    "text": "Resolve an attempt as achieved or not achieved when fiction can continue."
+                  },
+                  {
+                    "label": "Graded consequence (Allow combinations of progress and cost)",
+                    "text": "Allow combinations of progress and cost."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0012",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0013",
+              "name": "Visible difficulty",
+              "question": "When should participants learn an outcome threshold?",
+              "poles": [
+                {
+                  "key": "state-the-threshold",
+                  "label": "State the threshold (Share the target or odds before commitment where appropriate)"
+                },
+                {
+                  "key": "state-stakes-qualitatively",
+                  "label": "State stakes qualitatively (Describe risk in fiction while holding exact threshold where agreed)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should participants learn an outcome threshold?",
+                "poles": [
+                  {
+                    "label": "State the threshold (Share the target or odds before commitment where appropriate)",
+                    "text": "Share the target or odds before commitment where appropriate."
+                  },
+                  {
+                    "label": "State stakes qualitatively (Describe risk in fiction while holding exact threshold where agreed)",
+                    "text": "Describe risk in fiction while holding exact threshold where agreed."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0013",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0014",
+              "name": "Failure state",
+              "question": "What should an unsuccessful action usually change?",
+              "poles": [
+                {
+                  "key": "advance-with-cost",
+                  "label": "Advance with cost (Let a failed attempt push the fiction into a changed situation)"
+                },
+                {
+                  "key": "block-the-route",
+                  "label": "Block the route (Let failure close or defer that avenue while retaining others)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should an unsuccessful action usually change?",
+                "poles": [
+                  {
+                    "label": "Advance with cost (Let a failed attempt push the fiction into a changed situation)",
+                    "text": "Let a failed attempt push the fiction into a changed situation."
+                  },
+                  {
+                    "label": "Block the route (Let failure close or defer that avenue while retaining others)",
+                    "text": "Let failure close or defer that avenue while retaining others."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0014",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0015",
+              "name": "Areas of uncertainty",
+              "question": "Where do you most value unpredictability in game procedure?",
+              "poles": [
+                {
+                  "key": "outcome-uncertainty",
+                  "label": "Outcome uncertainty (Make success and cost uncertain when acting under pressure)"
+                },
+                {
+                  "key": "situation-uncertainty",
+                  "label": "Situation uncertainty (Reveal uncertain conditions and use clearer resolutions once known)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Where do you most value unpredictability in game procedure?",
+                "poles": [
+                  {
+                    "label": "Outcome uncertainty (Make success and cost uncertain when acting under pressure)",
+                    "text": "Make success and cost uncertain when acting under pressure."
+                  },
+                  {
+                    "label": "Situation uncertainty (Reveal uncertain conditions and use clearer resolutions once known)",
+                    "text": "Reveal uncertain conditions and use clearer resolutions once known."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0015",
+              "archetype": "quest-emergent-worldkeeper"
+            },
+            {
+              "id": "quest0016",
+              "name": "Tactical granularity",
+              "question": "How much spatial detail should an ordinary obstacle use?",
+              "poles": [
+                {
+                  "key": "explicit-spatial-state",
+                  "label": "Explicit spatial state (Make relative positions and constraints inspectable)"
+                },
+                {
+                  "key": "approximate-shared-picture",
+                  "label": "Approximate shared picture (Use agreed zones or verbal relationships when sufficient)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much spatial detail should an ordinary obstacle use?",
+                "poles": [
+                  {
+                    "label": "Explicit spatial state (Make relative positions and constraints inspectable)",
+                    "text": "Make relative positions and constraints inspectable."
+                  },
+                  {
+                    "label": "Approximate shared picture (Use agreed zones or verbal relationships when sufficient)",
+                    "text": "Use agreed zones or verbal relationships when sufficient."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0016",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0017",
+              "name": "Resource tracking",
+              "question": "What level of counting should support scarcity in a long outing?",
+              "poles": [
+                {
+                  "key": "itemized-choices",
+                  "label": "Itemized choices (Track the named quantities that make distinct trade-offs)"
+                },
+                {
+                  "key": "abstract-scarcity",
+                  "label": "Abstract scarcity (Track scarcity in a few meaningful categories)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What level of counting should support scarcity in a long outing?",
+                "poles": [
+                  {
+                    "label": "Itemized choices (Track the named quantities that make distinct trade-offs)",
+                    "text": "Track the named quantities that make distinct trade-offs."
+                  },
+                  {
+                    "label": "Abstract scarcity (Track scarcity in a few meaningful categories)",
+                    "text": "Track scarcity in a few meaningful categories."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0017",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0018",
+              "name": "Character advancement",
+              "question": "What signal should drive a character's new capabilities?",
+              "poles": [
+                {
+                  "key": "group-milestone",
+                  "label": "Group milestone (Change capabilities when the group resolves substantial developments)"
+                },
+                {
+                  "key": "visible-activity-criteria",
+                  "label": "Visible activity criteria (Reward activities stated in advance)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What signal should drive a character's new capabilities?",
+                "poles": [
+                  {
+                    "label": "Group milestone (Change capabilities when the group resolves substantial developments)",
+                    "text": "Change capabilities when the group resolves substantial developments."
+                  },
+                  {
+                    "label": "Visible activity criteria (Reward activities stated in advance)",
+                    "text": "Reward activities stated in advance."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0018",
+              "archetype": "quest-shared-table-host"
+            }
+          ]
+        },
+        {
+          "id": "sub-systems-and-stakes-2",
+          "name": "Systems and stakes (Attempts beyond the sheet to Rule changes)",
+          "topics": [
+            {
+              "id": "quest0019",
+              "name": "Attempts beyond the sheet",
+              "question": "How should an unusual idea relate to listed capabilities?",
+              "poles": [
+                {
+                  "key": "favor-stated-capabilities",
+                  "label": "Favor stated capabilities (Give established capabilities meaningful advantages)"
+                },
+                {
+                  "key": "honor-plausible-invention",
+                  "label": "Honor plausible invention (Adjudicate creative proposals that fit the established fiction)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should an unusual idea relate to listed capabilities?",
+                "poles": [
+                  {
+                    "label": "Favor stated capabilities (Give established capabilities meaningful advantages)",
+                    "text": "Give established capabilities meaningful advantages."
+                  },
+                  {
+                    "label": "Honor plausible invention (Adjudicate creative proposals that fit the established fiction)",
+                    "text": "Adjudicate creative proposals that fit the established fiction."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0019",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0020",
+              "name": "Rule changes",
+              "question": "When should a home rule become durable?",
+              "poles": [
+                {
+                  "key": "trial-then-review",
+                  "label": "Trial then review (Use reversible experiments with a clear review point)"
+                },
+                {
+                  "key": "adopt-only-at-breakpoints",
+                  "label": "Adopt only at breakpoints (Wait for an agreed transition before durable changes)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should a home rule become durable?",
+                "poles": [
+                  {
+                    "label": "Trial then review (Use reversible experiments with a clear review point)",
+                    "text": "Use reversible experiments with a clear review point."
+                  },
+                  {
+                    "label": "Adopt only at breakpoints (Wait for an agreed transition before durable changes)",
+                    "text": "Wait for an agreed transition before durable changes."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0020",
+              "archetype": "quest-tactical-solver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-sessions-and-access",
+      "name": "Sessions and access",
+      "subcategories": [
+        {
+          "id": "sub-sessions-and-access-1",
+          "name": "Sessions and access (Starting check-in to Table pace)",
+          "topics": [
+            {
+              "id": "quest0021",
+              "name": "Starting check-in",
+              "question": "How should a group begin checking expectations?",
+              "poles": [
+                {
+                  "key": "use-a-structured-agenda",
+                  "label": "Use a structured agenda (Discuss and document expectations with a short shared checklist)"
+                },
+                {
+                  "key": "make-space-for-an-open-check-in",
+                  "label": "Make space for an open check-in (Invite voluntary concerns in accessible channels before play)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a group begin checking expectations?",
+                "poles": [
+                  {
+                    "label": "Use a structured agenda (Discuss and document expectations with a short shared checklist)",
+                    "text": "Discuss and document expectations with a short shared checklist."
+                  },
+                  {
+                    "label": "Make space for an open check-in (Invite voluntary concerns in accessible channels before play)",
+                    "text": "Invite voluntary concerns in accessible channels before play."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0021",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0022",
+              "name": "Interruption tool",
+              "question": "How should an agreed stop option be made available during a scene?",
+              "poles": [
+                {
+                  "key": "visible-pause-cue",
+                  "label": "Visible pause cue (Provide a designated physical or digital cue)"
+                },
+                {
+                  "key": "direct-pause-request",
+                  "label": "Direct pause request (Normalize direct pause requests in accessible channels)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should an agreed stop option be made available during a scene?",
+                "poles": [
+                  {
+                    "label": "Visible pause cue (Provide a designated physical or digital cue)",
+                    "text": "Provide a designated physical or digital cue."
+                  },
+                  {
+                    "label": "Direct pause request (Normalize direct pause requests in accessible channels)",
+                    "text": "Normalize direct pause requests in accessible channels."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0022",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0023",
+              "name": "Content boundaries",
+              "question": "When should agreed restrictions be checked again?",
+              "poles": [
+                {
+                  "key": "begin-and-refresh-deliberately",
+                  "label": "Begin and refresh deliberately (Set an initial process with consent and check it at planned intervals)"
+                },
+                {
+                  "key": "use-continual-opt-in-prompts",
+                  "label": "Use continual opt-in prompts (Ask before introducing material likely to alter the agreed expectations)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should agreed restrictions be checked again?",
+                "poles": [
+                  {
+                    "label": "Begin and refresh deliberately (Set an initial process with consent and check it at planned intervals)",
+                    "text": "Set an initial process with consent and check it at planned intervals."
+                  },
+                  {
+                    "label": "Use continual opt-in prompts (Ask before introducing material likely to alter the agreed expectations)",
+                    "text": "Ask before introducing material likely to alter the agreed expectations."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0023",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0024",
+              "name": "Spotlight allocation",
+              "question": "How should a facilitator notice who has had room to play?",
+              "poles": [
+                {
+                  "key": "track-turns-visibly",
+                  "label": "Track turns visibly (Use light turn or scene rotation when voices compete)"
+                },
+                {
+                  "key": "watch-engagement-flexibly",
+                  "label": "Watch engagement flexibly (Invite openings by monitoring contributions and consent)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a facilitator notice who has had room to play?",
+                "poles": [
+                  {
+                    "label": "Track turns visibly (Use light turn or scene rotation when voices compete)",
+                    "text": "Use light turn or scene rotation when voices compete."
+                  },
+                  {
+                    "label": "Watch engagement flexibly (Invite openings by monitoring contributions and consent)",
+                    "text": "Invite openings by monitoring contributions and consent."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0024",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0025",
+              "name": "Scheduling arrivals",
+              "question": "What should play do if a regular participant cannot attend?",
+              "poles": [
+                {
+                  "key": "continue-under-agreed-absence-rules",
+                  "label": "Continue under agreed absence rules (Play suitable scenes without assigning important choices to the absent player)"
+                },
+                {
+                  "key": "reschedule-pivotal-sessions",
+                  "label": "Reschedule pivotal sessions (Move sessions whose outcomes depend on the absent person)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should play do if a regular participant cannot attend?",
+                "poles": [
+                  {
+                    "label": "Continue under agreed absence rules (Play suitable scenes without assigning important choices to the absent player)",
+                    "text": "Play suitable scenes without assigning important choices to the absent player."
+                  },
+                  {
+                    "label": "Reschedule pivotal sessions (Move sessions whose outcomes depend on the absent person)",
+                    "text": "Move sessions whose outcomes depend on the absent person."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0025",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0026",
+              "name": "Session recap",
+              "question": "How should a table recover shared context at the start?",
+              "poles": [
+                {
+                  "key": "prepared-recap",
+                  "label": "Prepared recap (Use a brief accessible summary from shared notes)"
+                },
+                {
+                  "key": "player-recollection",
+                  "label": "Player recollection (Invite brief recollections and then reconcile key details)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a table recover shared context at the start?",
+                "poles": [
+                  {
+                    "label": "Prepared recap (Use a brief accessible summary from shared notes)",
+                    "text": "Use a brief accessible summary from shared notes."
+                  },
+                  {
+                    "label": "Player recollection (Invite brief recollections and then reconcile key details)",
+                    "text": "Invite brief recollections and then reconcile key details."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0026",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0027",
+              "name": "Feedback after play",
+              "question": "What form of post-session feedback supports the next session?",
+              "poles": [
+                {
+                  "key": "brief-shared-reflection",
+                  "label": "Brief shared reflection (Invite short voluntary notes aloud or in group chat)"
+                },
+                {
+                  "key": "asynchronous-optional-feedback",
+                  "label": "Asynchronous optional feedback (Leave a private or written channel participants can choose)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What form of post-session feedback supports the next session?",
+                "poles": [
+                  {
+                    "label": "Brief shared reflection (Invite short voluntary notes aloud or in group chat)",
+                    "text": "Invite short voluntary notes aloud or in group chat."
+                  },
+                  {
+                    "label": "Asynchronous optional feedback (Leave a private or written channel participants can choose)",
+                    "text": "Leave a private or written channel participants can choose."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0027",
+              "archetype": "quest-shared-table-host"
+            },
+            {
+              "id": "quest0028",
+              "name": "Table pace",
+              "question": "When should a facilitator suggest a break in a long session?",
+              "poles": [
+                {
+                  "key": "schedule-breaks-openly",
+                  "label": "Schedule breaks openly (Set regular opportunities for rest and adjustment)"
+                },
+                {
+                  "key": "break-at-consensual-transitions",
+                  "label": "Break at consensual transitions (Identify suitable pauses while respecting any immediate stop need)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should a facilitator suggest a break in a long session?",
+                "poles": [
+                  {
+                    "label": "Schedule breaks openly (Set regular opportunities for rest and adjustment)",
+                    "text": "Set regular opportunities for rest and adjustment."
+                  },
+                  {
+                    "label": "Break at consensual transitions (Identify suitable pauses while respecting any immediate stop need)",
+                    "text": "Identify suitable pauses while respecting any immediate stop need."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0028",
+              "archetype": "quest-shared-table-host"
+            }
+          ]
+        },
+        {
+          "id": "sub-sessions-and-access-2",
+          "name": "Sessions and access (Remote media to Session records)",
+          "topics": [
+            {
+              "id": "quest0029",
+              "name": "Remote media",
+              "question": "What shared surface is most useful for remote tabletop play?",
+              "poles": [
+                {
+                  "key": "light-shared-tools",
+                  "label": "Light shared tools (Use a simple accessible communication surface and occasional shared documents)"
+                },
+                {
+                  "key": "rich-shared-workspace",
+                  "label": "Rich shared workspace (Use maps and state displays when the group can access them)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What shared surface is most useful for remote tabletop play?",
+                "poles": [
+                  {
+                    "label": "Light shared tools (Use a simple accessible communication surface and occasional shared documents)",
+                    "text": "Use a simple accessible communication surface and occasional shared documents."
+                  },
+                  {
+                    "label": "Rich shared workspace (Use maps and state displays when the group can access them)",
+                    "text": "Use maps and state displays when the group can access them."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0029",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0030",
+              "name": "Session records",
+              "question": "What is useful to keep after an opt-in play session?",
+              "poles": [
+                {
+                  "key": "shared-summaries",
+                  "label": "Shared summaries (Keep reviewable summaries under agreed terms)"
+                },
+                {
+                  "key": "bounded-approved-recording",
+                  "label": "Bounded approved recording (Retain a recording only with explicit purpose and freely chosen permission)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What is useful to keep after an opt-in play session?",
+                "poles": [
+                  {
+                    "label": "Shared summaries (Keep reviewable summaries under agreed terms)",
+                    "text": "Keep reviewable summaries under agreed terms."
+                  },
+                  {
+                    "label": "Bounded approved recording (Retain a recording only with explicit purpose and freely chosen permission)",
+                    "text": "Retain a recording only with explicit purpose and freely chosen permission."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": true,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0030",
+              "archetype": "quest-shared-table-host"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-style-and-design",
+      "name": "Style and design",
+      "subcategories": [
+        {
+          "id": "sub-style-and-design-1",
+          "name": "Style and design (World consistency to Campaign endings)",
+          "topics": [
+            {
+              "id": "quest0031",
+              "name": "World consistency",
+              "question": "When should an unusual fictional exception be allowed?",
+              "poles": [
+                {
+                  "key": "honor-established-logic",
+                  "label": "Honor established logic (Explain the exception through already available setting structures)"
+                },
+                {
+                  "key": "allow-telegraphed-anomalies",
+                  "label": "Allow telegraphed anomalies (Introduce an exception with discoverable signs and bounded consequences)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should an unusual fictional exception be allowed?",
+                "poles": [
+                  {
+                    "label": "Honor established logic (Explain the exception through already available setting structures)",
+                    "text": "Explain the exception through already available setting structures."
+                  },
+                  {
+                    "label": "Allow telegraphed anomalies (Introduce an exception with discoverable signs and bounded consequences)",
+                    "text": "Introduce an exception with discoverable signs and bounded consequences."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0031",
+              "archetype": "quest-tactical-solver"
+            },
+            {
+              "id": "quest0032",
+              "name": "Descriptive register",
+              "question": "How do you like participants to express character speech?",
+              "poles": [
+                {
+                  "key": "direct-speech",
+                  "label": "Direct speech (Say the words as the character when comfortable)"
+                },
+                {
+                  "key": "summarized-intention",
+                  "label": "Summarized intention (Describe what the character communicates in plain language)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How do you like participants to express character speech?",
+                "poles": [
+                  {
+                    "label": "Direct speech (Say the words as the character when comfortable)",
+                    "text": "Say the words as the character when comfortable."
+                  },
+                  {
+                    "label": "Summarized intention (Describe what the character communicates in plain language)",
+                    "text": "Describe what the character communicates in plain language."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0032",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0033",
+              "name": "Themes in design",
+              "question": "How should themes enter the premise?",
+              "poles": [
+                {
+                  "key": "declare-thematic-questions",
+                  "label": "Declare thematic questions (State recurring questions a premise is likely to raise)"
+                },
+                {
+                  "key": "notice-themes-in-play",
+                  "label": "Notice themes in play (Invite naming recurring concerns after choices produce them)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should themes enter the premise?",
+                "poles": [
+                  {
+                    "label": "Declare thematic questions (State recurring questions a premise is likely to raise)",
+                    "text": "State recurring questions a premise is likely to raise."
+                  },
+                  {
+                    "label": "Notice themes in play (Invite naming recurring concerns after choices produce them)",
+                    "text": "Invite naming recurring concerns after choices produce them."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0033",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0034",
+              "name": "Group conflict",
+              "question": "How much permitted character disagreement helps play?",
+              "poles": [
+                {
+                  "key": "stable-party-alignment",
+                  "label": "Stable party alignment (Prefer shared aims with disagreements kept mostly tactical)"
+                },
+                {
+                  "key": "opt-in-character-friction",
+                  "label": "Opt-in character friction (Use agreed limits for disagreements characters may pursue)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much permitted character disagreement helps play?",
+                "poles": [
+                  {
+                    "label": "Stable party alignment (Prefer shared aims with disagreements kept mostly tactical)",
+                    "text": "Prefer shared aims with disagreements kept mostly tactical."
+                  },
+                  {
+                    "label": "Opt-in character friction (Use agreed limits for disagreements characters may pursue)",
+                    "text": "Use agreed limits for disagreements characters may pursue."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0034",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0035",
+              "name": "Pacing across modes",
+              "question": "What should happen when a scene shifts from conversation to a formal challenge?",
+              "poles": [
+                {
+                  "key": "mark-the-transition",
+                  "label": "Mark the transition (Make the change of procedure visible and audible)"
+                },
+                {
+                  "key": "blend-the-transition",
+                  "label": "Blend the transition (Shift procedures in response to the immediate fiction)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should happen when a scene shifts from conversation to a formal challenge?",
+                "poles": [
+                  {
+                    "label": "Mark the transition (Make the change of procedure visible and audible)",
+                    "text": "Make the change of procedure visible and audible."
+                  },
+                  {
+                    "label": "Blend the transition (Shift procedures in response to the immediate fiction)",
+                    "text": "Shift procedures in response to the immediate fiction."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0035",
+              "archetype": "quest-workflow-referee"
+            },
+            {
+              "id": "quest0036",
+              "name": "Playing time and fiction time",
+              "question": "When should you skip routine in-fiction activity?",
+              "poles": [
+                {
+                  "key": "compress-transit",
+                  "label": "Compress transit (Summarize stretches without consequential choices)"
+                },
+                {
+                  "key": "play-out-selected-routine",
+                  "label": "Play out selected routine (Spend time on ordinary moments where the table finds their relationships meaningful)"
+                }
+              ],
+              "hovertip": {
+                "issue": "When should you skip routine in-fiction activity?",
+                "poles": [
+                  {
+                    "label": "Compress transit (Summarize stretches without consequential choices)",
+                    "text": "Summarize stretches without consequential choices."
+                  },
+                  {
+                    "label": "Play out selected routine (Spend time on ordinary moments where the table finds their relationships meaningful)",
+                    "text": "Spend time on ordinary moments where the table finds their relationships meaningful."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0036",
+              "archetype": "quest-character-dramatist"
+            },
+            {
+              "id": "quest0037",
+              "name": "Improvisation aid",
+              "question": "How should external prompts affect a prepared situation?",
+              "poles": [
+                {
+                  "key": "roll-an-open-prompt",
+                  "label": "Roll an open prompt (Use a random cue and interpret it within established fiction)"
+                },
+                {
+                  "key": "draw-from-established-elements",
+                  "label": "Draw from established elements (Develop a consequence of existing characters and facts)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should external prompts affect a prepared situation?",
+                "poles": [
+                  {
+                    "label": "Roll an open prompt (Use a random cue and interpret it within established fiction)",
+                    "text": "Use a random cue and interpret it within established fiction."
+                  },
+                  {
+                    "label": "Draw from established elements (Develop a consequence of existing characters and facts)",
+                    "text": "Develop a consequence of existing characters and facts."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0037",
+              "archetype": "quest-prompt-led-improviser"
+            },
+            {
+              "id": "quest0038",
+              "name": "Campaign endings",
+              "question": "How much should a campaign plan its finishing conditions?",
+              "poles": [
+                {
+                  "key": "use-an-endpoint-condition",
+                  "label": "Use an endpoint condition (Set a practical shared trigger such as a completed arc or final date)"
+                },
+                {
+                  "key": "let-the-finish-emerge",
+                  "label": "Let the finish emerge (Decide when interest and fictional developments support closure)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How much should a campaign plan its finishing conditions?",
+                "poles": [
+                  {
+                    "label": "Use an endpoint condition (Set a practical shared trigger such as a completed arc or final date)",
+                    "text": "Set a practical shared trigger such as a completed arc or final date."
+                  },
+                  {
+                    "label": "Let the finish emerge (Decide when interest and fictional developments support closure)",
+                    "text": "Decide when interest and fictional developments support closure."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0038",
+              "archetype": "quest-prompt-led-improviser"
+            }
+          ]
+        },
+        {
+          "id": "sub-style-and-design-2",
+          "name": "Style and design (Procedural onboarding to Shared rules summary)",
+          "topics": [
+            {
+              "id": "quest0039",
+              "name": "Procedural onboarding",
+              "question": "How should a host introduce a new rules system?",
+              "poles": [
+                {
+                  "key": "teach-before-the-scene",
+                  "label": "Teach before the scene (Explain core procedures with short concrete examples first)"
+                },
+                {
+                  "key": "teach-in-a-low-stakes-scene",
+                  "label": "Teach in a low-stakes scene (Introduce the first procedures while using them)"
+                }
+              ],
+              "hovertip": {
+                "issue": "How should a host introduce a new rules system?",
+                "poles": [
+                  {
+                    "label": "Teach before the scene (Explain core procedures with short concrete examples first)",
+                    "text": "Explain core procedures with short concrete examples first."
+                  },
+                  {
+                    "label": "Teach in a low-stakes scene (Introduce the first procedures while using them)",
+                    "text": "Introduce the first procedures while using them."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0039",
+              "archetype": "quest-emergent-worldkeeper"
+            },
+            {
+              "id": "quest0040",
+              "name": "Shared rules summary",
+              "question": "What should a group's quick reference emphasize?",
+              "poles": [
+                {
+                  "key": "procedure-checklist",
+                  "label": "Procedure checklist (State recurring actions and where to find exceptions)"
+                },
+                {
+                  "key": "worked-cases",
+                  "label": "Worked cases (Show examples of common decisions with reasons)"
+                }
+              ],
+              "hovertip": {
+                "issue": "What should a group's quick reference emphasize?",
+                "poles": [
+                  {
+                    "label": "Procedure checklist (State recurring actions and where to find exceptions)",
+                    "text": "State recurring actions and where to find exceptions."
+                  },
+                  {
+                    "label": "Worked cases (Show examples of common decisions with reasons)",
+                    "text": "Show examples of common decisions with reasons."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/quest-research.md#quest0040",
+              "archetype": "quest-workflow-referee"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "quest-workflow-referee": {
+      "name": "Workflow Referee",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Uses clear rulings, visible procedures and a shared record to make fair decisions.",
+      "skin": "questcapades",
+      "stack": "Workflow Referee",
+      "stackKey": "quest-workflow-referee",
+      "date": "2026",
+      "emblem": "images/emblems/quest-workflow-referee.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Workflow Referee",
+        "archetype": "Workflow Referee",
+        "aboutMe": "Tell everyone when the process changes and make the ruling easy to find.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": 78,
+            "prepare-moving-parts": -19,
+            "intensity": 78
+          },
+          "quest0002": {
+            "facilitator-opens": 77,
+            "players-propose-scenes": -19,
+            "intensity": 77
+          },
+          "quest0003": {
+            "assigned-worldkeeper": 82,
+            "bounded-player-additions": -20,
+            "intensity": 82
+          },
+          "quest0004": {
+            "provisional-ruling": -23,
+            "pause-for-precedent": 94,
+            "intensity": 94
+          },
+          "quest0005": {
+            "open-player-deliberation": 82,
+            "agreed-character-delegation": -20,
+            "intensity": 82
+          },
+          "quest0006": {
+            "player-transparency": 54,
+            "bounded-secrecy": -13,
+            "intensity": 54
+          },
+          "quest0007": {
+            "agree-a-direction-early": 82,
+            "find-an-objective-in-play": -20,
+            "intensity": 82
+          },
+          "quest0008": {
+            "anchor-with-ties": 58,
+            "discover-ties-later": -14,
+            "intensity": 58
+          },
+          "quest0009": {
+            "prefer-logged-canon": 94,
+            "agree-a-small-repair": -23,
+            "intensity": 94
+          },
+          "quest0010": {
+            "referee-narrates": 61,
+            "acting-player-narrates": -15,
+            "intensity": 61
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 78,
+            "roll-for-texture-too": -19,
+            "intensity": 78
+          },
+          "quest0012": {
+            "clear-binary-result": 82,
+            "graded-consequence": -20,
+            "intensity": 82
+          },
+          "quest0013": {
+            "state-the-threshold": 91,
+            "state-stakes-qualitatively": 23,
+            "intensity": 91
+          },
+          "quest0014": {
+            "advance-with-cost": -18,
+            "block-the-route": 74,
+            "intensity": 74
+          },
+          "quest0015": {
+            "outcome-uncertainty": 81,
+            "situation-uncertainty": -20,
+            "intensity": 81
+          },
+          "quest0016": {
+            "explicit-spatial-state": 93,
+            "approximate-shared-picture": -23,
+            "intensity": 93
+          },
+          "quest0017": {
+            "itemized-choices": 88,
+            "abstract-scarcity": -22,
+            "intensity": 88
+          },
+          "quest0018": {
+            "group-milestone": -19,
+            "visible-activity-criteria": 79,
+            "intensity": 79
+          },
+          "quest0019": {
+            "favor-stated-capabilities": 75,
+            "honor-plausible-invention": -18,
+            "intensity": 75
+          },
+          "quest0020": {
+            "trial-then-review": -23,
+            "adopt-only-at-breakpoints": 92,
+            "intensity": 92
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 75,
+            "make-space-for-an-open-check-in": -18,
+            "intensity": 75
+          },
+          "quest0022": {
+            "visible-pause-cue": 61,
+            "direct-pause-request": -15,
+            "intensity": 61
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": 68,
+            "use-continual-opt-in-prompts": -17,
+            "intensity": 68
+          },
+          "quest0024": {
+            "track-turns-visibly": 90,
+            "watch-engagement-flexibly": -22,
+            "intensity": 90
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 69,
+            "reschedule-pivotal-sessions": -17,
+            "intensity": 69
+          },
+          "quest0026": {
+            "prepared-recap": 93,
+            "player-recollection": -23,
+            "intensity": 93
+          },
+          "quest0027": {
+            "brief-shared-reflection": 60,
+            "asynchronous-optional-feedback": -15,
+            "intensity": 60
+          },
+          "quest0028": {
+            "schedule-breaks-openly": 87,
+            "break-at-consensual-transitions": -21,
+            "intensity": 87
+          },
+          "quest0029": {
+            "light-shared-tools": -15,
+            "rich-shared-workspace": 61,
+            "intensity": 61
+          },
+          "quest0030": {
+            "shared-summaries": 82,
+            "bounded-approved-recording": -20,
+            "intensity": 82
+          },
+          "quest0031": {
+            "honor-established-logic": 91,
+            "allow-telegraphed-anomalies": -22,
+            "intensity": 91
+          },
+          "quest0032": {
+            "direct-speech": -15,
+            "summarized-intention": 60,
+            "intensity": 60
+          },
+          "quest0033": {
+            "declare-thematic-questions": 78,
+            "notice-themes-in-play": -19,
+            "intensity": 78
+          },
+          "quest0034": {
+            "stable-party-alignment": 71,
+            "opt-in-character-friction": -17,
+            "intensity": 71
+          },
+          "quest0035": {
+            "mark-the-transition": 95,
+            "blend-the-transition": -23,
+            "intensity": 95
+          },
+          "quest0036": {
+            "compress-transit": 72,
+            "play-out-selected-routine": -18,
+            "intensity": 72
+          },
+          "quest0037": {
+            "roll-an-open-prompt": -21,
+            "draw-from-established-elements": 86,
+            "intensity": 86
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": 89,
+            "let-the-finish-emerge": -22,
+            "intensity": 89
+          },
+          "quest0039": {
+            "teach-before-the-scene": 91,
+            "teach-in-a-low-stakes-scene": -22,
+            "intensity": 91
+          },
+          "quest0040": {
+            "procedure-checklist": 94,
+            "worked-cases": -23,
+            "intensity": 94
+          }
+        }
+      }
+    },
+    "quest-emergent-worldkeeper": {
+      "name": "Emergent Worldkeeper",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Prepares motives and places so choices can change the world state.",
+      "skin": "questcapades",
+      "stack": "Emergent Worldkeeper",
+      "stackKey": "quest-emergent-worldkeeper",
+      "date": "2026",
+      "emblem": "images/emblems/quest-emergent-worldkeeper.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Emergent Worldkeeper",
+        "archetype": "Emergent Worldkeeper",
+        "aboutMe": "I would rather know who wants what than decide where everyone must go.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": -24,
+            "prepare-moving-parts": 97,
+            "intensity": 97
+          },
+          "quest0002": {
+            "facilitator-opens": -19,
+            "players-propose-scenes": 78,
+            "intensity": 78
+          },
+          "quest0003": {
+            "assigned-worldkeeper": 67,
+            "bounded-player-additions": -16,
+            "intensity": 67
+          },
+          "quest0004": {
+            "provisional-ruling": 69,
+            "pause-for-precedent": -17,
+            "intensity": 69
+          },
+          "quest0005": {
+            "open-player-deliberation": 82,
+            "agreed-character-delegation": -20,
+            "intensity": 82
+          },
+          "quest0006": {
+            "player-transparency": -13,
+            "bounded-secrecy": 54,
+            "intensity": 54
+          },
+          "quest0007": {
+            "agree-a-direction-early": -23,
+            "find-an-objective-in-play": 95,
+            "intensity": 95
+          },
+          "quest0008": {
+            "anchor-with-ties": -15,
+            "discover-ties-later": 60,
+            "intensity": 60
+          },
+          "quest0009": {
+            "prefer-logged-canon": 56,
+            "agree-a-small-repair": -14,
+            "intensity": 56
+          },
+          "quest0010": {
+            "referee-narrates": 51,
+            "acting-player-narrates": -12,
+            "intensity": 51
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 87,
+            "roll-for-texture-too": -21,
+            "intensity": 87
+          },
+          "quest0012": {
+            "clear-binary-result": -21,
+            "graded-consequence": 86,
+            "intensity": 86
+          },
+          "quest0013": {
+            "state-the-threshold": -16,
+            "state-stakes-qualitatively": 66,
+            "intensity": 66
+          },
+          "quest0014": {
+            "advance-with-cost": -22,
+            "block-the-route": 90,
+            "intensity": 90
+          },
+          "quest0015": {
+            "outcome-uncertainty": -22,
+            "situation-uncertainty": 91,
+            "intensity": 91
+          },
+          "quest0016": {
+            "explicit-spatial-state": -13,
+            "approximate-shared-picture": 54,
+            "intensity": 54
+          },
+          "quest0017": {
+            "itemized-choices": 76,
+            "abstract-scarcity": -19,
+            "intensity": 76
+          },
+          "quest0018": {
+            "group-milestone": 66,
+            "visible-activity-criteria": -16,
+            "intensity": 66
+          },
+          "quest0019": {
+            "favor-stated-capabilities": -16,
+            "honor-plausible-invention": 67,
+            "intensity": 67
+          },
+          "quest0020": {
+            "trial-then-review": 83,
+            "adopt-only-at-breakpoints": -20,
+            "intensity": 83
+          },
+          "quest0021": {
+            "use-a-structured-agenda": -12,
+            "make-space-for-an-open-check-in": 49,
+            "intensity": 49
+          },
+          "quest0022": {
+            "visible-pause-cue": 52,
+            "direct-pause-request": -13,
+            "intensity": 52
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": -12,
+            "use-continual-opt-in-prompts": 51,
+            "intensity": 51
+          },
+          "quest0024": {
+            "track-turns-visibly": -20,
+            "watch-engagement-flexibly": 81,
+            "intensity": 81
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 55,
+            "reschedule-pivotal-sessions": -13,
+            "intensity": 55
+          },
+          "quest0026": {
+            "prepared-recap": -17,
+            "player-recollection": 68,
+            "intensity": 68
+          },
+          "quest0027": {
+            "brief-shared-reflection": -18,
+            "asynchronous-optional-feedback": 72,
+            "intensity": 72
+          },
+          "quest0028": {
+            "schedule-breaks-openly": -14,
+            "break-at-consensual-transitions": 58,
+            "intensity": 58
+          },
+          "quest0029": {
+            "light-shared-tools": 75,
+            "rich-shared-workspace": -18,
+            "intensity": 75
+          },
+          "quest0030": {
+            "shared-summaries": 72,
+            "bounded-approved-recording": -18,
+            "intensity": 72
+          },
+          "quest0031": {
+            "honor-established-logic": 91,
+            "allow-telegraphed-anomalies": -22,
+            "intensity": 91
+          },
+          "quest0032": {
+            "direct-speech": -18,
+            "summarized-intention": 72,
+            "intensity": 72
+          },
+          "quest0033": {
+            "declare-thematic-questions": -20,
+            "notice-themes-in-play": 82,
+            "intensity": 82
+          },
+          "quest0034": {
+            "stable-party-alignment": 56,
+            "opt-in-character-friction": -14,
+            "intensity": 56
+          },
+          "quest0035": {
+            "mark-the-transition": -17,
+            "blend-the-transition": 68,
+            "intensity": 68
+          },
+          "quest0036": {
+            "compress-transit": -21,
+            "play-out-selected-routine": 86,
+            "intensity": 86
+          },
+          "quest0037": {
+            "roll-an-open-prompt": -23,
+            "draw-from-established-elements": 94,
+            "intensity": 94
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": -19,
+            "let-the-finish-emerge": 77,
+            "intensity": 77
+          },
+          "quest0039": {
+            "teach-before-the-scene": -23,
+            "teach-in-a-low-stakes-scene": 94,
+            "intensity": 94
+          },
+          "quest0040": {
+            "procedure-checklist": -18,
+            "worked-cases": 72,
+            "intensity": 72
+          }
+        }
+      }
+    },
+    "quest-character-dramatist": {
+      "name": "Character Dramatist",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Chooses character relationships and expression that players explicitly want to develop.",
+      "skin": "questcapades",
+      "stack": "Character Dramatist",
+      "stackKey": "quest-character-dramatist",
+      "date": "2026",
+      "emblem": "images/emblems/quest-character-dramatist.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Character Dramatist",
+        "archetype": "Character Dramatist",
+        "aboutMe": "Give me a tie the story can test and the room to say how I handle it.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": -15,
+            "prepare-moving-parts": 62,
+            "intensity": 62
+          },
+          "quest0002": {
+            "facilitator-opens": -20,
+            "players-propose-scenes": 83,
+            "intensity": 83
+          },
+          "quest0003": {
+            "assigned-worldkeeper": -19,
+            "bounded-player-additions": 77,
+            "intensity": 77
+          },
+          "quest0004": {
+            "provisional-ruling": 67,
+            "pause-for-precedent": -16,
+            "intensity": 67
+          },
+          "quest0005": {
+            "open-player-deliberation": 77,
+            "agreed-character-delegation": -19,
+            "intensity": 77
+          },
+          "quest0006": {
+            "player-transparency": 87,
+            "bounded-secrecy": -21,
+            "intensity": 87
+          },
+          "quest0007": {
+            "agree-a-direction-early": 52,
+            "find-an-objective-in-play": -13,
+            "intensity": 52
+          },
+          "quest0008": {
+            "anchor-with-ties": 91,
+            "discover-ties-later": -22,
+            "intensity": 91
+          },
+          "quest0009": {
+            "prefer-logged-canon": -16,
+            "agree-a-small-repair": 64,
+            "intensity": 64
+          },
+          "quest0010": {
+            "referee-narrates": -22,
+            "acting-player-narrates": 90,
+            "intensity": 90
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 78,
+            "roll-for-texture-too": -19,
+            "intensity": 78
+          },
+          "quest0012": {
+            "clear-binary-result": -22,
+            "graded-consequence": 90,
+            "intensity": 90
+          },
+          "quest0013": {
+            "state-the-threshold": 48,
+            "state-stakes-qualitatively": -12,
+            "intensity": 48
+          },
+          "quest0014": {
+            "advance-with-cost": 87,
+            "block-the-route": -21,
+            "intensity": 87
+          },
+          "quest0015": {
+            "outcome-uncertainty": 48,
+            "situation-uncertainty": -12,
+            "intensity": 48
+          },
+          "quest0016": {
+            "explicit-spatial-state": -18,
+            "approximate-shared-picture": 73,
+            "intensity": 73
+          },
+          "quest0017": {
+            "itemized-choices": -20,
+            "abstract-scarcity": 82,
+            "intensity": 82
+          },
+          "quest0018": {
+            "group-milestone": 69,
+            "visible-activity-criteria": -17,
+            "intensity": 69
+          },
+          "quest0019": {
+            "favor-stated-capabilities": -21,
+            "honor-plausible-invention": 87,
+            "intensity": 87
+          },
+          "quest0020": {
+            "trial-then-review": 68,
+            "adopt-only-at-breakpoints": -17,
+            "intensity": 68
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 88,
+            "make-space-for-an-open-check-in": -22,
+            "intensity": 88
+          },
+          "quest0022": {
+            "visible-pause-cue": 92,
+            "direct-pause-request": -23,
+            "intensity": 92
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": -19,
+            "use-continual-opt-in-prompts": 77,
+            "intensity": 77
+          },
+          "quest0024": {
+            "track-turns-visibly": -17,
+            "watch-engagement-flexibly": 68,
+            "intensity": 68
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": -21,
+            "reschedule-pivotal-sessions": 87,
+            "intensity": 87
+          },
+          "quest0026": {
+            "prepared-recap": -19,
+            "player-recollection": 78,
+            "intensity": 78
+          },
+          "quest0027": {
+            "brief-shared-reflection": 61,
+            "asynchronous-optional-feedback": -15,
+            "intensity": 61
+          },
+          "quest0028": {
+            "schedule-breaks-openly": -17,
+            "break-at-consensual-transitions": 70,
+            "intensity": 70
+          },
+          "quest0029": {
+            "light-shared-tools": 72,
+            "rich-shared-workspace": -18,
+            "intensity": 72
+          },
+          "quest0030": {
+            "shared-summaries": 93,
+            "bounded-approved-recording": -23,
+            "intensity": 93
+          },
+          "quest0031": {
+            "honor-established-logic": -19,
+            "allow-telegraphed-anomalies": 78,
+            "intensity": 78
+          },
+          "quest0032": {
+            "direct-speech": 96,
+            "summarized-intention": -24,
+            "intensity": 96
+          },
+          "quest0033": {
+            "declare-thematic-questions": 91,
+            "notice-themes-in-play": -22,
+            "intensity": 91
+          },
+          "quest0034": {
+            "stable-party-alignment": -21,
+            "opt-in-character-friction": 87,
+            "intensity": 87
+          },
+          "quest0035": {
+            "mark-the-transition": -22,
+            "blend-the-transition": 89,
+            "intensity": 89
+          },
+          "quest0036": {
+            "compress-transit": -23,
+            "play-out-selected-routine": 94,
+            "intensity": 94
+          },
+          "quest0037": {
+            "roll-an-open-prompt": 43,
+            "draw-from-established-elements": -10,
+            "intensity": 43
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": -21,
+            "let-the-finish-emerge": 87,
+            "intensity": 87
+          },
+          "quest0039": {
+            "teach-before-the-scene": -21,
+            "teach-in-a-low-stakes-scene": 85,
+            "intensity": 85
+          },
+          "quest0040": {
+            "procedure-checklist": -15,
+            "worked-cases": 62,
+            "intensity": 62
+          }
+        }
+      }
+    },
+    "quest-tactical-solver": {
+      "name": "Tactical Solver",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Likes materially different options and clear state before committing resources.",
+      "skin": "questcapades",
+      "stack": "Tactical Solver",
+      "stackKey": "quest-tactical-solver",
+      "date": "2026",
+      "emblem": "images/emblems/quest-tactical-solver.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Tactical Solver",
+        "archetype": "Tactical Solver",
+        "aboutMe": "Let my planning change which risks I have to take.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": 65,
+            "prepare-moving-parts": -16,
+            "intensity": 65
+          },
+          "quest0002": {
+            "facilitator-opens": 46,
+            "players-propose-scenes": -11,
+            "intensity": 46
+          },
+          "quest0003": {
+            "assigned-worldkeeper": 74,
+            "bounded-player-additions": -18,
+            "intensity": 74
+          },
+          "quest0004": {
+            "provisional-ruling": -20,
+            "pause-for-precedent": 83,
+            "intensity": 83
+          },
+          "quest0005": {
+            "open-player-deliberation": 95,
+            "agreed-character-delegation": -23,
+            "intensity": 95
+          },
+          "quest0006": {
+            "player-transparency": -13,
+            "bounded-secrecy": 54,
+            "intensity": 54
+          },
+          "quest0007": {
+            "agree-a-direction-early": 70,
+            "find-an-objective-in-play": -17,
+            "intensity": 70
+          },
+          "quest0008": {
+            "anchor-with-ties": 40,
+            "discover-ties-later": -10,
+            "intensity": 40
+          },
+          "quest0009": {
+            "prefer-logged-canon": 82,
+            "agree-a-small-repair": -20,
+            "intensity": 82
+          },
+          "quest0010": {
+            "referee-narrates": 62,
+            "acting-player-narrates": -15,
+            "intensity": 62
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 91,
+            "roll-for-texture-too": -22,
+            "intensity": 91
+          },
+          "quest0012": {
+            "clear-binary-result": 88,
+            "graded-consequence": -22,
+            "intensity": 88
+          },
+          "quest0013": {
+            "state-the-threshold": 97,
+            "state-stakes-qualitatively": -24,
+            "intensity": 97
+          },
+          "quest0014": {
+            "advance-with-cost": -23,
+            "block-the-route": 92,
+            "intensity": 92
+          },
+          "quest0015": {
+            "outcome-uncertainty": -22,
+            "situation-uncertainty": 88,
+            "intensity": 88
+          },
+          "quest0016": {
+            "explicit-spatial-state": 98,
+            "approximate-shared-picture": -24,
+            "intensity": 98
+          },
+          "quest0017": {
+            "itemized-choices": 96,
+            "abstract-scarcity": -24,
+            "intensity": 96
+          },
+          "quest0018": {
+            "group-milestone": -18,
+            "visible-activity-criteria": 74,
+            "intensity": 74
+          },
+          "quest0019": {
+            "favor-stated-capabilities": 90,
+            "honor-plausible-invention": -22,
+            "intensity": 90
+          },
+          "quest0020": {
+            "trial-then-review": -23,
+            "adopt-only-at-breakpoints": 95,
+            "intensity": 95
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 68,
+            "make-space-for-an-open-check-in": -17,
+            "intensity": 68
+          },
+          "quest0022": {
+            "visible-pause-cue": 63,
+            "direct-pause-request": -15,
+            "intensity": 63
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": 57,
+            "use-continual-opt-in-prompts": -14,
+            "intensity": 57
+          },
+          "quest0024": {
+            "track-turns-visibly": 71,
+            "watch-engagement-flexibly": -17,
+            "intensity": 71
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 75,
+            "reschedule-pivotal-sessions": -18,
+            "intensity": 75
+          },
+          "quest0026": {
+            "prepared-recap": 81,
+            "player-recollection": -20,
+            "intensity": 81
+          },
+          "quest0027": {
+            "brief-shared-reflection": -15,
+            "asynchronous-optional-feedback": 63,
+            "intensity": 63
+          },
+          "quest0028": {
+            "schedule-breaks-openly": 72,
+            "break-at-consensual-transitions": -18,
+            "intensity": 72
+          },
+          "quest0029": {
+            "light-shared-tools": -24,
+            "rich-shared-workspace": 96,
+            "intensity": 96
+          },
+          "quest0030": {
+            "shared-summaries": 67,
+            "bounded-approved-recording": -16,
+            "intensity": 67
+          },
+          "quest0031": {
+            "honor-established-logic": 97,
+            "allow-telegraphed-anomalies": -24,
+            "intensity": 97
+          },
+          "quest0032": {
+            "direct-speech": -16,
+            "summarized-intention": 67,
+            "intensity": 67
+          },
+          "quest0033": {
+            "declare-thematic-questions": -15,
+            "notice-themes-in-play": 62,
+            "intensity": 62
+          },
+          "quest0034": {
+            "stable-party-alignment": 74,
+            "opt-in-character-friction": -18,
+            "intensity": 74
+          },
+          "quest0035": {
+            "mark-the-transition": 93,
+            "blend-the-transition": -23,
+            "intensity": 93
+          },
+          "quest0036": {
+            "compress-transit": 90,
+            "play-out-selected-routine": -22,
+            "intensity": 90
+          },
+          "quest0037": {
+            "roll-an-open-prompt": -22,
+            "draw-from-established-elements": 89,
+            "intensity": 89
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": 74,
+            "let-the-finish-emerge": -18,
+            "intensity": 74
+          },
+          "quest0039": {
+            "teach-before-the-scene": 88,
+            "teach-in-a-low-stakes-scene": -22,
+            "intensity": 88
+          },
+          "quest0040": {
+            "procedure-checklist": -21,
+            "worked-cases": 86,
+            "intensity": 86
+          }
+        }
+      }
+    },
+    "quest-shared-table-host": {
+      "name": "Shared Table Host",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Removes barriers to taking turns, making requests and joining an ongoing game.",
+      "skin": "questcapades",
+      "stack": "Shared Table Host",
+      "stackKey": "quest-shared-table-host",
+      "date": "2026",
+      "emblem": "images/emblems/quest-shared-table-host.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Shared Table Host",
+        "archetype": "Shared Table Host",
+        "aboutMe": "Everyone should know how to pause and how to be heard when they are ready.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": 57,
+            "prepare-moving-parts": -14,
+            "intensity": 57
+          },
+          "quest0002": {
+            "facilitator-opens": -18,
+            "players-propose-scenes": 73,
+            "intensity": 73
+          },
+          "quest0003": {
+            "assigned-worldkeeper": -19,
+            "bounded-player-additions": 79,
+            "intensity": 79
+          },
+          "quest0004": {
+            "provisional-ruling": 83,
+            "pause-for-precedent": -20,
+            "intensity": 83
+          },
+          "quest0005": {
+            "open-player-deliberation": 98,
+            "agreed-character-delegation": -24,
+            "intensity": 98
+          },
+          "quest0006": {
+            "player-transparency": 83,
+            "bounded-secrecy": -20,
+            "intensity": 83
+          },
+          "quest0007": {
+            "agree-a-direction-early": 93,
+            "find-an-objective-in-play": -23,
+            "intensity": 93
+          },
+          "quest0008": {
+            "anchor-with-ties": 55,
+            "discover-ties-later": -13,
+            "intensity": 55
+          },
+          "quest0009": {
+            "prefer-logged-canon": -17,
+            "agree-a-small-repair": 70,
+            "intensity": 70
+          },
+          "quest0010": {
+            "referee-narrates": -18,
+            "acting-player-narrates": 75,
+            "intensity": 75
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 83,
+            "roll-for-texture-too": -20,
+            "intensity": 83
+          },
+          "quest0012": {
+            "clear-binary-result": -20,
+            "graded-consequence": 81,
+            "intensity": 81
+          },
+          "quest0013": {
+            "state-the-threshold": 93,
+            "state-stakes-qualitatively": -23,
+            "intensity": 93
+          },
+          "quest0014": {
+            "advance-with-cost": 90,
+            "block-the-route": -22,
+            "intensity": 90
+          },
+          "quest0015": {
+            "outcome-uncertainty": 53,
+            "situation-uncertainty": -13,
+            "intensity": 53
+          },
+          "quest0016": {
+            "explicit-spatial-state": -19,
+            "approximate-shared-picture": 78,
+            "intensity": 78
+          },
+          "quest0017": {
+            "itemized-choices": -19,
+            "abstract-scarcity": 76,
+            "intensity": 76
+          },
+          "quest0018": {
+            "group-milestone": 82,
+            "visible-activity-criteria": -20,
+            "intensity": 82
+          },
+          "quest0019": {
+            "favor-stated-capabilities": -19,
+            "honor-plausible-invention": 78,
+            "intensity": 78
+          },
+          "quest0020": {
+            "trial-then-review": 94,
+            "adopt-only-at-breakpoints": -23,
+            "intensity": 94
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 99,
+            "make-space-for-an-open-check-in": -24,
+            "intensity": 99
+          },
+          "quest0022": {
+            "visible-pause-cue": 94,
+            "direct-pause-request": -23,
+            "intensity": 94
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": 91,
+            "use-continual-opt-in-prompts": -22,
+            "intensity": 91
+          },
+          "quest0024": {
+            "track-turns-visibly": 94,
+            "watch-engagement-flexibly": -23,
+            "intensity": 94
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 83,
+            "reschedule-pivotal-sessions": -20,
+            "intensity": 83
+          },
+          "quest0026": {
+            "prepared-recap": 95,
+            "player-recollection": -23,
+            "intensity": 95
+          },
+          "quest0027": {
+            "brief-shared-reflection": -24,
+            "asynchronous-optional-feedback": 97,
+            "intensity": 97
+          },
+          "quest0028": {
+            "schedule-breaks-openly": 96,
+            "break-at-consensual-transitions": -24,
+            "intensity": 96
+          },
+          "quest0029": {
+            "light-shared-tools": 71,
+            "rich-shared-workspace": -17,
+            "intensity": 71
+          },
+          "quest0030": {
+            "shared-summaries": 98,
+            "bounded-approved-recording": -24,
+            "intensity": 98
+          },
+          "quest0031": {
+            "honor-established-logic": 72,
+            "allow-telegraphed-anomalies": -18,
+            "intensity": 72
+          },
+          "quest0032": {
+            "direct-speech": -24,
+            "summarized-intention": 96,
+            "intensity": 96
+          },
+          "quest0033": {
+            "declare-thematic-questions": 71,
+            "notice-themes-in-play": -17,
+            "intensity": 71
+          },
+          "quest0034": {
+            "stable-party-alignment": 73,
+            "opt-in-character-friction": 41,
+            "intensity": 73
+          },
+          "quest0035": {
+            "mark-the-transition": 69,
+            "blend-the-transition": -17,
+            "intensity": 69
+          },
+          "quest0036": {
+            "compress-transit": -16,
+            "play-out-selected-routine": 65,
+            "intensity": 65
+          },
+          "quest0037": {
+            "roll-an-open-prompt": 35,
+            "draw-from-established-elements": 0,
+            "intensity": 35
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": 81,
+            "let-the-finish-emerge": -20,
+            "intensity": 81
+          },
+          "quest0039": {
+            "teach-before-the-scene": -22,
+            "teach-in-a-low-stakes-scene": 91,
+            "intensity": 91
+          },
+          "quest0040": {
+            "procedure-checklist": 89,
+            "worked-cases": -22,
+            "intensity": 89
+          }
+        }
+      }
+    },
+    "quest-prompt-led-improviser": {
+      "name": "Prompt-led Improviser",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Invites bounded surprises and uses short rules and changed circumstances to sustain momentum.",
+      "skin": "questcapades",
+      "stack": "Prompt-led Improviser",
+      "stackKey": "quest-prompt-led-improviser",
+      "date": "2026",
+      "emblem": "images/emblems/quest-prompt-led-improviser.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Prompt-led Improviser",
+        "archetype": "Prompt-led Improviser",
+        "aboutMe": "A good surprise gives us something to answer instead of directions to follow.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": -22,
+            "prepare-moving-parts": 91,
+            "intensity": 91
+          },
+          "quest0002": {
+            "facilitator-opens": -23,
+            "players-propose-scenes": 93,
+            "intensity": 93
+          },
+          "quest0003": {
+            "assigned-worldkeeper": -23,
+            "bounded-player-additions": 94,
+            "intensity": 94
+          },
+          "quest0004": {
+            "provisional-ruling": 91,
+            "pause-for-precedent": -22,
+            "intensity": 91
+          },
+          "quest0005": {
+            "open-player-deliberation": 73,
+            "agreed-character-delegation": -18,
+            "intensity": 73
+          },
+          "quest0006": {
+            "player-transparency": -17,
+            "bounded-secrecy": 71,
+            "intensity": 71
+          },
+          "quest0007": {
+            "agree-a-direction-early": -22,
+            "find-an-objective-in-play": 90,
+            "intensity": 90
+          },
+          "quest0008": {
+            "anchor-with-ties": -21,
+            "discover-ties-later": 84,
+            "intensity": 84
+          },
+          "quest0009": {
+            "prefer-logged-canon": -22,
+            "agree-a-small-repair": 88,
+            "intensity": 88
+          },
+          "quest0010": {
+            "referee-narrates": -22,
+            "acting-player-narrates": 91,
+            "intensity": 91
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": -21,
+            "roll-for-texture-too": 84,
+            "intensity": 84
+          },
+          "quest0012": {
+            "clear-binary-result": -24,
+            "graded-consequence": 98,
+            "intensity": 98
+          },
+          "quest0013": {
+            "state-the-threshold": -19,
+            "state-stakes-qualitatively": 79,
+            "intensity": 79
+          },
+          "quest0014": {
+            "advance-with-cost": 95,
+            "block-the-route": -23,
+            "intensity": 95
+          },
+          "quest0015": {
+            "outcome-uncertainty": -20,
+            "situation-uncertainty": 83,
+            "intensity": 83
+          },
+          "quest0016": {
+            "explicit-spatial-state": -23,
+            "approximate-shared-picture": 92,
+            "intensity": 92
+          },
+          "quest0017": {
+            "itemized-choices": -23,
+            "abstract-scarcity": 95,
+            "intensity": 95
+          },
+          "quest0018": {
+            "group-milestone": 78,
+            "visible-activity-criteria": -19,
+            "intensity": 78
+          },
+          "quest0019": {
+            "favor-stated-capabilities": -24,
+            "honor-plausible-invention": 98,
+            "intensity": 98
+          },
+          "quest0020": {
+            "trial-then-review": 94,
+            "adopt-only-at-breakpoints": -23,
+            "intensity": 94
+          },
+          "quest0021": {
+            "use-a-structured-agenda": -16,
+            "make-space-for-an-open-check-in": 64,
+            "intensity": 64
+          },
+          "quest0022": {
+            "visible-pause-cue": -18,
+            "direct-pause-request": 72,
+            "intensity": 72
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": -21,
+            "use-continual-opt-in-prompts": 84,
+            "intensity": 84
+          },
+          "quest0024": {
+            "track-turns-visibly": -19,
+            "watch-engagement-flexibly": 79,
+            "intensity": 79
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 83,
+            "reschedule-pivotal-sessions": -20,
+            "intensity": 83
+          },
+          "quest0026": {
+            "prepared-recap": -23,
+            "player-recollection": 95,
+            "intensity": 95
+          },
+          "quest0027": {
+            "brief-shared-reflection": -15,
+            "asynchronous-optional-feedback": 60,
+            "intensity": 60
+          },
+          "quest0028": {
+            "schedule-breaks-openly": -21,
+            "break-at-consensual-transitions": 86,
+            "intensity": 86
+          },
+          "quest0029": {
+            "light-shared-tools": 91,
+            "rich-shared-workspace": -22,
+            "intensity": 91
+          },
+          "quest0030": {
+            "shared-summaries": 68,
+            "bounded-approved-recording": -17,
+            "intensity": 68
+          },
+          "quest0031": {
+            "honor-established-logic": -23,
+            "allow-telegraphed-anomalies": 92,
+            "intensity": 92
+          },
+          "quest0032": {
+            "direct-speech": -19,
+            "summarized-intention": 79,
+            "intensity": 79
+          },
+          "quest0033": {
+            "declare-thematic-questions": -22,
+            "notice-themes-in-play": 91,
+            "intensity": 91
+          },
+          "quest0034": {
+            "stable-party-alignment": -15,
+            "opt-in-character-friction": 60,
+            "intensity": 60
+          },
+          "quest0035": {
+            "mark-the-transition": -23,
+            "blend-the-transition": 94,
+            "intensity": 94
+          },
+          "quest0036": {
+            "compress-transit": -20,
+            "play-out-selected-routine": 82,
+            "intensity": 82
+          },
+          "quest0037": {
+            "roll-an-open-prompt": 99,
+            "draw-from-established-elements": -24,
+            "intensity": 99
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": -24,
+            "let-the-finish-emerge": 96,
+            "intensity": 96
+          },
+          "quest0039": {
+            "teach-before-the-scene": -23,
+            "teach-in-a-low-stakes-scene": 94,
+            "intensity": 94
+          },
+          "quest0040": {
+            "procedure-checklist": -20,
+            "worked-cases": 82,
+            "intensity": 82
+          }
+        }
+      }
+    },
+    "quest-parker-introducing-a-library-one-shot": {
+      "name": "Parker introducing a library one-shot",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional host preparing a finite beginner session in a public library room.",
+      "skin": "questcapades",
+      "stack": "Parker introducing a library one-shot",
+      "stackKey": "quest-parker-introducing-a-library-one-shot",
+      "date": "2026",
+      "emblem": "images/emblems/quest-parker-introducing-a-library-one-shot.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Parker introducing a library one-shot",
+        "archetype": "",
+        "aboutMe": "I can offer one clear first scene and teach the rest as choices come up.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": 92,
+            "prepare-moving-parts": -23,
+            "intensity": 92
+          },
+          "quest0002": {
+            "facilitator-opens": 88,
+            "players-propose-scenes": -22,
+            "intensity": 88
+          },
+          "quest0003": {
+            "assigned-worldkeeper": 65,
+            "bounded-player-additions": -16,
+            "intensity": 65
+          },
+          "quest0004": {
+            "provisional-ruling": 93,
+            "pause-for-precedent": -23,
+            "intensity": 93
+          },
+          "quest0005": {
+            "open-player-deliberation": 94,
+            "agreed-character-delegation": -23,
+            "intensity": 94
+          },
+          "quest0006": {
+            "player-transparency": 83,
+            "bounded-secrecy": -20,
+            "intensity": 83
+          },
+          "quest0007": {
+            "agree-a-direction-early": 97,
+            "find-an-objective-in-play": -24,
+            "intensity": 97
+          },
+          "quest0008": {
+            "anchor-with-ties": 72,
+            "discover-ties-later": -18,
+            "intensity": 72
+          },
+          "quest0009": {
+            "prefer-logged-canon": 65,
+            "agree-a-small-repair": -16,
+            "intensity": 65
+          },
+          "quest0010": {
+            "referee-narrates": -16,
+            "acting-player-narrates": 66,
+            "intensity": 66
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 94,
+            "roll-for-texture-too": -23,
+            "intensity": 94
+          },
+          "quest0012": {
+            "clear-binary-result": 82,
+            "graded-consequence": -20,
+            "intensity": 82
+          },
+          "quest0013": {
+            "state-the-threshold": 93,
+            "state-stakes-qualitatively": -23,
+            "intensity": 93
+          },
+          "quest0014": {
+            "advance-with-cost": 86,
+            "block-the-route": -21,
+            "intensity": 86
+          },
+          "quest0015": {
+            "outcome-uncertainty": 61,
+            "situation-uncertainty": -15,
+            "intensity": 61
+          },
+          "quest0016": {
+            "explicit-spatial-state": -21,
+            "approximate-shared-picture": 85,
+            "intensity": 85
+          },
+          "quest0017": {
+            "itemized-choices": -22,
+            "abstract-scarcity": 91,
+            "intensity": 91
+          },
+          "quest0018": {
+            "group-milestone": 78,
+            "visible-activity-criteria": -19,
+            "intensity": 78
+          },
+          "quest0019": {
+            "favor-stated-capabilities": -19,
+            "honor-plausible-invention": 76,
+            "intensity": 76
+          },
+          "quest0020": {
+            "trial-then-review": 88,
+            "adopt-only-at-breakpoints": -22,
+            "intensity": 88
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 98,
+            "make-space-for-an-open-check-in": -24,
+            "intensity": 98
+          },
+          "quest0022": {
+            "visible-pause-cue": 96,
+            "direct-pause-request": -24,
+            "intensity": 96
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": 83,
+            "use-continual-opt-in-prompts": -20,
+            "intensity": 83
+          },
+          "quest0024": {
+            "track-turns-visibly": 90,
+            "watch-engagement-flexibly": -22,
+            "intensity": 90
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": 91,
+            "reschedule-pivotal-sessions": -22,
+            "intensity": 91
+          },
+          "quest0026": {
+            "prepared-recap": 88,
+            "player-recollection": -22,
+            "intensity": 88
+          },
+          "quest0027": {
+            "brief-shared-reflection": -17,
+            "asynchronous-optional-feedback": 69,
+            "intensity": 69
+          },
+          "quest0028": {
+            "schedule-breaks-openly": 94,
+            "break-at-consensual-transitions": -23,
+            "intensity": 94
+          },
+          "quest0029": {
+            "light-shared-tools": 88,
+            "rich-shared-workspace": -22,
+            "intensity": 88
+          },
+          "quest0030": {
+            "shared-summaries": 98,
+            "bounded-approved-recording": -24,
+            "intensity": 98
+          },
+          "quest0031": {
+            "honor-established-logic": 83,
+            "allow-telegraphed-anomalies": -20,
+            "intensity": 83
+          },
+          "quest0032": {
+            "direct-speech": -22,
+            "summarized-intention": 90,
+            "intensity": 90
+          },
+          "quest0033": {
+            "declare-thematic-questions": 79,
+            "notice-themes-in-play": -19,
+            "intensity": 79
+          },
+          "quest0034": {
+            "stable-party-alignment": 87,
+            "opt-in-character-friction": -21,
+            "intensity": 87
+          },
+          "quest0035": {
+            "mark-the-transition": 85,
+            "blend-the-transition": -21,
+            "intensity": 85
+          },
+          "quest0036": {
+            "compress-transit": 95,
+            "play-out-selected-routine": -23,
+            "intensity": 95
+          },
+          "quest0037": {
+            "roll-an-open-prompt": 54,
+            "draw-from-established-elements": -13,
+            "intensity": 54
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": 99,
+            "let-the-finish-emerge": -24,
+            "intensity": 99
+          },
+          "quest0039": {
+            "teach-before-the-scene": -24,
+            "teach-in-a-low-stakes-scene": 97,
+            "intensity": 97
+          },
+          "quest0040": {
+            "procedure-checklist": 89,
+            "worked-cases": -22,
+            "intensity": 89
+          }
+        }
+      }
+    },
+    "quest-brook-returning-to-a-remote-campaign": {
+      "name": "Brook returning to a remote campaign",
+      "kind": "sample",
+      "count": 40,
+      "about": "A fictional player rejoining after several missed sessions with a preference for a shared log.",
+      "skin": "questcapades",
+      "stack": "Brook returning to a remote campaign",
+      "stackKey": "quest-brook-returning-to-a-remote-campaign",
+      "date": "2026",
+      "emblem": "images/emblems/quest-brook-returning-to-a-remote-campaign.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Brook returning to a remote campaign",
+        "archetype": "",
+        "aboutMe": "I can follow the plan if I have a short recap and somewhere to check the details.",
+        "skin": "questcapades",
+        "ratings": {
+          "quest0001": {
+            "prepare-a-sequence": -16,
+            "prepare-moving-parts": 65,
+            "intensity": 65
+          },
+          "quest0002": {
+            "facilitator-opens": 63,
+            "players-propose-scenes": -15,
+            "intensity": 63
+          },
+          "quest0003": {
+            "assigned-worldkeeper": -14,
+            "bounded-player-additions": 59,
+            "intensity": 59
+          },
+          "quest0004": {
+            "provisional-ruling": -18,
+            "pause-for-precedent": 74,
+            "intensity": 74
+          },
+          "quest0005": {
+            "open-player-deliberation": 87,
+            "agreed-character-delegation": -21,
+            "intensity": 87
+          },
+          "quest0006": {
+            "player-transparency": 64,
+            "bounded-secrecy": -16,
+            "intensity": 64
+          },
+          "quest0007": {
+            "agree-a-direction-early": 53,
+            "find-an-objective-in-play": -13,
+            "intensity": 53
+          },
+          "quest0008": {
+            "anchor-with-ties": 76,
+            "discover-ties-later": -19,
+            "intensity": 76
+          },
+          "quest0009": {
+            "prefer-logged-canon": 94,
+            "agree-a-small-repair": -23,
+            "intensity": 94
+          },
+          "quest0010": {
+            "referee-narrates": 71,
+            "acting-player-narrates": -17,
+            "intensity": 71
+          },
+          "quest0011": {
+            "roll-at-consequential-uncertainty": 76,
+            "roll-for-texture-too": -19,
+            "intensity": 76
+          },
+          "quest0012": {
+            "clear-binary-result": -14,
+            "graded-consequence": 58,
+            "intensity": 58
+          },
+          "quest0013": {
+            "state-the-threshold": 85,
+            "state-stakes-qualitatively": -21,
+            "intensity": 85
+          },
+          "quest0014": {
+            "advance-with-cost": -18,
+            "block-the-route": 73,
+            "intensity": 73
+          },
+          "quest0015": {
+            "outcome-uncertainty": -19,
+            "situation-uncertainty": 79,
+            "intensity": 79
+          },
+          "quest0016": {
+            "explicit-spatial-state": 83,
+            "approximate-shared-picture": -20,
+            "intensity": 83
+          },
+          "quest0017": {
+            "itemized-choices": 49,
+            "abstract-scarcity": -12,
+            "intensity": 49
+          },
+          "quest0018": {
+            "group-milestone": 71,
+            "visible-activity-criteria": -17,
+            "intensity": 71
+          },
+          "quest0019": {
+            "favor-stated-capabilities": 60,
+            "honor-plausible-invention": -15,
+            "intensity": 60
+          },
+          "quest0020": {
+            "trial-then-review": -22,
+            "adopt-only-at-breakpoints": 91,
+            "intensity": 91
+          },
+          "quest0021": {
+            "use-a-structured-agenda": 82,
+            "make-space-for-an-open-check-in": -20,
+            "intensity": 82
+          },
+          "quest0022": {
+            "visible-pause-cue": -15,
+            "direct-pause-request": 62,
+            "intensity": 62
+          },
+          "quest0023": {
+            "begin-and-refresh-deliberately": 78,
+            "use-continual-opt-in-prompts": -19,
+            "intensity": 78
+          },
+          "quest0024": {
+            "track-turns-visibly": 89,
+            "watch-engagement-flexibly": -22,
+            "intensity": 89
+          },
+          "quest0025": {
+            "continue-under-agreed-absence-rules": -22,
+            "reschedule-pivotal-sessions": 90,
+            "intensity": 90
+          },
+          "quest0026": {
+            "prepared-recap": 98,
+            "player-recollection": -24,
+            "intensity": 98
+          },
+          "quest0027": {
+            "brief-shared-reflection": -21,
+            "asynchronous-optional-feedback": 86,
+            "intensity": 86
+          },
+          "quest0028": {
+            "schedule-breaks-openly": 91,
+            "break-at-consensual-transitions": -22,
+            "intensity": 91
+          },
+          "quest0029": {
+            "light-shared-tools": -23,
+            "rich-shared-workspace": 94,
+            "intensity": 94
+          },
+          "quest0030": {
+            "shared-summaries": 97,
+            "bounded-approved-recording": -24,
+            "intensity": 97
+          },
+          "quest0031": {
+            "honor-established-logic": 82,
+            "allow-telegraphed-anomalies": -20,
+            "intensity": 82
+          },
+          "quest0032": {
+            "direct-speech": -17,
+            "summarized-intention": 69,
+            "intensity": 69
+          },
+          "quest0033": {
+            "declare-thematic-questions": 69,
+            "notice-themes-in-play": -17,
+            "intensity": 69
+          },
+          "quest0034": {
+            "stable-party-alignment": 81,
+            "opt-in-character-friction": -20,
+            "intensity": 81
+          },
+          "quest0035": {
+            "mark-the-transition": 92,
+            "blend-the-transition": -23,
+            "intensity": 92
+          },
+          "quest0036": {
+            "compress-transit": -16,
+            "play-out-selected-routine": 64,
+            "intensity": 64
+          },
+          "quest0037": {
+            "roll-an-open-prompt": -17,
+            "draw-from-established-elements": 69,
+            "intensity": 69
+          },
+          "quest0038": {
+            "use-an-endpoint-condition": 87,
+            "let-the-finish-emerge": -21,
+            "intensity": 87
+          },
+          "quest0039": {
+            "teach-before-the-scene": 81,
+            "teach-in-a-low-stakes-scene": -20,
+            "intensity": 81
+          },
+          "quest0040": {
+            "procedure-checklist": 92,
+            "worked-cases": -23,
+            "intensity": 92
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "story",
+    "output": "story",
+    "explicitness": "none",
+    "panel": "story",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an indaba in story form about a tabletop session whose constraints and choices reflect the selected table practices.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Represent table boundaries and participant agency independently from what characters decide.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "story",
+    "output": "story",
+    "explicitness": "none",
+    "panel": "story",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a tabletop session whose constraints and choices reflect the selected table practices using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Represent table boundaries and participant agency independently from what characters decide.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

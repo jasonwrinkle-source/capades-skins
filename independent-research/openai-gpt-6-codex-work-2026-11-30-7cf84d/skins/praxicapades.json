@@ -1,0 +1,5471 @@
+{
+  "name": "Praxicapades",
+  "skin": "praxicapades",
+  "domain": "Applied mathematics, modeling, computation and value",
+  "meter": "priority",
+  "about": "Choose and challenge mathematical models from problem framing through decision handoff.",
+  "categories": [
+    {
+      "id": "cat-framing-a-model",
+      "name": "Framing a model",
+      "topics": [
+        {
+          "id": "praxi0001",
+          "name": "Resolution",
+          "question": "Should a first model retain individuals or aggregate them into groups?",
+          "poles": [
+            {
+              "key": "aggregate-first",
+              "label": "Aggregate first (represent groups by summaries)"
+            },
+            {
+              "key": "individual-first",
+              "label": "Individual first (preserve meaningful heterogeneity)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first model retain individuals or aggregate them into groups?",
+            "poles": [
+              {
+                "label": "Aggregate first (represent groups by summaries)",
+                "text": "Represent groups by summaries."
+              },
+              {
+                "label": "Individual first (preserve meaningful heterogeneity)",
+                "text": "Preserve meaningful heterogeneity."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0001",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0002",
+          "name": "Purpose",
+          "question": "Should a model optimize prediction or explain a decision-relevant mechanism?",
+          "poles": [
+            {
+              "key": "predictive-objective",
+              "label": "Predictive objective (prioritize performance on unseen cases)"
+            },
+            {
+              "key": "mechanistic-objective",
+              "label": "Mechanistic objective (represent the process that a decision may alter)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a model optimize prediction or explain a decision-relevant mechanism?",
+            "poles": [
+              {
+                "label": "Predictive objective (prioritize performance on unseen cases)",
+                "text": "Prioritize performance on unseen cases."
+              },
+              {
+                "label": "Mechanistic objective (represent the process that a decision may alter)",
+                "text": "Represent the process that a decision may alter."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0002",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0003",
+          "name": "System boundary",
+          "question": "Should a model use a fixed boundary or explicitly simulate feedback from adjacent systems?",
+          "poles": [
+            {
+              "key": "fixed-boundary",
+              "label": "Fixed boundary (specify external conditions as inputs)"
+            },
+            {
+              "key": "endogenous-feedback",
+              "label": "Endogenous feedback (treat consequential external responses as part of the model)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a model use a fixed boundary or explicitly simulate feedback from adjacent systems?",
+            "poles": [
+              {
+                "label": "Fixed boundary (specify external conditions as inputs)",
+                "text": "Specify external conditions as inputs."
+              },
+              {
+                "label": "Endogenous feedback (treat consequential external responses as part of the model)",
+                "text": "Treat consequential external responses as part of the model."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0003",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0004",
+          "name": "Time representation",
+          "question": "Should a first model use discrete periods or continuous time?",
+          "poles": [
+            {
+              "key": "discrete-periods",
+              "label": "Discrete periods (use finite reporting or decision steps)"
+            },
+            {
+              "key": "continuous-time",
+              "label": "Continuous time (model evolution between observations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first model use discrete periods or continuous time?",
+            "poles": [
+              {
+                "label": "Discrete periods (use finite reporting or decision steps)",
+                "text": "Use finite reporting or decision steps."
+              },
+              {
+                "label": "Continuous time (model evolution between observations)",
+                "text": "Model evolution between observations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0004",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0005",
+          "name": "Randomness",
+          "question": "Should observed variability be built into the model or treated as uncertainty around a deterministic core?",
+          "poles": [
+            {
+              "key": "deterministic-core",
+              "label": "Deterministic core (use fixed dynamics with a separate sensitivity range)"
+            },
+            {
+              "key": "stochastic-core",
+              "label": "Stochastic core (make random variation part of modeled outcomes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should observed variability be built into the model or treated as uncertainty around a deterministic core?",
+            "poles": [
+              {
+                "label": "Deterministic core (use fixed dynamics with a separate sensitivity range)",
+                "text": "Use fixed dynamics with a separate sensitivity range."
+              },
+              {
+                "label": "Stochastic core (make random variation part of modeled outcomes)",
+                "text": "Make random variation part of modeled outcomes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0005",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0006",
+          "name": "Unknown inputs",
+          "question": "Should unknown values be estimated jointly or bounded separately?",
+          "poles": [
+            {
+              "key": "joint-estimation",
+              "label": "Joint estimation (fit related unknowns together)"
+            },
+            {
+              "key": "separate-bounds",
+              "label": "Separate bounds (show plausible ranges without forcing agreement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should unknown values be estimated jointly or bounded separately?",
+            "poles": [
+              {
+                "label": "Joint estimation (fit related unknowns together)",
+                "text": "Fit related unknowns together."
+              },
+              {
+                "label": "Separate bounds (show plausible ranges without forcing agreement)",
+                "text": "Show plausible ranges without forcing agreement."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0006",
+          "archetype": "praxi-mechanistic-modeler"
+        }
+      ]
+    },
+    {
+      "id": "cat-uncertainty-and-evidence",
+      "name": "Uncertainty and evidence",
+      "topics": [
+        {
+          "id": "praxi0007",
+          "name": "Uncertainty summary",
+          "question": "Should reporting lead with an interval or a point estimate and diagnostics?",
+          "poles": [
+            {
+              "key": "interval-lead",
+              "label": "Interval lead (foreground a range and its construction)"
+            },
+            {
+              "key": "point-and-diagnostics",
+              "label": "Point and diagnostics (foreground the estimate with linked checks)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should reporting lead with an interval or a point estimate and diagnostics?",
+            "poles": [
+              {
+                "label": "Interval lead (foreground a range and its construction)",
+                "text": "Foreground a range and its construction."
+              },
+              {
+                "label": "Point and diagnostics (foreground the estimate with linked checks)",
+                "text": "Foreground the estimate with linked checks."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0007",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0008",
+          "name": "Sources of uncertainty",
+          "question": "Should the uncertainty statement combine terms or expose components separately?",
+          "poles": [
+            {
+              "key": "combined-uncertainty",
+              "label": "Combined uncertainty (summarize the joint impact in one quantity)"
+            },
+            {
+              "key": "component-budget",
+              "label": "Component budget (report uncertainty contributions and their dependencies)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the uncertainty statement combine terms or expose components separately?",
+            "poles": [
+              {
+                "label": "Combined uncertainty (summarize the joint impact in one quantity)",
+                "text": "Summarize the joint impact in one quantity."
+              },
+              {
+                "label": "Component budget (report uncertainty contributions and their dependencies)",
+                "text": "Report uncertainty contributions and their dependencies."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0008",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0009",
+          "name": "Uncertain tails",
+          "question": "Should tail decisions rely on a fitted distribution or stress scenarios?",
+          "poles": [
+            {
+              "key": "distribution",
+              "label": "Distribution (estimate a probability model with candid tail assumptions)"
+            },
+            {
+              "key": "stress-scenarios",
+              "label": "Stress scenarios (probe consequential cases without claiming frequencies)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should tail decisions rely on a fitted distribution or stress scenarios?",
+            "poles": [
+              {
+                "label": "Distribution (estimate a probability model with candid tail assumptions)",
+                "text": "Estimate a probability model with candid tail assumptions."
+              },
+              {
+                "label": "Stress scenarios (probe consequential cases without claiming frequencies)",
+                "text": "Probe consequential cases without claiming frequencies."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0009",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0010",
+          "name": "Model checking",
+          "question": "Should validation start with ordinary held-out cases or independently collected conditions?",
+          "poles": [
+            {
+              "key": "ordinary-holdout",
+              "label": "Ordinary holdout (use a comparable withheld sample first)"
+            },
+            {
+              "key": "independent-conditions",
+              "label": "Independent conditions (test where collection or environment differs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should validation start with ordinary held-out cases or independently collected conditions?",
+            "poles": [
+              {
+                "label": "Ordinary holdout (use a comparable withheld sample first)",
+                "text": "Use a comparable withheld sample first."
+              },
+              {
+                "label": "Independent conditions (test where collection or environment differs)",
+                "text": "Test where collection or environment differs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0010",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0011",
+          "name": "Uncertainty revisions",
+          "question": "Should analysis prioritize propagating existing uncertainty or acquiring better inputs?",
+          "poles": [
+            {
+              "key": "propagate-first",
+              "label": "Propagate first (analyze effects of currently defensible uncertainties)"
+            },
+            {
+              "key": "measure-first",
+              "label": "Measure first (improve critical poorly known inputs before refinement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should analysis prioritize propagating existing uncertainty or acquiring better inputs?",
+            "poles": [
+              {
+                "label": "Propagate first (analyze effects of currently defensible uncertainties)",
+                "text": "Analyze effects of currently defensible uncertainties."
+              },
+              {
+                "label": "Measure first (improve critical poorly known inputs before refinement)",
+                "text": "Improve critical poorly known inputs before refinement."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0011",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0012",
+          "name": "Structural alternatives",
+          "question": "Should disagreement between models be reported as an ensemble or a comparison of scenarios?",
+          "poles": [
+            {
+              "key": "ensemble-summary",
+              "label": "Ensemble summary (combine models using stated weights)"
+            },
+            {
+              "key": "scenario-comparison",
+              "label": "Scenario comparison (retain each well-motivated structure separately)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should disagreement between models be reported as an ensemble or a comparison of scenarios?",
+            "poles": [
+              {
+                "label": "Ensemble summary (combine models using stated weights)",
+                "text": "Combine models using stated weights."
+              },
+              {
+                "label": "Scenario comparison (retain each well-motivated structure separately)",
+                "text": "Retain each well-motivated structure separately."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0012",
+          "archetype": "praxi-risk-scenario-analyst"
+        }
+      ]
+    },
+    {
+      "id": "cat-computation-and-error",
+      "name": "Computation and error",
+      "topics": [
+        {
+          "id": "praxi0013",
+          "name": "Discretization effort",
+          "question": "Should numerical effort move toward a finer mesh or a higher-order method?",
+          "poles": [
+            {
+              "key": "finer-mesh",
+              "label": "Finer mesh (increase spatial or temporal resolution)"
+            },
+            {
+              "key": "higher-order",
+              "label": "Higher order (increase approximation order where conditions permit)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should numerical effort move toward a finer mesh or a higher-order method?",
+            "poles": [
+              {
+                "label": "Finer mesh (increase spatial or temporal resolution)",
+                "text": "Increase spatial or temporal resolution."
+              },
+              {
+                "label": "Higher order (increase approximation order where conditions permit)",
+                "text": "Increase approximation order where conditions permit."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0013",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0014",
+          "name": "Solve versus condition",
+          "question": "Should a failed numerical calculation first be diagnosed through residual or conditioning?",
+          "poles": [
+            {
+              "key": "residual-first",
+              "label": "Residual first (check how closely the computed result satisfies equations)"
+            },
+            {
+              "key": "condition-first",
+              "label": "Condition first (estimate sensitivity of the mathematical problem)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a failed numerical calculation first be diagnosed through residual or conditioning?",
+            "poles": [
+              {
+                "label": "Residual first (check how closely the computed result satisfies equations)",
+                "text": "Check how closely the computed result satisfies equations."
+              },
+              {
+                "label": "Condition first (estimate sensitivity of the mathematical problem)",
+                "text": "Estimate sensitivity of the mathematical problem."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0014",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0015",
+          "name": "Direct or iterative solution",
+          "question": "Should a linear solve use a factorization or exploit iteration?",
+          "poles": [
+            {
+              "key": "factorization",
+              "label": "Factorization (compute and reuse a matrix decomposition)"
+            },
+            {
+              "key": "iteration",
+              "label": "Iteration (update approximate solutions using matrix operations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a linear solve use a factorization or exploit iteration?",
+            "poles": [
+              {
+                "label": "Factorization (compute and reuse a matrix decomposition)",
+                "text": "Compute and reuse a matrix decomposition."
+              },
+              {
+                "label": "Iteration (update approximate solutions using matrix operations)",
+                "text": "Update approximate solutions using matrix operations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0015",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0016",
+          "name": "Adaptivity",
+          "question": "Should numerical resolution be uniform or adjusted under local error indicators?",
+          "poles": [
+            {
+              "key": "uniform-schedule",
+              "label": "Uniform schedule (use a consistent mesh or step across the domain)"
+            },
+            {
+              "key": "adaptive-schedule",
+              "label": "Adaptive schedule (vary resolution where error indicators require it)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should numerical resolution be uniform or adjusted under local error indicators?",
+            "poles": [
+              {
+                "label": "Uniform schedule (use a consistent mesh or step across the domain)",
+                "text": "Use a consistent mesh or step across the domain."
+              },
+              {
+                "label": "Adaptive schedule (vary resolution where error indicators require it)",
+                "text": "Vary resolution where error indicators require it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0016",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0017",
+          "name": "Accuracy budget",
+          "question": "Should calculation stop at problem tolerance or push to numerical precision?",
+          "poles": [
+            {
+              "key": "problem-tolerance",
+              "label": "Problem tolerance (solve to a justified accuracy bound)"
+            },
+            {
+              "key": "numerical-precision",
+              "label": "Numerical precision (drive a verification run close to achievable precision)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should calculation stop at problem tolerance or push to numerical precision?",
+            "poles": [
+              {
+                "label": "Problem tolerance (solve to a justified accuracy bound)",
+                "text": "Solve to a justified accuracy bound."
+              },
+              {
+                "label": "Numerical precision (drive a verification run close to achievable precision)",
+                "text": "Drive a verification run close to achievable precision."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0017",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0018",
+          "name": "Cross-check method",
+          "question": "Should verification rely on repeated refinement or a different numerical formulation?",
+          "poles": [
+            {
+              "key": "refinement-check",
+              "label": "Refinement check (repeat estimation at increasing resolution)"
+            },
+            {
+              "key": "independent-check",
+              "label": "Independent check (compare a materially different formulation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should verification rely on repeated refinement or a different numerical formulation?",
+            "poles": [
+              {
+                "label": "Refinement check (repeat estimation at increasing resolution)",
+                "text": "Repeat estimation at increasing resolution."
+              },
+              {
+                "label": "Independent check (compare a materially different formulation)",
+                "text": "Compare a materially different formulation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0018",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0019",
+          "name": "Surrogate use",
+          "question": "Should repeated evaluations use a surrogate or the original solver?",
+          "poles": [
+            {
+              "key": "surrogate",
+              "label": "Surrogate (reuse a learned or reduced approximation)"
+            },
+            {
+              "key": "original-solver",
+              "label": "Original solver (evaluate the underlying equations each time)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should repeated evaluations use a surrogate or the original solver?",
+            "poles": [
+              {
+                "label": "Surrogate (reuse a learned or reduced approximation)",
+                "text": "Reuse a learned or reduced approximation."
+              },
+              {
+                "label": "Original solver (evaluate the underlying equations each time)",
+                "text": "Evaluate the underlying equations each time."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0019",
+          "archetype": "praxi-mechanistic-modeler"
+        }
+      ]
+    },
+    {
+      "id": "cat-optimization-and-feasible-choice",
+      "name": "Optimization and feasible choice",
+      "topics": [
+        {
+          "id": "praxi0020",
+          "name": "Optimization target",
+          "question": "Should the main solution minimize a weighted sum or expose efficient trade-offs?",
+          "poles": [
+            {
+              "key": "weighted-objective",
+              "label": "Weighted objective (set explicit exchange rates among objectives)"
+            },
+            {
+              "key": "trade-off-frontier",
+              "label": "Trade-off frontier (report feasible nondominated alternatives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the main solution minimize a weighted sum or expose efficient trade-offs?",
+            "poles": [
+              {
+                "label": "Weighted objective (set explicit exchange rates among objectives)",
+                "text": "Set explicit exchange rates among objectives."
+              },
+              {
+                "label": "Trade-off frontier (report feasible nondominated alternatives)",
+                "text": "Report feasible nondominated alternatives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0020",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0021",
+          "name": "Feasibility",
+          "question": "Should a requirement be encoded as hard constraint or soft penalty?",
+          "poles": [
+            {
+              "key": "hard-constraint",
+              "label": "Hard constraint (disallow options outside the stated limit)"
+            },
+            {
+              "key": "soft-penalty",
+              "label": "Soft penalty (charge explicit cost for deviations)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a requirement be encoded as hard constraint or soft penalty?",
+            "poles": [
+              {
+                "label": "Hard constraint (disallow options outside the stated limit)",
+                "text": "Disallow options outside the stated limit."
+              },
+              {
+                "label": "Soft penalty (charge explicit cost for deviations)",
+                "text": "Charge explicit cost for deviations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0021",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0022",
+          "name": "Uncertain constraints",
+          "question": "Should feasibility be secured over every stated scenario or limited to a stated risk tolerance?",
+          "poles": [
+            {
+              "key": "robust-protection",
+              "label": "Robust protection (require feasibility throughout an uncertainty set)"
+            },
+            {
+              "key": "risk-limited-protection",
+              "label": "Risk-limited protection (allow a quantified violation chance under a stated distribution)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should feasibility be secured over every stated scenario or limited to a stated risk tolerance?",
+            "poles": [
+              {
+                "label": "Robust protection (require feasibility throughout an uncertainty set)",
+                "text": "Require feasibility throughout an uncertainty set."
+              },
+              {
+                "label": "Risk-limited protection (allow a quantified violation chance under a stated distribution)",
+                "text": "Allow a quantified violation chance under a stated distribution."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0022",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0023",
+          "name": "Convex relaxation",
+          "question": "Should a nonconvex choice use a solvable relaxation or preserve original constraints?",
+          "poles": [
+            {
+              "key": "relaxation",
+              "label": "Relaxation (solve a tractable enlarged formulation first)"
+            },
+            {
+              "key": "original-formulation",
+              "label": "Original formulation (retain physical and discrete constraints in search)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a nonconvex choice use a solvable relaxation or preserve original constraints?",
+            "poles": [
+              {
+                "label": "Relaxation (solve a tractable enlarged formulation first)",
+                "text": "Solve a tractable enlarged formulation first."
+              },
+              {
+                "label": "Original formulation (retain physical and discrete constraints in search)",
+                "text": "Retain physical and discrete constraints in search."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0023",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0024",
+          "name": "Dual values",
+          "question": "Should sensitivity be reported through dual quantities or direct recomputation?",
+          "poles": [
+            {
+              "key": "dual-interpretation",
+              "label": "Dual interpretation (use local shadow values with their assumptions)"
+            },
+            {
+              "key": "recompute-scenarios",
+              "label": "Recompute scenarios (solve again after a changed assumption)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should sensitivity be reported through dual quantities or direct recomputation?",
+            "poles": [
+              {
+                "label": "Dual interpretation (use local shadow values with their assumptions)",
+                "text": "Use local shadow values with their assumptions."
+              },
+              {
+                "label": "Recompute scenarios (solve again after a changed assumption)",
+                "text": "Solve again after a changed assumption."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0024",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0025",
+          "name": "Feasible incumbents",
+          "question": "Should a time-limited decision prioritize a great solution or a strong quality bound?",
+          "poles": [
+            {
+              "key": "incumbent-quality",
+              "label": "Incumbent quality (spend compute finding a demonstrably feasible better action)"
+            },
+            {
+              "key": "quality-bound",
+              "label": "Quality bound (spend compute tightening the certified optimality gap)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a time-limited decision prioritize a great solution or a strong quality bound?",
+            "poles": [
+              {
+                "label": "Incumbent quality (spend compute finding a demonstrably feasible better action)",
+                "text": "Spend compute finding a demonstrably feasible better action."
+              },
+              {
+                "label": "Quality bound (spend compute tightening the certified optimality gap)",
+                "text": "Spend compute tightening the certified optimality gap."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0025",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0026",
+          "name": "Stability of choice",
+          "question": "Should a recommendation select the exact nominal optimizer or a near-optimal stable plan?",
+          "poles": [
+            {
+              "key": "nominal-optimum",
+              "label": "Nominal optimum (use the best decision under the chosen model)"
+            },
+            {
+              "key": "stable-near-optimum",
+              "label": "Stable near-optimum (prefer decisions robust to plausible input or timing changes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a recommendation select the exact nominal optimizer or a near-optimal stable plan?",
+            "poles": [
+              {
+                "label": "Nominal optimum (use the best decision under the chosen model)",
+                "text": "Use the best decision under the chosen model."
+              },
+              {
+                "label": "Stable near-optimum (prefer decisions robust to plausible input or timing changes)",
+                "text": "Prefer decisions robust to plausible input or timing changes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0026",
+          "archetype": "praxi-numerical-verifier"
+        }
+      ]
+    },
+    {
+      "id": "cat-verification-and-use",
+      "name": "Verification and use",
+      "topics": [
+        {
+          "id": "praxi0027",
+          "name": "Reproducible handoff",
+          "question": "Should an analysis deliver an executable workflow or a method narrative first?",
+          "poles": [
+            {
+              "key": "executable-workflow",
+              "label": "Executable workflow (provide runnable versioned inputs and code)"
+            },
+            {
+              "key": "method-narrative",
+              "label": "Method narrative (document assumptions, judgment calls and alternatives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an analysis deliver an executable workflow or a method narrative first?",
+            "poles": [
+              {
+                "label": "Executable workflow (provide runnable versioned inputs and code)",
+                "text": "Provide runnable versioned inputs and code."
+              },
+              {
+                "label": "Method narrative (document assumptions, judgment calls and alternatives)",
+                "text": "Document assumptions, judgment calls and alternatives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0027",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0028",
+          "name": "Independent challenge",
+          "question": "Should confidence come from recreating one analysis or a differently designed replication?",
+          "poles": [
+            {
+              "key": "recreation",
+              "label": "Recreation (rerun given inputs through documented steps)"
+            },
+            {
+              "key": "replication",
+              "label": "Replication (collect or test independent data under a comparable question)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should confidence come from recreating one analysis or a differently designed replication?",
+            "poles": [
+              {
+                "label": "Recreation (rerun given inputs through documented steps)",
+                "text": "Rerun given inputs through documented steps."
+              },
+              {
+                "label": "Replication (collect or test independent data under a comparable question)",
+                "text": "Collect or test independent data under a comparable question."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0028",
+          "archetype": "praxi-risk-scenario-analyst"
+        },
+        {
+          "id": "praxi0029",
+          "name": "Failed validation",
+          "question": "Should a failed result be corrected immediately or first frozen as a diagnostic baseline?",
+          "poles": [
+            {
+              "key": "fix-first",
+              "label": "Fix first (patch a known and localized failure promptly)"
+            },
+            {
+              "key": "freeze-first",
+              "label": "Freeze first (record the failing configuration before changing it)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a failed result be corrected immediately or first frozen as a diagnostic baseline?",
+            "poles": [
+              {
+                "label": "Fix first (patch a known and localized failure promptly)",
+                "text": "Patch a known and localized failure promptly."
+              },
+              {
+                "label": "Freeze first (record the failing configuration before changing it)",
+                "text": "Record the failing configuration before changing it."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0029",
+          "archetype": "praxi-numerical-verifier"
+        },
+        {
+          "id": "praxi0030",
+          "name": "Qualification",
+          "question": "Should a result be authorized broadly or constrained to tested conditions?",
+          "poles": [
+            {
+              "key": "broad-claim",
+              "label": "Broad claim (authorize use across a defined mechanism-supported class)"
+            },
+            {
+              "key": "tested-scope",
+              "label": "Tested scope (limit interpretation to verified settings and dimensions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a result be authorized broadly or constrained to tested conditions?",
+            "poles": [
+              {
+                "label": "Broad claim (authorize use across a defined mechanism-supported class)",
+                "text": "Authorize use across a defined mechanism-supported class."
+              },
+              {
+                "label": "Tested scope (limit interpretation to verified settings and dimensions)",
+                "text": "Limit interpretation to verified settings and dimensions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0030",
+          "archetype": "praxi-mechanistic-modeler"
+        },
+        {
+          "id": "praxi0031",
+          "name": "Audit priority",
+          "question": "Should review begin with assumptions or numerical output reproducibility?",
+          "poles": [
+            {
+              "key": "assumption-audit",
+              "label": "Assumption audit (check estimand and boundary first)"
+            },
+            {
+              "key": "output-audit",
+              "label": "Output audit (recreate reported values before broader evaluation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should review begin with assumptions or numerical output reproducibility?",
+            "poles": [
+              {
+                "label": "Assumption audit (check estimand and boundary first)",
+                "text": "Check estimand and boundary first."
+              },
+              {
+                "label": "Output audit (recreate reported values before broader evaluation)",
+                "text": "Recreate reported values before broader evaluation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/praxi-research.md#praxi0031",
+          "archetype": "praxi-risk-scenario-analyst"
+        }
+      ]
+    },
+    {
+      "id": "cat-value-and-decision-support",
+      "name": "Value and decision support",
+      "subcategories": [
+        {
+          "id": "sub-value-and-decision-support-1",
+          "name": "Value and decision support (Burden distribution to Implementation evidence)",
+          "topics": [
+            {
+              "id": "praxi0032",
+              "name": "Burden distribution",
+              "question": "Should a model lead with total benefit or disaggregate effects across affected groups?",
+              "poles": [
+                {
+                  "key": "total-benefit",
+                  "label": "Total benefit (lead with aggregate gains using stated units)"
+                },
+                {
+                  "key": "distributed-accounting",
+                  "label": "Distributed accounting (foreground who bears the burden)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a model lead with total benefit or disaggregate effects across affected groups?",
+                "poles": [
+                  {
+                    "label": "Total benefit (lead with aggregate gains using stated units)",
+                    "text": "Lead with aggregate gains using stated units."
+                  },
+                  {
+                    "label": "Distributed accounting (foreground who bears the burden)",
+                    "text": "Foreground who bears the burden."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0032",
+              "archetype": "praxi-risk-scenario-analyst"
+            },
+            {
+              "id": "praxi0033",
+              "name": "Assumption disclosure",
+              "question": "Should a recommendation expose model caveats in a decision summary or provide a technical appendix only?",
+              "poles": [
+                {
+                  "key": "integrated-caveats",
+                  "label": "Integrated caveats (put consequential assumptions beside the recommendation)"
+                },
+                {
+                  "key": "technical-appendix",
+                  "label": "Technical appendix (keep full diagnostics and boundary details in a separately navigable record)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a recommendation expose model caveats in a decision summary or provide a technical appendix only?",
+                "poles": [
+                  {
+                    "label": "Integrated caveats (put consequential assumptions beside the recommendation)",
+                    "text": "Put consequential assumptions beside the recommendation."
+                  },
+                  {
+                    "label": "Technical appendix (keep full diagnostics and boundary details in a separately navigable record)",
+                    "text": "Keep full diagnostics and boundary details in a separately navigable record."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0033",
+              "archetype": "praxi-mechanistic-modeler"
+            },
+            {
+              "id": "praxi0034",
+              "name": "Reversibility",
+              "question": "Should a modeled decision favor reversible steps or commit once the nominal evidence clears a bar?",
+              "poles": [
+                {
+                  "key": "reversible-pilot",
+                  "label": "Reversible pilot (choose a smaller step with a route back)"
+                },
+                {
+                  "key": "full-commitment",
+                  "label": "Full commitment (implement the selected policy when evidence meets a stated bar)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a modeled decision favor reversible steps or commit once the nominal evidence clears a bar?",
+                "poles": [
+                  {
+                    "label": "Reversible pilot (choose a smaller step with a route back)",
+                    "text": "Choose a smaller step with a route back."
+                  },
+                  {
+                    "label": "Full commitment (implement the selected policy when evidence meets a stated bar)",
+                    "text": "Implement the selected policy when evidence meets a stated bar."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0034",
+              "archetype": "praxi-risk-scenario-analyst"
+            },
+            {
+              "id": "praxi0035",
+              "name": "Interpretability costs",
+              "question": "Should a transparent model be preferred when it loses a small amount of accuracy?",
+              "poles": [
+                {
+                  "key": "transparent-model",
+                  "label": "Transparent model (favor directly inspectable assumptions and effects)"
+                },
+                {
+                  "key": "performance-led-model",
+                  "label": "Performance-led model (choose reliably better out-of-sample performance with safeguards)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a transparent model be preferred when it loses a small amount of accuracy?",
+                "poles": [
+                  {
+                    "label": "Transparent model (favor directly inspectable assumptions and effects)",
+                    "text": "Favor directly inspectable assumptions and effects."
+                  },
+                  {
+                    "label": "Performance-led model (choose reliably better out-of-sample performance with safeguards)",
+                    "text": "Choose reliably better out-of-sample performance with safeguards."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0035",
+              "archetype": "praxi-mechanistic-modeler"
+            },
+            {
+              "id": "praxi0036",
+              "name": "Choice ownership",
+              "question": "Should a model pick an option after weights are supplied or display the alternatives for judgment?",
+              "poles": [
+                {
+                  "key": "delegated-rule",
+                  "label": "Delegated rule (apply explicitly authorized weights to select a decision)"
+                },
+                {
+                  "key": "advisory-display",
+                  "label": "Advisory display (show trade-offs and ask the responsible people to choose)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a model pick an option after weights are supplied or display the alternatives for judgment?",
+                "poles": [
+                  {
+                    "label": "Delegated rule (apply explicitly authorized weights to select a decision)",
+                    "text": "Apply explicitly authorized weights to select a decision."
+                  },
+                  {
+                    "label": "Advisory display (show trade-offs and ask the responsible people to choose)",
+                    "text": "Show trade-offs and ask the responsible people to choose."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0036",
+              "archetype": "praxi-mechanistic-modeler"
+            },
+            {
+              "id": "praxi0037",
+              "name": "Evidence under time pressure",
+              "question": "Should a team ship a provisional estimate or wait for stronger validation?",
+              "poles": [
+                {
+                  "key": "provisional-estimate",
+                  "label": "Provisional estimate (share a bounded time-sensitive result with clear status)"
+                },
+                {
+                  "key": "validation-first",
+                  "label": "Validation first (withhold operational recommendation until critical tests pass)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should a team ship a provisional estimate or wait for stronger validation?",
+                "poles": [
+                  {
+                    "label": "Provisional estimate (share a bounded time-sensitive result with clear status)",
+                    "text": "Share a bounded time-sensitive result with clear status."
+                  },
+                  {
+                    "label": "Validation first (withhold operational recommendation until critical tests pass)",
+                    "text": "Withhold operational recommendation until critical tests pass."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0037",
+              "archetype": "praxi-mechanistic-modeler"
+            },
+            {
+              "id": "praxi0038",
+              "name": "Cost of delay",
+              "question": "Should additional analysis be justified by expected improvement or by a minimum evidence standard?",
+              "poles": [
+                {
+                  "key": "value-of-information",
+                  "label": "Value of information (compare likely decision improvement with analysis cost)"
+                },
+                {
+                  "key": "evidence-floor",
+                  "label": "Evidence floor (require auditable basic checks regardless of expected gain)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should additional analysis be justified by expected improvement or by a minimum evidence standard?",
+                "poles": [
+                  {
+                    "label": "Value of information (compare likely decision improvement with analysis cost)",
+                    "text": "Compare likely decision improvement with analysis cost."
+                  },
+                  {
+                    "label": "Evidence floor (require auditable basic checks regardless of expected gain)",
+                    "text": "Require auditable basic checks regardless of expected gain."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0038",
+              "archetype": "praxi-mechanistic-modeler"
+            },
+            {
+              "id": "praxi0039",
+              "name": "Implementation evidence",
+              "question": "Should success be assessed against the model objective or actual downstream outcomes?",
+              "poles": [
+                {
+                  "key": "objective-tracking",
+                  "label": "Objective tracking (compare observed operation with the formal target)"
+                },
+                {
+                  "key": "outcome-tracking",
+                  "label": "Outcome tracking (check real effects beyond the surrogate target)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should success be assessed against the model objective or actual downstream outcomes?",
+                "poles": [
+                  {
+                    "label": "Objective tracking (compare observed operation with the formal target)",
+                    "text": "Compare observed operation with the formal target."
+                  },
+                  {
+                    "label": "Outcome tracking (check real effects beyond the surrogate target)",
+                    "text": "Check real effects beyond the surrogate target."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0039",
+              "archetype": "praxi-mechanistic-modeler"
+            }
+          ]
+        },
+        {
+          "id": "sub-value-and-decision-support-2",
+          "name": "Value and decision support (Trust calibration to Trust calibration)",
+          "topics": [
+            {
+              "id": "praxi0040",
+              "name": "Trust calibration",
+              "question": "Should confidence summaries emphasize one grade or structured limitations?",
+              "poles": [
+                {
+                  "key": "single-grade",
+                  "label": "Single grade (communicate an agreed overall confidence when a quick decision is required)"
+                },
+                {
+                  "key": "structured-limitations",
+                  "label": "Structured limitations (separate computational, empirical and value uncertainty)"
+                }
+              ],
+              "hovertip": {
+                "issue": "Should confidence summaries emphasize one grade or structured limitations?",
+                "poles": [
+                  {
+                    "label": "Single grade (communicate an agreed overall confidence when a quick decision is required)",
+                    "text": "Communicate an agreed overall confidence when a quick decision is required."
+                  },
+                  {
+                    "label": "Structured limitations (separate computational, empirical and value uncertainty)",
+                    "text": "Separate computational, empirical and value uncertainty."
+                  }
+                ]
+              },
+              "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+              "glyphLabel": "2 positions",
+              "risk": false,
+              "widget": "slider",
+              "source": "../research/praxi-research.md#praxi0040",
+              "archetype": "praxi-numerical-verifier"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "praxi-mechanistic-modeler": {
+      "name": "Mechanistic Modeler",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type seeking interpretable process structure for decisions beyond the observation window.",
+      "skin": "praxicapades",
+      "stack": "Mechanistic Modeler",
+      "stackKey": "praxi-mechanistic-modeler",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-mechanistic-modeler.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Mechanistic Modeler",
+        "archetype": "Mechanistic Modeler",
+        "aboutMe": "I want a model that changes for the right reason when a decision changes the process.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": -30,
+              "individual-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "aggregate-first": -23,
+              "individual-first": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": -30,
+              "mechanistic-objective": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "predictive-objective": -19,
+              "mechanistic-objective": 55,
+              "intensity": 55
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": -30,
+              "endogenous-feedback": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fixed-boundary": -27,
+              "endogenous-feedback": 79,
+              "intensity": 79
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 65,
+              "continuous-time": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "discrete-periods": 51,
+              "continuous-time": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 88,
+              "stochastic-core": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "deterministic-core": 69,
+              "stochastic-core": -23,
+              "intensity": 69
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 20,
+              "separate-bounds": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 16,
+              "separate-bounds": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": -30,
+              "point-and-diagnostics": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "interval-lead": -23,
+              "point-and-diagnostics": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": 65,
+              "component-budget": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "combined-uncertainty": 51,
+              "component-budget": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -23,
+              "stress-scenarios": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": 88,
+              "independent-conditions": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ordinary-holdout": 69,
+              "independent-conditions": -23,
+              "intensity": 69
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": -30,
+              "measure-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "propagate-first": -23,
+              "measure-first": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": 20,
+              "scenario-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ensemble-summary": 16,
+              "scenario-comparison": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 65,
+              "higher-order": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finer-mesh": 51,
+              "higher-order": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 35,
+              "condition-first": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "residual-first": 27,
+              "condition-first": 35,
+              "intensity": 35
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": 65,
+              "iteration": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "factorization": 51,
+              "iteration": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": 20,
+              "adaptive-schedule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "uniform-schedule": 16,
+              "adaptive-schedule": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 20,
+              "numerical-precision": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "problem-tolerance": 16,
+              "numerical-precision": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": 88,
+              "independent-check": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": 69,
+              "independent-check": -23,
+              "intensity": 69
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": -30,
+              "original-solver": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": -23,
+              "original-solver": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": 20,
+              "trade-off-frontier": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "weighted-objective": 16,
+              "trade-off-frontier": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 65,
+              "soft-penalty": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "hard-constraint": 51,
+              "soft-penalty": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": -30,
+              "risk-limited-protection": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "robust-protection": -23,
+              "risk-limited-protection": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 65,
+              "original-formulation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relaxation": 51,
+              "original-formulation": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 20,
+              "recompute-scenarios": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dual-interpretation": 16,
+              "recompute-scenarios": 51,
+              "intensity": 51
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 65,
+              "quality-bound": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "incumbent-quality": 51,
+              "quality-bound": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": 65,
+              "stable-near-optimum": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "nominal-optimum": 51,
+              "stable-near-optimum": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 65,
+              "method-narrative": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "executable-workflow": 51,
+              "method-narrative": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": 65,
+              "replication": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "recreation": 51,
+              "replication": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": 65,
+              "freeze-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fix-first": 51,
+              "freeze-first": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -23,
+              "tested-scope": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 65,
+              "output-audit": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "assumption-audit": 51,
+              "output-audit": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": 65,
+              "distributed-accounting": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-benefit": 51,
+              "distributed-accounting": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 69,
+              "technical-appendix": -23,
+              "intensity": 69
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 65,
+              "full-commitment": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "reversible-pilot": 51,
+              "full-commitment": 16,
+              "intensity": 51
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 69,
+              "performance-led-model": -23,
+              "intensity": 69
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": -30,
+              "advisory-display": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": -23,
+              "advisory-display": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": -30,
+              "validation-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": -23,
+              "validation-first": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": -30,
+              "evidence-floor": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": -23,
+              "evidence-floor": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": -30,
+              "outcome-tracking": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": -23,
+              "outcome-tracking": 69,
+              "intensity": 69
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": 65,
+              "structured-limitations": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "single-grade": 51,
+              "structured-limitations": 16,
+              "intensity": 51
+            }
+          }
+        }
+      }
+    },
+    "praxi-numerical-verifier": {
+      "name": "Numerical Verifier",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type separating conditioning, convergence and implementation before recommending use.",
+      "skin": "praxicapades",
+      "stack": "Numerical Verifier",
+      "stackKey": "praxi-numerical-verifier",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-numerical-verifier.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Numerical Verifier",
+        "archetype": "Numerical Verifier",
+        "aboutMe": "I identify which error dominates before investing more calculations.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": 65,
+              "individual-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "aggregate-first": 48,
+              "individual-first": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 65,
+              "mechanistic-objective": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "predictive-objective": 48,
+              "mechanistic-objective": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 42,
+              "endogenous-feedback": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "fixed-boundary": 31,
+              "endogenous-feedback": 31,
+              "intensity": 31
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 20,
+              "continuous-time": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "discrete-periods": 15,
+              "continuous-time": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 88,
+              "stochastic-core": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "deterministic-core": 65,
+              "stochastic-core": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 20,
+              "separate-bounds": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 15,
+              "separate-bounds": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 65,
+              "point-and-diagnostics": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "interval-lead": 48,
+              "point-and-diagnostics": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": 20,
+              "component-budget": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "combined-uncertainty": 15,
+              "component-budget": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": 88,
+              "stress-scenarios": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": 65,
+              "stress-scenarios": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": 65,
+              "independent-conditions": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ordinary-holdout": 48,
+              "independent-conditions": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 88,
+              "measure-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "propagate-first": 65,
+              "measure-first": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": 65,
+              "scenario-comparison": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ensemble-summary": 48,
+              "scenario-comparison": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": -30,
+              "higher-order": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finer-mesh": -22,
+              "higher-order": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": -30,
+              "condition-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "residual-first": -15,
+              "condition-first": 45,
+              "intensity": 45
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": 88,
+              "iteration": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "factorization": 65,
+              "iteration": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": 88,
+              "adaptive-schedule": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": 65,
+              "adaptive-schedule": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": -30,
+              "numerical-precision": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "problem-tolerance": -22,
+              "numerical-precision": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -26,
+              "independent-check": 77,
+              "intensity": 77
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": -30,
+              "original-solver": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": -22,
+              "original-solver": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": 65,
+              "trade-off-frontier": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "weighted-objective": 48,
+              "trade-off-frontier": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 65,
+              "soft-penalty": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "hard-constraint": 48,
+              "soft-penalty": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": 65,
+              "risk-limited-protection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "robust-protection": 48,
+              "risk-limited-protection": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 20,
+              "original-formulation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relaxation": 15,
+              "original-formulation": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 88,
+              "recompute-scenarios": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "dual-interpretation": 65,
+              "recompute-scenarios": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 20,
+              "quality-bound": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "incumbent-quality": 15,
+              "quality-bound": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": -30,
+              "stable-near-optimum": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "nominal-optimum": -22,
+              "stable-near-optimum": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 88,
+              "method-narrative": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "executable-workflow": 65,
+              "method-narrative": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": 65,
+              "replication": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "recreation": 48,
+              "replication": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -22,
+              "freeze-first": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -22,
+              "tested-scope": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 20,
+              "output-audit": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "assumption-audit": 15,
+              "output-audit": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": 42,
+              "distributed-accounting": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "total-benefit": 31,
+              "distributed-accounting": 31,
+              "intensity": 31
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 65,
+              "technical-appendix": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "integrated-caveats": 48,
+              "technical-appendix": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 65,
+              "full-commitment": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "reversible-pilot": 48,
+              "full-commitment": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 65,
+              "performance-led-model": -22,
+              "intensity": 65
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": 65,
+              "advisory-display": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "delegated-rule": 48,
+              "advisory-display": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": 20,
+              "validation-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "provisional-estimate": 15,
+              "validation-first": 48,
+              "intensity": 48
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": -30,
+              "evidence-floor": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": -22,
+              "evidence-floor": 65,
+              "intensity": 65
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": 65,
+              "outcome-tracking": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "objective-tracking": 48,
+              "outcome-tracking": 15,
+              "intensity": 48
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -22,
+              "structured-limitations": 65,
+              "intensity": 65
+            }
+          }
+        }
+      }
+    },
+    "praxi-risk-scenario-analyst": {
+      "name": "Risk Scenario Analyst",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type comparing consequential failures under uncertain distributions.",
+      "skin": "praxicapades",
+      "stack": "Risk Scenario Analyst",
+      "stackKey": "praxi-risk-scenario-analyst",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-risk-scenario-analyst.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Risk Scenario Analyst",
+        "archetype": "Risk Scenario Analyst",
+        "aboutMe": "I keep stress cases visible until the tail assumptions can be defended.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": 20,
+              "individual-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "aggregate-first": 17,
+              "individual-first": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 20,
+              "mechanistic-objective": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "predictive-objective": 17,
+              "mechanistic-objective": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 65,
+              "endogenous-feedback": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 54,
+              "endogenous-feedback": 17,
+              "intensity": 54
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": -30,
+              "continuous-time": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "discrete-periods": -25,
+              "continuous-time": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": -30,
+              "stochastic-core": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "deterministic-core": -25,
+              "stochastic-core": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 20,
+              "separate-bounds": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 17,
+              "separate-bounds": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 88,
+              "point-and-diagnostics": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "interval-lead": 73,
+              "point-and-diagnostics": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": -30,
+              "component-budget": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "combined-uncertainty": -25,
+              "component-budget": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -27,
+              "stress-scenarios": 80,
+              "intensity": 80
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": -30,
+              "independent-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ordinary-holdout": -25,
+              "independent-conditions": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 88,
+              "measure-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "propagate-first": 73,
+              "measure-first": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": -30,
+              "scenario-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ensemble-summary": -25,
+              "scenario-comparison": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 65,
+              "higher-order": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finer-mesh": 54,
+              "higher-order": 17,
+              "intensity": 54
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 20,
+              "condition-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "residual-first": 17,
+              "condition-first": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": 20,
+              "iteration": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "factorization": 17,
+              "iteration": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": -30,
+              "adaptive-schedule": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": -25,
+              "adaptive-schedule": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 88,
+              "numerical-precision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "problem-tolerance": 73,
+              "numerical-precision": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -25,
+              "independent-check": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": -30,
+              "original-solver": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": -25,
+              "original-solver": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": -30,
+              "trade-off-frontier": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "weighted-objective": -25,
+              "trade-off-frontier": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 88,
+              "soft-penalty": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "hard-constraint": 73,
+              "soft-penalty": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": -30,
+              "risk-limited-protection": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "robust-protection": -20,
+              "risk-limited-protection": 60,
+              "intensity": 60
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 88,
+              "original-formulation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "relaxation": 73,
+              "original-formulation": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 88,
+              "recompute-scenarios": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "dual-interpretation": 73,
+              "recompute-scenarios": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": -30,
+              "quality-bound": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "incumbent-quality": -25,
+              "quality-bound": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": -30,
+              "stable-near-optimum": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "nominal-optimum": -25,
+              "stable-near-optimum": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 65,
+              "method-narrative": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "executable-workflow": 54,
+              "method-narrative": 17,
+              "intensity": 54
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": -30,
+              "replication": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "recreation": -25,
+              "replication": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -25,
+              "freeze-first": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -25,
+              "tested-scope": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 88,
+              "output-audit": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "assumption-audit": 73,
+              "output-audit": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": -30,
+              "distributed-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-benefit": -25,
+              "distributed-accounting": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 65,
+              "technical-appendix": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "integrated-caveats": 54,
+              "technical-appendix": 17,
+              "intensity": 54
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 88,
+              "full-commitment": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reversible-pilot": 73,
+              "full-commitment": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 73,
+              "performance-led-model": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": -30,
+              "advisory-display": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": -25,
+              "advisory-display": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": 20,
+              "validation-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "provisional-estimate": 17,
+              "validation-first": 54,
+              "intensity": 54
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": 88,
+              "evidence-floor": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": 73,
+              "evidence-floor": -25,
+              "intensity": 73
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": -30,
+              "outcome-tracking": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": -25,
+              "outcome-tracking": 73,
+              "intensity": 73
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -25,
+              "structured-limitations": 73,
+              "intensity": 73
+            }
+          }
+        }
+      }
+    },
+    "praxi-operational-optimizer": {
+      "name": "Operational Optimizer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type delivering demonstrably feasible plans with time and compute limits.",
+      "skin": "praxicapades",
+      "stack": "Operational Optimizer",
+      "stackKey": "praxi-operational-optimizer",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-operational-optimizer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Operational Optimizer",
+        "archetype": "Operational Optimizer",
+        "aboutMe": "I keep a feasible plan ready and show the quality guarantee we achieved.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": 88,
+              "individual-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "aggregate-first": 56,
+              "individual-first": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 88,
+              "mechanistic-objective": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "predictive-objective": 56,
+              "mechanistic-objective": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 20,
+              "endogenous-feedback": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 13,
+              "endogenous-feedback": 42,
+              "intensity": 42
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 88,
+              "continuous-time": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "discrete-periods": 56,
+              "continuous-time": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 65,
+              "stochastic-core": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "deterministic-core": 42,
+              "stochastic-core": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 65,
+              "separate-bounds": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 42,
+              "separate-bounds": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 20,
+              "point-and-diagnostics": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "interval-lead": 13,
+              "point-and-diagnostics": 42,
+              "intensity": 42
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": 65,
+              "component-budget": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "combined-uncertainty": 42,
+              "component-budget": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": 65,
+              "stress-scenarios": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "distribution": 42,
+              "stress-scenarios": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": 65,
+              "independent-conditions": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ordinary-holdout": 42,
+              "independent-conditions": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 65,
+              "measure-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "propagate-first": 42,
+              "measure-first": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": 42,
+              "scenario-comparison": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "ensemble-summary": 27,
+              "scenario-comparison": 27,
+              "intensity": 27
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 20,
+              "higher-order": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finer-mesh": 13,
+              "higher-order": 42,
+              "intensity": 42
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 88,
+              "condition-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "residual-first": 56,
+              "condition-first": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": -30,
+              "iteration": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "factorization": -19,
+              "iteration": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": 88,
+              "adaptive-schedule": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": 56,
+              "adaptive-schedule": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 88,
+              "numerical-precision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "problem-tolerance": 56,
+              "numerical-precision": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -19,
+              "independent-check": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": 88,
+              "original-solver": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": 56,
+              "original-solver": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": 88,
+              "trade-off-frontier": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "weighted-objective": 56,
+              "trade-off-frontier": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 88,
+              "soft-penalty": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "hard-constraint": 45,
+              "soft-penalty": -15,
+              "intensity": 45
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": 88,
+              "risk-limited-protection": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "robust-protection": 56,
+              "risk-limited-protection": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 88,
+              "original-formulation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "relaxation": 56,
+              "original-formulation": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": -30,
+              "recompute-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "dual-interpretation": -19,
+              "recompute-scenarios": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 88,
+              "quality-bound": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "incumbent-quality": 68,
+              "quality-bound": -23,
+              "intensity": 68
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": 88,
+              "stable-near-optimum": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "nominal-optimum": 56,
+              "stable-near-optimum": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 88,
+              "method-narrative": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "executable-workflow": 56,
+              "method-narrative": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": 65,
+              "replication": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "recreation": 42,
+              "replication": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -19,
+              "freeze-first": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": 65,
+              "tested-scope": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "broad-claim": 42,
+              "tested-scope": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 20,
+              "output-audit": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "assumption-audit": 13,
+              "output-audit": 42,
+              "intensity": 42
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": 88,
+              "distributed-accounting": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-benefit": 56,
+              "distributed-accounting": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 56,
+              "technical-appendix": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": -30,
+              "full-commitment": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reversible-pilot": -19,
+              "full-commitment": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": -30,
+              "performance-led-model": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": -19,
+              "performance-led-model": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": 88,
+              "advisory-display": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": 56,
+              "advisory-display": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": 88,
+              "validation-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": 56,
+              "validation-first": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": 65,
+              "evidence-floor": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "value-of-information": 42,
+              "evidence-floor": 13,
+              "intensity": 42
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": 88,
+              "outcome-tracking": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": 56,
+              "outcome-tracking": -19,
+              "intensity": 56
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": 65,
+              "structured-limitations": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "single-grade": 42,
+              "structured-limitations": 13,
+              "intensity": 42
+            }
+          }
+        }
+      }
+    },
+    "praxi-distributional-steward": {
+      "name": "Distributional Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type protecting stakeholder voice and recognizing hidden distributional costs.",
+      "skin": "praxicapades",
+      "stack": "Distributional Steward",
+      "stackKey": "praxi-distributional-steward",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-distributional-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Distributional Steward",
+        "archetype": "Distributional Steward",
+        "aboutMe": "I want the record to identify who pays for the claimed gain.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": -30,
+              "individual-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "aggregate-first": -26,
+              "individual-first": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 20,
+              "mechanistic-objective": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "predictive-objective": 17,
+              "mechanistic-objective": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 20,
+              "endogenous-feedback": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 17,
+              "endogenous-feedback": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 65,
+              "continuous-time": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "discrete-periods": 56,
+              "continuous-time": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 42,
+              "stochastic-core": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "deterministic-core": 36,
+              "stochastic-core": 36,
+              "intensity": 36
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 42,
+              "separate-bounds": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "joint-estimation": 36,
+              "separate-bounds": 36,
+              "intensity": 36
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 88,
+              "point-and-diagnostics": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "interval-lead": 76,
+              "point-and-diagnostics": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": -30,
+              "component-budget": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "combined-uncertainty": -26,
+              "component-budget": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -26,
+              "stress-scenarios": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": -30,
+              "independent-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ordinary-holdout": -26,
+              "independent-conditions": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 65,
+              "measure-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "propagate-first": 56,
+              "measure-first": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": -30,
+              "scenario-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ensemble-summary": -26,
+              "scenario-comparison": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 42,
+              "higher-order": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "finer-mesh": 36,
+              "higher-order": 36,
+              "intensity": 36
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 65,
+              "condition-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "residual-first": 56,
+              "condition-first": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": 65,
+              "iteration": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "factorization": 56,
+              "iteration": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": 20,
+              "adaptive-schedule": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "uniform-schedule": 17,
+              "adaptive-schedule": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 20,
+              "numerical-precision": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "problem-tolerance": 17,
+              "numerical-precision": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -26,
+              "independent-check": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": 65,
+              "original-solver": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "surrogate": 56,
+              "original-solver": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": -30,
+              "trade-off-frontier": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "weighted-objective": -26,
+              "trade-off-frontier": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 88,
+              "soft-penalty": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "hard-constraint": 76,
+              "soft-penalty": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": -30,
+              "risk-limited-protection": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "robust-protection": -26,
+              "risk-limited-protection": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 65,
+              "original-formulation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relaxation": 56,
+              "original-formulation": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 20,
+              "recompute-scenarios": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dual-interpretation": 17,
+              "recompute-scenarios": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 20,
+              "quality-bound": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "incumbent-quality": 17,
+              "quality-bound": 56,
+              "intensity": 56
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": 65,
+              "stable-near-optimum": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "nominal-optimum": 56,
+              "stable-near-optimum": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": -30,
+              "method-narrative": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "executable-workflow": -26,
+              "method-narrative": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": -30,
+              "replication": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "recreation": -26,
+              "replication": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -26,
+              "freeze-first": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -26,
+              "tested-scope": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 65,
+              "output-audit": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "assumption-audit": 56,
+              "output-audit": 17,
+              "intensity": 56
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": -30,
+              "distributed-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-benefit": -17,
+              "distributed-accounting": 49,
+              "intensity": 49
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 76,
+              "technical-appendix": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 88,
+              "full-commitment": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reversible-pilot": 76,
+              "full-commitment": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 76,
+              "performance-led-model": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": -30,
+              "advisory-display": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": -28,
+              "advisory-display": 83,
+              "intensity": 83
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": -30,
+              "validation-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": -26,
+              "validation-first": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": 88,
+              "evidence-floor": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": 76,
+              "evidence-floor": -26,
+              "intensity": 76
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": -30,
+              "outcome-tracking": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": -26,
+              "outcome-tracking": 76,
+              "intensity": 76
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -26,
+              "structured-limitations": 76,
+              "intensity": 76
+            }
+          }
+        }
+      }
+    },
+    "praxi-independent-replicator": {
+      "name": "Independent Replicator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An ideal type aiming to reproduce reported numbers and challenge transfer claims using independent evidence.",
+      "skin": "praxicapades",
+      "stack": "Independent Replicator",
+      "stackKey": "praxi-independent-replicator",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-independent-replicator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Independent Replicator",
+        "archetype": "Independent Replicator",
+        "aboutMe": "I first recreate the result, then change what could explain the agreement.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": 65,
+              "individual-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "aggregate-first": 55,
+              "individual-first": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 65,
+              "mechanistic-objective": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "predictive-objective": 55,
+              "mechanistic-objective": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 65,
+              "endogenous-feedback": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 55,
+              "endogenous-feedback": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 65,
+              "continuous-time": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "discrete-periods": 55,
+              "continuous-time": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 20,
+              "stochastic-core": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "deterministic-core": 17,
+              "stochastic-core": 55,
+              "intensity": 55
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 65,
+              "separate-bounds": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 55,
+              "separate-bounds": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 88,
+              "point-and-diagnostics": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "interval-lead": 74,
+              "point-and-diagnostics": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": -30,
+              "component-budget": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "combined-uncertainty": -25,
+              "component-budget": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -25,
+              "stress-scenarios": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": -30,
+              "independent-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ordinary-holdout": -25,
+              "independent-conditions": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 65,
+              "measure-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "propagate-first": 55,
+              "measure-first": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": -30,
+              "scenario-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ensemble-summary": -25,
+              "scenario-comparison": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": -30,
+              "higher-order": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finer-mesh": -25,
+              "higher-order": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 88,
+              "condition-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "residual-first": 74,
+              "condition-first": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": -30,
+              "iteration": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "factorization": -25,
+              "iteration": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": -30,
+              "adaptive-schedule": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": -25,
+              "adaptive-schedule": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 88,
+              "numerical-precision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "problem-tolerance": 74,
+              "numerical-precision": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -25,
+              "independent-check": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": -30,
+              "original-solver": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": -25,
+              "original-solver": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": 20,
+              "trade-off-frontier": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "weighted-objective": 17,
+              "trade-off-frontier": 55,
+              "intensity": 55
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 88,
+              "soft-penalty": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "hard-constraint": 74,
+              "soft-penalty": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": 65,
+              "risk-limited-protection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "robust-protection": 55,
+              "risk-limited-protection": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 65,
+              "original-formulation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "relaxation": 55,
+              "original-formulation": 17,
+              "intensity": 55
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 20,
+              "recompute-scenarios": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dual-interpretation": 17,
+              "recompute-scenarios": 55,
+              "intensity": 55
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 88,
+              "quality-bound": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "incumbent-quality": 74,
+              "quality-bound": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": 20,
+              "stable-near-optimum": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "nominal-optimum": 17,
+              "stable-near-optimum": 55,
+              "intensity": 55
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 88,
+              "method-narrative": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "executable-workflow": 74,
+              "method-narrative": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": -30,
+              "replication": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "recreation": -29,
+              "replication": 84,
+              "intensity": 84
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -25,
+              "freeze-first": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -22,
+              "tested-scope": 66,
+              "intensity": 66
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": -30,
+              "output-audit": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "assumption-audit": -25,
+              "output-audit": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": -30,
+              "distributed-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-benefit": -25,
+              "distributed-accounting": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 74,
+              "technical-appendix": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 88,
+              "full-commitment": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reversible-pilot": 74,
+              "full-commitment": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 74,
+              "performance-led-model": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": -30,
+              "advisory-display": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": -25,
+              "advisory-display": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": -30,
+              "validation-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": -25,
+              "validation-first": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": 88,
+              "evidence-floor": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": 74,
+              "evidence-floor": -25,
+              "intensity": 74
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": -30,
+              "outcome-tracking": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": -25,
+              "outcome-tracking": 74,
+              "intensity": 74
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -25,
+              "structured-limitations": 74,
+              "intensity": 74
+            }
+          }
+        }
+      }
+    },
+    "praxi-bina-planning-library-hours": {
+      "name": "Bina Planning Library Hours",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional public analyst comparing opening schedules with sparse data and different patron access patterns.",
+      "skin": "praxicapades",
+      "stack": "Bina Planning Library Hours",
+      "stackKey": "praxi-bina-planning-library-hours",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-bina-planning-library-hours.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Bina Planning Library Hours",
+        "archetype": "",
+        "aboutMe": "I show benefits by neighborhood and pilot any change that could cut access.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": -30,
+              "individual-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "aggregate-first": -24,
+              "individual-first": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": -30,
+              "mechanistic-objective": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "predictive-objective": -24,
+              "mechanistic-objective": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 20,
+              "endogenous-feedback": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 16,
+              "endogenous-feedback": 52,
+              "intensity": 52
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 88,
+              "continuous-time": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "discrete-periods": 70,
+              "continuous-time": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": -30,
+              "stochastic-core": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "deterministic-core": -24,
+              "stochastic-core": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": 20,
+              "separate-bounds": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "joint-estimation": 16,
+              "separate-bounds": 52,
+              "intensity": 52
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 88,
+              "point-and-diagnostics": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "interval-lead": 70,
+              "point-and-diagnostics": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": -30,
+              "component-budget": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "combined-uncertainty": -24,
+              "component-budget": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -24,
+              "stress-scenarios": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": -30,
+              "independent-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ordinary-holdout": -24,
+              "independent-conditions": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 88,
+              "measure-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "propagate-first": 70,
+              "measure-first": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": -30,
+              "scenario-comparison": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "ensemble-summary": -24,
+              "scenario-comparison": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 65,
+              "higher-order": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "finer-mesh": 52,
+              "higher-order": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 20,
+              "condition-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "residual-first": 16,
+              "condition-first": 52,
+              "intensity": 52
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": 20,
+              "iteration": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "factorization": 16,
+              "iteration": 52,
+              "intensity": 52
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": 88,
+              "adaptive-schedule": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": 70,
+              "adaptive-schedule": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 65,
+              "numerical-precision": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "problem-tolerance": 52,
+              "numerical-precision": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": 65,
+              "independent-check": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "refinement-check": 52,
+              "independent-check": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": 65,
+              "original-solver": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "surrogate": 52,
+              "original-solver": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": -30,
+              "trade-off-frontier": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "weighted-objective": -24,
+              "trade-off-frontier": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": -30,
+              "soft-penalty": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "hard-constraint": -24,
+              "soft-penalty": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": 88,
+              "risk-limited-protection": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "robust-protection": 70,
+              "risk-limited-protection": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 35,
+              "original-formulation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "relaxation": 28,
+              "original-formulation": 36,
+              "intensity": 36
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": 20,
+              "recompute-scenarios": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dual-interpretation": 16,
+              "recompute-scenarios": 52,
+              "intensity": 52
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 65,
+              "quality-bound": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "incumbent-quality": 52,
+              "quality-bound": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": -30,
+              "stable-near-optimum": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "nominal-optimum": -24,
+              "stable-near-optimum": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 65,
+              "method-narrative": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "executable-workflow": 52,
+              "method-narrative": 16,
+              "intensity": 52
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": -30,
+              "replication": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "recreation": -24,
+              "replication": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": -30,
+              "freeze-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "fix-first": -24,
+              "freeze-first": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -24,
+              "tested-scope": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": 88,
+              "output-audit": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "assumption-audit": 70,
+              "output-audit": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": -30,
+              "distributed-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-benefit": -20,
+              "distributed-accounting": 57,
+              "intensity": 57
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 70,
+              "technical-appendix": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 88,
+              "full-commitment": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "reversible-pilot": 80,
+              "full-commitment": -27,
+              "intensity": 80
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 70,
+              "performance-led-model": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": -30,
+              "advisory-display": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "delegated-rule": -24,
+              "advisory-display": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": 88,
+              "validation-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": 70,
+              "validation-first": -24,
+              "intensity": 70
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": -30,
+              "evidence-floor": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": -24,
+              "evidence-floor": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": -30,
+              "outcome-tracking": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": -24,
+              "outcome-tracking": 70,
+              "intensity": 70
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -24,
+              "structured-limitations": 70,
+              "intensity": 70
+            }
+          }
+        }
+      }
+    },
+    "praxi-milo-re-running-a-forecast": {
+      "name": "Milo Re-running a Forecast",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional analyst reproducing a staffing forecast before its author leaves.",
+      "skin": "praxicapades",
+      "stack": "Milo Re-running a Forecast",
+      "stackKey": "praxi-milo-re-running-a-forecast",
+      "date": "2026",
+      "emblem": "images/emblems/praxi-milo-re-running-a-forecast.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Milo Re-running a Forecast",
+        "archetype": "",
+        "aboutMe": "I rerun the same inputs and mark the decisions that remain unstable.",
+        "skin": "praxicapades",
+        "ratings": {
+          "praxi0001": {
+            "advocacy": {
+              "aggregate-first": 65,
+              "individual-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "aggregate-first": 46,
+              "individual-first": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0002": {
+            "advocacy": {
+              "predictive-objective": 88,
+              "mechanistic-objective": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "predictive-objective": 62,
+              "mechanistic-objective": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0003": {
+            "advocacy": {
+              "fixed-boundary": 65,
+              "endogenous-feedback": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fixed-boundary": 46,
+              "endogenous-feedback": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0004": {
+            "advocacy": {
+              "discrete-periods": 88,
+              "continuous-time": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "discrete-periods": 62,
+              "continuous-time": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0005": {
+            "advocacy": {
+              "deterministic-core": 65,
+              "stochastic-core": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "deterministic-core": 46,
+              "stochastic-core": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0006": {
+            "advocacy": {
+              "joint-estimation": -30,
+              "separate-bounds": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "joint-estimation": -21,
+              "separate-bounds": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0007": {
+            "advocacy": {
+              "interval-lead": 65,
+              "point-and-diagnostics": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "interval-lead": 46,
+              "point-and-diagnostics": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0008": {
+            "advocacy": {
+              "combined-uncertainty": 20,
+              "component-budget": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "combined-uncertainty": 14,
+              "component-budget": 46,
+              "intensity": 46
+            }
+          },
+          "praxi0009": {
+            "advocacy": {
+              "distribution": -30,
+              "stress-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "distribution": -21,
+              "stress-scenarios": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0010": {
+            "advocacy": {
+              "ordinary-holdout": 65,
+              "independent-conditions": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ordinary-holdout": 46,
+              "independent-conditions": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0011": {
+            "advocacy": {
+              "propagate-first": 88,
+              "measure-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "propagate-first": 62,
+              "measure-first": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0012": {
+            "advocacy": {
+              "ensemble-summary": 20,
+              "scenario-comparison": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "ensemble-summary": 14,
+              "scenario-comparison": 46,
+              "intensity": 46
+            }
+          },
+          "praxi0013": {
+            "advocacy": {
+              "finer-mesh": 88,
+              "higher-order": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "finer-mesh": 62,
+              "higher-order": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0014": {
+            "advocacy": {
+              "residual-first": 65,
+              "condition-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "residual-first": 46,
+              "condition-first": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0015": {
+            "advocacy": {
+              "factorization": -30,
+              "iteration": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "factorization": -21,
+              "iteration": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0016": {
+            "advocacy": {
+              "uniform-schedule": -30,
+              "adaptive-schedule": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "uniform-schedule": -21,
+              "adaptive-schedule": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0017": {
+            "advocacy": {
+              "problem-tolerance": 88,
+              "numerical-precision": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "problem-tolerance": 62,
+              "numerical-precision": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0018": {
+            "advocacy": {
+              "refinement-check": -30,
+              "independent-check": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "refinement-check": -21,
+              "independent-check": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0019": {
+            "advocacy": {
+              "surrogate": 88,
+              "original-solver": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "surrogate": 62,
+              "original-solver": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0020": {
+            "advocacy": {
+              "weighted-objective": 88,
+              "trade-off-frontier": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "weighted-objective": 62,
+              "trade-off-frontier": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0021": {
+            "advocacy": {
+              "hard-constraint": 65,
+              "soft-penalty": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "hard-constraint": 46,
+              "soft-penalty": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0022": {
+            "advocacy": {
+              "robust-protection": 65,
+              "risk-limited-protection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "robust-protection": 46,
+              "risk-limited-protection": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0023": {
+            "advocacy": {
+              "relaxation": 88,
+              "original-formulation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "relaxation": 62,
+              "original-formulation": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0024": {
+            "advocacy": {
+              "dual-interpretation": -30,
+              "recompute-scenarios": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "dual-interpretation": -21,
+              "recompute-scenarios": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0025": {
+            "advocacy": {
+              "incumbent-quality": 65,
+              "quality-bound": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "incumbent-quality": 46,
+              "quality-bound": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0026": {
+            "advocacy": {
+              "nominal-optimum": -30,
+              "stable-near-optimum": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "nominal-optimum": -21,
+              "stable-near-optimum": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0027": {
+            "advocacy": {
+              "executable-workflow": 88,
+              "method-narrative": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "executable-workflow": 78,
+              "method-narrative": -27,
+              "intensity": 78
+            }
+          },
+          "praxi0028": {
+            "advocacy": {
+              "recreation": 88,
+              "replication": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "recreation": 62,
+              "replication": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0029": {
+            "advocacy": {
+              "fix-first": 65,
+              "freeze-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "fix-first": 40,
+              "freeze-first": 12,
+              "intensity": 40
+            }
+          },
+          "praxi0030": {
+            "advocacy": {
+              "broad-claim": -30,
+              "tested-scope": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "broad-claim": -21,
+              "tested-scope": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0031": {
+            "advocacy": {
+              "assumption-audit": -30,
+              "output-audit": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "assumption-audit": -21,
+              "output-audit": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0032": {
+            "advocacy": {
+              "total-benefit": 65,
+              "distributed-accounting": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-benefit": 46,
+              "distributed-accounting": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0033": {
+            "advocacy": {
+              "integrated-caveats": 88,
+              "technical-appendix": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "integrated-caveats": 62,
+              "technical-appendix": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0034": {
+            "advocacy": {
+              "reversible-pilot": 65,
+              "full-commitment": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "reversible-pilot": 46,
+              "full-commitment": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0035": {
+            "advocacy": {
+              "transparent-model": 88,
+              "performance-led-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "transparent-model": 62,
+              "performance-led-model": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0036": {
+            "advocacy": {
+              "delegated-rule": 65,
+              "advisory-display": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "delegated-rule": 46,
+              "advisory-display": 14,
+              "intensity": 46
+            }
+          },
+          "praxi0037": {
+            "advocacy": {
+              "provisional-estimate": -30,
+              "validation-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "provisional-estimate": -21,
+              "validation-first": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0038": {
+            "advocacy": {
+              "value-of-information": -30,
+              "evidence-floor": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "value-of-information": -21,
+              "evidence-floor": 62,
+              "intensity": 62
+            }
+          },
+          "praxi0039": {
+            "advocacy": {
+              "objective-tracking": 88,
+              "outcome-tracking": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "objective-tracking": 62,
+              "outcome-tracking": -21,
+              "intensity": 62
+            }
+          },
+          "praxi0040": {
+            "advocacy": {
+              "single-grade": -30,
+              "structured-limitations": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "single-grade": -21,
+              "structured-limitations": 62,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a conversation about whether a model, computation or decision rule serves a stated use.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a conversation about whether a model, computation or decision rule serves a stated use using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

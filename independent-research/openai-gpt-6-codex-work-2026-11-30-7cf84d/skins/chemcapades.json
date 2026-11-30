@@ -1,0 +1,5467 @@
+{
+  "name": "Chemcapades",
+  "skin": "chemcapades",
+  "domain": "Chemistry, the science of matter",
+  "meter": "priority",
+  "about": "Compare useful chemical descriptions and measurement priorities from atomic identity to materials stewardship.",
+  "categories": [
+    {
+      "id": "cat-composition-and-identity",
+      "name": "Composition and identity",
+      "topics": [
+        {
+          "id": "chem0001",
+          "name": "Amount reporting",
+          "question": "Should the first description use mass or amount of substance?",
+          "poles": [
+            {
+              "key": "mass",
+              "label": "Mass (describe amount in mass units)"
+            },
+            {
+              "key": "moles",
+              "label": "Moles (describe amount by amount of substance)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the first description use mass or amount of substance?",
+            "poles": [
+              {
+                "label": "Mass (describe amount in mass units)",
+                "text": "Describe amount in mass units."
+              },
+              {
+                "label": "Moles (describe amount by amount of substance)",
+                "text": "Describe amount by amount of substance."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0001",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0002",
+          "name": "Isotopic identity",
+          "question": "When material is described, should identity be elemental or isotopically specific?",
+          "poles": [
+            {
+              "key": "elemental-identity",
+              "label": "Elemental identity (group nuclei by atomic number)"
+            },
+            {
+              "key": "isotopic-identity",
+              "label": "Isotopic identity (distinguish nuclei by neutron count)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When material is described, should identity be elemental or isotopically specific?",
+            "poles": [
+              {
+                "label": "Elemental identity (group nuclei by atomic number)",
+                "text": "Group nuclei by atomic number."
+              },
+              {
+                "label": "Isotopic identity (distinguish nuclei by neutron count)",
+                "text": "Distinguish nuclei by neutron count."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0002",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0003",
+          "name": "Atomic-weight convention",
+          "question": "Should a mass conversion use a conventional atomic weight or sample-specific composition?",
+          "poles": [
+            {
+              "key": "tabulated-weight",
+              "label": "Tabulated weight (use the conventional elemental value)"
+            },
+            {
+              "key": "sample-weight",
+              "label": "Sample weight (use a measured isotope distribution)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a mass conversion use a conventional atomic weight or sample-specific composition?",
+            "poles": [
+              {
+                "label": "Tabulated weight (use the conventional elemental value)",
+                "text": "Use the conventional elemental value."
+              },
+              {
+                "label": "Sample weight (use a measured isotope distribution)",
+                "text": "Use a measured isotope distribution."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0003",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0004",
+          "name": "Single formula or distribution",
+          "question": "Should a compositional description foreground a formula unit or a distribution?",
+          "poles": [
+            {
+              "key": "formula-unit",
+              "label": "Formula unit (foreground the nominal composition)"
+            },
+            {
+              "key": "distribution",
+              "label": "Distribution (foreground compositional variation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a compositional description foreground a formula unit or a distribution?",
+            "poles": [
+              {
+                "label": "Formula unit (foreground the nominal composition)",
+                "text": "Foreground the nominal composition."
+              },
+              {
+                "label": "Distribution (foreground compositional variation)",
+                "text": "Foreground compositional variation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0004",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0005",
+          "name": "Concentration basis",
+          "question": "When solution volume shifts, should reports prioritize amount per volume or a mass-based basis?",
+          "poles": [
+            {
+              "key": "volume-basis",
+              "label": "Volume basis (denominate amount by solution volume)"
+            },
+            {
+              "key": "mass-basis",
+              "label": "Mass basis (denominate amount by mass)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When solution volume shifts, should reports prioritize amount per volume or a mass-based basis?",
+            "poles": [
+              {
+                "label": "Volume basis (denominate amount by solution volume)",
+                "text": "Denominate amount by solution volume."
+              },
+              {
+                "label": "Mass basis (denominate amount by mass)",
+                "text": "Denominate amount by mass."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0005",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0006",
+          "name": "Dilution bookkeeping",
+          "question": "Should a dilution record lead with final concentration or conserved solute amount?",
+          "poles": [
+            {
+              "key": "final-concentration",
+              "label": "Final concentration (lead with the delivered concentration)"
+            },
+            {
+              "key": "solute-balance",
+              "label": "Solute balance (lead with conserved solute amounts)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a dilution record lead with final concentration or conserved solute amount?",
+            "poles": [
+              {
+                "label": "Final concentration (lead with the delivered concentration)",
+                "text": "Lead with the delivered concentration."
+              },
+              {
+                "label": "Solute balance (lead with conserved solute amounts)",
+                "text": "Lead with conserved solute amounts."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0006",
+          "archetype": "chem-composition-auditor"
+        }
+      ]
+    },
+    {
+      "id": "cat-bonding-and-structure",
+      "name": "Bonding and structure",
+      "topics": [
+        {
+          "id": "chem0007",
+          "name": "Bond representation",
+          "question": "Which visualization should lead a first explanation of an unfamiliar bond?",
+          "poles": [
+            {
+              "key": "localized-picture",
+              "label": "Localized picture (represent shared pairs around particular nuclei)"
+            },
+            {
+              "key": "molecular-orbitals",
+              "label": "Molecular orbitals (represent orbitals across the molecule)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which visualization should lead a first explanation of an unfamiliar bond?",
+            "poles": [
+              {
+                "label": "Localized picture (represent shared pairs around particular nuclei)",
+                "text": "Represent shared pairs around particular nuclei."
+              },
+              {
+                "label": "Molecular orbitals (represent orbitals across the molecule)",
+                "text": "Represent orbitals across the molecule."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0007",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0008",
+          "name": "Polarity scale",
+          "question": "For a bond trend, should polarity be treated categorically or continuously?",
+          "poles": [
+            {
+              "key": "named-classes",
+              "label": "Named classes (use convenient bond categories)"
+            },
+            {
+              "key": "continuous-scale",
+              "label": "Continuous scale (describe differing degrees of electron sharing)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For a bond trend, should polarity be treated categorically or continuously?",
+            "poles": [
+              {
+                "label": "Named classes (use convenient bond categories)",
+                "text": "Use convenient bond categories."
+              },
+              {
+                "label": "Continuous scale (describe differing degrees of electron sharing)",
+                "text": "Describe differing degrees of electron sharing."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0008",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0009",
+          "name": "Orbital occupation",
+          "question": "When a qualitative property conflicts with a drawing, what should lead the explanation?",
+          "poles": [
+            {
+              "key": "lewis-accounting",
+              "label": "Lewis accounting (retain a localized pairing sketch as the starting point)"
+            },
+            {
+              "key": "orbital-occupancy",
+              "label": "Orbital occupancy (model bonding and antibonding occupation explicitly)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When a qualitative property conflicts with a drawing, what should lead the explanation?",
+            "poles": [
+              {
+                "label": "Lewis accounting (retain a localized pairing sketch as the starting point)",
+                "text": "Retain a localized pairing sketch as the starting point."
+              },
+              {
+                "label": "Orbital occupancy (model bonding and antibonding occupation explicitly)",
+                "text": "Model bonding and antibonding occupation explicitly."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0009",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0010",
+          "name": "Isomer comparison",
+          "question": "Should structurally related compounds be compared first by connectivity or whole-molecule electron distribution?",
+          "poles": [
+            {
+              "key": "connectivity",
+              "label": "Connectivity (compare atom-to-atom attachments)"
+            },
+            {
+              "key": "electron-distribution",
+              "label": "Electron distribution (compare whole-molecule electronic patterns)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should structurally related compounds be compared first by connectivity or whole-molecule electron distribution?",
+            "poles": [
+              {
+                "label": "Connectivity (compare atom-to-atom attachments)",
+                "text": "Compare atom-to-atom attachments."
+              },
+              {
+                "label": "Electron distribution (compare whole-molecule electronic patterns)",
+                "text": "Compare whole-molecule electronic patterns."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0010",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0011",
+          "name": "Geometry estimate",
+          "question": "Should molecular shape be introduced by a simple geometric model or measured geometry?",
+          "poles": [
+            {
+              "key": "geometry-model",
+              "label": "Geometry model (lead with qualitative electron-domain geometry)"
+            },
+            {
+              "key": "measured-geometry",
+              "label": "Measured geometry (lead with structural observations when available)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should molecular shape be introduced by a simple geometric model or measured geometry?",
+            "poles": [
+              {
+                "label": "Geometry model (lead with qualitative electron-domain geometry)",
+                "text": "Lead with qualitative electron-domain geometry."
+              },
+              {
+                "label": "Measured geometry (lead with structural observations when available)",
+                "text": "Lead with structural observations when available."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0011",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0012",
+          "name": "Dipole explanation",
+          "question": "Should polarity be explained by local bond dipoles or by whole-molecule symmetry?",
+          "poles": [
+            {
+              "key": "local-dipoles",
+              "label": "Local dipoles (start with unequal sharing in bonds)"
+            },
+            {
+              "key": "whole-molecule-symmetry",
+              "label": "Whole-molecule symmetry (start with geometrical cancellation or reinforcement)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should polarity be explained by local bond dipoles or by whole-molecule symmetry?",
+            "poles": [
+              {
+                "label": "Local dipoles (start with unequal sharing in bonds)",
+                "text": "Start with unequal sharing in bonds."
+              },
+              {
+                "label": "Whole-molecule symmetry (start with geometrical cancellation or reinforcement)",
+                "text": "Start with geometrical cancellation or reinforcement."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0012",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0013",
+          "name": "Bulk attraction",
+          "question": "Should a bulk-property explanation lead with the strongest named interaction or compare contributions?",
+          "poles": [
+            {
+              "key": "dominant-interaction",
+              "label": "Dominant interaction (identify the largest expected contribution first)"
+            },
+            {
+              "key": "interaction-balance",
+              "label": "Interaction balance (compare several intermolecular contributions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a bulk-property explanation lead with the strongest named interaction or compare contributions?",
+            "poles": [
+              {
+                "label": "Dominant interaction (identify the largest expected contribution first)",
+                "text": "Identify the largest expected contribution first."
+              },
+              {
+                "label": "Interaction balance (compare several intermolecular contributions)",
+                "text": "Compare several intermolecular contributions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0013",
+          "archetype": "chem-composition-auditor"
+        }
+      ]
+    },
+    {
+      "id": "cat-transformations-and-rate",
+      "name": "Transformations and rate",
+      "topics": [
+        {
+          "id": "chem0014",
+          "name": "Reaction sorting",
+          "question": "Should an unfamiliar equation be grouped by net chemical change or by inferred pathway?",
+          "poles": [
+            {
+              "key": "net-transformation",
+              "label": "Net transformation (classify the observable reactant-to-product change)"
+            },
+            {
+              "key": "pathway",
+              "label": "Pathway (classify by the sequence of elementary changes)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an unfamiliar equation be grouped by net chemical change or by inferred pathway?",
+            "poles": [
+              {
+                "label": "Net transformation (classify the observable reactant-to-product change)",
+                "text": "Classify the observable reactant-to-product change."
+              },
+              {
+                "label": "Pathway (classify by the sequence of elementary changes)",
+                "text": "Classify by the sequence of elementary changes."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0014",
+          "archetype": "chem-mechanism-investigator"
+        },
+        {
+          "id": "chem0015",
+          "name": "Electrons or protons",
+          "question": "In a borderline classification exercise, should the first check track electron transfer or proton transfer?",
+          "poles": [
+            {
+              "key": "electron-accounting",
+              "label": "Electron accounting (check oxidation-state changes first)"
+            },
+            {
+              "key": "proton-accounting",
+              "label": "Proton accounting (check conjugate partners first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "In a borderline classification exercise, should the first check track electron transfer or proton transfer?",
+            "poles": [
+              {
+                "label": "Electron accounting (check oxidation-state changes first)",
+                "text": "Check oxidation-state changes first."
+              },
+              {
+                "label": "Proton accounting (check conjugate partners first)",
+                "text": "Check conjugate partners first."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0015",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0016",
+          "name": "Rate inference",
+          "question": "Should one lead with the empirical rate law or a proposed mechanism?",
+          "poles": [
+            {
+              "key": "empirical-law",
+              "label": "Empirical law (fit observed dependence first)"
+            },
+            {
+              "key": "mechanistic-hypothesis",
+              "label": "Mechanistic hypothesis (start from a plausible sequence of elementary steps)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should one lead with the empirical rate law or a proposed mechanism?",
+            "poles": [
+              {
+                "label": "Empirical law (fit observed dependence first)",
+                "text": "Fit observed dependence first."
+              },
+              {
+                "label": "Mechanistic hypothesis (start from a plausible sequence of elementary steps)",
+                "text": "Start from a plausible sequence of elementary steps."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0016",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0017",
+          "name": "Early or global data",
+          "question": "Should kinetic estimation prioritize initial-rate observations or the full concentration history?",
+          "poles": [
+            {
+              "key": "initial-rates",
+              "label": "Initial rates (focus on early-time observations)"
+            },
+            {
+              "key": "full-time-course",
+              "label": "Full time course (fit concentration history over the tested interval)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should kinetic estimation prioritize initial-rate observations or the full concentration history?",
+            "poles": [
+              {
+                "label": "Initial rates (focus on early-time observations)",
+                "text": "Focus on early-time observations."
+              },
+              {
+                "label": "Full time course (fit concentration history over the tested interval)",
+                "text": "Fit concentration history over the tested interval."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0017",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0018",
+          "name": "Mechanism evidence",
+          "question": "Should a suspected intermediate be supported first by rate implications or by independent detection?",
+          "poles": [
+            {
+              "key": "kinetic-test",
+              "label": "Kinetic test (test consequences for the predicted rate)"
+            },
+            {
+              "key": "independent-detection",
+              "label": "Independent detection (look for the species with a separate observable)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a suspected intermediate be supported first by rate implications or by independent detection?",
+            "poles": [
+              {
+                "label": "Kinetic test (test consequences for the predicted rate)",
+                "text": "Test consequences for the predicted rate."
+              },
+              {
+                "label": "Independent detection (look for the species with a separate observable)",
+                "text": "Look for the species with a separate observable."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0018",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0019",
+          "name": "Catalysis explanation",
+          "question": "Should an explanation emphasize the changed pathway or the unchanged equilibrium constraint?",
+          "poles": [
+            {
+              "key": "pathway-change",
+              "label": "Pathway change (lead with altered kinetic steps)"
+            },
+            {
+              "key": "equilibrium-constraint",
+              "label": "Equilibrium constraint (lead with the thermodynamic boundary)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an explanation emphasize the changed pathway or the unchanged equilibrium constraint?",
+            "poles": [
+              {
+                "label": "Pathway change (lead with altered kinetic steps)",
+                "text": "Lead with altered kinetic steps."
+              },
+              {
+                "label": "Equilibrium constraint (lead with the thermodynamic boundary)",
+                "text": "Lead with the thermodynamic boundary."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0019",
+          "archetype": "chem-mechanism-investigator"
+        }
+      ]
+    },
+    {
+      "id": "cat-thermodynamics-and-equilibrium",
+      "name": "Thermodynamics and equilibrium",
+      "topics": [
+        {
+          "id": "chem0020",
+          "name": "Energy evidence",
+          "question": "Should a first account of a transformation report enthalpy or the entropy contribution?",
+          "poles": [
+            {
+              "key": "enthalpy-emphasis",
+              "label": "Enthalpy emphasis (lead with heat effects at fixed pressure)"
+            },
+            {
+              "key": "entropy-emphasis",
+              "label": "Entropy emphasis (lead with changes in accessible states and surroundings)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first account of a transformation report enthalpy or the entropy contribution?",
+            "poles": [
+              {
+                "label": "Enthalpy emphasis (lead with heat effects at fixed pressure)",
+                "text": "Lead with heat effects at fixed pressure."
+              },
+              {
+                "label": "Entropy emphasis (lead with changes in accessible states and surroundings)",
+                "text": "Lead with changes in accessible states and surroundings."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0020",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0021",
+          "name": "Reference state",
+          "question": "Should thermodynamic comparison use a shared reference or operating conditions first?",
+          "poles": [
+            {
+              "key": "shared-reference",
+              "label": "Shared reference (begin with reference-state quantities)"
+            },
+            {
+              "key": "operating-conditions",
+              "label": "Operating conditions (begin with the relevant temperature and mixture)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should thermodynamic comparison use a shared reference or operating conditions first?",
+            "poles": [
+              {
+                "label": "Shared reference (begin with reference-state quantities)",
+                "text": "Begin with reference-state quantities."
+              },
+              {
+                "label": "Operating conditions (begin with the relevant temperature and mixture)",
+                "text": "Begin with the relevant temperature and mixture."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0021",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0022",
+          "name": "Spontaneity and time",
+          "question": "Which distinction should a first explanation emphasize when a feasible change is slow?",
+          "poles": [
+            {
+              "key": "driving-force",
+              "label": "Driving force (emphasize direction permitted by thermodynamics)"
+            },
+            {
+              "key": "kinetic-persistence",
+              "label": "Kinetic persistence (emphasize the duration over which a state survives)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which distinction should a first explanation emphasize when a feasible change is slow?",
+            "poles": [
+              {
+                "label": "Driving force (emphasize direction permitted by thermodynamics)",
+                "text": "Emphasize direction permitted by thermodynamics."
+              },
+              {
+                "label": "Kinetic persistence (emphasize the duration over which a state survives)",
+                "text": "Emphasize the duration over which a state survives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0022",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0023",
+          "name": "Reaction quotient",
+          "question": "For an off-equilibrium mixture, does the account begin with equilibrium comparison or material accounting?",
+          "poles": [
+            {
+              "key": "quotient-comparison",
+              "label": "Quotient comparison (compare current activities with equilibrium)"
+            },
+            {
+              "key": "material-accounting",
+              "label": "Material accounting (track species amounts and balances first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For an off-equilibrium mixture, does the account begin with equilibrium comparison or material accounting?",
+            "poles": [
+              {
+                "label": "Quotient comparison (compare current activities with equilibrium)",
+                "text": "Compare current activities with equilibrium."
+              },
+              {
+                "label": "Material accounting (track species amounts and balances first)",
+                "text": "Track species amounts and balances first."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0023",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0024",
+          "name": "Competing solids",
+          "question": "When several phases can form, should interpretation start from thresholds or final coexistence?",
+          "poles": [
+            {
+              "key": "thresholds",
+              "label": "Thresholds (rank candidate phases near onset)"
+            },
+            {
+              "key": "coexistence",
+              "label": "Coexistence (solve a coupled equilibrium description)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When several phases can form, should interpretation start from thresholds or final coexistence?",
+            "poles": [
+              {
+                "label": "Thresholds (rank candidate phases near onset)",
+                "text": "Rank candidate phases near onset."
+              },
+              {
+                "label": "Coexistence (solve a coupled equilibrium description)",
+                "text": "Solve a coupled equilibrium description."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0024",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0025",
+          "name": "Activity correction",
+          "question": "When concentration-based equilibrium predictions disagree, should the first correction refine composition or effective activity?",
+          "poles": [
+            {
+              "key": "concentration-audit",
+              "label": "Concentration audit (check measured amounts and species inventory first)"
+            },
+            {
+              "key": "activity-model",
+              "label": "Activity model (estimate nonideal contributions to chemical potential)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When concentration-based equilibrium predictions disagree, should the first correction refine composition or effective activity?",
+            "poles": [
+              {
+                "label": "Concentration audit (check measured amounts and species inventory first)",
+                "text": "Check measured amounts and species inventory first."
+              },
+              {
+                "label": "Activity model (estimate nonideal contributions to chemical potential)",
+                "text": "Estimate nonideal contributions to chemical potential."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0025",
+          "archetype": "chem-composition-auditor"
+        }
+      ]
+    },
+    {
+      "id": "cat-solutions-and-charge",
+      "name": "Solutions and charge",
+      "topics": [
+        {
+          "id": "chem0026",
+          "name": "Solution description",
+          "question": "Should a first solution description track dissolved formula units or dissociated species?",
+          "poles": [
+            {
+              "key": "added-formula-units",
+              "label": "Added formula units (use amounts as prepared)"
+            },
+            {
+              "key": "available-species",
+              "label": "Available species (use the actual dissolved particles)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first solution description track dissolved formula units or dissociated species?",
+            "poles": [
+              {
+                "label": "Added formula units (use amounts as prepared)",
+                "text": "Use amounts as prepared."
+              },
+              {
+                "label": "Available species (use the actual dissolved particles)",
+                "text": "Use the actual dissolved particles."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0026",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0027",
+          "name": "Solvent role",
+          "question": "Should a simple acid-base explanation frame the solvent as background or participating species?",
+          "poles": [
+            {
+              "key": "background-medium",
+              "label": "Background medium (treat solvent contribution through an agreed convention)"
+            },
+            {
+              "key": "participating-species",
+              "label": "Participating species (make solvent proton transfer and stabilization explicit)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a simple acid-base explanation frame the solvent as background or participating species?",
+            "poles": [
+              {
+                "label": "Background medium (treat solvent contribution through an agreed convention)",
+                "text": "Treat solvent contribution through an agreed convention."
+              },
+              {
+                "label": "Participating species (make solvent proton transfer and stabilization explicit)",
+                "text": "Make solvent proton transfer and stabilization explicit."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0027",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0028",
+          "name": "Weak and strong electrolytes",
+          "question": "Should interpretation lead with total concentration or fraction ionized?",
+          "poles": [
+            {
+              "key": "total-concentration",
+              "label": "Total concentration (lead with amount originally supplied per volume)"
+            },
+            {
+              "key": "ionized-fraction",
+              "label": "Ionized fraction (lead with degree of dissociation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should interpretation lead with total concentration or fraction ionized?",
+            "poles": [
+              {
+                "label": "Total concentration (lead with amount originally supplied per volume)",
+                "text": "Lead with amount originally supplied per volume."
+              },
+              {
+                "label": "Ionized fraction (lead with degree of dissociation)",
+                "text": "Lead with degree of dissociation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0028",
+          "archetype": "chem-thermodynamic-bookkeeper"
+        },
+        {
+          "id": "chem0029",
+          "name": "Conjugate-pair focus",
+          "question": "Should a proton transfer be taught through the acid donor or the paired donor and acceptor?",
+          "poles": [
+            {
+              "key": "donor-first",
+              "label": "Donor first (identify the proton source first)"
+            },
+            {
+              "key": "pair-first",
+              "label": "Pair first (trace both conjugate acid-base pairs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a proton transfer be taught through the acid donor or the paired donor and acceptor?",
+            "poles": [
+              {
+                "label": "Donor first (identify the proton source first)",
+                "text": "Identify the proton source first."
+              },
+              {
+                "label": "Pair first (trace both conjugate acid-base pairs)",
+                "text": "Trace both conjugate acid-base pairs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0029",
+          "archetype": "chem-aqueous-speciation-analyst"
+        },
+        {
+          "id": "chem0030",
+          "name": "Cell bookkeeping",
+          "question": "Should a cell diagram begin with electron flow or ionic charge balance?",
+          "poles": [
+            {
+              "key": "electron-flow",
+              "label": "Electron flow (trace the external electronic path first)"
+            },
+            {
+              "key": "ionic-balance",
+              "label": "Ionic balance (trace compensation inside the cell first)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a cell diagram begin with electron flow or ionic charge balance?",
+            "poles": [
+              {
+                "label": "Electron flow (trace the external electronic path first)",
+                "text": "Trace the external electronic path first."
+              },
+              {
+                "label": "Ionic balance (trace compensation inside the cell first)",
+                "text": "Trace compensation inside the cell first."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0030",
+          "archetype": "chem-aqueous-speciation-analyst"
+        },
+        {
+          "id": "chem0031",
+          "name": "Voltage interpretation",
+          "question": "Should a measured cell voltage be treated first as an energy indicator or a diagnostic of conditions?",
+          "poles": [
+            {
+              "key": "energy-interpretation",
+              "label": "Energy interpretation (lead with the relation between potential and driving force)"
+            },
+            {
+              "key": "condition-diagnostic",
+              "label": "Condition diagnostic (investigate concentration and setup before interpretation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a measured cell voltage be treated first as an energy indicator or a diagnostic of conditions?",
+            "poles": [
+              {
+                "label": "Energy interpretation (lead with the relation between potential and driving force)",
+                "text": "Lead with the relation between potential and driving force."
+              },
+              {
+                "label": "Condition diagnostic (investigate concentration and setup before interpretation)",
+                "text": "Investigate concentration and setup before interpretation."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0031",
+          "archetype": "chem-aqueous-speciation-analyst"
+        }
+      ]
+    },
+    {
+      "id": "cat-molecular-families",
+      "name": "Molecular families",
+      "topics": [
+        {
+          "id": "chem0032",
+          "name": "Organic grouping",
+          "question": "Should an introductory comparison group hydrocarbons by a carbon skeleton or a bond class?",
+          "poles": [
+            {
+              "key": "skeleton-grouping",
+              "label": "Skeleton grouping (compare chains rings and branches)"
+            },
+            {
+              "key": "bond-grouping",
+              "label": "Bond grouping (compare saturation and carbon bond patterns)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an introductory comparison group hydrocarbons by a carbon skeleton or a bond class?",
+            "poles": [
+              {
+                "label": "Skeleton grouping (compare chains rings and branches)",
+                "text": "Compare chains rings and branches."
+              },
+              {
+                "label": "Bond grouping (compare saturation and carbon bond patterns)",
+                "text": "Compare saturation and carbon bond patterns."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0032",
+          "archetype": "chem-electronic-structure-interpreter"
+        },
+        {
+          "id": "chem0033",
+          "name": "Aromatic representation",
+          "question": "Should a first aromatic drawing use alternating bonds or a delocalized notation?",
+          "poles": [
+            {
+              "key": "alternating-drawing",
+              "label": "Alternating drawing (use a conventional localized diagram with a caveat)"
+            },
+            {
+              "key": "delocalized-drawing",
+              "label": "Delocalized drawing (foreground shared electronic structure)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a first aromatic drawing use alternating bonds or a delocalized notation?",
+            "poles": [
+              {
+                "label": "Alternating drawing (use a conventional localized diagram with a caveat)",
+                "text": "Use a conventional localized diagram with a caveat."
+              },
+              {
+                "label": "Delocalized drawing (foreground shared electronic structure)",
+                "text": "Foreground shared electronic structure."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0033",
+          "archetype": "chem-electronic-structure-interpreter"
+        }
+      ]
+    },
+    {
+      "id": "cat-design-and-stewardship",
+      "name": "Design and stewardship",
+      "topics": [
+        {
+          "id": "chem0034",
+          "name": "Waste prevention",
+          "question": "Should an early redesign prioritize preventing waste or recovering material already generated?",
+          "poles": [
+            {
+              "key": "prevention",
+              "label": "Prevention (reduce waste formation at the source)"
+            },
+            {
+              "key": "recovery",
+              "label": "Recovery (reuse recoverable material downstream)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an early redesign prioritize preventing waste or recovering material already generated?",
+            "poles": [
+              {
+                "label": "Prevention (reduce waste formation at the source)",
+                "text": "Reduce waste formation at the source."
+              },
+              {
+                "label": "Recovery (reuse recoverable material downstream)",
+                "text": "Reuse recoverable material downstream."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0034",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0035",
+          "name": "Feedstock decision",
+          "question": "Should an environmental comparison prioritize feedstock renewability or documented life-cycle burdens?",
+          "poles": [
+            {
+              "key": "renewability-emphasis",
+              "label": "Renewability emphasis (prioritize replenishable resource origins)"
+            },
+            {
+              "key": "life-cycle-emphasis",
+              "label": "Life-cycle emphasis (compare actual burdens across stages)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an environmental comparison prioritize feedstock renewability or documented life-cycle burdens?",
+            "poles": [
+              {
+                "label": "Renewability emphasis (prioritize replenishable resource origins)",
+                "text": "Prioritize replenishable resource origins."
+              },
+              {
+                "label": "Life-cycle emphasis (compare actual burdens across stages)",
+                "text": "Compare actual burdens across stages."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0035",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0036",
+          "name": "Endpoint design",
+          "question": "Should an environmental design seek functional persistence or planned degradation?",
+          "poles": [
+            {
+              "key": "functional-persistence",
+              "label": "Functional persistence (favor durability for the defined use period)"
+            },
+            {
+              "key": "planned-degradation",
+              "label": "Planned degradation (design disappearance under specified post-use conditions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an environmental design seek functional persistence or planned degradation?",
+            "poles": [
+              {
+                "label": "Functional persistence (favor durability for the defined use period)",
+                "text": "Favor durability for the defined use period."
+              },
+              {
+                "label": "Planned degradation (design disappearance under specified post-use conditions)",
+                "text": "Design disappearance under specified post-use conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0036",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0037",
+          "name": "Solvent evaluation",
+          "question": "Should a solvent choice lead with performance and containment or intrinsic hazard reduction?",
+          "poles": [
+            {
+              "key": "performance-and-containment",
+              "label": "Performance and containment (lead with functional efficiency under controlled use)"
+            },
+            {
+              "key": "intrinsic-hazard",
+              "label": "Intrinsic hazard (favor safer solvent properties or fewer auxiliaries)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a solvent choice lead with performance and containment or intrinsic hazard reduction?",
+            "poles": [
+              {
+                "label": "Performance and containment (lead with functional efficiency under controlled use)",
+                "text": "Lead with functional efficiency under controlled use."
+              },
+              {
+                "label": "Intrinsic hazard (favor safer solvent properties or fewer auxiliaries)",
+                "text": "Favor safer solvent properties or fewer auxiliaries."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0037",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0038",
+          "name": "Real-time analysis",
+          "question": "Should hazard monitoring detect deviations during processing or audit final product first?",
+          "poles": [
+            {
+              "key": "in-process-monitoring",
+              "label": "In-process monitoring (measure departures while correction remains possible)"
+            },
+            {
+              "key": "final-audit",
+              "label": "Final audit (test delivered material against meaningful criteria)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should hazard monitoring detect deviations during processing or audit final product first?",
+            "poles": [
+              {
+                "label": "In-process monitoring (measure departures while correction remains possible)",
+                "text": "Measure departures while correction remains possible."
+              },
+              {
+                "label": "Final audit (test delivered material against meaningful criteria)",
+                "text": "Test delivered material against meaningful criteria."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0038",
+          "archetype": "chem-prevention-designer"
+        },
+        {
+          "id": "chem0039",
+          "name": "Material efficiency",
+          "question": "Should efficiency be judged by incorporation or by total material burden?",
+          "poles": [
+            {
+              "key": "atom-incorporation",
+              "label": "Atom incorporation (assess how reactant atoms enter the product)"
+            },
+            {
+              "key": "process-inventory",
+              "label": "Process inventory (count all relevant material inputs and outputs)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should efficiency be judged by incorporation or by total material burden?",
+            "poles": [
+              {
+                "label": "Atom incorporation (assess how reactant atoms enter the product)",
+                "text": "Assess how reactant atoms enter the product."
+              },
+              {
+                "label": "Process inventory (count all relevant material inputs and outputs)",
+                "text": "Count all relevant material inputs and outputs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0039",
+          "archetype": "chem-composition-auditor"
+        },
+        {
+          "id": "chem0040",
+          "name": "Tradeoffs in catalyst selection",
+          "question": "Should a design credit selectivity gains immediately or wait for a broader burden comparison?",
+          "poles": [
+            {
+              "key": "selectivity-credit",
+              "label": "Selectivity credit (score reduced byproducts at the process step)"
+            },
+            {
+              "key": "broader-burden",
+              "label": "Broader burden (compare sourcing recovery and disposal before crediting design)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a design credit selectivity gains immediately or wait for a broader burden comparison?",
+            "poles": [
+              {
+                "label": "Selectivity credit (score reduced byproducts at the process step)",
+                "text": "Score reduced byproducts at the process step."
+              },
+              {
+                "label": "Broader burden (compare sourcing recovery and disposal before crediting design)",
+                "text": "Compare sourcing recovery and disposal before crediting design."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/chem-research.md#chem0040",
+          "archetype": "chem-mechanism-investigator"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "chem-composition-auditor": {
+      "name": "Composition Auditor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized laboratory metrologist prioritizing traceability and balances.",
+      "skin": "chemcapades",
+      "stack": "Composition Auditor",
+      "stackKey": "chem-composition-auditor",
+      "date": "2026",
+      "emblem": "images/emblems/chem-composition-auditor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Composition Auditor",
+        "archetype": "Composition Auditor",
+        "aboutMe": "I track the amount and its uncertainty back to a preparation or observation.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 65,
+              "moles": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mass": 48,
+              "moles": 15,
+              "intensity": 48
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": -30,
+              "isotopic-identity": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elemental-identity": -14,
+              "isotopic-identity": 40,
+              "intensity": 40
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": -30,
+              "sample-weight": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "tabulated-weight": -22,
+              "sample-weight": 65,
+              "intensity": 65
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 20,
+              "distribution": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formula-unit": 15,
+              "distribution": 48,
+              "intensity": 48
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 20,
+              "mass-basis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 15,
+              "mass-basis": 48,
+              "intensity": 48
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": -30,
+              "solute-balance": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "final-concentration": -22,
+              "solute-balance": 65,
+              "intensity": 65
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 65,
+              "molecular-orbitals": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 48,
+              "molecular-orbitals": 15,
+              "intensity": 48
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 65,
+              "continuous-scale": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "named-classes": 48,
+              "continuous-scale": 15,
+              "intensity": 48
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 42,
+              "orbital-occupancy": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "lewis-accounting": 31,
+              "orbital-occupancy": 31,
+              "intensity": 31
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": 42,
+              "electron-distribution": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "connectivity": 31,
+              "electron-distribution": 31,
+              "intensity": 31
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 20,
+              "measured-geometry": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 15,
+              "measured-geometry": 48,
+              "intensity": 48
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 65,
+              "whole-molecule-symmetry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-dipoles": 48,
+              "whole-molecule-symmetry": 15,
+              "intensity": 48
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 15,
+              "interaction-balance": 48,
+              "intensity": 48
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 48,
+              "pathway": 15,
+              "intensity": 48
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 88,
+              "proton-accounting": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "electron-accounting": 65,
+              "proton-accounting": -22,
+              "intensity": 65
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 65,
+              "mechanistic-hypothesis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 48,
+              "mechanistic-hypothesis": 15,
+              "intensity": 48
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": -30,
+              "full-time-course": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "initial-rates": -22,
+              "full-time-course": 65,
+              "intensity": 65
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 88,
+              "independent-detection": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "kinetic-test": 65,
+              "independent-detection": -22,
+              "intensity": 65
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 20,
+              "equilibrium-constraint": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 15,
+              "equilibrium-constraint": 48,
+              "intensity": 48
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 48,
+              "entropy-emphasis": 15,
+              "intensity": 48
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -22,
+              "operating-conditions": 65,
+              "intensity": 65
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 65,
+              "kinetic-persistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 48,
+              "kinetic-persistence": 15,
+              "intensity": 48
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": -30,
+              "material-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "quotient-comparison": -22,
+              "material-accounting": 65,
+              "intensity": 65
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 65,
+              "coexistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "thresholds": 48,
+              "coexistence": 15,
+              "intensity": 48
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": 88,
+              "activity-model": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "concentration-audit": 65,
+              "activity-model": -22,
+              "intensity": 65
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": 65,
+              "available-species": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "added-formula-units": 57,
+              "available-species": 17,
+              "intensity": 57
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": 88,
+              "participating-species": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "background-medium": 65,
+              "participating-species": -22,
+              "intensity": 65
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 65,
+              "ionized-fraction": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-concentration": 48,
+              "ionized-fraction": 15,
+              "intensity": 48
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 65,
+              "pair-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 48,
+              "pair-first": 15,
+              "intensity": 48
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 20,
+              "ionic-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 15,
+              "ionic-balance": 48,
+              "intensity": 48
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 20,
+              "condition-diagnostic": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "energy-interpretation": 15,
+              "condition-diagnostic": 48,
+              "intensity": 48
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 42,
+              "delocalized-drawing": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "alternating-drawing": 31,
+              "delocalized-drawing": 31,
+              "intensity": 31
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 42,
+              "recovery": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "prevention": 31,
+              "recovery": 31,
+              "intensity": 31
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 35,
+              "life-cycle-emphasis": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "renewability-emphasis": 26,
+              "life-cycle-emphasis": 33,
+              "intensity": 33
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 35,
+              "planned-degradation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "functional-persistence": 26,
+              "planned-degradation": 33,
+              "intensity": 33
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 65,
+              "intrinsic-hazard": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "performance-and-containment": 48,
+              "intrinsic-hazard": 15,
+              "intensity": 48
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 20,
+              "final-audit": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "in-process-monitoring": 15,
+              "final-audit": 48,
+              "intensity": 48
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": -30,
+              "process-inventory": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "atom-incorporation": -22,
+              "process-inventory": 65,
+              "intensity": 65
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 65,
+              "broader-burden": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "selectivity-credit": 48,
+              "broader-burden": 15,
+              "intensity": 48
+            }
+          }
+        }
+      }
+    },
+    "chem-electronic-structure-interpreter": {
+      "name": "Electronic Structure Interpreter",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized molecular theorist connecting electronic descriptions to observables.",
+      "skin": "chemcapades",
+      "stack": "Electronic Structure Interpreter",
+      "stackKey": "chem-electronic-structure-interpreter",
+      "date": "2026",
+      "emblem": "images/emblems/chem-electronic-structure-interpreter.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Electronic Structure Interpreter",
+        "archetype": "Electronic Structure Interpreter",
+        "aboutMe": "I reach for the least elaborate picture that captures the property.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 20,
+              "moles": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mass": 14,
+              "moles": 44,
+              "intensity": 44
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": -30,
+              "isotopic-identity": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elemental-identity": -20,
+              "isotopic-identity": 60,
+              "intensity": 60
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 44,
+              "sample-weight": 14,
+              "intensity": 44
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 45,
+              "distribution": 35,
+              "intensity": 45
+            },
+            "receptivity": {
+              "formula-unit": 31,
+              "distribution": 24,
+              "intensity": 31
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 65,
+              "mass-basis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 44,
+              "mass-basis": 14,
+              "intensity": 44
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": 0,
+              "solute-balance": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "final-concentration": 0,
+              "solute-balance": 0,
+              "intensity": 0
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": -30,
+              "molecular-orbitals": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "localized-picture": -24,
+              "molecular-orbitals": 70,
+              "intensity": 70
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": -30,
+              "continuous-scale": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "named-classes": -20,
+              "continuous-scale": 60,
+              "intensity": 60
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": -30,
+              "orbital-occupancy": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "lewis-accounting": -16,
+              "orbital-occupancy": 46,
+              "intensity": 46
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": -30,
+              "electron-distribution": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "connectivity": -20,
+              "electron-distribution": 60,
+              "intensity": 60
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 44,
+              "measured-geometry": 14,
+              "intensity": 44
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": -30,
+              "whole-molecule-symmetry": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "local-dipoles": -20,
+              "whole-molecule-symmetry": 60,
+              "intensity": 60
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 14,
+              "interaction-balance": 44,
+              "intensity": 44
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 20,
+              "pathway": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 14,
+              "pathway": 44,
+              "intensity": 44
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 35,
+              "proton-accounting": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "electron-accounting": 24,
+              "proton-accounting": 31,
+              "intensity": 31
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 20,
+              "mechanistic-hypothesis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 14,
+              "mechanistic-hypothesis": 44,
+              "intensity": 44
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 20,
+              "full-time-course": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "initial-rates": 14,
+              "full-time-course": 44,
+              "intensity": 44
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 65,
+              "independent-detection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "kinetic-test": 44,
+              "independent-detection": 14,
+              "intensity": 44
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 20,
+              "equilibrium-constraint": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 14,
+              "equilibrium-constraint": 44,
+              "intensity": 44
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 44,
+              "entropy-emphasis": 14,
+              "intensity": 44
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": 20,
+              "operating-conditions": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "shared-reference": 14,
+              "operating-conditions": 44,
+              "intensity": 44
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 65,
+              "kinetic-persistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 44,
+              "kinetic-persistence": 14,
+              "intensity": 44
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": 65,
+              "material-accounting": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "quotient-comparison": 44,
+              "material-accounting": 14,
+              "intensity": 44
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 42,
+              "coexistence": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "thresholds": 29,
+              "coexistence": 29,
+              "intensity": 29
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": 65,
+              "activity-model": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "concentration-audit": 44,
+              "activity-model": 14,
+              "intensity": 44
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": 20,
+              "available-species": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "added-formula-units": 14,
+              "available-species": 44,
+              "intensity": 44
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": 20,
+              "participating-species": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "background-medium": 14,
+              "participating-species": 44,
+              "intensity": 44
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 20,
+              "ionized-fraction": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-concentration": 14,
+              "ionized-fraction": 44,
+              "intensity": 44
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 20,
+              "pair-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 14,
+              "pair-first": 44,
+              "intensity": 44
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 65,
+              "ionic-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 44,
+              "ionic-balance": 14,
+              "intensity": 44
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 65,
+              "condition-diagnostic": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "energy-interpretation": 44,
+              "condition-diagnostic": 14,
+              "intensity": 44
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 20,
+              "bond-grouping": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "skeleton-grouping": 14,
+              "bond-grouping": 44,
+              "intensity": 44
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": -30,
+              "delocalized-drawing": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "alternating-drawing": -20,
+              "delocalized-drawing": 60,
+              "intensity": 60
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 0,
+              "recovery": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "prevention": 0,
+              "recovery": 0,
+              "intensity": 0
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 0,
+              "life-cycle-emphasis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "renewability-emphasis": 0,
+              "life-cycle-emphasis": 0,
+              "intensity": 0
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 0,
+              "planned-degradation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "functional-persistence": 0,
+              "planned-degradation": 0,
+              "intensity": 0
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 0,
+              "intrinsic-hazard": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "performance-and-containment": 0,
+              "intrinsic-hazard": 0,
+              "intensity": 0
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 0,
+              "final-audit": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "in-process-monitoring": 0,
+              "final-audit": 0,
+              "intensity": 0
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": 0,
+              "process-inventory": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "atom-incorporation": 0,
+              "process-inventory": 0,
+              "intensity": 0
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 0,
+              "broader-burden": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "selectivity-credit": 0,
+              "broader-burden": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "chem-mechanism-investigator": {
+      "name": "Mechanism Investigator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized physical-organic investigator distinguishing rival pathways.",
+      "skin": "chemcapades",
+      "stack": "Mechanism Investigator",
+      "stackKey": "chem-mechanism-investigator",
+      "date": "2026",
+      "emblem": "images/emblems/chem-mechanism-investigator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Mechanism Investigator",
+        "archetype": "Mechanism Investigator",
+        "aboutMe": "I want a perturbation or observation that separates the possible routes.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 20,
+              "moles": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mass": 16,
+              "moles": 53,
+              "intensity": 53
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": -30,
+              "isotopic-identity": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "elemental-identity": -24,
+              "isotopic-identity": 71,
+              "intensity": 71
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 53,
+              "sample-weight": 16,
+              "intensity": 53
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 20,
+              "distribution": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formula-unit": 16,
+              "distribution": 53,
+              "intensity": 53
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 20,
+              "mass-basis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 16,
+              "mass-basis": 53,
+              "intensity": 53
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": 88,
+              "solute-balance": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "final-concentration": 71,
+              "solute-balance": -24,
+              "intensity": 71
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 20,
+              "molecular-orbitals": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 16,
+              "molecular-orbitals": 53,
+              "intensity": 53
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 35,
+              "continuous-scale": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "named-classes": 28,
+              "continuous-scale": 36,
+              "intensity": 36
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": -30,
+              "orbital-occupancy": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "lewis-accounting": -24,
+              "orbital-occupancy": 71,
+              "intensity": 71
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": 35,
+              "electron-distribution": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "connectivity": 28,
+              "electron-distribution": 36,
+              "intensity": 36
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 53,
+              "measured-geometry": 16,
+              "intensity": 53
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 65,
+              "whole-molecule-symmetry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-dipoles": 53,
+              "whole-molecule-symmetry": 16,
+              "intensity": 53
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 16,
+              "interaction-balance": 53,
+              "intensity": 53
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": -30,
+              "pathway": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "net-transformation": -24,
+              "pathway": 71,
+              "intensity": 71
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": -30,
+              "proton-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "electron-accounting": -24,
+              "proton-accounting": 71,
+              "intensity": 71
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 20,
+              "mechanistic-hypothesis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 18,
+              "mechanistic-hypothesis": 58,
+              "intensity": 58
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": -30,
+              "full-time-course": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "initial-rates": -24,
+              "full-time-course": 71,
+              "intensity": 71
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": -30,
+              "independent-detection": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "kinetic-test": -17,
+              "independent-detection": 49,
+              "intensity": 49
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": -30,
+              "equilibrium-constraint": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pathway-change": -24,
+              "equilibrium-constraint": 71,
+              "intensity": 71
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 53,
+              "entropy-emphasis": 16,
+              "intensity": 53
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": 65,
+              "operating-conditions": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "shared-reference": 53,
+              "operating-conditions": 16,
+              "intensity": 53
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 20,
+              "kinetic-persistence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 16,
+              "kinetic-persistence": 53,
+              "intensity": 53
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": 65,
+              "material-accounting": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "quotient-comparison": 53,
+              "material-accounting": 16,
+              "intensity": 53
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 65,
+              "coexistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "thresholds": 53,
+              "coexistence": 16,
+              "intensity": 53
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": -30,
+              "activity-model": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "concentration-audit": -24,
+              "activity-model": 71,
+              "intensity": 71
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": 20,
+              "available-species": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "added-formula-units": 16,
+              "available-species": 53,
+              "intensity": 53
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": -30,
+              "participating-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "background-medium": -24,
+              "participating-species": 71,
+              "intensity": 71
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 20,
+              "ionized-fraction": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-concentration": 16,
+              "ionized-fraction": 53,
+              "intensity": 53
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 20,
+              "pair-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 16,
+              "pair-first": 53,
+              "intensity": 53
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 65,
+              "ionic-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 53,
+              "ionic-balance": 16,
+              "intensity": 53
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 35,
+              "condition-diagnostic": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "energy-interpretation": 28,
+              "condition-diagnostic": 36,
+              "intensity": 36
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 65,
+              "bond-grouping": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "skeleton-grouping": 53,
+              "bond-grouping": 16,
+              "intensity": 53
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": -30,
+              "delocalized-drawing": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "alternating-drawing": -24,
+              "delocalized-drawing": 71,
+              "intensity": 71
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 65,
+              "recovery": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "prevention": 53,
+              "recovery": 16,
+              "intensity": 53
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 20,
+              "life-cycle-emphasis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "renewability-emphasis": 16,
+              "life-cycle-emphasis": 53,
+              "intensity": 53
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 65,
+              "planned-degradation": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "functional-persistence": 53,
+              "planned-degradation": 16,
+              "intensity": 53
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 65,
+              "intrinsic-hazard": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "performance-and-containment": 53,
+              "intrinsic-hazard": 16,
+              "intensity": 53
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 20,
+              "final-audit": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "in-process-monitoring": 16,
+              "final-audit": 53,
+              "intensity": 53
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": 20,
+              "process-inventory": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "atom-incorporation": 16,
+              "process-inventory": 53,
+              "intensity": 53
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 88,
+              "broader-burden": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "selectivity-credit": 71,
+              "broader-burden": -24,
+              "intensity": 71
+            }
+          }
+        }
+      }
+    },
+    "chem-thermodynamic-bookkeeper": {
+      "name": "Thermodynamic Bookkeeper",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized physical chemist emphasizing state functions and constrained endpoints.",
+      "skin": "chemcapades",
+      "stack": "Thermodynamic Bookkeeper",
+      "stackKey": "chem-thermodynamic-bookkeeper",
+      "date": "2026",
+      "emblem": "images/emblems/chem-thermodynamic-bookkeeper.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Thermodynamic Bookkeeper",
+        "archetype": "Thermodynamic Bookkeeper",
+        "aboutMe": "I state the boundary and check the possible direction before proposing an explanation.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": -30,
+              "moles": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "mass": -22,
+              "moles": 63,
+              "intensity": 63
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": 65,
+              "isotopic-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elemental-identity": 47,
+              "isotopic-identity": 14,
+              "intensity": 47
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 47,
+              "sample-weight": 14,
+              "intensity": 47
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 88,
+              "distribution": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formula-unit": 63,
+              "distribution": -22,
+              "intensity": 63
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 20,
+              "mass-basis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 14,
+              "mass-basis": 47,
+              "intensity": 47
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": -30,
+              "solute-balance": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "final-concentration": -22,
+              "solute-balance": 63,
+              "intensity": 63
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 65,
+              "molecular-orbitals": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 47,
+              "molecular-orbitals": 14,
+              "intensity": 47
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 45,
+              "continuous-scale": 35,
+              "intensity": 45
+            },
+            "receptivity": {
+              "named-classes": 32,
+              "continuous-scale": 25,
+              "intensity": 32
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 0,
+              "measured-geometry": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "geometry-model": 0,
+              "measured-geometry": 0,
+              "intensity": 0
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 0,
+              "whole-molecule-symmetry": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-dipoles": 0,
+              "whole-molecule-symmetry": 0,
+              "intensity": 0
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 65,
+              "interaction-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 47,
+              "interaction-balance": 14,
+              "intensity": 47
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 47,
+              "pathway": 14,
+              "intensity": 47
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 42,
+              "proton-accounting": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "electron-accounting": 30,
+              "proton-accounting": 30,
+              "intensity": 30
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 65,
+              "mechanistic-hypothesis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 47,
+              "mechanistic-hypothesis": 14,
+              "intensity": 47
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 65,
+              "full-time-course": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "initial-rates": 47,
+              "full-time-course": 14,
+              "intensity": 47
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 65,
+              "independent-detection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "kinetic-test": 47,
+              "independent-detection": 14,
+              "intensity": 47
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": -30,
+              "equilibrium-constraint": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "pathway-change": -22,
+              "equilibrium-constraint": 63,
+              "intensity": 63
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": -30,
+              "entropy-emphasis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "enthalpy-emphasis": -22,
+              "entropy-emphasis": 63,
+              "intensity": 63
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -22,
+              "operating-conditions": 63,
+              "intensity": 63
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 88,
+              "kinetic-persistence": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "driving-force": 42,
+              "kinetic-persistence": -14,
+              "intensity": 42
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": -30,
+              "material-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "quotient-comparison": -26,
+              "material-accounting": 77,
+              "intensity": 77
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": -30,
+              "coexistence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "thresholds": -22,
+              "coexistence": 63,
+              "intensity": 63
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": -30,
+              "activity-model": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "concentration-audit": -22,
+              "activity-model": 63,
+              "intensity": 63
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": -30,
+              "available-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "added-formula-units": -22,
+              "available-species": 63,
+              "intensity": 63
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": 20,
+              "participating-species": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "background-medium": 14,
+              "participating-species": 47,
+              "intensity": 47
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 88,
+              "ionized-fraction": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-concentration": 63,
+              "ionized-fraction": -22,
+              "intensity": 63
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 65,
+              "pair-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 47,
+              "pair-first": 14,
+              "intensity": 47
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 20,
+              "ionic-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 14,
+              "ionic-balance": 47,
+              "intensity": 47
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 65,
+              "condition-diagnostic": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "energy-interpretation": 47,
+              "condition-diagnostic": 14,
+              "intensity": 47
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 65,
+              "recovery": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "prevention": 47,
+              "recovery": 14,
+              "intensity": 47
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 20,
+              "life-cycle-emphasis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "renewability-emphasis": 14,
+              "life-cycle-emphasis": 47,
+              "intensity": 47
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 35,
+              "planned-degradation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "functional-persistence": 25,
+              "planned-degradation": 32,
+              "intensity": 32
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 20,
+              "intrinsic-hazard": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "performance-and-containment": 14,
+              "intrinsic-hazard": 47,
+              "intensity": 47
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 65,
+              "final-audit": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "in-process-monitoring": 47,
+              "final-audit": 14,
+              "intensity": 47
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": 20,
+              "process-inventory": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "atom-incorporation": 14,
+              "process-inventory": 47,
+              "intensity": 47
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 20,
+              "broader-burden": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "selectivity-credit": 14,
+              "broader-burden": 47,
+              "intensity": 47
+            }
+          }
+        }
+      }
+    },
+    "chem-aqueous-speciation-analyst": {
+      "name": "Aqueous Speciation Analyst",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized solution chemist tracking species, phases and ions.",
+      "skin": "chemcapades",
+      "stack": "Aqueous Speciation Analyst",
+      "stackKey": "chem-aqueous-speciation-analyst",
+      "date": "2026",
+      "emblem": "images/emblems/chem-aqueous-speciation-analyst.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Aqueous Speciation Analyst",
+        "archetype": "Aqueous Speciation Analyst",
+        "aboutMe": "My first question is which species actually matter under these conditions.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 20,
+              "moles": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mass": 15,
+              "moles": 49,
+              "intensity": 49
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": 65,
+              "isotopic-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elemental-identity": 49,
+              "isotopic-identity": 15,
+              "intensity": 49
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 49,
+              "sample-weight": 15,
+              "intensity": 49
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 88,
+              "distribution": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formula-unit": 67,
+              "distribution": -23,
+              "intensity": 67
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 20,
+              "mass-basis": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 18,
+              "mass-basis": 58,
+              "intensity": 58
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": 20,
+              "solute-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "final-concentration": 15,
+              "solute-balance": 49,
+              "intensity": 49
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 65,
+              "molecular-orbitals": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 49,
+              "molecular-orbitals": 15,
+              "intensity": 49
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 42,
+              "continuous-scale": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "named-classes": 32,
+              "continuous-scale": 32,
+              "intensity": 32
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 65,
+              "orbital-occupancy": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "lewis-accounting": 49,
+              "orbital-occupancy": 15,
+              "intensity": 49
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": -30,
+              "electron-distribution": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "connectivity": -23,
+              "electron-distribution": 67,
+              "intensity": 67
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 49,
+              "measured-geometry": 15,
+              "intensity": 49
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 20,
+              "whole-molecule-symmetry": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-dipoles": 15,
+              "whole-molecule-symmetry": 49,
+              "intensity": 49
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 15,
+              "interaction-balance": 49,
+              "intensity": 49
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 49,
+              "pathway": 15,
+              "intensity": 49
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": -30,
+              "proton-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "electron-accounting": -23,
+              "proton-accounting": 67,
+              "intensity": 67
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 65,
+              "mechanistic-hypothesis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 49,
+              "mechanistic-hypothesis": 15,
+              "intensity": 49
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 65,
+              "full-time-course": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "initial-rates": 49,
+              "full-time-course": 15,
+              "intensity": 49
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 65,
+              "independent-detection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "kinetic-test": 49,
+              "independent-detection": 15,
+              "intensity": 49
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 20,
+              "equilibrium-constraint": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 15,
+              "equilibrium-constraint": 49,
+              "intensity": 49
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 49,
+              "entropy-emphasis": 15,
+              "intensity": 49
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -23,
+              "operating-conditions": 67,
+              "intensity": 67
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 20,
+              "kinetic-persistence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 15,
+              "kinetic-persistence": 49,
+              "intensity": 49
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": -30,
+              "material-accounting": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "quotient-comparison": -23,
+              "material-accounting": 67,
+              "intensity": 67
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": -30,
+              "coexistence": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "thresholds": -23,
+              "coexistence": 67,
+              "intensity": 67
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": -30,
+              "activity-model": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "concentration-audit": -23,
+              "activity-model": 67,
+              "intensity": 67
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": -30,
+              "available-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "added-formula-units": -23,
+              "available-species": 67,
+              "intensity": 67
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": -30,
+              "participating-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "background-medium": -23,
+              "participating-species": 67,
+              "intensity": 67
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 20,
+              "ionized-fraction": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "total-concentration": 9,
+              "ionized-fraction": 29,
+              "intensity": 29
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": -30,
+              "pair-first": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "donor-first": -23,
+              "pair-first": 67,
+              "intensity": 67
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": -30,
+              "ionic-balance": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "electron-flow": -23,
+              "ionic-balance": 67,
+              "intensity": 67
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 88,
+              "condition-diagnostic": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "energy-interpretation": 67,
+              "condition-diagnostic": -23,
+              "intensity": 67
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 0,
+              "recovery": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "prevention": 0,
+              "recovery": 0,
+              "intensity": 0
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 0,
+              "life-cycle-emphasis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "renewability-emphasis": 0,
+              "life-cycle-emphasis": 0,
+              "intensity": 0
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 35,
+              "planned-degradation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "functional-persistence": 27,
+              "planned-degradation": 34,
+              "intensity": 34
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 65,
+              "intrinsic-hazard": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "performance-and-containment": 49,
+              "intrinsic-hazard": 15,
+              "intensity": 49
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 65,
+              "final-audit": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "in-process-monitoring": 49,
+              "final-audit": 15,
+              "intensity": 49
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": -30,
+              "process-inventory": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "atom-incorporation": -23,
+              "process-inventory": 67,
+              "intensity": 67
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 65,
+              "broader-burden": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "selectivity-credit": 49,
+              "broader-burden": 15,
+              "intensity": 49
+            }
+          }
+        }
+      }
+    },
+    "chem-prevention-designer": {
+      "name": "Prevention Designer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "An idealized process redesign lead weighting source reduction and life-cycle burdens.",
+      "skin": "chemcapades",
+      "stack": "Prevention Designer",
+      "stackKey": "chem-prevention-designer",
+      "date": "2026",
+      "emblem": "images/emblems/chem-prevention-designer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Prevention Designer",
+        "archetype": "Prevention Designer",
+        "aboutMe": "I compare interventions over their actual material boundary.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 88,
+              "moles": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "mass": 70,
+              "moles": -24,
+              "intensity": 70
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": 35,
+              "isotopic-identity": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "elemental-identity": 28,
+              "isotopic-identity": 36,
+              "intensity": 36
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 51,
+              "sample-weight": 16,
+              "intensity": 51
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": -30,
+              "distribution": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formula-unit": -24,
+              "distribution": 70,
+              "intensity": 70
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": -30,
+              "mass-basis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "volume-basis": -24,
+              "mass-basis": 70,
+              "intensity": 70
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": 65,
+              "solute-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "final-concentration": 51,
+              "solute-balance": 16,
+              "intensity": 51
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 65,
+              "molecular-orbitals": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 51,
+              "molecular-orbitals": 16,
+              "intensity": 51
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 0,
+              "continuous-scale": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "named-classes": 0,
+              "continuous-scale": 0,
+              "intensity": 0
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 51,
+              "measured-geometry": 16,
+              "intensity": 51
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 0,
+              "whole-molecule-symmetry": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "local-dipoles": 0,
+              "whole-molecule-symmetry": 0,
+              "intensity": 0
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 0,
+              "interaction-balance": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "dominant-interaction": 0,
+              "interaction-balance": 0,
+              "intensity": 0
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 51,
+              "pathway": 16,
+              "intensity": 51
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 42,
+              "proton-accounting": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "electron-accounting": 33,
+              "proton-accounting": 33,
+              "intensity": 33
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 65,
+              "mechanistic-hypothesis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 51,
+              "mechanistic-hypothesis": 16,
+              "intensity": 51
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 65,
+              "full-time-course": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "initial-rates": 51,
+              "full-time-course": 16,
+              "intensity": 51
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 65,
+              "independent-detection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "kinetic-test": 51,
+              "independent-detection": 16,
+              "intensity": 51
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 65,
+              "equilibrium-constraint": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 51,
+              "equilibrium-constraint": 16,
+              "intensity": 51
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 51,
+              "entropy-emphasis": 16,
+              "intensity": 51
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -24,
+              "operating-conditions": 70,
+              "intensity": 70
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 65,
+              "kinetic-persistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 51,
+              "kinetic-persistence": 16,
+              "intensity": 51
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": 20,
+              "material-accounting": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "quotient-comparison": 16,
+              "material-accounting": 51,
+              "intensity": 51
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 65,
+              "coexistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "thresholds": 51,
+              "coexistence": 16,
+              "intensity": 51
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": 65,
+              "activity-model": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "concentration-audit": 51,
+              "activity-model": 16,
+              "intensity": 51
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": 65,
+              "available-species": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "added-formula-units": 51,
+              "available-species": 16,
+              "intensity": 51
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": 65,
+              "participating-species": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "background-medium": 51,
+              "participating-species": 16,
+              "intensity": 51
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 35,
+              "ionized-fraction": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "total-concentration": 28,
+              "ionized-fraction": 36,
+              "intensity": 36
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 65,
+              "pair-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 51,
+              "pair-first": 16,
+              "intensity": 51
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 20,
+              "ionic-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 16,
+              "ionic-balance": 51,
+              "intensity": 51
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 20,
+              "condition-diagnostic": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "energy-interpretation": 16,
+              "condition-diagnostic": 51,
+              "intensity": 51
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 65,
+              "delocalized-drawing": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "alternating-drawing": 51,
+              "delocalized-drawing": 16,
+              "intensity": 51
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 88,
+              "recovery": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "prevention": 77,
+              "recovery": -26,
+              "intensity": 77
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": -30,
+              "life-cycle-emphasis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "renewability-emphasis": -16,
+              "life-cycle-emphasis": 48,
+              "intensity": 48
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": -30,
+              "planned-degradation": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "functional-persistence": -24,
+              "planned-degradation": 70,
+              "intensity": 70
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": -30,
+              "intrinsic-hazard": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "performance-and-containment": -24,
+              "intrinsic-hazard": 70,
+              "intensity": 70
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 88,
+              "final-audit": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "in-process-monitoring": 70,
+              "final-audit": -24,
+              "intensity": 70
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": -30,
+              "process-inventory": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "atom-incorporation": -24,
+              "process-inventory": 70,
+              "intensity": 70
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": -30,
+              "broader-burden": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "selectivity-credit": -24,
+              "broader-burden": 70,
+              "intensity": 70
+            }
+          }
+        }
+      }
+    },
+    "chem-leila-at-the-municipal-lab": {
+      "name": "Leila at the Municipal Lab",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional analyst adapting reporting after dilution and inconsistent conductivity.",
+      "skin": "chemcapades",
+      "stack": "Leila at the Municipal Lab",
+      "stackKey": "chem-leila-at-the-municipal-lab",
+      "date": "2026",
+      "emblem": "images/emblems/chem-leila-at-the-municipal-lab.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Leila at the Municipal Lab",
+        "archetype": "",
+        "aboutMe": "I keep the preparation record and explain why the probe reports a separate quantity.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 88,
+              "moles": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "mass": 72,
+              "moles": -25,
+              "intensity": 72
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": 65,
+              "isotopic-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elemental-identity": 32,
+              "isotopic-identity": 10,
+              "intensity": 32
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 65,
+              "sample-weight": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "tabulated-weight": 53,
+              "sample-weight": 16,
+              "intensity": 53
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": 65,
+              "distribution": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "formula-unit": 53,
+              "distribution": 16,
+              "intensity": 53
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 88,
+              "mass-basis": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "volume-basis": 72,
+              "mass-basis": -25,
+              "intensity": 72
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": -30,
+              "solute-balance": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "final-concentration": -27,
+              "solute-balance": 80,
+              "intensity": 80
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 0,
+              "molecular-orbitals": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "localized-picture": 0,
+              "molecular-orbitals": 0,
+              "intensity": 0
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 42,
+              "continuous-scale": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "named-classes": 34,
+              "continuous-scale": 34,
+              "intensity": 34
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": -30,
+              "electron-distribution": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "connectivity": -25,
+              "electron-distribution": 72,
+              "intensity": 72
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 53,
+              "measured-geometry": 16,
+              "intensity": 53
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": 65,
+              "whole-molecule-symmetry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "local-dipoles": 53,
+              "whole-molecule-symmetry": 16,
+              "intensity": 53
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 16,
+              "interaction-balance": 53,
+              "intensity": 53
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 53,
+              "pathway": 16,
+              "intensity": 53
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 42,
+              "proton-accounting": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "electron-accounting": 34,
+              "proton-accounting": 34,
+              "intensity": 34
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 65,
+              "mechanistic-hypothesis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "empirical-law": 53,
+              "mechanistic-hypothesis": 16,
+              "intensity": 53
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 0,
+              "full-time-course": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "initial-rates": 0,
+              "full-time-course": 0,
+              "intensity": 0
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 65,
+              "independent-detection": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "kinetic-test": 53,
+              "independent-detection": 16,
+              "intensity": 53
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 65,
+              "equilibrium-constraint": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 53,
+              "equilibrium-constraint": 16,
+              "intensity": 53
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 53,
+              "entropy-emphasis": 16,
+              "intensity": 53
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -25,
+              "operating-conditions": 72,
+              "intensity": 72
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 65,
+              "kinetic-persistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 53,
+              "kinetic-persistence": 16,
+              "intensity": 53
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": 20,
+              "material-accounting": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "quotient-comparison": 16,
+              "material-accounting": 53,
+              "intensity": 53
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 20,
+              "coexistence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "thresholds": 16,
+              "coexistence": 53,
+              "intensity": 53
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": 65,
+              "activity-model": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "concentration-audit": 53,
+              "activity-model": 16,
+              "intensity": 53
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": -30,
+              "available-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "added-formula-units": -25,
+              "available-species": 72,
+              "intensity": 72
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": -30,
+              "participating-species": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "background-medium": -25,
+              "participating-species": 72,
+              "intensity": 72
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": -30,
+              "ionized-fraction": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "total-concentration": -25,
+              "ionized-fraction": 72,
+              "intensity": 72
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 88,
+              "pair-first": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "donor-first": 72,
+              "pair-first": -25,
+              "intensity": 72
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 88,
+              "ionic-balance": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "electron-flow": 72,
+              "ionic-balance": -25,
+              "intensity": 72
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": -30,
+              "condition-diagnostic": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "energy-interpretation": -25,
+              "condition-diagnostic": 72,
+              "intensity": 72
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "skeleton-grouping": 0,
+              "bond-grouping": 0,
+              "intensity": 0
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "alternating-drawing": 0,
+              "delocalized-drawing": 0,
+              "intensity": 0
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 42,
+              "recovery": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "prevention": 34,
+              "recovery": 34,
+              "intensity": 34
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": 42,
+              "life-cycle-emphasis": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "renewability-emphasis": 34,
+              "life-cycle-emphasis": 34,
+              "intensity": 34
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 20,
+              "planned-degradation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "functional-persistence": 16,
+              "planned-degradation": 53,
+              "intensity": 53
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": 65,
+              "intrinsic-hazard": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "performance-and-containment": 53,
+              "intrinsic-hazard": 16,
+              "intensity": 53
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 88,
+              "final-audit": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "in-process-monitoring": 72,
+              "final-audit": -25,
+              "intensity": 72
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": -30,
+              "process-inventory": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "atom-incorporation": -25,
+              "process-inventory": 72,
+              "intensity": 72
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": 0,
+              "broader-burden": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "selectivity-credit": 0,
+              "broader-burden": 0,
+              "intensity": 0
+            }
+          }
+        }
+      }
+    },
+    "chem-owen-reviewing-packaging": {
+      "name": "Owen Reviewing Packaging",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional materials buyer comparing durability and disposal claims.",
+      "skin": "chemcapades",
+      "stack": "Owen Reviewing Packaging",
+      "stackKey": "chem-owen-reviewing-packaging",
+      "date": "2026",
+      "emblem": "images/emblems/chem-owen-reviewing-packaging.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Owen Reviewing Packaging",
+        "archetype": "",
+        "aboutMe": "I ask where the burden goes under the disposal pathway we actually have.",
+        "skin": "chemcapades",
+        "ratings": {
+          "chem0001": {
+            "advocacy": {
+              "mass": 65,
+              "moles": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "mass": 44,
+              "moles": 13,
+              "intensity": 44
+            }
+          },
+          "chem0002": {
+            "advocacy": {
+              "elemental-identity": 65,
+              "isotopic-identity": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "elemental-identity": 44,
+              "isotopic-identity": 13,
+              "intensity": 44
+            }
+          },
+          "chem0003": {
+            "advocacy": {
+              "tabulated-weight": 0,
+              "sample-weight": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "tabulated-weight": 0,
+              "sample-weight": 0,
+              "intensity": 0
+            }
+          },
+          "chem0004": {
+            "advocacy": {
+              "formula-unit": -30,
+              "distribution": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "formula-unit": -20,
+              "distribution": 59,
+              "intensity": 59
+            }
+          },
+          "chem0005": {
+            "advocacy": {
+              "volume-basis": 65,
+              "mass-basis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "volume-basis": 44,
+              "mass-basis": 13,
+              "intensity": 44
+            }
+          },
+          "chem0006": {
+            "advocacy": {
+              "final-concentration": 65,
+              "solute-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "final-concentration": 44,
+              "solute-balance": 13,
+              "intensity": 44
+            }
+          },
+          "chem0007": {
+            "advocacy": {
+              "localized-picture": 65,
+              "molecular-orbitals": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "localized-picture": 44,
+              "molecular-orbitals": 13,
+              "intensity": 44
+            }
+          },
+          "chem0008": {
+            "advocacy": {
+              "named-classes": 42,
+              "continuous-scale": 42,
+              "intensity": 42
+            },
+            "receptivity": {
+              "named-classes": 28,
+              "continuous-scale": 28,
+              "intensity": 28
+            }
+          },
+          "chem0009": {
+            "advocacy": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "lewis-accounting": 0,
+              "orbital-occupancy": 0,
+              "intensity": 0
+            }
+          },
+          "chem0010": {
+            "advocacy": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "connectivity": 0,
+              "electron-distribution": 0,
+              "intensity": 0
+            }
+          },
+          "chem0011": {
+            "advocacy": {
+              "geometry-model": 65,
+              "measured-geometry": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "geometry-model": 44,
+              "measured-geometry": 13,
+              "intensity": 44
+            }
+          },
+          "chem0012": {
+            "advocacy": {
+              "local-dipoles": -30,
+              "whole-molecule-symmetry": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "local-dipoles": -20,
+              "whole-molecule-symmetry": 59,
+              "intensity": 59
+            }
+          },
+          "chem0013": {
+            "advocacy": {
+              "dominant-interaction": 20,
+              "interaction-balance": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "dominant-interaction": 13,
+              "interaction-balance": 44,
+              "intensity": 44
+            }
+          },
+          "chem0014": {
+            "advocacy": {
+              "net-transformation": 65,
+              "pathway": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "net-transformation": 44,
+              "pathway": 13,
+              "intensity": 44
+            }
+          },
+          "chem0015": {
+            "advocacy": {
+              "electron-accounting": 0,
+              "proton-accounting": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "electron-accounting": 0,
+              "proton-accounting": 0,
+              "intensity": 0
+            }
+          },
+          "chem0016": {
+            "advocacy": {
+              "empirical-law": 0,
+              "mechanistic-hypothesis": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "empirical-law": 0,
+              "mechanistic-hypothesis": 0,
+              "intensity": 0
+            }
+          },
+          "chem0017": {
+            "advocacy": {
+              "initial-rates": 65,
+              "full-time-course": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "initial-rates": 44,
+              "full-time-course": 13,
+              "intensity": 44
+            }
+          },
+          "chem0018": {
+            "advocacy": {
+              "kinetic-test": 0,
+              "independent-detection": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "kinetic-test": 0,
+              "independent-detection": 0,
+              "intensity": 0
+            }
+          },
+          "chem0019": {
+            "advocacy": {
+              "pathway-change": 65,
+              "equilibrium-constraint": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "pathway-change": 44,
+              "equilibrium-constraint": 13,
+              "intensity": 44
+            }
+          },
+          "chem0020": {
+            "advocacy": {
+              "enthalpy-emphasis": 65,
+              "entropy-emphasis": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "enthalpy-emphasis": 44,
+              "entropy-emphasis": 13,
+              "intensity": 44
+            }
+          },
+          "chem0021": {
+            "advocacy": {
+              "shared-reference": -30,
+              "operating-conditions": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "shared-reference": -20,
+              "operating-conditions": 59,
+              "intensity": 59
+            }
+          },
+          "chem0022": {
+            "advocacy": {
+              "driving-force": 65,
+              "kinetic-persistence": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "driving-force": 44,
+              "kinetic-persistence": 13,
+              "intensity": 44
+            }
+          },
+          "chem0023": {
+            "advocacy": {
+              "quotient-comparison": 65,
+              "material-accounting": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "quotient-comparison": 44,
+              "material-accounting": 13,
+              "intensity": 44
+            }
+          },
+          "chem0024": {
+            "advocacy": {
+              "thresholds": 20,
+              "coexistence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "thresholds": 13,
+              "coexistence": 44,
+              "intensity": 44
+            }
+          },
+          "chem0025": {
+            "advocacy": {
+              "concentration-audit": 65,
+              "activity-model": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "concentration-audit": 44,
+              "activity-model": 13,
+              "intensity": 44
+            }
+          },
+          "chem0026": {
+            "advocacy": {
+              "added-formula-units": 65,
+              "available-species": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "added-formula-units": 44,
+              "available-species": 13,
+              "intensity": 44
+            }
+          },
+          "chem0027": {
+            "advocacy": {
+              "background-medium": 65,
+              "participating-species": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "background-medium": 44,
+              "participating-species": 13,
+              "intensity": 44
+            }
+          },
+          "chem0028": {
+            "advocacy": {
+              "total-concentration": 0,
+              "ionized-fraction": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "total-concentration": 0,
+              "ionized-fraction": 0,
+              "intensity": 0
+            }
+          },
+          "chem0029": {
+            "advocacy": {
+              "donor-first": 65,
+              "pair-first": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "donor-first": 44,
+              "pair-first": 13,
+              "intensity": 44
+            }
+          },
+          "chem0030": {
+            "advocacy": {
+              "electron-flow": 65,
+              "ionic-balance": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "electron-flow": 44,
+              "ionic-balance": 13,
+              "intensity": 44
+            }
+          },
+          "chem0031": {
+            "advocacy": {
+              "energy-interpretation": 0,
+              "condition-diagnostic": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "energy-interpretation": 0,
+              "condition-diagnostic": 0,
+              "intensity": 0
+            }
+          },
+          "chem0032": {
+            "advocacy": {
+              "skeleton-grouping": 65,
+              "bond-grouping": 20,
+              "intensity": 65
+            },
+            "receptivity": {
+              "skeleton-grouping": 44,
+              "bond-grouping": 13,
+              "intensity": 44
+            }
+          },
+          "chem0033": {
+            "advocacy": {
+              "alternating-drawing": 20,
+              "delocalized-drawing": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "alternating-drawing": 13,
+              "delocalized-drawing": 44,
+              "intensity": 44
+            }
+          },
+          "chem0034": {
+            "advocacy": {
+              "prevention": 88,
+              "recovery": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "prevention": 59,
+              "recovery": -20,
+              "intensity": 59
+            }
+          },
+          "chem0035": {
+            "advocacy": {
+              "renewability-emphasis": -30,
+              "life-cycle-emphasis": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "renewability-emphasis": -15,
+              "life-cycle-emphasis": 44,
+              "intensity": 44
+            }
+          },
+          "chem0036": {
+            "advocacy": {
+              "functional-persistence": 88,
+              "planned-degradation": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "functional-persistence": 70,
+              "planned-degradation": -24,
+              "intensity": 70
+            }
+          },
+          "chem0037": {
+            "advocacy": {
+              "performance-and-containment": -30,
+              "intrinsic-hazard": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "performance-and-containment": -20,
+              "intrinsic-hazard": 59,
+              "intensity": 59
+            }
+          },
+          "chem0038": {
+            "advocacy": {
+              "in-process-monitoring": 88,
+              "final-audit": -30,
+              "intensity": 88
+            },
+            "receptivity": {
+              "in-process-monitoring": 59,
+              "final-audit": -20,
+              "intensity": 59
+            }
+          },
+          "chem0039": {
+            "advocacy": {
+              "atom-incorporation": -30,
+              "process-inventory": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "atom-incorporation": -20,
+              "process-inventory": 59,
+              "intensity": 59
+            }
+          },
+          "chem0040": {
+            "advocacy": {
+              "selectivity-credit": -30,
+              "broader-burden": 88,
+              "intensity": 88
+            },
+            "receptivity": {
+              "selectivity-credit": -20,
+              "broader-burden": 59,
+              "intensity": 59
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a comparison of chemical explanations at the appropriate scale.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep examples explanatory and omit hazardous procedures.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a comparison of chemical explanations at the appropriate scale using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Keep examples explanatory and omit hazardous procedures.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}

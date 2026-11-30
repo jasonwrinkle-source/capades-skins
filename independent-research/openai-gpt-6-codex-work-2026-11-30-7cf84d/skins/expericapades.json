@@ -1,0 +1,5453 @@
+{
+  "name": "Expericapades",
+  "skin": "expericapades",
+  "domain": "experimental physics",
+  "meter": "commitment",
+  "about": "Map the decisions that connect a physical system, an instrument, and a defensible empirical claim.",
+  "categories": [
+    {
+      "id": "cat-measurement-design",
+      "name": "Measurement design",
+      "topics": [
+        {
+          "id": "experi0001",
+          "name": "Endpoint definition",
+          "question": "For a new precision measurement, which endpoint should lead the design?",
+          "poles": [
+            {
+              "key": "phenomenon-quantity",
+              "label": "Phenomenon quantity (physical target)"
+            },
+            {
+              "key": "procedure-quantity",
+              "label": "Procedure quantity (defined by a method)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For a new precision measurement, which endpoint should lead the design?",
+            "poles": [
+              {
+                "label": "Phenomenon quantity (physical target)",
+                "text": "Specify a physical quantity and infer it through a measurement equation."
+              },
+              {
+                "label": "Procedure quantity (defined by a method)",
+                "text": "Define the result by an agreed procedure and its conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0001",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0002",
+          "name": "Readout chain",
+          "question": "When sensitivity permits, should the primary estimate use a direct readout or a calibrated proxy?",
+          "poles": [
+            {
+              "key": "direct-readout",
+              "label": "Direct readout (few transfer steps)"
+            },
+            {
+              "key": "proxy-readout",
+              "label": "Proxy readout (indirect inference)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When sensitivity permits, should the primary estimate use a direct readout or a calibrated proxy?",
+            "poles": [
+              {
+                "label": "Direct readout (few transfer steps)",
+                "text": "Read the target using a transducer closely coupled to the measurand."
+              },
+              {
+                "label": "Proxy readout (indirect inference)",
+                "text": "Estimate the target from a related signal and a stated transfer model."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0002",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0003",
+          "name": "Reference strategy",
+          "question": "Should the instrument lean chiefly on an external standard or on a ratio measured in place?",
+          "poles": [
+            {
+              "key": "traceable-reference",
+              "label": "Traceable reference (external chain)"
+            },
+            {
+              "key": "local-ratio",
+              "label": "Local ratio (common-mode cancellation)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the instrument lean chiefly on an external standard or on a ratio measured in place?",
+            "poles": [
+              {
+                "label": "Traceable reference (external chain)",
+                "text": "Calibrate against a documented standard with assigned uncertainty."
+              },
+              {
+                "label": "Local ratio (common-mode cancellation)",
+                "text": "Compare a signal and reference under closely matched in-place conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0003",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0004",
+          "name": "Calibration timing",
+          "question": "Should calibration be interleaved with acquisition or performed in dedicated blocks?",
+          "poles": [
+            {
+              "key": "interleave",
+              "label": "Interleave (track changes)"
+            },
+            {
+              "key": "dedicated-blocks",
+              "label": "Dedicated blocks (protect science time)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should calibration be interleaved with acquisition or performed in dedicated blocks?",
+            "poles": [
+              {
+                "label": "Interleave (track changes)",
+                "text": "Alternate calibration checks and science exposures within a run."
+              },
+              {
+                "label": "Dedicated blocks (protect science time)",
+                "text": "Calibrate in distinct intervals around science acquisition."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0004",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0005",
+          "name": "Control allocation",
+          "question": "When setup time is scarce, should controls favor a known signal or a matched blank?",
+          "poles": [
+            {
+              "key": "known-signal",
+              "label": "Known signal (sensitivity challenge)"
+            },
+            {
+              "key": "matched-blank",
+              "label": "Matched blank (background challenge)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When setup time is scarce, should controls favor a known signal or a matched blank?",
+            "poles": [
+              {
+                "label": "Known signal (sensitivity challenge)",
+                "text": "Spend the marginal time checking recovery of a known input."
+              },
+              {
+                "label": "Matched blank (background challenge)",
+                "text": "Spend the marginal time characterizing an expected absence."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0005",
+          "archetype": "experi-replication-designer"
+        },
+        {
+          "id": "experi0006",
+          "name": "Dynamic range",
+          "question": "At the first design pass, which should constrain the detector gain setting?",
+          "poles": [
+            {
+              "key": "weak-signal-resolution",
+              "label": "Weak-signal resolution (higher gain)"
+            },
+            {
+              "key": "headroom",
+              "label": "Headroom (lower gain)"
+            }
+          ],
+          "hovertip": {
+            "issue": "At the first design pass, which should constrain the detector gain setting?",
+            "poles": [
+              {
+                "label": "Weak-signal resolution (higher gain)",
+                "text": "Optimize baseline and digitization resolution around the expected weak effect."
+              },
+              {
+                "label": "Headroom (lower gain)",
+                "text": "Leave readout capacity for large or unpredictable inputs."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0006",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0007",
+          "name": "Acquisition envelope",
+          "question": "Should acquisition dwell on the best-known setting or sweep uncertain conditions?",
+          "poles": [
+            {
+              "key": "dwell",
+              "label": "Dwell (depth at a setting)"
+            },
+            {
+              "key": "sweep",
+              "label": "Sweep (breadth across settings)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should acquisition dwell on the best-known setting or sweep uncertain conditions?",
+            "poles": [
+              {
+                "label": "Dwell (depth at a setting)",
+                "text": "Accumulate repeated measurements at one preselected operating point."
+              },
+              {
+                "label": "Sweep (breadth across settings)",
+                "text": "Distribute acquisition across a specified set of operating conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0007",
+          "archetype": "experi-coverage-analyst"
+        },
+        {
+          "id": "experi0008",
+          "name": "Measurement schedule",
+          "question": "Should sample order be randomized or deliberately paired for a drifting apparatus?",
+          "poles": [
+            {
+              "key": "randomized-order",
+              "label": "Randomized order (protect assignment)"
+            },
+            {
+              "key": "matched-pairs",
+              "label": "Matched pairs (cancel local drift)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should sample order be randomized or deliberately paired for a drifting apparatus?",
+            "poles": [
+              {
+                "label": "Randomized order (protect assignment)",
+                "text": "Choose run order by a recorded random procedure."
+              },
+              {
+                "label": "Matched pairs (cancel local drift)",
+                "text": "Make nearby comparisons with blocked alternation or paired assignments."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0008",
+          "archetype": "experi-coverage-analyst"
+        }
+      ]
+    },
+    {
+      "id": "cat-signal-and-backgrounds",
+      "name": "Signal and backgrounds",
+      "topics": [
+        {
+          "id": "experi0009",
+          "name": "Signal search",
+          "question": "Should the primary search exploit a predicted waveform or allow broad signal shapes?",
+          "poles": [
+            {
+              "key": "template-search",
+              "label": "Template search (model-guided filtering)"
+            },
+            {
+              "key": "weakly-modeled-search",
+              "label": "Weakly modeled search (shape-flexible detection)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the primary search exploit a predicted waveform or allow broad signal shapes?",
+            "poles": [
+              {
+                "label": "Template search (model-guided filtering)",
+                "text": "Search with a bank of predicted signals."
+              },
+              {
+                "label": "Weakly modeled search (shape-flexible detection)",
+                "text": "Search for coherent excess or transients without requiring a detailed waveform."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0009",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0010",
+          "name": "Background construction",
+          "question": "Should background be measured from auxiliary exposures or inferred jointly with signal?",
+          "poles": [
+            {
+              "key": "off-source-control",
+              "label": "Off-source control (separate background)"
+            },
+            {
+              "key": "joint-model",
+              "label": "Joint model (fit together)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should background be measured from auxiliary exposures or inferred jointly with signal?",
+            "poles": [
+              {
+                "label": "Off-source control (separate background)",
+                "text": "Estimate background in matched intervals or an independent control region."
+              },
+              {
+                "label": "Joint model (fit together)",
+                "text": "Infer signal and background simultaneously under a likelihood."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0010",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0011",
+          "name": "Sensor corroboration",
+          "question": "For a transient claim, which corroboration deserves the next unit of effort?",
+          "poles": [
+            {
+              "key": "independent-instrument",
+              "label": "Independent instrument (hardware corroboration)"
+            },
+            {
+              "key": "independent-analysis",
+              "label": "Independent analysis (method corroboration)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For a transient claim, which corroboration deserves the next unit of effort?",
+            "poles": [
+              {
+                "label": "Independent instrument (hardware corroboration)",
+                "text": "Require consistency in another instrument with separate noise."
+              },
+              {
+                "label": "Independent analysis (method corroboration)",
+                "text": "Analyze the same records with a substantially different inference pipeline."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0011",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0012",
+          "name": "Glitch policy",
+          "question": "Should marginal transients be vetoed by auxiliary channels or retained with a noise model?",
+          "poles": [
+            {
+              "key": "auxiliary-veto",
+              "label": "Auxiliary veto (exclude contaminated windows)"
+            },
+            {
+              "key": "noise-model",
+              "label": "Noise model (retain but discount)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should marginal transients be vetoed by auxiliary channels or retained with a noise model?",
+            "poles": [
+              {
+                "label": "Auxiliary veto (exclude contaminated windows)",
+                "text": "Reject exposures when prevalidated ancillary indicators fire."
+              },
+              {
+                "label": "Noise model (retain but discount)",
+                "text": "Retain flagged intervals and represent their noise in inference."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0012",
+          "archetype": "experi-exploratory-builder"
+        },
+        {
+          "id": "experi0013",
+          "name": "Trial accounting",
+          "question": "How should conclusions handle an initially broad search followed by a focused excess?",
+          "poles": [
+            {
+              "key": "global-calibration",
+              "label": "Global calibration (count searched opportunities)"
+            },
+            {
+              "key": "independent-confirmation",
+              "label": "Independent confirmation (test a fixed prediction)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should conclusions handle an initially broad search followed by a focused excess?",
+            "poles": [
+              {
+                "label": "Global calibration (count searched opportunities)",
+                "text": "Calibrate extremeness under the complete search."
+              },
+              {
+                "label": "Independent confirmation (test a fixed prediction)",
+                "text": "Treat the broad search as exploratory and fix a follow-up test."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0013",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0014",
+          "name": "Analysis visibility",
+          "question": "Should analysts work with masked answers or view evolving endpoints throughout development?",
+          "poles": [
+            {
+              "key": "masked-endpoint",
+              "label": "Masked endpoint (blind the result)"
+            },
+            {
+              "key": "visible-development",
+              "label": "Visible development (document exploration)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should analysts work with masked answers or view evolving endpoints throughout development?",
+            "poles": [
+              {
+                "label": "Masked endpoint (blind the result)",
+                "text": "Develop and freeze key choices without access to the result."
+              },
+              {
+                "label": "Visible development (document exploration)",
+                "text": "Expose provisional outcomes and preserve the analysis history."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0014",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0015",
+          "name": "Weak-event publication",
+          "question": "Should an ambiguous signal lead to a sensitivity limit or a catalog candidate?",
+          "poles": [
+            {
+              "key": "sensitivity-limit",
+              "label": "Sensitivity limit (bounded exclusion)"
+            },
+            {
+              "key": "candidate-entry",
+              "label": "Candidate entry (retain uncertainty)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an ambiguous signal lead to a sensitivity limit or a catalog candidate?",
+            "poles": [
+              {
+                "label": "Sensitivity limit (bounded exclusion)",
+                "text": "Publish an upper bound under stated signal and noise assumptions."
+              },
+              {
+                "label": "Candidate entry (retain uncertainty)",
+                "text": "List the candidate with an uncertainty classification and provenance."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0015",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0016",
+          "name": "Feature preprocessing",
+          "question": "Should the main analysis preserve lightly processed records or use a derived clean representation?",
+          "poles": [
+            {
+              "key": "light-preprocessing",
+              "label": "Light preprocessing (retain structure)"
+            },
+            {
+              "key": "derived-features",
+              "label": "Derived features (condition for the target)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the main analysis preserve lightly processed records or use a derived clean representation?",
+            "poles": [
+              {
+                "label": "Light preprocessing (retain structure)",
+                "text": "Make the inference from calibrated records with minimal transformation."
+              },
+              {
+                "label": "Derived features (condition for the target)",
+                "text": "Transform records with declared filtering or subtraction before inference."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0016",
+          "archetype": "experi-traceability-custodian"
+        }
+      ]
+    },
+    {
+      "id": "cat-statistical-inference",
+      "name": "Statistical inference",
+      "topics": [
+        {
+          "id": "experi0017",
+          "name": "Inferential interval",
+          "question": "What should be foremost in the main uncertainty interval for an estimated parameter?",
+          "poles": [
+            {
+              "key": "coverage-interval",
+              "label": "Coverage interval (calibrated procedure)"
+            },
+            {
+              "key": "posterior-interval",
+              "label": "Posterior interval (conditional probability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should be foremost in the main uncertainty interval for an estimated parameter?",
+            "poles": [
+              {
+                "label": "Coverage interval (calibrated procedure)",
+                "text": "Report an interval generated by a procedure with a coverage property."
+              },
+              {
+                "label": "Posterior interval (conditional probability)",
+                "text": "Report posterior probability for parameter regions under stated priors and likelihood."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0017",
+          "archetype": "experi-coverage-analyst"
+        },
+        {
+          "id": "experi0018",
+          "name": "Decision threshold",
+          "question": "Should the discovery convention use a field threshold or an explicit context-specific loss account?",
+          "poles": [
+            {
+              "key": "field-threshold",
+              "label": "Field threshold (uniform yardstick)"
+            },
+            {
+              "key": "context-loss",
+              "label": "Context loss (decision-calibrated rule)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the discovery convention use a field threshold or an explicit context-specific loss account?",
+            "poles": [
+              {
+                "label": "Field threshold (uniform yardstick)",
+                "text": "Apply an agreed signaling threshold with scope stated."
+              },
+              {
+                "label": "Context loss (decision-calibrated rule)",
+                "text": "Choose an action trigger using consequences and decision context."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0018",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0019",
+          "name": "Nuisance treatment",
+          "question": "How should an uncertain nuisance parameter enter the stated interval?",
+          "poles": [
+            {
+              "key": "profile-likelihood",
+              "label": "Profile likelihood (optimize nuisance)"
+            },
+            {
+              "key": "marginalization",
+              "label": "Marginalization (integrate uncertainty)"
+            }
+          ],
+          "hovertip": {
+            "issue": "How should an uncertain nuisance parameter enter the stated interval?",
+            "poles": [
+              {
+                "label": "Profile likelihood (optimize nuisance)",
+                "text": "For each target value maximize the likelihood over nuisance parameters."
+              },
+              {
+                "label": "Marginalization (integrate uncertainty)",
+                "text": "Use a stated nuisance prior and integrate it out."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0019",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0020",
+          "name": "Tail evaluation",
+          "question": "What should underpin a tail probability when the reference distribution is uncertain?",
+          "poles": [
+            {
+              "key": "analytic-approximation",
+              "label": "Analytic approximation (derive the tail)"
+            },
+            {
+              "key": "resampling-calibration",
+              "label": "Resampling calibration (simulate the tail)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should underpin a tail probability when the reference distribution is uncertain?",
+            "poles": [
+              {
+                "label": "Analytic approximation (derive the tail)",
+                "text": "Derive or approximate the reference distribution mathematically."
+              },
+              {
+                "label": "Resampling calibration (simulate the tail)",
+                "text": "Use sufficiently many simulated or off-source realizations."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0020",
+          "archetype": "experi-coverage-analyst"
+        },
+        {
+          "id": "experi0021",
+          "name": "Effect statements",
+          "question": "Should the lead result be an effect estimate or an incompatibility statistic?",
+          "poles": [
+            {
+              "key": "effect-estimate",
+              "label": "Effect estimate (magnitude and interval)"
+            },
+            {
+              "key": "incompatibility-statistic",
+              "label": "Incompatibility statistic (null discrepancy)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the lead result be an effect estimate or an incompatibility statistic?",
+            "poles": [
+              {
+                "label": "Effect estimate (magnitude and interval)",
+                "text": "Lead with an estimate in physical units and uncertainty."
+              },
+              {
+                "label": "Incompatibility statistic (null discrepancy)",
+                "text": "Lead with a statistic calibrated under the specified null."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0021",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0022",
+          "name": "Uncertainty reporting",
+          "question": "Which uncertainty representation should be primary in a metrology report?",
+          "poles": [
+            {
+              "key": "standard-uncertainty",
+              "label": "Standard uncertainty (dispersion summary)"
+            },
+            {
+              "key": "expanded-uncertainty",
+              "label": "Expanded uncertainty (declared coverage factor)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Which uncertainty representation should be primary in a metrology report?",
+            "poles": [
+              {
+                "label": "Standard uncertainty (dispersion summary)",
+                "text": "Lead with a combined standard uncertainty and documented components."
+              },
+              {
+                "label": "Expanded uncertainty (declared coverage factor)",
+                "text": "Lead with expanded uncertainty and justify the factor used."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0022",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0023",
+          "name": "Dependence modeling",
+          "question": "Should a shared error source be propagated by local covariance or a full numerical model?",
+          "poles": [
+            {
+              "key": "local-covariance",
+              "label": "Local covariance (linear propagation)"
+            },
+            {
+              "key": "numerical-propagation",
+              "label": "Numerical propagation (sample the model)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a shared error source be propagated by local covariance or a full numerical model?",
+            "poles": [
+              {
+                "label": "Local covariance (linear propagation)",
+                "text": "Use sensitivity coefficients and relevant covariances around the operating point."
+              },
+              {
+                "label": "Numerical propagation (sample the model)",
+                "text": "Propagate a joint input distribution through the complete measurement model."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0023",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0024",
+          "name": "Outlier audit",
+          "question": "Should a suspicious datum stay in the primary estimate or be excluded under a technical flag?",
+          "poles": [
+            {
+              "key": "retain-robustly",
+              "label": "Retain robustly (reduce influence)"
+            },
+            {
+              "key": "technical-exclusion",
+              "label": "Technical exclusion (rule-based removal)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a suspicious datum stay in the primary estimate or be excluded under a technical flag?",
+            "poles": [
+              {
+                "label": "Retain robustly (reduce influence)",
+                "text": "Retain the datum and show sensitivity to its influence."
+              },
+              {
+                "label": "Technical exclusion (rule-based removal)",
+                "text": "Exclude data only for a documented mode independent of desired outcome."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0024",
+          "archetype": "experi-replication-designer"
+        }
+      ]
+    },
+    {
+      "id": "cat-replication-and-instruments",
+      "name": "Replication and instruments",
+      "topics": [
+        {
+          "id": "experi0025",
+          "name": "Replication target",
+          "question": "What should a close replication seek first?",
+          "poles": [
+            {
+              "key": "same-procedure",
+              "label": "Same procedure (repeat measurement)"
+            },
+            {
+              "key": "different-procedure",
+              "label": "Different procedure (test transfer)"
+            }
+          ],
+          "hovertip": {
+            "issue": "What should a close replication seek first?",
+            "poles": [
+              {
+                "label": "Same procedure (repeat measurement)",
+                "text": "Reproduce key conditions with fresh records."
+              },
+              {
+                "label": "Different procedure (test transfer)",
+                "text": "Measure the same physical target with an independent method."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0025",
+          "archetype": "experi-model-integrator"
+        },
+        {
+          "id": "experi0026",
+          "name": "Cross-lab comparison",
+          "question": "Should cross-lab effort use a circulating artifact or parallel independent references?",
+          "poles": [
+            {
+              "key": "circulating-artifact",
+              "label": "Circulating artifact (common specimen)"
+            },
+            {
+              "key": "parallel-references",
+              "label": "Parallel references (independent standards)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should cross-lab effort use a circulating artifact or parallel independent references?",
+            "poles": [
+              {
+                "label": "Circulating artifact (common specimen)",
+                "text": "Measure one checked artifact in several laboratories."
+              },
+              {
+                "label": "Parallel references (independent standards)",
+                "text": "Use local traceable objects measured against the common target definition."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0026",
+          "archetype": "experi-replication-designer"
+        },
+        {
+          "id": "experi0027",
+          "name": "Sampling budget",
+          "question": "Should a precision program buy longer runs or additional apparatus conditions?",
+          "poles": [
+            {
+              "key": "longer-runs",
+              "label": "Longer runs (improve repeat precision)"
+            },
+            {
+              "key": "changed-conditions",
+              "label": "Changed conditions (challenge bias)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a precision program buy longer runs or additional apparatus conditions?",
+            "poles": [
+              {
+                "label": "Longer runs (improve repeat precision)",
+                "text": "Accumulate independent observations in the validated configuration."
+              },
+              {
+                "label": "Changed conditions (challenge bias)",
+                "text": "Repeat with controlled setup changes chosen to test a systematic."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0027",
+          "archetype": "experi-model-integrator"
+        },
+        {
+          "id": "experi0028",
+          "name": "Injection realism",
+          "question": "Should test signals be injected in software or introduced through the apparatus?",
+          "poles": [
+            {
+              "key": "software-injection",
+              "label": "Software injection (test analysis)"
+            },
+            {
+              "key": "apparatus-injection",
+              "label": "Apparatus injection (exercise hardware)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should test signals be injected in software or introduced through the apparatus?",
+            "poles": [
+              {
+                "label": "Software injection (test analysis)",
+                "text": "Add a labeled signal to data used by the analysis chain."
+              },
+              {
+                "label": "Apparatus injection (exercise hardware)",
+                "text": "Introduce a calibrated disturbance to the measurement chain."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0028",
+          "archetype": "experi-exploratory-builder"
+        },
+        {
+          "id": "experi0029",
+          "name": "Experimental adjustment",
+          "question": "After a failed run, should troubleshooting vary one setting or test a compact multivariable design?",
+          "poles": [
+            {
+              "key": "one-change",
+              "label": "One change (isolate cause)"
+            },
+            {
+              "key": "multiple-factors",
+              "label": "Multiple factors (estimate interactions)"
+            }
+          ],
+          "hovertip": {
+            "issue": "After a failed run, should troubleshooting vary one setting or test a compact multivariable design?",
+            "poles": [
+              {
+                "label": "One change (isolate cause)",
+                "text": "Vary one factor while stabilizing others."
+              },
+              {
+                "label": "Multiple factors (estimate interactions)",
+                "text": "Vary several preselected factors according to a planned design."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0029",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0030",
+          "name": "Comparison dataset",
+          "question": "Should model checks reuse a measurement stream or collect a separate validation stream?",
+          "poles": [
+            {
+              "key": "partition-data",
+              "label": "Partition data (divide existing records)"
+            },
+            {
+              "key": "independent-stream",
+              "label": "Independent stream (fresh acquisition)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should model checks reuse a measurement stream or collect a separate validation stream?",
+            "poles": [
+              {
+                "label": "Partition data (divide existing records)",
+                "text": "Set aside part of an available run before fitting."
+              },
+              {
+                "label": "Independent stream (fresh acquisition)",
+                "text": "Collect data independently under stated test conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0030",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0031",
+          "name": "Instrument redundancy",
+          "question": "Should instrument upgrades prioritize duplicate channels or diverse sensors?",
+          "poles": [
+            {
+              "key": "duplicate-channels",
+              "label": "Duplicate channels (matched redundancy)"
+            },
+            {
+              "key": "diverse-sensors",
+              "label": "Diverse sensors (different sensitivities)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should instrument upgrades prioritize duplicate channels or diverse sensors?",
+            "poles": [
+              {
+                "label": "Duplicate channels (matched redundancy)",
+                "text": "Use more than one channel with the same input-output design."
+              },
+              {
+                "label": "Diverse sensors (different sensitivities)",
+                "text": "Corroborate the effect with sensors based on different physical responses."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0031",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0032",
+          "name": "Release criterion",
+          "question": "When should a provisional precision result be made public?",
+          "poles": [
+            {
+              "key": "early-conditional-release",
+              "label": "Early conditional release (publish with caveats)"
+            },
+            {
+              "key": "post-audit-release",
+              "label": "Post-audit release (close priority checks)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When should a provisional precision result be made public?",
+            "poles": [
+              {
+                "label": "Early conditional release (publish with caveats)",
+                "text": "Release a versioned result with visibly unresolved assumptions."
+              },
+              {
+                "label": "Post-audit release (close priority checks)",
+                "text": "Resolve documented high-impact checks before a public claim."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0032",
+          "archetype": "experi-traceability-custodian"
+        }
+      ]
+    },
+    {
+      "id": "cat-evidence-communication",
+      "name": "Evidence communication",
+      "topics": [
+        {
+          "id": "experi0033",
+          "name": "Data package",
+          "question": "Should the first reproducibility package privilege calibrated records or compact inference inputs?",
+          "poles": [
+            {
+              "key": "calibrated-records",
+              "label": "Calibrated records (reanalysis access)"
+            },
+            {
+              "key": "compact-inference-inputs",
+              "label": "Compact inference inputs (lower reuse burden)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the first reproducibility package privilege calibrated records or compact inference inputs?",
+            "poles": [
+              {
+                "label": "Calibrated records (reanalysis access)",
+                "text": "Release the richest safely shareable calibrated records."
+              },
+              {
+                "label": "Compact inference inputs (lower reuse burden)",
+                "text": "Release reduced inputs with transformation history and uncertainty."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0033",
+          "archetype": "experi-transient-hunter"
+        },
+        {
+          "id": "experi0034",
+          "name": "Condition labeling",
+          "question": "Should a report front-load a physical interpretation or the acquisition conditions?",
+          "poles": [
+            {
+              "key": "interpretation-first",
+              "label": "Interpretation first (state the implication)"
+            },
+            {
+              "key": "conditions-first",
+              "label": "Conditions first (state the scope)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a report front-load a physical interpretation or the acquisition conditions?",
+            "poles": [
+              {
+                "label": "Interpretation first (state the implication)",
+                "text": "Lead with a physical implication and document conditions immediately after."
+              },
+              {
+                "label": "Conditions first (state the scope)",
+                "text": "Lead with the operational and sample conditions of each result."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0034",
+          "archetype": "experi-exploratory-builder"
+        },
+        {
+          "id": "experi0035",
+          "name": "Disagreement report",
+          "question": "When laboratories disagree, should the first publication pool values or report the divergence directly?",
+          "poles": [
+            {
+              "key": "conditional-pooling",
+              "label": "Conditional pooling (estimate a shared value)"
+            },
+            {
+              "key": "divergence-report",
+              "label": "Divergence report (keep results distinct)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When laboratories disagree, should the first publication pool values or report the divergence directly?",
+            "poles": [
+              {
+                "label": "Conditional pooling (estimate a shared value)",
+                "text": "Pool only with an explicit common-target and between-lab model."
+              },
+              {
+                "label": "Divergence report (keep results distinct)",
+                "text": "Publish each estimate with its calibration and conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0035",
+          "archetype": "experi-traceability-custodian"
+        },
+        {
+          "id": "experi0036",
+          "name": "Claim granularity",
+          "question": "For a broadly positive result, how fine should the first stated claim be?",
+          "poles": [
+            {
+              "key": "detection-claim",
+              "label": "Detection claim (establish the effect)"
+            },
+            {
+              "key": "mechanism-claim",
+              "label": "Mechanism claim (explain the effect)"
+            }
+          ],
+          "hovertip": {
+            "issue": "For a broadly positive result, how fine should the first stated claim be?",
+            "poles": [
+              {
+                "label": "Detection claim (establish the effect)",
+                "text": "Limit the conclusion to effect detection under the audited search."
+              },
+              {
+                "label": "Mechanism claim (explain the effect)",
+                "text": "State which mechanism best accounts for the pattern and identify alternatives."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0036",
+          "archetype": "experi-coverage-analyst"
+        },
+        {
+          "id": "experi0037",
+          "name": "Limit communication",
+          "question": "Should a reported bound emphasize the excluded region or the assumptions that generate it?",
+          "poles": [
+            {
+              "key": "exclusion-first",
+              "label": "Exclusion first (practical coverage)"
+            },
+            {
+              "key": "assumptions-first",
+              "label": "Assumptions first (conditional bound)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should a reported bound emphasize the excluded region or the assumptions that generate it?",
+            "poles": [
+              {
+                "label": "Exclusion first (practical coverage)",
+                "text": "Make the ruled-out parameter region the leading visual or result."
+              },
+              {
+                "label": "Assumptions first (conditional bound)",
+                "text": "Present model, region and uncertainty convention before highlighting a numerical bound."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0037",
+          "archetype": "experi-replication-designer"
+        },
+        {
+          "id": "experi0038",
+          "name": "Adverse result",
+          "question": "Should an expected effect that fails to appear be reported as a null test or a sensitivity map?",
+          "poles": [
+            {
+              "key": "null-test-summary",
+              "label": "Null test summary (fixed target)"
+            },
+            {
+              "key": "sensitivity-map",
+              "label": "Sensitivity map (conditional detectability)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should an expected effect that fails to appear be reported as a null test or a sensitivity map?",
+            "poles": [
+              {
+                "label": "Null test summary (fixed target)",
+                "text": "Report the result under the predefined test and model."
+              },
+              {
+                "label": "Sensitivity map (conditional detectability)",
+                "text": "Report recovery or expected precision across the tested conditions."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0038",
+          "archetype": "experi-coverage-analyst"
+        },
+        {
+          "id": "experi0039",
+          "name": "External evidence",
+          "question": "When writing a first combined interpretation, should outside measurements constrain the primary fit or serve as a comparison?",
+          "poles": [
+            {
+              "key": "joint-analysis",
+              "label": "Joint analysis (combine constraints)"
+            },
+            {
+              "key": "separate-comparison",
+              "label": "Separate comparison (check convergence)"
+            }
+          ],
+          "hovertip": {
+            "issue": "When writing a first combined interpretation, should outside measurements constrain the primary fit or serve as a comparison?",
+            "poles": [
+              {
+                "label": "Joint analysis (combine constraints)",
+                "text": "Include external measurements through a documented joint model."
+              },
+              {
+                "label": "Separate comparison (check convergence)",
+                "text": "Fit local data and then compare independently with the outside result."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0039",
+          "archetype": "experi-model-integrator"
+        },
+        {
+          "id": "experi0040",
+          "name": "Primary figure",
+          "question": "Should the first plot show raw aligned records or a calibrated summary and model band?",
+          "poles": [
+            {
+              "key": "records-first",
+              "label": "Records first (show the observation)"
+            },
+            {
+              "key": "summary-first",
+              "label": "Summary first (show the estimate)"
+            }
+          ],
+          "hovertip": {
+            "issue": "Should the first plot show raw aligned records or a calibrated summary and model band?",
+            "poles": [
+              {
+                "label": "Records first (show the observation)",
+                "text": "Lead with concrete aligned measurements and processing labels."
+              },
+              {
+                "label": "Summary first (show the estimate)",
+                "text": "Lead with fitted quantity, uncertainty and usable range."
+              }
+            ]
+          },
+          "glyph": "M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4",
+          "glyphLabel": "2 positions",
+          "risk": false,
+          "widget": "slider",
+          "source": "../research/experi-research.md#experi0040",
+          "archetype": "experi-transient-hunter"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "experi-traceability-custodian": {
+      "name": "Traceability custodian",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type responsible for a transfer standard and its uncertainty budget.",
+      "skin": "expericapades",
+      "stack": "Traceability custodian",
+      "stackKey": "experi-traceability-custodian",
+      "date": "2026",
+      "emblem": "images/emblems/experi-traceability-custodian.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Traceability custodian",
+        "archetype": "Traceability custodian",
+        "aboutMe": "I want every quoted digit connected to a documented chain.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 91,
+              "procedure-quantity": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "phenomenon-quantity": 66,
+              "procedure-quantity": -45,
+              "intensity": 66
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 91,
+              "proxy-readout": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "direct-readout": 66,
+              "proxy-readout": -45,
+              "intensity": 66
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": 91,
+              "local-ratio": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "traceable-reference": 66,
+              "local-ratio": -45,
+              "intensity": 66
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 20,
+              "dedicated-blocks": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "interleave": 14,
+              "dedicated-blocks": 41,
+              "intensity": 41
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 58,
+              "matched-blank": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "known-signal": 42,
+              "matched-blank": 14,
+              "intensity": 42
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": -59,
+              "headroom": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "weak-signal-resolution": -42,
+              "headroom": 64,
+              "intensity": 64
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": 58,
+              "sweep": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "dwell": 42,
+              "sweep": 14,
+              "intensity": 42
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 58,
+              "matched-pairs": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "randomized-order": 42,
+              "matched-pairs": 14,
+              "intensity": 42
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 0,
+              "weakly-modeled-search": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "template-search": 0,
+              "weakly-modeled-search": 0,
+              "intensity": 0
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 91,
+              "joint-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "off-source-control": 66,
+              "joint-model": -45,
+              "intensity": 66
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 58,
+              "independent-analysis": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "independent-instrument": 42,
+              "independent-analysis": 14,
+              "intensity": 42
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 20,
+              "noise-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "auxiliary-veto": 14,
+              "noise-model": 41,
+              "intensity": 41
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 20,
+              "independent-confirmation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-calibration": 14,
+              "independent-confirmation": 41,
+              "intensity": 41
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 91,
+              "visible-development": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "masked-endpoint": 66,
+              "visible-development": -45,
+              "intensity": 66
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": 58,
+              "candidate-entry": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "sensitivity-limit": 42,
+              "candidate-entry": 14,
+              "intensity": 42
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 42,
+              "derived-features": 14,
+              "intensity": 42
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 58,
+              "posterior-interval": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "coverage-interval": 42,
+              "posterior-interval": 14,
+              "intensity": 42
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 58,
+              "context-loss": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "field-threshold": 42,
+              "context-loss": 14,
+              "intensity": 42
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 91,
+              "marginalization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "profile-likelihood": 66,
+              "marginalization": -45,
+              "intensity": 66
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 20,
+              "resampling-calibration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-approximation": 14,
+              "resampling-calibration": 41,
+              "intensity": 41
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 66,
+              "incompatibility-statistic": -45,
+              "intensity": 66
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 91,
+              "expanded-uncertainty": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "standard-uncertainty": 66,
+              "expanded-uncertainty": -45,
+              "intensity": 66
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": 91,
+              "numerical-propagation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-covariance": 66,
+              "numerical-propagation": -45,
+              "intensity": 66
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 58,
+              "technical-exclusion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retain-robustly": 42,
+              "technical-exclusion": 14,
+              "intensity": 42
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": 58,
+              "different-procedure": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "same-procedure": 42,
+              "different-procedure": 14,
+              "intensity": 42
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 58,
+              "parallel-references": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "circulating-artifact": 42,
+              "parallel-references": 14,
+              "intensity": 42
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": -59,
+              "changed-conditions": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "longer-runs": -42,
+              "changed-conditions": 64,
+              "intensity": 64
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": 20,
+              "apparatus-injection": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "software-injection": 14,
+              "apparatus-injection": 41,
+              "intensity": 41
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": 91,
+              "multiple-factors": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "one-change": 66,
+              "multiple-factors": -45,
+              "intensity": 66
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": 20,
+              "independent-stream": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "partition-data": 14,
+              "independent-stream": 41,
+              "intensity": 41
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": 91,
+              "diverse-sensors": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "duplicate-channels": 66,
+              "diverse-sensors": -45,
+              "intensity": 66
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 91,
+              "post-audit-release": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "early-conditional-release": 66,
+              "post-audit-release": -45,
+              "intensity": 66
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 58,
+              "compact-inference-inputs": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "calibrated-records": 42,
+              "compact-inference-inputs": 14,
+              "intensity": 42
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": -59,
+              "conditions-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interpretation-first": -42,
+              "conditions-first": 64,
+              "intensity": 64
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": -59,
+              "divergence-report": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-pooling": -42,
+              "divergence-report": 64,
+              "intensity": 64
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 58,
+              "mechanism-claim": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "detection-claim": 42,
+              "mechanism-claim": 14,
+              "intensity": 42
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 20,
+              "assumptions-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exclusion-first": 14,
+              "assumptions-first": 41,
+              "intensity": 41
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": 20,
+              "sensitivity-map": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "null-test-summary": 14,
+              "sensitivity-map": 41,
+              "intensity": 41
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": -59,
+              "separate-comparison": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-analysis": -42,
+              "separate-comparison": 64,
+              "intensity": 64
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 58,
+              "summary-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "records-first": 42,
+              "summary-first": 14,
+              "intensity": 42
+            }
+          }
+        }
+      }
+    },
+    "experi-transient-hunter": {
+      "name": "Transient hunter",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type watching for brief rare events under varying noise.",
+      "skin": "expericapades",
+      "stack": "Transient hunter",
+      "stackKey": "experi-transient-hunter",
+      "date": "2026",
+      "emblem": "images/emblems/experi-transient-hunter.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Transient hunter",
+        "archetype": "Transient hunter",
+        "aboutMe": "I need independent timing and a background that can stand up to a surprise.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 20,
+              "procedure-quantity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "phenomenon-quantity": 14,
+              "procedure-quantity": 39,
+              "intensity": 39
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 58,
+              "proxy-readout": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "direct-readout": 39,
+              "proxy-readout": 13,
+              "intensity": 39
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": 20,
+              "local-ratio": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "traceable-reference": 14,
+              "local-ratio": 39,
+              "intensity": 39
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 91,
+              "dedicated-blocks": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interleave": 62,
+              "dedicated-blocks": -42,
+              "intensity": 62
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 20,
+              "matched-blank": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "known-signal": 14,
+              "matched-blank": 39,
+              "intensity": 39
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": 91,
+              "headroom": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "weak-signal-resolution": 62,
+              "headroom": -42,
+              "intensity": 62
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": -59,
+              "sweep": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "dwell": -40,
+              "sweep": 61,
+              "intensity": 61
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 58,
+              "matched-pairs": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "randomized-order": 39,
+              "matched-pairs": 13,
+              "intensity": 39
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 91,
+              "weakly-modeled-search": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "template-search": 62,
+              "weakly-modeled-search": -42,
+              "intensity": 62
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 91,
+              "joint-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "off-source-control": 62,
+              "joint-model": -42,
+              "intensity": 62
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 91,
+              "independent-analysis": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-instrument": 62,
+              "independent-analysis": -42,
+              "intensity": 62
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 58,
+              "noise-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "auxiliary-veto": 39,
+              "noise-model": 13,
+              "intensity": 39
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 91,
+              "independent-confirmation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-calibration": 62,
+              "independent-confirmation": -42,
+              "intensity": 62
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 20,
+              "visible-development": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "masked-endpoint": 14,
+              "visible-development": 39,
+              "intensity": 39
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": -59,
+              "candidate-entry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "sensitivity-limit": -40,
+              "candidate-entry": 61,
+              "intensity": 61
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 39,
+              "derived-features": 13,
+              "intensity": 39
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 20,
+              "posterior-interval": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coverage-interval": 14,
+              "posterior-interval": 39,
+              "intensity": 39
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 91,
+              "context-loss": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-threshold": 62,
+              "context-loss": -42,
+              "intensity": 62
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 58,
+              "marginalization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "profile-likelihood": 39,
+              "marginalization": 13,
+              "intensity": 39
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 20,
+              "resampling-calibration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-approximation": 14,
+              "resampling-calibration": 39,
+              "intensity": 39
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 58,
+              "incompatibility-statistic": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "effect-estimate": 39,
+              "incompatibility-statistic": 13,
+              "intensity": 39
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 20,
+              "expanded-uncertainty": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "standard-uncertainty": 14,
+              "expanded-uncertainty": 39,
+              "intensity": 39
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": -59,
+              "numerical-propagation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-covariance": -40,
+              "numerical-propagation": 61,
+              "intensity": 61
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 58,
+              "technical-exclusion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retain-robustly": 39,
+              "technical-exclusion": 13,
+              "intensity": 39
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": 20,
+              "different-procedure": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "same-procedure": 14,
+              "different-procedure": 39,
+              "intensity": 39
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 58,
+              "parallel-references": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "circulating-artifact": 39,
+              "parallel-references": 13,
+              "intensity": 39
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": 58,
+              "changed-conditions": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "longer-runs": 39,
+              "changed-conditions": 13,
+              "intensity": 39
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": -59,
+              "apparatus-injection": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "software-injection": -40,
+              "apparatus-injection": 61,
+              "intensity": 61
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": 20,
+              "multiple-factors": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "one-change": 14,
+              "multiple-factors": 39,
+              "intensity": 39
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": 91,
+              "independent-stream": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "partition-data": 62,
+              "independent-stream": -42,
+              "intensity": 62
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": 20,
+              "diverse-sensors": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "duplicate-channels": 14,
+              "diverse-sensors": 39,
+              "intensity": 39
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 91,
+              "post-audit-release": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "early-conditional-release": 62,
+              "post-audit-release": -42,
+              "intensity": 62
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 91,
+              "compact-inference-inputs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "calibrated-records": 62,
+              "compact-inference-inputs": -42,
+              "intensity": 62
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": 58,
+              "conditions-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interpretation-first": 39,
+              "conditions-first": 13,
+              "intensity": 39
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": 20,
+              "divergence-report": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "conditional-pooling": 14,
+              "divergence-report": 39,
+              "intensity": 39
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": -59,
+              "mechanism-claim": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "detection-claim": -40,
+              "mechanism-claim": 61,
+              "intensity": 61
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 20,
+              "assumptions-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exclusion-first": 14,
+              "assumptions-first": 39,
+              "intensity": 39
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": -59,
+              "sensitivity-map": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "null-test-summary": -40,
+              "sensitivity-map": 61,
+              "intensity": 61
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": 20,
+              "separate-comparison": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "joint-analysis": 14,
+              "separate-comparison": 39,
+              "intensity": 39
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 91,
+              "summary-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "records-first": 62,
+              "summary-first": -42,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    },
+    "experi-coverage-analyst": {
+      "name": "Coverage analyst",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type designing long-run error controls for a collaboration.",
+      "skin": "expericapades",
+      "stack": "Coverage analyst",
+      "stackKey": "experi-coverage-analyst",
+      "date": "2026",
+      "emblem": "images/emblems/experi-coverage-analyst.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Coverage analyst",
+        "archetype": "Coverage analyst",
+        "aboutMe": "I judge a procedure by its performance when I repeat the whole decision rule.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 58,
+              "procedure-quantity": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "phenomenon-quantity": 38,
+              "procedure-quantity": 12,
+              "intensity": 38
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 91,
+              "proxy-readout": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "direct-readout": 59,
+              "proxy-readout": -40,
+              "intensity": 59
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": 0,
+              "local-ratio": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "traceable-reference": 0,
+              "local-ratio": 0,
+              "intensity": 0
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 58,
+              "dedicated-blocks": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interleave": 38,
+              "dedicated-blocks": 12,
+              "intensity": 38
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 58,
+              "matched-blank": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "known-signal": 38,
+              "matched-blank": 12,
+              "intensity": 38
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": 0,
+              "headroom": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "weak-signal-resolution": 0,
+              "headroom": 0,
+              "intensity": 0
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": 91,
+              "sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "dwell": 59,
+              "sweep": -40,
+              "intensity": 59
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 91,
+              "matched-pairs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "randomized-order": 59,
+              "matched-pairs": -40,
+              "intensity": 59
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 58,
+              "weakly-modeled-search": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "template-search": 38,
+              "weakly-modeled-search": 12,
+              "intensity": 38
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 20,
+              "joint-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "off-source-control": 13,
+              "joint-model": 37,
+              "intensity": 37
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 20,
+              "independent-analysis": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "independent-instrument": 13,
+              "independent-analysis": 37,
+              "intensity": 37
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 58,
+              "noise-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "auxiliary-veto": 38,
+              "noise-model": 12,
+              "intensity": 38
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 91,
+              "independent-confirmation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-calibration": 59,
+              "independent-confirmation": -40,
+              "intensity": 59
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 91,
+              "visible-development": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "masked-endpoint": 59,
+              "visible-development": -40,
+              "intensity": 59
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": 58,
+              "candidate-entry": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "sensitivity-limit": 38,
+              "candidate-entry": 12,
+              "intensity": 38
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 20,
+              "derived-features": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "light-preprocessing": 13,
+              "derived-features": 37,
+              "intensity": 37
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 91,
+              "posterior-interval": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "coverage-interval": 59,
+              "posterior-interval": -40,
+              "intensity": 59
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 91,
+              "context-loss": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-threshold": 59,
+              "context-loss": -40,
+              "intensity": 59
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 91,
+              "marginalization": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "profile-likelihood": 59,
+              "marginalization": -40,
+              "intensity": 59
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 91,
+              "resampling-calibration": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "analytic-approximation": 59,
+              "resampling-calibration": -40,
+              "intensity": 59
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 59,
+              "incompatibility-statistic": -40,
+              "intensity": 59
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 58,
+              "expanded-uncertainty": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "standard-uncertainty": 38,
+              "expanded-uncertainty": 12,
+              "intensity": 38
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": 91,
+              "numerical-propagation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-covariance": 59,
+              "numerical-propagation": -40,
+              "intensity": 59
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 20,
+              "technical-exclusion": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "retain-robustly": 13,
+              "technical-exclusion": 37,
+              "intensity": 37
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": 58,
+              "different-procedure": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "same-procedure": 38,
+              "different-procedure": 12,
+              "intensity": 38
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 20,
+              "parallel-references": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "circulating-artifact": 13,
+              "parallel-references": 37,
+              "intensity": 37
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": 58,
+              "changed-conditions": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "longer-runs": 38,
+              "changed-conditions": 12,
+              "intensity": 38
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": 58,
+              "apparatus-injection": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "software-injection": 38,
+              "apparatus-injection": 12,
+              "intensity": 38
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": 20,
+              "multiple-factors": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "one-change": 13,
+              "multiple-factors": 37,
+              "intensity": 37
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": 58,
+              "independent-stream": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "partition-data": 38,
+              "independent-stream": 12,
+              "intensity": 38
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": 58,
+              "diverse-sensors": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "duplicate-channels": 38,
+              "diverse-sensors": 12,
+              "intensity": 38
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": -59,
+              "post-audit-release": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "early-conditional-release": -38,
+              "post-audit-release": 58,
+              "intensity": 58
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 20,
+              "compact-inference-inputs": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "calibrated-records": 13,
+              "compact-inference-inputs": 37,
+              "intensity": 37
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": 20,
+              "conditions-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "interpretation-first": 13,
+              "conditions-first": 37,
+              "intensity": 37
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": 20,
+              "divergence-report": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "conditional-pooling": 13,
+              "divergence-report": 37,
+              "intensity": 37
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 91,
+              "mechanism-claim": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "detection-claim": 59,
+              "mechanism-claim": -40,
+              "intensity": 59
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 20,
+              "assumptions-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exclusion-first": 13,
+              "assumptions-first": 37,
+              "intensity": 37
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": 91,
+              "sensitivity-map": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "null-test-summary": 59,
+              "sensitivity-map": -40,
+              "intensity": 59
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": 58,
+              "separate-comparison": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "joint-analysis": 38,
+              "separate-comparison": 12,
+              "intensity": 38
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": -59,
+              "summary-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "records-first": -38,
+              "summary-first": 58,
+              "intensity": 58
+            }
+          }
+        }
+      }
+    },
+    "experi-model-integrator": {
+      "name": "Model integrator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type building joint inference across several measurements.",
+      "skin": "expericapades",
+      "stack": "Model integrator",
+      "stackKey": "experi-model-integrator",
+      "date": "2026",
+      "emblem": "images/emblems/experi-model-integrator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Model integrator",
+        "archetype": "Model integrator",
+        "aboutMe": "I want each shared nuisance in one explicit model so I can see what constrains it.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 58,
+              "procedure-quantity": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "phenomenon-quantity": 44,
+              "procedure-quantity": 14,
+              "intensity": 44
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": -59,
+              "proxy-readout": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "direct-readout": -45,
+              "proxy-readout": 68,
+              "intensity": 68
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": 20,
+              "local-ratio": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "traceable-reference": 15,
+              "local-ratio": 43,
+              "intensity": 43
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 91,
+              "dedicated-blocks": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interleave": 69,
+              "dedicated-blocks": -47,
+              "intensity": 69
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": -59,
+              "matched-blank": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "known-signal": -45,
+              "matched-blank": 68,
+              "intensity": 68
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": 20,
+              "headroom": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "weak-signal-resolution": 15,
+              "headroom": 43,
+              "intensity": 43
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": 58,
+              "sweep": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "dwell": 44,
+              "sweep": 14,
+              "intensity": 44
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 20,
+              "matched-pairs": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "randomized-order": 15,
+              "matched-pairs": 43,
+              "intensity": 43
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 58,
+              "weakly-modeled-search": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "template-search": 44,
+              "weakly-modeled-search": 14,
+              "intensity": 44
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": -59,
+              "joint-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "off-source-control": -45,
+              "joint-model": 68,
+              "intensity": 68
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": -59,
+              "independent-analysis": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "independent-instrument": -45,
+              "independent-analysis": 68,
+              "intensity": 68
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 20,
+              "noise-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "auxiliary-veto": 15,
+              "noise-model": 43,
+              "intensity": 43
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": -59,
+              "independent-confirmation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "global-calibration": -45,
+              "independent-confirmation": 68,
+              "intensity": 68
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 20,
+              "visible-development": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "masked-endpoint": 15,
+              "visible-development": 43,
+              "intensity": 43
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": -59,
+              "candidate-entry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "sensitivity-limit": -45,
+              "candidate-entry": 68,
+              "intensity": 68
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 20,
+              "derived-features": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "light-preprocessing": 15,
+              "derived-features": 43,
+              "intensity": 43
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": -59,
+              "posterior-interval": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "coverage-interval": -45,
+              "posterior-interval": 68,
+              "intensity": 68
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": -59,
+              "context-loss": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-threshold": -45,
+              "context-loss": 68,
+              "intensity": 68
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": -59,
+              "marginalization": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "profile-likelihood": -45,
+              "marginalization": 68,
+              "intensity": 68
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 20,
+              "resampling-calibration": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "analytic-approximation": 15,
+              "resampling-calibration": 43,
+              "intensity": 43
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 69,
+              "incompatibility-statistic": -47,
+              "intensity": 69
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": -59,
+              "expanded-uncertainty": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "standard-uncertainty": -45,
+              "expanded-uncertainty": 68,
+              "intensity": 68
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": -59,
+              "numerical-propagation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-covariance": -45,
+              "numerical-propagation": 68,
+              "intensity": 68
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 20,
+              "technical-exclusion": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "retain-robustly": 15,
+              "technical-exclusion": 43,
+              "intensity": 43
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": -59,
+              "different-procedure": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "same-procedure": -45,
+              "different-procedure": 68,
+              "intensity": 68
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": -59,
+              "parallel-references": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "circulating-artifact": -45,
+              "parallel-references": 68,
+              "intensity": 68
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": 91,
+              "changed-conditions": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "longer-runs": 69,
+              "changed-conditions": -47,
+              "intensity": 69
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": 20,
+              "apparatus-injection": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "software-injection": 15,
+              "apparatus-injection": 43,
+              "intensity": 43
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": -59,
+              "multiple-factors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "one-change": -45,
+              "multiple-factors": 68,
+              "intensity": 68
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": -59,
+              "independent-stream": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "partition-data": -45,
+              "independent-stream": 68,
+              "intensity": 68
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": 91,
+              "diverse-sensors": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "duplicate-channels": 69,
+              "diverse-sensors": -47,
+              "intensity": 69
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 58,
+              "post-audit-release": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "early-conditional-release": 44,
+              "post-audit-release": 14,
+              "intensity": 44
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 20,
+              "compact-inference-inputs": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "calibrated-records": 15,
+              "compact-inference-inputs": 43,
+              "intensity": 43
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": 58,
+              "conditions-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interpretation-first": 44,
+              "conditions-first": 14,
+              "intensity": 44
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": -59,
+              "divergence-report": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-pooling": -45,
+              "divergence-report": 68,
+              "intensity": 68
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": -59,
+              "mechanism-claim": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "detection-claim": -45,
+              "mechanism-claim": 68,
+              "intensity": 68
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 58,
+              "assumptions-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "exclusion-first": 44,
+              "assumptions-first": 14,
+              "intensity": 44
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": -59,
+              "sensitivity-map": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "null-test-summary": -45,
+              "sensitivity-map": 68,
+              "intensity": 68
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": 91,
+              "separate-comparison": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "joint-analysis": 69,
+              "separate-comparison": -47,
+              "intensity": 69
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": -59,
+              "summary-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "records-first": -45,
+              "summary-first": 68,
+              "intensity": 68
+            }
+          }
+        }
+      }
+    },
+    "experi-replication-designer": {
+      "name": "Replication designer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type coordinating laboratories that can change methods and conditions.",
+      "skin": "expericapades",
+      "stack": "Replication designer",
+      "stackKey": "experi-replication-designer",
+      "date": "2026",
+      "emblem": "images/emblems/experi-replication-designer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Replication designer",
+        "archetype": "Replication designer",
+        "aboutMe": "I ask which part of a disagreement can survive a controlled change in apparatus.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 91,
+              "procedure-quantity": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "phenomenon-quantity": 76,
+              "procedure-quantity": -51,
+              "intensity": 76
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 58,
+              "proxy-readout": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "direct-readout": 48,
+              "proxy-readout": 16,
+              "intensity": 48
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": -59,
+              "local-ratio": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "traceable-reference": -49,
+              "local-ratio": 74,
+              "intensity": 74
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 91,
+              "dedicated-blocks": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interleave": 76,
+              "dedicated-blocks": -51,
+              "intensity": 76
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 91,
+              "matched-blank": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "known-signal": 76,
+              "matched-blank": -51,
+              "intensity": 76
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": 20,
+              "headroom": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "weak-signal-resolution": 17,
+              "headroom": 47,
+              "intensity": 47
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": -59,
+              "sweep": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "dwell": -49,
+              "sweep": 74,
+              "intensity": 74
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 91,
+              "matched-pairs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "randomized-order": 76,
+              "matched-pairs": -51,
+              "intensity": 76
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 20,
+              "weakly-modeled-search": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "template-search": 17,
+              "weakly-modeled-search": 47,
+              "intensity": 47
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 91,
+              "joint-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "off-source-control": 76,
+              "joint-model": -51,
+              "intensity": 76
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 58,
+              "independent-analysis": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "independent-instrument": 48,
+              "independent-analysis": 16,
+              "intensity": 48
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 20,
+              "noise-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "auxiliary-veto": 17,
+              "noise-model": 47,
+              "intensity": 47
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 20,
+              "independent-confirmation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-calibration": 17,
+              "independent-confirmation": 47,
+              "intensity": 47
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 91,
+              "visible-development": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "masked-endpoint": 76,
+              "visible-development": -51,
+              "intensity": 76
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": 20,
+              "candidate-entry": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "sensitivity-limit": 17,
+              "candidate-entry": 47,
+              "intensity": 47
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 48,
+              "derived-features": 16,
+              "intensity": 48
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 91,
+              "posterior-interval": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "coverage-interval": 76,
+              "posterior-interval": -51,
+              "intensity": 76
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 20,
+              "context-loss": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "field-threshold": 17,
+              "context-loss": 47,
+              "intensity": 47
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 20,
+              "marginalization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "profile-likelihood": 17,
+              "marginalization": 47,
+              "intensity": 47
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 58,
+              "resampling-calibration": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "analytic-approximation": 48,
+              "resampling-calibration": 16,
+              "intensity": 48
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 76,
+              "incompatibility-statistic": -51,
+              "intensity": 76
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 91,
+              "expanded-uncertainty": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "standard-uncertainty": 76,
+              "expanded-uncertainty": -51,
+              "intensity": 76
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": 58,
+              "numerical-propagation": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "local-covariance": 48,
+              "numerical-propagation": 16,
+              "intensity": 48
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 91,
+              "technical-exclusion": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "retain-robustly": 76,
+              "technical-exclusion": -51,
+              "intensity": 76
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": -59,
+              "different-procedure": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "same-procedure": -49,
+              "different-procedure": 74,
+              "intensity": 74
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 91,
+              "parallel-references": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "circulating-artifact": 76,
+              "parallel-references": -51,
+              "intensity": 76
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": -59,
+              "changed-conditions": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "longer-runs": -49,
+              "changed-conditions": 74,
+              "intensity": 74
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": -59,
+              "apparatus-injection": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "software-injection": -49,
+              "apparatus-injection": 74,
+              "intensity": 74
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": -59,
+              "multiple-factors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "one-change": -49,
+              "multiple-factors": 74,
+              "intensity": 74
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": -59,
+              "independent-stream": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "partition-data": -49,
+              "independent-stream": 74,
+              "intensity": 74
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": -59,
+              "diverse-sensors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "duplicate-channels": -49,
+              "diverse-sensors": 74,
+              "intensity": 74
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": -59,
+              "post-audit-release": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "early-conditional-release": -49,
+              "post-audit-release": 74,
+              "intensity": 74
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 91,
+              "compact-inference-inputs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "calibrated-records": 76,
+              "compact-inference-inputs": -51,
+              "intensity": 76
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": -59,
+              "conditions-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interpretation-first": -49,
+              "conditions-first": 74,
+              "intensity": 74
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": -59,
+              "divergence-report": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-pooling": -49,
+              "divergence-report": 74,
+              "intensity": 74
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 91,
+              "mechanism-claim": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "detection-claim": 76,
+              "mechanism-claim": -51,
+              "intensity": 76
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": -59,
+              "assumptions-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exclusion-first": -49,
+              "assumptions-first": 74,
+              "intensity": 74
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": -59,
+              "sensitivity-map": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "null-test-summary": -49,
+              "sensitivity-map": 74,
+              "intensity": 74
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": -59,
+              "separate-comparison": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-analysis": -49,
+              "separate-comparison": 74,
+              "intensity": 74
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 91,
+              "summary-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "records-first": 76,
+              "summary-first": -51,
+              "intensity": 76
+            }
+          }
+        }
+      }
+    },
+    "experi-exploratory-builder": {
+      "name": "Exploratory builder",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Ideal type evolving an instrument while keeping an audit trail.",
+      "skin": "expericapades",
+      "stack": "Exploratory builder",
+      "stackKey": "experi-exploratory-builder",
+      "date": "2026",
+      "emblem": "images/emblems/experi-exploratory-builder.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Exploratory builder",
+        "archetype": "Exploratory builder",
+        "aboutMe": "I inspect the record early and then test the candidate with a new measurement.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 20,
+              "procedure-quantity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "phenomenon-quantity": 14,
+              "procedure-quantity": 40,
+              "intensity": 40
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": -59,
+              "proxy-readout": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "direct-readout": -42,
+              "proxy-readout": 63,
+              "intensity": 63
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": -59,
+              "local-ratio": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "traceable-reference": -42,
+              "local-ratio": 63,
+              "intensity": 63
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 58,
+              "dedicated-blocks": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "interleave": 41,
+              "dedicated-blocks": 13,
+              "intensity": 41
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 91,
+              "matched-blank": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "known-signal": 65,
+              "matched-blank": -44,
+              "intensity": 65
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": -59,
+              "headroom": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "weak-signal-resolution": -42,
+              "headroom": 63,
+              "intensity": 63
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": -59,
+              "sweep": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "dwell": -42,
+              "sweep": 63,
+              "intensity": 63
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 91,
+              "matched-pairs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "randomized-order": 65,
+              "matched-pairs": -44,
+              "intensity": 65
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": -59,
+              "weakly-modeled-search": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "template-search": -42,
+              "weakly-modeled-search": 63,
+              "intensity": 63
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": -59,
+              "joint-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "off-source-control": -42,
+              "joint-model": 63,
+              "intensity": 63
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": -59,
+              "independent-analysis": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "independent-instrument": -42,
+              "independent-analysis": 63,
+              "intensity": 63
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": -59,
+              "noise-model": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "auxiliary-veto": -42,
+              "noise-model": 63,
+              "intensity": 63
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 20,
+              "independent-confirmation": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "global-calibration": 14,
+              "independent-confirmation": 40,
+              "intensity": 40
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": -59,
+              "visible-development": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "masked-endpoint": -42,
+              "visible-development": 63,
+              "intensity": 63
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": -59,
+              "candidate-entry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "sensitivity-limit": -42,
+              "candidate-entry": 63,
+              "intensity": 63
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 41,
+              "derived-features": 13,
+              "intensity": 41
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 20,
+              "posterior-interval": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coverage-interval": 14,
+              "posterior-interval": 40,
+              "intensity": 40
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": -59,
+              "context-loss": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "field-threshold": -42,
+              "context-loss": 63,
+              "intensity": 63
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 20,
+              "marginalization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "profile-likelihood": 14,
+              "marginalization": 40,
+              "intensity": 40
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": -59,
+              "resampling-calibration": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "analytic-approximation": -42,
+              "resampling-calibration": 63,
+              "intensity": 63
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 65,
+              "incompatibility-statistic": -44,
+              "intensity": 65
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": -59,
+              "expanded-uncertainty": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "standard-uncertainty": -42,
+              "expanded-uncertainty": 63,
+              "intensity": 63
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": -59,
+              "numerical-propagation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-covariance": -42,
+              "numerical-propagation": 63,
+              "intensity": 63
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 58,
+              "technical-exclusion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retain-robustly": 41,
+              "technical-exclusion": 13,
+              "intensity": 41
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": 20,
+              "different-procedure": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "same-procedure": 14,
+              "different-procedure": 40,
+              "intensity": 40
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 91,
+              "parallel-references": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "circulating-artifact": 65,
+              "parallel-references": -44,
+              "intensity": 65
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": -59,
+              "changed-conditions": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "longer-runs": -42,
+              "changed-conditions": 63,
+              "intensity": 63
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": 91,
+              "apparatus-injection": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "software-injection": 65,
+              "apparatus-injection": -44,
+              "intensity": 65
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": -59,
+              "multiple-factors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "one-change": -42,
+              "multiple-factors": 63,
+              "intensity": 63
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": 91,
+              "independent-stream": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "partition-data": 65,
+              "independent-stream": -44,
+              "intensity": 65
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": 20,
+              "diverse-sensors": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "duplicate-channels": 14,
+              "diverse-sensors": 40,
+              "intensity": 40
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 91,
+              "post-audit-release": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "early-conditional-release": 65,
+              "post-audit-release": -44,
+              "intensity": 65
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 91,
+              "compact-inference-inputs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "calibrated-records": 65,
+              "compact-inference-inputs": -44,
+              "intensity": 65
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": 91,
+              "conditions-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interpretation-first": 65,
+              "conditions-first": -44,
+              "intensity": 65
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": 20,
+              "divergence-report": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "conditional-pooling": 14,
+              "divergence-report": 40,
+              "intensity": 40
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 58,
+              "mechanism-claim": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "detection-claim": 41,
+              "mechanism-claim": 13,
+              "intensity": 41
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 20,
+              "assumptions-first": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "exclusion-first": 14,
+              "assumptions-first": 40,
+              "intensity": 40
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": -59,
+              "sensitivity-map": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "null-test-summary": -42,
+              "sensitivity-map": 63,
+              "intensity": 63
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": 91,
+              "separate-comparison": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "joint-analysis": 65,
+              "separate-comparison": -44,
+              "intensity": 65
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 58,
+              "summary-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "records-first": 41,
+              "summary-first": 13,
+              "intensity": 41
+            }
+          }
+        }
+      }
+    },
+    "experi-noor-at-the-drift-bench": {
+      "name": "Noor at the drift bench",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional technician evaluating a slowly drifting optical readout with a partner lab.",
+      "skin": "expericapades",
+      "stack": "Noor at the drift bench",
+      "stackKey": "experi-noor-at-the-drift-bench",
+      "date": "2026",
+      "emblem": "images/emblems/experi-noor-at-the-drift-bench.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Noor at the drift bench",
+        "archetype": "",
+        "aboutMe": "I compare local pairs while I ask the partner lab to check the offset by a different method.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 20,
+              "procedure-quantity": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "phenomenon-quantity": 13,
+              "procedure-quantity": 38,
+              "intensity": 38
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 91,
+              "proxy-readout": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "direct-readout": 61,
+              "proxy-readout": -42,
+              "intensity": 61
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": -59,
+              "local-ratio": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "traceable-reference": -40,
+              "local-ratio": 60,
+              "intensity": 60
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": 91,
+              "dedicated-blocks": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interleave": 61,
+              "dedicated-blocks": -42,
+              "intensity": 61
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": -59,
+              "matched-blank": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "known-signal": -40,
+              "matched-blank": 60,
+              "intensity": 60
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": -59,
+              "headroom": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "weak-signal-resolution": -40,
+              "headroom": 60,
+              "intensity": 60
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": 91,
+              "sweep": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "dwell": 61,
+              "sweep": -42,
+              "intensity": 61
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 20,
+              "matched-pairs": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "randomized-order": 13,
+              "matched-pairs": 38,
+              "intensity": 38
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": 0,
+              "weakly-modeled-search": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "template-search": 0,
+              "weakly-modeled-search": 0,
+              "intensity": 0
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 20,
+              "joint-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "off-source-control": 13,
+              "joint-model": 38,
+              "intensity": 38
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 91,
+              "independent-analysis": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-instrument": 61,
+              "independent-analysis": -42,
+              "intensity": 61
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 20,
+              "noise-model": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "auxiliary-veto": 13,
+              "noise-model": 38,
+              "intensity": 38
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 91,
+              "independent-confirmation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-calibration": 61,
+              "independent-confirmation": -42,
+              "intensity": 61
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": 91,
+              "visible-development": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "masked-endpoint": 61,
+              "visible-development": -42,
+              "intensity": 61
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": 20,
+              "candidate-entry": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "sensitivity-limit": 13,
+              "candidate-entry": 38,
+              "intensity": 38
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 39,
+              "derived-features": 13,
+              "intensity": 39
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 58,
+              "posterior-interval": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "coverage-interval": 39,
+              "posterior-interval": 13,
+              "intensity": 39
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 20,
+              "context-loss": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "field-threshold": 13,
+              "context-loss": 38,
+              "intensity": 38
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 20,
+              "marginalization": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "profile-likelihood": 13,
+              "marginalization": 38,
+              "intensity": 38
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": 58,
+              "resampling-calibration": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "analytic-approximation": 39,
+              "resampling-calibration": 13,
+              "intensity": 39
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 61,
+              "incompatibility-statistic": -42,
+              "intensity": 61
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 58,
+              "expanded-uncertainty": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "standard-uncertainty": 39,
+              "expanded-uncertainty": 13,
+              "intensity": 39
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": 91,
+              "numerical-propagation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "local-covariance": 61,
+              "numerical-propagation": -42,
+              "intensity": 61
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 58,
+              "technical-exclusion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retain-robustly": 39,
+              "technical-exclusion": 13,
+              "intensity": 39
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": -59,
+              "different-procedure": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "same-procedure": -40,
+              "different-procedure": 60,
+              "intensity": 60
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 91,
+              "parallel-references": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "circulating-artifact": 61,
+              "parallel-references": -42,
+              "intensity": 61
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": -59,
+              "changed-conditions": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "longer-runs": -40,
+              "changed-conditions": 60,
+              "intensity": 60
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": 20,
+              "apparatus-injection": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "software-injection": 13,
+              "apparatus-injection": 38,
+              "intensity": 38
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": 91,
+              "multiple-factors": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "one-change": 61,
+              "multiple-factors": -42,
+              "intensity": 61
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": -59,
+              "independent-stream": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "partition-data": -40,
+              "independent-stream": 60,
+              "intensity": 60
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": -59,
+              "diverse-sensors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "duplicate-channels": -40,
+              "diverse-sensors": 60,
+              "intensity": 60
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 58,
+              "post-audit-release": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "early-conditional-release": 39,
+              "post-audit-release": 13,
+              "intensity": 39
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 20,
+              "compact-inference-inputs": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "calibrated-records": 13,
+              "compact-inference-inputs": 38,
+              "intensity": 38
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": -59,
+              "conditions-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interpretation-first": -40,
+              "conditions-first": 60,
+              "intensity": 60
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": -59,
+              "divergence-report": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "conditional-pooling": -40,
+              "divergence-report": 60,
+              "intensity": 60
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 91,
+              "mechanism-claim": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "detection-claim": 61,
+              "mechanism-claim": -42,
+              "intensity": 61
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": 91,
+              "assumptions-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "exclusion-first": 61,
+              "assumptions-first": -42,
+              "intensity": 61
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": 20,
+              "sensitivity-map": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "null-test-summary": 13,
+              "sensitivity-map": 38,
+              "intensity": 38
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": -59,
+              "separate-comparison": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "joint-analysis": -40,
+              "separate-comparison": 60,
+              "intensity": 60
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 91,
+              "summary-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "records-first": 61,
+              "summary-first": -42,
+              "intensity": 61
+            }
+          }
+        }
+      }
+    },
+    "experi-ilya-on-the-shared-run": {
+      "name": "Ilya on the shared run",
+      "kind": "sample",
+      "count": 40,
+      "about": "Fictional visiting analyst with one chance to observe a rare transient.",
+      "skin": "expericapades",
+      "stack": "Ilya on the shared run",
+      "stackKey": "experi-ilya-on-the-shared-run",
+      "date": "2026",
+      "emblem": "images/emblems/experi-ilya-on-the-shared-run.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "Ilya on the shared run",
+        "archetype": "",
+        "aboutMe": "I want sensible headroom, an independent stream if possible, and evidence I can later reanalyze.",
+        "skin": "expericapades",
+        "ratings": {
+          "experi0001": {
+            "advocacy": {
+              "phenomenon-quantity": 58,
+              "procedure-quantity": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "phenomenon-quantity": 43,
+              "procedure-quantity": 14,
+              "intensity": 43
+            }
+          },
+          "experi0002": {
+            "advocacy": {
+              "direct-readout": 20,
+              "proxy-readout": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "direct-readout": 15,
+              "proxy-readout": 42,
+              "intensity": 42
+            }
+          },
+          "experi0003": {
+            "advocacy": {
+              "traceable-reference": 20,
+              "local-ratio": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "traceable-reference": 15,
+              "local-ratio": 42,
+              "intensity": 42
+            }
+          },
+          "experi0004": {
+            "advocacy": {
+              "interleave": -59,
+              "dedicated-blocks": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "interleave": -44,
+              "dedicated-blocks": 66,
+              "intensity": 66
+            }
+          },
+          "experi0005": {
+            "advocacy": {
+              "known-signal": 91,
+              "matched-blank": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "known-signal": 67,
+              "matched-blank": -46,
+              "intensity": 67
+            }
+          },
+          "experi0006": {
+            "advocacy": {
+              "weak-signal-resolution": -59,
+              "headroom": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "weak-signal-resolution": -44,
+              "headroom": 66,
+              "intensity": 66
+            }
+          },
+          "experi0007": {
+            "advocacy": {
+              "dwell": 20,
+              "sweep": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "dwell": 15,
+              "sweep": 42,
+              "intensity": 42
+            }
+          },
+          "experi0008": {
+            "advocacy": {
+              "randomized-order": 91,
+              "matched-pairs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "randomized-order": 67,
+              "matched-pairs": -46,
+              "intensity": 67
+            }
+          },
+          "experi0009": {
+            "advocacy": {
+              "template-search": -59,
+              "weakly-modeled-search": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "template-search": -44,
+              "weakly-modeled-search": 66,
+              "intensity": 66
+            }
+          },
+          "experi0010": {
+            "advocacy": {
+              "off-source-control": 91,
+              "joint-model": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "off-source-control": 67,
+              "joint-model": -46,
+              "intensity": 67
+            }
+          },
+          "experi0011": {
+            "advocacy": {
+              "independent-instrument": 91,
+              "independent-analysis": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "independent-instrument": 67,
+              "independent-analysis": -46,
+              "intensity": 67
+            }
+          },
+          "experi0012": {
+            "advocacy": {
+              "auxiliary-veto": 58,
+              "noise-model": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "auxiliary-veto": 43,
+              "noise-model": 14,
+              "intensity": 43
+            }
+          },
+          "experi0013": {
+            "advocacy": {
+              "global-calibration": 91,
+              "independent-confirmation": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "global-calibration": 67,
+              "independent-confirmation": -46,
+              "intensity": 67
+            }
+          },
+          "experi0014": {
+            "advocacy": {
+              "masked-endpoint": -59,
+              "visible-development": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "masked-endpoint": -44,
+              "visible-development": 66,
+              "intensity": 66
+            }
+          },
+          "experi0015": {
+            "advocacy": {
+              "sensitivity-limit": -59,
+              "candidate-entry": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "sensitivity-limit": -44,
+              "candidate-entry": 66,
+              "intensity": 66
+            }
+          },
+          "experi0016": {
+            "advocacy": {
+              "light-preprocessing": 58,
+              "derived-features": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "light-preprocessing": 43,
+              "derived-features": 14,
+              "intensity": 43
+            }
+          },
+          "experi0017": {
+            "advocacy": {
+              "coverage-interval": 20,
+              "posterior-interval": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "coverage-interval": 15,
+              "posterior-interval": 42,
+              "intensity": 42
+            }
+          },
+          "experi0018": {
+            "advocacy": {
+              "field-threshold": 91,
+              "context-loss": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "field-threshold": 67,
+              "context-loss": -46,
+              "intensity": 67
+            }
+          },
+          "experi0019": {
+            "advocacy": {
+              "profile-likelihood": 58,
+              "marginalization": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "profile-likelihood": 43,
+              "marginalization": 14,
+              "intensity": 43
+            }
+          },
+          "experi0020": {
+            "advocacy": {
+              "analytic-approximation": -59,
+              "resampling-calibration": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "analytic-approximation": -44,
+              "resampling-calibration": 66,
+              "intensity": 66
+            }
+          },
+          "experi0021": {
+            "advocacy": {
+              "effect-estimate": 91,
+              "incompatibility-statistic": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "effect-estimate": 67,
+              "incompatibility-statistic": -46,
+              "intensity": 67
+            }
+          },
+          "experi0022": {
+            "advocacy": {
+              "standard-uncertainty": 20,
+              "expanded-uncertainty": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "standard-uncertainty": 15,
+              "expanded-uncertainty": 42,
+              "intensity": 42
+            }
+          },
+          "experi0023": {
+            "advocacy": {
+              "local-covariance": -59,
+              "numerical-propagation": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "local-covariance": -44,
+              "numerical-propagation": 66,
+              "intensity": 66
+            }
+          },
+          "experi0024": {
+            "advocacy": {
+              "retain-robustly": 58,
+              "technical-exclusion": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "retain-robustly": 43,
+              "technical-exclusion": 14,
+              "intensity": 43
+            }
+          },
+          "experi0025": {
+            "advocacy": {
+              "same-procedure": 20,
+              "different-procedure": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "same-procedure": 15,
+              "different-procedure": 42,
+              "intensity": 42
+            }
+          },
+          "experi0026": {
+            "advocacy": {
+              "circulating-artifact": 20,
+              "parallel-references": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "circulating-artifact": 15,
+              "parallel-references": 42,
+              "intensity": 42
+            }
+          },
+          "experi0027": {
+            "advocacy": {
+              "longer-runs": 58,
+              "changed-conditions": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "longer-runs": 43,
+              "changed-conditions": 14,
+              "intensity": 43
+            }
+          },
+          "experi0028": {
+            "advocacy": {
+              "software-injection": -59,
+              "apparatus-injection": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "software-injection": -44,
+              "apparatus-injection": 66,
+              "intensity": 66
+            }
+          },
+          "experi0029": {
+            "advocacy": {
+              "one-change": 91,
+              "multiple-factors": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "one-change": 67,
+              "multiple-factors": -46,
+              "intensity": 67
+            }
+          },
+          "experi0030": {
+            "advocacy": {
+              "partition-data": -59,
+              "independent-stream": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "partition-data": -44,
+              "independent-stream": 66,
+              "intensity": 66
+            }
+          },
+          "experi0031": {
+            "advocacy": {
+              "duplicate-channels": -59,
+              "diverse-sensors": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "duplicate-channels": -44,
+              "diverse-sensors": 66,
+              "intensity": 66
+            }
+          },
+          "experi0032": {
+            "advocacy": {
+              "early-conditional-release": 91,
+              "post-audit-release": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "early-conditional-release": 67,
+              "post-audit-release": -46,
+              "intensity": 67
+            }
+          },
+          "experi0033": {
+            "advocacy": {
+              "calibrated-records": 91,
+              "compact-inference-inputs": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "calibrated-records": 67,
+              "compact-inference-inputs": -46,
+              "intensity": 67
+            }
+          },
+          "experi0034": {
+            "advocacy": {
+              "interpretation-first": 91,
+              "conditions-first": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "interpretation-first": 67,
+              "conditions-first": -46,
+              "intensity": 67
+            }
+          },
+          "experi0035": {
+            "advocacy": {
+              "conditional-pooling": 20,
+              "divergence-report": 57,
+              "intensity": 57
+            },
+            "receptivity": {
+              "conditional-pooling": 15,
+              "divergence-report": 42,
+              "intensity": 42
+            }
+          },
+          "experi0036": {
+            "advocacy": {
+              "detection-claim": 91,
+              "mechanism-claim": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "detection-claim": 67,
+              "mechanism-claim": -46,
+              "intensity": 67
+            }
+          },
+          "experi0037": {
+            "advocacy": {
+              "exclusion-first": -59,
+              "assumptions-first": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "exclusion-first": -44,
+              "assumptions-first": 66,
+              "intensity": 66
+            }
+          },
+          "experi0038": {
+            "advocacy": {
+              "null-test-summary": -59,
+              "sensitivity-map": 89,
+              "intensity": 89
+            },
+            "receptivity": {
+              "null-test-summary": -44,
+              "sensitivity-map": 66,
+              "intensity": 66
+            }
+          },
+          "experi0039": {
+            "advocacy": {
+              "joint-analysis": 91,
+              "separate-comparison": -62,
+              "intensity": 91
+            },
+            "receptivity": {
+              "joint-analysis": 67,
+              "separate-comparison": -46,
+              "intensity": 67
+            }
+          },
+          "experi0040": {
+            "advocacy": {
+              "records-first": 58,
+              "summary-first": 19,
+              "intensity": 58
+            },
+            "receptivity": {
+              "records-first": 43,
+              "summary-first": 14,
+              "intensity": 43
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an informed indaba as a discussion about the design and interpretation of a proposed physics measurement.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Set up a discussion about the design and interpretation of a proposed physics measurement using the selected profiles and recorded topics.",
+      "rules": [
+        "Explore the principles, practical rationale, and trade-offs in depth. Stay within the selected topics.",
+        "Attribute each position and its conviction to its holder. Preserve its direction, boundaries, and intensity.",
+        "Give the grounded reasons and available statistics behind each position. Identify missing evidence without inventing it.",
+        "Name meeting points and gaps. Allow unresolved disagreement and distinguish documented evidence from inference.",
+        "Close with the open question of what would be required for the group to reach consensus."
+      ],
+      "rigor": "At maximum depth, specify assumptions and scope, present the strongest objections fairly, and identify which observations could change each conclusion."
+    }
+  }
+}
