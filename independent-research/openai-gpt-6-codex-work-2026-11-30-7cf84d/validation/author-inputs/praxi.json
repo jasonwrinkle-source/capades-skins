@@ -1,0 +1,3193 @@
+{
+  "name": "Praxicapades",
+  "domain": "Applied mathematics, modeling, computation and value",
+  "meter": "priority",
+  "about": "Choose and challenge mathematical models from problem framing through decision handoff.",
+  "stance": "A position is a methodological priority under specified practical constraints. Priority is the strength with which a profile favors a choice, including a legitimate preference for using the alternate approach as a cross-check.",
+  "activity": false,
+  "sources": {
+    "NAS": {
+      "citation": "National Academies of Sciences, Engineering, and Medicine (2019), Reproducibility and Replicability in Science, chapter 3",
+      "url": "https://www.nationalacademies.org/read/25303/chapter/6",
+      "access": "Full-text sections consulted",
+      "note": "Research artifacts, operational distinctions between reproducibility and replication, and conditions on verification; applications to modeling governance are independent synthesis."
+    },
+    "NUM": {
+      "citation": "Tobin A. Driscoll and Richard J. Braun (2022), Fundamentals of Numerical Computation, online editions",
+      "url": "https://fncbook.com/",
+      "access": "Full-text site and chapter excerpts consulted",
+      "note": "Topics in numerical error, interpolation, ODEs and linear algebra. Book contents reviewed, with named chapters available at source."
+    },
+    "NIST": {
+      "citation": "Barry N. Taylor and Chris E. Kuyatt (1994), Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297",
+      "access": "Full-text sections consulted",
+      "note": "Measurement uncertainty components, combined and expanded uncertainty, and reporting."
+    },
+    "BOYD": {
+      "citation": "Stephen Boyd and Lieven Vandenberghe (2004), Convex Optimization, §§4, 5, 11",
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "access": "Full-text sections consulted",
+      "note": "Optimization formulation, trade-offs, feasibility, bounds, duality and applications; policy decisions are original synthesis, not endorsement from this book."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Mechanistic Modeler",
+      "kind": "archetype",
+      "about": "An ideal type seeking interpretable process structure for decisions beyond the observation window.",
+      "voice": "I want a model that changes for the right reason when a decision changes the process.",
+      "open": 78,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Accepts operational forecasts with explicitly narrow scope.",
+      "closed": "Declines extrapolation from prediction alone when intervention changes the data-generating mechanism.",
+      "emblem": "M4 18l4-11 4 7 4-4 4 8M4 18h16",
+      "openings": [
+        78,
+        62,
+        90,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    {
+      "name": "Numerical Verifier",
+      "kind": "archetype",
+      "about": "An ideal type separating conditioning, convergence and implementation before recommending use.",
+      "voice": "I identify which error dominates before investing more calculations.",
+      "open": 74,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts validated surrogates inside an explicit error budget.",
+      "closed": "Rejects a small residual as proof of a well-determined answer.",
+      "emblem": "M4 6h16v12H4zM9 6v12m6-12v12M4 12h16",
+      "openings": [
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        51,
+        74,
+        74,
+        74,
+        88,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74
+      ]
+    },
+    {
+      "name": "Risk Scenario Analyst",
+      "kind": "archetype",
+      "about": "An ideal type comparing consequential failures under uncertain distributions.",
+      "voice": "I keep stress cases visible until the tail assumptions can be defended.",
+      "open": 83,
+      "ratings": [
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts fitted distributions when independent tail evidence is adequate.",
+      "closed": "Rejects deleting a dangerous stress case solely for lack of a frequency estimate.",
+      "emblem": "M4 18h16M5 18q6-15 14-11M5 18q6-8 14-6M5 18l14-2",
+      "openings": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        91,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        68,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ]
+    },
+    {
+      "name": "Operational Optimizer",
+      "kind": "archetype",
+      "about": "An ideal type delivering demonstrably feasible plans with time and compute limits.",
+      "voice": "I keep a feasible plan ready and show the quality guarantee we achieved.",
+      "open": 64,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Welcomes recomputation when a price is only locally valid.",
+      "closed": "Rejects treating a fractional relaxed outcome as directly implementable.",
+      "emblem": "M4 18V6h16M6 15l8-8 5 4-8 8zM12 13h6",
+      "openings": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        51,
+        64,
+        64,
+        64,
+        77,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "name": "Distributional Steward",
+      "kind": "archetype",
+      "about": "An ideal type protecting stakeholder voice and recognizing hidden distributional costs.",
+      "voice": "I want the record to identify who pays for the claimed gain.",
+      "open": 86,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts aggregate comparisons after group-level impacts are visible.",
+      "closed": "Rejects hidden substitutability between protections and mere preferences.",
+      "emblem": "M4 17h16M5 17v-5h3v5m2 0V6h3v11m2 0v-7h3v7",
+      "openings": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        56,
+        86,
+        86,
+        86,
+        94,
+        86,
+        86,
+        86,
+        86
+      ]
+    },
+    {
+      "name": "Independent Replicator",
+      "kind": "archetype",
+      "about": "An ideal type aiming to reproduce reported numbers and challenge transfer claims using independent evidence.",
+      "voice": "I first recreate the result, then change what could explain the agreement.",
+      "open": 84,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Welcomes a narrow claim that survives independent data collection.",
+      "closed": "Rejects a perfect replay presented as proof of transfer.",
+      "emblem": "M4 5h10v10H4zM10 9h10v10H10zM13 16h4",
+      "openings": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        96,
+        84,
+        75,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ]
+    },
+    {
+      "name": "Bina Planning Library Hours",
+      "kind": "sample",
+      "about": "Fictional public analyst comparing opening schedules with sparse data and different patron access patterns.",
+      "voice": "I show benefits by neighborhood and pilot any change that could cut access.",
+      "open": 80,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts a limited pilot alongside transparent attendance estimates.",
+      "closed": "Rejects treating observed visits as demand when poor hours constrain access.",
+      "emblem": "M4 5h16v14H4zM4 10h16M8 3v4m8-4v4M7 14h3m4 0h3",
+      "openings": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        65,
+        80,
+        91,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "name": "Milo Re-running a Forecast",
+      "kind": "sample",
+      "about": "Fictional analyst reproducing a staffing forecast before its author leaves.",
+      "voice": "I rerun the same inputs and mark the decisions that remain unstable.",
+      "open": 71,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Welcomes a small documented surrogate for routine follow-up.",
+      "closed": "Declines extrapolation across a changed collection procedure.",
+      "emblem": "M5 18V5h7l5 5v8zM12 5v5h5M8 15h6M17 14h3v5",
+      "openings": [
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        89,
+        71,
+        61,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "category": "Framing a model",
+      "name": "Resolution",
+      "question": "Should a first model retain individuals or aggregate them into groups?",
+      "why": "Aggregation changes which patterns and errors can be detected.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Aggregate first",
+          "gloss": "represent groups by summaries",
+          "definition": "Represent groups by summaries.",
+          "reasons": [
+            "Fewer parameters reduce false precision.",
+            "Major flows are readable."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Subgroup reversals would warrant finer resolution."
+        },
+        {
+          "name": "Individual first",
+          "gloss": "preserve meaningful heterogeneity",
+          "definition": "Preserve meaningful heterogeneity.",
+          "reasons": [
+            "Interactions can depend on who connects.",
+            "Distribution tails stay visible."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Unstable estimates and unchanged decisions would favor aggregation."
+        }
+      ]
+    },
+    {
+      "category": "Framing a model",
+      "name": "Purpose",
+      "question": "Should a model optimize prediction or explain a decision-relevant mechanism?",
+      "why": "Similar predictions can rest on incompatible interventions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Predictive objective",
+          "gloss": "prioritize performance on unseen cases",
+          "definition": "Prioritize performance on unseen cases.",
+          "reasons": [
+            "Held-out error is directly measurable.",
+            "Imperfect mechanisms need not block useful forecasts."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "An intervention failing despite accurate predictions would favor explanation."
+        },
+        {
+          "name": "Mechanistic objective",
+          "gloss": "represent the process that a decision may alter",
+          "definition": "Represent the process that a decision may alter.",
+          "reasons": [
+            "Perturbations are interpretable.",
+            "Transfer can rest on stable relationships."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "A mechanism failing external predictions despite credible inputs would require reconsideration."
+        }
+      ]
+    },
+    {
+      "category": "Framing a model",
+      "name": "System boundary",
+      "question": "Should a model use a fixed boundary or explicitly simulate feedback from adjacent systems?",
+      "why": "A tractable boundary can screen out an effect material to the decision.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fixed boundary",
+          "gloss": "specify external conditions as inputs",
+          "definition": "Specify external conditions as inputs.",
+          "reasons": [
+            "Scope and responsibility remain clear.",
+            "Identification is easier with fewer feedbacks."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Sizeable unexplained changes after intervention would motivate feedback."
+        },
+        {
+          "name": "Endogenous feedback",
+          "gloss": "treat consequential external responses as part of the model",
+          "definition": "Treat consequential external responses as part of the model.",
+          "reasons": [
+            "Decision-dependent conditions can change recommendations.",
+            "Return effects become visible."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Data unable to constrain the extra loop and stable decisions would favor a fixed boundary."
+        }
+      ]
+    },
+    {
+      "category": "Framing a model",
+      "name": "Time representation",
+      "question": "Should a first model use discrete periods or continuous time?",
+      "why": "A mathematical clock should match processes and observations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Discrete periods",
+          "gloss": "use finite reporting or decision steps",
+          "definition": "Use finite reporting or decision steps.",
+          "reasons": [
+            "Scheduled interventions are natural.",
+            "Measurement intervals align directly."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Events within a period that reverse the result would favor continuity."
+        },
+        {
+          "name": "Continuous time",
+          "gloss": "model evolution between observations",
+          "definition": "Model evolution between observations.",
+          "reasons": [
+            "Rates and timing can be expressed directly.",
+            "Fine-scale behavior need not be tied to arbitrary bins."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Decisions invariant to subperiod behavior would make a discrete model practical."
+        }
+      ]
+    },
+    {
+      "category": "Framing a model",
+      "name": "Randomness",
+      "question": "Should observed variability be built into the model or treated as uncertainty around a deterministic core?",
+      "why": "Variability and uncertainty have different implications for counterfactual decisions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Deterministic core",
+          "gloss": "use fixed dynamics with a separate sensitivity range",
+          "definition": "Use fixed dynamics with a separate sensitivity range.",
+          "reasons": [
+            "Structural effects are easier to isolate.",
+            "Less distributional information is required."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Persistent outcome variation under matched conditions would support stochastic dynamics."
+        },
+        {
+          "name": "Stochastic core",
+          "gloss": "make random variation part of modeled outcomes",
+          "definition": "Make random variation part of modeled outcomes.",
+          "reasons": [
+            "Distribution tails can drive decisions.",
+            "Irreducible variability remains visible."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "A simple deterministic envelope covering all decision thresholds would make stochastic modeling optional."
+        }
+      ]
+    },
+    {
+      "category": "Framing a model",
+      "name": "Unknown inputs",
+      "question": "Should unknown values be estimated jointly or bounded separately?",
+      "why": "Joint fitting can exploit cross-data information while obscuring weak identification.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Joint estimation",
+          "gloss": "fit related unknowns together",
+          "definition": "Fit related unknowns together.",
+          "reasons": [
+            "Shared observations can inform several parameters.",
+            "Covariance is retained."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "A flat likelihood ridge yielding incompatible decisions would favor bounds."
+        },
+        {
+          "name": "Separate bounds",
+          "gloss": "show plausible ranges without forcing agreement",
+          "definition": "Show plausible ranges without forcing agreement.",
+          "reasons": [
+            "Unidentified directions stay visible.",
+            "Perturbations can reveal decision sensitivity."
+          ],
+          "refs": [
+            "NAS",
+            "NUM"
+          ],
+          "move": "Rich independent measurements establishing identifiability would support joint estimates."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Uncertainty summary",
+      "question": "Should reporting lead with an interval or a point estimate and diagnostics?",
+      "why": "The communication format shapes what users treat as assured.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Interval lead",
+          "gloss": "foreground a range and its construction",
+          "definition": "Foreground a range and its construction.",
+          "reasons": [
+            "Decision thresholds may lie inside the range.",
+            "Uncertainty is visible at first reading."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Audit tasks requiring a precise reference and known tolerance could lead with the point."
+        },
+        {
+          "name": "Point and diagnostics",
+          "gloss": "foreground the estimate with linked checks",
+          "definition": "Foreground the estimate with linked checks.",
+          "reasons": [
+            "Values are easy to compare and reproduce.",
+            "A diagnostics panel can distinguish error sources."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Stakeholders repeatedly overlooking consequential uncertainty would warrant interval-first reporting."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Sources of uncertainty",
+      "question": "Should the uncertainty statement combine terms or expose components separately?",
+      "why": "A combined range and a source budget support different actions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Combined uncertainty",
+          "gloss": "summarize the joint impact in one quantity",
+          "definition": "Summarize the joint impact in one quantity.",
+          "reasons": [
+            "Comparison with a tolerance is direct.",
+            "Correlation assumptions can be expressed once."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "One dominant reducible term would warrant a component breakdown."
+        },
+        {
+          "name": "Component budget",
+          "gloss": "report uncertainty contributions and their dependencies",
+          "definition": "Report uncertainty contributions and their dependencies.",
+          "reasons": [
+            "Users can prioritize improved measurements.",
+            "Assumptions and possible double-counting are visible."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "A decision requiring only a total bound could add a concise combined display."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Uncertain tails",
+      "question": "Should tail decisions rely on a fitted distribution or stress scenarios?",
+      "why": "Rare outcomes may matter beyond what available data identify.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Distribution",
+          "gloss": "estimate a probability model with candid tail assumptions",
+          "definition": "Estimate a probability model with candid tail assumptions.",
+          "reasons": [
+            "Decision trade-offs can be integrated coherently.",
+            "New data can update estimates."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Extreme sensitivity to family choice would favor stress tests."
+        },
+        {
+          "name": "Stress scenarios",
+          "gloss": "probe consequential cases without claiming frequencies",
+          "definition": "Probe consequential cases without claiming frequencies.",
+          "reasons": [
+            "Important failures remain visible under sparse data.",
+            "Assumptions can be stated qualitatively."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Rich relevant tail data with stable fit would support probabilistic comparison."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Model checking",
+      "question": "Should validation start with ordinary held-out cases or independently collected conditions?",
+      "why": "In-distribution error and transfer error are different claims.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ordinary holdout",
+          "gloss": "use a comparable withheld sample first",
+          "definition": "Use a comparable withheld sample first.",
+          "reasons": [
+            "A baseline isolates overfit.",
+            "A repeated split can estimate sampling variation."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Well-performing holdouts alongside failed transfer would demand independent settings."
+        },
+        {
+          "name": "Independent conditions",
+          "gloss": "test where collection or environment differs",
+          "definition": "Test where collection or environment differs.",
+          "reasons": [
+            "Deployment shift becomes visible.",
+            "Replication carries evidence beyond replay."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Uncontrolled environment differences preventing diagnosis would favor a staged comparison."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Uncertainty revisions",
+      "question": "Should analysis prioritize propagating existing uncertainty or acquiring better inputs?",
+      "why": "Decision sensitivity and data collection cost determine the next investment.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Propagate first",
+          "gloss": "analyze effects of currently defensible uncertainties",
+          "definition": "Analyze effects of currently defensible uncertainties.",
+          "reasons": [
+            "Cheap checks can identify immaterial variables.",
+            "Assumptions are exposed early."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "A single consequential missing quantity would justify measurement."
+        },
+        {
+          "name": "Measure first",
+          "gloss": "improve critical poorly known inputs before refinement",
+          "definition": "Improve critical poorly known inputs before refinement.",
+          "reasons": [
+            "A new measurement can remove entire model disagreements.",
+            "The dominant decision uncertainty may be observational."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Propagation showing stable decisions across current ranges would discourage more measurement."
+        }
+      ]
+    },
+    {
+      "category": "Uncertainty and evidence",
+      "name": "Structural alternatives",
+      "question": "Should disagreement between models be reported as an ensemble or a comparison of scenarios?",
+      "why": "Pooling can blur disagreement rooted in mutually exclusive mechanisms.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ensemble summary",
+          "gloss": "combine models using stated weights",
+          "definition": "Combine models using stated weights.",
+          "reasons": [
+            "Averaging can stabilize predictive error.",
+            "Model choice is not silently treated as known."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Reversed rankings masked by the mean would justify separate cases."
+        },
+        {
+          "name": "Scenario comparison",
+          "gloss": "retain each well-motivated structure separately",
+          "definition": "Retain each well-motivated structure separately.",
+          "reasons": [
+            "Causal assumptions and conclusions stay linked.",
+            "Decision makers can identify robust actions."
+          ],
+          "refs": [
+            "NAS",
+            "NIST"
+          ],
+          "move": "Independent validation supporting stable predictive weights would justify an ensemble."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Discretization effort",
+      "question": "Should numerical effort move toward a finer mesh or a higher-order method?",
+      "why": "Diminishing error depends on smoothness and where resolution is needed.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Finer mesh",
+          "gloss": "increase spatial or temporal resolution",
+          "definition": "Increase spatial or temporal resolution.",
+          "reasons": [
+            "Local structure may become visible.",
+            "A refinement series gives direct convergence diagnostics."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Smooth dynamics and an unfavorable cost slope would favor higher order."
+        },
+        {
+          "name": "Higher order",
+          "gloss": "increase approximation order where conditions permit",
+          "definition": "Increase approximation order where conditions permit.",
+          "reasons": [
+            "Smooth behavior can converge faster per degree of freedom.",
+            "Large grids may be unnecessary."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Discontinuities degrading convergence would favor targeted refinement."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Solve versus condition",
+      "question": "Should a failed numerical calculation first be diagnosed through residual or conditioning?",
+      "why": "A tiny residual may coexist with substantial error in a sensitive problem.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Residual first",
+          "gloss": "check how closely the computed result satisfies equations",
+          "definition": "Check how closely the computed result satisfies equations.",
+          "reasons": [
+            "It quickly exposes implementation or stopping issues.",
+            "It is often cheaply observable."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A small residual with large response to perturbations would trigger conditioning analysis."
+        },
+        {
+          "name": "Condition first",
+          "gloss": "estimate sensitivity of the mathematical problem",
+          "definition": "Estimate sensitivity of the mathematical problem.",
+          "reasons": [
+            "It distinguishes unstable input dependence from code defects.",
+            "The result can guide regularization."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A well-conditioned problem with poor residual would redirect attention to the algorithm."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Direct or iterative solution",
+      "question": "Should a linear solve use a factorization or exploit iteration?",
+      "why": "Memory, matrix structure, and repeated solves change the practical preference.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Factorization",
+          "gloss": "compute and reuse a matrix decomposition",
+          "definition": "Compute and reuse a matrix decomposition.",
+          "reasons": [
+            "Repeated right-hand sides can be efficient.",
+            "Failure modes are well characterized."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Excessive memory use for a large structured system would favor iteration."
+        },
+        {
+          "name": "Iteration",
+          "gloss": "update approximate solutions using matrix operations",
+          "definition": "Update approximate solutions using matrix operations.",
+          "reasons": [
+            "Sparsity can be retained.",
+            "Accuracy can match decision tolerance."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Slow convergence under plausible preconditioners would favor factorization."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Adaptivity",
+      "question": "Should numerical resolution be uniform or adjusted under local error indicators?",
+      "why": "An adaptive method spends compute where errors matter if its indicator is trustworthy.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Uniform schedule",
+          "gloss": "use a consistent mesh or step across the domain",
+          "definition": "Use a consistent mesh or step across the domain.",
+          "reasons": [
+            "Comparison between runs is simpler.",
+            "A uniform rule avoids indicator artifacts."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Large localized error under affordable uniform runs would support adaptivity."
+        },
+        {
+          "name": "Adaptive schedule",
+          "gloss": "vary resolution where error indicators require it",
+          "definition": "Vary resolution where error indicators require it.",
+          "reasons": [
+            "Cost can focus on changing regions.",
+            "A target tolerance can guide work."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A poor indicator missing the target observable would warrant a stronger reference grid."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Accuracy budget",
+      "question": "Should calculation stop at problem tolerance or push to numerical precision?",
+      "why": "The choice separates computational accuracy from meaningful answer accuracy.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Problem tolerance",
+          "gloss": "solve to a justified accuracy bound",
+          "definition": "Solve to a justified accuracy bound.",
+          "reasons": [
+            "Further digits may not affect action.",
+            "Compute remains available for sensitivity tests."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A result nearly crossing a decision boundary would motivate a tighter bound."
+        },
+        {
+          "name": "Numerical precision",
+          "gloss": "drive a verification run close to achievable precision",
+          "definition": "Drive a verification run close to achievable precision.",
+          "reasons": [
+            "Reference answers can isolate method errors.",
+            "Unexpected solver failure becomes visible."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A high-precision result with unresolved input uncertainty would favor a decision tolerance."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Cross-check method",
+      "question": "Should verification rely on repeated refinement or a different numerical formulation?",
+      "why": "Refinement and independent formulations detect different common errors.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Refinement check",
+          "gloss": "repeat estimation at increasing resolution",
+          "definition": "Repeat estimation at increasing resolution.",
+          "reasons": [
+            "Expected convergence order is testable.",
+            "Spatial or temporal errors can be localized."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Matching but wrong behavior under a shared assumption would call for an independent formulation."
+        },
+        {
+          "name": "Independent check",
+          "gloss": "compare a materially different formulation",
+          "definition": "Compare a materially different formulation.",
+          "reasons": [
+            "Common implementation errors are less likely.",
+            "Distinct methods can bound each other's weaknesses."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "A clear manufactured solution showing convergence could be the cheaper first check."
+        }
+      ]
+    },
+    {
+      "category": "Computation and error",
+      "name": "Surrogate use",
+      "question": "Should repeated evaluations use a surrogate or the original solver?",
+      "why": "Approximation can expand exploration while changing errors in critical regions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Surrogate",
+          "gloss": "reuse a learned or reduced approximation",
+          "definition": "Reuse a learned or reduced approximation.",
+          "reasons": [
+            "Many scenarios become affordable.",
+            "A validation set can focus on operational outputs."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Large errors near constraints would require original solves there."
+        },
+        {
+          "name": "Original solver",
+          "gloss": "evaluate the underlying equations each time",
+          "definition": "Evaluate the underlying equations each time.",
+          "reasons": [
+            "Surrogate extrapolation is avoided.",
+            "Comparisons share known numerical assumptions."
+          ],
+          "refs": [
+            "NUM"
+          ],
+          "move": "Decision-adequate externally checked surrogate accuracy would support substitution."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Optimization target",
+      "question": "Should the main solution minimize a weighted sum or expose efficient trade-offs?",
+      "why": "Weights can hide disagreements about commensurability.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Weighted objective",
+          "gloss": "set explicit exchange rates among objectives",
+          "definition": "Set explicit exchange rates among objectives.",
+          "reasons": [
+            "Ranking is operational.",
+            "Weights can be varied for sensitivity."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Stakeholders unable to share exchange rates would favor a frontier."
+        },
+        {
+          "name": "Trade-off frontier",
+          "gloss": "report feasible nondominated alternatives",
+          "definition": "Report feasible nondominated alternatives.",
+          "reasons": [
+            "Price of each competing aim remains visible.",
+            "Users may choose after deliberation."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "A legitimate stable weighting with costly delay would support a scalar ranking."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Feasibility",
+      "question": "Should a requirement be encoded as hard constraint or soft penalty?",
+      "why": "Violation can be either unacceptable or merely costly depending on the requirement.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Hard constraint",
+          "gloss": "disallow options outside the stated limit",
+          "definition": "Disallow options outside the stated limit.",
+          "reasons": [
+            "Nonnegotiable limits remain visible.",
+            "Feasibility can be independently tested."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "An infeasible model due to a deliberately approximate threshold would warrant slack review."
+        },
+        {
+          "name": "Soft penalty",
+          "gloss": "charge explicit cost for deviations",
+          "definition": "Charge explicit cost for deviations.",
+          "reasons": [
+            "Feasible alternatives remain rankable.",
+            "Marginal violation cost can be reviewed."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "An independently mandatory boundary would require hard enforcement."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Uncertain constraints",
+      "question": "Should feasibility be secured over every stated scenario or limited to a stated risk tolerance?",
+      "why": "Worst-case protection and acceptable violation probability require different evidence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Robust protection",
+          "gloss": "require feasibility throughout an uncertainty set",
+          "definition": "Require feasibility throughout an uncertainty set.",
+          "reasons": [
+            "Protection avoids a fragile nominal answer.",
+            "Sets are sometimes easier to justify than tail probabilities."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Excessive conservatism relative to an audited risk budget would favor risk tolerance."
+        },
+        {
+          "name": "Risk-limited protection",
+          "gloss": "allow a quantified violation chance under a stated distribution",
+          "definition": "Allow a quantified violation chance under a stated distribution.",
+          "reasons": [
+            "Resources target plausible conditions.",
+            "Risk appetite remains explicit."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Unreliable rare-tail estimation or unacceptable consequences would favor robust guarantees."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Convex relaxation",
+      "question": "Should a nonconvex choice use a solvable relaxation or preserve original constraints?",
+      "why": "Relaxations can certify bounds without producing deployable decisions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Relaxation",
+          "gloss": "solve a tractable enlarged formulation first",
+          "definition": "Solve a tractable enlarged formulation first.",
+          "reasons": [
+            "Bounds reveal solution quality.",
+            "Structure can expose efficient alternatives."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "A large bound gap or fractional outputs impossible to repair would favor the original model."
+        },
+        {
+          "name": "Original formulation",
+          "gloss": "retain physical and discrete constraints in search",
+          "definition": "Retain physical and discrete constraints in search.",
+          "reasons": [
+            "Returned feasible actions remain meaningful.",
+            "Important discontinuities are preserved."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "A tight verified relaxation plus feasible rounding would favor the simpler solve."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Dual values",
+      "question": "Should sensitivity be reported through dual quantities or direct recomputation?",
+      "why": "Marginal prices are informative under local regularity but can mislead after regime shifts.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Dual interpretation",
+          "gloss": "use local shadow values with their assumptions",
+          "definition": "Use local shadow values with their assumptions.",
+          "reasons": [
+            "Marginal resource value is immediately comparable.",
+            "Constraints causing scarcity become visible."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "A perturbation changing the active set would favor a recalculation."
+        },
+        {
+          "name": "Recompute scenarios",
+          "gloss": "solve again after a changed assumption",
+          "definition": "Solve again after a changed assumption.",
+          "reasons": [
+            "Nonlocal effects are visible.",
+            "Active-set switches can be diagnosed."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Small changes with verified stable dual predictions would support shadow-price summaries."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Feasible incumbents",
+      "question": "Should a time-limited decision prioritize a great solution or a strong quality bound?",
+      "why": "An actionable incumbent and a guarantee serve different operational roles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Incumbent quality",
+          "gloss": "spend compute finding a demonstrably feasible better action",
+          "definition": "Spend compute finding a demonstrably feasible better action.",
+          "reasons": [
+            "The current plan can improve under a deadline.",
+            "Domain heuristics may expose overlooked options."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Large consequences of a hidden optimality gap would favor proof effort."
+        },
+        {
+          "name": "Quality bound",
+          "gloss": "spend compute tightening the certified optimality gap",
+          "definition": "Spend compute tightening the certified optimality gap.",
+          "reasons": [
+            "Confidence does not depend on apparent score alone.",
+            "Different solvers become comparable."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Negligible gap importance and a poor implementable plan would favor incumbent search."
+        }
+      ]
+    },
+    {
+      "category": "Optimization and feasible choice",
+      "name": "Stability of choice",
+      "question": "Should a recommendation select the exact nominal optimizer or a near-optimal stable plan?",
+      "why": "Small input changes can cause large decision changes with small objective loss.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Nominal optimum",
+          "gloss": "use the best decision under the chosen model",
+          "definition": "Use the best decision under the chosen model.",
+          "reasons": [
+            "The reference objective is transparent.",
+            "A benchmark helps quantify trade-offs."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Minor input revisions repeatedly flipping plans would justify stability objectives."
+        },
+        {
+          "name": "Stable near-optimum",
+          "gloss": "prefer decisions robust to plausible input or timing changes",
+          "definition": "Prefer decisions robust to plausible input or timing changes.",
+          "reasons": [
+            "Implementation churn can fall.",
+            "Precision claims need not exceed model confidence."
+          ],
+          "refs": [
+            "BOYD"
+          ],
+          "move": "Large audited cost from stability demands would warrant the nominal solution."
+        }
+      ]
+    },
+    {
+      "category": "Verification and use",
+      "name": "Reproducible handoff",
+      "question": "Should an analysis deliver an executable workflow or a method narrative first?",
+      "why": "Both help a later analyst but prevent different failure modes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Executable workflow",
+          "gloss": "provide runnable versioned inputs and code",
+          "definition": "Provide runnable versioned inputs and code.",
+          "reasons": [
+            "Results can be regenerated.",
+            "Implicit data transforms become testable."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "An opaque executable with undocumented decisions would require narrative first."
+        },
+        {
+          "name": "Method narrative",
+          "gloss": "document assumptions, judgment calls and alternatives",
+          "definition": "Document assumptions, judgment calls and alternatives.",
+          "reasons": [
+            "Review can proceed without matching infrastructure.",
+            "Replication can be genuinely independent."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Differences that only a reproducible pipeline can locate would support an executable handoff."
+        }
+      ]
+    },
+    {
+      "category": "Verification and use",
+      "name": "Independent challenge",
+      "question": "Should confidence come from recreating one analysis or a differently designed replication?",
+      "why": "Shared data and different data test distinct properties.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Recreation",
+          "gloss": "rerun given inputs through documented steps",
+          "definition": "Rerun given inputs through documented steps.",
+          "reasons": [
+            "Implementation claims can be localized.",
+            "Hidden state and missing artifacts become visible."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Stable reproduction with persistent deployment failures would favor independent evidence."
+        },
+        {
+          "name": "Replication",
+          "gloss": "collect or test independent data under a comparable question",
+          "definition": "Collect or test independent data under a comparable question.",
+          "reasons": [
+            "Results face measurement and setting variation.",
+            "Method-specific artifact can be distinguished."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Unclear differences in estimands would justify reproducing before replicating."
+        }
+      ]
+    },
+    {
+      "category": "Verification and use",
+      "name": "Failed validation",
+      "question": "Should a failed result be corrected immediately or first frozen as a diagnostic baseline?",
+      "why": "Premature overwrite can erase evidence needed to find the failure mechanism.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fix first",
+          "gloss": "patch a known and localized failure promptly",
+          "definition": "Patch a known and localized failure promptly.",
+          "reasons": [
+            "Downstream users regain a usable result.",
+            "A targeted change can reduce further spread."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Uncertain root cause or several competing edits would warrant preserving the failed run."
+        },
+        {
+          "name": "Freeze first",
+          "gloss": "record the failing configuration before changing it",
+          "definition": "Record the failing configuration before changing it.",
+          "reasons": [
+            "Counterfactual comparison remains possible.",
+            "The failure itself documents a model limitation."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "An urgent known correction with immutable archives already available would justify immediate repair."
+        }
+      ]
+    },
+    {
+      "category": "Verification and use",
+      "name": "Qualification",
+      "question": "Should a result be authorized broadly or constrained to tested conditions?",
+      "why": "Scope language governs whether a finding travels beyond its evidence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Broad claim",
+          "gloss": "authorize use across a defined mechanism-supported class",
+          "definition": "Authorize use across a defined mechanism-supported class.",
+          "reasons": [
+            "Related decisions may share evidence.",
+            "Users avoid rerunning redundant studies."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "A known successful fit tied to one contingent context would require qualification."
+        },
+        {
+          "name": "Tested scope",
+          "gloss": "limit interpretation to verified settings and dimensions",
+          "definition": "Limit interpretation to verified settings and dimensions.",
+          "reasons": [
+            "Users can identify extrapolation immediately.",
+            "Independent evaluations can expand scope gradually."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Validated transfer invariants across settings would support a broader claim."
+        }
+      ]
+    },
+    {
+      "category": "Verification and use",
+      "name": "Audit priority",
+      "question": "Should review begin with assumptions or numerical output reproducibility?",
+      "why": "A structurally invalid model can rerun perfectly while a sound idea can be implemented badly.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Assumption audit",
+          "gloss": "check estimand and boundary first",
+          "definition": "Check estimand and boundary first.",
+          "reasons": [
+            "A wrong question can survive exact computation.",
+            "Context-specific validity remains visible."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "A discovered mismatch between code and paper would shift attention to reproducibility."
+        },
+        {
+          "name": "Output audit",
+          "gloss": "recreate reported values before broader evaluation",
+          "definition": "Recreate reported values before broader evaluation.",
+          "reasons": [
+            "The claim can be anchored to a definite artifact.",
+            "Review can distinguish transcription from model flaws."
+          ],
+          "refs": [
+            "NAS"
+          ],
+          "move": "Consistent runs answering the wrong question would shift priority to assumptions."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Burden distribution",
+      "question": "Should a model lead with total benefit or disaggregate effects across affected groups?",
+      "why": "Equal totals can conceal different distributions of costs and benefits.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Total benefit",
+          "gloss": "lead with aggregate gains using stated units",
+          "definition": "Lead with aggregate gains using stated units.",
+          "reasons": [
+            "Alternatives can be compared quickly.",
+            "The summary can support high-level screening."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "A large concentrated loss would warrant group-centered reporting."
+        },
+        {
+          "name": "Distributed accounting",
+          "gloss": "foreground who bears the burden",
+          "definition": "Foreground who bears the burden.",
+          "reasons": [
+            "Sacrifices remain visible.",
+            "Group boundaries can be challenged."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Small homogeneous effects with no plausible hidden burden would justify a total summary."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Assumption disclosure",
+      "question": "Should a recommendation expose model caveats in a decision summary or provide a technical appendix only?",
+      "why": "Information can be available without being encountered when it matters.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Integrated caveats",
+          "gloss": "put consequential assumptions beside the recommendation",
+          "definition": "Put consequential assumptions beside the recommendation.",
+          "reasons": [
+            "Limits travel with the result.",
+            "Reversal conditions can guide action."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "A central summary overwhelmed by low-impact caveats would motivate relegation."
+        },
+        {
+          "name": "Technical appendix",
+          "gloss": "keep full diagnostics and boundary details in a separately navigable record",
+          "definition": "Keep full diagnostics and boundary details in a separately navigable record.",
+          "reasons": [
+            "The headline stays readable.",
+            "Specialists can inspect methods at depth."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Misuse traceable to a hidden assumption would justify displaying it prominently."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Reversibility",
+      "question": "Should a modeled decision favor reversible steps or commit once the nominal evidence clears a bar?",
+      "why": "Option value can matter when learning continues after implementation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Reversible pilot",
+          "gloss": "choose a smaller step with a route back",
+          "definition": "Choose a smaller step with a route back.",
+          "reasons": [
+            "New evidence can be gathered.",
+            "Irreversible errors can be bounded."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "A costly time window and stable robust evidence would support commitment."
+        },
+        {
+          "name": "Full commitment",
+          "gloss": "implement the selected policy when evidence meets a stated bar",
+          "definition": "Implement the selected policy when evidence meets a stated bar.",
+          "reasons": [
+            "Economies of scale can be captured.",
+            "Coordinators can plan around stable action."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Large upside from learning that changes the recommendation would justify a pilot."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Interpretability costs",
+      "question": "Should a transparent model be preferred when it loses a small amount of accuracy?",
+      "why": "Downstream audit costs can be meaningful even where benchmark error is lower.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Transparent model",
+          "gloss": "favor directly inspectable assumptions and effects",
+          "definition": "Favor directly inspectable assumptions and effects.",
+          "reasons": [
+            "Operators can diagnose unusual recommendations.",
+            "Contested trade-offs are discussable."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "A substantial verified benefit and suitable independent audit could justify complexity."
+        },
+        {
+          "name": "Performance-led model",
+          "gloss": "choose reliably better out-of-sample performance with safeguards",
+          "definition": "Choose reliably better out-of-sample performance with safeguards.",
+          "reasons": [
+            "Avoidable errors can harm decisions.",
+            "Transparency alone does not establish reliability."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Hidden subgroup errors or unauditable failure modes would favor a simpler model."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Choice ownership",
+      "question": "Should a model pick an option after weights are supplied or display the alternatives for judgment?",
+      "why": "Owning a choice and providing a computation are separate institutional roles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Delegated rule",
+          "gloss": "apply explicitly authorized weights to select a decision",
+          "definition": "Apply explicitly authorized weights to select a decision.",
+          "reasons": [
+            "Repeatability improves accountability.",
+            "The computational step can be tested."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Unrepresented values would justify raising the decision to stakeholders."
+        },
+        {
+          "name": "Advisory display",
+          "gloss": "show trade-offs and ask the responsible people to choose",
+          "definition": "Show trade-offs and ask the responsible people to choose.",
+          "reasons": [
+            "Underdetermined values stay visible.",
+            "Qualitative priorities can still matter."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Unambiguous legal decision rules and frequent repeated decisions would justify delegation."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Evidence under time pressure",
+      "question": "Should a team ship a provisional estimate or wait for stronger validation?",
+      "why": "Timeliness and confidence can both affect action quality.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Provisional estimate",
+          "gloss": "share a bounded time-sensitive result with clear status",
+          "definition": "Share a bounded time-sensitive result with clear status.",
+          "reasons": [
+            "Delay can cause loss.",
+            "Uncertainty can be acted on explicitly."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Irreversible downstream reliance would favor further validation."
+        },
+        {
+          "name": "Validation first",
+          "gloss": "withhold operational recommendation until critical tests pass",
+          "definition": "Withhold operational recommendation until critical tests pass.",
+          "reasons": [
+            "Unverified claims can become sticky.",
+            "Review can uncover scope errors."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Delay causing greater harm than a bounded reversible action would favor a provisional release."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Cost of delay",
+      "question": "Should additional analysis be justified by expected improvement or by a minimum evidence standard?",
+      "why": "Information value and institutional credibility can give different stop rules.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Value of information",
+          "gloss": "compare likely decision improvement with analysis cost",
+          "definition": "Compare likely decision improvement with analysis cost.",
+          "reasons": [
+            "Resources target consequential unknowns.",
+            "An expensive study can be unnecessary."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Inadequate protection of rare severe cases would justify a minimum standard."
+        },
+        {
+          "name": "Evidence floor",
+          "gloss": "require auditable basic checks regardless of expected gain",
+          "definition": "Require auditable basic checks regardless of expected gain.",
+          "reasons": [
+            "Recipients can rely on consistent quality.",
+            "Bias can hide in seemingly low-value checks."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Documented crisis costs and reversible safeguards would motivate a carefully recorded exception."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Implementation evidence",
+      "question": "Should success be assessed against the model objective or actual downstream outcomes?",
+      "why": "Implementation and behavior can sever the link between computed and observed gain.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Objective tracking",
+          "gloss": "compare observed operation with the formal target",
+          "definition": "Compare observed operation with the formal target.",
+          "reasons": [
+            "Drivers remain tied to design choices.",
+            "Changes in attainment are easy to diagnose."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Target gains coinciding with worsening outcomes would require downstream measures."
+        },
+        {
+          "name": "Outcome tracking",
+          "gloss": "check real effects beyond the surrogate target",
+          "definition": "Check real effects beyond the surrogate target.",
+          "reasons": [
+            "Proxy failures become visible.",
+            "Stakeholder outcomes can be independently reviewed."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Long delays and unavailable outcomes justify an explicitly interim proxy."
+        }
+      ]
+    },
+    {
+      "category": "Value and decision support",
+      "name": "Trust calibration",
+      "question": "Should confidence summaries emphasize one grade or structured limitations?",
+      "why": "A model can be strong on interpolation and weak on transfer at the same time.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Single grade",
+          "gloss": "communicate an agreed overall confidence when a quick decision is required",
+          "definition": "Communicate an agreed overall confidence when a quick decision is required.",
+          "reasons": [
+            "The status is easy to remember.",
+            "Comparisons can be standardized."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "Equal grades hiding different critical flaws would favor a structured record."
+        },
+        {
+          "name": "Structured limitations",
+          "gloss": "separate computational, empirical and value uncertainty",
+          "definition": "Separate computational, empirical and value uncertainty.",
+          "reasons": [
+            "Readers can see the actual weak link.",
+            "Review can target missing evidence."
+          ],
+          "refs": [
+            "BOYD",
+            "NAS"
+          ],
+          "move": "A recurring time-critical decision could add a carefully qualified headline."
+        }
+      ]
+    }
+  ],
+  "gaps": "This reconstruction foregrounds model validation and decision support. It only samples differential equations, discrete optimization, dynamical systems and numerical linear algebra, and omits control theory, signal processing, optimal transport, inverse problems and domain-specific regulatory validation. Reliability and justice applications are synthesis and need affected-user review."
+}

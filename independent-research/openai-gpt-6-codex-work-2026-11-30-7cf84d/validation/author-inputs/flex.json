@@ -1,0 +1,3618 @@
+{
+  "name": "FlexCapades",
+  "domain": "FlexCapades application workflows and design choices",
+  "meter": "stake",
+  "about": "A task index and advisory map for finding, rating, comparing, interpreting, and moving profiles in FlexCapades.",
+  "stance": "A documentation-informed reconstruction organized around user tasks and reversible decisions. Existing feature names are used for navigation when needed. Advisory topics describe future design choices.",
+  "activity": false,
+  "sources": {
+    "SPEC": {
+      "citation": "YoBiche, Functional Specification — The FlexCapades App (Authorized Snapshot), 2026",
+      "url": "https://github.com/jasonwrinkle-source/capades-skins/blob/main/flex-functional-spec-2026-11-30.md",
+      "access": "document text",
+      "note": "Authoritative project description of snapshot 690d153f, including the correction in §5."
+    },
+    "CAT": {
+      "citation": "YoBiche, Flex App Feature Catalog, 2026",
+      "url": "https://github.com/jasonwrinkle-source/capades-skins/blob/main/flex-app-feature-catalog-2026-11-30.md",
+      "access": "document text",
+      "note": "Feature IDs index the catalog’s reported code evidence. Code was outside authorization."
+    },
+    "GUIDE": {
+      "citation": "FlexCapades, hosted Guide, build 2026-11-30_0637",
+      "url": "https://flex.capades.io/hosted/guide.html",
+      "access": "retrieved HTML and extracted text",
+      "note": "Existing instructional framing, mixed across skin variants in the raw HTML."
+    },
+    "WCAG": {
+      "citation": "World Wide Web Consortium, WCAG 2.2, 2024 Recommendation",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "access": "normative document sections 1.4.1, 2.1.1, 2.4.5, 2.4.6, 2.5.8",
+      "note": "Design criteria, not an app conformance test."
+    },
+    "MM": {
+      "citation": "Carroll, Smith-Kerker, Ford and Mazur-Rimetz, The Minimal Manual, 1987",
+      "url": "https://research.ibm.com/publications/the-minimal-manual",
+      "access": "abstract only",
+      "note": "Task-oriented instruction, context and error recovery. Findings are not generalized to FlexCapades."
+    },
+    "NIST": {
+      "citation": "Autio et al., NIST AI 600-1, Generative Artificial Intelligence Profile, 2024",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "access": "report body",
+      "note": "Confabulation and information integrity, including reporting errors."
+    }
+  },
+  "topics": [
+    {
+      "category": "Start and find",
+      "name": "First useful task",
+      "question": "What should your first pass optimize for?",
+      "why": "A new profile needs a usable route from arrival to the first meaningful map. Documented touchpoints: F26–27.",
+      "poles": [
+        {
+          "name": "Guided pass",
+          "gloss": "follow the suggested order",
+          "definition": "Guided pass means choosing to follow the suggested order.",
+          "reasons": [
+            "A bounded task reduces decisions before the user knows the interface.",
+            "The reveal provides visible feedback that the ratings took effect."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "newcomers repeatedly abandon the pass before seeing anything useful"
+        },
+        {
+          "name": "Immediate exploration",
+          "gloss": "pick a personally relevant topic",
+          "definition": "Immediate exploration means choosing to pick a personally relevant topic.",
+          "reasons": [
+            "A motivating question provides an immediate payoff.",
+            "Early exploration can expose vocabulary the user needs to interpret the guided questions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "newcomers routinely fail to find the first useful topic"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#first-run-onboarding"
+        }
+      ]
+    },
+    {
+      "category": "Start and find",
+      "name": "Skin selection",
+      "question": "How should you enter a new subject map?",
+      "why": "The selected skin changes the questions and the meaning of a rating. Documented touchpoints: F26, F32.",
+      "poles": [
+        {
+          "name": "Continue current map",
+          "gloss": "preserve task context",
+          "definition": "Continue current map means choosing to preserve task context.",
+          "reasons": [
+            "Staying in a map keeps the same vocabulary.",
+            "It protects continuity while revising an existing profile."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "the current questions repeatedly fail to represent the issue"
+        },
+        {
+          "name": "Switch by task",
+          "gloss": "choose the subject for the conversation",
+          "definition": "Switch by task means choosing to choose the subject for the conversation.",
+          "reasons": [
+            "Subject selection can remove irrelevant items.",
+            "A second map can expose an assumption hidden by the first vocabulary."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "switching causes repeated loss of useful context"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#contents"
+        }
+      ]
+    },
+    {
+      "category": "Start and find",
+      "name": "Find a topic",
+      "question": "Which route should lead to a topic you can name?",
+      "why": "Known-item lookup and exploratory browsing demand different navigation. Documented touchpoints: F1, F6.",
+      "poles": [
+        {
+          "name": "Name lookup",
+          "gloss": "jump using the topic picker",
+          "definition": "Name lookup means choosing to jump using the topic picker.",
+          "reasons": [
+            "A search route bypasses unrelated branches.",
+            "It is useful when the topology is unfamiliar."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM",
+            "WCAG"
+          ],
+          "move": "users rarely know the map's vocabulary"
+        },
+        {
+          "name": "Browse branches",
+          "gloss": "follow nearby concepts",
+          "definition": "Browse branches means choosing to follow nearby concepts.",
+          "reasons": [
+            "Neighboring concepts clarify how the map classifies the issue.",
+            "Browsing can uncover relevant questions absent from the initial search term."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM",
+            "WCAG"
+          ],
+          "move": "known-item retrieval takes too many steps"
+        },
+        {
+          "name": "Browse the outline",
+          "gloss": "scan category headings and topic names",
+          "definition": "Browse the outline means choosing to scan category headings and topic names.",
+          "reasons": [
+            "A textual hierarchy can make names findable without locating a node by position.",
+            "It preserves category context when the user has a partial description."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM",
+            "WCAG"
+          ],
+          "move": "outline synonyms or headings fail to match the words users know"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+        }
+      ]
+    },
+    {
+      "category": "Start and find",
+      "name": "Map density",
+      "question": "How much of the map should you show while exploring?",
+      "why": "The visual scope needed to orient differs from the scope needed to inspect. Documented touchpoints: F7, F31.",
+      "poles": [
+        {
+          "name": "Compact view",
+          "gloss": "show fewer nodes",
+          "definition": "Compact view means choosing to show fewer nodes.",
+          "reasons": [
+            "Fewer targets reduce visual competition.",
+            "Mobile users may locate the current branch more easily."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM",
+            "WCAG"
+          ],
+          "move": "users cannot detect relevant hidden branches"
+        },
+        {
+          "name": "Full view",
+          "gloss": "expose the local or global structure",
+          "definition": "Full view means choosing to expose the local or global structure.",
+          "reasons": [
+            "More nodes expose neighboring concepts.",
+            "A broad view can reveal gaps between branches."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM",
+            "WCAG"
+          ],
+          "move": "visual or keyboard navigation becomes unreliable"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+        }
+      ]
+    },
+    {
+      "category": "Start and find",
+      "name": "Examples before entry",
+      "question": "When should you load a built-in example?",
+      "why": "Example profiles explain a finished map but can anchor a first rating. Documented touchpoints: F18, F29.",
+      "poles": [
+        {
+          "name": "Inspect first",
+          "gloss": "learn with a sample",
+          "definition": "Inspect first means choosing to learn with a sample.",
+          "reasons": [
+            "A worked example reveals how ratings look together.",
+            "Comparing samples avoids entering sensitive data during orientation."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "users imitate a sample rather than answering independently"
+        },
+        {
+          "name": "Answer first",
+          "gloss": "learn from your own first pass",
+          "definition": "Answer first means choosing to learn from your own first pass.",
+          "reasons": [
+            "Independent entry protects personal judgments from framing.",
+            "A user can inspect a sample later with clearer questions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "users consistently misread controls without an example"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-sample-archetypes"
+        }
+      ]
+    },
+    {
+      "category": "Start and find",
+      "name": "Orient with documentation",
+      "question": "How should the guide accompany your current task?",
+      "why": "A manual can be entered by chapter or by a help link next to a control. Documented touchpoints: F28, F30.",
+      "poles": [
+        {
+          "name": "Inline reference",
+          "gloss": "open help at the point of use",
+          "definition": "Inline reference means choosing to open help at the point of use.",
+          "reasons": [
+            "A narrow reference answers the immediate question.",
+            "It minimizes switching between the page and the task."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "users miss prerequisites outside the linked section"
+        },
+        {
+          "name": "Task walkthrough",
+          "gloss": "read the ordered procedure",
+          "definition": "Task walkthrough means choosing to read the ordered procedure.",
+          "reasons": [
+            "A walkthrough exposes prerequisite steps.",
+            "A single example can connect actions across multiple views."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "readers abandon the walkthrough before attempting the task"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#contents"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Record a position",
+      "question": "Which interface should you use for a first rating?",
+      "why": "List View and Map both lead into rating, with distinct context and effort. Documented touchpoints: F1–3, F12.",
+      "poles": [
+        {
+          "name": "Rate from List View",
+          "gloss": "use an ordered outline",
+          "definition": "Rate from List View means choosing to use an ordered outline.",
+          "reasons": [
+            "The list provides a repeatable traversal.",
+            "Narrow presentation reduces the work of locating the next node."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users need nearby branch context to distinguish questions"
+        },
+        {
+          "name": "Rate from Map",
+          "gloss": "work from the visual topic",
+          "definition": "Rate from Map means choosing to work from the visual topic.",
+          "reasons": [
+            "A selected node retains topic context.",
+            "Spatial adjacency helps with comparing related concepts."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "small-screen or keyboard task completion is worse"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-where-you-rate"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Direction and magnitude",
+      "question": "How should you read a score with both a direction and a strength?",
+      "why": "Users must understand the preferred option separately from the magnitude before sharing ratings. Documented touchpoints: F3–4.",
+      "poles": [
+        {
+          "name": "Read both explicitly",
+          "gloss": "name pole and strength",
+          "definition": "Read both explicitly means choosing to name pole and strength.",
+          "reasons": [
+            "Naming the pole prevents treating equal magnitudes as equal choices.",
+            "Naming strength shows which commitments dominate."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the task requires only distinguishing relevant and irrelevant topics"
+        },
+        {
+          "name": "Use a quick scan",
+          "gloss": "triage marked differences",
+          "definition": "Use a quick scan means choosing to triage marked differences.",
+          "reasons": [
+            "Scanning a visual summary reduces reading time.",
+            "It helps identify the few entries that deserve inspection."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users infer the wrong position from color or score alone"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-leaning-and-appetite"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Inspect a branch default",
+      "question": "How should you treat a branch-level rating when its children differ?",
+      "why": "The snapshot documents inheritance to unrated topics and a limit that can override a child favorite. Documented touchpoints: F5 and spec §5.",
+      "poles": [
+        {
+          "name": "Use a branch default",
+          "gloss": "record a broad position efficiently",
+          "definition": "Use a branch default means choosing to record a broad position efficiently.",
+          "reasons": [
+            "A shared default reduces repeated entry.",
+            "It makes a broad limit visible across the branch."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "children frequently require individual exceptions"
+        },
+        {
+          "name": "Check individual children",
+          "gloss": "record each meaningful exception",
+          "definition": "Check individual children means choosing to record each meaningful exception.",
+          "reasons": [
+            "A child can need a more precise position.",
+            "Inspecting the effective state avoids assuming an exception wins over a limit."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the branch is consistently homogeneous and review costs are high"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-branch-ratings"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Contextual notes",
+      "question": "When should you add a note to a rating?",
+      "why": "The same numeric answer can mean different things depending on circumstance. Documented touchpoints: F2, F17, F24.",
+      "poles": [
+        {
+          "name": "Explain the condition",
+          "gloss": "add concise context",
+          "definition": "Explain the condition means choosing to add concise context.",
+          "reasons": [
+            "A note can name the condition under which a score applies.",
+            "It gives the user a reason to revisit a position later."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "notes are being shared to a wider audience than intended"
+        },
+        {
+          "name": "Keep ratings sparse",
+          "gloss": "document only critical distinctions",
+          "definition": "Keep ratings sparse means choosing to document only critical distinctions.",
+          "reasons": [
+            "Fewer notes reduce maintenance.",
+            "Limiting private text reduces the amount that could reach an export unintentionally."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "recipients regularly misinterpret sparse ratings"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#rate-the-map"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Marks and limits",
+      "question": "How should you record a firm boundary?",
+      "why": "The documented tools distinguish a boundary marker from a low preference. Documented touchpoints: F4–5.",
+      "poles": [
+        {
+          "name": "Set the limit marker",
+          "gloss": "record the boundary explicitly",
+          "definition": "Set the limit marker means choosing to record the boundary explicitly.",
+          "reasons": [
+            "A marker carries a distinct rule from intensity.",
+            "It can exclude a topic from supported generation workflows."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the condition is tentative and the marker would misstate it"
+        },
+        {
+          "name": "Record a conditional preference",
+          "gloss": "use a score and explain the condition",
+          "definition": "Record a conditional preference means choosing to use a score and explain the condition.",
+          "reasons": [
+            "A conditional entry preserves flexibility.",
+            "Its note can identify the circumstances that would change the score."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "review shows the boundary consistently needs a firm exclusion"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-branch-ratings"
+        }
+      ]
+    },
+    {
+      "category": "Record and revise",
+      "name": "Revise over time",
+      "question": "How should you preserve changes in your ratings?",
+      "why": "Revisions can favor a current practical profile or traceable milestones. Documented touchpoints: F17, F19, F22.",
+      "poles": [
+        {
+          "name": "Keep one current profile",
+          "gloss": "update the working copy",
+          "definition": "Keep one current profile means choosing to update the working copy.",
+          "reasons": [
+            "One active copy avoids selecting stale ratings by mistake.",
+            "A single workflow is easier to maintain on mobile."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users need a prior baseline to understand changes"
+        },
+        {
+          "name": "Keep dated copies",
+          "gloss": "preserve revisions deliberately",
+          "definition": "Keep dated copies means choosing to preserve revisions deliberately.",
+          "reasons": [
+            "Snapshots make change inspectable.",
+            "Separate copies let a user retain a point-in-time account."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "duplicate copies cause sharing errors or excessive retention"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#share-and-export"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Independent entry",
+      "question": "When should collaborators see one another's ratings?",
+      "why": "Visibility during entry can change elicited positions and the pressure to agree. Documented touchpoints: F11, F24.",
+      "poles": [
+        {
+          "name": "Reveal after input",
+          "gloss": "rate independently before comparison",
+          "definition": "Reveal after input means choosing to rate independently before comparison.",
+          "reasons": [
+            "Separate entry preserves disagreement as data.",
+            "It reduces the pressure to mirror an early answer."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants cannot interpret an ambiguous item without discussing it"
+        },
+        {
+          "name": "Discuss before joint entry",
+          "gloss": "clarify meaning together",
+          "definition": "Discuss before joint entry means choosing to clarify meaning together.",
+          "reasons": [
+            "A preliminary conversation establishes shared terms.",
+            "It can make relationship-specific conditions explicit."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the joint discussion causes systematic mimicry or self-censorship"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#create-a-profile"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Pair comparison mode",
+      "question": "Where should a pair start reading their overlay?",
+      "why": "The views foreground different questions about common ground and disagreement. Documented touchpoints: F8.",
+      "poles": [
+        {
+          "name": "Start with agreement",
+          "gloss": "find a shared starting point",
+          "definition": "Start with agreement means choosing to find a shared starting point.",
+          "reasons": [
+            "A common preference yields an easy first topic.",
+            "A shared vocabulary can make later differences easier to discuss."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "agreement-first routinely hides consequential constraints"
+        },
+        {
+          "name": "Start with differences",
+          "gloss": "surface consequential disagreement",
+          "definition": "Start with differences means choosing to surface consequential disagreement.",
+          "reasons": [
+            "A difference can expose incompatible interpretations early.",
+            "The pair can reserve time for a conflict needing discussion."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants avoid continuing after an overly contentious start"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-pair-views"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Group bottleneck",
+      "question": "How should a group use the shared-appetite display?",
+      "why": "A minimum is responsive to a low score but hides the distribution above it. Documented touchpoints: F9–10.",
+      "poles": [
+        {
+          "name": "Screen with the minimum",
+          "gloss": "start from the least appetite",
+          "definition": "Screen with the minimum means choosing to start from the least appetite.",
+          "reasons": [
+            "A low appetite remains visible in a large group.",
+            "Organizers can quickly locate options with broad interest."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants need to distinguish a reluctant member from broad indifference"
+        },
+        {
+          "name": "Inspect individual profiles",
+          "gloss": "understand the pattern behind the total",
+          "definition": "Inspect individual profiles means choosing to understand the pattern behind the total.",
+          "reasons": [
+            "Individual values show who is affected by a compromise.",
+            "They can reveal distinct reasons for identical minima."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "individual review exposes information users did not agree to share"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-shared-appetite"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Group preparation",
+      "question": "Which materials should a facilitator prepare before comparing?",
+      "why": "A reusable roster and separately selected profiles incur different coordination costs. Documented touchpoints: F9, F20.",
+      "poles": [
+        {
+          "name": "Curated roster",
+          "gloss": "bundle repeat participants' examples",
+          "definition": "Curated roster means choosing to bundle repeat participants' examples.",
+          "reasons": [
+            "A roster consolidates import work.",
+            "A named group is easier to reopen consistently."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "membership changes make stored bundles stale"
+        },
+        {
+          "name": "Session selection",
+          "gloss": "select the current participants only",
+          "definition": "Session selection means choosing to select the current participants only.",
+          "reasons": [
+            "Ad hoc selection reflects attendance.",
+            "It reduces retaining profiles for unrelated sessions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "rebuilding the same participant set regularly causes errors"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-roster-packs"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Read a score",
+      "question": "When is the match result useful in a conversation?",
+      "why": "A numerical summary can route attention while still hiding local mismatches. Documented touchpoints: F8–10.",
+      "poles": [
+        {
+          "name": "Use for triage",
+          "gloss": "identify topics for inspection",
+          "definition": "Use for triage means choosing to identify topics for inspection.",
+          "reasons": [
+            "A summary can reduce the number of candidate topics.",
+            "It is fast to scan when numerous profiles are selected."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "high scores systematically distract from serious disagreements"
+        },
+        {
+          "name": "Read topic by topic",
+          "gloss": "examine the entries behind a result",
+          "definition": "Read topic by topic means choosing to examine the entries behind a result.",
+          "reasons": [
+            "Local inspection can surface high-stakes outliers.",
+            "Participants can explain units and conditions in their own words."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the time cost keeps groups from comparing at all"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-pair-views"
+        }
+      ]
+    },
+    {
+      "category": "Compare without overreading",
+      "name": "Archetype projection",
+      "question": "What do you want from a closest-example result?",
+      "why": "A closest template can aid orientation while creating a misleading identity impression. Documented touchpoints: F18, F29.",
+      "poles": [
+        {
+          "name": "Use as a reference",
+          "gloss": "compare against a useful exemplar",
+          "definition": "Use as a reference means choosing to compare against a useful exemplar.",
+          "reasons": [
+            "A nearby sample provides a worked example.",
+            "Its differences can expose omitted considerations."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users treat the label as a diagnosis"
+        },
+        {
+          "name": "Browse several examples",
+          "gloss": "inspect a range before using a label",
+          "definition": "Browse several examples means choosing to inspect a range before using a label.",
+          "reasons": [
+            "Multiple templates show which trade-offs drive closeness.",
+            "Contrasting examples protect against premature identification."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users need a fast entry point and broader browsing adds confusion"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-sample-archetypes"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Use a ranked list",
+      "question": "How should you choose a discussion topic from the list?",
+      "why": "List ordering and shared-appetite coloring serve distinct prioritization goals. Documented touchpoints: F12.",
+      "poles": [
+        {
+          "name": "Start with prominent entries",
+          "gloss": "use the existing order",
+          "definition": "Start with prominent entries means choosing to use the existing order.",
+          "reasons": [
+            "A familiar ordering reduces search effort.",
+            "Shared entries can provide a low-friction first task."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "less frequent high-stakes entries keep being missed"
+        },
+        {
+          "name": "Start with the current goal",
+          "gloss": "find topics tied to the situation",
+          "definition": "Start with the current goal means choosing to find topics tied to the situation.",
+          "reasons": [
+            "A concrete goal focuses the discussion.",
+            "It can surface context that generic ordering cannot encode."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the group struggles to articulate a goal before browsing"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-hot-list"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Negotiation aid",
+      "question": "Where should Scene Setter enter a planning conversation?",
+      "why": "A planning draft can structure discussion while leaving decisions with participants. Documented touchpoints: F13.",
+      "poles": [
+        {
+          "name": "Draft before discussion",
+          "gloss": "bring a shared checklist",
+          "definition": "Draft before discussion means choosing to bring a shared checklist.",
+          "reasons": [
+            "A draft can make prerequisites visible.",
+            "An outline can help participants remember unresolved points."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants routinely adopt suggestions without evaluating them"
+        },
+        {
+          "name": "Draft after discussion",
+          "gloss": "document points participants raised",
+          "definition": "Draft after discussion means choosing to document points participants raised.",
+          "reasons": [
+            "Participants define the goal before a model supplies framing.",
+            "The draft can record decisions rather than prompting assent."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "important topics are repeatedly omitted without an advance checklist"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-scene-setter"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Use heat",
+      "question": "When should a group review the current heat setting?",
+      "why": "Heat describes a changing situation, distinct from persistent ratings. Documented touchpoints: F14, F16.",
+      "poles": [
+        {
+          "name": "Check at key transitions",
+          "gloss": "review when the task changes",
+          "definition": "Check at key transitions means choosing to review when the task changes.",
+          "reasons": [
+            "Fewer checks preserve conversational flow.",
+            "A planned transition gives participants a predictable review point."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "changes regularly occur between review points"
+        },
+        {
+          "name": "Check when signals change",
+          "gloss": "adjust as circumstances change",
+          "definition": "Check when signals change means choosing to adjust as circumstances change.",
+          "reasons": [
+            "Prompt adjustment reflects a changing participant state.",
+            "A shared display can reduce confusion about the current setting."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "repeated adjustments interrupt communication"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-heat"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Scribe workflow",
+      "question": "When should participants inspect the Scribe prompt?",
+      "why": "The documented AI path offers prompt inspection and generation with provider credentials. Documented touchpoints: F15, F30.",
+      "poles": [
+        {
+          "name": "Inspect before generation",
+          "gloss": "review what goes into the writing request",
+          "definition": "Inspect before generation means choosing to review what goes into the writing request.",
+          "reasons": [
+            "Review can catch private notes or omitted context.",
+            "It gives participants a chance to confirm terms before transmission."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "NIST"
+          ],
+          "move": "a low-stakes synthetic task makes review disproportionate"
+        },
+        {
+          "name": "Generate from synthetic inputs",
+          "gloss": "learn the workflow with examples",
+          "definition": "Generate from synthetic inputs means choosing to learn the workflow with examples.",
+          "reasons": [
+            "A toy task demonstrates the output form.",
+            "It supports experimentation without revealing real participants' details."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "NIST"
+          ],
+          "move": "the example hides decision points needed for real use"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-scribe"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Check a generated discussion",
+      "question": "How should readers use an AI-written interpretation?",
+      "why": "A generated discussion can conflate evidence, profile scores and invented inferences. Documented touchpoints: F13, F15.",
+      "poles": [
+        {
+          "name": "Verify before relying",
+          "gloss": "trace claims to records and sources",
+          "definition": "Verify before relying means choosing to trace claims to records and sources.",
+          "reasons": [
+            "Checking attribution catches inversions of a holder's stance.",
+            "Source review can expose unsupported statistics."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "NIST"
+          ],
+          "move": "readers only need a clearly marked fictional example"
+        },
+        {
+          "name": "Use as a conversation starter",
+          "gloss": "invite participants to correct the draft",
+          "definition": "Use as a conversation starter means choosing to invite participants to correct the draft.",
+          "reasons": [
+            "A draft can lower the cost of beginning a discussion.",
+            "Participants can correct it together using their own reasons."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "NIST"
+          ],
+          "move": "readers transfer unverified text to higher-stakes decisions"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#generate-a-scene"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Use the live monitor",
+      "question": "What role should Scene Sentinel play during a session?",
+      "why": "A timer and check-in log can support a conversation, but wireless delivery and attention are separate constraints. Documented touchpoints: F16.",
+      "poles": [
+        {
+          "name": "Use as a reminder",
+          "gloss": "supplement direct communication",
+          "definition": "Use as a reminder means choosing to supplement direct communication.",
+          "reasons": [
+            "Timers can prompt check-ins without someone watching a clock.",
+            "Logs can prompt review of missed signals."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "reminders go unnoticed or device delivery fails in routine use"
+        },
+        {
+          "name": "Use direct check-ins",
+          "gloss": "keep the interaction device-independent",
+          "definition": "Use direct check-ins means choosing to keep the interaction device-independent.",
+          "reasons": [
+            "Direct communication works when a device disconnects.",
+            "It allows context and immediate clarification."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants forget check-ins without an external prompt"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#scene-sentinel"
+        }
+      ]
+    },
+    {
+      "category": "Plan and interpret",
+      "name": "Find the right writing tool",
+      "question": "How should a manual surface the short proposal workflow?",
+      "why": "The catalog reports a separate proposal writer. The hosted guide section explains adjacent workflows. Documented touchpoints: F13, F15, F38–39.",
+      "poles": [
+        {
+          "name": "Give it its own entry",
+          "gloss": "index the short proposal task",
+          "definition": "Give it its own entry means choosing to index the short proposal task.",
+          "reasons": [
+            "Users searching for a proposal can find a distinct route.",
+            "Separate placement clarifies the expected output."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "testing shows users reliably discover it under a shared entry"
+        },
+        {
+          "name": "Group writing tasks",
+          "gloss": "index prose, plans and pitches together",
+          "definition": "Group writing tasks means choosing to index prose, plans and pitches together.",
+          "reasons": [
+            "A comparison table helps users choose by output.",
+            "One entry avoids repeating provider setup instructions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the grouping makes the proposal task effectively invisible"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#generate-a-scene"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Persistence choice",
+      "question": "How should you preserve a profile between visits?",
+      "why": "The hosted guide describes temporary browser state, optional device memory and portable backups. Documented touchpoints: F17, F22, F24.",
+      "poles": [
+        {
+          "name": "Keep a local working profile",
+          "gloss": "reuse the current device context",
+          "definition": "Keep a local working profile means choosing to reuse the current device context.",
+          "reasons": [
+            "Device memory reduces re-entry.",
+            "It supports gradual work over several visits."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "multiple people use the same browser profile"
+        },
+        {
+          "name": "Keep a deliberate backup",
+          "gloss": "restore from a portable file when needed",
+          "definition": "Keep a deliberate backup means choosing to restore from a portable file when needed.",
+          "reasons": [
+            "A portable file can survive moving to another device.",
+            "The user can choose where to store the archive."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "managed local storage is more reliable and no transfer is needed"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#share-and-export"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Export format",
+      "question": "Which export best serves your handoff?",
+      "why": "Readable presentation and round-trip recovery have different requirements. Documented touchpoints: F21–22, F41.",
+      "poles": [
+        {
+          "name": "Profile file",
+          "gloss": "prioritize recovery and re-import",
+          "definition": "Profile file means choosing to prioritize recovery and re-import.",
+          "reasons": [
+            "Structured profile data can restore selections.",
+            "A small file is easier to preserve without image recompression."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the recipient only needs an accessible presentation"
+        },
+        {
+          "name": "Visual file",
+          "gloss": "prioritize viewing and explanation",
+          "definition": "Visual file means choosing to prioritize viewing and explanation.",
+          "reasons": [
+            "A visible map helps a recipient discuss the structure.",
+            "A scalable image can remain legible at different zooms."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the recipient needs a verified import after the distribution path changes the image"
+        },
+        {
+          "name": "Scan a code",
+          "gloss": "support an in-person or printed handoff",
+          "definition": "Scan a code means choosing to support an in-person or printed handoff.",
+          "reasons": [
+            "A visible code supplies a data route on a printed page.",
+            "A receiver with camera access can scan without copying an attachment."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the data set is too large for a practical scan or supported file transfer is already available"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#choose-the-right-export"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Share-link scope",
+      "question": "When should you prefer a profile link over an export file?",
+      "why": "A URL can carry rating data and is easy to forward beyond the intended audience. Documented touchpoints: F21, F24.",
+      "poles": [
+        {
+          "name": "Link for low-sensitivity handoff",
+          "gloss": "use a frictionless transfer when redistribution is acceptable",
+          "definition": "Link for low-sensitivity handoff means choosing to use a frictionless transfer when redistribution is acceptable.",
+          "reasons": [
+            "A link is easy to open.",
+            "It avoids a separate import step on compatible surfaces."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "a link is routinely forwarded beyond intended recipients"
+        },
+        {
+          "name": "Deliberate file transfer",
+          "gloss": "review and send a scoped file",
+          "definition": "Deliberate file transfer means choosing to review and send a scoped file.",
+          "reasons": [
+            "A reviewed artifact lets the sender inspect what leaves.",
+            "A direct transfer can fit an established recipient workflow."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "the file workflow prevents intended recipients from opening low-sensitivity examples"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#sharing-safely"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Import validation",
+      "question": "How much review should follow a profile import?",
+      "why": "Profile transfers and test mappings may have different loss and review risks. Documented touchpoints: F35–37.",
+      "poles": [
+        {
+          "name": "Review the preview",
+          "gloss": "check identity, scope and unmapped entries",
+          "definition": "Review the preview means choosing to check identity, scope and unmapped entries.",
+          "reasons": [
+            "Preview review catches mismatched mappings.",
+            "It helps flag material left out by an external source."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "repeat import from a trusted unchanged backup always matches"
+        },
+        {
+          "name": "Resume after quick verification",
+          "gloss": "check key fields and start working",
+          "definition": "Resume after quick verification means choosing to check key fields and start working.",
+          "reasons": [
+            "A quick check makes restored backups usable promptly.",
+            "It avoids repeating detailed review of a known file."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "small import changes regularly alter important results"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#tests-and-imports"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Choose an import path",
+      "question": "What should the manual recommend first for imported results?",
+      "why": "Same-app recovery, test mapping and camera workflows solve different input tasks. Documented touchpoints: F35–37.",
+      "poles": [
+        {
+          "name": "Start with source type",
+          "gloss": "select the route based on what you have",
+          "definition": "Start with source type means choosing to select the route based on what you have.",
+          "reasons": [
+            "Matching the route to the source prevents format confusion.",
+            "A user with test data can learn where interpretation is involved."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "users routinely cannot recognize their source format"
+        },
+        {
+          "name": "Start with import workspace",
+          "gloss": "show available inputs in one place",
+          "definition": "Start with import workspace means choosing to show available inputs in one place.",
+          "reasons": [
+            "A common entry point reduces navigation.",
+            "Visible alternatives help when the medium can be converted."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "specialized mapping or scanning remains undiscoverable"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#tests-and-imports"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Disclosure threshold",
+      "question": "How should collaborators choose visibility before sharing?",
+      "why": "Thresholds and private notes change which evidence recipients can see. Documented touchpoints: F23–24.",
+      "poles": [
+        {
+          "name": "Limit initial disclosure",
+          "gloss": "share a smaller view first",
+          "definition": "Limit initial disclosure means choosing to share a smaller view first.",
+          "reasons": [
+            "A smaller view reduces unintended exposure.",
+            "Users can expand later after discussing the audience."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "filters hide topics recipients need for the stated task"
+        },
+        {
+          "name": "Agree on wider scope",
+          "gloss": "share a mutually understood fuller view",
+          "definition": "Agree on wider scope means choosing to share a mutually understood fuller view.",
+          "reasons": [
+            "A fuller view can show context behind a score.",
+            "Explicit agreement reduces surprises about data scope."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "participants cannot adequately verify what the export actually includes"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#select-with-net"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Device recovery",
+      "question": "How should the guide handle a broken or unreadable handoff?",
+      "why": "The guide describes multiple delivery media with distinct failure modes. Documented touchpoints: F21–22, F33, F37.",
+      "poles": [
+        {
+          "name": "Show a short fallback chain",
+          "gloss": "teach a structured file and one alternate route",
+          "definition": "Show a short fallback chain means choosing to teach a structured file and one alternate route.",
+          "reasons": [
+            "A known fallback helps users recover after media conversion.",
+            "A short route is easier to recall under pressure."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "the recommended fallback cannot be used on common devices"
+        },
+        {
+          "name": "Show a format comparison",
+          "gloss": "explain constraints before selection",
+          "definition": "Show a format comparison means choosing to explain constraints before selection.",
+          "reasons": [
+            "Explicit differences help diagnose broken imports.",
+            "Users can choose an accessible method for their hardware."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE",
+            "MM"
+          ],
+          "move": "too many options make a simple round trip harder"
+        }
+      ],
+      "risk": false,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#sharing-and-export"
+        }
+      ]
+    },
+    {
+      "category": "Store, transfer, recover",
+      "name": "Privacy facts",
+      "question": "Which telemetry explanation belongs near data controls?",
+      "why": "Client observations and service-side assurances have different evidential status. Documented touchpoints: F24–25.",
+      "poles": [
+        {
+          "name": "Show control-by-control facts",
+          "gloss": "explain events and any separate permissions",
+          "definition": "Show control-by-control facts means choosing to explain events and any separate permissions.",
+          "reasons": [
+            "Users can connect an action with its disclosed effect.",
+            "Specific language makes apparent inconsistencies inspectable."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "a shorter summary tested with users is equally accurate"
+        },
+        {
+          "name": "Lead with layered summary",
+          "gloss": "give the main disclosure with detail available",
+          "definition": "Lead with layered summary means choosing to give the main disclosure with detail available.",
+          "reasons": [
+            "A short summary is more likely to be read.",
+            "Linked detail can preserve precision for readers with accountability questions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "GUIDE"
+          ],
+          "move": "users mistake optional survey consent for control over session events"
+        }
+      ],
+      "risk": true,
+      "communities": [
+        {
+          "network": "FlexCapades",
+          "name": "Hosted guide",
+          "url": "https://flex.capades.io/hosted/guide.html#flex-analytics"
+        }
+      ]
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Manual entrance policy",
+      "question": "What should open by default when someone asks for help?",
+      "why": "This is a recommendation about help navigation across the shell. Documented touchpoints: F6, F28, F31.",
+      "poles": [
+        {
+          "name": "Task index",
+          "gloss": "start from named user goals",
+          "definition": "Task index means choosing to start from named user goals.",
+          "reasons": [
+            "Task labels match the questions users arrive with.",
+            "A list provides an alternative to gesture-heavy navigation."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "WCAG"
+          ],
+          "move": "users predominantly seek orientation rather than a named action"
+        },
+        {
+          "name": "Map index",
+          "gloss": "start from spatial feature neighborhoods",
+          "definition": "Map index means choosing to start from spatial feature neighborhoods.",
+          "reasons": [
+            "A map can show how adjacent workflows relate.",
+            "It gives experienced users a familiar structure for exploration."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "WCAG"
+          ],
+          "move": "keyboard and small-screen users reach help substantially less often"
+        }
+      ],
+      "risk": false
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Manual detail policy",
+      "question": "How should feature detail be organized across levels?",
+      "why": "Advanced layout tools and routine repair need different entry points. Documented touchpoints: F7, F28, F44.",
+      "poles": [
+        {
+          "name": "Layer by proficiency",
+          "gloss": "keep advanced work in deeper reference",
+          "definition": "Layer by proficiency means choosing to keep advanced work in deeper reference.",
+          "reasons": [
+            "Most readers reach common tasks quickly.",
+            "Advanced users can still retrieve complete layout details."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "MM"
+          ],
+          "move": "frequent feature-search failures concentrate in advanced tools"
+        },
+        {
+          "name": "Index by task regardless of frequency",
+          "gloss": "surface named features in one index",
+          "definition": "Index by task regardless of frequency means choosing to surface named features in one index.",
+          "reasons": [
+            "Rare tasks stay findable when they become urgent.",
+            "A single index reduces debates about who counts as advanced."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "MM"
+          ],
+          "move": "novice users struggle to identify the basic route"
+        }
+      ],
+      "risk": false
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Release labeling",
+      "question": "How should the manual show which build it covers?",
+      "why": "Feature and guide versions can change at distinct rates. Documented touchpoints: F28, F30, F33.",
+      "poles": [
+        {
+          "name": "Tie to app build",
+          "gloss": "publish an explicit snapshot reference",
+          "definition": "Tie to app build means choosing to publish an explicit snapshot reference.",
+          "reasons": [
+            "A build marker makes mismatches diagnosable.",
+            "Reviewers can reproduce which rules the guide described."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "readers cannot easily find their app build or choose the matching manual"
+        },
+        {
+          "name": "Maintain a current guide",
+          "gloss": "keep one version-free task path with status notes",
+          "definition": "Maintain a current guide means choosing to keep one version-free task path with status notes.",
+          "reasons": [
+            "One entrance is easy to discover.",
+            "Status notes can handle differences while the guide is updated."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "current guidance repeatedly conflicts with still-installed builds"
+        }
+      ],
+      "risk": false
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Roster policy",
+      "question": "How should future shared rosters be managed?",
+      "why": "The authorized snapshot documents file packs and roster entitlements. Hosting remains advisory. Documented touchpoints: F20.",
+      "poles": [
+        {
+          "name": "Portable packs",
+          "gloss": "the group manages its own files",
+          "definition": "Portable packs means choosing to the group manages its own files.",
+          "reasons": [
+            "Portable files travel between groups without a hosting dependency.",
+            "Local control can fit sensitive participant lists."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "manual version drift regularly harms group coordination"
+        },
+        {
+          "name": "Managed shared roster",
+          "gloss": "offer an explicit ongoing collaboration surface",
+          "definition": "Managed shared roster means choosing to offer an explicit ongoing collaboration surface.",
+          "reasons": [
+            "One current roster can reduce stale copies.",
+            "A managed surface can support participant-controlled access and revisions."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "the proposed design cannot give members effective removal and scope controls"
+        }
+      ],
+      "risk": true
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Group facilitation surface",
+      "question": "When would a separate facilitation view be justified?",
+      "why": "The existing group comparison supplies a baseline for a future interface decision. Documented touchpoints: F8–10.",
+      "poles": [
+        {
+          "name": "Improve current comparison",
+          "gloss": "extend the existing group task",
+          "definition": "Improve current comparison means choosing to extend the existing group task.",
+          "reasons": [
+            "Reusing a familiar workspace lowers training cost.",
+            "It avoids duplicate exposure controls."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "repeated facilitation tasks cannot be completed without overwhelming ordinary comparison"
+        },
+        {
+          "name": "Prototype dedicated facilitation",
+          "gloss": "test a role-specific workflow",
+          "definition": "Prototype dedicated facilitation means choosing to test a role-specific workflow.",
+          "reasons": [
+            "A distinct interface can emphasize session timing and scoped sharing.",
+            "A prototype can reveal unmet organizer needs before committing to it."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "observed tasks are already served reliably by existing comparison"
+        }
+      ],
+      "risk": false
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Expansion priorities",
+      "question": "What should determine the next skin or major workflow?",
+      "why": "A growth decision needs a criterion beyond developer interest. Documented touchpoints: F28, F32.",
+      "poles": [
+        {
+          "name": "Repair proven gaps",
+          "gloss": "prioritize documented friction and omissions",
+          "definition": "Repair proven gaps means choosing to prioritize documented friction and omissions.",
+          "reasons": [
+            "Observed gaps connect effort to a known user problem.",
+            "Repairs can improve accessibility across existing subject maps."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "new users cannot find any relevant subject map"
+        },
+        {
+          "name": "Prototype a new domain",
+          "gloss": "test demand with a bounded original map",
+          "definition": "Prototype a new domain means choosing to test demand with a bounded original map.",
+          "reasons": [
+            "A prototype can reveal unmet demand.",
+            "A distinct domain can test whether taxonomy conventions transfer."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT"
+          ],
+          "move": "prototypes create maintenance demands beyond demonstrated use"
+        }
+      ],
+      "risk": false
+    },
+    {
+      "category": "Shape future releases",
+      "name": "Accessible comparison",
+      "question": "How should the app prioritize equivalent ways to inspect comparisons?",
+      "why": "Color and spatial topology communicate valuable context but need a usable alternative. Documented touchpoints: F7–10, F12, F31.",
+      "poles": [
+        {
+          "name": "Prioritize parallel text",
+          "gloss": "make labels and ordered rows independently useful",
+          "definition": "Prioritize parallel text means choosing to make labels and ordered rows independently useful.",
+          "reasons": [
+            "Explicit text supports color-independent reading.",
+            "Ordered rows help keyboard navigation and screen reader access."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "WCAG"
+          ],
+          "move": "the underlying workflow remains inaccessible because state changes are unannounced"
+        },
+        {
+          "name": "Improve visual interaction first",
+          "gloss": "strengthen visible states and focus",
+          "definition": "Improve visual interaction first means choosing to strengthen visible states and focus.",
+          "reasons": [
+            "Strong focus and usable targets help users who keep the map view.",
+            "Progressive visual detail preserves spatial context."
+          ],
+          "refs": [
+            "SPEC",
+            "CAT",
+            "WCAG"
+          ],
+          "move": "testing shows visual refinements alone leave key users unable to complete tasks"
+        }
+      ],
+      "risk": false
+    }
+  ],
+  "profiles": [
+    {
+      "name": "First-pass learner",
+      "kind": "archetype",
+      "about": "This user wants one usable map before learning advanced controls.",
+      "voice": "I want a short path to my first useful result.",
+      "open": 65,
+      "receptive": "Worked examples and guided recovery when a first attempt fails.",
+      "closed": "A tool requiring unfamiliar settings before showing its value.",
+      "emblem": "M4 5h16v14H4zM8 9h8m-8 4h5",
+      "ratings": [
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ]
+      ],
+      "openings": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ]
+    },
+    {
+      "name": "Map explorer",
+      "kind": "archetype",
+      "about": "This user navigates visually and benefits from learning how topics relate.",
+      "voice": "I learn where ideas fit by moving through the map.",
+      "open": 75,
+      "receptive": "Parallel text when the map becomes dense or an item is hard to find.",
+      "closed": "A fixed tour that prevents access to a relevant branch.",
+      "emblem": "M12 4v16M4 12h16M8 8l8 8M8 16l8-8",
+      "ratings": [
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90,
+          22
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66,
+          22
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ]
+      ],
+      "openings": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ]
+    },
+    {
+      "name": "Group facilitator",
+      "kind": "archetype",
+      "about": "This organizer coordinates small-group discussion and checks the conditions behind aggregate scores.",
+      "voice": "I need to know who can join the conversation and what they agreed to share.",
+      "open": 80,
+      "receptive": "Reusable packs and common-ground summaries for repeat sessions.",
+      "closed": "Automatic circulation of participants’ detailed profiles outside the stated purpose.",
+      "emblem": "M4 18v-6l8-6 8 6v6M8 18v-4h8v4",
+      "ratings": [
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          32,
+          16,
+          84
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ]
+      ],
+      "openings": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "name": "Disclosure steward",
+      "kind": "archetype",
+      "about": "This user manages audience scope, timing, and intentional transfers.",
+      "voice": "I decide which details travel and inspect the handoff.",
+      "open": 55,
+      "receptive": "A broader view when everyone agrees and can inspect the exact scope.",
+      "closed": "Sharing identifiable data when its destination or embedded content is unclear.",
+      "emblem": "M12 3 20 7v6l-8 8-8-8V7zM9 12l2 2 4-5",
+      "ratings": [
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ]
+      ],
+      "openings": [
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        25,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        55,
+        25,
+        55,
+        25,
+        25,
+        25,
+        55,
+        55,
+        55,
+        25,
+        55,
+        55,
+        25,
+        55,
+        25,
+        55,
+        55,
+        55,
+        25,
+        55,
+        55,
+        55
+      ]
+    },
+    {
+      "name": "Workflow tinkerer",
+      "kind": "archetype",
+      "about": "This user will configure modes, tune the map, and compare tools with examples.",
+      "voice": "I learn the tool by trying multiple paths and seeing what changes.",
+      "open": 85,
+      "receptive": "A focused first pass when helping a new participant.",
+      "closed": "A proprietary format as the only viable recovery method.",
+      "emblem": "M5 19l7-7m-2-6 4 4 5-5 1 4-4 5-4-2",
+      "ratings": [
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66,
+          22
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66,
+          22
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ]
+      ],
+      "openings": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ]
+    },
+    {
+      "name": "Documentation maintainer",
+      "kind": "archetype",
+      "about": "This maintainer wants stable guidance and checks what the product claims against observable controls.",
+      "voice": "I want people to find an accurate answer from the task they already have.",
+      "open": 78,
+      "receptive": "A map index and contextual links when both lead to accessible instructions.",
+      "closed": "A guide that presents advisory decisions or unobserved behavior as current facts.",
+      "emblem": "M5 4h11l3 3v13H5zM8 9h8m-8 4h8m-8 4h5",
+      "ratings": [
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          32,
+          16,
+          84
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ]
+      ],
+      "openings": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    {
+      "name": "Lea at the library",
+      "kind": "sample",
+      "about": "Lea is a fictional user on a shared computer who wants to explore with prepared examples.",
+      "voice": "I want to learn without leaving my personal profile on this machine.",
+      "open": 62,
+      "receptive": "A synthetic example and a deliberate portable backup.",
+      "closed": "Leaving an identifiable working profile in a shared browser.",
+      "emblem": "M4 19V6h15v13zM8 6v13m4-8h4",
+      "ratings": [
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          32,
+          16,
+          84
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          -45,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          -45,
+          90
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          -45
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ]
+      ],
+      "openings": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        32,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        32,
+        62,
+        32,
+        32,
+        32,
+        62,
+        62,
+        62,
+        32,
+        62,
+        62,
+        32,
+        62,
+        32,
+        62,
+        62,
+        62,
+        32,
+        62,
+        62,
+        62
+      ]
+    },
+    {
+      "name": "Marin runs a reading club",
+      "kind": "sample",
+      "about": "Marin is a fictional facilitator who wants to start an indaba around a book group’s shared questions.",
+      "voice": "I need each reader to be able to explain their own ratings first.",
+      "open": 72,
+      "receptive": "A prepared checklist if it remains editable by the group.",
+      "closed": "Using match scores as proof that everybody agrees.",
+      "emblem": "M4 4h16v12h-7l-4 4v-4H4zM8 8h8m-8 4h5",
+      "ratings": [
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          90
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24,
+          22
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ],
+        [
+          24,
+          66
+        ],
+        [
+          66,
+          24
+        ]
+      ],
+      "openings": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ]
+    }
+  ],
+  "gaps": "Hardware setup, third-party print details, exact per-skin onboarding thresholds, and payment or entitlement mechanics belong in versioned reference. No test on a live app was performed. The map omits settled legacy proposals, specific vendor defaults, and transient commercial terms. See FLEX-MANUAL-EVALUATION.md for functional coverage and proposed usability tasks."
+}

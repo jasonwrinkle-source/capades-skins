@@ -1,0 +1,3291 @@
+{
+  "name": "Chemcapades",
+  "domain": "Chemistry, the science of matter",
+  "meter": "priority",
+  "about": "Compare useful chemical descriptions and measurement priorities from atomic identity to materials stewardship.",
+  "stance": "Chemistry positions here are choices of representation, evidence and intervention under stated conditions. Priority is the strength of preference for an approach. Established observations constrain every pole and are never put to a vote.",
+  "activity": false,
+  "sources": {
+    "C23": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §2.3",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "access": "Full-text sections consulted",
+      "note": "Atomic number, isotopes and average atomic masses."
+    },
+    "C31": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §3.1",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept",
+      "access": "Full-text sections consulted",
+      "note": "Formula masses and conversion between mass and amount."
+    },
+    "C33": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §3.3",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+      "access": "Full-text sections consulted",
+      "note": "Solution concentration, volume and dilution balance."
+    },
+    "C42": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §4.2",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+      "access": "Full-text sections consulted",
+      "note": "Net classification and oxidation-state accounting."
+    },
+    "C53": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §5.3",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+      "access": "Full-text sections consulted",
+      "note": "Enthalpy, heat bookkeeping and reference values."
+    },
+    "C72": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §7.2",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+      "access": "Full-text sections consulted",
+      "note": "Covalent sharing and polarization."
+    },
+    "C76": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §7.6",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+      "access": "Full-text sections consulted",
+      "note": "Geometry and molecular polarity."
+    },
+    "C84": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §8.4",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+      "access": "Full-text sections consulted",
+      "note": "Whole-molecule orbitals and unpaired electrons."
+    },
+    "C101": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §10.1",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+      "access": "Full-text sections consulted",
+      "note": "Contributions to bulk properties from intermolecular interactions."
+    },
+    "C112": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §11.2",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes",
+      "access": "Full-text sections consulted",
+      "note": "Strong and weak electrolytes, solution ions and conductivity."
+    },
+    "C123": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §12.3",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws",
+      "access": "Full-text sections consulted",
+      "note": "Initial rates and empirically fitted reaction orders."
+    },
+    "C126": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §12.6",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms",
+      "access": "Full-text sections consulted",
+      "note": "Elementary steps, pathways and observed rate-law constraints."
+    },
+    "C132": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §13.2",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+      "access": "Full-text sections consulted",
+      "note": "Reaction quotients and equilibrium constants."
+    },
+    "C141": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §14.1",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+      "access": "Full-text sections consulted",
+      "note": "Proton transfer and conjugate pairing."
+    },
+    "C151": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §15.1",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+      "access": "Full-text sections consulted",
+      "note": "Solubility products, precipitation and common ions."
+    },
+    "C163": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §16.3",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-3-the-second-and-third-laws-of-thermodynamics",
+      "access": "Full-text sections consulted",
+      "note": "Entropy and spontaneous direction."
+    },
+    "C172": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §17.2",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells",
+      "access": "Full-text sections consulted",
+      "note": "Galvanic cell electron and ionic pathways."
+    },
+    "C201": {
+      "citation": "Flowers, Theopold, Langley and Robinson (2019), Chemistry 2e, §20.1",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+      "access": "Full-text sections consulted",
+      "note": "Hydrocarbon structures and aromatic depiction."
+    },
+    "EPA": {
+      "citation": "U.S. Environmental Protection Agency (undated), Basics of Green Chemistry",
+      "url": "https://www.epa.gov/greenchemistry/basics-green-chemistry",
+      "access": "Full page text consulted",
+      "note": "Twelve design principles, including prevention, efficient incorporation, safer solvents and monitoring. Several trade-offs are author synthesis."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Composition Auditor",
+      "kind": "archetype",
+      "about": "An idealized laboratory metrologist prioritizing traceability and balances.",
+      "voice": "I track the amount and its uncertainty back to a preparation or observation.",
+      "open": 74,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Accepts speciation when independent measurement requires it.",
+      "closed": "Rejects assigning a conventional weight to demonstrably enriched material without an uncertainty check.",
+      "emblem": "M4 20V5h16v15zM7 8h10M7 12h10M7 16h5",
+      "openings": [
+        74,
+        45,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        87,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74,
+        74
+      ]
+    },
+    {
+      "name": "Electronic Structure Interpreter",
+      "kind": "archetype",
+      "about": "An idealized molecular theorist connecting electronic descriptions to observables.",
+      "voice": "I reach for the least elaborate picture that captures the property.",
+      "open": 68,
+      "ratings": [
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "receptive": "Accepts localized explanations of connectivity and mass balances.",
+      "closed": "Rejects treating an orbital illustration as a directly photographed object.",
+      "emblem": "M4 12q8-14 16 0q-8 14-16 0zM12 4q14 8 0 16q-14-8 0-16z",
+      "openings": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        79,
+        68,
+        52,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ]
+    },
+    {
+      "name": "Mechanism Investigator",
+      "kind": "archetype",
+      "about": "An idealized physical-organic investigator distinguishing rival pathways.",
+      "voice": "I want a perturbation or observation that separates the possible routes.",
+      "open": 81,
+      "ratings": [
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ]
+      ],
+      "receptive": "Accepts a descriptive law if candidate mechanisms cannot be discriminated.",
+      "closed": "Rejects declaring an intermediate causal on detection alone.",
+      "emblem": "M4 18l5-7 4 4 7-9M16 6h4v4",
+      "openings": [
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        89,
+        81,
+        56,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81,
+        81
+      ]
+    },
+    {
+      "name": "Thermodynamic Bookkeeper",
+      "kind": "archetype",
+      "about": "An idealized physical chemist emphasizing state functions and constrained endpoints.",
+      "voice": "I state the boundary and check the possible direction before proposing an explanation.",
+      "open": 72,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ]
+      ],
+      "receptive": "Accepts kinetic persistence as the answer to timescale questions.",
+      "closed": "Rejects inferring fast reaction from a favorable equilibrium.",
+      "emblem": "M3 17h18M4 13h5l2-6 3 10M17 7v6l3-3",
+      "openings": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        48,
+        87,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "name": "Aqueous Speciation Analyst",
+      "kind": "archetype",
+      "about": "An idealized solution chemist tracking species, phases and ions.",
+      "voice": "My first question is which species actually matter under these conditions.",
+      "open": 76,
+      "ratings": [
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Accepts formal concentrations for preparation records.",
+      "closed": "Rejects reading weak electrolyte as a simple claim about dilution.",
+      "emblem": "M6 5h12l-2 14H8zM8 12h8M11 15h2",
+      "openings": [
+        76,
+        76,
+        76,
+        76,
+        89,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        44,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ]
+    },
+    {
+      "name": "Prevention Designer",
+      "kind": "archetype",
+      "about": "An idealized process redesign lead weighting source reduction and life-cycle burdens.",
+      "voice": "I compare interventions over their actual material boundary.",
+      "open": 79,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts recovery as a retrofit where burden data support it.",
+      "closed": "Rejects claiming sustainability solely from renewable origin.",
+      "emblem": "M5 17C4 9 10 5 20 5c0 8-5 14-13 14M5 20 15 10",
+      "openings": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        88,
+        55,
+        79,
+        79,
+        79,
+        79,
+        79
+      ]
+    },
+    {
+      "name": "Leila at the Municipal Lab",
+      "kind": "sample",
+      "about": "Fictional analyst adapting reporting after dilution and inconsistent conductivity.",
+      "voice": "I keep the preparation record and explain why the probe reports a separate quantity.",
+      "open": 82,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "receptive": "Welcomes independent ionic evidence because a drift check can be repeated.",
+      "closed": "Declines assumptions about isotope composition movement without evidence.",
+      "emblem": "M8 4h8M9 4v6l-4 9h14l-4-9V4M7 15h10",
+      "openings": [
+        82,
+        49,
+        82,
+        82,
+        82,
+        91,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ]
+    },
+    {
+      "name": "Owen Reviewing Packaging",
+      "kind": "sample",
+      "about": "Fictional materials buyer comparing durability and disposal claims.",
+      "voice": "I ask where the burden goes under the disposal pathway we actually have.",
+      "open": 67,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Welcomes credible recovery evidence when facilities can realize it.",
+      "closed": "Declines a degradation claim with no conditions or end products.",
+      "emblem": "M4 7l8-3 8 3v10l-8 3-8-3zM4 7l8 3 8-3M12 10v10",
+      "openings": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        50,
+        79,
+        67,
+        67,
+        67,
+        67
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "category": "Composition and identity",
+      "name": "Amount reporting",
+      "question": "Should the first description use mass or amount of substance?",
+      "why": "The reporting scale controls which comparisons can be made immediately.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Mass",
+          "gloss": "describe amount in mass units",
+          "definition": "Describe amount in mass units.",
+          "reasons": [
+            "Scales observe mass directly.",
+            "Mass accounting follows material inventory."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "A reaction ratio that could not be read off the masses would favor moles."
+        },
+        {
+          "name": "Moles",
+          "gloss": "describe amount by amount of substance",
+          "definition": "Describe amount by amount of substance.",
+          "reasons": [
+            "Particles can be compared across species.",
+            "Balanced equations are immediately quantitative."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "A mass-handling decision with no particle comparison would favor mass."
+        }
+      ]
+    },
+    {
+      "category": "Composition and identity",
+      "name": "Isotopic identity",
+      "question": "When material is described, should identity be elemental or isotopically specific?",
+      "why": "Elements share proton counts while isotope composition can matter separately.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Elemental identity",
+          "gloss": "group nuclei by atomic number",
+          "definition": "Group nuclei by atomic number.",
+          "reasons": [
+            "Ordinary valence remains recognizable.",
+            "Catalogs remain compact across isotope mixtures."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Demonstrated isotope-dependent behavior would justify splitting."
+        },
+        {
+          "name": "Isotopic identity",
+          "gloss": "distinguish nuclei by neutron count",
+          "definition": "Distinguish nuclei by neutron count.",
+          "reasons": [
+            "Labels can identify an atom's route.",
+            "Mass-sensitive observables require the distinction."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Isotope-insensitive endpoints across the measured range would support pooling."
+        }
+      ]
+    },
+    {
+      "category": "Composition and identity",
+      "name": "Atomic-weight convention",
+      "question": "Should a mass conversion use a conventional atomic weight or sample-specific composition?",
+      "why": "A tabulated convention has practical advantages but need not describe enriched material.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Tabulated weight",
+          "gloss": "use the conventional elemental value",
+          "definition": "Use the conventional elemental value.",
+          "reasons": [
+            "Ordinary compositions rarely need a new isotope assay.",
+            "The value is transparently comparable."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Independent enrichment evidence would warrant recalculation."
+        },
+        {
+          "name": "Sample weight",
+          "gloss": "use a measured isotope distribution",
+          "definition": "Use a measured isotope distribution.",
+          "reasons": [
+            "Sample provenance is retained in the conversion.",
+            "Unusual isotope abundance can be material."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Uncertainty much larger than the isotope correction would favor the convention."
+        }
+      ]
+    },
+    {
+      "category": "Composition and identity",
+      "name": "Single formula or distribution",
+      "question": "Should a compositional description foreground a formula unit or a distribution?",
+      "why": "This separates ideal identity from sample-level heterogeneity.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Formula unit",
+          "gloss": "foreground the nominal composition",
+          "definition": "Foreground the nominal composition.",
+          "reasons": [
+            "Stoichiometric relations are clear.",
+            "An ideal reference enables comparison between samples."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Stable variation between samples would motivate distributions."
+        },
+        {
+          "name": "Distribution",
+          "gloss": "foreground compositional variation",
+          "definition": "Foreground compositional variation.",
+          "reasons": [
+            "Averages can hide distinct contributors.",
+            "Reported heterogeneity carries practical uncertainty."
+          ],
+          "refs": [
+            "C23",
+            "C31"
+          ],
+          "move": "Converging independent assays on one composition would make the simpler reference sufficient."
+        }
+      ]
+    },
+    {
+      "category": "Composition and identity",
+      "name": "Concentration basis",
+      "question": "When solution volume shifts, should reports prioritize amount per volume or a mass-based basis?",
+      "why": "Volume and mass denominators respond differently to experimental conditions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Volume basis",
+          "gloss": "denominate amount by solution volume",
+          "definition": "Denominate amount by solution volume.",
+          "reasons": [
+            "Volumetric instruments deliver samples efficiently.",
+            "Solution reaction models often use volume concentration."
+          ],
+          "refs": [
+            "C33"
+          ],
+          "move": "A large volume change between reporting conditions would favor a mass basis."
+        },
+        {
+          "name": "Mass basis",
+          "gloss": "denominate amount by mass",
+          "definition": "Denominate amount by mass.",
+          "reasons": [
+            "Mass is insensitive to thermal expansion in a closed sample.",
+            "A separately reported density permits conversion."
+          ],
+          "refs": [
+            "C33"
+          ],
+          "move": "Volume-calibrated flow data and stable density would make volumetric reporting attractive."
+        }
+      ]
+    },
+    {
+      "category": "Composition and identity",
+      "name": "Dilution bookkeeping",
+      "question": "Should a dilution record lead with final concentration or conserved solute amount?",
+      "why": "Identical preparations can be diagnosed through different bookkeeping views.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Final concentration",
+          "gloss": "lead with the delivered concentration",
+          "definition": "Lead with the delivered concentration.",
+          "reasons": [
+            "End use depends on the delivered mixture.",
+            "Replicates are easier to compare."
+          ],
+          "refs": [
+            "C33"
+          ],
+          "move": "Evidence of transfer loss would make amount accounting indispensable."
+        },
+        {
+          "name": "Solute balance",
+          "gloss": "lead with conserved solute amounts",
+          "definition": "Lead with conserved solute amounts.",
+          "reasons": [
+            "Transfer losses have a traceable location.",
+            "Calculations generalize to sequential mixing."
+          ],
+          "refs": [
+            "C33"
+          ],
+          "move": "Verified quantitative transfer would allow emphasis on the final concentration."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Bond representation",
+      "question": "Which visualization should lead a first explanation of an unfamiliar bond?",
+      "why": "Models compress different observables and carry different explanatory costs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Localized picture",
+          "gloss": "represent shared pairs around particular nuclei",
+          "definition": "Represent shared pairs around particular nuclei.",
+          "reasons": [
+            "Electron accounting is accessible.",
+            "Connectivity is explicit."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "Systematic magnetic or spectroscopic failures would warrant delocalized orbitals."
+        },
+        {
+          "name": "Molecular orbitals",
+          "gloss": "represent orbitals across the molecule",
+          "definition": "Represent orbitals across the molecule.",
+          "reasons": [
+            "Electron distribution is not confined to pairs.",
+            "Bonding and antibonding occupancy suggest testable effects."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "A novice task confined to connectivity would favor a localized diagram."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Polarity scale",
+      "question": "For a bond trend, should polarity be treated categorically or continuously?",
+      "why": "Thresholds support teaching while continuous variation carries chemical detail.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Named classes",
+          "gloss": "use convenient bond categories",
+          "definition": "Use convenient bond categories.",
+          "reasons": [
+            "Students recognize dominant interactions.",
+            "Simple names keep examples comparable."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "Near-threshold compounds behaving differently from their labels would justify a graded description."
+        },
+        {
+          "name": "Continuous scale",
+          "gloss": "describe differing degrees of electron sharing",
+          "definition": "Describe differing degrees of electron sharing.",
+          "reasons": [
+            "Edge cases do not become artificial discontinuities.",
+            "Comparisons retain magnitude."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "A classification task with empirically robust separation would favor categories."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Orbital occupation",
+      "question": "When a qualitative property conflicts with a drawing, what should lead the explanation?",
+      "why": "This distinguishes electron counting from experimentally relevant occupation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Lewis accounting",
+          "gloss": "retain a localized pairing sketch as the starting point",
+          "definition": "Retain a localized pairing sketch as the starting point.",
+          "reasons": [
+            "It shows valence bookkeeping directly.",
+            "Exceptions can be marked without redrawing every example."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "Repeated failure on unpaired-electron observables would make an orbital model preferable."
+        },
+        {
+          "name": "Orbital occupancy",
+          "gloss": "model bonding and antibonding occupation explicitly",
+          "definition": "Model bonding and antibonding occupation explicitly.",
+          "reasons": [
+            "Unpaired electrons can be represented.",
+            "Changes in occupation can connect to bond order."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "If only formula connectivity were in dispute the sketch would suffice."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Isomer comparison",
+      "question": "Should structurally related compounds be compared first by connectivity or whole-molecule electron distribution?",
+      "why": "Structures can resemble each other on one scale and diverge on another.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Connectivity",
+          "gloss": "compare atom-to-atom attachments",
+          "definition": "Compare atom-to-atom attachments.",
+          "reasons": [
+            "Constitutional differences are legible.",
+            "Functional context and atom inventory are clear."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "A shared connectivity with differing observables would prompt a fuller electronic model."
+        },
+        {
+          "name": "Electron distribution",
+          "gloss": "compare whole-molecule electronic patterns",
+          "definition": "Compare whole-molecule electronic patterns.",
+          "reasons": [
+            "Delocalization can link remote atoms.",
+            "Properties need not follow local bond categories."
+          ],
+          "refs": [
+            "C72",
+            "C84"
+          ],
+          "move": "A reliable local group explanation would lower the value of a global model."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Geometry estimate",
+      "question": "Should molecular shape be introduced by a simple geometric model or measured geometry?",
+      "why": "Approximation and observation play separate explanatory roles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Geometry model",
+          "gloss": "lead with qualitative electron-domain geometry",
+          "definition": "Lead with qualitative electron-domain geometry.",
+          "reasons": [
+            "The model can predict a new case before measuring it.",
+            "It connects valence accounting to shape."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "A systematic measured distortion would require explicit refinement."
+        },
+        {
+          "name": "Measured geometry",
+          "gloss": "lead with structural observations when available",
+          "definition": "Lead with structural observations when available.",
+          "reasons": [
+            "Deviations are visible immediately.",
+            "The observational conditions can be stated."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "A broad teaching comparison unfit for detailed measurements could begin with the model."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Dipole explanation",
+      "question": "Should polarity be explained by local bond dipoles or by whole-molecule symmetry?",
+      "why": "Local polarity and overall polarity can come apart.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local dipoles",
+          "gloss": "start with unequal sharing in bonds",
+          "definition": "Start with unequal sharing in bonds.",
+          "reasons": [
+            "Substituent effects remain traceable.",
+            "The steps leading to the resultant are visible."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "Cancellation patterns across a family would favor leading with symmetry."
+        },
+        {
+          "name": "Whole-molecule symmetry",
+          "gloss": "start with geometrical cancellation or reinforcement",
+          "definition": "Start with geometrical cancellation or reinforcement.",
+          "reasons": [
+            "The molecular result is directly explained.",
+            "Symmetry predicts when polarized bonds cancel."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "A distorted molecule with competing local effects would call for bond-by-bond analysis."
+        }
+      ]
+    },
+    {
+      "category": "Bonding and structure",
+      "name": "Bulk attraction",
+      "question": "Should a bulk-property explanation lead with the strongest named interaction or compare contributions?",
+      "why": "Named interactions are memorable but relative contributions can change with molecular size and geometry.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Dominant interaction",
+          "gloss": "identify the largest expected contribution first",
+          "definition": "Identify the largest expected contribution first.",
+          "reasons": [
+            "A short model yields fast directional predictions.",
+            "Clear outliers indicate when refinement is needed."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "A reversed trend among related compounds would warrant decomposition."
+        },
+        {
+          "name": "Interaction balance",
+          "gloss": "compare several intermolecular contributions",
+          "definition": "Compare several intermolecular contributions.",
+          "reasons": [
+            "Dispersion can matter even in polar systems.",
+            "Size and shape complicate simple ranking."
+          ],
+          "refs": [
+            "C76",
+            "C101"
+          ],
+          "move": "A matched series isolating one interaction would justify focusing on it."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Reaction sorting",
+      "question": "Should an unfamiliar equation be grouped by net chemical change or by inferred pathway?",
+      "why": "Equation classes and mechanisms answer different questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Net transformation",
+          "gloss": "classify the observable reactant-to-product change",
+          "definition": "Classify the observable reactant-to-product change.",
+          "reasons": [
+            "The classification is possible before a mechanism is known.",
+            "Equation balance exposes conserved matter and charge."
+          ],
+          "refs": [
+            "C42"
+          ],
+          "move": "Different measured rates for identical net reactions would favor pathway subdivision."
+        },
+        {
+          "name": "Pathway",
+          "gloss": "classify by the sequence of elementary changes",
+          "definition": "Classify by the sequence of elementary changes.",
+          "reasons": [
+            "Intermediates explain competing products.",
+            "Mechanistic categories can transfer across net classes."
+          ],
+          "refs": [
+            "C42"
+          ],
+          "move": "Unresolved pathways with robust product analysis would favor net classification."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Electrons or protons",
+      "question": "In a borderline classification exercise, should the first check track electron transfer or proton transfer?",
+      "why": "Several transformations can overlap descriptively, so the control question matters.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Electron accounting",
+          "gloss": "check oxidation-state changes first",
+          "definition": "Check oxidation-state changes first.",
+          "reasons": [
+            "Electron conservation rules out impossible equations.",
+            "It differentiates substitutions from redox changes."
+          ],
+          "refs": [
+            "C42"
+          ],
+          "move": "Charge changes with fixed oxidation states would send attention to proton transfer."
+        },
+        {
+          "name": "Proton accounting",
+          "gloss": "check conjugate partners first",
+          "definition": "Check conjugate partners first.",
+          "reasons": [
+            "Acid-base details often set species availability.",
+            "Proton balance is close to observable solution behavior."
+          ],
+          "refs": [
+            "C42"
+          ],
+          "move": "An oxidation-state change intrinsic to products would justify redox as the starting point."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Rate inference",
+      "question": "Should one lead with the empirical rate law or a proposed mechanism?",
+      "why": "A good fit can constrain several mechanisms without settling among them.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Empirical law",
+          "gloss": "fit observed dependence first",
+          "definition": "Fit observed dependence first.",
+          "reasons": [
+            "It records behavior without committing to an intermediate.",
+            "Alternative mechanisms face a common data target."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Independent observation of a specific intermediate would favor mechanism-led inquiry."
+        },
+        {
+          "name": "Mechanistic hypothesis",
+          "gloss": "start from a plausible sequence of elementary steps",
+          "definition": "Start from a plausible sequence of elementary steps.",
+          "reasons": [
+            "The model suggests discriminating new experiments.",
+            "Intermediate behavior can explain departures from simple laws."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Equally predictive mechanisms with unobservable intermediates would warrant a descriptive law."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Early or global data",
+      "question": "Should kinetic estimation prioritize initial-rate observations or the full concentration history?",
+      "why": "Information near the start and information across conversion constrain different errors.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Initial rates",
+          "gloss": "focus on early-time observations",
+          "definition": "Focus on early-time observations.",
+          "reasons": [
+            "Reverse reactions and product effects are initially smaller.",
+            "Changing starting composition can isolate kinetic dependence."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Substantial mixing dead time would favor the usable full trace."
+        },
+        {
+          "name": "Full time course",
+          "gloss": "fit concentration history over the tested interval",
+          "definition": "Fit concentration history over the tested interval.",
+          "reasons": [
+            "Later data can diagnose product feedback.",
+            "Multiple observations constrain drift and residual structure."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Late drift or an unmodeled regime change would favor early measurements."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Mechanism evidence",
+      "question": "Should a suspected intermediate be supported first by rate implications or by independent detection?",
+      "why": "Population and causal participation are separate evidentiary questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Kinetic test",
+          "gloss": "test consequences for the predicted rate",
+          "definition": "Test consequences for the predicted rate.",
+          "reasons": [
+            "Dynamic signatures connect the intermediate to net change.",
+            "The test remains feasible for fleeting species."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Two mechanisms with indistinguishable predicted rates would motivate detection."
+        },
+        {
+          "name": "Independent detection",
+          "gloss": "look for the species with a separate observable",
+          "definition": "Look for the species with a separate observable.",
+          "reasons": [
+            "Detection constrains candidate pathways.",
+            "Time-resolved behavior can expose a transient."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "A detected species accumulating off-path would make kinetic linkage indispensable."
+        }
+      ]
+    },
+    {
+      "category": "Transformations and rate",
+      "name": "Catalysis explanation",
+      "question": "Should an explanation emphasize the changed pathway or the unchanged equilibrium constraint?",
+      "why": "The audience can confuse accelerating a transition with changing the allowable final distribution.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Pathway change",
+          "gloss": "lead with altered kinetic steps",
+          "definition": "Lead with altered kinetic steps.",
+          "reasons": [
+            "Changes in observed rate need a mechanistic account.",
+            "Pathway focus explains selectivity between competing channels."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "Persistent misunderstanding of endpoints would justify leading with equilibrium."
+        },
+        {
+          "name": "Equilibrium constraint",
+          "gloss": "lead with the thermodynamic boundary",
+          "definition": "Lead with the thermodynamic boundary.",
+          "reasons": [
+            "Acceleration does not alone change the equilibrium constant.",
+            "Both directions remain chemically linked."
+          ],
+          "refs": [
+            "C123",
+            "C126"
+          ],
+          "move": "A question solely about time to approach equilibrium would justify kinetically led teaching."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Energy evidence",
+      "question": "Should a first account of a transformation report enthalpy or the entropy contribution?",
+      "why": "Heat transfer and availability of states constrain different parts of the interpretation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Enthalpy emphasis",
+          "gloss": "lead with heat effects at fixed pressure",
+          "definition": "Lead with heat effects at fixed pressure.",
+          "reasons": [
+            "Calorimetry measures a directly relatable quantity.",
+            "Energy budgeting is informative for comparison."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "An enthalpically unexpected equilibrium would require examining entropy."
+        },
+        {
+          "name": "Entropy emphasis",
+          "gloss": "lead with changes in accessible states and surroundings",
+          "definition": "Lead with changes in accessible states and surroundings.",
+          "reasons": [
+            "State redistribution can reverse enthalpy-based intuition.",
+            "Thermal conditions explicitly enter the argument."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "A narrowly specified heat-budget problem would favor enthalpy."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Reference state",
+      "question": "Should thermodynamic comparison use a shared reference or operating conditions first?",
+      "why": "Comparable tables and situated decisions require different inputs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Shared reference",
+          "gloss": "begin with reference-state quantities",
+          "definition": "Begin with reference-state quantities.",
+          "reasons": [
+            "Common conventions support cross-compound comparison.",
+            "Source data are easier to audit."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "Systematic disagreement under working conditions would require operating inputs."
+        },
+        {
+          "name": "Operating conditions",
+          "gloss": "begin with the relevant temperature and mixture",
+          "definition": "Begin with the relevant temperature and mixture.",
+          "reasons": [
+            "Conditions alter direction and feasibility.",
+            "Process decisions depend on actual states."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "A comparative catalog with no operating scenario would favor the reference."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Spontaneity and time",
+      "question": "Which distinction should a first explanation emphasize when a feasible change is slow?",
+      "why": "This catches the everyday conflation of eventual direction with current observation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Driving force",
+          "gloss": "emphasize direction permitted by thermodynamics",
+          "definition": "Emphasize direction permitted by thermodynamics.",
+          "reasons": [
+            "It prevents inferring impossibility from slowness.",
+            "Temperature or composition changes can shift the direction."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "A well-established driving force and puzzling persistence would turn attention to barriers."
+        },
+        {
+          "name": "Kinetic persistence",
+          "gloss": "emphasize the duration over which a state survives",
+          "definition": "Emphasize the duration over which a state survives.",
+          "reasons": [
+            "Barriers explain practical stability.",
+            "Observable times matter for decisions."
+          ],
+          "refs": [
+            "C53",
+            "C163"
+          ],
+          "move": "A demonstrated near-equilibrium system would make directional analysis more salient."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Reaction quotient",
+      "question": "For an off-equilibrium mixture, does the account begin with equilibrium comparison or material accounting?",
+      "why": "Thermodynamic direction and amounts attainable are distinct constraints.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Quotient comparison",
+          "gloss": "compare current activities with equilibrium",
+          "definition": "Compare current activities with equilibrium.",
+          "reasons": [
+            "It indicates the direction of net change.",
+            "The calculation distinguishes state from constant."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "Incomplete composition data would require a balance before evaluation."
+        },
+        {
+          "name": "Material accounting",
+          "gloss": "track species amounts and balances first",
+          "definition": "Track species amounts and balances first.",
+          "reasons": [
+            "It preserves feasible totals.",
+            "It explains limits from initial supplies."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "A complete measured composition would permit immediate quotient comparison."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Competing solids",
+      "question": "When several phases can form, should interpretation start from thresholds or final coexistence?",
+      "why": "The first phase to become favorable need not exhaust the final phase problem.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Thresholds",
+          "gloss": "rank candidate phases near onset",
+          "definition": "Rank candidate phases near onset.",
+          "reasons": [
+            "Thresholds make a first screening transparent.",
+            "The comparison points toward missing measurements."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "Verified long-time multiphase coexistence would require coupled balances."
+        },
+        {
+          "name": "Coexistence",
+          "gloss": "solve a coupled equilibrium description",
+          "definition": "Solve a coupled equilibrium description.",
+          "reasons": [
+            "Phases draw from common solute balances.",
+            "One precipitate changes conditions for another."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "Well-separated individual onsets with negligible overlap would favor screening."
+        }
+      ]
+    },
+    {
+      "category": "Thermodynamics and equilibrium",
+      "name": "Activity correction",
+      "question": "When concentration-based equilibrium predictions disagree, should the first correction refine composition or effective activity?",
+      "why": "Dilute approximations and measurement errors can create superficially similar residuals.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Concentration audit",
+          "gloss": "check measured amounts and species inventory first",
+          "definition": "Check measured amounts and species inventory first.",
+          "reasons": [
+            "Simple accounting mistakes can create large residuals.",
+            "Checking input values is cheaper than fitting corrections."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "Consistent residuals across independent assays and ionic strengths would motivate activities."
+        },
+        {
+          "name": "Activity model",
+          "gloss": "estimate nonideal contributions to chemical potential",
+          "definition": "Estimate nonideal contributions to chemical potential.",
+          "reasons": [
+            "Equal concentration need not imply equal effective activity.",
+            "Ionic environment can alter apparent equilibrium."
+          ],
+          "refs": [
+            "C132",
+            "C151"
+          ],
+          "move": "Agreement at low concentration within propagated uncertainty would favor the simpler model."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Solution description",
+      "question": "Should a first solution description track dissolved formula units or dissociated species?",
+      "why": "Analytical concentration and chemically available species are distinct.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Added formula units",
+          "gloss": "use amounts as prepared",
+          "definition": "Use amounts as prepared.",
+          "reasons": [
+            "Records are directly reconstructible.",
+            "Conservation remains apparent even when species interconvert."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "Strong evidence that dissociated species control the observable would favor a species list."
+        },
+        {
+          "name": "Available species",
+          "gloss": "use the actual dissolved particles",
+          "definition": "Use the actual dissolved particles.",
+          "reasons": [
+            "Conductivity depends on mobile ions.",
+            "Reaction equilibria respond to the relevant species."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "An inventory question with no interaction model would favor preparation amounts."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Solvent role",
+      "question": "Should a simple acid-base explanation frame the solvent as background or participating species?",
+      "why": "Solvation conventions can hide proton transfer to and from solvent molecules.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Background medium",
+          "gloss": "treat solvent contribution through an agreed convention",
+          "definition": "Treat solvent contribution through an agreed convention.",
+          "reasons": [
+            "Expressions stay readable.",
+            "Dilute aqueous examples can use consistent reference conditions."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "A change of solvent reversing the result would warrant explicit participation."
+        },
+        {
+          "name": "Participating species",
+          "gloss": "make solvent proton transfer and stabilization explicit",
+          "definition": "Make solvent proton transfer and stabilization explicit.",
+          "reasons": [
+            "Conjugate relationships are traceable.",
+            "Comparisons across media become meaningful."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "An audience using one aqueous reference for bookkeeping could work with the convention."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Weak and strong electrolytes",
+      "question": "Should interpretation lead with total concentration or fraction ionized?",
+      "why": "The terms strong and concentrated refer to separate properties.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Total concentration",
+          "gloss": "lead with amount originally supplied per volume",
+          "definition": "Lead with amount originally supplied per volume.",
+          "reasons": [
+            "Mass balance is transparent.",
+            "Handling and dilution records use that denominator."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "Large conductivity differences at matched formal concentration would favor ionization details."
+        },
+        {
+          "name": "Ionized fraction",
+          "gloss": "lead with degree of dissociation",
+          "definition": "Lead with degree of dissociation.",
+          "reasons": [
+            "Mobile charge requires dissociation.",
+            "Weak and strong solutions can be distinguished at matched preparation."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "Independent evidence of nearly complete dissociation would make total concentration an adequate starting point."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Conjugate-pair focus",
+      "question": "Should a proton transfer be taught through the acid donor or the paired donor and acceptor?",
+      "why": "A focus on just one participant can obscure reaction direction in a different medium.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Donor first",
+          "gloss": "identify the proton source first",
+          "definition": "Identify the proton source first.",
+          "reasons": [
+            "It anchors conjugate-base identification.",
+            "Simple examples can be compared rapidly."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "Similar donors behaving differently with new partners would require the paired view."
+        },
+        {
+          "name": "Pair first",
+          "gloss": "trace both conjugate acid-base pairs",
+          "definition": "Trace both conjugate acid-base pairs.",
+          "reasons": [
+            "The role of each partner is explicit.",
+            "It prevents absolute labels from hiding reaction context."
+          ],
+          "refs": [
+            "C112",
+            "C141"
+          ],
+          "move": "A single unrepeated example with fixed acceptor would allow donor-first shorthand."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Cell bookkeeping",
+      "question": "Should a cell diagram begin with electron flow or ionic charge balance?",
+      "why": "Both are required for an electrical circuit but expose different misconceptions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Electron flow",
+          "gloss": "trace the external electronic path first",
+          "definition": "Trace the external electronic path first.",
+          "reasons": [
+            "The oxidizing and reducing sites are easy to label.",
+            "Polarity can be linked to measured voltage."
+          ],
+          "refs": [
+            "C172"
+          ],
+          "move": "An interruption explained by charge buildup would motivate starting with ion motion."
+        },
+        {
+          "name": "Ionic balance",
+          "gloss": "trace compensation inside the cell first",
+          "definition": "Trace compensation inside the cell first.",
+          "reasons": [
+            "Charge accumulation explains why current would stop.",
+            "Ions in the connection are visibly distinct from external electrons."
+          ],
+          "refs": [
+            "C172"
+          ],
+          "move": "A problem only about identifying electrode reactions could begin with electrons."
+        }
+      ]
+    },
+    {
+      "category": "Solutions and charge",
+      "name": "Voltage interpretation",
+      "question": "Should a measured cell voltage be treated first as an energy indicator or a diagnostic of conditions?",
+      "why": "A voltage observation can support thermodynamic inference or surface experimental deviations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Energy interpretation",
+          "gloss": "lead with the relation between potential and driving force",
+          "definition": "Lead with the relation between potential and driving force.",
+          "reasons": [
+            "Electrical work becomes interpretable.",
+            "Sign indicates favored operating direction under stated conditions."
+          ],
+          "refs": [
+            "C172"
+          ],
+          "move": "A disagreement with composition-predicted voltage would motivate diagnostics."
+        },
+        {
+          "name": "Condition diagnostic",
+          "gloss": "investigate concentration and setup before interpretation",
+          "definition": "Investigate concentration and setup before interpretation.",
+          "reasons": [
+            "A faulty reference or contact can distort the result.",
+            "Condition changes can alter the expected potential."
+          ],
+          "refs": [
+            "C172"
+          ],
+          "move": "Stable independent measurements under specified conditions would warrant energy interpretation."
+        }
+      ]
+    },
+    {
+      "category": "Molecular families",
+      "name": "Organic grouping",
+      "question": "Should an introductory comparison group hydrocarbons by a carbon skeleton or a bond class?",
+      "why": "Skeleton arrangement and bond pattern both matter for one chemical family.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Skeleton grouping",
+          "gloss": "compare chains rings and branches",
+          "definition": "Compare chains rings and branches.",
+          "reasons": [
+            "Isomeric differences remain visible.",
+            "Shape changes can inform property trends."
+          ],
+          "refs": [
+            "C201"
+          ],
+          "move": "A common reaction across several skeletons would justify bond-led grouping."
+        },
+        {
+          "name": "Bond grouping",
+          "gloss": "compare saturation and carbon bond patterns",
+          "definition": "Compare saturation and carbon bond patterns.",
+          "reasons": [
+            "The classification anticipates characteristic transformations.",
+            "Electronic similarities can cut across skeletons."
+          ],
+          "refs": [
+            "C201"
+          ],
+          "move": "Systematic differences within a bond class would motivate skeleton-specific treatment."
+        }
+      ]
+    },
+    {
+      "category": "Molecular families",
+      "name": "Aromatic representation",
+      "question": "Should a first aromatic drawing use alternating bonds or a delocalized notation?",
+      "why": "Conventions trade explicit atom-level bond bookkeeping against useful warnings about literal interpretation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Alternating drawing",
+          "gloss": "use a conventional localized diagram with a caveat",
+          "definition": "Use a conventional localized diagram with a caveat.",
+          "reasons": [
+            "Connectivity stays visible.",
+            "Electron-accounting conventions are straightforward."
+          ],
+          "refs": [
+            "C201"
+          ],
+          "move": "Students inferring fixed alternating lengths would benefit from delocalized notation."
+        },
+        {
+          "name": "Delocalized drawing",
+          "gloss": "foreground shared electronic structure",
+          "definition": "Foreground shared electronic structure.",
+          "reasons": [
+            "Equivalent bond character becomes intuitive.",
+            "It avoids reifying a single contributing drawing."
+          ],
+          "refs": [
+            "C201"
+          ],
+          "move": "An electron-counting task needing explicit notation could supplement it with alternating forms."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Waste prevention",
+      "question": "Should an early redesign prioritize preventing waste or recovering material already generated?",
+      "why": "Intervention timing changes both resource use and audit points.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Prevention",
+          "gloss": "reduce waste formation at the source",
+          "definition": "Reduce waste formation at the source.",
+          "reasons": [
+            "Treatment burdens can disappear with the waste stream.",
+            "Less purchased material may be lost."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Poor yield or hazardous substitutes would justify reconsidering the design."
+        },
+        {
+          "name": "Recovery",
+          "gloss": "reuse recoverable material downstream",
+          "definition": "Reuse recoverable material downstream.",
+          "reasons": [
+            "Existing capacity can improve without immediate redesign.",
+            "Valuable material can be brought back into inventory."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "A recovery loop with large energy burdens would favor prevention."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Feedstock decision",
+      "question": "Should an environmental comparison prioritize feedstock renewability or documented life-cycle burdens?",
+      "why": "The origin of carbon and the resulting environmental profile are distinct questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Renewability emphasis",
+          "gloss": "prioritize replenishable resource origins",
+          "definition": "Prioritize replenishable resource origins.",
+          "reasons": [
+            "Dependence on depleted reserves can fall.",
+            "Biogenic routes can support new supply networks."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence of damaging land-use or water effects would shift emphasis to system burdens."
+        },
+        {
+          "name": "Life-cycle emphasis",
+          "gloss": "compare actual burdens across stages",
+          "definition": "Compare actual burdens across stages.",
+          "reasons": [
+            "Renewable origin alone cannot settle trade-offs.",
+            "Boundaries reveal burden shifting."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Equivalent life-cycle results and a resource-security objective would favor renewability."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Endpoint design",
+      "question": "Should an environmental design seek functional persistence or planned degradation?",
+      "why": "Persistence helps some durable uses yet creates risk after disposal.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Functional persistence",
+          "gloss": "favor durability for the defined use period",
+          "definition": "Favor durability for the defined use period.",
+          "reasons": [
+            "Replacement demand can be reduced.",
+            "Stable performance reduces unintended releases during use."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence of persistent harmful end-of-life residues would justify redesigned degradation."
+        },
+        {
+          "name": "Planned degradation",
+          "gloss": "design disappearance under specified post-use conditions",
+          "definition": "Design disappearance under specified post-use conditions.",
+          "reasons": [
+            "Long-term accumulation can decline.",
+            "Disposal chemistry can be evaluated in advance."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence of hazardous degradation products or premature failure would demand another design."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Solvent evaluation",
+      "question": "Should a solvent choice lead with performance and containment or intrinsic hazard reduction?",
+      "why": "Solvents can create burden through properties, quantity and use conditions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Performance and containment",
+          "gloss": "lead with functional efficiency under controlled use",
+          "definition": "Lead with functional efficiency under controlled use.",
+          "reasons": [
+            "Efficient recovery may limit material loss.",
+            "Validated performance can avoid scrap."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence that routine controls fail would prioritize intrinsic changes."
+        },
+        {
+          "name": "Intrinsic hazard",
+          "gloss": "favor safer solvent properties or fewer auxiliaries",
+          "definition": "Favor safer solvent properties or fewer auxiliaries.",
+          "reasons": [
+            "The design depends less on perfect operating controls.",
+            "Workers and downstream handlers can benefit."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence of much greater system-wide burden from the substitute would warrant re-evaluation."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Real-time analysis",
+      "question": "Should hazard monitoring detect deviations during processing or audit final product first?",
+      "why": "The two intervention points serve different safety and quality objectives.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "In-process monitoring",
+          "gloss": "measure departures while correction remains possible",
+          "definition": "Measure departures while correction remains possible.",
+          "reasons": [
+            "Prevention benefits from earlier signals.",
+            "Deviation histories reveal precursors."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Frequent unreliable alarms without valid process linkage would require better indicators."
+        },
+        {
+          "name": "Final audit",
+          "gloss": "test delivered material against meaningful criteria",
+          "definition": "Test delivered material against meaningful criteria.",
+          "reasons": [
+            "Independent acceptance tests can detect model omissions.",
+            "Product results are comparable between facilities."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "A hazard arising before final sampling would justify earlier monitoring."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Material efficiency",
+      "question": "Should efficiency be judged by incorporation or by total material burden?",
+      "why": "Atom incorporation omits many inputs that a practical accounting can capture.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Atom incorporation",
+          "gloss": "assess how reactant atoms enter the product",
+          "definition": "Assess how reactant atoms enter the product.",
+          "reasons": [
+            "It exposes waste encoded in a reaction concept.",
+            "It supports early comparison without detailed plant data."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Large differences in auxiliary use would favor a process-level metric."
+        },
+        {
+          "name": "Process inventory",
+          "gloss": "count all relevant material inputs and outputs",
+          "definition": "Count all relevant material inputs and outputs.",
+          "reasons": [
+            "Auxiliaries can dominate practical waste.",
+            "The accounting shows recovery assumptions."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "A very early option screen lacking process data would make atom efficiency useful."
+        }
+      ]
+    },
+    {
+      "category": "Design and stewardship",
+      "name": "Tradeoffs in catalyst selection",
+      "question": "Should a design credit selectivity gains immediately or wait for a broader burden comparison?",
+      "why": "Selectivity can reduce waste even while catalyst sourcing or recovery creates burdens.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Selectivity credit",
+          "gloss": "score reduced byproducts at the process step",
+          "definition": "Score reduced byproducts at the process step.",
+          "reasons": [
+            "Cleaner product streams can lower purification burdens.",
+            "The improvement is visible in observed distributions."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Evidence of a costly unrecoverable catalyst would demand broader accounting."
+        },
+        {
+          "name": "Broader burden",
+          "gloss": "compare sourcing recovery and disposal before crediting design",
+          "definition": "Compare sourcing recovery and disposal before crediting design.",
+          "reasons": [
+            "Rare inputs can move costs elsewhere.",
+            "A full boundary captures purification and reuse."
+          ],
+          "refs": [
+            "EPA"
+          ],
+          "move": "Documented recoverability with modest sourcing burdens would support giving selectivity more weight."
+        }
+      ]
+    }
+  ],
+  "gaps": "Surface chemistry, polymer molecular-weight distributions, electroanalytical calibration, symmetry beyond geometry, heterogeneous solid kinetics and specialist analytical chemistry need dedicated extension. Null positions record no authored preference. The environmental choices require local life-cycle boundaries; sterically related claims are outside the map unless supported by a stated observable."
+}

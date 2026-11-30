@@ -1,0 +1,3283 @@
+{
+  "name": "Theoricapades",
+  "domain": "Pure and theoretical mathematics",
+  "meter": "commitment",
+  "about": "Compare ways mathematicians choose proof methods, axioms, representations, topologies and combinatorial constructions.",
+  "stance": "Commitment measures a reasoned methodological preference. A position is a choice of proof strategy or mathematical setting. The validity of a derivation under explicit assumptions remains an independently checkable matter.",
+  "activity": false,
+  "sources": {
+    "HAM": {
+      "citation": "Richard Hammack (2018), Book of Proof, 3rd ed., sections on proof and counting",
+      "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+      "access": "Full-text sections consulted",
+      "note": "Implication, induction, existence, relations and finite counting; author decisions about presentation are synthesis."
+    },
+    "SET": {
+      "citation": "Stanford Encyclopedia of Philosophy, Set Theory",
+      "url": "https://plato.stanford.edu/entries/set-theory/",
+      "access": "Full-text sections consulted",
+      "note": "Axiomatization, models, relative consistency and independence."
+    },
+    "INT": {
+      "citation": "Stanford Encyclopedia of Philosophy, Intuitionistic Logic",
+      "url": "https://plato.stanford.edu/entries/logic-intuitionistic/",
+      "access": "Full-text sections consulted",
+      "note": "Constructive meaning, contrast with classical reasoning and formal semantics."
+    },
+    "INC": {
+      "citation": "Stanford Encyclopedia of Philosophy, Gödel’s Incompleteness Theorems",
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "access": "Full-text sections consulted",
+      "note": "Formal provability, arithmetization, consistency and limitations on suitably expressive effective systems."
+    },
+    "CH": {
+      "citation": "Stanford Encyclopedia of Philosophy, The Axiom of Choice",
+      "url": "https://plato.stanford.edu/entries/axiom-choice/",
+      "access": "Full-text sections consulted",
+      "note": "Choice principles, consequences and weaker formulations."
+    },
+    "CAT": {
+      "citation": "Stanford Encyclopedia of Philosophy, Category Theory",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "access": "Full-text sections consulted",
+      "note": "Mappings, universal properties, equivalence and structural abstractions."
+    },
+    "ALG": {
+      "citation": "Thomas W. Judson, Abstract Algebra: Theory and Applications, LibreTexts online edition",
+      "url": "https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra:_Theory_and_Applications_(Judson)",
+      "access": "Book contents and section excerpts consulted",
+      "note": "Groups, quotients, homomorphisms, structure and classification."
+    },
+    "ANA": {
+      "citation": "Jiří Lebl, Basic Analysis I: Introduction to Real Analysis",
+      "url": "https://www.jirka.org/ra/realanal.pdf",
+      "access": "Full-text sections consulted",
+      "note": "Completeness of the real numbers, continuity and sequences; full-text excerpts and chapter contents."
+    },
+    "TOP": {
+      "citation": "Eric W. Weisstein, Topological Space, MathWorld",
+      "url": "https://mathworld.wolfram.com/TopologicalSpace.html",
+      "access": "Full reference entry text consulted",
+      "note": "Open-set axioms and distinctions from metric definitions; general extensions are independent synthesis."
+    },
+    "LEV": {
+      "citation": "Oscar Levin (2019), Discrete Mathematics: An Open Introduction, 3rd ed., §4.1",
+      "url": "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html",
+      "access": "Full-text sections consulted",
+      "note": "Graph basics and representation, in conjunction with separate proof and counting sources."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Witness Constructor",
+      "kind": "archetype",
+      "about": "Ideal type seeking objects and extraction over bare existence.",
+      "voice": "I want the argument to give me something I can use in the next proof.",
+      "open": 77,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ]
+      ],
+      "receptive": "Accepts classical discovery as a route toward a constructive statement.",
+      "closed": "Rejects calling a bare nonconstructive existence proof a ready algorithm.",
+      "emblem": "M4 12h12m-4-4 4 4-4 4M6 7v10M19 9v6",
+      "openings": [
+        77,
+        87,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        69,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77
+      ]
+    },
+    {
+      "name": "Structural Unifier",
+      "kind": "archetype",
+      "about": "Ideal type seeking invariant accounts through maps and universal properties.",
+      "voice": "When a proof survives every presentation, I ask what structure it really uses.",
+      "open": 73,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ]
+      ],
+      "receptive": "Welcomes a coordinate realization when it supplies otherwise missing witnesses.",
+      "closed": "Rejects additional distinctions based only on a chosen presentation.",
+      "emblem": "M4 4h16v16H4zM4 4l16 16M4 20 20 4M12 4v16",
+      "openings": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        79,
+        73,
+        73,
+        60,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ]
+    },
+    {
+      "name": "Axiom Minimalist",
+      "kind": "archetype",
+      "about": "Ideal type tracking the exact strength of assumptions behind theorems.",
+      "voice": "I want each proof to state what it owes to the foundations.",
+      "open": 80,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Accepts a strong axiom when its consequence is explicit.",
+      "closed": "Declines an argument that calls an independent proposition an established theorem without naming its axioms.",
+      "emblem": "M5 19l7-14 7 14H5zm7-9v5",
+      "openings": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        89,
+        77,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    {
+      "name": "Analytic Estimator",
+      "kind": "archetype",
+      "about": "Ideal type favoring quantitative control and explicit hypotheses.",
+      "voice": "I look for the norm, the error bound and the hypothesis that keeps each limit legal.",
+      "open": 72,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Accepts a weaker topology if the target map is continuous there.",
+      "closed": "Rejects exchanging limits under pointwise convergence without sufficient hypotheses.",
+      "emblem": "M4 18h16M4 18V6m0 12q7-12 16-10M6 15q8-5 14-5",
+      "openings": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        61,
+        72,
+        72,
+        72,
+        89,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "name": "Combinatorial Builder",
+      "kind": "archetype",
+      "about": "Ideal type seeing instances, bijections and invariants through finite structure.",
+      "voice": "I look for a pairing, a witness or a recursion I can inspect on examples.",
+      "open": 75,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Welcomes algebraic representations when they capture the combinatorial mechanism.",
+      "closed": "Rejects a greedy choice absent a justified extension or exchange property.",
+      "emblem": "M5 5h4v4H5zM15 5h4v4h-4zM5 15h4v4H5zM15 15h4v4h-4zM9 7h6M7 9v6m10-6v6M9 17h6",
+      "openings": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        88,
+        75,
+        75,
+        75,
+        63,
+        75,
+        75,
+        75
+      ]
+    },
+    {
+      "name": "Classical Model Explorer",
+      "kind": "archetype",
+      "about": "Ideal type comfortable with richer classical foundations and contrasting interpretations.",
+      "voice": "I am willing to compare whole structures and see which claims survive.",
+      "open": 71,
+      "ratings": [
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Accepts weaker systems when they clarify the reason a theorem holds.",
+      "closed": "Rejects conflating semantic validity, derivability and independent truth in arithmetic.",
+      "emblem": "M4 19h16M5 19V5h14v14M9 9h6v6H9z",
+      "openings": [
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        60,
+        79,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71
+      ]
+    },
+    {
+      "name": "Uma Checking a Limit Argument",
+      "kind": "sample",
+      "about": "Fictional student who finds a moving peak contradicting an attempted uniform conclusion.",
+      "voice": "I will specify the mode of convergence and check the exact limit operation.",
+      "open": 88,
+      "ratings": [
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ]
+      ],
+      "receptive": "Welcomes compactness when its hypotheses are documented.",
+      "closed": "Rejects moving from local behavior to a uniform claim without a bound.",
+      "emblem": "M4 19h16M4 19V5m2 12 4-2 2-8 2 8 4 2",
+      "openings": [
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        64,
+        88,
+        93,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "name": "Yaron Moving Between Algebra Texts",
+      "kind": "sample",
+      "about": "Fictional reader reconciling a coordinate construction with an invariant characterization.",
+      "voice": "I will compute an example and then identify the mapping property shared by both presentations.",
+      "open": 83,
+      "ratings": [
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          -30,
+          88
+        ],
+        [
+          -30,
+          88
+        ]
+      ],
+      "receptive": "Welcomes an explicit realization to check the abstract characterization.",
+      "closed": "Declines claims of uniqueness without stating the equivalence relation.",
+      "emblem": "M4 6l5-2 3 5-3 5-5-2zM12 9l4-3 4 4-2 6-6-2z",
+      "openings": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        94,
+        83,
+        83,
+        65,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "category": "Proof and discovery",
+      "name": "Proof route",
+      "question": "Should a theorem first be attacked directly or through a contrapositive?",
+      "why": "Equivalent statements can expose disjoint sets of useful hypotheses.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Direct route",
+          "gloss": "derive the conclusion from its hypotheses",
+          "definition": "Derive the conclusion from its hypotheses.",
+          "reasons": [
+            "Constructions stay visible.",
+            "Intermediate lemmas can be reused."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A conclusion with an opaque positive form but exploitable negation would favor contraposition."
+        },
+        {
+          "name": "Contrapositive route",
+          "gloss": "show that the negated conclusion defeats a hypothesis",
+          "definition": "Show that the negated conclusion defeats a hypothesis.",
+          "reasons": [
+            "Negative claims can expose structure.",
+            "Impossible cases may be simpler to characterize."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A direct construction giving useful witnesses would change priorities."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Existence proof",
+      "question": "Should an existence claim seek an explicit witness or use a nonconstructive argument?",
+      "why": "Existence, construction and witness complexity have distinct mathematical implications.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Constructive witness",
+          "gloss": "produce or define an object with the required property",
+          "definition": "Produce or define an object with the required property.",
+          "reasons": [
+            "The object can support further deductions.",
+            "Dependencies remain visible."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A compelling theorem with unavoidable witness complexity would motivate nonconstructive exploration."
+        },
+        {
+          "name": "Nonconstructive existence",
+          "gloss": "prove existence without constructing the object",
+          "definition": "Prove existence without constructing the object.",
+          "reasons": [
+            "Global arguments can bypass irrelevant detail.",
+            "Claims can be known before algorithms are available."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A downstream need to compute the object would favor construction."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Proof by induction",
+      "question": "Should recurring structure be handled by induction on size or by a direct decomposition?",
+      "why": "A recurrence may mirror the object or add an unnecessary proof layer.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Induction",
+          "gloss": "use a base case and controlled hereditary step",
+          "definition": "Use a base case and controlled hereditary step.",
+          "reasons": [
+            "Recursive dependence is explicit.",
+            "The step can be reused for related forms."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A direct bijection that explains the recurrence would warrant it."
+        },
+        {
+          "name": "Decomposition",
+          "gloss": "partition or match objects directly",
+          "definition": "Partition or match objects directly.",
+          "reasons": [
+            "A proof can reveal why the answer has its form.",
+            "No hidden induction parameter is required."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "Failure to keep the parts invariant would favor induction."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Counterexample strategy",
+      "question": "Should a conjecture be challenged first with boundary cases or generic model selection?",
+      "why": "Boundary cases and widespread failures provide different information about missed conditions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Boundary cases",
+          "gloss": "inspect degeneracies and minima before typical cases",
+          "definition": "Inspect degeneracies and minima before typical cases.",
+          "reasons": [
+            "Hidden assumptions can fail immediately.",
+            "Small counterexamples are easy to communicate."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A robust boundary check alongside known interior failure would change the search."
+        },
+        {
+          "name": "Generic models",
+          "gloss": "test varied well-formed members of the intended class",
+          "definition": "Test varied well-formed members of the intended class.",
+          "reasons": [
+            "Structural rather than degenerate failures become visible.",
+            "Repeated deviations suggest revised scope."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "An unexplained exceptional case would warrant a boundary audit."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Lemma granularity",
+      "question": "Should a proof be organized around reusable lemmas or a single tightly local chain?",
+      "why": "Modularity and reading overhead pull in opposite directions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Reusable lemmas",
+          "gloss": "separate results that support multiple arguments",
+          "definition": "Separate results that support multiple arguments.",
+          "reasons": [
+            "Assumptions and outputs can be independently checked.",
+            "New theorems can reuse the work."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A lemma whose statement is harder than its sole application would favor local exposition."
+        },
+        {
+          "name": "Local chain",
+          "gloss": "keep a short derivation inside the theorem",
+          "definition": "Keep a short derivation inside the theorem.",
+          "reasons": [
+            "Context stays available.",
+            "Unused generality is avoided."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A second independent use of the step would favor extraction."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Equality method",
+      "question": "Should an identity be shown by formal manipulation or by establishing that both expressions count the same objects?",
+      "why": "Algebraic compression and structural explanation can diverge.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Symbolic identity",
+          "gloss": "derive equivalence by allowed transformations",
+          "definition": "Derive equivalence by allowed transformations.",
+          "reasons": [
+            "The method can generalize to non-integer parameters.",
+            "Each algebraic step can be checked."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A transparent common object explaining terms individually would favor counting."
+        },
+        {
+          "name": "Counting identity",
+          "gloss": "identify two descriptions of a finite collection",
+          "definition": "Identify two descriptions of a finite collection.",
+          "reasons": [
+            "Coefficients can acquire a direct interpretation.",
+            "The object may reveal generalizations."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "Terms with no stable counting interpretation would favor algebra."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Equivalence strategy",
+      "question": "Should an equivalence use two implications or an explicit shared invariant?",
+      "why": "Either direction may help identify what is genuinely common.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Two implications",
+          "gloss": "prove both directions separately",
+          "definition": "Prove both directions separately.",
+          "reasons": [
+            "Asymmetric hypotheses become visible.",
+            "Logical dependencies are auditable."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "The same argument duplicating structure in each direction would favor an invariant."
+        },
+        {
+          "name": "Shared invariant",
+          "gloss": "characterize both sides through one criterion",
+          "definition": "Characterize both sides through one criterion.",
+          "reasons": [
+            "The equivalence can transfer to new objects.",
+            "Compression can improve understanding."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "An invariant requiring the equivalence itself to be justified would favor separate proofs."
+        }
+      ]
+    },
+    {
+      "category": "Proof and discovery",
+      "name": "Formalization target",
+      "question": "Should a first proof prioritize formal checkability or expert-readable explanation?",
+      "why": "A complete formal trace and a meaningful exposition answer different review needs.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Formal trace",
+          "gloss": "make dependencies machine-checkable or mechanically clear",
+          "definition": "Make dependencies machine-checkable or mechanically clear.",
+          "reasons": [
+            "Hidden assumptions cannot pass as easily.",
+            "Downstream reuse has precise prerequisites."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A formally valid proof readers consistently misinterpret would warrant explanation."
+        },
+        {
+          "name": "Expert exposition",
+          "gloss": "make the reason and key estimate legible first",
+          "definition": "Make the reason and key estimate legible first.",
+          "reasons": [
+            "Reviewers can see the mechanism.",
+            "The proof can stimulate new questions."
+          ],
+          "refs": [
+            "HAM"
+          ],
+          "move": "A recurring serious hidden premise would favor stricter formalization."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Logic choice",
+      "question": "Should a development use classical reasoning or preserve constructive content throughout?",
+      "why": "Logical rules affect which existential conclusions yield usable witnesses.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Classical logic",
+          "gloss": "allow unrestricted excluded middle",
+          "definition": "Allow unrestricted excluded middle.",
+          "reasons": [
+            "Standard equivalences are available.",
+            "Proofs often remain short."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "An application requiring verifiable witnesses would motivate constructive reformulation."
+        },
+        {
+          "name": "Constructive logic",
+          "gloss": "use proof rules supporting explicit meaning of existence",
+          "definition": "Use proof rules supporting explicit meaning of existence.",
+          "reasons": [
+            "Witness extraction can be easier.",
+            "Use of undecided propositions remains visible."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A compelling context where witness information cannot matter would favor classical convenience."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Choice principles",
+      "question": "Should an infinite construction use full choice or isolate a weaker principle?",
+      "why": "A proof can conceal the strength of the assumptions used to select objects.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Full choice",
+          "gloss": "allow the general selector axiom",
+          "definition": "Allow the general selector axiom.",
+          "reasons": [
+            "Many independently useful theorems compose smoothly.",
+            "Standard constructions need less axiom bookkeeping."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Dependence critical to a foundational question would warrant a weaker analysis."
+        },
+        {
+          "name": "Choice minimization",
+          "gloss": "identify only the selection strength required",
+          "definition": "Identify only the selection strength required.",
+          "reasons": [
+            "Constructive and weaker models retain relevance.",
+            "Equivalence to stronger statements becomes testable."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Repeated complex bookkeeping with no hypothesis-sensitive consequence would favor the conventional axiom."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Independence response",
+      "question": "Should an independent statement prompt a new axiom or comparison of models?",
+      "why": "Independence can motivate settling a convention or mapping its relative consequences.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Axiom candidate",
+          "gloss": "evaluate extension by a well-motivated principle",
+          "definition": "Evaluate extension by a well-motivated principle.",
+          "reasons": [
+            "New results may organize a fragmented theory.",
+            "Productive links can provide mathematical evidence for the choice."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A rival extension with equally strong structure would favor model comparison."
+        },
+        {
+          "name": "Model comparison",
+          "gloss": "catalog what changes across admissible extensions",
+          "definition": "Catalog what changes across admissible extensions.",
+          "reasons": [
+            "Dependencies are explicit.",
+            "Rival perspectives remain available."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Unique explanatory successes from a proposed extension would motivate studying it as a principle."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Consistency evidence",
+      "question": "Should foundational confidence emphasize relative consistency or concrete interpretations?",
+      "why": "The kind of justification depends on what one is willing to assume in a metatheory.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Relative consistency",
+          "gloss": "compare contradiction risks across explicit systems",
+          "definition": "Compare contradiction risks across explicit systems.",
+          "reasons": [
+            "Assumptions are retained in the claim.",
+            "Relative strengths can be ordered."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A constructive interpretation that explains intended structures would add evidence."
+        },
+        {
+          "name": "Concrete interpretation",
+          "gloss": "realize symbols in a background structure",
+          "definition": "Realize symbols in a background structure.",
+          "reasons": [
+            "The proof gains semantic content.",
+            "Unexpected axioms can be tested there."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A background requiring stronger unacknowledged principles would favor relative formulation."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Axiomatization scale",
+      "question": "Should an exposition lead with a minimal axiom set or redundant but intelligible principles?",
+      "why": "Axioms used in work may be logically redundant but cognitively helpful.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Minimal basis",
+          "gloss": "remove consequences from the axioms",
+          "definition": "Remove consequences from the axioms.",
+          "reasons": [
+            "Independence questions are easier to formulate.",
+            "Deductive dependencies remain visible."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Frequent opaque derivations of natural laws would favor some redundancy in teaching."
+        },
+        {
+          "name": "Intelligible basis",
+          "gloss": "state useful equivalent postulates explicitly",
+          "definition": "State useful equivalent postulates explicitly.",
+          "reasons": [
+            "Readers see customary operations early.",
+            "Specialized derivations need less unpacking."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Inconsistent alternatives or accidental strengthening would favor a minimal basis."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Formal systems and truth",
+      "question": "Should a foundational introduction emphasize derivability or validity in structures?",
+      "why": "Syntactic and semantic criteria are distinct even when completeness connects them.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Derivability first",
+          "gloss": "organize judgments around formal proof rules",
+          "definition": "Organize judgments around formal proof rules.",
+          "reasons": [
+            "Finite proof checking is explicit.",
+            "Changes in rules can be analyzed."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A question about countermodels would favor starting with semantics."
+        },
+        {
+          "name": "Validity first",
+          "gloss": "organize judgments around satisfaction in interpretations",
+          "definition": "Organize judgments around satisfaction in interpretations.",
+          "reasons": [
+            "A countermodel can refute consequence cleanly.",
+            "Classes of structures expose shared theory."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A question about which premises a derivation uses would favor proof syntax."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Infinity treatment",
+      "question": "Should an argument stress completed infinite totalities or finite approximations?",
+      "why": "The first approach claims whole objects while the second may yield uniform bounds or witnesses.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Infinite totality",
+          "gloss": "reason with completed infinite structures",
+          "definition": "Reason with completed infinite structures.",
+          "reasons": [
+            "Uniform structure can be expressed with one object.",
+            "Existence results fit common systems."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Constructive dependence on arbitrary totalities would warrant finite approximations."
+        },
+        {
+          "name": "Finite approximation",
+          "gloss": "build finite stages with explicit limiting requirements",
+          "definition": "Build finite stages with explicit limiting requirements.",
+          "reasons": [
+            "Error or witness dependence can be tracked.",
+            "Computations may be feasible at each stage."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A compactness result requiring no useful constructive parameters would favor a completed view."
+        }
+      ]
+    },
+    {
+      "category": "Foundations and logic",
+      "name": "Foundational portability",
+      "question": "Should a development be optimized for its home axiom system or translated across foundations?",
+      "why": "Translation can reveal hidden strength at a cost in presentation and labor.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Home-system proof",
+          "gloss": "develop results efficiently under explicit assumptions",
+          "definition": "Develop results efficiently under explicit assumptions.",
+          "reasons": [
+            "Standard lemmas remain available.",
+            "The main mathematical idea stays readable."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "Unexpected dependence on controversial axioms would motivate translations."
+        },
+        {
+          "name": "Cross-foundation proof",
+          "gloss": "compare what survives in other systems",
+          "definition": "Compare what survives in other systems.",
+          "reasons": [
+            "Consistency and strength distinctions are visible.",
+            "Results can be reused by different communities."
+          ],
+          "refs": [
+            "SET",
+            "INT",
+            "INC",
+            "CH"
+          ],
+          "move": "A demonstrably routine translation with no conceptual impact would lower the priority."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Classification method",
+      "question": "Should classification lead with normal forms or complete invariants?",
+      "why": "An invariant can decide equivalence without constructing a representative.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Normal form",
+          "gloss": "choose canonical representatives",
+          "definition": "Choose canonical representatives.",
+          "reasons": [
+            "Comparison can become explicit computation.",
+            "The form can support further construction."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Canonical forms that are costly or basis-sensitive would favor invariants."
+        },
+        {
+          "name": "Complete invariant",
+          "gloss": "assign a distinguishing property or tuple",
+          "definition": "Assign a distinguishing property or tuple.",
+          "reasons": [
+            "Structure shared across presentations remains visible.",
+            "Comparisons may avoid constructing representatives."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "An invariant unable to recover a required representative would favor normal forms."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Structures and maps",
+      "question": "Should the account begin with elements and operations or with maps between objects?",
+      "why": "Element-level witnesses and morphisms support different abstractions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Elements and operations",
+          "gloss": "inspect what members do under operations",
+          "definition": "Inspect what members do under operations.",
+          "reasons": [
+            "Calculations provide test cases.",
+            "Generators can explain behavior concretely."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Repeated proofs independent of internal representation would favor map-first treatment."
+        },
+        {
+          "name": "Maps first",
+          "gloss": "use structure-preserving transformations to compare objects",
+          "definition": "Use structure-preserving transformations to compare objects.",
+          "reasons": [
+            "Equivalence of presentations becomes transparent.",
+            "Constructions can be characterized uniformly."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "An essential witness invisible at the map level would favor element arguments."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Universal description",
+      "question": "Should a familiar construction be defined by coordinates or by a universal property?",
+      "why": "The two routes have different benefits when uniqueness or computation matters.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Coordinate construction",
+          "gloss": "give an explicit realization",
+          "definition": "Give an explicit realization.",
+          "reasons": [
+            "Existence can be checked directly.",
+            "Examples are computable."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Repeated changes of coordinates obscuring equivalence would motivate a universal description."
+        },
+        {
+          "name": "Universal property",
+          "gloss": "characterize the object by maps it admits",
+          "definition": "Characterize the object by maps it admits.",
+          "reasons": [
+            "Uniqueness has explicit scope.",
+            "Many constructions share an argument pattern."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "A needed numerical representation would justify adding coordinates."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Quotient use",
+      "question": "Should one identify equivalent objects early or preserve representatives with an equivalence record?",
+      "why": "Quotienting simplifies algebra but can discard useful witness information.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Early quotient",
+          "gloss": "work directly with equivalence classes",
+          "definition": "Work directly with equivalence classes.",
+          "reasons": [
+            "Irrelevant distinctions disappear.",
+            "Induced structure is easier to state."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Failure of an operation to descend would require representative-level analysis."
+        },
+        {
+          "name": "Representative record",
+          "gloss": "retain presentations and maps relating them",
+          "definition": "Retain presentations and maps relating them.",
+          "reasons": [
+            "Witnesses and algorithms remain accessible.",
+            "Well-definedness can be examined before identification."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "An invariant treatment requiring repeated bookkeeping would favor early quotienting."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Generality scale",
+      "question": "Should a theorem be proved in the most general known category or a setting close to its motivating examples?",
+      "why": "A proof can gain reach without gaining explanatory value for a given audience.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "General proof",
+          "gloss": "abstract to the weakest useful structural assumptions",
+          "definition": "Abstract to the weakest useful structural assumptions.",
+          "reasons": [
+            "Reuse can be immediate.",
+            "Accidental hypotheses become visible."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "A general proof hiding a simple specialized invariant would favor a parallel concrete proof."
+        },
+        {
+          "name": "Focused proof",
+          "gloss": "prove the theorem first in its natural motivating setting",
+          "definition": "Prove the theorem first in its natural motivating setting.",
+          "reasons": [
+            "Constructions are easier to read.",
+            "Technical overhead stays lower."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Multiple new applications repeating the same argument would justify abstraction."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Equivalence criterion",
+      "question": "Should models be compared by strict isomorphism or a weaker categorical equivalence?",
+      "why": "Strict identity of presentations can obscure an intended sameness of structure.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Isomorphism criterion",
+          "gloss": "require a structure-preserving inverse exactly",
+          "definition": "Require a structure-preserving inverse exactly.",
+          "reasons": [
+            "Equalities are easy to track.",
+            "Computer representations can distinguish cases."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "A proof depending on arbitrary implementation choices would favor weaker equivalence."
+        },
+        {
+          "name": "Categorical equivalence",
+          "gloss": "preserve relevant structure up to coherent isomorphism",
+          "definition": "Preserve relevant structure up to coherent isomorphism.",
+          "reasons": [
+            "Inessential copies are collapsed.",
+            "Relationships among presentations become clear."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "A deployment needing strict equalities for composition would warrant stricter data."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Symmetry evidence",
+      "question": "Should symmetry be revealed by explicit group action or by invariants under anticipated transformations?",
+      "why": "Action and invariant choices highlight different mathematical mechanisms.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Action first",
+          "gloss": "identify how transformations act on the objects",
+          "definition": "Identify how transformations act on the objects.",
+          "reasons": [
+            "Orbits and stabilizers become available.",
+            "Different actions can be distinguished."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "An invariant detecting hidden symmetry unanticipated by the chosen action would matter."
+        },
+        {
+          "name": "Invariants first",
+          "gloss": "look for quantities preserved across representations",
+          "definition": "Look for quantities preserved across representations.",
+          "reasons": [
+            "Classification can proceed without choosing coordinates.",
+            "Different candidate actions can be tested."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "A preserved quantity too weak to distinguish orbit classes would call for action analysis."
+        }
+      ]
+    },
+    {
+      "category": "Algebra and structure",
+      "name": "Generators and relations",
+      "question": "Should a structural proof begin with a presentation or with a faithful realization?",
+      "why": "A presentation compresses abstract data while a realization supports direct verification.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Presentation first",
+          "gloss": "describe generators and constraining relations",
+          "definition": "Describe generators and constraining relations.",
+          "reasons": [
+            "Construction can use a finite vocabulary.",
+            "Maps out can be specified on generators."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Undetected additional relations would warrant a faithful model."
+        },
+        {
+          "name": "Realization first",
+          "gloss": "instantiate the structure inside familiar objects",
+          "definition": "Instantiate the structure inside familiar objects.",
+          "reasons": [
+            "Existence and operations are easy to test.",
+            "Geometric or matrix intuition can guide the proof."
+          ],
+          "refs": [
+            "ALG",
+            "CAT"
+          ],
+          "move": "Repeated calculations hiding the general map condition would favor a presentation."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Convergence mode",
+      "question": "Should a family of functions be analyzed pointwise or uniformly first?",
+      "why": "Interchanging operations can require a stronger mode than pointwise convergence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Pointwise analysis",
+          "gloss": "fix an input and study its sequence",
+          "definition": "Fix an input and study its sequence.",
+          "reasons": [
+            "Local limiting behavior is accessible.",
+            "A counterexample can often be found at one point."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "An integral or derivative claim sensitive to moving peaks would motivate uniform or other stronger control."
+        },
+        {
+          "name": "Uniform analysis",
+          "gloss": "seek a bound that applies across the domain",
+          "definition": "Seek a bound that applies across the domain.",
+          "reasons": [
+            "Limit operations can sometimes be justified globally.",
+            "Worst-case deviations stay visible."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "Persistent boundary layers with sound integral convergence would motivate a weaker relevant mode."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Continuity setting",
+      "question": "Should continuity be expressed through distance or through open sets?",
+      "why": "A metric supports quantitative control while general topologies may lack meaningful distances.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Metric form",
+          "gloss": "express continuity through distance and tolerances",
+          "definition": "Express continuity through distance and tolerances.",
+          "reasons": [
+            "Estimates can yield useful bounds.",
+            "Standard examples have an intuitive geometric meaning."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A space with no natural metric would motivate topological language."
+        },
+        {
+          "name": "Open-set form",
+          "gloss": "express continuity through preservation of open preimages",
+          "definition": "Express continuity through preservation of open preimages.",
+          "reasons": [
+            "The definition transfers between spaces.",
+            "Arbitrary gauge choices are avoided."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A quantitative question requiring a rate of change would favor metric estimates."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Compactness method",
+      "question": "Should compactness be exploited using finite subcovers or convergent subsequences?",
+      "why": "In metric settings both tools apply, but they connect to different proof goals.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Finite subcovers",
+          "gloss": "compress an open cover to a finite one",
+          "definition": "Compress an open cover to a finite one.",
+          "reasons": [
+            "Local conditions can become global.",
+            "The form works in general topological settings."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A tight metric convergence problem would favor subsequences."
+        },
+        {
+          "name": "Subsequence argument",
+          "gloss": "extract convergent subsequences where the setting allows",
+          "definition": "Extract convergent subsequences where the setting allows.",
+          "reasons": [
+            "Sequences arise naturally in optimization.",
+            "Contradiction by bad sequences is transparent."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A nonmetric setting where equivalence fails would favor open-cover reasoning."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Completeness argument",
+      "question": "Should existence be sought through convergence of approximants or through order bounds?",
+      "why": "Limits and supremum arguments expose different structures.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Approximation sequence",
+          "gloss": "construct an approaching sequence with control",
+          "definition": "Construct an approaching sequence with control.",
+          "reasons": [
+            "Error can be studied along the construction.",
+            "Algorithms may follow from the proof."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A suitable sequence impossible without stronger choice would favor an order argument."
+        },
+        {
+          "name": "Order completeness",
+          "gloss": "use a least upper bound or similar order principle",
+          "definition": "Use a least upper bound or similar order principle.",
+          "reasons": [
+            "A candidate can be characterized without a rate.",
+            "Monotonic structure becomes explicit."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A downstream need for explicit approximation would motivate sequential estimates."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Topology choice",
+      "question": "Should a function-space problem use a strong topology or a weaker one supporting compactness?",
+      "why": "A convergence structure should preserve enough information for the target operation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Stronger topology",
+          "gloss": "require richer control in convergence",
+          "definition": "Require richer control in convergence.",
+          "reasons": [
+            "Many operations become easier to justify.",
+            "Errors may be measured in practical terms."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "Nonexistence of compactness under the strong topology would motivate relaxation."
+        },
+        {
+          "name": "Weaker topology",
+          "gloss": "retain only convergence information essential to the result",
+          "definition": "Retain only convergence information essential to the result.",
+          "reasons": [
+            "Compactness or existence may become available.",
+            "Duality can identify suitable tests."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A physically or mathematically necessary observable discontinuous in the weak setting would require more control."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Local to global",
+      "question": "Should a proof proceed through local charts and gluing or start with a global invariant?",
+      "why": "Local regularity and global obstruction can come apart.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local construction",
+          "gloss": "build compatible solutions in neighborhoods",
+          "definition": "Build compatible solutions in neighborhoods.",
+          "reasons": [
+            "Special choices can be simplified locally.",
+            "Failure of compatibility becomes visible."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "An invariant obstructing gluing would justify leading with global analysis."
+        },
+        {
+          "name": "Global invariant",
+          "gloss": "calculate an obstruction or classification before construction",
+          "definition": "Calculate an obstruction or classification before construction.",
+          "reasons": [
+            "Impossible cases can be eliminated early.",
+            "Local pictures need not conceal topology."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "An invariant showing possibility without construction would motivate local work."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Path dependence",
+      "question": "Should a space be studied through paths or open-set separation first?",
+      "why": "Connectedness and path connectedness coincide in some settings and separate in others.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Path emphasis",
+          "gloss": "study continuous routes within the space",
+          "definition": "Study continuous routes within the space.",
+          "reasons": [
+            "Connectivity becomes constructive.",
+            "Geometric deformation can be traced."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A connected example without usable paths would require separation methods."
+        },
+        {
+          "name": "Separation emphasis",
+          "gloss": "test decomposition into disjoint relatively open pieces",
+          "definition": "Test decomposition into disjoint relatively open pieces.",
+          "reasons": [
+            "The definition applies beyond well-behaved spaces.",
+            "Global constraints can be proved without explicit paths."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "A task demanding a usable route between points would favor paths."
+        }
+      ]
+    },
+    {
+      "category": "Analysis and topology",
+      "name": "Example selection",
+      "question": "Should a limit theorem be explained with regular examples or sharp counterexamples?",
+      "why": "Examples can illustrate the mechanism or delimit the theorem's hypotheses.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Regular examples",
+          "gloss": "show the theorem under transparent conditions",
+          "definition": "Show the theorem under transparent conditions.",
+          "reasons": [
+            "The proof's main mechanism stays readable.",
+            "Variations can be compared incrementally."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "Repeated overgeneralization by readers would favor a boundary counterexample."
+        },
+        {
+          "name": "Sharp counterexamples",
+          "gloss": "show what breaks when a hypothesis is dropped",
+          "definition": "Show what breaks when a hypothesis is dropped.",
+          "reasons": [
+            "Necessity or limits become visible.",
+            "Nearby theorems may emerge."
+          ],
+          "refs": [
+            "ANA",
+            "TOP"
+          ],
+          "move": "Misunderstanding of the ordinary mechanism would warrant a regular example first."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Counting style",
+      "question": "Should enumeration start from an explicit bijection or a recurrence?",
+      "why": "A recurrence helps computation while a bijection can explain why two forms agree.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bijection",
+          "gloss": "give a reversible pairing of objects",
+          "definition": "Give a reversible pairing of objects.",
+          "reasons": [
+            "Identity becomes structurally meaningful.",
+            "Weights may transfer naturally."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A pairing too complex to verify would favor recursive counting."
+        },
+        {
+          "name": "Recurrence",
+          "gloss": "express counts via controlled smaller cases",
+          "definition": "Express counts via controlled smaller cases.",
+          "reasons": [
+            "Dynamic computation follows.",
+            "Conditions on boundary cases are explicit."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "An evident global pairing would remove unnecessary recursion."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Overlap bookkeeping",
+      "question": "Should a count be organized by disjoint cases or inclusion-exclusion?",
+      "why": "The costs of partitioning and correcting overlaps differ by symmetry.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Disjoint cases",
+          "gloss": "split the objects into nonoverlapping classes",
+          "definition": "Split the objects into nonoverlapping classes.",
+          "reasons": [
+            "Double counting is reduced at the design step.",
+            "The contribution of each class is readable."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Case explosion with symmetric intersections would favor inclusion-exclusion."
+        },
+        {
+          "name": "Inclusion-exclusion",
+          "gloss": "correct for overlaps algebraically",
+          "definition": "Correct for overlaps algebraically.",
+          "reasons": [
+            "Symmetric overlaps can compress the count.",
+            "A common formula covers multiple constraints."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Intersections harder than an explicit partition would favor disjoint cases."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Existence versus enumeration",
+      "question": "Should a finite combinatorial question first ask whether an object exists or count all admissible objects?",
+      "why": "A witness can settle possibility without resolving a much harder enumeration.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Existence first",
+          "gloss": "seek a witness or an impossibility proof",
+          "definition": "Seek a witness or an impossibility proof.",
+          "reasons": [
+            "The main structural obstruction can be isolated.",
+            "Unneeded counting overhead is avoided."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A downstream probability question needing denominators would motivate enumeration."
+        },
+        {
+          "name": "Enumeration first",
+          "gloss": "measure the full size or distribution of feasible objects",
+          "definition": "Measure the full size or distribution of feasible objects.",
+          "reasons": [
+            "Abundance and rarity can be distinguished.",
+            "A count may uncover families of witnesses."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A decisive inexpensive witness under severe complexity would favor existence."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Symmetric double count",
+      "question": "Should a finite relation be summed by its sources or its targets?",
+      "why": "Changing the summation order can expose an invariant or simplify multiplicities.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Source total",
+          "gloss": "sum each source's contributions",
+          "definition": "Sum each source's contributions.",
+          "reasons": [
+            "The generating process remains visible.",
+            "Constraints on each initiator are easy to express."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Highly uneven sources and simple target multiplicities would favor target counting."
+        },
+        {
+          "name": "Target total",
+          "gloss": "sum the number of origins for each target",
+          "definition": "Sum the number of origins for each target.",
+          "reasons": [
+            "Duplicate generation is visible.",
+            "Equivalence classes can be collected."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Target classes with no accessible multiplicity would favor summing sources."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Finite constructions",
+      "question": "Should a construction start with a greedy invariant or a full search of possibilities?",
+      "why": "A local extension guarantee and an exhaustive comparison answer different questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Greedy construction",
+          "gloss": "extend a partial object under a verified invariant",
+          "definition": "Extend a partial object under a verified invariant.",
+          "reasons": [
+            "Feasible witnesses can be produced cheaply.",
+            "The proof explains which local choices are safe."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A small failure of the extension property would warrant search."
+        },
+        {
+          "name": "Full comparison",
+          "gloss": "explore alternatives using explicit constraints",
+          "definition": "Explore alternatives using explicit constraints.",
+          "reasons": [
+            "Global trade-offs are visible.",
+            "Optimality can be established on bounded instances."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A verified greedy exchange principle would justify replacing exhaustive work."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Pigeonhole framing",
+      "question": "Should an unavoidable collision be proved by cardinality or by identifying a concrete collision structure?",
+      "why": "Counting can certify existence even when the useful collision needs extra properties.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Cardinality argument",
+          "gloss": "compare the numbers of objects and available classes",
+          "definition": "Compare the numbers of objects and available classes.",
+          "reasons": [
+            "The proof remains short.",
+            "Construction details may be irrelevant."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A downstream use requiring an identifiable collision would motivate explicit structure."
+        },
+        {
+          "name": "Structural collision",
+          "gloss": "derive a particular witness or its properties",
+          "definition": "Derive a particular witness or its properties.",
+          "reasons": [
+            "Later reasoning can use its construction.",
+            "The relevant equivalence remains visible."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A requirement of raw existence alone would favor a clean counting argument."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Graph interpretation",
+      "question": "Should a network theorem lead with combinatorial adjacency or an algebraic representation?",
+      "why": "A representation can reveal symmetry or hide the path that gives the property meaning.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Adjacency reasoning",
+          "gloss": "argue directly about vertices, edges and paths",
+          "definition": "Argue directly about vertices, edges and paths.",
+          "reasons": [
+            "Witnesses can be followed by readers.",
+            "Local operations remain clear."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Many similar cases hiding a common matrix invariant would favor algebra."
+        },
+        {
+          "name": "Algebraic representation",
+          "gloss": "encode graph structure in matrices or algebraic quantities",
+          "definition": "Encode graph structure in matrices or algebraic quantities.",
+          "reasons": [
+            "Linear tools can reveal global structure.",
+            "Symmetries can be exploited systematically."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Distinct graphs sharing the relevant invariant would call for adjacency detail."
+        }
+      ]
+    },
+    {
+      "category": "Combinatorial reasoning",
+      "name": "Asymptotic comparison",
+      "question": "Should finite combinatorial growth be explained with sharp asymptotics or explicit finite bounds?",
+      "why": "A limit model and a finite estimate serve different theorem claims.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Asymptotic form",
+          "gloss": "seek dominant growth for large size",
+          "definition": "Seek dominant growth for large size.",
+          "reasons": [
+            "Large-scale structure becomes clear.",
+            "Constants can distinguish competing accounts."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "Instances below the asymptotic regime would motivate finite bounds."
+        },
+        {
+          "name": "Finite bounds",
+          "gloss": "give usable guarantees for specified sizes",
+          "definition": "Give usable guarantees for specified sizes.",
+          "reasons": [
+            "Errors and thresholds remain explicit.",
+            "Practical cases can be audited."
+          ],
+          "refs": [
+            "HAM",
+            "LEV"
+          ],
+          "move": "A question solely about eventual growth and unnecessarily loose constants would support asymptotic analysis."
+        }
+      ]
+    }
+  ],
+  "gaps": "This map samples proof, foundations, algebra, introductory analysis, topology and combinatorics. It omits specialist geometry, analytic number theory, probability, measure theory, model theory beyond entry points, and modern parts of mathematical physics. Most poles are techniques with complementary uses. Asymptotic and finite guarantees can coexist, and the ratings never substitute for a theorem or falsify one."
+}

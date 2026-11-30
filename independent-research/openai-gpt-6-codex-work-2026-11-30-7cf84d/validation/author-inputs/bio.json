@@ -1,0 +1,2904 @@
+{
+  "name": "Biocapades",
+  "domain": "Evolution, heredity and living systems",
+  "meter": "emphasis",
+  "about": "Explore how biologists choose explanatory scales, evidence and useful boundaries around living systems.",
+  "stance": "Use methodological pluralism under shared evolutionary evidence. The ratings describe explanatory emphasis or taxonomic choice in specified cases. Scientific findings retain their evidential status regardless of a profile’s ratings.",
+  "gaps": "Living boundaries outside terrestrial cases remain underdetermined. Host-associated evolution, conservation decisions in Indigenous governance contexts and quantitative genomics methods merit separate treatment. All examples are non-operational. The ideal types are stylized priorities and do not represent measured scientists.",
+  "activity": false,
+  "topics": [
+    {
+      "category": "Living boundaries",
+      "name": "Operational life criterion",
+      "question": "What criterion should guide a comparison at the boundary of life?",
+      "why": "This sets the object of inquiry before explanation begins.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Cellular autonomy",
+          "gloss": "bounded maintenance",
+          "definition": "Look first for a bounded system that maintains its organization.",
+          "reasons": [
+            "It gives observer-accessible evidence of ongoing organization.",
+            "It accommodates living individuals that cannot reproduce."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "A persuasive counterexample would sustain life functions without a separable bounded system."
+        },
+        {
+          "name": "Evolving lineage",
+          "gloss": "heritable change",
+          "definition": "Look first for populations capable of inherited change across generations.",
+          "reasons": [
+            "It captures persistence beyond the death of individuals.",
+            "It gives a common question for origin-of-life comparisons."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Show that the criterion systematically includes systems with trivial inherited variation that biologists have reason to exclude."
+        }
+      ]
+    },
+    {
+      "category": "Living boundaries",
+      "name": "Organizational unit",
+      "question": "When studying a closely integrated association, where should the explanation begin?",
+      "why": "Dependence and functional coordination can point to different units.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Constituent",
+          "gloss": "member first",
+          "definition": "Trace each member's functions separately before describing the whole.",
+          "reasons": [
+            "Members can have different persistence conditions.",
+            "Separating them avoids assuming that mutual dependence implies a single individual."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Evidence of consistently indivisible development would motivate a whole-first account."
+        },
+        {
+          "name": "Association",
+          "gloss": "integrated whole",
+          "definition": "Start with stable functions that arise from interactions among members.",
+          "reasons": [
+            "Interactions may explain properties absent from any member alone.",
+            "A whole-system view makes reciprocal dependencies visible."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Show that member-level evidence predicts the key function without interaction information."
+        }
+      ]
+    },
+    {
+      "category": "Living boundaries",
+      "name": "Life stage boundary",
+      "question": "Should temporary dormancy be interpreted from current function or from continuity across stages?",
+      "why": "A snapshot may understate the capacities of a life cycle.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Current function",
+          "gloss": "activity now",
+          "definition": "Describe what the organism actively maintains at the observed stage.",
+          "reasons": [
+            "It guards against attributing activity that has not been observed.",
+            "It supports comparisons made at matched stages."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Evidence that current markers consistently misclassify reversible stages would change the emphasis."
+        },
+        {
+          "name": "Lifecycle continuity",
+          "gloss": "persistence through stages",
+          "definition": "Use the relation among active, dormant and reactivated stages.",
+          "reasons": [
+            "It recognizes reversible suppression of visible activity.",
+            "It tracks persistence of the same individual through change."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Inconsistent recovery or uncertain identity would justify relying more on current function."
+        }
+      ]
+    },
+    {
+      "category": "Living boundaries",
+      "name": "Reproductive scope",
+      "question": "At what level should reproduction be assessed when describing life?",
+      "why": "A property of populations does not have to apply to every individual.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Individual process",
+          "gloss": "local accounting",
+          "definition": "Record reproductive capacity where it occurs in individuals.",
+          "reasons": [
+            "This supports direct observation of life histories.",
+            "It distinguishes reproduction from individual growth."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "A requirement that excludes known living individuals would make the criterion subordinate."
+        },
+        {
+          "name": "Lineage capacity",
+          "gloss": "cross-generation accounting",
+          "definition": "Apply reproductive persistence to the lineage rather than every member.",
+          "reasons": [
+            "Sterile individuals can belong to persisting lineages.",
+            "The scale fits evolutionary continuity."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Show that a lineage criterion cannot discriminate competing boundary cases in the comparison."
+        }
+      ]
+    },
+    {
+      "category": "Living boundaries",
+      "name": "Homeostatic emphasis",
+      "question": "When comparing living systems, should stable outcomes or compensatory responses lead?",
+      "why": "An observed constant and a capacity to correct deviations are different evidence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Stability",
+          "gloss": "observable range",
+          "definition": "Describe the range within which an organism maintains a condition.",
+          "reasons": [
+            "The outcome is straightforward to compare across observations.",
+            "It reveals meaningful variation when recorded across contexts."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Stable measurements explained by a constant environment would shift attention to active responses."
+        },
+        {
+          "name": "Regulation",
+          "gloss": "response to change",
+          "definition": "Examine how the organism adjusts as conditions vary.",
+          "reasons": [
+            "It separates active compensation from passive stability.",
+            "It explains why similar outcomes can conceal different functions."
+          ],
+          "refs": [
+            "life"
+          ],
+          "move": "Poorly identified adjustments or a consistent lack of added predictive power would favor the outcome measure."
+        }
+      ]
+    },
+    {
+      "category": "Inheritance",
+      "name": "Segregation baseline",
+      "question": "Should a family resemblance study begin with discrete inheritance or aggregate resemblance?",
+      "why": "The choice sets which predictions can fail first.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Discrete model",
+          "gloss": "segregating factors",
+          "definition": "Start with a tractable hypothesis about discrete inherited factors.",
+          "reasons": [
+            "It supplies clear expected patterns.",
+            "Departures can point toward specific missing mechanisms."
+          ],
+          "refs": [
+            "mendel"
+          ],
+          "move": "Persistent unexplained variation across families would favor an aggregate account."
+        },
+        {
+          "name": "Aggregate model",
+          "gloss": "trait distribution",
+          "definition": "Compare distributions of resemblance before identifying discrete factors.",
+          "reasons": [
+            "It handles variation with many contributors.",
+            "It does not require an unsupported single-factor assignment."
+          ],
+          "refs": [
+            "mendel"
+          ],
+          "move": "A reproducible discrete segregation pattern would favor the simpler model."
+        }
+      ]
+    },
+    {
+      "category": "Inheritance",
+      "name": "Independent assortment",
+      "question": "When comparing transmission of two traits, what should be the starting hypothesis?",
+      "why": "Independence is a conditional model that linkage can violate.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Independent baseline",
+          "gloss": "separable transmission",
+          "definition": "Start by checking whether joint outcomes follow independent assortment.",
+          "reasons": [
+            "A transparent null clarifies why deviations matter.",
+            "It limits complexity when linkage contributes little."
+          ],
+          "refs": [
+            "mendel"
+          ],
+          "move": "A consistent excess of particular combinations would favor testing linkage."
+        },
+        {
+          "name": "Linked transmission",
+          "gloss": "joint inheritance",
+          "definition": "Start by allowing the inherited factors to travel together more often than expected independently.",
+          "reasons": [
+            "This explains persistent joint patterns.",
+            "It makes proximity and recombination relevant to interpretation."
+          ],
+          "refs": [
+            "mendel"
+          ],
+          "move": "Independent patterns with adequate data would reduce the need for a linkage model."
+        }
+      ]
+    },
+    {
+      "category": "Inheritance",
+      "name": "Trait description",
+      "question": "Should classes or continuous measures take priority when both are workable?",
+      "why": "Coarse grouping can create apparent gaps or hide real distinctions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Classes",
+          "gloss": "clear categories",
+          "definition": "Define a small number of repeatable trait categories.",
+          "reasons": [
+            "This enables consistent coding by independent observers.",
+            "Discrete class predictions can test simple inheritance hypotheses."
+          ],
+          "refs": [
+            "mendel",
+            "gen"
+          ],
+          "move": "Substantial within-class response differences would favor measurement on a continuum."
+        },
+        {
+          "name": "Continuum",
+          "gloss": "graded measurements",
+          "definition": "Record a graded measure and retain its distribution.",
+          "reasons": [
+            "This preserves variation near any cutoff.",
+            "It reveals whether group boundaries have empirical support."
+          ],
+          "refs": [
+            "mendel",
+            "gen"
+          ],
+          "move": "Clear repeated separation into clusters would justify categories."
+        }
+      ]
+    },
+    {
+      "category": "Inheritance",
+      "name": "Environmental context",
+      "question": "Should a trait comparison prioritize common conditions or naturally variable settings?",
+      "why": "The designs answer different questions about inherited and contextual effects.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Common conditions",
+          "gloss": "controlled comparison",
+          "definition": "Compare trait expression in a shared setting where feasible.",
+          "reasons": [
+            "Reduced environmental differences sharpen contrast.",
+            "A common setting makes repeats easier to interpret."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Strong dependence on naturally relevant settings would justify broadening the design."
+        },
+        {
+          "name": "Natural settings",
+          "gloss": "field variation",
+          "definition": "Compare expression across the environments populations actually experience.",
+          "reasons": [
+            "It includes meaningful resource and climate variation.",
+            "It helps detect context-specific patterns hidden under uniform conditions."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Cross-setting confounding that repeatedly blocks inference would motivate a controlled comparison."
+        }
+      ]
+    },
+    {
+      "category": "Inheritance",
+      "name": "Genotype or phenotype first",
+      "question": "Which description should organize initial evidence about heritable variation?",
+      "why": "Trait differences and inherited differences are distinct observations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Inherited variation",
+          "gloss": "genotype focus",
+          "definition": "Begin with documented inherited differences.",
+          "reasons": [
+            "This prevents treating every observed appearance as inherited.",
+            "It can detect underlying variation with similar outward outcomes."
+          ],
+          "refs": [
+            "gen",
+            "mendel"
+          ],
+          "move": "Weak correspondence with the phenomenon of interest would motivate a trait-first framing."
+        },
+        {
+          "name": "Expressed variation",
+          "gloss": "phenotype focus",
+          "definition": "Begin with properties organisms express in a specified context.",
+          "reasons": [
+            "These differences are the immediate objects of many field observations.",
+            "They make ecological consequences explicit."
+          ],
+          "refs": [
+            "gen",
+            "mendel"
+          ],
+          "move": "Poor repeatability across settings would justify examining underlying inheritance first."
+        }
+      ]
+    },
+    {
+      "category": "Population processes",
+      "name": "Change baseline",
+      "question": "How should a researcher begin interpreting an allele-frequency shift?",
+      "why": "Establishing that change occurred and identifying its cause are separate tasks.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Null first",
+          "gloss": "check sampling",
+          "definition": "Compare the shift with plausible sampling variability and baseline assumptions.",
+          "reasons": [
+            "Chance can produce real shifts in finite populations.",
+            "Explicit assumptions prevent the change itself from being treated as a mechanism."
+          ],
+          "refs": [
+            "pop",
+            "gen"
+          ],
+          "move": "A repeated shift far outside plausible neutral variation would move the focus to directional causes."
+        },
+        {
+          "name": "Mechanism first",
+          "gloss": "test a prediction",
+          "definition": "Begin from a documented ecological contrast with a directional prediction.",
+          "reasons": [
+            "A prior prediction is more informative than a post hoc story.",
+            "Parallel contexts allow comparisons across repeats."
+          ],
+          "refs": [
+            "pop",
+            "gen"
+          ],
+          "move": "Comparable shifts when the condition is absent would weaken a mechanism-first interpretation."
+        }
+      ]
+    },
+    {
+      "category": "Population processes",
+      "name": "Bottleneck interpretation",
+      "question": "What should have priority after abrupt population decline?",
+      "why": "Demographic loss can shift composition without changing relative performance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Survivor sampling",
+          "gloss": "chance emphasis",
+          "definition": "Compare composition with variation expected from a smaller set of survivors.",
+          "reasons": [
+            "A drastic decline amplifies stochastic differences.",
+            "It explains change without assuming that survivors were favored genetically."
+          ],
+          "refs": [
+            "gen"
+          ],
+          "move": "Repeatable biased survival tied to traits would shift the interpretation."
+        },
+        {
+          "name": "Selective survival",
+          "gloss": "trait emphasis",
+          "definition": "Test whether traits were consistently linked to survival through the decline.",
+          "reasons": [
+            "Disturbances can be uneven with respect to trait expression.",
+            "A trait-based prediction may apply to comparable disturbances."
+          ],
+          "refs": [
+            "gen"
+          ],
+          "move": "Shifts with inconsistent trait associations would favor a sampling explanation."
+        }
+      ]
+    },
+    {
+      "category": "Population processes",
+      "name": "Migration and local change",
+      "question": "What should lead when comparing nearby populations with changing traits?",
+      "why": "Movement and local reproduction can leave overlapping patterns.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Connectivity",
+          "gloss": "movement emphasis",
+          "definition": "Study whether exchange among populations accounts for convergence.",
+          "reasons": [
+            "Flow can introduce variants without local origin.",
+            "Connectivity helps interpret geographic similarity."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Persistent differences despite substantial exchange would increase attention to local conditions."
+        },
+        {
+          "name": "Local fitness",
+          "gloss": "context emphasis",
+          "definition": "Test if the local trait distribution tracks differences in success among environments.",
+          "reasons": [
+            "Spatially varying selection can maintain differences despite movement.",
+            "Environmental contrasts yield specific predictions."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "A closer match to patterns of exchange than to local success would favor connectivity."
+        }
+      ]
+    },
+    {
+      "category": "Population processes",
+      "name": "Mating patterns",
+      "question": "Should mating outcomes be interpreted first as variable opportunity or selective pairing?",
+      "why": "Uneven pairing can reflect who meets as well as which partners are chosen.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Exposure",
+          "gloss": "encounter structure",
+          "definition": "Model partner availability and encounters first.",
+          "reasons": [
+            "Unequal access can create apparent preferences.",
+            "It clarifies the set of possible pairings."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Preferences persisting after accounting for encounters would change the interpretation."
+        },
+        {
+          "name": "Assortment",
+          "gloss": "nonrandom pairing",
+          "definition": "Investigate whether some pairings occur more often than chance conditional on encounters.",
+          "reasons": [
+            "Consistent pairing can shape genotype frequencies.",
+            "A pairing hypothesis gives a comparison beyond raw counts."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "A match to encounter patterns alone would weaken this account."
+        }
+      ]
+    },
+    {
+      "category": "Population processes",
+      "name": "Rare variant changes",
+      "question": "Should fluctuations in a rare inherited variant be interpreted from counts or relative success?",
+      "why": "Sparse occurrences make causal interpretation unusually uncertain.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Counts",
+          "gloss": "sampling sensitivity",
+          "definition": "Start with uncertainty from small counts.",
+          "reasons": [
+            "Few observations can produce large relative shifts.",
+            "Explicit uncertainty prevents an unstable estimate from driving a story."
+          ],
+          "refs": [
+            "gen"
+          ],
+          "move": "Replicated directional changes would motivate a performance model."
+        },
+        {
+          "name": "Performance",
+          "gloss": "trait consequence",
+          "definition": "Use a specific hypothesis about relative outcomes for carriers in context.",
+          "reasons": [
+            "Known functional differences can make predictions even for uncommon variants.",
+            "Repeatable consequences can distinguish selection from chance."
+          ],
+          "refs": [
+            "gen"
+          ],
+          "move": "A vanishing association when populations or times change would reduce confidence."
+        }
+      ]
+    },
+    {
+      "category": "Adaptation and constraints",
+      "name": "Fitness measurement",
+      "question": "Should a study prioritize one outcome or a composite trajectory of reproductive contribution?",
+      "why": "Survival, mating and later reproduction need not favor the same traits.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Component outcome",
+          "gloss": "focused measure",
+          "definition": "Measure a separately identified component such as survival.",
+          "reasons": [
+            "It makes a causal link easier to interpret.",
+            "It allows comparable observations over a relevant interval."
+          ],
+          "refs": [
+            "adapt"
+          ],
+          "move": "Opposite effects on other components would justify the broader trajectory."
+        },
+        {
+          "name": "Lifetime trajectory",
+          "gloss": "combined contribution",
+          "definition": "Follow contributions through multiple stages where data permit.",
+          "reasons": [
+            "It integrates trade-offs hidden by a single outcome.",
+            "It better matches evolutionary success across generations."
+          ],
+          "refs": [
+            "adapt"
+          ],
+          "move": "Sparse or incomparable stage data would favor a narrower defensible outcome."
+        }
+      ]
+    },
+    {
+      "category": "Adaptation and constraints",
+      "name": "Adaptation inference",
+      "question": "Should a functional fit be investigated from current benefit or historical origin?",
+      "why": "A useful trait can have arisen under a different set of conditions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Current effect",
+          "gloss": "present function",
+          "definition": "Ask how the feature affects outcomes in current settings.",
+          "reasons": [
+            "Current consequences can be observed directly.",
+            "It limits the account to supportable present-tense claims."
+          ],
+          "refs": [
+            "adapt",
+            "tree"
+          ],
+          "move": "If observers repeatedly confuse function with origin, lead with historical framing."
+        },
+        {
+          "name": "Historical test",
+          "gloss": "origin reconstruction",
+          "definition": "Ask whether the feature arose in the context now proposed to explain it.",
+          "reasons": [
+            "This addresses an adaptation claim more directly.",
+            "Comparison can distinguish inherited traits from independently evolved similarities."
+          ],
+          "refs": [
+            "adapt",
+            "tree"
+          ],
+          "move": "Weak ancestral evidence would encourage narrower claims about current effect."
+        }
+      ]
+    },
+    {
+      "category": "Adaptation and constraints",
+      "name": "Environmental time scale",
+      "question": "What time horizon should guide a prediction of trait change?",
+      "why": "Selection can change direction across seasons and generations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Immediate conditions",
+          "gloss": "short horizon",
+          "definition": "Predict near-term change from current trait–environment relations.",
+          "reasons": [
+            "Short horizons keep contextual assumptions visible.",
+            "They may be testable with a repeatable seasonal comparison."
+          ],
+          "refs": [
+            "adapt",
+            "grant"
+          ],
+          "move": "Repeated reversals would rule out extrapolation and favor a longer account."
+        },
+        {
+          "name": "Variable history",
+          "gloss": "long horizon",
+          "definition": "Track how different conditions alter selection over time.",
+          "reasons": [
+            "It can detect reversals hidden by a snapshot.",
+            "It distinguishes persistent trends from episodes."
+          ],
+          "refs": [
+            "adapt",
+            "grant"
+          ],
+          "move": "A long series without sufficient environmental measures would make a narrower prediction preferable.",
+          "stat": "Grant and Grant (2002) followed two Darwin’s finch species for 30 years; the duration documents scope rather than a universal time scale."
+        }
+      ]
+    },
+    {
+      "category": "Adaptation and constraints",
+      "name": "Trade-off hypotheses",
+      "question": "Should the starting hypothesis focus on a single bottleneck or opposing trait effects?",
+      "why": "A trait can increase one outcome and reduce another.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bottleneck",
+          "gloss": "dominant limitation",
+          "definition": "Start with the component most likely to limit successful reproduction in context.",
+          "reasons": [
+            "It gives a limited, testable hypothesis.",
+            "It can explain sharply localized effects."
+          ],
+          "refs": [
+            "adapt"
+          ],
+          "move": "Opposite consequences at another life stage would favor explicit trade-offs."
+        },
+        {
+          "name": "Trade-offs",
+          "gloss": "multiple components",
+          "definition": "Model competing contributions before summarizing the trait’s value.",
+          "reasons": [
+            "It avoids declaring a trait universally advantageous.",
+            "It clarifies which conditions change the sign of an effect."
+          ],
+          "refs": [
+            "adapt"
+          ],
+          "move": "Repeated negligible costs over relevant contexts would support a simpler account."
+        }
+      ]
+    },
+    {
+      "category": "Adaptation and constraints",
+      "name": "Convergence explanation",
+      "question": "When unrelated organisms share a feature, what should lead interpretation?",
+      "why": "Convergent appearance may mask distinct structures and routes.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Shared pressures",
+          "gloss": "function first",
+          "definition": "Investigate whether similar environments favor similar outcomes.",
+          "reasons": [
+            "Comparable contexts produce testable predictions.",
+            "Functional evidence can connect similarity to performance."
+          ],
+          "refs": [
+            "adapt",
+            "evidence",
+            "tree"
+          ],
+          "move": "Evidence of distinct functions or different environments would shift the focus."
+        },
+        {
+          "name": "Different routes",
+          "gloss": "history first",
+          "definition": "Investigate which inherited structures were modified in each lineage.",
+          "reasons": [
+            "Different structures can produce a similar visual result.",
+            "This keeps repeated adaptation distinct from shared descent."
+          ],
+          "refs": [
+            "adapt",
+            "evidence",
+            "tree"
+          ],
+          "move": "Repeated independent shifts with common ecological predictors would justify leading with context."
+        }
+      ]
+    },
+    {
+      "category": "Species boundaries",
+      "name": "Living sexual populations",
+      "question": "Should classification give priority to reproduction or independently evolving lineages?",
+      "why": "Evidence for splitting can appear before absolute barriers.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Reproductive criterion",
+          "gloss": "interbreeding boundary",
+          "definition": "Prioritize whether populations exchange genes through successful reproduction in nature.",
+          "reasons": [
+            "It describes a process connecting populations.",
+            "It is testable in naturally co-occurring groups."
+          ],
+          "refs": [
+            "spec",
+            "tree"
+          ],
+          "move": "Stable separation with some exchange would make a lineage criterion attractive."
+        },
+        {
+          "name": "Lineage criterion",
+          "gloss": "independent history",
+          "definition": "Prioritize durable evidence of separately evolving populations.",
+          "reasons": [
+            "It accommodates divergence without an absolute barrier.",
+            "It can use several kinds of historical evidence."
+          ],
+          "refs": [
+            "spec",
+            "tree"
+          ],
+          "move": "Fracturing one freely mixing population under this criterion would weaken its value."
+        }
+      ]
+    },
+    {
+      "category": "Species boundaries",
+      "name": "Geographic isolation",
+      "question": "In physically separated populations, should divergence or contact evidence lead?",
+      "why": "Separation itself does not establish reproductive isolation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Divergence during separation",
+          "gloss": "historical evidence",
+          "definition": "Use consistent differences across separated populations to formulate a split hypothesis.",
+          "reasons": [
+            "It can inform classification before contact occurs.",
+            "It identifies traits worth following over time."
+          ],
+          "refs": [
+            "spec"
+          ],
+          "move": "Clear mixing after natural contact would reduce confidence in a durable split."
+        },
+        {
+          "name": "Contact behavior",
+          "gloss": "boundary persistence",
+          "definition": "Prioritize whether differences persist where populations meet.",
+          "reasons": [
+            "Contact can reveal actual exchange across the proposed boundary.",
+            "It helps distinguish historical separation from maintained divergence."
+          ],
+          "refs": [
+            "spec"
+          ],
+          "move": "If contact cannot occur, stable convergent evidence would support a provisional decision."
+        }
+      ]
+    },
+    {
+      "category": "Species boundaries",
+      "name": "Reproductive barriers",
+      "question": "When reduced exchange is observed, should early or late barriers organize evidence?",
+      "why": "Timing changes which observations can explain the reduction.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Before fertilization",
+          "gloss": "early boundary",
+          "definition": "Look first at habitat use, timing or mating behavior that affects encounter and fertilization.",
+          "reasons": [
+            "Early differences can explain why hybrids are rare.",
+            "They make surroundings and opportunity explicit."
+          ],
+          "refs": [
+            "spec"
+          ],
+          "move": "Frequent encounters and successful fertilization would favor later barriers."
+        },
+        {
+          "name": "After fertilization",
+          "gloss": "late boundary",
+          "definition": "Examine hybrid viability or reproduction where evidence is available.",
+          "reasons": [
+            "Later outcomes can reveal isolation despite mating.",
+            "This explains some boundaries invisible in encounter data."
+          ],
+          "refs": [
+            "spec"
+          ],
+          "move": "Consistently viable fertile descendants would shift focus to earlier factors."
+        }
+      ]
+    },
+    {
+      "category": "Species boundaries",
+      "name": "Hybrid boundary cases",
+      "question": "Should hybrid descendants be treated as boundary noise or possible lineage founders?",
+      "why": "Hybridization can blur a line or participate in a split.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ongoing exchange",
+          "gloss": "boundary permeability",
+          "definition": "Interpret repeated crossings as evidence about gene exchange between established populations.",
+          "reasons": [
+            "This guards against calling each hybrid a species.",
+            "It directs attention to persistence beyond initial individuals."
+          ],
+          "refs": [
+            "spec",
+            "hybrid"
+          ],
+          "move": "An independently persisting hybrid population would motivate a lineage interpretation."
+        },
+        {
+          "name": "New lineage",
+          "gloss": "independent trajectory",
+          "definition": "Test whether hybrid descendants form a durable isolated population.",
+          "reasons": [
+            "It allows novelty through combination of existing variation.",
+            "It makes subsequent reproductive independence an explicit test."
+          ],
+          "refs": [
+            "spec",
+            "hybrid"
+          ],
+          "move": "Consistent return of descendants to parental populations would favor the exchange interpretation."
+        }
+      ]
+    },
+    {
+      "category": "Species boundaries",
+      "name": "Radiation in islands",
+      "question": "Should a set of related island forms be explained from colonization sequence or ecological contrasts?",
+      "why": "Ancestral arrival and use of habitats offer complementary predictions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Colonization sequence",
+          "gloss": "historical opportunity",
+          "definition": "Reconstruct when and where related populations became established.",
+          "reasons": [
+            "Geographic pathways constrain feasible histories.",
+            "It helps explain missing or unusually related forms."
+          ],
+          "refs": [
+            "spec",
+            "evidence"
+          ],
+          "move": "Weak geographical ordering alongside repeated habitat patterns would favor ecology."
+        },
+        {
+          "name": "Ecological contrasts",
+          "gloss": "local opportunity",
+          "definition": "Compare traits with resource and habitat differences among sites.",
+          "reasons": [
+            "This tests how diversification relates to varying opportunities.",
+            "It can explain independent occupation of similar niches."
+          ],
+          "refs": [
+            "spec",
+            "evidence"
+          ],
+          "move": "Trait differences predating the relevant habitat contrasts would favor historical reconstruction."
+        }
+      ]
+    },
+    {
+      "category": "Reading evolutionary evidence",
+      "name": "Chronology or similarity",
+      "question": "What evidence should lead when fossils and living traits tell different partial stories?",
+      "why": "Dating and resemblance constrain different parts of an evolutionary inference.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Chronology",
+          "gloss": "sequence through time",
+          "definition": "Use documented succession and dates as the first constraint.",
+          "reasons": [
+            "Timing can rule out infeasible ancestor–descendant relationships.",
+            "It exposes gaps where interpolation would be speculative."
+          ],
+          "refs": [
+            "evidence",
+            "tree"
+          ],
+          "move": "Coarse dating that cannot distinguish alternatives would favor better-resolved characters."
+        },
+        {
+          "name": "Character comparison",
+          "gloss": "descent signals",
+          "definition": "Use character similarities with an explicit homology account.",
+          "reasons": [
+            "Comparison can connect incomplete time series.",
+            "It clarifies why final resemblance may mislead."
+          ],
+          "refs": [
+            "evidence",
+            "tree"
+          ],
+          "move": "Evidence that similarity tracks environment rather than ancestry would elevate chronology."
+        }
+      ]
+    },
+    {
+      "category": "Reading evolutionary evidence",
+      "name": "Anatomical or molecular characters",
+      "question": "Which character source should be emphasized in a poorly resolved branch?",
+      "why": "Character types differ in availability and susceptibility to convergence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Anatomical",
+          "gloss": "observable organization",
+          "definition": "Start with defensibly comparable structures.",
+          "reasons": [
+            "These can include fossils without molecular material.",
+            "Structures reveal continuity despite changes in appearance or function."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "Multiple independent molecular markers consistently contradicting the proposed relationship would warrant revision."
+        },
+        {
+          "name": "Molecular",
+          "gloss": "sequence comparisons",
+          "definition": "Use comparable sequence characters where available.",
+          "reasons": [
+            "Numerous characters can resolve relationships among similar organisms.",
+            "Molecular evidence can expose misleading visual convergence."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "Discordant marker histories or questionable correspondence would increase the weight given to anatomy and time."
+        }
+      ]
+    },
+    {
+      "category": "Reading evolutionary evidence",
+      "name": "Homology test",
+      "question": "Should similarity be assessed first from position or from developmental history?",
+      "why": "Features can share function, visible location or origin in different combinations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Structural position",
+          "gloss": "relative arrangement",
+          "definition": "Compare relationships to adjacent structures and larger body plan.",
+          "reasons": [
+            "Arrangement may persist after size or function changes.",
+            "It can be assessed in preserved specimens."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "A documented difference in formation would prompt tracing development."
+        },
+        {
+          "name": "Developmental origin",
+          "gloss": "formation history",
+          "definition": "Use evidence of how structures arise during development.",
+          "reasons": [
+            "Development can distinguish superficially similar features.",
+            "It shows continuity through transformations not obvious in adults."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "Inconsistent developmental comparisons would favor structural and independent evidence."
+        }
+      ]
+    },
+    {
+      "category": "Reading evolutionary evidence",
+      "name": "Missing fossils",
+      "question": "How should a major fossil gap be displayed in an evolutionary account?",
+      "why": "Sampling and preservation limit the content of a recovered record.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Conservative bounds",
+          "gloss": "direct record",
+          "definition": "Display the earliest and latest supported occurrences without filling gaps.",
+          "reasons": [
+            "It makes sampling limitations explicit.",
+            "It avoids overprecision in public interpretation."
+          ],
+          "refs": [
+            "evidence"
+          ],
+          "move": "Independent age and ancestry evidence may justify a modeled interval."
+        },
+        {
+          "name": "Modeled range",
+          "gloss": "explicit inference",
+          "definition": "Combine direct observations with conditional estimates of missing history.",
+          "reasons": [
+            "It communicates uncertainty in inferred timing.",
+            "It allows comparison of alternative histories."
+          ],
+          "refs": [
+            "evidence"
+          ],
+          "move": "Results dominated by unsupported assumptions would favor simple direct bounds."
+        }
+      ]
+    },
+    {
+      "category": "Reading evolutionary evidence",
+      "name": "Tree disagreement",
+      "question": "When sources imply different relationships, should one consensus or competing trees lead?",
+      "why": "A resolved diagram can obscure ambiguity in the input evidence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Consensus",
+          "gloss": "shared branches",
+          "definition": "Present relationships that recur across defensible analyses.",
+          "reasons": [
+            "It prevents one unusual data set from determining the story.",
+            "It supports communication of well-established structure."
+          ],
+          "refs": [
+            "tree"
+          ],
+          "move": "Important incompatible hypotheses with distinct predictions should warrant separate display."
+        },
+        {
+          "name": "Competing trees",
+          "gloss": "explicit alternatives",
+          "definition": "Present rival relationships with their evidential bases.",
+          "reasons": [
+            "It makes disagreement legible and testable.",
+            "It prevents unsupported certainty at disputed branches."
+          ],
+          "refs": [
+            "tree"
+          ],
+          "move": "Repeated independent convergence on a relationship would permit consensus to lead."
+        }
+      ]
+    },
+    {
+      "category": "Research and explanation",
+      "name": "Scale of inference",
+      "question": "Should the explanatory claim be local or transferable across populations?",
+      "why": "Inference can be valid in one context and weak at broader scales.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local estimate",
+          "gloss": "specified setting",
+          "definition": "Report the relationship for the measured population and interval.",
+          "reasons": [
+            "Specific claims need fewer extrapolation assumptions.",
+            "They retain ecological conditions associated with outcomes."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Comparable repeated effects across diverse settings would favor a broader claim."
+        },
+        {
+          "name": "Transfer model",
+          "gloss": "cross-setting prediction",
+          "definition": "Specify conditions under which a relationship should generalize.",
+          "reasons": [
+            "It makes extrapolation testable.",
+            "It helps identify which contextual differences matter."
+          ],
+          "refs": [
+            "gen",
+            "adapt"
+          ],
+          "move": "Predictive failures in relevant contexts would justify narrower scope."
+        }
+      ]
+    },
+    {
+      "category": "Research and explanation",
+      "name": "Mechanism or pattern",
+      "question": "What should a first explanatory claim prioritize when only population observations exist?",
+      "why": "Observed association and supported cause warrant different wording.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Description",
+          "gloss": "established pattern",
+          "definition": "State the change and uncertainty before claiming a process.",
+          "reasons": [
+            "It avoids reifying an untested cause.",
+            "It supplies a baseline for later comparisons."
+          ],
+          "refs": [
+            "pop",
+            "gen"
+          ],
+          "move": "Independent mechanistic predictions that repeatedly succeed would justify leading with cause."
+        },
+        {
+          "name": "Mechanistic conjecture",
+          "gloss": "testable narrative",
+          "definition": "Offer a clearly labeled account of a process with distinguishing predictions.",
+          "reasons": [
+            "It guides measurement efficiently.",
+            "It reveals what alternatives remain plausible."
+          ],
+          "refs": [
+            "pop",
+            "gen"
+          ],
+          "move": "If several processes predict the same observations, shift the claim back to description."
+        }
+      ]
+    },
+    {
+      "category": "Research and explanation",
+      "name": "Replication design",
+      "question": "Should a study repeat the same setting or use a deliberately different setting?",
+      "why": "Precision and transferability demand different repeats.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Matched repeat",
+          "gloss": "same conditions",
+          "definition": "Repeat a specified comparison under similar conditions.",
+          "reasons": [
+            "It helps identify whether a result is repeatable under defined circumstances.",
+            "It is easier to interpret before changing multiple factors."
+          ],
+          "refs": [
+            "adapt",
+            "grant"
+          ],
+          "move": "A repeated effect of known precision makes variation across settings the more informative next step."
+        },
+        {
+          "name": "Contextual repeat",
+          "gloss": "conditions varied",
+          "definition": "Test predictions under a meaningful environmental contrast.",
+          "reasons": [
+            "It checks the boundary of a generalization.",
+            "It may identify a missing moderator."
+          ],
+          "refs": [
+            "adapt",
+            "grant"
+          ],
+          "move": "Large uncontrolled differences that prevent comparison would favor matched conditions."
+        }
+      ]
+    },
+    {
+      "category": "Research and explanation",
+      "name": "Evidence display",
+      "question": "Should an evolution exhibit organize around predictions or actual specimens?",
+      "why": "An evidence trail and a tangible object teach different skills.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Prediction trail",
+          "gloss": "hypothesis emphasis",
+          "definition": "Present explicit predictions and the observations relevant to each.",
+          "reasons": [
+            "It reveals why the evidence discriminates accounts.",
+            "It gives viewers a way to question the inference."
+          ],
+          "refs": [
+            "evidence",
+            "tree"
+          ],
+          "move": "Persistent misunderstanding of what was observed would favor specimen-first design."
+        },
+        {
+          "name": "Specimen trail",
+          "gloss": "observation emphasis",
+          "definition": "Begin with dated, documented specimens and what is directly visible.",
+          "reasons": [
+            "It makes provenance concrete.",
+            "It limits confusion between observation and reconstruction."
+          ],
+          "refs": [
+            "evidence",
+            "tree"
+          ],
+          "move": "If viewers equate visible similarity with descent, add prediction-centered organization."
+        }
+      ]
+    },
+    {
+      "category": "Research and explanation",
+      "name": "Confidence in classifications",
+      "question": "Should an uncertain classification be described as provisional or left unassigned?",
+      "why": "A useful working name can be mistaken for a settled account.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Provisional assignment",
+          "gloss": "revisable grouping",
+          "definition": "Use a labeled working classification with an evidence threshold and review date.",
+          "reasons": [
+            "It supports communication while retaining uncertainty.",
+            "It makes the current organizing assumption visible."
+          ],
+          "refs": [
+            "spec",
+            "tree"
+          ],
+          "move": "If the label anchors decisions despite weak support, hold the assignment open."
+        },
+        {
+          "name": "Unassigned record",
+          "gloss": "reserve judgment",
+          "definition": "Keep the record outside the grouping until distinguishing evidence arrives.",
+          "reasons": [
+            "It avoids laundering uncertainty into routine practice.",
+            "It protects interpretations that depend on group membership."
+          ],
+          "refs": [
+            "spec",
+            "tree"
+          ],
+          "move": "Clear operational costs combined with a reasonable provisional threshold would justify a working label."
+        }
+      ]
+    },
+    {
+      "category": "Integration and communication",
+      "name": "Population versus individual language",
+      "question": "How should selection be introduced to newcomers?",
+      "why": "An individual’s survival and a population’s inherited change are easily conflated.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Organism entry",
+          "gloss": "concrete outcomes",
+          "definition": "Begin with observed differences in individual performance and connect them to inheritance.",
+          "reasons": [
+            "Learners can reason from tangible outcomes.",
+            "The example shows why trait consequences matter."
+          ],
+          "refs": [
+            "pop",
+            "adapt"
+          ],
+          "move": "Confusion that individuals evolve during their lives would prompt a population-first account."
+        },
+        {
+          "name": "Population entry",
+          "gloss": "frequency change",
+          "definition": "Begin with inherited variation and intergenerational frequencies.",
+          "reasons": [
+            "It gives evolution the right unit and time scale.",
+            "It distinguishes evolutionary change from acclimation."
+          ],
+          "refs": [
+            "pop",
+            "adapt"
+          ],
+          "move": "Difficulty linking abstract frequencies to observable processes would favor an organism example."
+        }
+      ]
+    },
+    {
+      "category": "Integration and communication",
+      "name": "Lineage diagram emphasis",
+      "question": "Should a tree illustration emphasize branching order or elapsed time?",
+      "why": "Unscaled branch lengths are often misread as duration or progress.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Topology",
+          "gloss": "descent relationships",
+          "definition": "Show branching order with explicit notice that lengths are schematic.",
+          "reasons": [
+            "It communicates relationships without implying unsupported dates.",
+            "It reduces clutter when timing is irrelevant."
+          ],
+          "refs": [
+            "life",
+            "tree"
+          ],
+          "move": "Reliable dated estimates essential to the question would favor a time tree."
+        },
+        {
+          "name": "Elapsed time",
+          "gloss": "dated branches",
+          "definition": "Use time-calibrated branches with stated uncertainty.",
+          "reasons": [
+            "It connects branching to events and duration.",
+            "It distinguishes recent splits from older ones with similar topology."
+          ],
+          "refs": [
+            "life",
+            "tree"
+          ],
+          "move": "Poor calibration would make a schematic branching diagram preferable."
+        }
+      ]
+    },
+    {
+      "category": "Integration and communication",
+      "name": "Common ancestor explanation",
+      "question": "Should teaching begin from widely shared characters or nested derived characters?",
+      "why": "Shared basic traits and newer branch-defining traits do different evidential work.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Widely shared",
+          "gloss": "continuity first",
+          "definition": "Introduce inherited features spread across distant lineages.",
+          "reasons": [
+            "This builds an intuitive case for deep relatedness.",
+            "It connects many forms in one comparative story."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "If students use broad features to infer fine branching order, add nested characters first."
+        },
+        {
+          "name": "Nested derived",
+          "gloss": "branch detail first",
+          "definition": "Start with characters that distinguish particular sets of relatives.",
+          "reasons": [
+            "It shows how evidence resolves a branch.",
+            "It differentiates shared ancestral traits from more informative derived ones."
+          ],
+          "refs": [
+            "tree",
+            "evidence"
+          ],
+          "move": "If fine distinctions obscure deep continuity, begin with shared structure."
+        }
+      ]
+    },
+    {
+      "category": "Integration and communication",
+      "name": "Model organisms",
+      "question": "Should a teaching example favor a simplified model or a natural diversity comparison?",
+      "why": "Tractable examples can make atypical biology appear universal.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Simplified case",
+          "gloss": "isolate mechanism",
+          "definition": "Use a case where the key relationship is easy to isolate.",
+          "reasons": [
+            "It clarifies a core explanatory step.",
+            "It reduces competing changes during instruction."
+          ],
+          "refs": [
+            "life",
+            "gen"
+          ],
+          "move": "Consistent transfer errors would favor starting with multiple natural cases."
+        },
+        {
+          "name": "Diverse cases",
+          "gloss": "show boundaries",
+          "definition": "Compare systems where the relationship holds differently or only conditionally.",
+          "reasons": [
+            "Contrast exposes background assumptions.",
+            "It supports realistic transfer to unfamiliar organisms."
+          ],
+          "refs": [
+            "life",
+            "gen"
+          ],
+          "move": "If learners cannot identify the shared mechanism at all, introduce a simpler foundational case."
+        }
+      ]
+    },
+    {
+      "category": "Integration and communication",
+      "name": "Evidence consensus",
+      "question": "How should a map discuss open questions within established evolution?",
+      "why": "It must keep live methodological uncertainty distinct from settled foundations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Consensus anchors",
+          "gloss": "established findings",
+          "definition": "Set out common descent and evolutionary change before comparing explanatory choices.",
+          "reasons": [
+            "A stable anchor prevents methodological differences from implying basic factual equivalence.",
+            "It gives learners common terms."
+          ],
+          "refs": [
+            "evidence",
+            "pop"
+          ],
+          "move": "If this repeatedly suppresses live narrow alternatives, foreground the unresolved question after stating its scope."
+        },
+        {
+          "name": "Open-case anchors",
+          "gloss": "specific live question",
+          "definition": "Begin with a bounded case where different methods illuminate distinct uncertainties.",
+          "reasons": [
+            "It demonstrates how evolutionary science progresses under common ground.",
+            "It invites evidence-based updates with concrete criteria."
+          ],
+          "refs": [
+            "evidence",
+            "pop"
+          ],
+          "move": "If audiences misread the case as doubt about the foundation, lead with explicit consensus."
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "life": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §1.2 Themes and Concepts of Biology (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Properties of life, levels of organization and tree reading."
+    },
+    "pop": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §19.1 Population Evolution (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Population approach to evolutionary change and Hardy–Weinberg assumptions."
+    },
+    "gen": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §19.2 Population Genetics (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Gene flow, drift, sources of variation and nonrandom mating."
+    },
+    "adapt": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §19.3 Adaptive Evolution (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Fitness, forms of selection and limits of adaptation."
+    },
+    "spec": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §18.2 Formation of New Species (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Reproductive barriers, geographic separation and diversification."
+    },
+    "tree": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §20.2 Determining Evolutionary Relationships (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Homology, analogy and combining character evidence."
+    },
+    "evidence": {
+      "citation": "Fowler, Roush and Wise, Concepts of Biology, §11.3 Evidence of Evolution (2013)",
+      "url": "https://openstax.org/books/concepts-biology/pages/11-3-evidence-of-evolution",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Fossils, comparative anatomy, biogeography and molecular evidence."
+    },
+    "mendel": {
+      "citation": "Clark, Douglas and Choi, Biology 2e, §12.3 Laws of Inheritance (2018)",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "access": "Full textbook section accessible; relevant portions read",
+      "note": "Segregation, independent assortment and linkage."
+    },
+    "grant": {
+      "citation": "Grant and Grant, Unpredictable evolution in a 30-year study of Darwin’s finches, Science (2002)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11976447/",
+      "access": "Indexed abstract and metadata only",
+      "note": "Longitudinal trait and selection observations on Daphne Major. Study duration comes from the title."
+    },
+    "hybrid": {
+      "citation": "Lamichhaney et al., Rapid hybrid speciation in Darwin’s finches, Science (2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29170277/",
+      "access": "Indexed abstract and metadata only",
+      "note": "Documented origin of a reproductively isolated hybrid lineage; supports possibility, not frequency."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Cell Boundary Analyst",
+      "kind": "archetype",
+      "about": "Defines living individuals through bounded self-maintenance and observable cellular function.",
+      "voice": "I start with what maintains an individual through time.",
+      "open": 44,
+      "receptive": "Coherent cases where a lineage-level definition answers a question cells cannot.",
+      "closed": "Definitions that quietly equate reproduction by each individual with life.",
+      "emblem": "M3 17l6-10 4 6 3-3 5 7H3z",
+      "ratings": [
+        [
+          88,
+          0
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          47,
+          54
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          55,
+          62
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          37,
+          44
+        ],
+        [
+          37,
+          44
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          57,
+          0
+        ],
+        [
+          0,
+          57
+        ],
+        [
+          50,
+          57
+        ],
+        [
+          57,
+          0
+        ],
+        [
+          0,
+          57
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          59,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Population Mechanist",
+      "kind": "archetype",
+      "about": "Starts with allele-frequency change and explicit null hypotheses.",
+      "voice": "I distinguish change in the population from an explanation of its cause.",
+      "open": 49,
+      "receptive": "Independent phenotypic observations that sharpen a population model.",
+      "closed": "Selection stories offered before checking sampling and structure.",
+      "emblem": "M4 18h16M6 14l6-8 6 8M12 6v12",
+      "ratings": [
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          92
+        ],
+        [
+          92,
+          0
+        ],
+        [
+          0,
+          92
+        ],
+        [
+          0,
+          92
+        ],
+        [
+          0,
+          92
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          0,
+          73
+        ],
+        [
+          73,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          0,
+          55
+        ]
+      ]
+    },
+    {
+      "name": "Field Ecologist",
+      "kind": "archetype",
+      "about": "Uses natural context, demographic observation and environmental variation to explain outcomes.",
+      "voice": "I ask where and when a proposed mechanism matters.",
+      "open": 61,
+      "receptive": "Common-environment evidence that separates persistence from immediate context.",
+      "closed": "Universal fitness claims extrapolated from a single setting.",
+      "emblem": "M4 7h16M4 12h16M4 17h16M7 4v16M17 4v16",
+      "ratings": [
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          70,
+          77
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Historical Systematist",
+      "kind": "archetype",
+      "about": "Uses time, shared characters and geological context to reconstruct descent.",
+      "voice": "I work from traces of descent and compare alternative histories.",
+      "open": 53,
+      "receptive": "Functional evidence that distinguishes convergence from inheritance.",
+      "closed": "Similarity rankings treated as ancestral trees without a character model.",
+      "emblem": "M12 3l8 9-8 9-8-9zM4 12h16",
+      "ratings": [
+        [
+          61,
+          0
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          61,
+          0
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          0,
+          96
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          0,
+          96
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          87,
+          0
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          87,
+          0
+        ],
+        [
+          0,
+          87
+        ],
+        [
+          87,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Inheritance Modeler",
+      "kind": "archetype",
+      "about": "Starts with simple nuclear inheritance models and tests identifiable departures.",
+      "voice": "I like a baseline that can fail in informative ways.",
+      "open": 39,
+      "receptive": "Linkage or context effects that predict a repeatable departure.",
+      "closed": "Ad hoc added factors that never change what the model predicts.",
+      "emblem": "M4 18l4-6 4 4 4-9 4 11M4 18h16",
+      "ratings": [
+        [
+          57,
+          0
+        ],
+        [
+          57,
+          0
+        ],
+        [
+          0,
+          57
+        ],
+        [
+          0,
+          57
+        ],
+        [
+          57,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          0,
+          96
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          0,
+          84
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          0,
+          67
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          71
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          0,
+          64
+        ],
+        [
+          64,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Boundary Pluralist",
+      "kind": "archetype",
+      "about": "Treats organism, lineage and species criteria as serving distinct questions.",
+      "voice": "I want the criterion and the job it performs to be explicit.",
+      "open": 74,
+      "receptive": "Choosing one criterion when its purpose and edge cases are clear.",
+      "closed": "Forcing one definition across fossils, sexual populations and asexual lineages.",
+      "emblem": "M4 6h16v12H4zM8 10h8M8 14h8",
+      "ratings": [
+        [
+          0,
+          94
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          52,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          61,
+          68
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          61,
+          68
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          0,
+          74
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          0,
+          94
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          67,
+          74
+        ],
+        [
+          70,
+          77
+        ],
+        [
+          70,
+          77
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          70,
+          77
+        ],
+        [
+          70,
+          77
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          74,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ]
+      ]
+    },
+    {
+      "name": "Estuary Survey Notebook",
+      "kind": "sample",
+      "about": "A fictional field technician comparing shell forms across an environmental gradient.",
+      "voice": "I want a classification that survives another field season.",
+      "open": 64,
+      "receptive": "Taxonomic revisions supported by evidence relevant to the estuary.",
+      "closed": "Treating all field pattern as evidence of inherited difference.",
+      "emblem": "M3 12l9-8 9 8-9 8zM12 4v16",
+      "ratings": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          51,
+          58
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          0,
+          76
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          0,
+          79
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          0,
+          56
+        ],
+        [
+          0,
+          56
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          56,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Island Museum Curator",
+      "kind": "sample",
+      "about": "A fictional curator integrating fossil exhibits and living species records.",
+      "voice": "I trace what each specimen can show and what remains inferred.",
+      "open": 58,
+      "receptive": "New ancestry evidence that keeps specimen provenance visible.",
+      "closed": "Reclassifications that erase uncertainty in the historical record.",
+      "emblem": "M4 5h6l4 7-4 7H4M20 5h-6l-4 7 4 7h6",
+      "ratings": [
+        [
+          61,
+          0
+        ],
+        [
+          54,
+          61
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          61,
+          0
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          47,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          54
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          69
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          90
+        ]
+      ]
+    }
+  ]
+}

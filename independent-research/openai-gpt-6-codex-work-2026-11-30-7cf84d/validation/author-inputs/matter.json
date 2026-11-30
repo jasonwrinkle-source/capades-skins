@@ -1,0 +1,2874 @@
+{
+  "name": "Mattercapades",
+  "domain": "applied physics of materials and quantum technologies",
+  "meter": "priority",
+  "about": "Compare how evidence about physical response, manufacturing, and quantum hardware translates into design and deployment choices.",
+  "stance": "Tie each preference to the service envelope, uncertainty and explicitly named performance criterion. Compare proof of a physical mechanism, performance across production, and evidence of practical usefulness as separate claims.",
+  "activity": false,
+  "sources": {
+    "M1": {
+      "citation": "Jain et al. (2013), Commentary: The Materials Project, APL Materials 1, 011002, doi:10.1063/1.4812323",
+      "url": "https://ets.lbl.gov/publications/commentary-materials-project",
+      "access": "Abstract and publisher metadata via laboratory repository; full-paper mirror unavailable",
+      "note": "Used for the stated role of high-throughput computed property data only."
+    },
+    "M2": {
+      "citation": "National Academies of Sciences, Engineering, and Medicine (2019), Quantum Computing: Progress and Prospects, Summary and hardware chapters, doi:10.17226/25196",
+      "url": "https://www.nationalacademies.org/read/25196/chapter/2",
+      "access": "Selected full-text portions consulted",
+      "note": "Grounds physical errors, coding, architecture considerations, and distinction between hardware and useful applications. Historic hardware benchmarks are not treated as current."
+    },
+    "M4": {
+      "citation": "Ashby (2010 file edition), Material and process charts, Version I, Cambridge Engineering Department",
+      "url": "https://users.fs.cvut.cz/libor.benes/vyuka/engineeringmaterials/2-Materials-Charts-2010.pdf",
+      "access": "Full PDF accessed, selected charts and introduction consulted",
+      "note": "Grounds property cross-plots, response, and design trade-offs. The charts do not qualify a new component."
+    },
+    "M5": {
+      "citation": "Roylance (2001), Fatigue, MIT Mechanics of Materials module",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/f678e01017186c53d45845ad93c07938_MIT3_11F99_fatigue.pdf",
+      "access": "Full module accessed, selected sections consulted",
+      "note": "Grounds cyclic failure, crack growth and limits of monotonic test results. Maintenance paths are editorial design contrasts."
+    },
+    "M6": {
+      "citation": "Materials Project (undated), Calculation Details",
+      "url": "https://docs.materialsproject.org/methodology/materials-methodology/calculation-details",
+      "access": "Full methods documentation page consulted",
+      "note": "Grounds the computed-property representation and provenance; it does not establish predictive adequacy for every property."
+    },
+    "M7": {
+      "citation": "Google Quantum AI and Collaborators (2024 online; 2025 issue), Quantum error correction below the surface code threshold, Nature 638, 920–926",
+      "url": "https://www.nature.com/articles/s41586-024-08449-y",
+      "access": "Full accelerated article PDF accessed, abstract and error suppression calculation checked",
+      "note": "Grounds the stated hardware-scoped memory result. It is not a complete application benchmark."
+    },
+    "M8": {
+      "citation": "Degen, Reinhard and Cappellaro (2017), Quantum sensing, Rev. Mod. Phys. 89, 035002",
+      "url": "https://arxiv.org/pdf/1611.02427",
+      "access": "Full review PDF accessed, selected text including sensitivity equation consulted",
+      "note": "Grounds signal transduction, decoherence, readout, and sensing protocols."
+    },
+    "M9": {
+      "citation": "UNEP International Resource Panel (2024), Global Resources Outlook 2024, report overview",
+      "url": "https://www.unep.org/en/publications/report/global-resources-outlook-2024",
+      "access": "Full overview page consulted; full report not inspected for these statements",
+      "note": "Used to locate the scope and circularity concerns. No numerical outcome or product-specific lifecycle claim is taken from this page."
+    }
+  },
+  "profiles": [
+    {
+      "name": "Structural pragmatist",
+      "kind": "archetype",
+      "about": "Ideal type responsible for reliable in-service mechanical behavior.",
+      "voice": "Give me the real load and flaw envelope before telling me which material wins.",
+      "open": 69,
+      "ratings": [
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to directional design after multiaxial service loads have been bounded.",
+      "closed": "Closed to extrapolating smooth coupon strength over a known fracture problem.",
+      "emblem": "M4 20V5h16v15M4 12h16M12 5v15"
+    },
+    {
+      "name": "Discovery screener",
+      "kind": "archetype",
+      "about": "Ideal type building diverse material candidate portfolios from tractable descriptors.",
+      "voice": "I search broadly in a comparable representation, then make the specimens that would change the ranking.",
+      "open": 78,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to an experimental screen where defect response reverses the computed rank.",
+      "closed": "Closed to treating computed stability as a product qualification.",
+      "emblem": "M4 19l8-14 8 14H4zM8 15h8"
+    },
+    {
+      "name": "Production custodian",
+      "kind": "archetype",
+      "about": "Ideal type making an observed material response repeatable across batches.",
+      "voice": "My material property includes the spread from the real route, and my design has to live with it.",
+      "open": 75,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to equivalent routes after an aging-sensitive qualification.",
+      "closed": "Closed to approving a material on one exceptional specimen.",
+      "emblem": "M3 19h18M5 17l4-7 4 3 6-8"
+    },
+    {
+      "name": "Fault-tolerance engineer",
+      "kind": "archetype",
+      "about": "Ideal type comparing component performance against measured logical protection.",
+      "voice": "Better components matter, but the scaling trend has to survive the full correction cycle.",
+      "open": 73,
+      "ratings": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ]
+      ],
+      "receptive": "Open to unprotected runs when they isolate an actual application bottleneck.",
+      "closed": "Closed to equating one good isolated element with a usable error-corrected array.",
+      "emblem": "M12 3l8 5v8l-8 5-8-5V8zM4 8l8 5 8-5M12 13v8"
+    },
+    {
+      "name": "Quantum sensor developer",
+      "kind": "archetype",
+      "about": "Ideal type translating transduction and coherence into reproducible measurement.",
+      "voice": "I judge sensitivity for the input we actually seek and under the surroundings that we can control.",
+      "open": 80,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to stronger coupling if independent checks bound the additional disturbance.",
+      "closed": "Closed to claiming gain from a filter that discards the target signal.",
+      "emblem": "M4 4h16v16H4zM4 4l16 16M4 20L20 4"
+    },
+    {
+      "name": "Circular service designer",
+      "kind": "archetype",
+      "about": "Ideal type evaluating maintenance and material recovery over the intended service life.",
+      "voice": "I compare the whole product life before locking in interfaces or a feedstock.",
+      "open": 84,
+      "ratings": [
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to durable permanent joins where a bounded lifecycle comparison favors them.",
+      "closed": "Closed to calling a material choice improved from acquisition impact alone.",
+      "emblem": "M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"
+    },
+    {
+      "name": "Cleo at the repair lab",
+      "kind": "sample",
+      "about": "Fictional engineer qualifying an enclosure with a brittle interface and recurrent heat cycling.",
+      "voice": "I start from the joint and keep alternatives available if the aging test agrees.",
+      "open": 76,
+      "ratings": [
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to a new surface if cycling confirms adhesion and preserved thermal response.",
+      "closed": "Closed to assuming a catalog bulk property qualifies this interface.",
+      "emblem": "M4 17c4 0 4-10 8-10s4 10 8 10M4 20h16"
+    },
+    {
+      "name": "Sam at the clock prototype",
+      "kind": "sample",
+      "about": "Fictional researcher comparing a stabilized bench sensor to a planned small field system.",
+      "voice": "I keep the intrinsic benchmark and also budget for support and plausible drift.",
+      "open": 77,
+      "ratings": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          58,
+          19
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          20,
+          57
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          91,
+          -62
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ],
+        [
+          -59,
+          89
+        ]
+      ],
+      "receptive": "Open to controlled bench comparisons during mechanism diagnosis.",
+      "closed": "Closed to attributing a field advantage to sensitivity alone.",
+      "emblem": "M12 3v18M3 12h18M6 6l12 12M6 18L18 6"
+    }
+  ],
+  "topics": [
+    {
+      "category": "Load and response",
+      "name": "Lightweight design",
+      "question": "Should a mass-limited bending member be designed first for stiffness or strength?",
+      "why": "The limiting deformation and limiting stress select different property combinations.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Stiffness first",
+          "gloss": "limit deflection",
+          "definition": "Screen materials by the stiffness objective for the specified geometry.",
+          "reasons": [
+            "Serviceability can limit performance long before fracture.",
+            "Specific modulus is useful when mass and elastic response compete."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A verified failure margin that controls service life would move the objective to strength."
+        },
+        {
+          "name": "Strength first",
+          "gloss": "avoid yielding",
+          "definition": "Screen by the stress or load the component must withstand.",
+          "reasons": [
+            "A strength requirement prevents permanent damage under use.",
+            "Specific strength helps when allowable mass is fixed."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A defect-free strength margin with excessive deflection would move priority to stiffness."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Flaw tolerance",
+      "question": "For an inspection-limited structural part, which performance should anchor selection?",
+      "why": "A nominal strength comparison can omit sensitivity to an existing crack.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Flaw resistance",
+          "gloss": "tolerate cracks",
+          "definition": "Rank candidates by relevant fracture resistance and defects in use.",
+          "reasons": [
+            "Cracks can concentrate stress well below smooth-specimen failure.",
+            "Detectable flaw size can be tied to service requirements."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "A verified flaw population below critical sizes with a tight mass limit would favor a strength-led screen."
+        },
+        {
+          "name": "Nominal strength",
+          "gloss": "smooth specimen limit",
+          "definition": "Use yield or tensile strength first where flaw risks are adequately controlled.",
+          "reasons": [
+            "Smooth-specimen data are widely comparable within a test convention.",
+            "A large strength margin helps resist expected peak loads."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Field defects much larger than modeled would favor a fracture-led screen."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Repeated loading",
+      "question": "What should define the primary requirement for a repeatedly loaded part?",
+      "why": "Static loads may induce different failure modes from repeated cycles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Peak-load margin",
+          "gloss": "limit single-event stress",
+          "definition": "Set a documented margin for maximum expected loading.",
+          "reasons": [
+            "One severe overload can dominate failure.",
+            "Clear peak requirements support fast feasibility screening."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "Damage under many subyield cycles would favor fatigue limits."
+        },
+        {
+          "name": "Fatigue performance",
+          "gloss": "track cyclic damage",
+          "definition": "Test against a representative spectrum of repeated loads.",
+          "reasons": [
+            "Cracks may grow below monotonic yield.",
+            "Representative cycles give a maintenance-relevant comparison."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "A demonstrably rare-duty part with overload as the main hazard would favor peak margins."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Vibration control",
+      "question": "Should a vibration-prone component prioritize stiffness or material damping?",
+      "why": "Resonance position and energy loss are separate control handles.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Shift resonance",
+          "gloss": "stiffness or mass change",
+          "definition": "Move key natural frequencies away from service excitation.",
+          "reasons": [
+            "Separation reduces resonant response without relying on loss.",
+            "The design can remain stable over repeatable excitation bands."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A broad or variable source crossing the new resonance would favor damping."
+        },
+        {
+          "name": "Dissipate motion",
+          "gloss": "use loss mechanisms",
+          "definition": "Choose a material or layer that increases mechanical energy dissipation.",
+          "reasons": [
+            "Damping can reduce response across an uncertain band.",
+            "It can preserve otherwise useful section properties."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Loss varying strongly over the expected temperature range would favor frequency separation."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Heat transport",
+      "question": "Should a thermally constrained enclosure favor spreading heat or resisting heat flow?",
+      "why": "The thermal objective changes with the location of protected and heated regions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Heat spreading",
+          "gloss": "conduct away",
+          "definition": "Use a high-conductivity path from a local source to an effective sink.",
+          "reasons": [
+            "Spreading reduces local hot spots.",
+            "A conductive body can distribute gradients over more area."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A hot exterior coupled to a cold protected volume would reverse the priority."
+        },
+        {
+          "name": "Heat isolation",
+          "gloss": "reduce transfer",
+          "definition": "Use a lower-conductivity separation to limit through-flow.",
+          "reasons": [
+            "An isolated region exchanges heat more slowly.",
+            "Thermal load from surroundings is reduced."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A shield trapping internally generated heat would favor an intentional conductive route."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Expansion mismatch",
+      "question": "Should a layered component match expansion coefficients or accommodate mismatch mechanically?",
+      "why": "Even an acceptable mean temperature can generate internal stress during cycling.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Match expansion",
+          "gloss": "materials compatibility",
+          "definition": "Select joined materials that expand comparably over the operating range.",
+          "reasons": [
+            "Differential thermal strains are smaller.",
+            "Joint loads can stay below the onset of damage."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A needed pair of functions unavailable in matched materials would favor compliance."
+        },
+        {
+          "name": "Accommodate mismatch",
+          "gloss": "mechanical relief",
+          "definition": "Use geometry or a compliant layer to permit relative motion.",
+          "reasons": [
+            "Material choices retain separate functions.",
+            "Stress can be redirected away from a brittle interface."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Joint creep or loss of alignment from compliance would favor material matching."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Response direction",
+      "question": "Should design exploit directional properties or prefer approximate isotropy?",
+      "why": "Orientation is a lever only if load directions and manufacture are controlled.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Directional response",
+          "gloss": "align to duties",
+          "definition": "Place directional stiffness or transport along known service axes.",
+          "reasons": [
+            "Material can be concentrated where loads occur.",
+            "Different axes can host distinct functions."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Poorly controlled orientation or multiaxial surprise loads would favor isotropic response."
+        },
+        {
+          "name": "Isotropic response",
+          "gloss": "uniform directions",
+          "definition": "Use a materially similar response in all relevant directions.",
+          "reasons": [
+            "Uncertain load orientation is less consequential.",
+            "Property verification needs fewer orientation-specific assumptions."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Stable load axes and a meaningful weight advantage would favor directional tailoring."
+        }
+      ]
+    },
+    {
+      "category": "Load and response",
+      "name": "Test analogue",
+      "question": "Should initial screening use standard coupons or geometry-matched test pieces?",
+      "why": "Material numbers and structural response can diverge through process and geometry.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Standard coupon",
+          "gloss": "comparable property",
+          "definition": "Measure standardized specimens to compare batches and materials.",
+          "reasons": [
+            "Geometry effects are held broadly constant.",
+            "Test results can be interpreted against shared property databases."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "A dominant failure at the actual joint would favor geometry-matched testing."
+        },
+        {
+          "name": "Geometry-matched piece",
+          "gloss": "service mechanism",
+          "definition": "Test representative shapes made by the intended route.",
+          "reasons": [
+            "Notches and interfaces are included.",
+            "Process-induced defects can be observed where service exposes them."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "Wide candidate diversity with no clear geometry-specific effect would favor coupon screening."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Screening basis",
+      "question": "Should a discovery campaign start from a computation or a measured candidate library?",
+      "why": "Screening breadth and fidelity to formed specimens are different sources of evidence.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Computed screen",
+          "gloss": "rapid ranking",
+          "definition": "Rank candidates by validated computed descriptors and record assumptions.",
+          "reasons": [
+            "Many hypothetical compositions can be considered before synthesis.",
+            "A stable descriptor makes ranking reusable."
+          ],
+          "refs": [
+            "M1",
+            "M6"
+          ],
+          "move": "A measured disagreement that repeatedly reverses plausible candidates would favor experiments first."
+        },
+        {
+          "name": "Measured screen",
+          "gloss": "direct properties",
+          "definition": "Test a designed library of physical candidates.",
+          "reasons": [
+            "The measured response includes process effects that a perfect crystal may lack.",
+            "Early measurements reveal synthesis barriers."
+          ],
+          "refs": [
+            "M1",
+            "M4"
+          ],
+          "move": "A validated descriptor with strong rank prediction over a much larger search space would favor computation first."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Design direction",
+      "question": "Should candidate selection start from a target application or a material with an unusual useful response?",
+      "why": "The starting point changes the search space and which specifications are fixed.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Requirement first",
+          "gloss": "application-led",
+          "definition": "Translate intended use into constraints before ranking candidates.",
+          "reasons": [
+            "The ranking can be tied to service requirements.",
+            "Engineering tradeoffs are visible early."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A verified new function with no established application might justify searching from the property."
+        },
+        {
+          "name": "Property first",
+          "gloss": "discovery-led",
+          "definition": "Explore uses of a measured unusual response before fixing one design.",
+          "reasons": [
+            "Unexpected applications remain possible.",
+            "Follow-up work can test limits of the new phenomenon."
+          ],
+          "refs": [
+            "M1",
+            "M4"
+          ],
+          "move": "A reliable target market with strict requirements would favor application-led screening."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Descriptor choice",
+      "question": "Should a candidate model prioritize physically interpretable descriptors or broader multivariate fit?",
+      "why": "More flexible prediction can obscure the conditions under which it transfers.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Interpretable descriptors",
+          "gloss": "mechanism-linked",
+          "definition": "Choose features tied to specified physical mechanisms.",
+          "reasons": [
+            "Failure can be traced to a physical assumption.",
+            "A transparent feature often supports low-data comparison."
+          ],
+          "refs": [
+            "M4",
+            "M6"
+          ],
+          "move": "Repeated audited prediction failures from missing interactions would favor a richer model."
+        },
+        {
+          "name": "Multivariate fit",
+          "gloss": "learn interactions",
+          "definition": "Use varied descriptors and compare against independent test cases.",
+          "reasons": [
+            "Conditional interactions can enter without an explicit first-order model.",
+            "Complex ranking can improve where data coverage is credible."
+          ],
+          "refs": [
+            "M1",
+            "M6"
+          ],
+          "move": "Poor transfer to a new material family would restore emphasis on interpretable physics."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Structure representation",
+      "question": "What structure should be primary for screening a crystalline solid?",
+      "why": "The average lattice and actual microstructure answer different performance questions.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ideal periodic solid",
+          "gloss": "simulate ordered reference",
+          "definition": "Use a specified periodic structure as the screening baseline.",
+          "reasons": [
+            "Constituent trends emerge in a comparable representation.",
+            "The reference is computationally tractable."
+          ],
+          "refs": [
+            "M6"
+          ],
+          "move": "A sensitivity audit showing defect-controlled performance would demand a realistic structural model."
+        },
+        {
+          "name": "Defect-aware solid",
+          "gloss": "represent service structure",
+          "definition": "Model measured departures from ideal structure where relevant.",
+          "reasons": [
+            "Observed response often depends on interfaces and disorder.",
+            "Likely processing variation can be propagated."
+          ],
+          "refs": [
+            "M5",
+            "M6"
+          ],
+          "move": "A verified bulk property insensitive to realistic defect densities would justify the ideal model."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Composition choice",
+      "question": "Should a materials portfolio prioritize incremental variants or distant candidate families?",
+      "why": "Local optimization and broader discovery expose different opportunities.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Adjacent variants",
+          "gloss": "explore known family",
+          "definition": "Modify candidates within a validated structural or compositional family.",
+          "reasons": [
+            "Prior processing knowledge reduces uncertainty.",
+            "Trends can be compared with a close reference."
+          ],
+          "refs": [
+            "M1",
+            "M4"
+          ],
+          "move": "An observed ceiling across known variants would favor a broader search."
+        },
+        {
+          "name": "Family diversification",
+          "gloss": "sample distant classes",
+          "definition": "Allocate tests to structurally or chemically distinct materials.",
+          "reasons": [
+            "New mechanisms can escape an old performance ceiling.",
+            "Portfolio dependence on one feedstock can decrease."
+          ],
+          "refs": [
+            "M1",
+            "M4"
+          ],
+          "move": "A performance target accessible by a qualified modification would favor adjacency."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Data standard",
+      "question": "Should shared property data impose tight test harmonization or retain heterogeneity with detailed provenance?",
+      "why": "Uniform data ease comparison and heterogeneous data expand coverage.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Harmonized dataset",
+          "gloss": "one test envelope",
+          "definition": "Include only observations satisfying a common measurement protocol.",
+          "reasons": [
+            "Direct comparison needs fewer corrections.",
+            "Outlying trends are easier to investigate."
+          ],
+          "refs": [
+            "M4",
+            "M6"
+          ],
+          "move": "Excluding a material class because the protocol is technically impossible would favor richer metadata."
+        },
+        {
+          "name": "Provenance-rich dataset",
+          "gloss": "different declared envelopes",
+          "definition": "Retain multiple protocols with their conditions and uncertainty.",
+          "reasons": [
+            "The archive represents more of real material behavior.",
+            "Method effects can become objects of study."
+          ],
+          "refs": [
+            "M1",
+            "M6"
+          ],
+          "move": "Persistent ranking mistakes caused by uncontrolled protocol differences would favor harmonization."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Spread criterion",
+      "question": "Should early selection compare the best observed result or reproducible across-batch properties?",
+      "why": "A record specimen can show feasibility without supporting manufacture.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Best specimen",
+          "gloss": "show potential",
+          "definition": "Use the strongest verified observed response as a discovery signal.",
+          "reasons": [
+            "Promising mechanisms need not be lost in an immature process.",
+            "A known reachable result can guide process development."
+          ],
+          "refs": [
+            "M1",
+            "M5"
+          ],
+          "move": "Large variation unexplained after several batches would force attention to reproducibility."
+        },
+        {
+          "name": "Batch reproducibility",
+          "gloss": "show deployability",
+          "definition": "Rank candidates by repeatable results across representative batches.",
+          "reasons": [
+            "The spread predicts use better than one exceptional specimen.",
+            "Process sensitivity becomes visible before scaling."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "Early discovery with controlled replicates still in development would warrant reporting the best result separately."
+        }
+      ]
+    },
+    {
+      "category": "Materials discovery",
+      "name": "Candidate advancement",
+      "question": "Should follow-up optimize one property or a feasible tradeoff frontier?",
+      "why": "A high single property can be unusable when other constraints bind.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Single-property target",
+          "gloss": "focus the improvement",
+          "definition": "Improve a demonstrated bottleneck while checking hard constraints.",
+          "reasons": [
+            "Progress on the binding constraint is easy to measure.",
+            "A focused experiment can identify a mechanism."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Finding multiple simultaneously binding requirements would favor a frontier."
+        },
+        {
+          "name": "Tradeoff frontier",
+          "gloss": "compare feasible combinations",
+          "definition": "Evaluate multiple objectives and surface dominated candidates.",
+          "reasons": [
+            "Useful compromises remain visible.",
+            "Different applications can choose different portions of the same evidence."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A well-defined requirement leaving all but one property ample margin would justify a targeted improvement."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Process choice",
+      "question": "Should early component research use a mature route or a novel route promising a distinct microstructure?",
+      "why": "Process selection changes variability, property and scalability.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Mature route",
+          "gloss": "known process window",
+          "definition": "Start from a process with qualified tools and known variation.",
+          "reasons": [
+            "Baseline yield and variability can be estimated.",
+            "The experiment can isolate an unfamiliar material effect."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A mature route unable to create the necessary structure would favor a novel route."
+        },
+        {
+          "name": "Novel route",
+          "gloss": "enable new structure",
+          "definition": "Investigate manufacturing with a new structure-control capability.",
+          "reasons": [
+            "The resulting property combination may exceed existing options.",
+            "Process-structure relationships can be tested directly."
+          ],
+          "refs": [
+            "M1",
+            "M4"
+          ],
+          "move": "Uncorrectable variability at representative scale would favor the mature route."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Surface strategy",
+      "question": "Should a service problem be addressed in the bulk or at the surface?",
+      "why": "Degradation at an interface may not be fixed by changing average properties.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Bulk selection",
+          "gloss": "whole material response",
+          "definition": "Choose a bulk material addressing the service environment.",
+          "reasons": [
+            "Performance is less dependent on maintaining a thin layer.",
+            "A joined structure can have fewer interfaces to inspect."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "Evidence the working load is stable and degradation remains superficial would favor surface treatment."
+        },
+        {
+          "name": "Surface strategy",
+          "gloss": "engineer the interface",
+          "definition": "Modify only the surface where the interaction is localized.",
+          "reasons": [
+            "Bulk functions can be preserved.",
+            "Less specialty material is needed."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "Loss or cracking of the layer under cycling would favor bulk resistance."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Join design",
+      "question": "Should a multi-material component prioritize fewer joins or specialized functional parts?",
+      "why": "Interfaces can add failure modes while constituent specialization can improve service.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Reduce joins",
+          "gloss": "simplify interfaces",
+          "definition": "Favor an integral part with fewer material boundaries.",
+          "reasons": [
+            "There are fewer sources of debonding.",
+            "Inspection is concentrated on the material itself."
+          ],
+          "refs": [
+            "M4",
+            "M5"
+          ],
+          "move": "A required response unavailable in one material would favor distinct parts."
+        },
+        {
+          "name": "Specialize parts",
+          "gloss": "separate functions",
+          "definition": "Assign distinct tasks to materials and qualify their interface.",
+          "reasons": [
+            "Each material can be selected for its governing requirement.",
+            "Modules may be replaced separately."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Interface failure dominating the qualified design would favor fewer joins."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Tolerance allocation",
+      "question": "Should a manufacturer tighten geometry tolerance or design around its measured variation?",
+      "why": "Some properties shift sharply near a threshold and others allow robust design.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Tighter tolerance",
+          "gloss": "reduce variation",
+          "definition": "Narrow production limits for a critical physical dimension.",
+          "reasons": [
+            "Tighter distribution reduces tail risk.",
+            "Hardware can remain near measured optimum response."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "Yield costs exceeding gains at the observed sensitivity would favor tolerance-aware design."
+        },
+        {
+          "name": "Variation-tolerant design",
+          "gloss": "robust geometry",
+          "definition": "Change geometry to reduce response sensitivity across measured tolerances.",
+          "reasons": [
+            "Production yield can improve without extra sorting.",
+            "Different batches remain usable under the same service claim."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A sharply constrained function requiring narrow tolerances would favor tighter manufacture."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Inspection scheduling",
+      "question": "Should service checks occur on a fixed cycle or respond to condition signals?",
+      "why": "Monitoring changes which aging histories trigger action.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fixed schedule",
+          "gloss": "routine inspections",
+          "definition": "Inspect at defined service or use intervals.",
+          "reasons": [
+            "An explicit calendar is easy to implement.",
+            "Hidden degradation receives attention despite missing sensors."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "Large individual variability with a validated precursor would favor condition-based checks."
+        },
+        {
+          "name": "Condition monitoring",
+          "gloss": "follow degradation",
+          "definition": "Use qualified indicators to trigger inspection or replacement.",
+          "reasons": [
+            "Parts with different damage histories can receive different attention.",
+            "Trend changes may be found between routine checks."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "A precursor failing to appear before critical deterioration would favor fixed intervals or complementary checks."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Maintenance posture",
+      "question": "Should degradation response emphasize retesting or replacement?",
+      "why": "Inspection evidence can extend life only when the relevant defect can be bounded.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Retest for service",
+          "gloss": "qualify continued use",
+          "definition": "Assess actual degradation against a declared service criterion.",
+          "reasons": [
+            "Remaining capacity can avoid needless replacement.",
+            "Trend measurements may improve future design."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "An undetectable or fast-evolving damage mode would favor replacement."
+        },
+        {
+          "name": "Replace on policy",
+          "gloss": "renew capacity",
+          "definition": "Replace components on a conservative schedule while examining causes.",
+          "reasons": [
+            "Reliance on incomplete damage detection decreases.",
+            "Service logistics become predictable."
+          ],
+          "refs": [
+            "M5"
+          ],
+          "move": "A verified high-confidence screening method with much unused life would favor retesting."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "End-of-life design",
+      "question": "Should a multi-material design prioritize separation or longer uninterrupted service?",
+      "why": "Environmental ranking can change across product life and system boundary.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Separation",
+          "gloss": "recover constituents",
+          "definition": "Design joins and labeling for disassembly and material recovery.",
+          "reasons": [
+            "Clean fractions are easier to reuse.",
+            "Repair or replacement of a part can become simpler."
+          ],
+          "refs": [
+            "M9"
+          ],
+          "move": "A service penalty causing frequent total replacements would favor durability."
+        },
+        {
+          "name": "Service extension",
+          "gloss": "retain function longer",
+          "definition": "Prioritize long life and durable joins where service dominates total use.",
+          "reasons": [
+            "Fewer replacements may reduce material demand.",
+            "Stable performance can reduce maintenance burdens."
+          ],
+          "refs": [
+            "M5",
+            "M9"
+          ],
+          "move": "A documented end-of-life cost exceeding the durability benefit would favor separation."
+        }
+      ]
+    },
+    {
+      "category": "Manufacture and service",
+      "name": "Supply qualification",
+      "question": "Should a specification require one exact material route or qualify equivalent routes?",
+      "why": "Substitution can make supply resilient and bring hidden material variability.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fixed specification",
+          "gloss": "preserve known route",
+          "definition": "Use a narrow process and material specification for a demanding function.",
+          "reasons": [
+            "The tested material state remains identifiable.",
+            "Fewer transfer assumptions enter certification."
+          ],
+          "refs": [
+            "M4"
+          ],
+          "move": "A validated substitute with equivalent service tests would justify widening."
+        },
+        {
+          "name": "Equivalent routes",
+          "gloss": "qualify substitutes",
+          "definition": "Accept alternatives that pass independent target tests.",
+          "reasons": [
+            "Supply interruption need not halt production.",
+            "Competition can reveal lower-impact sources."
+          ],
+          "refs": [
+            "M4",
+            "M9"
+          ],
+          "move": "An aging mismatch despite passing short tests would justify narrowing equivalence."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Hardware starting point",
+      "question": "Should a gate demonstrator prioritize lithographic integration or identical natural emitters?",
+      "why": "Platform choice changes which sources of variability dominate.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Engineered circuits",
+          "gloss": "integrated device route",
+          "definition": "Use patterned solid-state quantum elements with on-chip control.",
+          "reasons": [
+            "Fabrication can place many elements and interconnects on one substrate.",
+            "Operation and readout can be co-designed."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Poor uniformity overwhelming calibration would favor a platform with naturally similar elements."
+        },
+        {
+          "name": "Atomic elements",
+          "gloss": "natural transition route",
+          "definition": "Use controlled natural quantum transitions as the device states.",
+          "reasons": [
+            "Equivalent species share transition structure.",
+            "Long coherence can be valuable where isolation is strong."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Control and interconnect overhead limiting the target experiment would favor integrated circuits."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Qubit protection",
+      "question": "Should a hardware milestone prioritize physical coherence or measured error suppression at logical scale?",
+      "why": "Physical gates and logical code behavior measure different layers.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Physical coherence",
+          "gloss": "improve device layer",
+          "definition": "Reduce material and control noise before expanding coding overhead.",
+          "reasons": [
+            "Better physical behavior increases the range of useful circuits.",
+            "Controlled experiments can localize noise mechanisms."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "A reproducible threshold crossing would increase the value of an error-suppression milestone."
+        },
+        {
+          "name": "Logical suppression",
+          "gloss": "test protected behavior",
+          "definition": "Demonstrate improvement as a code is enlarged under specified cycles.",
+          "reasons": [
+            "The result directly checks whether added resources help.",
+            "Correlation and decoding effects become visible."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "An observed logical error floor traced to a device mechanism would move priority to physical improvement.",
+          "stat": "Google Quantum AI and Collaborators (online 2024), abstract: the reported distance-7 memory had 0.143% ± 0.003% error per error-correction cycle, with suppression factor 2.14 ± 0.02 per increment of two in code distance; a memory result within the demonstrated regime"
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Connectivity",
+      "question": "Should a quantum project prefer dense fixed nearest-neighbor links or configurable links over greater distance?",
+      "why": "Link geometry changes routing overhead and interaction calibration.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Fixed local links",
+          "gloss": "regular topology",
+          "definition": "Use stable interactions primarily between nearby units.",
+          "reasons": [
+            "Geometry can map directly to local code layouts.",
+            "Integration and calibration can exploit repeatable neighborhoods."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Routing overhead dominating useful operations would favor configurable reach."
+        },
+        {
+          "name": "Configurable links",
+          "gloss": "select distant interaction",
+          "definition": "Support links that can address farther-separated units selectively.",
+          "reasons": [
+            "Certain circuits need fewer intermediate interactions.",
+            "Separated modules can be combined flexibly."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "A large fidelity penalty from configurable coupling would favor local links."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Hardware yield",
+      "question": "Should installation target a few exceptional components or many similarly reliable components?",
+      "why": "A headline element does not guarantee usable array performance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Exception targets",
+          "gloss": "push a device limit",
+          "definition": "Select high-performing devices to test a specific mechanism.",
+          "reasons": [
+            "Best measured behavior demonstrates a feasible direction.",
+            "Noise causes can be isolated in a favorable specimen."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "Array defects consistently blocking the target would favor uniformity first."
+        },
+        {
+          "name": "Uniform array",
+          "gloss": "control distribution",
+          "definition": "Prioritize distribution and stable performance across a device stack.",
+          "reasons": [
+            "Outliers can otherwise cap scaling.",
+            "Calibration and replacement become more predictable."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "A model bottleneck linked to one attainable performance improvement would justify exceptional devices for a mechanism test."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Benchmark choice",
+      "question": "Should a quantum benchmark lead with component fidelity or a whole-task metric?",
+      "why": "A component test can localize faults while a task checks the integrated performance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Component benchmark",
+          "gloss": "localized performance",
+          "definition": "Measure individual gate, readout or memory quality in defined conditions.",
+          "reasons": [
+            "Specific defects can guide engineering.",
+            "Repeated changes can be compared under one protocol."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "Poor task performance despite strong component checks would favor an integrated measure."
+        },
+        {
+          "name": "Task benchmark",
+          "gloss": "integrated result",
+          "definition": "Report the quality and resources of a defined complete task.",
+          "reasons": [
+            "Interactions between components enter the result.",
+            "A useful classical or quantum reference can be included."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "A task score unable to identify why an upgrade failed would justify component checks first."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Control placement",
+      "question": "Should engineering prioritize local control interfaces or centralized high-level orchestration?",
+      "why": "Control locality affects wiring, timing, and fault isolation.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Local control",
+          "gloss": "near-die operation",
+          "definition": "Move relevant control closer to hardware where feasible.",
+          "reasons": [
+            "Short routing can reduce interconnect burden.",
+            "Feedback delays can become easier to bound."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Local power or thermal load impairing device quality would favor central placement."
+        },
+        {
+          "name": "Central orchestration",
+          "gloss": "remote coordination",
+          "definition": "Keep substantial control and decision logic in a coordinated external system.",
+          "reasons": [
+            "Complex logic can be upgraded independently.",
+            "Shared timing and diagnostics have one point of coordination."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Latency or scaling of interconnect dominating stable feedback would favor locality."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Noise handling",
+      "question": "Should a testbed improve passive shielding or exploit active calibration and compensation?",
+      "why": "Environmental susceptibility and drift correction bound different errors.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Passive isolation",
+          "gloss": "reduce coupling",
+          "definition": "Change the environment to reduce unwanted disturbances.",
+          "reasons": [
+            "Fewer fluctuations need to be estimated.",
+            "The protection can operate without feedback lag."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "A residual drift measurable and predictable within the feedback interval would favor active correction."
+        },
+        {
+          "name": "Active compensation",
+          "gloss": "track and respond",
+          "definition": "Measure disturbance and apply a calibrated correction.",
+          "reasons": [
+            "Slow variations can be corrected without redesigning the package.",
+            "Diagnostics can identify correlated sources."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "Fast noise outside feedback bandwidth or large correction artifacts would favor isolation."
+        }
+      ]
+    },
+    {
+      "category": "Quantum hardware",
+      "name": "Prototype objective",
+      "question": "Should early hardware demonstrate a protected primitive or deliver an unprotected useful-scale experiment?",
+      "why": "Staging changes which unknowns get resolved first.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Protected primitive",
+          "gloss": "scalability gate",
+          "definition": "Demonstrate a small controlled primitive with an error-corrected path.",
+          "reasons": [
+            "Error scaling has a concrete check.",
+            "Resources and faults can be measured early."
+          ],
+          "refs": [
+            "M2",
+            "M7"
+          ],
+          "move": "An intended near-term task robust to current device noise would support an unprotected prototype."
+        },
+        {
+          "name": "Unprotected task",
+          "gloss": "near-term evidence",
+          "definition": "Run a scoped experiment without full correction and compare it with qualified baselines.",
+          "reasons": [
+            "Integration bottlenecks surface early.",
+            "Application limits can be compared with existing alternatives."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "A task advantage disappearing under realistic error and resource accounting would favor a protected primitive."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Sensing priority",
+      "question": "Should a quantum sensor be selected chiefly for coherence time or strength of signal coupling?",
+      "why": "Long coherence and appreciable transduction can conflict.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Long coherence",
+          "gloss": "extend interrogation",
+          "definition": "Suppress environmental processes that erase usable phase information.",
+          "reasons": [
+            "More coherent evolution can accumulate a weak signal.",
+            "A quieter baseline can make averaging more effective."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Signal coupling too weak to reach target sensitivity would change priority."
+        },
+        {
+          "name": "Strong transduction",
+          "gloss": "increase response",
+          "definition": "Increase the response of the sensor to the target quantity.",
+          "reasons": [
+            "A signal can accumulate measurably in a shorter time.",
+            "Resources can be focused on the physical interaction carrying information."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Coupling increases also introducing proportional nuisance noise would favor longer coherence."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Sensor format",
+      "question": "Should a spatial sensing task prioritize an ensemble or an individual quantum element?",
+      "why": "Signal averaging and spatial locality trade off under different targets.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Ensemble sensor",
+          "gloss": "many emitters",
+          "definition": "Use jointly interrogated elements to estimate an aggregate response.",
+          "reasons": [
+            "A large total signal aids readout.",
+            "Averages can stabilize response over local variability."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Spatial heterogeneity below the ensemble scale would favor a local element."
+        },
+        {
+          "name": "Individual element",
+          "gloss": "local probe",
+          "definition": "Use one controllable element to interrogate a narrowly defined region.",
+          "reasons": [
+            "Local differences can remain visible.",
+            "The interaction geometry can be individually characterized."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "A relatively uniform signal with inadequate count rate would favor an ensemble."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Readout improvement",
+      "question": "Should sensor work seek stronger readout per shot or collect more repeated shots?",
+      "why": "Repetition can help independent noise and fail under drift or disturbance.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Readout quality",
+          "gloss": "more information per shot",
+          "definition": "Improve the distinguishability of outputs under a specified measurement.",
+          "reasons": [
+            "Short episodes can be characterized without long averaging.",
+            "The same observation time returns more usable information."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Readout itself disturbing the target would favor repeated gentler acquisition."
+        },
+        {
+          "name": "Repeated shots",
+          "gloss": "average stable results",
+          "definition": "Collect more trials under verified similar conditions.",
+          "reasons": [
+            "Independent fluctuations can average down.",
+            "The improvement can use existing readout hardware."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Drift or correlations dominating the gain would favor better single-shot accuracy."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Probe waveform",
+      "question": "Should sensing emphasize a static field measurement or selected time-varying components?",
+      "why": "A signal filter can reject noise and exclude the quantity of interest.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Static response",
+          "gloss": "quasi-steady target",
+          "definition": "Use a protocol aimed at constant or slowly varying inputs.",
+          "reasons": [
+            "Steady offsets remain observable.",
+            "The measured value may connect directly to a reference standard."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "Strong slow background obscuring a periodic target would favor a frequency-selective protocol."
+        },
+        {
+          "name": "Frequency selectivity",
+          "gloss": "oscillating target",
+          "definition": "Use a protocol tuned to input variations in a specified band.",
+          "reasons": [
+            "Out-of-band nuisance response can be reduced.",
+            "Known modulation can improve discrimination."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "A target whose decisive content is steady would favor static sensitivity."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Advantage metric",
+      "question": "Should a technology demonstration report intrinsic sensitivity or deployed total performance?",
+      "why": "A laboratory advantage can disappear when support costs enter.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Intrinsic metric",
+          "gloss": "bench instrument performance",
+          "definition": "Compare sensitivity, stability or error under documented controlled conditions.",
+          "reasons": [
+            "A physical design improvement is directly visible.",
+            "Noise effects are easier to isolate."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "Operating costs or state preparation dominating the deployment would favor a full-system metric."
+        },
+        {
+          "name": "System metric",
+          "gloss": "end-to-end utility",
+          "definition": "Compare results including time, calibration, support and classical baseline.",
+          "reasons": [
+            "Decision makers see total resource requirements.",
+            "Hidden bottlenecks become visible."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "A developmental mechanism experiment with no deployment claim could report intrinsic values first."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Operating environment",
+      "question": "Should technology development prioritize a controlled enclosure or robustness under changing field conditions?",
+      "why": "The most precise laboratory device can fail in the intended environment.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Controlled enclosure",
+          "gloss": "isolate and characterize",
+          "definition": "Use stabilized conditions where the physical mechanism can be isolated.",
+          "reasons": [
+            "Calibration assumptions are easier to test.",
+            "Precision can reveal previously unobserved dynamics."
+          ],
+          "refs": [
+            "M8"
+          ],
+          "move": "A use case requiring untethered operation would justify prioritizing robustness."
+        },
+        {
+          "name": "Field robustness",
+          "gloss": "tolerate changing conditions",
+          "definition": "Qualify performance across plausible operating disturbances.",
+          "reasons": [
+            "Proof of utility includes real environmental variation.",
+            "Support burden can be compared with available alternatives."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "A field result dominated by unknown nuisance coupling would justify controlled diagnosis."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Technology portfolio",
+      "question": "Should a program specialize in one hardware platform or preserve multiple options?",
+      "why": "Platform concentration and comparison produce different information.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Platform focus",
+          "gloss": "deepen one route",
+          "definition": "Concentrate research on the platform best matched to a scoped task.",
+          "reasons": [
+            "Teams can build cumulative integration expertise.",
+            "A consistent architecture streamlines benchmarks."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "An expected scaling limit too uncertain to resolve on schedule would favor alternatives."
+        },
+        {
+          "name": "Platform diversity",
+          "gloss": "keep comparison open",
+          "definition": "Keep distinct platforms active against task-specific milestones.",
+          "reasons": [
+            "Different noise and integration risks remain uncorrelated.",
+            "Shared comparison can reveal mistaken platform assumptions."
+          ],
+          "refs": [
+            "M2"
+          ],
+          "move": "Evidence of a well-established fit to the specific task would favor concentration."
+        }
+      ]
+    },
+    {
+      "category": "Sensing and technology choices",
+      "name": "Release assertion",
+      "question": "Should an applied physics report emphasize a benchmark milestone or verified usefulness?",
+      "why": "A component improvement earns a different claim from solving a practical problem.",
+      "risk": false,
+      "poles": [
+        {
+          "name": "Benchmark milestone",
+          "gloss": "claim scoped advance",
+          "definition": "State the exact device or material limit that improved and its conditions.",
+          "reasons": [
+            "The claim can survive changes in applications.",
+            "Readers know what was directly demonstrated."
+          ],
+          "refs": [
+            "M4",
+            "M7"
+          ],
+          "move": "A complete independent evaluation reaching the target use case would justify a usefulness claim."
+        },
+        {
+          "name": "Verified usefulness",
+          "gloss": "demonstrate task fit",
+          "definition": "Show a qualified advantage on a defined practical task against a good baseline.",
+          "reasons": [
+            "Resource accounting matches the intended use.",
+            "Deployment conditions become part of the evidence."
+          ],
+          "refs": [
+            "M2",
+            "M8"
+          ],
+          "move": "Lack of a credible baseline or limited environmental coverage would favor a scoped milestone."
+        }
+      ]
+    }
+  ],
+  "gaps": "Device physics here covers selected gate-based hardware and quantum sensors. Quantum networking, quantum materials in their own right, semiconductor manufacturing yield, fracture codes, and independently audited lifecycle case studies need further coverage. Very different mechanisms are under one applied-physics umbrella. Route maturity, intrinsic sensitivity, and practical readiness should stay separate. The quantum-memory statistic documents a particular experiment and cannot establish cross-platform superiority."
+}
