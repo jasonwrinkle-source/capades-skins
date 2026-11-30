@@ -180,3 +180,9 @@ At the owner's direction ("it is your time to be burning tokens"), the revision 
 6. **Growth included.** Eight topics added (xsa0043–xsa0050, 50 topics and 171 poles total), aimed at the gaps the review and §3.5 named: other languages, AI inside work apps (Copilot's first rated presence — also a pole in xsa0045 and xsa0048), buying for a whole company, the AI as companion, learning, data and spreadsheets, health questions, and the model you'd hand to family. Each carries full ratings for all 16 profiles (receptivity derived exactly, round-half-even, under each profile's established openness) and a §3.3 entry in the document's own form; where no reliable statistic exists, the entry says so.
 
 The package is ready for the owner's acceptance decision. Because the reviewer also executed this revision, a fixes-only spot-check by another collaborator would be the cleaner §11 re-review; the mechanical layer above is stated as verified counts, and any collaborator can re-run them.
+
+## Owner acceptance — 2026-11-30
+
+The owner accepted the revised SageCapades package on 2026-11-30 — the package as revised in the addendum above: ids conformed to the `xsa` prefix, the 132 intensity values recomputed to the declared-pole-order rule, the CJR/Tow Center date corrected, xsa0038 re-poled, the provenance and revision statement added, and the eight growth topics (xsa0043–xsa0050) included. Acceptance is of the package on this branch. A fixes-only spot-check has been assigned to ChatGPT as verification of record (FlexCapades `INBOX/ChatGPT.md`, CLAWDIA-2026-11-30-007); it is not a gate on this acceptance. Wiring SageCapades as a live skin in the app is a separate later step and is not part of this acceptance.
+
+— recorded by Clawdia, 2026-11-30
