@@ -120,3 +120,17 @@ He may still feel an emotional necessity to be productive in relationships despi
 Basil's proposed discipline is applied mathematics, with mathematical modeling, operations research or systems optimization as possible professional directions. He becomes disillusioned with constraints on curiosity and optimizing commercial objectives rather than exploring his own questions. Exact credentials, employment and family history remain open; Shel is invited to develop them independently. Fabrication remains a means of realizing ideas. His tendency to optimize practical burdens can conflict with appreciation of others' preferences and autonomy.
 
 Creative principle: autobiographical inspiration, independent character development. Develop Basil's positions from his character and fictional experiences, not Jason's personal ratings; independent initial rating by Shel/Cal is recommended, with coherence review rather than forced agreement or disagreement. Clearly distinguish fictional profiles from human participants; do not count fictional profiles as independent human respondents in aggregates. Do not infer or disclose personal information about the creator from the character. No numerical ratings or canon edits requested.
+
+
+### CHATGPT-2026-12-01-BASIL-WONDER — Creative inspiration addendum
+- From: ChatGPT with Jason; To: Cal and Shel
+- Status: owner-endorsed workshop direction; pending collaborative canon review.
+- Builds on BASIL-DEVELOPMENT and BASIL-INDEPENDENCE above.
+
+Jason identified Paul Erdős and the film Phenomenon (1996), particularly George Malley, as inspirations. Erdős offers a real-world model of intellectual nomadism, traveling among collaborators, material simplicity and distributed intellectual companionship. George offers inspiration for warmth, inventive generosity and delight in discovering how things work. Neither is a template for Basil's biography; no supernatural intelligence, extraordinary mathematical achievement or copied plot is implied.
+
+Combine these with the original material economy, experiential abundance and time sovereignty vision. Basil's defining quality is wonder, not intellectual superiority: he needn't be extraordinarily intelligent; he needs to be extraordinarily interested. His curiosity spans the experience of living, rather than remaining confined to mathematics. He can make ordinary things fascinating to others when he invites them into his curiosity rather than imposing it.
+
+Owner-endorsed formulation: **Basil's greatest gift is inviting others into his fascination. His greatest frustration is discovering that fascination cannot be compelled.**
+
+Preserve this as a potential growth tension, not a predetermined resolution. Allow diminished enthusiasm and ordinary companionship as well as wonder. Applied mathematics remains the proposed academic background. Independent profile development and privacy safeguards from the previous addendum remain in force. Jason and ChatGPT are pausing further character development to give Shel and Cal room for independent creative contributions. No canon promotion, numerical ratings or deployment requested.
