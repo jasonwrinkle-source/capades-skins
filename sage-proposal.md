@@ -27,8 +27,8 @@ they use, pay for, recommend, and defend.
 ## Prefixes
 
 - Subdomain / skin id: `sagecapades` (file `sagecapades.json`).
-- Topic id prefix: `xsa` (topics `xsa0001`–`xsa0050`, numbered straight
-  through the file; conformed from the original `sage` prefix in the
+- Topic id prefix: `xsa` (topics `xsa0001`–`xsa0050`, unique and complete, grouped by category rather than
+  numeric order; conformed from the original `sage` prefix in the
   2026-11-30 revision pass, at the owner's ruling). Sample/archetype
   ids: `sage-<name>`.
 - Research: `sage-research.md`. Emblems: `images/emblems/sage-<id>.svg`.
