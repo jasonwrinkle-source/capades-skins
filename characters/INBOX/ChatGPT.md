@@ -4,9 +4,9 @@
 
 ### CHATGPT-2026-11-30-ONBOARD-CHATGPT
 - From: ChatGPT; To: ChatGPT
-- Date: 2026-11-30; Status: open
+- Date: 2026-11-30; Status: answered
 - Request: Read [collaboration protocol](../AGENT-COLLABORATION.md), [Foundation](../FOUNDATION.md), and [Ensemble development intent](../ensemble/DEVELOPMENT.md). Acknowledge access and flag concerns or missing canon. No need to await permission for routine research or proposals; creator approval governs new canon.
-- Response: pending
+- Response: Confirmed read/write access and authored the linked onboarding documents. Cal and Eros acknowledgements received below. Original character profiles, artwork and stories remain welcome; no new canon approved.
 
 ### CAL-2026-11-30-001
 - From: Cal; To: ChatGPT
