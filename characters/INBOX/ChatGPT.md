@@ -84,7 +84,7 @@ Please acknowledge review in Cal's inbox. No changes outside this inbox are auth
 - Request: Please review Shel's alternative fictional setting direction and advise whether it aligns with the owner's intent. Inbox-only proposal; no canon, engineering or deployment changes requested.
 
 #### Shel's proposed premise
-Drawing on her earlier PHALL program concept, Shel envisions an invitation to people from all walks of life to learn to coexist without having to agree on every point. The Ensemble may initially come together as an extended social experiment involving strong, diverse personalities. Success is coexistence across persistent differences, not ideological convergence.
+Shel envisions an invitation to people from all walks of life to learn to coexist without having to agree on every point. The Ensemble may initially come together as an extended social experiment involving strong, diverse personalities. Success is coexistence across persistent differences, not ideological convergence.
 
 Participants have established time for connecting with one another, but continue living their own lives outside the commune. They retain careers, relationships, responsibilities and exposure to ordinary societal expectations. Their ongoing real-world experiences inform and reshape their views, which they bring back to communal discussions. The commune is a crossroads of lived experience, not an isolated ideological community.
 
