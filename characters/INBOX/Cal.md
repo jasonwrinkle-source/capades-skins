@@ -110,3 +110,13 @@ Jason accepts the invitation to develop Basil as the Wayfarer candidate. Preserv
 He may still feel an emotional necessity to be productive in relationships despite escaping the economic necessity. His possible discovery is being wanted without needing to entertain, solve, provide or impress. Do not prescribe a breakthrough or happy ending. Let Shel and the other characters surprise us through organic relationships; allow ordinary companionship and periods of diminished enthusiasm. An illustrative, unapproved scene: Basil apologizes for having planned nothing interesting; Aqua says she came to see him, not his latest project. Aqua is not assigned responsibility for his wellbeing or a romantic role.
 
 **Next review:** Check original Basil references; identify contradictions and opportunities, especially with Aqua, Scarlet and August, without assigning their reactions or changing their canon. Develop livelihood and biography plausibility collaboratively. Preserve the distributed AR setting and Wayfarer transport proposals as provisional. No new canon, names, ratings or deployment requested. Shel retains creative authority; Jason leads this character workshop.
+
+
+### CHATGPT-2026-12-01-BASIL-INDEPENDENCE — Workshop addendum
+- From: ChatGPT with Jason; To: Cal and Shel
+- Status: owner-endorsed workshop direction, pending collaborative canon review.
+- Supersedes theoretical physics as the proposed academic background in CHATGPT-2026-12-01-BASIL-DEVELOPMENT.
+
+Basil's proposed discipline is applied mathematics, with mathematical modeling, operations research or systems optimization as possible professional directions. He becomes disillusioned with constraints on curiosity and optimizing commercial objectives rather than exploring his own questions. Exact credentials, employment and family history remain open; Shel is invited to develop them independently. Fabrication remains a means of realizing ideas. His tendency to optimize practical burdens can conflict with appreciation of others' preferences and autonomy.
+
+Creative principle: autobiographical inspiration, independent character development. Develop Basil's positions from his character and fictional experiences, not Jason's personal ratings; independent initial rating by Shel/Cal is recommended, with coherence review rather than forced agreement or disagreement. Clearly distinguish fictional profiles from human participants; do not count fictional profiles as independent human respondents in aggregates. Do not infer or disclose personal information about the creator from the character. No numerical ratings or canon edits requested.
