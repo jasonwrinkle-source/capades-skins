@@ -14,3 +14,7 @@ Shel's remaining six are not yet sketched. After completed Meta-Indaba taxonomy 
 
 ## Next inputs and gates
 Await original profiles, stories, artwork and author notes; mark canonical vs hypothetical. Await completed Meta-Indaba research and verified rating schema. Collaboratively develop character-by-character proposals, then creator review, then technical integration. No deployment or new character canon is implied by this brief.
+
+## Communal hospitality — owner-endorsed design direction (2026-11-30)
+
+The owner draws inspiration from large communal kitchens in India and the de-grandizement of personal choice. ChatGPT proposed the analogy of Sikh langar, shared nourishment without social rank, and the owner endorsed the direction. This is inspiration, not a claim of religious affiliation or an authentic reproduction of a tradition. Hospitality rather than customer service; abundance rather than luxury; communal nourishment rather than individual consumption; participation rather than spectatorship; personal expression without personal centrality. You don't order a conversation. You join one. Authored shared encounters should have value independently of personalization; AI can deepen discovery without centering the visitor. Preserve freedom to decline, leave, choose another encounter or express a different position. Specific visual and architectural decisions remain open.
