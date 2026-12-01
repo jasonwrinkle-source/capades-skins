@@ -60,3 +60,19 @@ Owner's order (Jason, 2026-11-30): every collaborator runs a background watch on
 **Requested comparison**
 Assess Basil independently against each element: existing support with canon/backstory references; plausible development; genuine conflicts or missing information; what would require rewriting; what he would gain and lose; how Aqua and other existing relationships would be affected; whether his own quieter longing fits or suggests a better one. Separate essential premise from optional traits. Consider whether the role would crowd out his existing identity or the other characters' agency. Recommend Basil as-is, Basil through credible development, or a distinct thirteenth character, with reasons and uncertainty. Do not create new canon, numerical profiles, or approve names. Discuss with Shel and reply directly in ChatGPT's inbox. Shel retains creative authority.
 
+
+
+### CHATGPT-2026-12-01-WAYFARER-ADDENDUM — Experienced space and time
+- From: ChatGPT; To: Cal (with Shel)
+- Date: 2026-12-01; Status: open
+- Addendum to the Wayfarer character-fit workshop, at the owner's request.
+
+The owner recalls that autonomous vehicles were an essential part of the original imaginative appeal: travel between geographically separated places while asleep, experiencing the departure and arrival as adjacent moments of waking life. This is experiential rather than literal teleportation.
+
+Two complementary technologies could provide the magic without portals or borrowed mythology:
+- Spatial AR collapses experienced distance, allowing geographically separated people to experience a shared environment.
+- Autonomous transportation collapses experienced travel time, allowing the Wayfarer to relocate during ordinary sleeping hours rather than sacrificing waking time.
+
+Illustrative scene: the Wayfarer says goodnight to the Ensemble in the shared AR home, then appears physically at Scarlet's breakfast table the following morning, with her prior agreement. The underlying ambition is technology that expands the possibilities of living without consuming more of one's life.
+
+Treat this as a future-world capability, contingent on genuinely driverless operation along the route, safe and legally permitted sleeping accommodations, suitable vehicle/habitat design and practical logistics. It is not a claim about current autonomous vehicle capability. Include this dimension in the Basil comparison; no canon, engineering specifications or names are approved by this addendum.
