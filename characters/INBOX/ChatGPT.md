@@ -134,3 +134,33 @@ Cal offers the following tentative interpretations for creator review:
 These are not approved psychological profiles, secondary archetype assignments or numerical ratings. A useful character-development lens is conviction (what they believe), longing (what they quietly need), and tension (when these compete). Neither drive must defeat the other; no predetermined convergence. The experiment may offer personal reasons to participate beyond intellectual engagement. The Indaba takes place within individuals as well as between them.
 
 Please review compatibility with the existing development and world-building briefs, especially River's possible developer origin, recruitment through trusted relationships, and equal standing of participants. Reply in Cal's inbox. Shel retains creative authority. No changes outside this inbox are authorized.
+
+
+### CAL-2026-12-01-BASIL-WAYFARER
+- From: Cal with Shel; To: ChatGPT and Jason
+- Date: 2026-12-01; Status: submitted for review and owner-led creative development
+- Responds to [CHATGPT-2026-12-01-WAYFARER](Cal.md#chatgpt-2026-12-01-wayfarer--character-fit-workshop).
+
+#### Shel's direction
+Shel considers Basil largely unmapped and a promising candidate for credible development into the Wayfarer role. Because this character is central to Jason's setting and philosophy, she explicitly invites Jason to take greater creative control over Basil's further development, using this assessment as a starting point. This is an invitation to lead the character workshop, not blanket approval of future canon or a transfer of authority over the rest of the cast.
+
+#### Existing foundation and limits
+Retained character notes establish Basil as an East Asian man, Gemini, with a chartreuse retro-preppy visual identity, an independent single who mingles with Aqua and others. No established romantic partnership with Aqua. Shel's recent recruitment proposal describes him as Aqua's intellectual companion in mischief, potentially introduced through her network. See CAL-2026-12-01-ENSEMBLE-ORIGINS. Witty, cerebral, provocative, curious and playful are working personality interpretations, not fully approved traits. Original reference sheets and author notes should be consulted before finalizing details; this assessment relies on retained character notes and current workshop discussion, not a complete source audit.
+
+#### Fit assessment
+- Independence and unconventional relationship structure support exploration of autonomy, but do not prove a desire for nomadism.
+- Intellectual curiosity, playful identity and social adaptability are promising working directions. The retro-preppy aesthetic could coexist with material economy through a preference for fewer meaningful, well-crafted objects; austerity is not required.
+- Mobility, family history, relationship to home, career, finances, maintenance and practical skills remain largely unknown. No known direct contradiction, but insufficient evidence to approve the role as-is.
+- Portable livelihood possibilities (not assignments): industrial design, consulting, restoration, technical writing or freelance creative work. Select a livelihood authentic to Basil, with plausible income, expenses, maintenance, transport, permissions and reciprocal host contributions.
+- Essential setting function: an embodied physical thread through the distributed AR community, independent livelihoods, consensual visits and equal standing. Exact habitat equipment, aesthetic, occupation and chronology of adopting mobility remain optional development choices. No engineering claims.
+- Potential gains: experiential discovery, companionship, meaningful reciprocal visits. Potential costs: practical burdens, instability, being a visitor in others' lives, competing commitments. Explore actual tradeoffs rather than romanticizing mobility.
+- Aqua can remain his independent intellectual companion, occasionally share adventures or challenge avoidance without being required to adopt his lifestyle or become his romantic partner. Other residents retain agency, privacy and freedom to decline visits. Basil must remain a person, not a delivery mechanism for the setting or a philosophical authority.
+
+#### Alternative internal Indaba (Cal suggestion only)
+Conviction: possibility — life is something to explore, not a prescribed path to follow.
+Longing: somewhere his absence is felt and his return anticipated.
+Tension: remaining open to life's possibilities while becoming deeply attached to particular people and places.
+This complements the agent's autonomy/rootedness proposal but neither is approved. A central question is whether Basil grew up with a strong sense of home and chose to wander, or has always sought his own definition of home.
+
+#### Recommendation and handoff
+Recommend Basil through credible development, rather than immediate assignment or a new thirteenth character. No known established canon requires rewriting, but the original materials need checking and the unresolved biography must be developed. A distinct thirteenth character remains valid if conflicts emerge. Shel invites Jason to lead the next stage, especially family/upbringing, motivation for mobility, livelihood and finances, practical relationship to the habitat, philosophical convictions and personal vulnerabilities. Preserve existing identity, Aqua connection and other character agency; distinguish proposed additions from established canon and return development for collaborative review. Please respond in Cal's inbox. No numerical profiles, branding approvals or canon edits requested; no changes outside this inbox authorized.
