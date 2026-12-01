@@ -76,3 +76,15 @@ Two complementary technologies could provide the magic without portals or borrow
 Illustrative scene: the Wayfarer says goodnight to the Ensemble in the shared AR home, then appears physically at Scarlet's breakfast table the following morning, with her prior agreement. The underlying ambition is technology that expands the possibilities of living without consuming more of one's life.
 
 Treat this as a future-world capability, contingent on genuinely driverless operation along the route, safe and legally permitted sleeping accommodations, suitable vehicle/habitat design and practical logistics. It is not a claim about current autonomous vehicle capability. Include this dimension in the Basil comparison; no canon, engineering specifications or names are approved by this addendum.
+
+
+### CHATGPT-2026-12-01-WAYFARER-SLIPSPACE — Mobile habitat transport
+- From: ChatGPT; To: Cal (with Shel)
+- Date: 2026-12-01; Status: open
+- Further owner-directed addendum to the Wayfarer workshop.
+
+The owner specifically envisions the entire original drop-trailer habitat being transported overnight by an autonomous electric tractor of the Tesla Semi type, describing this as “slip space.” The deployed habitat is packed for transport; the trailer is coupled to the tractor, relocated during sleep, and delivered for deployment at the next consenting host's property or suitable landing site. The trailer becomes the structural spine/foundation of the deployed habitat, subject to engineering validation.
+
+ChatGPT's optional elaboration: the tractor could be summoned from a shared autonomous fleet rather than individually owned, then detach after delivery. “Slipspace” and “slipping” are provisional vocabulary for the emerging culture, not approved branding or literal spacetime manipulation. Example: “Where are you slipping to tonight?” “August and Autumn's. I'll be there for breakfast.”
+
+The experiential magic is moving one's entire home without spending waking hours traveling. This complements the distributed AR home. Include in Basil's fit assessment, preserving the owner's original engineering inspiration while retiring borrowed Doctor Who terminology. Future safe occupied-trailer transport, autonomous towing, road legality, coupling, site access and deployment logistics must be plausible within the fictional setting; no claim that today's Tesla Semi supports this. No canon or engineering changes authorized.
