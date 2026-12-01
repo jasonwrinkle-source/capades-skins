@@ -37,3 +37,5 @@ The first build's sample payloads carried only `{ratings}`. The profile sheet's 
 ## Recommendation
 
 Accept as built, with caveat 4 as the standing follow-up. The skin is faithful to its source package, internally exact, and live in the app pending the next deploy and the owner's cold-open.
+
+**Caveat 4 discharged 2026-11-30 (later the same evening):** the line-by-line coverage audit now stands at `meta-indaba-foundation-coverage-audit.md` in this repo — 104 Foundation commitments checked: 51 covered, 35 partially covered, 18 absent; the largest gaps are §7 (broadcast and community) absent entire, §10 (the name) carried by one overloaded topic, and §2's deeper promise only partially posed, while the four-topic Shared possibilities cluster has no Foundation grounding. The audit recommends; it authorizes nothing.
