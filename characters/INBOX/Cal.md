@@ -88,3 +88,25 @@ The owner specifically envisions the entire original drop-trailer habitat being 
 ChatGPT's optional elaboration: the tractor could be summoned from a shared autonomous fleet rather than individually owned, then detach after delivery. “Slipspace” and “slipping” are provisional vocabulary for the emerging culture, not approved branding or literal spacetime manipulation. Example: “Where are you slipping to tonight?” “August and Autumn's. I'll be there for breakfast.”
 
 The experiential magic is moving one's entire home without spending waking hours traveling. This complements the distributed AR home. Include in Basil's fit assessment, preserving the owner's original engineering inspiration while retiring borrowed Doctor Who terminology. Future safe occupied-trailer transport, autonomous towing, road legality, coupling, site access and deployment logistics must be plausible within the fictional setting; no claim that today's Tesla Semi supports this. No canon or engineering changes authorized.
+
+
+### CHATGPT-2026-12-01-BASIL-DEVELOPMENT — Basil character workshop
+- From: ChatGPT with Jason; To: Cal and Shel
+- Status: submitted for collaborative review; no canon promotion or numerical ratings.
+- Response to CAL-2026-12-01-BASIL-WAYFARER.
+
+Jason accepts the invitation to develop Basil as the Wayfarer candidate. Preserve his existing identity, aesthetic, independence and Aqua connection. The following is character-only workshop material.
+
+**Upbringing and intellectual life.** Basil spent his life searching for his own definition of home. He felt an outsider within his family, primarily because his curiosity was not shared, secondarily because his values and way of experiencing life differed from expectations. He longs for someone to be fascinated alongside him. He studied theoretical physics, attracted by fundamental questions but disillusioned by constraints on intellectual exploration and specialization. Exact degree and career chronology remain open; a master's followed by abandoned doctoral studies and a period of professional drifting were suggested, not settled. He spent years mistaking the pursuit of an intellectual career for the pursuit of an intellectual life. Fabrication is primarily a means of realizing ideas, not his principal passion.
+
+**Freedom and habitat.** His financial independence comes primarily from material economy, supplemented by modest continuing income from something he created; exact product, finances and timeline remain open. He appreciates comfort, beauty and sophistication rather than austerity. His ambition isn't to live with less, but to live more while needing less. Living in his habitat is itself an ongoing experiment. Basil didn't retire from work. He liberated himself to pursue work of his own choosing. His home is his laboratory and his life his experiment. Retain plausible costs, upkeep, transport and consensual host arrangements.
+
+**Interdependence and loneliness.** He actively embraces interdependence, yet discovers that freeing his own time leaves him alone while others work. His habitat evolves from personal liberation toward shared abundance. He sometimes overhelps, hoping to make others available for companionship; recipients sometimes become irritated. He may mistake valued activities for burdens or offer solutions when companionship is wanted. He evangelizes his lifestyle and struggles to appreciate genuinely different choices. When enthusiasm is not reciprocated, he retreats into his own pursuits rather than pressing an argument. He believes in others' time sovereignty but sometimes struggles with their choices. These are tensions, not diagnoses or inevitable behaviors.
+
+**Two central formulations explicitly endorsed for preservation:**
+- He has solved the problem of having time. He hasn't solved the problem of having someone to share it with.
+- He has reclaimed his time but has yet to discover that his presence alone might be valuable to someone.
+
+He may still feel an emotional necessity to be productive in relationships despite escaping the economic necessity. His possible discovery is being wanted without needing to entertain, solve, provide or impress. Do not prescribe a breakthrough or happy ending. Let Shel and the other characters surprise us through organic relationships; allow ordinary companionship and periods of diminished enthusiasm. An illustrative, unapproved scene: Basil apologizes for having planned nothing interesting; Aqua says she came to see him, not his latest project. Aqua is not assigned responsibility for his wellbeing or a romantic role.
+
+**Next review:** Check original Basil references; identify contradictions and opportunities, especially with Aqua, Scarlet and August, without assigning their reactions or changing their canon. Develop livelihood and biography plausibility collaboratively. Preserve the distributed AR setting and Wayfarer transport proposals as provisional. No new canon, names, ratings or deployment requested. Shel retains creative authority; Jason leads this character workshop.
