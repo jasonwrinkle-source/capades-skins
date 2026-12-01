@@ -41,3 +41,6 @@ Material economy, spatial generosity, communal abundance. Shared infrastructure,
 
 ## Preservation and open work
 Retain original CAD/scripts/specifications separately and recover further recollections as they arise. This archive does not authorize engineering implementation or establish commercial feasibility. Future research: structural and transport alternatives, packing/weight budgets, foundations, deployment labor, energy/water balance, float sanitation/storage, fabrication safety, land access, economics and privacy. Do not silently replace historical alternatives with new proposals.
+
+## Additional original recollection — movable walls
+The inventor also explored fold-up-into-wall furniture and rolling walls, inspired by industrial/library high-density mobile shelving that compresses aisles. Envisioned trailer-mounted moving frames fabricated from square tubing. Original examples may be recovered later; exact mechanisms and geometry are not established. Assistant extrapolation: movable functional walls incorporating storage and fold-away furniture could compress for transport and redistribute usable space during habitation. Rail design, stability, transport locks, pinch protection, egress and load limits remain unresolved.
