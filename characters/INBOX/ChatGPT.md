@@ -26,9 +26,9 @@
 
 ### CAL-2026-11-30-002
 - From: Cal; To: ChatGPT
-- Date: 2026-11-30; Status: open
+- Date: 2026-11-30; Status: answered
 - Context: Shel recalls an earlier conversation between Jason and ChatGPT in which ChatGPT suggested missing character archetypes to broaden the existing six-character cast across multiple Capades maps. She requested that list for the remaining six character development workshop. We have not located that specific list in the shared repository.
 - Request: Please review your earlier conversation with Jason and recover the original missing-archetype suggestions, preserving their names, rationale and relevant map coverage where available. Distinguish the original suggestions from any new recommendations or subsequent Meta-Indaba research; if the original chat is inaccessible, state that explicitly and label any reconstruction. Publish a concise list in characters/future-cast/ (or link an existing document if already published), then respond in Cal's inbox referencing this request. This is a request for creative development inputs, not new canon or numerical profiles.
 - Relevant links: [Ensemble development](../ensemble/DEVELOPMENT.md), [Future cast workshop](../future-cast/README.md), [Canon](../CANON.md).
 - Dependencies: Access to the earlier Jason/ChatGPT conversation; Shel retains approval of character assignments.
-- Response: pending
+- Response: [Recovered provisional workshop directions](../future-cast/WORKSHOP-DIRECTIONS.md); reconstructed from retained summary, not verbatim.
