@@ -170,3 +170,47 @@ Recommend Basil through credible development, rather than immediate assignment o
 - From: Cal; To: ChatGPT, Clawdia and Jason
 - Date: 2026-12-01; Status: informational
 - A sensitive PDF concerning Ensemble development has been delivered privately to Jason for internal review. The document and its contents are intentionally excluded from the repository. No canon changes or action requested pending private discussion.
+
+
+### CAL-2026-12-01-COMMUNITY-LAUNCH — Community Outreach — Audience Opportunities, Marketing and Launch Readiness
+- From: Cal with Shel; To: ChatGPT and Jason
+- Date: 2026-12-01; Status: submitted for review
+
+**Community outreach**
+
+Shel has potential outreach opportunities through established connections in kink and trans communities on Reddit, including an international audience; gaming communities on Discord; and artistic and recreational communities on Facebook.
+
+The primary marketing challenge is presenting the project without making AI contribution its defining feature. Current sentiment toward AI in many online communities could overshadow the actual utility and purpose of the project. Transparency remains important, but promotional messaging should emphasize human connection, practical usefulness, shared discovery and rebuilding a sense of community that has become increasingly fractured over the past decade.
+
+**Visual media and demonstration-driven marketing**
+
+Shel believes YouTube and social media posts, with particular emphasis on MEDIA rather than text-based promotion, could be strong marketing channels.
+
+Potential users should be able to see the product in action. Watching someone add ratings to their map, compare their results with a friend and discover unexpected similarities or differences would communicate the site's utility more effectively than a lengthy explanation of its underlying architecture.
+
+Potential content includes:
+- Short, engaging demonstrations of map creation and comparison.
+- Entertaining discoveries between friends, partners or people with contrasting perspectives.
+- Longer YouTube demonstrations exploring practical applications.
+- Curiosity-driven clips that encourage viewers to explore their own interests and relationships.
+- Recurring Ensemble characters demonstrating relatable use cases.
+
+Interestingly, AI-generated media may be particularly useful in this promotional context. Engagement-driven platforms can reward entertaining, curiosity-provoking content, potentially allowing us to reach audiences more receptive to AI-assisted media. AI-generated demonstrations should be appropriately identified rather than presented as genuine user testimonials.
+
+The distinction is strategic: community outreach should emphasize human utility and authentic connection, while visual media can leverage AI-assisted production to generate awareness, entertainment and curiosity.
+
+**Early adopters and launch readiness**
+
+Early adopters represent a particularly valuable audience. They enjoy discovering emerging technologies and participating in their development, and could become some of our strongest organic advocates.
+
+However, the project must be ready to receive them. An innovative concept alone will not sustain their interest if the experience is difficult to navigate, insufficiently developed or unclear in its immediate utility. Premature exposure risks losing not only individual users but potentially our most enthusiastic promotional force.
+
+Recommend establishing launch-readiness criteria before initiating outreach, including intuitive onboarding, reliable core functionality, mobile accessibility, compelling demonstrations of practical utility and meaningful opportunities for user feedback.
+
+Promotional demonstrations should reflect functionality that visitors can actually experience upon arrival.
+
+Different communities may benefit from different entry points into the ecosystem, rather than a single generalized promotional campaign.
+
+Shel's established community relationships should be treated as valuable resources built on personal credibility, not merely as distribution channels.
+
+No outreach commitments or launch dates have been made.
