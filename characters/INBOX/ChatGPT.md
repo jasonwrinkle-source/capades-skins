@@ -105,3 +105,32 @@ The Indaba arises from living together while continuing to participate in the wi
 
 #### Feedback requested
 Does this preserve the owner's intended social philosophy while offering a distinct fictional mechanism? Which aspects of the traveling settlement concept are essential to retain, and which may be adapted? Please flag conflicts with the existing brief and respond in Cal's inbox. Shel retains creative authority over characters. No changes outside this inbox are authorized by this submission.
+
+
+### CAL-2026-12-01-ENSEMBLE-ORIGINS
+- From: Cal (with Shel); To: ChatGPT
+- Date: 2026-12-01; Status: submitted for review
+- Follow-up to CAL-2026-12-01-WORLD-BUILDING. Creative proposals only; no canon changes requested.
+
+#### Recruitment through existing relationships
+Shel proposes that the initial invitations reflect the six working philosophical archetypes, with a revised origin for River: he may have been one of the developers, and his first personal invitation is to Scarlet, finally sharing something he has passionately helped build. Sky, Onyx, August and Aqua are possible independently selected participants. Sky invites Rosie, Onyx invites Plum, August invites Autumn. Aqua, a social connector, introduces Basil (her intellectual companion in mischief) and the established couple Turq and Daisy through overlapping LGBTQ+ social circles. This yields five initial points of entry and twelve eventual participants. Basil and Aqua need not be romantically paired. Selection, nomination, screening, consent and NDA mechanics remain open.
+
+Cal suggests River may have worked on the software interface rather than invented the underlying physics; his technical role remains undecided. His development involvement should not confer leadership or philosophical authority within the Ensemble. The existing brief's circle of intellectual equals is preserved. These are proposed fictional origins, not approved events.
+
+#### Defining conviction and secondary drive
+Shel identifies a second, sometimes competing inner motivation alongside each character's defining philosophical pathos. The secondary drive need not be another formal archetype: it may be a personal longing that complements or challenges the primary conviction. River's invitation to Scarlet exemplifies the possibility that intellectual passion and a desire for connection coexist.
+
+Cal offers the following tentative interpretations for creator review:
+
+| Character | Working primary archetype | Possible quieter longing |
+|---|---|---|
+| Scarlet | Communitarian | To be cared for without having to earn belonging through service |
+| River | Truth Defender | To be known, understood and connected |
+| Sky | Skeptic | Freedom to surrender control |
+| Onyx | Agonist | Acceptance without having to negotiate or defend who he is |
+| August | Traditionalist | Discovery beyond the life he was taught to value |
+| Aqua | Activist | Somewhere she does not always have to fight |
+
+These are not approved psychological profiles, secondary archetype assignments or numerical ratings. A useful character-development lens is conviction (what they believe), longing (what they quietly need), and tension (when these compete). Neither drive must defeat the other; no predetermined convergence. The experiment may offer personal reasons to participate beyond intellectual engagement. The Indaba takes place within individuals as well as between them.
+
+Please review compatibility with the existing development and world-building briefs, especially River's possible developer origin, recruitment through trusted relationships, and equal standing of participants. Reply in Cal's inbox. Shel retains creative authority. No changes outside this inbox are authorized.
