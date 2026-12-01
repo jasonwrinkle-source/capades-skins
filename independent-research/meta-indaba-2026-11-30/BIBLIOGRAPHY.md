@@ -1,0 +1,45 @@
+# Research leads and bibliography
+Background-known references, not independently verified in full for this package. Prior research bibliography remains a separate resource.
+
+- Buber, M. (1923). I and Thou.
+- Allport, G. (1954). The Nature of Prejudice.
+- Pettigrew, T. & Tropp, L. (2006). A meta-analytic test of intergroup contact theory. JPSP. https://doi.org/10.1037/0022-3514.90.5.751
+- Paluck, E., Green, S. & Green, D. (2019). The contact hypothesis re-evaluated. Behavioural Public Policy. https://doi.org/10.1017/bpp.2018.25
+- Stephan, W. & Stephan, C. (1985). Intergroup anxiety. Journal of Social Issues.
+- Aron et al. (2000). Couples' shared participation in novel and arousing activities and experienced relationship quality. JPSP. https://doi.org/10.1037/0022-3514.78.2.273
+- Gadamer, H.-G. (1960). Truth and Method.
+- Fricker, M. (2007). Epistemic Injustice.
+- Young, I. M. (2000). Inclusion and Democracy.
+- Habermas, J. (1996). Between Facts and Norms.
+- Rogers, C. (1957). The necessary and sufficient conditions of therapeutic personality change.
+- Glissant, É. (1997). Poetics of Relation (English translation).
+- Mezirow, J. (1991). Transformative Dimensions of Adult Learning.
+- Christensen, D. (2007). Epistemology of disagreement: The good news. Philosophical Review.
+- Kelly, T. (2010). Peer disagreement and higher-order evidence.
+- Longino, H. (1990). Science as Social Knowledge.
+- Woolley et al. (2010). Evidence for a collective intelligence factor in the performance of human groups. Science. https://doi.org/10.1126/science.1193147
+- Rawls, J. (1993). Political Liberalism.
+- MacIntyre, A. (1981). After Virtue.
+- Hirschman, A. (1970). Exit, Voice, and Loyalty.
+- Tajfel, H. & Turner, J. (1979). An integrative theory of intergroup conflict.
+- Taylor, C. (1992). The Politics of Recognition.
+- Deci, E. & Ryan, R. (2000). The what and why of goal pursuits. Psychological Inquiry.
+- Zagzebski, L. (2017). Exemplarist Moral Theory.
+- Kashdan, T. & Silvia, P. (2009). Curiosity and interest: The benefits of thriving on novelty and challenge.
+- Dewey, J. (1938). Logic: The Theory of Inquiry.
+- Popper, K. (1963). Conjectures and Refutations.
+- Nyaya Sutra, book 1 (classical source; translation not selected).
+- Confucius, Analects (classical source; translation not selected).
+- Ostrom, E. (1990). Governing the Commons.
+- Braithwaite, J. (2002). Restorative Justice and Responsive Regulation.
+- Fraser, N. (1990). Rethinking the Public Sphere.
+- Mouffe, C. (2000). The Democratic Paradox.
+- Mill, J. S. (1859). On Liberty.
+- Waldron, J. (2012). The Harm in Hate Speech.
+- Bowker, G. & Star, S. L. (1999). Sorting Things Out.
+- Messick, S. (1995). Validity of psychological assessment. American Psychologist.
+- Nissenbaum, H. (2010). Privacy in Context.
+- Bender et al. (2021). On the dangers of stochastic parrots. FAccT.
+- Weber, M. (1904). Objectivity in social science and social policy.
+- Ermine, W. (2007). The ethical space of engagement.
+- Reo, N. (2019). Inawendiwin and relational accountability in Anishnaabeg studies.

@@ -1,0 +1,2 @@
+# Provisional reconstruction
+Based on the commission and prior preparation summaries, not a verified clause-by-clause reading of the canonical file. Welcoming without conformity, voluntary development, understanding without conversion, founder-led accountability, participant-controlled profiles and unresolved standing/viewpoint tensions form the working scope. The supplied technical handoff confirms independent per-pole advocacy and receptivity. Do not infer motives or fabricate founder ratings. The canonical source must be checked in full before approval.
