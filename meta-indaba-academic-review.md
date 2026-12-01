@@ -30,6 +30,10 @@ The package supplied provisional research only — 51 topics (I01–I51) in the 
 3. **Complementary pairs kept whole.** The package's own audit warns that several of its pairs are complementary rather than oppositional (acknowledgment, consent, longitudinal records, uncertainty) and "need splitting or independent endorsement". The build chose independent endorsement — both poles rated on their own merits on a switchbox — and did not split topics. Splitting remains a possible future revision; it would take new topic ids, never renumbering.
 4. **Provisional coverage.** The package's foundation-coverage matrix is provisional by its own account (full Foundation text was not available to it in its final turn). The territory structure follows the foundation's 13 territories as commissioned; a line-by-line coverage audit against FOUNDATION.md is still outstanding and is the natural next review step for this skin specifically.
 
+## Correction — 2026-11-30, later the same evening
+
+The first build's sample payloads carried only `{ratings}`. The profile sheet's bundled-sample gate requires the full house payload (including `noFlash: true`), so the 8 archetype samples would have failed to load from the Samples menu — skin loading, topic lists, and the map were unaffected, which is why the original smoke test passed without catching it. An independent re-check caught the defect before deploy. The builder now emits the complete house payload (with a first-person `aboutMe` per archetype); the skin was regenerated and re-verified — skin-sync OK across all copies, and a new fleet probe (`94-new-skins-samples`) now exercises the validity gate itself for every bundled sample. Topics, questions, poles, and all 408 ratings are unchanged; the correction touched the payload envelope only.
+
 ## Recommendation
 
 Accept as built, with caveat 4 as the standing follow-up. The skin is faithful to its source package, internally exact, and live in the app pending the next deploy and the owner's cold-open.

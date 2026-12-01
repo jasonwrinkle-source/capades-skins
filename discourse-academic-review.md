@@ -29,6 +29,10 @@ The package supplied research only — 48 topics with questions and positions, 1
 2. **Endorsement-weighted calibration.** Advocacy values are all non-negative: archetypes endorse both poles of most topics to differing degrees rather than opposing one. This follows the package's own model (independent propositions, steelmanned positions), but it is warmer than the production stance skins' calibration, where opposition is common. If the owner wants sharper opposition, a calibration pass over the advocacy tables is the follow-up; no derivation changes would be needed.
 3. **Package caveats carried forward.** The source audit's warnings stand: Western political philosophy is overrepresented in the underlying research; several traditions need direct study; the map is a strong general dialogue map — it is not, and is not named as, The Indaba (see the companion Meta-Indaba skin).
 
+## Correction — 2026-11-30, later the same evening
+
+The first build's sample payloads carried only `{ratings}`. The profile sheet's bundled-sample gate requires the full house payload (including `noFlash: true`), so the 12 archetype samples would have failed to load from the Samples menu — skin loading, topic lists, and the map were unaffected, which is why the original smoke test passed without catching it. An independent re-check caught the defect before deploy. The builder now emits the complete house payload (with a first-person `aboutMe` per archetype); the skin was regenerated and re-verified — skin-sync OK across all copies, and a new fleet probe (`94-new-skins-samples`) now exercises the validity gate itself for every bundled sample. Topics, questions, poles, and all 576 ratings are unchanged; the correction touched the payload envelope only.
+
 ## Recommendation
 
 Accept as built. The skin is faithful to its source package, internally exact, and live in the app pending the next deploy and the owner's cold-open.
