@@ -1,0 +1,3 @@
+# Decisions — 2026-11-30
+
+The project owner accepted this shared repository structure and public access for supplied material. The existing six characters are proposed founding Ensemble members, subject to Shel's creative approval. Preserve their canon and develop independent map-specific profiles. Ensemble characters may portray assigned archetypes in other maps, with a reveal; distinguish performance from personal convictions. Document character evolution; no silent changes. Rotate facilitation without a central authoritative character. Future six character proposals should follow philosophical coverage analysis of completed Meta-Indaba research, not force existing characters into categories. No new ratings or deployment authorized by this record.
