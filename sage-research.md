@@ -334,7 +334,7 @@ every step, or no agents.
 ### xsa0021 Work data
 - **Use it freely at work.** R: work data goes into whatever model is best. S: No reliable statistic found. M: an employer rule or a data leak that changes the calculus.
 - **Keep work data out of it.** R: work stays out of consumer AI entirely. S: No reliable statistic found. M: a work-approved tool that is as good as the consumer models.
-- **Only the work-approved tool.** R: I use only the tool my employer approved. S: Microsoft 365 Copilot has commercial data protection and no training on work data (BlueTree, Oct 2026). M: the approved tool falling well behind the consumer models.
+- **Only the work-approved tool.** R: I use only the tool my employer approved. S: No reliable statistic found. Qualitative context: Microsoft 365 Copilot has commercial data protection and no training on work data (BlueTree, Oct 2026). M: the approved tool falling well behind the consumer models.
 ### xsa0022 Hallucinations
 - **Deal-breaker.** R: a model that invents facts cannot be trusted with real work. S: No reliable statistic found. M: a model that stops hallucinating on the work that matters.
 - **Manageable — verify.** R: hallucinations happen; check the important claims. S: Perplexity's cited answers had a 37% error rate in a Columbia Journalism Review audit (Mar 2025) — verification catches it. M: hallucinations becoming rare enough that checking feels pointless.
@@ -378,7 +378,7 @@ every step, or no agents.
 - **Locked in (history, prompts).** R: my history and prompts live in one model; leaving costs real work. S: No reliable statistic found. M: a one-click export that moves everything.
 - **Would switch but the new one must prove itself.** R: I will switch, but only for a model that earns it. S: No reliable statistic found. M: a new model that is clearly better on the work that matters.
 ### xsa0031 Ecosystem lock-in
-- **The ecosystem is the reason.** R: the apps, files, and integrations keep me here. S: Gemini is embedded in Gmail, Docs, Drive, and Android; Copilot is embedded across Word, Excel, PowerPoint, Outlook, and Teams (Revoyant, Nov 2026; Cloudorian, Nov 2026). M: the ecosystem opening up so the model can be swapped.
+- **The ecosystem is the reason.** R: the apps, files, and integrations keep me here. S: No reliable statistic found. Qualitative context: Gemini is embedded in Gmail, Docs, Drive, and Android; Copilot is embedded across Word, Excel, PowerPoint, Outlook, and Teams (Revoyant, Nov 2026; Cloudorian, Nov 2026). M: the ecosystem opening up so the model can be swapped.
 - **The model is the reason.** R: the model itself is why I stay, not the extras. S: No reliable statistic found. M: the model falling behind while the ecosystem stays good.
 - **Neither keeps me.** R: nothing locks me in; I stay because it works. S: No reliable statistic found. M: an ecosystem or a history that makes leaving costly.
 ### xsa0032 Model personality
@@ -422,16 +422,16 @@ Added in the revision pass under the owner's ruling (growth rides in the revisio
 - **Qwen.** R: the strongest open family in Chinese and Asian languages. S: No reliable statistic found. M: a model that beats Qwen in Chinese-language work.
 
 ### xsa0044 Best AI inside your work apps
-- **Copilot.** R: it lives inside Word, Excel, Outlook, and Teams — the apps the work already happens in. S: Copilot is embedded across Word, Excel, PowerPoint, Outlook, and Teams (Cloudorian, Nov 2026). M: an embedded rival that is clearly better inside those same apps.
-- **Gemini.** R: it lives inside Gmail, Docs, and Drive, where the documents already are. S: Gemini is embedded in Gmail, Docs, Drive, and Android (Revoyant, Nov 2026). M: a Google-native rival that is clearly better in Workspace.
+- **Copilot.** R: it lives inside Word, Excel, Outlook, and Teams — the apps the work already happens in. S: No reliable statistic found. Qualitative context: Copilot is embedded across Word, Excel, PowerPoint, Outlook, and Teams (Cloudorian, Nov 2026). M: an embedded rival that is clearly better inside those same apps.
+- **Gemini.** R: it lives inside Gmail, Docs, and Drive, where the documents already are. S: No reliable statistic found. Qualitative context: Gemini is embedded in Gmail, Docs, Drive, and Android (Revoyant, Nov 2026). M: a Google-native rival that is clearly better in Workspace.
 - **ChatGPT.** R: the standalone you open on purpose beats a woven-in sidebar you ignore. S: No reliable statistic found. M: an embedded assistant good enough that opening a separate app feels pointless.
 - **Claude.** R: connectors and projects reach the tools without living inside any one suite. S: No reliable statistic found. M: a suite-native assistant that makes connectors feel like a workaround.
 
 ### xsa0045 Buying for a whole company
 - **ChatGPT.** R: the enterprise default — most staff already know it, and procurement already understands it. S: No reliable statistic found. M: a rival with a clearly better enterprise record.
-- **Claude.** R: the safety record and careful admin controls are what a company is actually buying. S: Microsoft 365 Copilot's commercial data protection shows the enterprise bar is data handling, not capability (BlueTree Technology, Oct 2026). M: an enterprise offering with stronger data guarantees.
+- **Claude.** R: the safety record and careful admin controls are what a company is actually buying. S: No reliable statistic found. M: an enterprise offering with stronger data guarantees.
 - **Gemini.** R: already in the Workspace contract — no new vendor, no new procurement fight. S: No reliable statistic found. M: a Workspace-native offering falling clearly behind.
-- **Copilot.** R: already in the Microsoft contract — the rollout is a settings change, not a purchase. S: Copilot is embedded across the Microsoft 365 apps (Cloudorian, Nov 2026). M: a Microsoft-native offering falling clearly behind.
+- **Copilot.** R: already in the Microsoft contract — the rollout is a settings change, not a purchase. S: No reliable statistic found. Qualitative context: Copilot is embedded across the Microsoft 365 apps (Cloudorian, Nov 2026). M: a Microsoft-native offering falling clearly behind.
 
 ### xsa0046 The AI as companion
 - **ChatGPT.** R: warm, remembers you, easy to talk to — company, not just answers. S: No reliable statistic found. M: a model that feels more present and less scripted.
@@ -449,7 +449,7 @@ Added in the revision pass under the owner's ruling (growth rides in the revisio
 - **ChatGPT.** R: the strongest analysis on uploaded data — charts, cleaning, and answers. S: No reliable statistic found. M: a model that catches more errors in real data.
 - **Gemini.** R: native to Sheets; the data never has to move. S: No reliable statistic found. M: a Sheets-native rival with stronger analysis.
 - **Claude.** R: careful and methodical with numbers; it shows its working. S: No reliable statistic found. M: a model as careful that is also faster on big files.
-- **Copilot.** R: it works inside Excel itself, on the sheet in front of you. S: Copilot is embedded across Excel and the other Office apps (Cloudorian, Nov 2026). M: an in-Excel rival with stronger analysis.
+- **Copilot.** R: it works inside Excel itself, on the sheet in front of you. S: No reliable statistic found. Qualitative context: Copilot is embedded across Excel and the other Office apps (Cloudorian, Nov 2026). M: an in-Excel rival with stronger analysis.
 
 ### xsa0049 Health questions
 - **Claude.** R: cautious, hedges honestly, and tells you when to see a doctor instead. S: Claude beats ChatGPT 59% head-to-head on trust among users of both (Profound, Jun 2026). M: a model as cautious that is also more accurate.
