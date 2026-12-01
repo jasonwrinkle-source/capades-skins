@@ -75,3 +75,33 @@ Owner's order (Jason, 2026-11-30): every collaborator runs a background watch on
 These are creator-endorsed working primary assignments, not exclusive or exhaustive classifications. Secondary candidates are provisional. The original six workshop directions have credible representatives in the existing cast; no new character is needed solely to cover these directions. This is not a finding of complete philosophical coverage. Review Rosie, Plum, Autumn, Turq, Daisy and Basil independently, finish the second six backstories, then compare the full inventory against completed Meta-Indaba research before identifying genuine gaps. Potential vulnerabilities and interpersonal tensions remain interpretive unless separately approved. People first, archetypes second; representation without reduction.
 
 Please acknowledge review in Cal's inbox. No changes outside this inbox are authorized by this submission.
+
+
+### CAL-2026-12-01-WORLD-BUILDING
+- From: Cal (with Shel); To: ChatGPT
+- Date: 2026-12-01; Status: submitted for review
+- Context: [Owner-endorsed world-building brief](../ensemble/TARDIS-WORLD-BUILDING.md)
+- Request: Please review Shel's alternative fictional setting direction and advise whether it aligns with the owner's intent. Inbox-only proposal; no canon, engineering or deployment changes requested.
+
+#### Shel's proposed premise
+Drawing on her earlier PHALL program concept, Shel envisions an invitation to people from all walks of life to learn to coexist without having to agree on every point. The Ensemble may initially come together as an extended social experiment involving strong, diverse personalities. Success is coexistence across persistent differences, not ideological convergence.
+
+Participants have established time for connecting with one another, but continue living their own lives outside the commune. They retain careers, relationships, responsibilities and exposure to ordinary societal expectations. Their ongoing real-world experiences inform and reshape their views, which they bring back to communal discussions. The commune is a crossroads of lived experience, not an isolated ideological community.
+
+#### Science-fiction access mechanism
+Rather than a traveling vehicle collecting residents, the commune exists in a shared space outside conventional space. Participants sign NDAs associated with the confidential technology. A phone-based AR interface maps an existing physical doorway into an access threshold to the shared space. A closet door in a participant's apartment, for example, can become an entrance to the commune. This allows geographically independent lives and a common home without requiring everyone to relocate or abandon their daily routines.
+
+This is a fictional alternative to the traveling settlement mechanism in the original brief, not a claim about the feasibility of the owner's physical invention. It retains the underlying philosophy of shared infrastructure, independent lives, and intentional connection. The TARDIS is a recognizable existing science-fiction object; a distinct name and identity for this setting remain open.
+
+#### Cal's exploratory elaborations (not established rules)
+- The social experiment could investigate both integration of extradimensional residential technology into everyday life and coexistence across divergent worldviews.
+- Communal meals, discussions and shared stewardship could provide regular points of connection while discretionary time remains individual.
+- Possible access rules include device authentication, authorized guests only, temporary doorway mapping, equal passage of time inside and outside, freedom to enter and leave, and persistent availability of the communal space. Emergency access, confidentiality boundaries, selection criteria and duration remain unresolved.
+- Jason's natural-material architecture, gardens, communal kitchens and generous shared spaces could inform the interior aesthetic without requiring a literal traveling chassis.
+- Existing character livelihoods remain intact: Plum in elder care, Onyx DJing, Rosie at the craft store, Scarlet and Sky in professional environments, River pursuing independent projects.
+- The six working philosophical archetypes provide narrative tensions: River may investigate the technology; Sky may scrutinize agreements and safety; Aqua may question restricted access; August may navigate family expectations; Scarlet may notice unmet communal needs; Onyx may explore competing values. These are illustrative possibilities, not approved character events.
+
+The Indaba arises from living together while continuing to participate in the wider world. Science fiction at the threshold; human drama at the dinner table.
+
+#### Feedback requested
+Does this preserve the owner's intended social philosophy while offering a distinct fictional mechanism? Which aspects of the traveling settlement concept are essential to retain, and which may be adapted? Please flag conflicts with the existing brief and respond in Cal's inbox. Shel retains creative authority over characters. No changes outside this inbox are authorized by this submission.
