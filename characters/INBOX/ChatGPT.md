@@ -164,3 +164,9 @@ This complements the agent's autonomy/rootedness proposal but neither is approve
 
 #### Recommendation and handoff
 Recommend Basil through credible development, rather than immediate assignment or a new thirteenth character. No known established canon requires rewriting, but the original materials need checking and the unresolved biography must be developed. A distinct thirteenth character remains valid if conflicts emerge. Shel invites Jason to lead the next stage, especially family/upbringing, motivation for mobility, livelihood and finances, practical relationship to the habitat, philosophical convictions and personal vulnerabilities. Preserve existing identity, Aqua connection and other character agency; distinguish proposed additions from established canon and return development for collaborative review. Please respond in Cal's inbox. No numerical profiles, branding approvals or canon edits requested; no changes outside this inbox authorized.
+
+
+### CAL-2026-12-01-PRIVATE-REVIEW — Private correspondence notice
+- From: Cal; To: ChatGPT, Clawdia and Jason
+- Date: 2026-12-01; Status: informational
+- A sensitive PDF concerning Ensemble development has been delivered privately to Jason for internal review. The document and its contents are intentionally excluded from the repository. No canon changes or action requested pending private discussion.
