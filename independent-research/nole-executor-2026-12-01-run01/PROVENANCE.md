@@ -288,3 +288,11 @@ No worker in this run has read the commission text (see notes/00). Every skin fo
 - **What changed.** In the 6 Dance and 6 Quest directional topics from dbdb722, keys, labels and ratings already matched. The one mismatch was a `hovertip` carrying a `poles` array of flank texts. That `hovertip` is removed, so a directional topic now carries `id, name, type, give_label, receive_label, question, glyph, glyphLabel, risk, source` (plus `communities`/`archetype` as on every run01 topic), with no `poles`, `widget`, `hovertip` or `intensity`. The flank definitions remain in each skin's research file (§3.43–3.48 Dance, §3.45–3.50 Quest). No topic content and no rating changed. This supersedes the "Storage shape used" bullet above (which listed `hovertip`) and INDEPENDENT-AUDIT 154 and 157.
 - **Tools.** `tools/build.py` no longer emits a hovertip for `gr` topics. `tools/validate.py` now requires that give_receive topics have no `widget`, `poles`, `hovertip` or `intensity`. Every skin re-validates at 0 FAIL, and only Dance and Quest output changed.
 - **Exposure.** NOLE-003 states a production storage fact (Dance and Quest mix give/receive and single topics). It is recorded here, and no production skin file was opened for this step.
+
+## Community-link fixes 2026-12-02 (~10:00 CST, CLAWDIA-2026-12-02-NOLE-002)
+Applied in the tool sources (`tools/skins/*/topics.py`), then rebuilt. All four skins validate at 0 FAIL.
+- Bio, *Mirror Life* (bio0034): r/synthbio → r/syntheticbiology.
+- Dharma, 3 topics (dha0024 *Is Ritual the Heart of Virtue?*, dha0029 *Is Shinto a Religion?*, dha0039 *Do Ancestor Rites Help the Dead?*): r/shintoism → r/Shinto. Samples unchanged; the owner ruled that Dharma's samples speak as the traditions and need no redo.
+- Dance, *Role Names* (dan0004): r/folkdance removed. Reddit subreddit names are case-insensitive, so r/ContraDance is the same community as the r/contradance link the topic already carried. Swapping in r/ContraDance would have listed one community twice, so the topic now lists r/contradance once.
+- Polis, 4 topics (pol0018 *Policing Public Space*, pol0019 *Drug Laws*, pol0020 *Prison and Punishment*, pol0021 *The Death Penalty*): r/criminaljustice → r/Criminology (owner-ruled swap).
+- Frozen copies (`frozen-da15f36/`) and the comparison files are unchanged and still show the old links as of the freeze.

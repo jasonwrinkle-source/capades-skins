@@ -16,7 +16,7 @@ T = []
 def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
 R_BUD,R_HIN,R_SIK,R_JAI,R_TAO,R_CON,R_SHI,R_ZEN,R_TIB,R_REL,R_THE=(R("Buddhism"),R("hinduism"),R("Sikh"),R("Jainism"),R("taoism"),
- R("confucianism"),R("shintoism"),R("zen"),R("TibetanBuddhism"),R("religion"),R("theravada"))
+ R("confucianism"),R("Shinto"),R("zen"),R("TibetanBuddhism"),R("religion"),R("theravada"))
 from stats import *
 from cites import K, W
 

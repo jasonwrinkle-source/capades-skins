@@ -20,7 +20,7 @@ CATS = [
 T = []
 def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
-R_PD,R_UK,R_EU,R_LAW,R_ECON,R_GEO,R_CJ,R_CLIM,R_AUS,R_CAN,R_NEU=(R("PoliticalDiscussion"),R("ukpolitics"),R("europe"),R("law"),R("AskEconomics"),R("geopolitics"),R("criminaljustice"),R("climate"),R("australia"),R("canada"),R("NeutralPolitics"))
+R_PD,R_UK,R_EU,R_LAW,R_ECON,R_GEO,R_CJ,R_CLIM,R_AUS,R_CAN,R_NEU=(R("PoliticalDiscussion"),R("ukpolitics"),R("europe"),R("law"),R("AskEconomics"),R("geopolitics"),R("Criminology"),R("climate"),R("australia"),R("canada"),R("NeutralPolitics"))
 from stats import *
 from cites import K, W
 def J(*parts): return "; ".join(p for p in parts if p)

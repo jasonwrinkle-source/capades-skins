@@ -14,7 +14,7 @@ T = []
 def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
 R_BIO,R_EVO,R_GEN,R_MICRO,R_ECO,R_CONS,R_NEURO,R_LAB,R_BIOETH,R_VIRO,R_SYN=(R("biology"),R("evolution"),R("genetics"),R("microbiology"),
- R("ecology"),R("conservation"),R("neuroscience"),R("labrats"),R("bioethics"),R("virology"),R("synthbio"))
+ R("ecology"),R("conservation"),R("neuroscience"),R("labrats"),R("bioethics"),R("virology"),R("syntheticbiology"))
 LTEE="Lenski's E. coli long-term evolution experiment passed 82,500 generations in late 2025; aerobic citrate use evolved in only one of 12 populations (first seen by generation 31,500), and replays showed it depended on earlier mutations. [Revision: LTEE site / MSU, Nov 2025.]"
 LPI="The 2026 Living Planet Index reports a 73% average decline in monitored vertebrate populations between 1970 and 2022 (35,803 population trends, 5,790 species); it measures average relative change, not the share of species lost. [Revision: WWF/ZSL Living Planet Report, October 2026.]"
 PA="Protected areas cover 17.51% of land and 9.71% of the ocean (18.66% and 9.99% including other effective area-based conservation measures), against the Kunming-Montreal target of 30% of each by 2030. [Revision: Protected Planet, December 2026 release.]"
