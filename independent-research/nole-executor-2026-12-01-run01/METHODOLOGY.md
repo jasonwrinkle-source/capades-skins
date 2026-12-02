@@ -194,3 +194,13 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Archetypes.** 23, three institutional: the WHO Sexual Health Officer, the NHS Sexual-Health Commissioner and the Crown Prosecutor. Exactly one central holder per topic; cap 3 (seven at 3). Openness is derived from conviction (100 − 0.7 × the largest |advocacy|).
 - **Evidence.** 13 fetched official, statute, prosecutor and labelled-claim texts; 18 quoted spans string-checked (0 misses); 29 registry works verified online; 3 [Revision] tags; 0 statistics. 52 of 84 poles carry the "no key text" marker. One unheld pole (*Leave it to the cast*, Intimacy Coordinators) is named in §5 for Flex.
 
+
+## Sage notes
+
+- **Stance skin** (advocacy/receptivity, openness in `research/sage-openness.csv`; meter *conviction*; scribe "discussion"). Activity mode does not fit: the topics are contested claims and design choices, not a practice.
+- **Scope:** the registry's 'Artificial intelligence — the models themselves, their capabilities and judgment', in seven areas: capabilities and limits; measuring models; judgment and values; honesty, sycophancy and deception; alignment and control; models at work in the world; building and keeping models. 44 topics (17 sliders, 26 triangles, 1 switchbox).
+- **Boundaries.** Tech keeps AI law, pauses, open weights, extinction risk and content labels; Nous keeps machine consciousness, AI welfare in general and companions; Lingua keeps language understanding; Voca keeps AI and jobs; Theori keeps AI theorem proving; Flex keeps the app's own AI.
+- **Archetypes.** 30, five institutional (UK AISI, US CAISI, EU AI Office, FDA, International AI Safety Report). One central holder per topic; cap 3 (2 at 3). Openness derived as in Sex (100 − 0.7 × the largest |advocacy|).
+- **Evidence.** 22 fetched official, developer and organisation texts and 20 statistics, 76 quoted spans string-checked (`sage-work/quotecheck.py`, 0 misses). 56 registry works verified online. arXiv's API refused requests, so preprints were checked on DataCite (the registrar of arXiv DOIs). 92 of 116 poles have no statistic; 15 have no key text.
+- **Self-interest.** Because the researcher is an AI system, developers speak only as labelled claims and no pole is the skin's own view.
+- **Contamination carried from Flex:** recorded in §1 and INDEPENDENT-AUDIT 117–119.

@@ -145,3 +145,21 @@ Not used: the CDC doxycycline page (blocked), the WHO ICD-11 browser (JS-gated; 
 
 The registry has 29 Key-results works (19 articles, 10 books), all verified by Crossref (works/{doi}) or Open Library. 3 [Revision] tags were checked at build.
 
+
+## Flex (flexcapades), paused 2026-12-02
+
+- Started 05:04 CST under the coordinator's source ruling and paused at 05:06 CST by the owner's change of plan (relayed by the parent). No Flex skin file was built; `tools/skins/flex/EXPOSURE-AND-PLAN.md` records the exposure and a draft plan.
+- **Pages read:** FlexCapades public docs, local copies under `site-tree/public_html/hosted/` (FlexCapades HEAD 9ef60f9): quickstart.html, glossary.html and faq.html in full; guide.html in part (contents; Select profiles, Shared appetite, Blind Comparison, Stacks and the palimpsest, Circle Minus, Scene Setter, Heat, Scribe 5.0, Scene Sentinel and GibberLink, Share and export, What the gate counts, colophon). The live guide page was checked for HTTP 200 only.
+- **What they exposed:** app features (as the ruling intended), and existing-skin content: archetype examples "a Sadist or a Rope Bunny" (Sexcapades), the Democratic Party platform stack with donkey/elephant emblems (Poliscapades), denominational creed stacks with Methodist and Lutheran emblems (Forescapades); Sexcapades samples Adam Peasant, Eve Vale and BothInches; Questcapades' "Friday Knights" roster; Sexcapades' size (~400 topics, 18 categories, 44 subcategories) and two category names; taglines for 18 skins. No Flex topics, poles or archetypes. All those skins were finished before this exposure.
+- **Incident:** `git log -5`, run to copy the commit author, showed owner commit subjects naming an existing Flex topic (xfl0008, a Circle Minus explainer; "feud" replaced by "disagreement") and Forescapades topic xfo0118 (revelation/social-pressure poles). Later commits read the author with `--author=Nole` only.
+- When Flex resumes it is not blind about the app's features (by ruling) or about xfl0008's subject, and must say so.
+
+## Sage (sagecapades), 2026-12-02
+
+- Built blind to all existing skin content, under the same rules. Opened only my own run files (tools; Sex and Tech skin files for format; topic names of earlier skins to avoid overlap) and my notes 00–03. The guide was not re-opened; the registry line was relayed by the parent. No skin JSON, collaboration docs, prior runs or repo-wide searches.
+- **Carried contamination:** the four Flex docs pages above were read before Sage began; they contain no Sage content beyond saying the app's Scribe runs on the user's own AI keys. Recorded in §1.
+- **Self-interest note:** the researcher of record is an AI system; developer documents are quoted only as labelled claims, and sceptical holders are central on several topics (§1, §5).
+- **Public bodies and laws:** aisi.gov.uk; nist.gov/caisi; digital-strategy.ec.europa.eu (GPAI Code of Practice); internationalaisafetyreport.org; whitehouse.gov (EO 14319); chinalawtranslate.com (Generative AI Interim Measures, Art. 4); leginfo.legislature.ca.gov (SB 243, via fetch); fda.gov (AI-enabled devices).
+- **Developer documents (labelled claims):** github.com/openai/model_spec; openai.com (terms of use; sycophancy post; GPT-4o retirement); anthropic.com (constitution; ending conversations; deprecation commitments).
+- **Organisations (labelled claims):** metr.org (two pages); arcprize.org; apolloresearch.ai; cip.org; incompleteideas.net (Sutton, via fetch).
+- **Registry:** 56 works (36 arXiv preprints verified on DataCite because the arXiv API returned 403; 13 articles on Crossref; 7 books on Open Library, 1 by hand). Abstracts for statistics from Crossref, DataCite and OpenAlex. 76 quoted spans string-checked, 0 misses. 18 [Revision] tags.

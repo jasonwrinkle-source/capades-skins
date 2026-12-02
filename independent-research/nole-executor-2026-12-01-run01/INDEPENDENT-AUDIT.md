@@ -227,3 +227,25 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
 116. **A fast-moving law was caught at build time.**
     - The Crime and Policing Act 2026 s.104 (pornography depicting strangulation) came into force on 6 November 2026; it was found by a status check and tagged [Revision].
 
+
+## Flex paused (2026-12-02 05:06 CST) — contamination recorded
+
+117. **Flex was started and then paused by the owner before any skin file was written.**
+    - Under the coordinator's source ruling, four public docs pages were read (local copies under FlexCapades/site-tree/public_html/hosted/): quickstart.html, glossary.html and faq.html in full; guide.html in part (contents; Select profiles, Shared appetite, Blind Comparison, Stacks and the palimpsest, Circle Minus: the indaba, Scene Setter, Heat, Scribe 5.0, Scene Sentinel and GibberLink, Share and export, What the gate counts, colophon).
+    - They showed no Flex topics, poles or archetypes. They did expose existing-skin content: archetype examples "a Sadist or a Rope Bunny" (Sexcapades), the Democratic Party platform as a dated stack with donkey/elephant emblems (Poliscapades), denominational creed stacks with Methodist cross-and-flame and Lutheran rose emblems (Forescapades); Sexcapades samples Adam Peasant, Eve Vale and BothInches; Questcapades' demo roster "Friday Knights"; Sexcapades' size (~400 topics, 18 categories, 44 subcategories) and example categories "Power exchange" and "Service & ritual"; one-line taglines for 18 skins.
+    - All of these skins were finished before this exposure, so their content is unaffected; Flex, when resumed, is not blind about the app's features (by ruling) and must say so.
+118. **A git log line exposed one existing Flex topic.**
+    - `git log -5` (run to copy the commit author identity) showed an owner commit subject saying the existing Flex skin (prefix xfl) has a topic xfl0008 explaining Circle Minus, where "feud" was replaced by "disagreement", and that Forescapades xfo0118 has revelation/social-pressure poles. Later workers read author identity with `--author=Nole` only.
+119. **Carried contamination note for Sage, Discourse and Meta-Indaba.**
+    - The glossary and guide define the Indaba ("a meeting to talk and reach consensus", "not a debate") and Circle Minus as the app's disagreement view. Discourse and Meta-Indaba will be built after reading that wording and must record it; Sage was not touched by these pages beyond the guide's note that Scribe runs on the user's own AI keys.
+
+## Added after Sage
+
+120. **An AI system mapping views about AI models has a stake in the answers.**
+    - Topics such as refusals, model character, ending abusive chats, retiring models and accepting correction touch the researcher's own kind. Mitigation: developer texts are labelled claims, sceptics (the Neurosymbolic Sceptic, the Alignment Pessimist, the Red-Teamer, the AI-Ethics Researcher) hold central or strong positions, and the skin takes no side. A human reviewer should still check these topics for tilt.
+121. **Behaviour topics lean on two developers' documents.**
+    - OpenAI's Model Spec and Anthropic's constitution are the clearest published texts on values, honesty and correction. Other developers' policies were not fetched; this is a gap, listed in §5.
+122. **Most evidence is preprints and single experiments.**
+    - 36 of 49 articles are arXiv preprints, and the striking figures (14% alignment faking, 85% persistence of deception, 36% accuracy drop) come from the authors' own test setups. §3 reports them as results of those setups, not as rates in ordinary use.
+123. **arXiv verification went through DataCite.**
+    - The arXiv API returned 403 on the build day; the verifier checked title, year and authors against DataCite's record of each arXiv DOI instead. This is the same metadata, from the DOI registrar.
