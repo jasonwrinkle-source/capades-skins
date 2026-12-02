@@ -14,6 +14,7 @@ CATS = [
  ("cat-struct","Relationship Structures"),
  ("cat-health","Sexual Health as Practice"),
  ("cat-culture","Sex in Culture"),
+ ("cat-pos","Positions and Preferences"),
 ]
 T = []
 def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
@@ -240,3 +241,40 @@ t("cat-culture","Sex-Positive or Sex-Critical?","Should feminism celebrate sexua
  P("pos","Sex-positive","Celebrate sexual freedom and choice.",["Women's agency","Shame has harmed women","Pleasure matters"],NS,"Evidence that 'liberation' served men.",KNONE),
  P("crit","Sex-critical","Critique pornography, hook-up culture and pressure.",["Power shapes sex","Young women report pressure","Choice can be constrained"],NS,"Evidence that sex-critical views harm women's agency.",KNONE),
  ],[R_SXL])
+
+# ---------- Positions and Preferences (added 2026-12-02 as an owner-directed correction; not blind; see §1 and FIXES-2026-12-02.md) ----------
+# Non-explicit: attitudes and preferences about positions, roles and repertoire; no pole describes how to do any act.
+POS_DIR="Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work."
+FRED="Frederick et al. 2018 (US online sample, N = 52,588): 'Heterosexual men were most likely to say they usually-always orgasmed when sexually intimate (95%)' against 'heterosexual women (65%)'; women who orgasmed more often were more likely to 'try new sexual positions' (correlational, convenience sample)."
+t("cat-pos","Variety in Positions","Does trying new positions matter for a satisfying long-term sex life, or is a settled repertoire just as good?",
+ POS_DIR+" Advice culture prizes novelty; survey data link variety to satisfaction only by correlation.","layers",[
+ P("var","Variety matters","Trying new positions keeps a long-term sex life satisfying.",["Survey data link variety with more frequent orgasm","Novelty counters routine","Bodies and tastes change over time"],FRED,"Evidence that variety adds nothing once closeness and communication are accounted for.",K("frederick2018")),
+ P("settled","A settled repertoire is fine","Familiar favourites are not a problem to be fixed.",["The data are correlational","Pressure to perform novelty creates anxiety","Comfort and trust matter more than range"],NS,"Evidence that couples who never vary report lower satisfaction over time.",KNONE),
+ ],[R_REL,R_SXL])
+t("cat-pos","The Orgasm Gap: Technique or Priorities?","Is the gap between men's and women's orgasm rates in heterosexual sex mainly about technique and positions, about partners' priorities and communication, or about cultural scripts?",
+ POS_DIR+" The gap is well documented; its cause is argued.","split",[
+ P("tech","Technique and positions","The gap closes mainly through knowledge of anatomy, positions and technique.",["Women orgasm more when encounters include more than intercourse","Many people lack basic anatomical knowledge","Knowledge is teachable"],FRED,"Evidence that technique alone leaves the gap when priorities stay the same.",K("wade2005","frederick2018")),
+ P("prio","Priorities and communication","The gap closes when partners treat both people's pleasure as equally important and say what they want.",["Women who ask for what they want report more orgasms","The gap is far smaller between women partners","Communication predicts satisfaction"],FRED,"Evidence that couples who communicate well still show the same gap.",K("frederick2018")),
+ P("script","Cultural scripts","Gendered scripts about who leads and whose pleasure counts drive the gap.",["Traditional sexual-role attitudes are linked with women's passivity","Passivity predicts lower satisfaction","Scripts shape what partners think sex is"],NS,"Evidence that the gap persists among couples who reject traditional scripts.",K("kiefer2007")),
+ ],[R_SXL])
+t("cat-pos","Top, Bottom or Versatile","Among gay and bisexual men, is a top, bottom or versatile label a stable identity, a flexible preference, or a label that does more harm than good?",
+ POS_DIR+" Self-labels by preferred role are common, and research asks how well they match behaviour.","people",[
+ P("ident","A stable identity","The label names something lasting about a person's sexuality.",["Tops and bottoms report behaviour that matches the label","Labels help partners find each other","They give language for a real preference"],"Moskowitz & Hart 2011 (429 men): 'Tops and bottoms showed a high degree of concordance between identity and enacted behavior; however, only half of versatiles reported concordant identity and behavior'.","Evidence that labels change often across partners and years.",K("moskowitz2011")),
+ P("flex","A flexible preference","Roles are preferences that can shift with partner, mood and time.",["Half of versatile-labelled men do not match their label","Preferences change across life","Fixed labels can narrow choices"],"Moskowitz & Hart 2011: 'only half of versatiles reported concordant identity and behavior'.","Evidence that roles are stable for most men across years.",K("hart2003","moskowitz2011")),
+ P("harm","Labels do more harm","The labels carry stereotypes about masculinity and body type and are best set aside.",["Labels correlate with stereotyped traits such as masculinity","Stereotypes can stigmatise bottoms","Labels can pressure people into a role"],NS,"Evidence that labelling improves communication and sexual health.",K("moskowitz2011")),
+ ],[R_LGB])
+t("cat-pos","Who Is on Top: Does It Mean Anything?","Do position roles in heterosexual sex carry meaning about gender and power, or are they simply a matter of preference?",
+ POS_DIR+" Feminist critics read meaning into sexual roles; others treat position choice as taste.","compass",[
+ P("mean","They carry gender meaning","Who leads and who follows in sex reflects and reinforces gender roles.",["Traditional sexual-role attitudes predict women's passivity","Passivity predicts poorer sexual satisfaction","Private habits echo public norms"],NS,"Evidence that role choice is unrelated to gender attitudes.",K("kiefer2007")),
+ P("pref","Simply preference","Position choice is taste and comfort, not politics.",["Couples choose for comfort and pleasure","Reading politics into taste can shame people","Preferences vary within every group"],NS,"Evidence that gender attitudes shape role choice and harm satisfaction.",KNONE),
+ ],[R_SXL])
+t("cat-pos","Talking About Preferences","Should partners say out loud which positions and pace they like, or is it better left to non-verbal cues in the moment?",
+ POS_DIR+" Health advice and sex research favour saying what is comfortable; romance scripts favour spontaneity.","speech",[
+ P("say","Say it out loud","Partners should name likes, limits and what is comfortable.",["Women who ask for what they want report more orgasms","Comfort changes with health, pregnancy and age","Talking prevents guesswork"],FRED,"Evidence that explicit talk lowers satisfaction or spontaneity for most couples.",K("frederick2018")+"; "+W["tommys"]),
+ P("cue","Read the moment","Non-verbal cues and spontaneity serve intimacy better than discussion.",["Talk can feel clinical","Many couples communicate well without words","Spontaneity is valued"],NS,"Evidence that cue-reading partners misjudge each other's preferences.",KNONE),
+ ],[R_REL])
+t("cat-pos","Adapting for Pain, Pregnancy or Age","When pain, pregnancy, disability or age make sex harder, should clinicians raise changes such as different positions, or leave it for couples to work out privately?",
+ POS_DIR+" Back-pain biomechanics and pregnancy guidance discuss positions; few patients talk to clinicians about sex. Mapped, not advised.","heart",[
+ P("raise","Clinicians should raise it","Clinicians should ask about sex and mention adaptations such as different positions.",["Pain during sex is a common reason people stop","Few older adults have discussed sex with a doctor","Biomechanics research has produced specific guidance"],"Lindau et al. 2007 (US adults 57–85): 'A total of 38% of men and 22% of women reported having discussed sex with a physician since the age of 50'.","Evidence that clinician-raised sex talk causes distress or harm.",K("sidorkewicz2014","sidorkewicz2014f","lindau2007","jones2011")+"; "+W["tommys"]),
+ P("private","Leave it to couples","Couples can work it out themselves; clinicians should answer only when asked.",["Sex is private","Unprompted questions can embarrass","Appointments are short"],NS,"Evidence that patients want clinicians to raise it.",KNONE),
+ ],[R_SEX])

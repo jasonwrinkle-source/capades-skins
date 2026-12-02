@@ -21,6 +21,7 @@ def _fmt(k):
 def K(*ks): return "; ".join(_fmt(k) for k in ks)
 
 W={
+"tommys":"Tommy's (UK pregnancy charity; the NHS sex-in-pregnancy page redirects to it; organisation guidance, fetched 2026-12-02): 'You may need to try new positions.' ... 'It is important to say what is and is not comfortable for you.'",
 "whohpv":"WHO, HPV fact sheet: 'HPV vaccines should be given to all girls aged 9–14 years, before they become sexually active.'",
 "nhshpv":"NHS: 'All children aged 12 to 13 (school year 8) are offered the HPV vaccine.'",
 "whoprep":"WHO, HIV fact sheet: PrEP 'is an antiretroviral (ARV) medication used by HIV-negative people to reduce the risk of HIV acquisition.'",

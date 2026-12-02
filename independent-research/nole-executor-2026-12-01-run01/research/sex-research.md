@@ -18,7 +18,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02), scoped to th
 
 **Boundaries with neighbouring skins.**
 - Polis keeps abortion, sex in equality law and hate-speech law; Tech keeps age verification, sexual deepfakes and platform speech; Bio keeps embryo and fertility science.
-- Nous keeps AI companions, mental disorder as a concept and psychedelic therapy; Sex keeps compulsive sexual behaviour and whether kink is a disorder only.
+- Sex keeps compulsive sexual behaviour and whether kink is a disorder only. (When this skin was built, Nous held AI companions, mental disorder as a concept and psychedelic therapy. The 2026-12-02 Nous redo dropped them, so this run now leaves them unmodelled; see FIXES-2026-12-02.md.)
 - Fores and Dharma keep religious teaching on sex and marriage; Quest keeps sexual content in games; Lingua keeps gender-inclusive language; Philos keeps the general philosophy of consent and autonomy.
 
 **Carry-over.** Polis had no unheld poles; nothing was carried.
@@ -28,6 +28,8 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02), scoped to th
 **Institutional archetypes.** Three: The WHO Sexual Health Officer, The NHS Sexual-Health Commissioner and The Crown Prosecutor.
 
 **Official statements first; claims labelled.** Where a health body, legislature or prosecutor has spoken it is quoted. Amnesty International is labelled as a claim; the Professional Dominatrix, Dating-App Product Lead, Sex-Worker Organiser, Nordic-Model Abolitionist and Domestic-Abuse Campaigner speak as labelled business or organisation claims.
+
+**Directed correction, not blind (2026-12-02).** The category *Positions and Preferences* (§3.42–§3.47) was added after the owner approved a reviewer's ruling, relayed in FlexCapades docs/collaboration/INBOX/Grok.md and read at 05:37 CST on 2026-12-02. That entry said production Sex has a positions category. The six topics were then designed from the run's own research, without opening any production skin file. They are directed corrections, not blind work (INDEPENDENT-AUDIT, PROVENANCE). They are non-explicit: they map attitudes and preferences about positions, roles, talk and adaptation, and no pole describes how to do any act. Two archetypes were added for them: The Sex-Advice Columnist and The Pelvic-Health Physiotherapist.
 
 **Key results.** Every pole in §3 ends with a *Key results:* line naming the texts that back it.
 
@@ -128,6 +130,20 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02), scoped to th
 - **Is Anyone Owed Sex?** (§3.40). Online 'incel' communities express grievance; philosophers and feminists answer. Poles: No one is owed sex / Treat loneliness as public policy
 
 - **Sex-Positive or Sex-Critical?** (§3.41). A long split in feminism, renewed in recent books and debate. Poles: Sex-positive / Sex-critical
+
+### Positions and Preferences
+
+- **Variety in Positions** (§3.42). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. Advice culture prizes novelty; survey data link variety to satisfaction only by correlation. Poles: Variety matters / A settled repertoire is fine
+
+- **The Orgasm Gap: Technique or Priorities?** (§3.43). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. The gap is well documented; its cause is argued. Poles: Technique and positions / Priorities and communication / Cultural scripts
+
+- **Top, Bottom or Versatile** (§3.44). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. Self-labels by preferred role are common, and research asks how well they match behaviour. Poles: A stable identity / A flexible preference / Labels do more harm
+
+- **Who Is on Top: Does It Mean Anything?** (§3.45). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. Feminist critics read meaning into sexual roles; others treat position choice as taste. Poles: They carry gender meaning / Simply preference
+
+- **Talking About Preferences** (§3.46). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. Health advice and sex research favour saying what is comfortable; romance scripts favour spontaneity. Poles: Say it out loud / Read the moment
+
+- **Adapting for Pain, Pregnancy or Age** (§3.47). Directed correction (2026-12-02): this category was added after a reviewer's note showed that production Sex has a positions category; it is not blind work. Back-pain biomechanics and pregnancy guidance discuss positions; few patients talk to clinicians about sex. Mapped, not advised. Poles: Clinicians should raise it / Leave it to couples
 
 
 ## §3 Reasons and statistics backing each position
@@ -382,6 +398,46 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02), scoped to th
 
 - **Sex-critical.** Power shapes sex; Young women report pressure; Choice can be constrained. *Stat:* No reliable statistic found. *Move:* Evidence that sex-critical views harm women's agency. *Key results:* No published key text found that states this position in its own words; it is stated here from public argument.
 
+### §3.42 Variety in Positions
+
+- **Variety matters.** Survey data link variety with more frequent orgasm; Novelty counters routine; Bodies and tastes change over time. *Stat:* Frederick et al. 2018 (US online sample, N = 52,588): 'Heterosexual men were most likely to say they usually-always orgasmed when sexually intimate (95%)' against 'heterosexual women (65%)'; women who orgasmed more often were more likely to 'try new sexual positions' (correlational, convenience sample). *Move:* Evidence that variety adds nothing once closeness and communication are accounted for. *Key results:* Frederick et al. (2017, *Archives of Sexual Behavior* 47, 273-288) 'Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample' doi:10.1007/s10508-017-0939-z
+
+- **A settled repertoire is fine.** The data are correlational; Pressure to perform novelty creates anxiety; Comfort and trust matter more than range. *Stat:* No reliable statistic found. *Move:* Evidence that couples who never vary report lower satisfaction over time. *Key results:* No published key text found that states this position in its own words; it is stated here from public argument.
+
+### §3.43 The Orgasm Gap: Technique or Priorities?
+
+- **Technique and positions.** Women orgasm more when encounters include more than intercourse; Many people lack basic anatomical knowledge; Knowledge is teachable. *Stat:* Frederick et al. 2018 (US online sample, N = 52,588): 'Heterosexual men were most likely to say they usually-always orgasmed when sexually intimate (95%)' against 'heterosexual women (65%)'; women who orgasmed more often were more likely to 'try new sexual positions' (correlational, convenience sample). *Move:* Evidence that technique alone leaves the gap when priorities stay the same. *Key results:* Wade, Kremer & Brown (2005, *Women & Health* 42, 117-138) 'The Incidental Orgasm: The Presence of Clitoral Knowledge and the Absence of Orgasm for Women' doi:10.1300/J013v42n01_07; Frederick et al. (2017, *Archives of Sexual Behavior* 47, 273-288) 'Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample' doi:10.1007/s10508-017-0939-z
+
+- **Priorities and communication.** Women who ask for what they want report more orgasms; The gap is far smaller between women partners; Communication predicts satisfaction. *Stat:* Frederick et al. 2018 (US online sample, N = 52,588): 'Heterosexual men were most likely to say they usually-always orgasmed when sexually intimate (95%)' against 'heterosexual women (65%)'; women who orgasmed more often were more likely to 'try new sexual positions' (correlational, convenience sample). *Move:* Evidence that couples who communicate well still show the same gap. *Key results:* Frederick et al. (2017, *Archives of Sexual Behavior* 47, 273-288) 'Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample' doi:10.1007/s10508-017-0939-z
+
+- **Cultural scripts.** Traditional sexual-role attitudes are linked with women's passivity; Passivity predicts lower satisfaction; Scripts shape what partners think sex is. *Stat:* No reliable statistic found. *Move:* Evidence that the gap persists among couples who reject traditional scripts. *Key results:* Kiefer & Sanchez (2007, *Personal Relationships* 14, 269-290) 'Scripting sexual passivity: A gender role perspective' doi:10.1111/j.1475-6811.2007.00154.x
+
+### §3.44 Top, Bottom or Versatile
+
+- **A stable identity.** Tops and bottoms report behaviour that matches the label; Labels help partners find each other; They give language for a real preference. *Stat:* Moskowitz & Hart 2011 (429 men): 'Tops and bottoms showed a high degree of concordance between identity and enacted behavior; however, only half of versatiles reported concordant identity and behavior'. *Move:* Evidence that labels change often across partners and years. *Key results:* Moskowitz & Hart (2011, *Archives of Sexual Behavior* 40, 835-841) 'The Influence of Physical Body Traits and Masculinity on Anal Sex Roles in Gay and Bisexual Men' doi:10.1007/s10508-011-9754-0
+
+- **A flexible preference.** Half of versatile-labelled men do not match their label; Preferences change across life; Fixed labels can narrow choices. *Stat:* Moskowitz & Hart 2011: 'only half of versatiles reported concordant identity and behavior'. *Move:* Evidence that roles are stable for most men across years. *Key results:* Hart et al. (2003, *The Journal of Sex Research* 40, 179-188) 'Sexual behavior among HIV-positive men who have sex with men: What's in a label?' doi:10.1080/00224490309552179; Moskowitz & Hart (2011, *Archives of Sexual Behavior* 40, 835-841) 'The Influence of Physical Body Traits and Masculinity on Anal Sex Roles in Gay and Bisexual Men' doi:10.1007/s10508-011-9754-0
+
+- **Labels do more harm.** Labels correlate with stereotyped traits such as masculinity; Stereotypes can stigmatise bottoms; Labels can pressure people into a role. *Stat:* No reliable statistic found. *Move:* Evidence that labelling improves communication and sexual health. *Key results:* Moskowitz & Hart (2011, *Archives of Sexual Behavior* 40, 835-841) 'The Influence of Physical Body Traits and Masculinity on Anal Sex Roles in Gay and Bisexual Men' doi:10.1007/s10508-011-9754-0
+
+### §3.45 Who Is on Top: Does It Mean Anything?
+
+- **They carry gender meaning.** Traditional sexual-role attitudes predict women's passivity; Passivity predicts poorer sexual satisfaction; Private habits echo public norms. *Stat:* No reliable statistic found. *Move:* Evidence that role choice is unrelated to gender attitudes. *Key results:* Kiefer & Sanchez (2007, *Personal Relationships* 14, 269-290) 'Scripting sexual passivity: A gender role perspective' doi:10.1111/j.1475-6811.2007.00154.x
+
+- **Simply preference.** Couples choose for comfort and pleasure; Reading politics into taste can shame people; Preferences vary within every group. *Stat:* No reliable statistic found. *Move:* Evidence that gender attitudes shape role choice and harm satisfaction. *Key results:* No published key text found that states this position in its own words; it is stated here from public argument.
+
+### §3.46 Talking About Preferences
+
+- **Say it out loud.** Women who ask for what they want report more orgasms; Comfort changes with health, pregnancy and age; Talking prevents guesswork. *Stat:* Frederick et al. 2018 (US online sample, N = 52,588): 'Heterosexual men were most likely to say they usually-always orgasmed when sexually intimate (95%)' against 'heterosexual women (65%)'; women who orgasmed more often were more likely to 'try new sexual positions' (correlational, convenience sample). *Move:* Evidence that explicit talk lowers satisfaction or spontaneity for most couples. *Key results:* Frederick et al. (2017, *Archives of Sexual Behavior* 47, 273-288) 'Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample' doi:10.1007/s10508-017-0939-z; Tommy's (UK pregnancy charity; the NHS sex-in-pregnancy page redirects to it; organisation guidance, fetched 2026-12-02): 'You may need to try new positions.' ... 'It is important to say what is and is not comfortable for you.'
+
+- **Read the moment.** Talk can feel clinical; Many couples communicate well without words; Spontaneity is valued. *Stat:* No reliable statistic found. *Move:* Evidence that cue-reading partners misjudge each other's preferences. *Key results:* No published key text found that states this position in its own words; it is stated here from public argument.
+
+### §3.47 Adapting for Pain, Pregnancy or Age
+
+- **Clinicians should raise it.** Pain during sex is a common reason people stop; Few older adults have discussed sex with a doctor; Biomechanics research has produced specific guidance. *Stat:* Lindau et al. 2007 (US adults 57–85): 'A total of 38% of men and 22% of women reported having discussed sex with a physician since the age of 50'. *Move:* Evidence that clinician-raised sex talk causes distress or harm. *Key results:* Sidorkewicz & McGill (2014, *Spine* 39, 1633-1639) 'Male Spine Motion During Coitus' doi:10.1097/BRS.0000000000000518; Sidorkewicz & McGill (2014, *European Spine Journal* 24, 513-520) 'Documenting female spine motion during coitus with a commentary on the implications for the low back pain patient' doi:10.1007/s00586-014-3626-y; Lindau et al. (2007, *New England Journal of Medicine* 357, 762-774) 'A Study of Sexuality and Health among Older Adults in the United States' doi:10.1056/NEJMoa067423; Jones, Chan & Farine (2011, *Canadian Medical Association Journal* 183, 815-818) 'Sex in pregnancy' doi:10.1503/cmaj.091580; Tommy's (UK pregnancy charity; the NHS sex-in-pregnancy page redirects to it; organisation guidance, fetched 2026-12-02): 'You may need to try new positions.' ... 'It is important to say what is and is not comfortable for you.'
+
+- **Leave it to couples.** Sex is private; Unprompted questions can embarrass; Appointments are short. *Stat:* No reliable statistic found. *Move:* Evidence that patients want clinicians to raise it. *Key results:* No published key text found that states this position in its own words; it is stated here from public argument.
+
 
 ## §4 Archetype research
 
@@ -416,7 +472,7 @@ Coordinates intimate scenes on film and TV sets. Why: Holds that intimacy coordi
 Campaigns on domestic abuse and sexual violence for a charity (organisation claims labelled). Why: Holds that enthusiastic consent should be the standard, that strangulation should be a crime regardless of consent and that full-time power exchange can mask coercive control (§3.8, 3.15, 3.20). Receptive to: Receptive to affirmative-consent law. Closed to: Closed to a 'rough sex' defence. Emblem: `sex-domestic-abuse-campaigner.svg`.
 
 ### The Sex-Critical Feminist (`sex-sex-critical-feminist`)
-Writer and campaigner in the sex-critical feminist tradition. Why: Holds that feminism should critique sexual culture (§3.41). Receptive to: Receptive to the Nordic model and affirmative consent. Closed to: Closed to the claim that all choice is liberation. Emblem: `sex-sex-critical-feminist.svg`.
+Writer and campaigner in the sex-critical feminist tradition. Why: Holds that feminism should critique sexual culture (§3.41, 3.43, 3.45). Receptive to: Receptive to the Nordic model and affirmative consent. Closed to: Closed to the claim that all choice is liberation. Emblem: `sex-sex-critical-feminist.svg`.
 
 ### The Sex-Positive Feminist (`sex-sex-positive-feminist`)
 Writer and podcaster in the sex-positive feminist tradition. Why: Holds that kink should be protected from discrimination, that feminists can submit and that opening a relationship can strengthen it (§3.18, 3.21, 3.28). Receptive to: Receptive to kink at Pride and decriminalised sex work. Closed to: Closed to policing women's desire. Emblem: `sex-sex-positive-feminist.svg`.
@@ -428,7 +484,7 @@ Designs relationships and sex education for schools. Why: Holds that schools sho
 Campaigns for parents' say over schooling. Why: Central on no topic; it leans toward keeping kink out of Pride, parental opt-in for HPV and abstinence-focused teaching. Receptive to: Receptive to concerns about pornography. Closed to: Closed to adult content in public events. Emblem: `sex-parental-rights-advocate.svg`.
 
 ### The HIV Activist (`sex-hiv-activist`)
-Organises for HIV prevention and against stigma. Why: Holds that PrEP should be free and easy to get and that HIV-specific crimes should be repealed (§3.32, 3.33). Receptive to: Receptive to doxycycline and testing talk. Closed to: Closed to criminalising status. Emblem: `sex-hiv-activist.svg`.
+Organises for HIV prevention and against stigma. Why: Holds that PrEP should be free and easy to get and that HIV-specific crimes should be repealed (§3.32, 3.33, 3.44). Receptive to: Receptive to doxycycline and testing talk. Closed to: Closed to criminalising status. Emblem: `sex-hiv-activist.svg`.
 
 ### The Sexual-Health Consultant (`sex-sexual-health-consultant`)
 Consultant physician in a genitourinary medicine clinic. Why: Holds that doxycycline after sex should be offered to those at higher risk and that sharing test status before sex should be the norm (§3.34, 3.35). Receptive to: Receptive to PrEP and HPV vaccination. Closed to: Closed to stigma as prevention. Emblem: `sex-sexual-health-consultant.svg`.
@@ -453,6 +509,12 @@ Product lead at a dating company (company claims labelled). Why: Holds that dati
 
 ### The Loneliness Researcher (`sex-loneliness-researcher`)
 Studies loneliness and relationships. Why: Holds that large age gaps are a concern in themselves, that the sex recession is real and worrying, and that no one is owed sex (§3.24, 3.39, 3.40). Receptive to: Receptive to loneliness policy. Closed to: Closed to entitlement narratives. Emblem: `sex-loneliness-researcher.svg`.
+
+### The Sex-Advice Columnist (`sex-sex-advice-columnist`)
+Writes a long-running sex and relationships advice column (the column's own claims labelled). Why: Holds that variety in positions matters and that partners should say out loud what they like (§3.42, 3.46). Receptive to: Receptive to shared work on mismatched desire. Closed to: Closed to treating sex talk as unromantic. Emblem: `sex-sex-advice-columnist.svg`.
+
+### The Pelvic-Health Physiotherapist (`sex-pelvic-health-physiotherapist`)
+Physiotherapist treating pelvic and back pain, including pain during sex. Why: Holds that clinicians should raise adaptations such as different positions when pain, pregnancy or age make sex harder (§3.47). Receptive to: Receptive to routine sexual-health care. Closed to: Closed to leaving pain during sex unasked about. Emblem: `sex-pelvic-health-physiotherapist.svg`.
 
 
 
@@ -480,6 +542,8 @@ Studies loneliness and relationships. Why: Holds that large age gaps are a conce
 
 **Archetype gaps.** No performer, director, religious leader or non-European prosecutor is an archetype. The kink, sex-worker and polyamory voices are each a single archetype and do not represent everyone in those communities.
 
+**Positions and Preferences (added 2026-12-02, directed correction).** Six topics, two new archetypes (Sex-Advice Columnist, Pelvic-Health Physiotherapist). All 14 poles are held at 56 or above, and each topic has one central (80+) holder: Columnist (Variety, Talking), Sex-Critical Feminist (Orgasm-gap scripts, Who is on top), HIV Activist (Top/bottom), Pelvic-Health Physiotherapist (Adapting). The cap of 3 still holds. Thin evidence: 7 of 14 poles have "No reliable statistic found." and 4 have no published key text. The main survey (Frederick et al. 2018) is a large online convenience sample and correlational, and the top/bottom study (Moskowitz & Hart 2011) has 429 men. Left out: rankings of specific positions, any description of acts, and position preferences among women partners, where no verified study was found.
+
 
 
 ## §6 Sources
@@ -495,3 +559,5 @@ All sources were read online on 2026-12-02. Quoted health-body, law, prosecutor 
 **Claims (labelled).** Amnesty International's 2016 sex-work policy release.
 
 **Registry.** 29 works: 19 articles with DOIs and 10 books, all verified by Crossref or Open Library (cites_verified.json); no manual overrides. Added after the scope change: Reed et al. 2016 (ICD-11 sexuality chapter), Wismeijer & van Assen 2013, Basson 2000, Muise et al. 2016, Joyal et al. 2015, Sagarin et al. 2009, Muehlenhard et al. 2016; books by Lehmiller (2018), Easton & Liszt (1997), Newmahr (2011) and Nagoski (2015).
+
+**Positions and Preferences additions (2026-12-02).** 10 articles verified on Crossref works/{doi} (fixes-work/sexpos/verifyfast.py; 10/10 OK): Frederick et al. 2018 (Archives of Sexual Behavior 47); Hart et al. 2003 (J Sex Research 40); Moskowitz & Hart 2011 (Archives of Sexual Behavior 40); Sidorkewicz & McGill 2014 (Spine 39) and 2014 (European Spine Journal 24); Lindau et al. 2007 (NEJM 357); Wade, Kremer & Brown 2005 (Women & Health 42); Kiefer & Sanchez 2007 (Personal Relationships 14); Jones, Chan & Farine 2011 (CMAJ 183); Herbenick et al. 2010 (J Sexual Medicine 7; registry only). Quoted figures (Frederick, Moskowitz & Hart, Lindau) were checked by script against the PubMed abstracts (PMIDs 28213723, 21465269, 17715410) saved in fixes-work/sexpos/. Tommy's pregnancy guidance (https://www.tommys.org/pregnancy-information/im-pregnant/sex-pregnancy; the NHS page https://www.nhs.uk/pregnancy/keeping-well/sex/ redirects there) quoted from the fetched page.

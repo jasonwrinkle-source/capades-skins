@@ -38,3 +38,18 @@ B.update({
 "nagoski2015":("Emily Nagoski",2015,"Come As You Are"),
 })
 DISPLAY.update({"wismeijer2013":"Wismeijer & van Assen","easton1997":"Dossie Easton & Catherine A. Liszt"})
+
+# Positions category additions (Nole fixes 2026-12-02; verified by fixes-work/sexpos/verifyfast.py)
+A.update({
+"frederick2018":("Frederick",2017,"Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample","10.1007/s10508-017-0939-z"),
+"hart2003":("Hart",2003,"Sexual behavior among HIV-positive men who have sex with men: What's in a label?","10.1080/00224490309552179"),
+"moskowitz2011":("Moskowitz",2011,"The Influence of Physical Body Traits and Masculinity on Anal Sex Roles in Gay and Bisexual Men","10.1007/s10508-011-9754-0"),
+"sidorkewicz2014":("Sidorkewicz",2014,"Male Spine Motion During Coitus","10.1097/BRS.0000000000000518"),
+"sidorkewicz2014f":("Sidorkewicz",2014,"Documenting female spine motion during coitus with a commentary on the implications for the low back pain patient","10.1007/s00586-014-3626-y"),
+"lindau2007":("Lindau",2007,"A Study of Sexuality and Health among Older Adults in the United States","10.1056/NEJMoa067423"),
+"wade2005":("Wade",2005,"The Incidental Orgasm: The Presence of Clitoral Knowledge and the Absence of Orgasm for Women","10.1300/J013v42n01_07"),
+"kiefer2007":("Kiefer",2007,"Scripting sexual passivity: A gender role perspective","10.1111/j.1475-6811.2007.00154.x"),
+"jones2011":("Jones",2011,"Sex in pregnancy","10.1503/cmaj.091580"),
+"herbenick2010":("Herbenick",2010,"Sexual Behavior in the United States: Results from a National Probability Sample of Men and Women Ages 14–94","10.1111/j.1743-6109.2010.02012.x"),
+})
+DISPLAY.update({'moskowitz2011':'Moskowitz & Hart','kiefer2007':'Kiefer & Sanchez','sidorkewicz2014':'Sidorkewicz & McGill','sidorkewicz2014f':'Sidorkewicz & McGill','jones2011':'Jones, Chan & Farine','wade2005':'Wade, Kremer & Brown'})

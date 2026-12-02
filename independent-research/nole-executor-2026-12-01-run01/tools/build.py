@@ -3,7 +3,8 @@
 Data modules: topics.py (CATS, T), archetypes.py (A), meta.py (META, S1, S5, S6, SHAPES, GLYPH_EXTRA).
 Writes skins/<skin>.json, research/<prefix>-research.md, research/<prefix>-openness.csv, images/emblems/*.svg.
 Derived values: receptivity = round(Fraction(openness,100)*advocacy) (exact round-half-even);
-intensity = signed largest-|value| pole, opposite-sign tie -> positive ('positive wins').
+intensity = signed largest-|value| pole; on an exact tie at the maximum |value| the first-declared pole wins
+(owner ruling 2026-12-02, replacing the earlier 'positive wins').
 Activity skins (META["shape"]=="activity", guide §4.3): single per-pole rating set + intensity, no receptivity/openness;
 rating strings are "a,b,c" (no "|openness"); no openness CSV is written."""
 import json, os, sys, csv, importlib
@@ -19,10 +20,9 @@ def load(name):
     for m in ("topics","archetypes","meta"): sys.modules.pop(m,None)
     return mods
 def intensity(vals):
-    best=None
-    for v in vals:
-        if best is None or abs(v)>abs(best) or (abs(v)==abs(best) and v>best): best=v
-    return best
+    # first-declared pole among those at the maximum |value| wins (owner ruling 2026-12-02)
+    m=max(abs(v) for v in vals)
+    return next(v for v in vals if abs(v)==m)
 def recept(o,a): return round(Fraction(o,100)*a)
 W={2:"slider",3:"triangle",4:"switchbox"}
 def short(label): return label.split(" (")[0]

@@ -37,7 +37,7 @@ for sid,s in J["samples"].items():
             if set(r)!=set(keys)|{"intensity"}: viol.append((sid,t["id"],"single-shape keys")); continue
             vals=[r[k] for k in keys]; m=max(abs(x) for x in vals); ni+=1; n+=len(keys)
             if any(not -100<=x<=100 for x in vals): viol.append((sid,t["id"],"range"))
-            if r["intensity"]!=max(x for x in vals if abs(x)==m): viol.append((sid,t["id"],"intensity"))
+            if r["intensity"]!=next(x for x in vals if abs(x)==m): viol.append((sid,t["id"],"intensity"))
             continue
         a,rc=r["advocacy"],r["receptivity"]
         if set(a)!=set(keys)|{"intensity"} or set(rc)!=set(keys)|{"intensity"}: viol.append((sid,t["id"],"keys")); continue
@@ -49,11 +49,11 @@ for sid,s in J["samples"].items():
             if not -100<=a[k]<=100: viol.append((sid,t["id"],k,"range"))
         for d in (a,rc):
             ni+=1; vals=[d[k] for k in keys]; m=max(abs(v) for v in vals)
-            if d["intensity"]!=max(v for v in vals if abs(v)==m): viol.append((sid,t["id"],"intensity"))
+            if d["intensity"]!=next(v for v in vals if abs(v)==m): viol.append((sid,t["id"],"intensity"))
     f=f"{R}/{s['emblem']}"
     if not os.path.exists(f): viol.append((sid,"emblem missing"))
     else: xml.dom.minidom.parse(f)
-ok(("ratings complete; count=len; single shape (activity skin, no advocacy/receptivity split); intensity signed-max (positive wins); emblems parse" if ACT else "ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse"),not viol,f"{n} receptivity + {ni} intensity values recomputed; float would differ on {fl}; violations={viol[:5]}")
+ok(("ratings complete; count=len; single shape (activity skin, no advocacy/receptivity split); intensity signed-max (tie -> first-declared pole); emblems parse" if ACT else "ratings complete; count=len; receptivity exact-fraction; intensity signed-max (tie -> first-declared pole); emblems parse"),not viol,f"{n} receptivity + {ni} intensity values recomputed; float would differ on {fl}; violations={viol[:5]}")
 neg=sum(1 for s in J["samples"].values() for r in s["payload"]["ratings"].values() for k,v in V(r).items() if k!="intensity" and v<0)
 ok("negative advocacy values present (sign preserved verbatim by builder)",neg>0,neg)
 sp=lambda a,b: doc.split(f"\n## §{a} ")[1].split(f"\n## §{b} ")[0]

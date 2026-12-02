@@ -3,7 +3,7 @@
 import os
 META = dict(name="Sexcapades", skin="sexcapades", file_prefix="sex", id_prefix="sex", date="2026", title="Sexcapades",
  key_results=True,
- domain="Intimacy, eroticism, BDSM and power exchange, as positions people hold: intimacy and desire; consent and negotiation; kink and BDSM; power exchange; relationship structures; sexual health as a practice; and sex in culture. Non-explicit and adult-framed; mapped, never advised.",
+ domain="Intimacy, eroticism, BDSM and power exchange, as positions people hold: intimacy and desire; consent and negotiation; kink and BDSM; power exchange; relationship structures; sexual health as a practice; sex in culture; and positions and preferences (added 2026-12-02 as a directed correction). Non-explicit and adult-framed; mapped, never advised.",
  meter="conviction",
  about="A non-explicit, adult-framed map of the arguments about intimacy and erotic life: how desire works, mismatched desire, frequency and fantasy, pornography and compulsive sexual behaviour; consent law, enthusiastic and advance consent, consent as a defence to injury, condom removal and intimacy coordinators; whether kink is a disorder, safety frameworks, choking, kink at Pride, its origins and protection from discrimination; erotic power exchange, coercive control, feminism and submission, gendered scripts, professional domination and age gaps; monogamy, multi-partner recognition, hierarchy, opening relationships, asexuality and adultery; HPV, PrEP, HIV law, doxycycline and testing talk; sex education, sex-work law, dating apps, the sex recession, sexual grievance and sex-positive versus sex-critical feminism.",
  intro="Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02), scoped to the guide registry's entry 'Intimacy, eroticism, BDSM, and power exchange'. Health bodies (WHO, NHS), UK statute (Domestic Abuse Act 2021, Serious Crime Act 2015), Spain's consent law and Crown Prosecution Service guidance are quoted in their own words; organisation and company views are labelled claims. Nothing here is health or sexual advice.",
@@ -39,7 +39,7 @@ S1 = """## §1 Domain framing
 
 **Boundaries with neighbouring skins.**
 - Polis keeps abortion, sex in equality law and hate-speech law; Tech keeps age verification, sexual deepfakes and platform speech; Bio keeps embryo and fertility science.
-- Nous keeps AI companions, mental disorder as a concept and psychedelic therapy; Sex keeps compulsive sexual behaviour and whether kink is a disorder only.
+- Sex keeps compulsive sexual behaviour and whether kink is a disorder only. (When this skin was built, Nous held AI companions, mental disorder as a concept and psychedelic therapy. The 2026-12-02 Nous redo dropped them, so this run now leaves them unmodelled; see FIXES-2026-12-02.md.)
 - Fores and Dharma keep religious teaching on sex and marriage; Quest keeps sexual content in games; Lingua keeps gender-inclusive language; Philos keeps the general philosophy of consent and autonomy.
 
 **Carry-over.** Polis had no unheld poles; nothing was carried.
@@ -49,6 +49,8 @@ S1 = """## §1 Domain framing
 **Institutional archetypes.** Three: The WHO Sexual Health Officer, The NHS Sexual-Health Commissioner and The Crown Prosecutor.
 
 **Official statements first; claims labelled.** Where a health body, legislature or prosecutor has spoken it is quoted. Amnesty International is labelled as a claim; the Professional Dominatrix, Dating-App Product Lead, Sex-Worker Organiser, Nordic-Model Abolitionist and Domestic-Abuse Campaigner speak as labelled business or organisation claims.
+
+**Directed correction, not blind (2026-12-02).** The category *Positions and Preferences* (§3.42–§3.47) was added after the owner approved a reviewer's ruling, relayed in FlexCapades docs/collaboration/INBOX/Grok.md and read at 05:37 CST on 2026-12-02. That entry said production Sex has a positions category. The six topics were then designed from the run's own research, without opening any production skin file. They are directed corrections, not blind work (INDEPENDENT-AUDIT, PROVENANCE). They are non-explicit: they map attitudes and preferences about positions, roles, talk and adaptation, and no pole describes how to do any act. Two archetypes were added for them: The Sex-Advice Columnist and The Pelvic-Health Physiotherapist.
 
 **Key results.** Every pole in §3 ends with a *Key results:* line naming the texts that back it.
 """

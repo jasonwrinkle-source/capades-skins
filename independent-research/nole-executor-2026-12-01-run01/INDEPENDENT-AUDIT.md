@@ -273,3 +273,17 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - No fetchable primary text on lekgotla procedure was found, and the Makwanyane judgment (ubuntu) was blocked. Ubuntu rests on the 1993 postamble and Metz 2007; the Traditional Council Elder and South African Reconciliation Veteran are types, not spokespeople.
 131. **Most poles have no statistic.**
     - 75 of 87 poles have no reliable statistic and 32 have no published key text; meeting norms are written as rules and guides more than measured.
+
+
+## Added after the 2026-12-02 fixes
+
+132. **Clawdia's review entry was read (05:37 CST, 2026-12-02).**
+    - Entry CLAWDIA-2026-12-02-NOLE-001 in FlexCapades docs/collaboration/INBOX/Grok.md relayed four owner rulings. Reading it disclosed three production details: production Nous's centre of gravity (Michael Levin's work: basal cognition, bioelectric patterning, diverse intelligences); that production Dance and Quest store two-sided topics in give/receive form; and that production Sex has a positions category. It also gave the house tie rule (first-declared pole wins) and a count of 37 differing intensity values across 8 skins.
+133. **The Nous redo and the Sex positions category are directed corrections, not blind work.**
+    - Both follow the owner's approval at 05:38 CST. No production skin file was opened; topics, poles, archetypes and ratings were designed from the run's own reading of primary sources. Their direction, though, came from the disclosed production content. Each skin's §1 says so.
+134. **Tie rule changed to first-declared.**
+    - On an exact tie at the maximum |value|, the first-declared pole now wins, replacing "positive wins" (item 3). Rebuilding changed 37 intensity values across 8 skins (dharma 2, fast 3, fores 19, polis 2, quanta 2, sex 1, tech 4, theori 4), the same count the reviewer gave. Only intensity fields changed.
+135. **Dance and Quest give/receive not done.**
+    - No give/receive format is defined in the builder, the validator or the three guides, so no shape was guessed. A proposed shape is in FIXES-2026-12-02.md, pending the owner's ruling.
+136. **Stale boundary notes.**
+    - Sage, Voca, Philos, Dharma and Tech §1 boundary notes still name Nous topics that the redo dropped. They were left unedited (FIXES-2026-12-02.md).

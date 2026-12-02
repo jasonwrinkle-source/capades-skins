@@ -224,3 +224,11 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Archetypes.** 26, six institutional (COP presidency official, WTO council chair, IETF working-group chair, Quaker yearly meeting clerk, IPCC plenary officer, Future Generations Commission officer). One central holder per topic; cap 3 (6 at 3). Openness derived as in Sage and Discourse.
 - **Evidence.** 14 official, organisation and report texts and 10 statistics, 39 quoted spans string-checked (`metaindaba-work/quotecheck.py`, 0 misses). 31 registry works verified online. 75 of 87 poles have no statistic; 32 have no key text.
 - **Framing guard.** Two earlier exposures (app's Indaba wording; production 'Shared possibilities' reframing) were recorded and not built around.
+
+
+## Added after the 2026-12-02 fixes
+
+- **Intensity tie rule (supersedes rule 3, "positive wins"):** intensity is the signed value of the largest-|value| pole. On an exact tie at the maximum |value|, the first-declared pole among the tied poles wins (owner ruling 2026-12-02, the house record). tools/build.py and tools/validate.py implement it. 37 values changed across 8 skins.
+- **Nous redo (directed correction):** 30 Levin-centred topics plus 14 classic topics kept verbatim. The archetype matrix gives 0 with openness 50 to unlisted archetypes, where the blind version used non-zero defaults. Citations come from a registry verified by script, as in Sex and Sage.
+- **Sex positions category (directed correction):** 6 non-explicit topics on attitudes and preferences. No pole describes an act.
+- **Give/receive:** not implemented. No format is defined in the guides or the tools (FIXES-2026-12-02.md, proposal A).

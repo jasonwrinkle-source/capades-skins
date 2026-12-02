@@ -184,3 +184,11 @@ The registry has 29 Key-results works (19 articles, 10 books), all verified by C
 - **Search-index text only (marked as reported):** enb.iisd.org (COP21 summary, indabas) and reuters.com (11 Dec 2015, indaba explained); direct fetch blocked.
 - **Blocked or unavailable:** saflii.org (Makwanyane), the UN Guidance for Effective Mediation PDF, the Lambeth Conference indaba document, the COP15 decision PDF, the Irish Citizens' Assembly page (404).
 - **Registry:** 31 works (17 Crossref articles, 14 Open Library books), all machine-verified; 4 drafted DOIs corrected or replaced from Crossref; 2 drafted works with no DOI match dropped; 1 unused article removed. Abstracts from Crossref and OpenAlex (13 used); 4 articles verified at metadata level only. 39 quoted spans string-checked, 0 misses.
+
+
+## Added after the 2026-12-02 fixes
+
+- **Exposure:** FlexCapades docs/collaboration/INBOX/Grok.md, entry CLAWDIA-2026-12-02-NOLE-001, read at 05:37 CST on 2026-12-02. It disclosed production Nous's Levin-centred focus, production Dance/Quest give/receive storage and a production Sex positions category (INDEPENDENT-AUDIT 132–133).
+- **Not blind:** the 2026-12-02 Nous redo and the Sex *Positions and Preferences* category (§3.42–3.47) are directed corrections approved by the owner. They are not blind reconstruction. The blind 2026-12-01 Nous is in the branch history.
+- **Sources for the fixes (fetched 2026-12-02):** Crossref works API (53 DOIs), Open Library, OpenAlex (abstracts and title search), DataCite (arXiv DOIs), PubMed E-utilities (abstracts), tommys.org (via the NHS redirect), johannesjaeger.eu (blog, labelled), and status checks by HTTP on anthropic.com, mustafa-suleyman.ai, sites.google.com/nyu.edu/nydeclaration, lse.ac.uk and isscr.org. WebSearch was used for build-time status of Levin-lab work and critiques. Work files are in /workspace/flexcapades-research/fixes-work/ (outside the repo).
+- **Not opened:** production skin JSON, other skins' content and the prior meta-indaba run.

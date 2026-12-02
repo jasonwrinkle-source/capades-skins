@@ -5,13 +5,13 @@
 # Ratings are stances on ethics, law, evidence and practice norms; none is health or sexual advice.
 from topics import T
 A = {}
-ORDER=["who","nhs","cps","thr","sxr","psy","kin","pdm","ico","dav","gcf","spf","sxed","par","hiv","stid","swk","abo","trad","poly","ace","dat","lon"]
+ORDER=["who","nhs","cps","thr","sxr","psy","kin","pdm","ico","dav","gcf","spf","sxed","par","hiv","stid","swk","abo","trad","poly","ace","dat","lon","col","pht"]
 ID={k:"sex-"+v for k,v in dict(who="who-sexual-health-officer",nhs="nhs-sexual-health-commissioner",cps="crown-prosecutor",
  thr="sex-therapist",sxr="sex-researcher",psy="clinical-psychiatrist",kin="kink-educator",pdm="professional-dominatrix",
  ico="intimacy-coordinator",dav="domestic-abuse-campaigner",gcf="sex-critical-feminist",spf="sex-positive-feminist",
  sxed="sex-educator",par="parental-rights-advocate",hiv="hiv-activist",stid="sexual-health-consultant",
  swk="sex-worker-organiser",abo="nordic-model-abolitionist",trad="social-conservative-writer",poly="polyamory-advocate",
- ace="asexual-community-organiser",dat="dating-app-product-lead",lon="loneliness-researcher").items()}
+ ace="asexual-community-organiser",dat="dating-app-product-lead",lon="loneliness-researcher",col="sex-advice-columnist",pht="pelvic-health-physiotherapist").items()}
 MV=[
  {"thr":(-20,85),"sxr":(-10,75),"trad":(60,-20),"psy":(50,10),"spf":(10,60)}, #1 desire type
  {"thr":(82,-10),"spf":(-10,70),"ace":(-30,76),"dav":(-20,65),"trad":(60,-30),"lon":(50,20)}, #2 mismatch
@@ -54,7 +54,17 @@ MV=[
  {"lon":(84,-20),"trad":(72,-20),"sxr":(-10,66),"dat":(-20,60)}, #39 recession
  {"lon":(82,58),"gcf":(78,-20),"abo":(76,-30),"trad":(40,60),"sxr":(60,40)}, #40 owed sex
  {"gcf":(-50,84),"spf":(79,-40),"abo":(-30,76),"trad":(-20,60),"sxed":(60,-10),"kin":(66,-30)}, #41 sex-positive/critical
+ # Positions and Preferences (added 2026-12-02, directed correction)
+ {"col":(84,-30),"trad":(-30,66),"ace":(-20,50),"thr":(60,40),"sxr":(50,40),"spf":(62,-10),"dat":(40,0)}, #42 variety
+ {"col":(70,40,30),"thr":(30,76,40),"gcf":(10,40,82),"sxed":(66,60,40),"sxr":(50,60,40),"spf":(40,66,50),"trad":(20,30,-40)}, #43 orgasm gap
+ {"hiv":(20,82,-20),"spf":(66,50,-30),"kin":(62,50,-30),"sxr":(30,60,10),"thr":(10,50,60),"stid":(30,60,0),"trad":(0,0,40)}, #44 top/bottom
+ {"gcf":(82,-40),"abo":(70,-20),"trad":(60,-10),"sxr":(-20,72),"spf":(-30,70),"col":(-10,66),"kin":(-10,60)}, #45 who is on top
+ {"col":(85,-30),"ico":(76,-30),"kin":(74,-40),"stid":(60,-10),"thr":(70,-10),"trad":(-20,62),"lon":(20,40),"dat":(30,20)}, #46 talking
+ {"pht":(86,-30),"nhs":(72,-10),"who":(66,-10),"thr":(70,0),"stid":(60,10),"trad":(-10,60),"par":(-10,58),"psy":(50,20)}, #47 adapting
 ]
+for i,k,v in [(1,"col",(30,60)),(2,"col",(70,-10)),(8,"col",(60,20)),(28,"col",(50,30)),(36,"col",(70,-30)),(41,"col",(66,-20)),
+                (1,"pht",(-10,60)),(2,"pht",(50,30)),(31,"pht",(60,-10)),(36,"pht",(60,-20))]:
+    assert k not in MV[i-1]; MV[i-1][k]=v
 assert len(MV)==len(T),(len(MV),len(T))
 def sec(*idx): return ", ".join(f"3.{i}" for i in idx)
 def a(k,name,about,me,holds,openv,closed):
@@ -114,4 +124,8 @@ a("dat","The Dating-App Product Lead","Product lead at a dating company (company
  "dating apps have made dating better","Receptive to safety features.","Closed to treating apps as the cause of loneliness.")
 a("lon","The Loneliness Researcher","Studies loneliness and relationships.","Connection is health.",
  "large age gaps are a concern in themselves, that the sex recession is real and worrying, and that no one is owed sex","Receptive to loneliness policy.","Closed to entitlement narratives.")
+a("col","The Sex-Advice Columnist","Writes a long-running sex and relationships advice column (the column's own claims labelled).","Ask for what you want.",
+ "variety in positions matters and that partners should say out loud what they like","Receptive to shared work on mismatched desire.","Closed to treating sex talk as unromantic.")
+a("pht","The Pelvic-Health Physiotherapist","Physiotherapist treating pelvic and back pain, including pain during sex.","Comfort first, then confidence.",
+ "clinicians should raise adaptations such as different positions when pain, pregnancy or age make sex harder","Receptive to routine sexual-health care.","Closed to leaving pain during sex unasked about.")
 assert list(A)==[ID[k] for k in ORDER]
