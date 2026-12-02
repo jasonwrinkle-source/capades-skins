@@ -1,0 +1,42 @@
+# Aesth verification log (2026-12-01, America/Chicago) — working notes, not built into the doc
+- ✓ Art Basel & UBS Art Market Report 2026 (Arts Economics): 2025 sales $59.6bn (+4%); dealers $34.8bn (+2%); public auction $20.7bn (+9%); private auction <$4.2bn (-5%); 9% below 2023; down 7% since 2015. artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026
+- ✓ Vessel, Maurer, Denker & Starr, Cognition 179:121 (2018): shared taste highest faces, then landscapes; very little for architecture/artworks (MPI press release 31 Jul 2018).
+- ✓ Oktaviana et al., Nature (21 Jan 2026) doi 10.1038/s41586-025-09968-y: hand stencil Liang Metanduno, Muna, min age 67.8 ka; exceeds Spanish Neanderthal-attributed stencil by 1.1 kyr.
+- ✓ 2004 Gordon's Gin/Turner Prize poll of 500 art-world figures: Fountain 64%, Demoiselles 42%, Marilyn Diptych 29% (Telegraph, BBC, Guardian, 1–2 Dec 2004).
+- ✓ Topaz et al., PLoS ONE 14(3):e0212852 (2019): 18 US museums; 87% men (12.6% women), 85.4% white; white men 75.7%.
+- ✓ Smith, Smith & Tinio, PACA 11(1):77 (2017) doi 10.1037/aca0000049: Art Institute of Chicago mean 28.63 s, median 21 s; Smith & Smith 2001 (Met) mean 27.2 s, median 17 s.
+- ✓ Fancourt & Finn, WHO Europe HEN Synthesis Report 67 (2019): >900 publications incl. >200 reviews covering >3,000 studies.
+- ✓ Henkel, Psychol. Sci. 25(2):396 (2014): photo-taking impairment effect; zooming eliminated it.
+- ✓ British Museum Benin page (britishmuseum.org, fetched 2026-12-01): "Over 900 objects from the historic Kingdom of Benin are currently cared for by the British Museum"; deaccession bound by British Museum Act 1963 (BM deaccession policy 2024).
+- ✓ UK Parliament written answer HL4863 (answered 20 Nov 2026, Baroness Mackenzie of Sherwood): "We welcome the fact that the British Museum is in discussions with Greek Ministers seeking a constructive partnership ... Any further discussions relating to this partnership are a matter for the British Museum." (no plan stated to amend 1963 Act)
+- ✓ Sarr & Savoy (2018) The Restitution of African Cultural Heritage: 90–95% of sub-Saharan Africa's material heritage outside the continent (citing Godonou); ~70,000 sub-Saharan African objects at quai Branly (~90,000 in French public collections).
+- ✓ France framework law on restitution: adopted definitively unanimously 7 May 2026 (Senate 28 Jan 2026, AN 13 Apr, CMP 30 Apr); covers illicit appropriation 20 Nov 1815–23 Apr 1972; decision by Conseil d'État decree after joint scientific committee + national restitution commission (Ministère de la Culture press release 7 May 2026). Law no. 2026-351 per search synthesis (unconfirmed number — do not cite number).
+- ✓ Germany–Nigeria Joint Declaration 1 Jul 2022: 1,130 Benin Bronzes in German public museums; ownership transfer (kulturstaatsminister.de PDF; UNESCO).
+- ✓ Declaration on the Importance and Value of Universal Museums (2002): "museums serve not just the citizens of one nation but the people of every nation."
+- ✓ Thaler v. Perlmutter: D.C. Cir. 18 Mar 2025 human authorship; cert denied 2 Mar 2026 (No. 25-449; Reuters, SCOTUSblog).
+- ✓ USCO Part 2 (Jan 2025): prompts alone insufficient control for authorship (given current tech).
+- ✓ USCO Part 3 pre-publication (May 2025): training not categorically fair use; commercial use of vast troves to produce competing expressive content, esp. via illegal access, "goes beyond established fair use boundaries".
+- ✓ UK Report on Copyright and AI (s.136 D(UA) Act 2025), published 18 Mar 2026: 11,520 consultation responses; opt-out exception supported by 3%, status quo 10%; "a broad copyright exception with opt-out is no longer the government's preferred way forward."
+- ✓ Getty Images v Stability AI [2025] EWHC 2863 (Ch) (4 Nov 2025): secondary infringement claim failed; model weights not an "infringing copy".
+- ✓ Bartz v. Anthropic (N.D. Cal.): Alsup order 23 Jun 2025 — training "exceedingly transformative" fair use; pirated central library not; $1.5bn class settlement (~$3,000/work) final approval 2026 (docket 680; secondary report says July 2026 — cite as 2026).
+- ✓ USCO Part 3 still pre-publication (9 May 2025) as of Dec 2026 (copyright.gov/ai).
+- ✓ Freemuse State of Artistic Freedom 2025: 13 country/regional chapters; no global total violation count given (checked PDF).
+- ✓ UN A/HRC/23/34 (Shaheed, 2013) para 3: "Artists may entertain people, but they also contribute to social debates, sometimes bringing counter-discourses and potential counterweights to existing power centres."; para 5: "removing creative expressions from public access is a way to restrict artistic freedom. Ironically enough, restrictions are often imposed in the name of the public which, however, is prevented from making its own judgement."; para 26 ICCPR art 19 restrictions (rights/reputations of others; national security, public order, health, morals).
+- ✓ EO 14253 (27 Mar 2025) "Restoring Truth and Sanity to American History": Smithsonian "has, in recent years, come under the influence of a divisive, race-centered ideology" (whitehouse.gov; Fed. Reg. 3 Apr 2025).
+- ✓ British Museum–BP: new 10-year £50m partnership announced 19 Dec 2023 (BM press PDF; BBC; MA).
+- ✓ DCMS 'Ten years of free museums' (1 Dec 2011): free entry from 1 Dec 2001; visits to formerly charging museums +151% London, +148% outside London.
+- ✓ NEA FY2026 enacted $207.0m (P.L. 119-74, 23 Jan 2026), same as FY2024/25 (CRS R48958, 27 May 2026).
+- ✓ DCMS Participation Survey 2024/25 (30 Jul 2025): 90.6% adults engaged with arts; physical arts engagement 81% most-deprived decile vs 95% least-deprived; museums physical 30% vs 49%.
+- ✓ DCMS Community and Engagement Survey 2025/26 museums & galleries report (published 14 Aug 2026): physical museum/gallery engagement 31% most-deprived vs 50% least-deprived; 75% City of London vs 25% Blackburn with Darwen. (Replaced Participation Survey Oct 2025.)
+- ✓ Cultural Learning Alliance Report Card 2026 (May 2026; independent advocacy body, built on DfE/JCQ data): expressive-arts GCSE entries −41.7% 2009/10→2024/25; Dance −55%, Drama −41%.
+- ✓ Curriculum and Assessment Review final report (Nov 2025) recommended removing EBacc measures; govt accepted (CLA, Lords Library).
+- ✓ ACE interim Strategic Framework (May 2026): objectives "support excellence", "deliver for everybody", "reach everywhere"; NPO programme extended to 31 Mar 2028 (artscouncil.org.uk) — verify quote on page.
+- ✗ Art Basel/UBS 2026 report: no 2025 NFT sales figure found in PDF text → NS for digital originals market (use 2023 report? not verified) .
+- ✓ ACE Strategic Framework (May 2026) page fetched: replaces Let's Create; investment must "support excellence", "deliver for everybody" and "reach everywhere"; "We champion freedom of artistic expression".
+- ✓ Productivity Commission (Australia) visual arts & crafts study (draft Jul 2022, final Nov 2022): "two in three Indigenous-style souvenirs are fake"; sector sales ~$250m 2019-20 (pc.gov.au article 23 Aug 2022). Recommended mandatory labelling + new ICIP law.
+- ✓ YouGov RealTime Omnibus, 18 markets, Aug 2022 (pub. 5 Jan 2023): global 46% no change, 22% less likely, 20% more likely to consume work of controversial celebrity; US 50% indifferent / 25% less; GB 55% / 27%.
+- ✓ Fritz et al., Curr. Biol. 19:573 (2009): Mafa listeners recognised happy/sad/scared Western music above chance.
+- ✓ Anderson et al. (WWW 2020) Spotify: most users' organic streams more diverse than algorithmic (programmed) streams; diverse listeners 10–20 pp less likely to churn; personalised recs benefit specialists more (company research — label).
+- ✓ Kidd & Castano, Science 342:377 (2013); Panero et al., JPSP 111(5) (2016) n=792 no effect; Camerer et al., Nat. Hum. Behav. 2:637 (2018) SSRP failed to replicate.
+- ✓ Ipsos What the Future: Creativity (fielded 22–23 Apr 2024, n=1,119 US adults; topline 14 Jun 2024): 53% "AI-created works are not art", 47% "can be art".
+- ✓ Smithsonian NMAfA transferred ownership of 29 Benin Bronzes to NCMM, 11 Oct 2022, under ethical returns policy (29 Apr 2022); 9 remain on loan (si.edu).

@@ -1,0 +1,8 @@
+# Matter (mattercapades) — proposal and build record
+
+- **Stance:** physics seen from the device, the clinic, the fab and the user facility — disputes over materials, hardware, energy, health and translation mapped evenly, without assuming any technology will or will not succeed.
+- **Boundaries:** Matter = applied physics and materials as things to build and use. Simul keeps method trust; Experi keeps measurement standards, claims policing and fusion timelines; Chem keeps battery chemistry, aerosols and self-driving labs; Praxi (next) gets applied mathematics.
+- **Categories (6) / topics (42):** Quantum and Correlated Materials (7), Materials Discovery and Supply (7), Semiconductors and Photonics (7), Energy Technologies (7), Medical and Radiation Physics (6), Industry, Translation and Facilities (8). Widgets: 40 sliders, 1 triangle (Critical Materials), 1 switchbox (Quantum Hardware Race).
+- **Archetypes (15; 5 institutional):** Correlated-Electron Theorist; Quantum-Materials Experimentalist; Quantum Hardware Engineer; Materials Informatics Researcher; Solid-State Synthesis Chemist; Semiconductor Device Engineer; Technology-Security Adviser (inst.); Photovoltaics Researcher; Nuclear Engineer; Clinical Medical Physicist; Radiation-Protection Regulator (inst.); Neutron and Light-Source Facility Director (inst.); Industrial Research Lab Head (inst.); Deep-Tech Startup Founder; University Technology-Transfer Director (inst.).
+- **Spread:** max 3 central topics per archetype (9×3, 5×2, 1×1; 4 null).
+- **Outcome:** 0 FAIL; 1 unheld pole (*Precaution*, RF exposure); 4 null-archetype topics; 22 Key-results spot-checks (1 replaced, 1 removed, 2 made precise).

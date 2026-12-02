@@ -1,0 +1,81 @@
+# Theori archetypes. ratings: 42 entries "a,b[,c]|openness" in topic order.
+A = {}
+def a(i,name,about,me,why,open_,closed,r):
+    A[i]=dict(name=name,about=about,me=me,why=why,open=open_,closed=closed,r=[x.strip() for x in r.split(";") if x.strip()])
+a("thr-platonist","The Platonist",
+ "A realist in the tradition of Gödel who holds that mathematical objects exist and mathematicians discover truths about them.",
+ "The primes were infinite before anyone counted them.",
+ "Holds Platonism, Discovered, Truth outruns proof and a determinate Continuum Hypothesis because mathematical truth is objective and prior to proof (§3.1–§3.3, §3.11).",
+ "Receptive to structuralist and aesthetic arguments and to the value of understanding.",
+ "Closed to nominalism, potential-only infinity and proofs nobody understands.",
+ "90,-70,10|35;90,-60|35;90,-60|35;85,-50|40;70,-20|50;90,-40|40;80,20,-20|50;80,-10,10|45;85,-50|40;80,-30|45;90,-50|35;85,-30|45;60,30|55;80,10|50;40,60|60;30,30|60;20,40|60;50,40|60;40,50|60;70,20,30|55;60,20|60;85,-20|45;80,-30|45;30,60|60;60,30|60;50,30|60;30,40|60;-10,60|55;-40,85|40;80,-10|50;20,40|60;40,30|60;30,30|65;80,-20|50;20,40|60;40,30|60;30,50|60;50,40|60;60,30|60;-10,40|60;50,20|60;40,40|60")
+a("thr-formalist","The Formalist",
+ "A Hilbert-style formalist who treats mathematics as the rigorous manipulation of formal systems and prizes consistency and proof.",
+ "Show me the axioms and the derivation; the rest is commentary.",
+ "Holds Truth is proof, Certainty and Rigor first because mathematics is defined by formal derivation (§3.3, §3.15, §3.19); sees mathematics as a language (§3.7).",
+ "Receptive to formal verification and to set-theoretic foundations.",
+ "Closed to speculation, to experimental 'knowledge' and to Platonist metaphysics.",
+ "-30,60,40|55;-40,80|45;-50,80|45;60,-10|55;-10,60|55;10,50|60;10,20,80|50;80,30,10|50;80,-40|45;75,-20|50;-20,70|50;40,20|60;80,-30|45;50,40|55;85,-10|45;70,-20|55;70,-10|55;-20,80|45;85,-40|40;30,75,40|50;40,30|60;50,30|60;20,60|55;40,40|65;50,30|60;40,40|65;30,40|65;40,30|60;70,-10|50;30,60|55;50,20|60;40,30|60;30,30|65;60,20|60;30,30|60;30,40|60;20,60|55;30,50|60;80,-10|50;20,40|60;50,20|60;40,40|60")
+a("thr-constructivist","The Constructivist",
+ "An intuitionist or Bishop-style constructivist for whom existence means construction and excluded middle is not a law.",
+ "If you claim it exists, show me how to build it.",
+ "Holds Constructive, Potential infinity, Restrict choice and Type theory because proofs must carry constructions (§3.4, §3.8–§3.10).",
+ "Receptive to formal proof (proofs as programs) and to the view that foundations matter.",
+ "Closed to completed infinities, the axiom of choice and unprovable 'truths'.",
+ "-20,40,30|55;-30,80|45;-70,90|35;-80,90|30;20,40|60;20,50|60;40,20,40|60;-40,85,30|40;-60,95|30;-60,85|35;-70,75|40;-50,70|45;85,-30|45;30,60|55;40,70|55;50,20|55;70,-10|55;-10,70|50;70,-10|55;40,70,30|55;40,40|60;50,40|60;40,40|60;40,50|60;-10,70|55;40,40|65;20,50|65;30,40|60;40,50|55;50,40|60;30,40|60;60,20|60;30,30|65;60,30|60;20,40|60;40,30|60;40,40|60;20,50|65;60,30|60;20,40|60;40,30|60;50,30|60")
+a("thr-structuralist","The Structuralist",
+ "A category-minded mathematician in Grothendieck's spirit, for whom mathematics is the study of structures and the maps between them.",
+ "Do not look at the object; look at how it relates to everything else.",
+ "Holds Structuralism, Category theory, Abstraction and Theory building because general frameworks reveal what matters (§3.1, §3.8, §3.24, §3.25).",
+ "Receptive to Platonist and aesthetic arguments and to curiosity-led funding.",
+ "Closed to concrete-only approaches and to proofs without understanding.",
+ "10,10,90|45;50,40|60;40,40|60;70,-10|55;50,40|60;60,30|60;40,50,40|60;10,40,90|40;70,30|55;70,-10|55;10,60|55;50,20|60;60,30|55;50,30|60;20,85|40;40,30|60;50,30|60;20,60|60;40,60|60;80,30,30|50;50,30|60;85,-30|45;80,-20|50;-40,95|30;95,-50|30;60,40|55;20,40|60;10,50|60;-30,80|45;85,-10|45;20,40|60;50,30|60;20,40|60;85,-30|40;-10,60|55;40,30|60;40,30|60;40,40|60;50,30|60;10,40|60;20,50|60;40,40|60")
+a("thr-formalizer","The Formalizer",
+ "A proof-assistant builder (in the line of Voevodsky and the Lean community) who wants mathematics machine-checked.",
+ "If Lean accepts it, I believe it.",
+ "Holds Type theory, Future standard, Fully legitimate computer proof and Formal check because human checking is fallible (§3.8, §3.16, §3.17, §3.20); thinks the literature is error-prone (§3.21).",
+ "Receptive to AI progress, collaboration and open publishing.",
+ "Closed to the view that formal proof is a niche tool or that computer proofs are second-class.",
+ "10,30,50|60;30,50|60;20,60|60;50,20|60;30,40|65;50,30|60;50,20,60|60;10,90,40|40;70,40|55;70,20|55;20,50|60;40,30|60;85,-20|40;40,60|55;75,40|50;90,-60|30;95,-70|25;10,70|55;85,-20|45;30,90,10|40;-20,85|40;50,40|60;40,40|60;40,50|60;60,30|60;20,90|40;20,60|60;70,20|55;70,30|50;20,85|40;40,50|60;85,-20|45;30,40|60;60,40|60;30,40|60;40,30|60;50,30|60;20,50|65;60,30|60;70,-10|55;40,30|60;50,30|60")
+a("thr-problem-solver","The Problem Solver",
+ "A combinatorialist in Erdős's mould who loves hard, concrete problems and works with many collaborators.",
+ "A good problem is worth a thousand theories.",
+ "Holds Problem solving, Concrete examples and Collaboration because progress comes from attacking specific problems together (§3.24, §3.25, §3.26); values competitions (§3.41).",
+ "Receptive to experimental evidence and to Platonist talk of discovery.",
+ "Closed to pure theory-building and to the view that competitions distort.",
+ "70,-20,10|50;85,-30|45;70,-10|55;50,20|60;30,40|65;70,20|60;40,60,10|60;50,10,-20|55;80,-20|50;60,10|60;30,30|65;30,30|65;-20,80|45;50,20|60;50,60|60;60,20|60;20,50|60;70,20|55;30,60|55;80,10,30|50;50,30|60;80,-20|50;85,-30|45;95,-40|30;-30,85|40;30,85|40;40,50|60;20,60|55;-10,70|55;70,-10|55;30,40|60;40,40|60;50,20|60;80,-20|50;-10,50|55;40,30|60;30,40|60;60,30|55;60,30|60;10,40|60;90,-50|35;40,40|60")
+a("thr-aesthete","The Aesthete",
+ "A Hardy-style pure mathematician for whom mathematics is an art valued for beauty and seriousness, not use.",
+ "Beauty is the first test: there is no permanent place in the world for ugly mathematics.",
+ "Holds Art, Intrinsic worth, Beauty guides and Curiosity funding because mathematics is valuable like art (§3.7, §3.22, §3.23, §3.34); doubts machine proofs (§3.16, §3.29).",
+ "Receptive to Platonism and to lone, deep work.",
+ "Closed to use-based justifications, opaque machine proofs and military work.",
+ "85,-60,20|40;80,-40|45;70,-20|55;60,-10|60;40,30|60;70,20|60;20,90,10|40;30,-10,40|60;70,-20|55;50,10|60;50,20|60;50,20|60;-10,70|55;50,20|60;20,85|40;-50,80|35;-40,75|40;20,60|55;40,50|60;85,-20,20|45;50,20|60;95,-70|25;95,-70|25;30,60|60;70,30|55;70,30|55;85,-40|35;-40,80|40;-70,95|30;90,-40|40;30,40|60;30,40|60;70,-20|50;95,-60|30;-30,85|35;20,30|60;-10,70|50;80,-20|45;70,-10|55;-30,70|50;40,30|60;20,60|55")
+a("thr-pragmatist","The Pragmatist",
+ "A mathematician who judges mathematics by its uses in science and technology and sees it as invented to fit experience.",
+ "Mathematics earns its keep by what it lets us do.",
+ "Holds Invented, Explicable, Worth through use and Impact funding because mathematics is a tool built from experience (§3.2, §3.5, §3.22, §3.34); embraces technology (§3.40).",
+ "Receptive to computer proofs, experimental evidence and AI.",
+ "Closed to intrinsic-worth arguments and to high abstraction for its own sake.",
+ "-10,50,40|60;-10,80|50;10,50|60;30,30|65;-20,85|40;10,60|60;80,-20,40|50;50,30,20|60;80,-20|50;70,-10|55;-20,60|55;-10,50|60;-30,80|45;70,10|55;70,20|55;80,-40|45;50,20|60;80,-30|45;20,70|55;60,40,40|60;40,30|60;-40,90|35;-20,70|50;70,20|55;-40,85|40;20,70|55;20,50|65;70,10|50;60,10|55;20,80|50;40,40|60;60,20|60;10,50|60;-30,85|40;70,-10|50;50,30|60;60,10|55;20,60|60;-10,70|55;85,-30|40;30,40|60;70,20|55")
+a("thr-finitist","The Finitist",
+ "A strict finitist (or ultrafinitist) who accepts only what can be computed or exhibited, and doubts infinite totalities.",
+ "Infinity is a promise, never a thing.",
+ "Holds Potential infinity, Restrict choice, Unjustified large cardinals and Genuinely open consistency because only the finite is secure (§3.4, §3.10, §3.12, §3.14); trusts computation (§3.16, §3.18).",
+ "Receptive to computer proofs, experimental evidence and AI tools.",
+ "Closed to actual infinity, large cardinals and set-theoretic Platonism.",
+ "-60,80,10|40;-40,85|40;-60,85|35;-95,95|20;10,60|55;10,60|55;70,10,40|55;-50,40,-20|45;-40,80|45;-80,85|30;-60,70|40;-90,90|25;70,-10|50;-20,85|40;70,40|55;85,-40|40;60,10|55;80,-20|45;30,60|55;30,60,20|55;-10,70|50;20,60|60;20,60|60;80,-10|50;-60,85|35;40,40|60;20,40|60;85,-30|40;80,-20|45;20,70|50;-20,80|45;70,-10|55;20,40|60;40,40|60;20,40|60;30,40|60;30,40|60;30,40|60;30,50|60;80,-20|45;40,30|60;50,30|60")
+a("thr-educator","The Mathematics Educator",
+ "A teacher and education researcher who wants mathematics understood, enjoyed and open to all.",
+ "Anyone can learn mathematics; how we teach it decides who does.",
+ "Holds Developed skill, Teaching and culture, Structural barriers and Lifelong because ability and access are built (§3.27, §3.36, §3.38, §3.42); values understanding (§3.15).",
+ "Broadly open; receptive to every view of what mathematics is.",
+ "Closed to innate-talent views and to the idea that fear of mathematics is inevitable.",
+ "20,20,40|65;40,60|60;30,40|65;40,30|65;60,30|60;50,40|60;50,50,60|55;50,20,20|60;60,30|60;40,20|65;20,30|65;20,30|65;-10,60|60;50,20|60;30,85|40;50,30|60;40,40|60;60,30|55;30,60|55;50,30,40|60;40,30|60;40,50|60;70,20|55;50,40|60;-10,80|45;20,80|50;-40,85|40;20,60|55;-30,85|40;85,10|45;30,60|55;70,10|55;20,50|60;50,40|60;20,40|60;85,-40|35;70,-10|55;-50,90|30;40,60|55;60,20|55;40,50|60;90,-40|35")
+a("thr-ai-optimist","The AI Mathematician",
+ "A researcher building AI systems for mathematics who expects machines to become research collaborators soon.",
+ "The next great theorem may be found by a machine and checked by another.",
+ "Holds Transformative, Verified is enough, Formal and tool skills and Fully legitimate computer proofs because machine search plus verification is reliable (§3.16, §3.28–§3.30).",
+ "Receptive to formalisation, collaboration and open publishing.",
+ "Closed to the view that AI is only a tool and that understanding is required.",
+ "10,40,40|60;30,60|60;20,50|60;40,30|60;30,50|60;70,10|55;70,10,40|55;30,70,20|55;70,20|55;60,10|60;10,50|60;30,30|65;60,20|55;40,40|60;80,20|45;95,-80|25;85,-30|40;85,-30|40;30,70|55;20,85,10|45;-20,75|45;30,60|60;20,50|60;70,20|55;40,50|60;20,85|40;40,40|60;95,-70|25;90,-60|30;10,90|35;-30,85|40;75,-10|50;10,50|60;30,60|60;40,30|60;40,30|60;50,30|60;20,50|60;30,50|60;90,-50|35;30,50|60;50,30|60")

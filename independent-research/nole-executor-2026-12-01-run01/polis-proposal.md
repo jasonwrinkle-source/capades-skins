@@ -1,0 +1,25 @@
+# Polis (poliscapades): proposal and build record
+
+- **Kind:** stance skin with the advocacy/receptivity shape and an openness CSV. The meter is *conviction*. Scribe and sceneSetter are "discussion".
+- **Stance:** the arguments about politics, law and public policy, seen from courts, parliaments, electoral commissions, international bodies, campaign groups and citizens.
+  - Courts, laws, treaties, governments, NATO, the UN and electoral bodies are quoted in their own words.
+  - Conflicting official texts are given side by side (EO 14160 vs Trump v. Barbara; the Rome Statute and ICC warrants vs EO 14203; the UK PM vs Israel's PM on Palestine).
+  - Campaign-group and politician statements are labelled as claims.
+  - Sensitive topics (15) are framed from each side's own wording, with no verdict.
+- **Anti-anchoring:** the guide's State/Market/Commons and party-platform example was seen before the run and not used (§1, §5, PROVENANCE).
+- **Boundaries:** Philos keeps democratic theory; Praxi voting methods; Tech platform speech, digital ID and facial recognition as technology; Voca labour law; Dharma and Fores religion and state; Sex keeps sexual and reproductive health (abortion, gender medicine).
+- **Categories (7) / topics (44):** Elections and Representation (6); Courts and Constitutions (6); Speech, Protest and Personal Liberty (5); Crime and Justice (6); Taxes, Trade and Welfare (7); Borders, Nations and History (7); War, Peace and the Planet (7). Widgets: 33 sliders and 11 triangles.
+- **Archetypes (35; 7 institutional):**
+  - Institutional: Australian Electoral Official; Council of Europe Lawyer; UN Human Rights Officer; US Federal Executive Official; IMF Economist; NATO Defence Planner; ICC Prosecution Lawyer.
+  - Citizens and voters: Rural Small-Town Voter; Urban Progressive Organiser; Factory-Town Worker; Swiss Direct-Democracy Advocate; Youth Climate Activist.
+  - Law and rights: Civil Liberties Lawyer; Voting-Rights Lawyer; Refugee Lawyer; Unionist Constitutional Lawyer; Gender-Critical Feminist; Trans-Rights Advocate; Disability-Rights Campaigner; Right-to-Die Campaigner; Gun-Violence Prevention Advocate.
+  - Crime: Hardline Security Minister; Prison Reform Campaigner.
+  - Economy: Libertarian Economist; Trade-Union Economist; Fiscal Hawk; Modern Monetary Theorist.
+  - Nation and world: National Conservative Writer; Independence Campaigner; Caribbean Reparations Advocate; Ukrainian Civil-Society Advocate; Realist Foreign-Policy Scholar; Nuclear-Disarmament Campaigner; Palestinian Diplomat; Israeli Security Hawk.
+- **Central-holder spread:** at most 3 central topics per archetype (5 at 3, 5 at 2, 19 at 1, 6 with none). 0 null topics; 0 unheld poles (Tech's *Use it freely* carried and held).
+- **Citations:**
+  - 33 registry works (26 articles, 7 books), all verified by machine; 1 book dropped as unverifiable.
+  - 45 fetched official, court, treaty and labelled-claim texts; 54 quoted spans string-checked (0 misses).
+  - 13 [Revision] tags, checked 2026-12-02.
+  - 95 of 99 poles have no reliable statistic; 32 poles have no key text that states them.
+- **Outputs:** skins/poliscapades.json (409,984 B); research/polis-research.md (82,431 B); research/polis-openness.csv (1,540 rows); research/polis-validation-output.txt (22 PASS, 0 FAIL); 35 emblems.

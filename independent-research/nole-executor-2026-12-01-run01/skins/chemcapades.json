@@ -1,0 +1,7063 @@
+{
+ "name": "Chemcapades",
+ "skin": "chemcapades",
+ "domain": "chemistry — the science of matter and its transformations",
+ "meter": "conviction",
+ "about": "A map of the live disagreements inside chemistry: what the science is, how chemists know, how molecules should be made, how chemical risk should be governed, how chemistry meets energy and climate, and what chemists owe society. Rate your conviction on each and meet others who see matter differently.",
+ "categories": [
+  {
+   "id": "cat-foundations",
+   "name": "What Chemistry Is",
+   "topics": [
+    {
+     "id": "chm0001",
+     "name": "Reduction to Physics",
+     "question": "Is chemistry, in principle, just applied quantum physics?",
+     "poles": [
+      {
+       "key": "reducible-in-principle",
+       "label": "Reducible (in principle, physics explains it all)"
+      },
+      {
+       "key": "autonomous-chemical-concepts",
+       "label": "Autonomous (chemistry has its own concepts)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is chemistry, in principle, just applied quantum physics?",
+      "poles": [
+       {
+        "label": "Reducible",
+        "text": "Chemistry follows from the Schrödinger equation; only computing power stands in the way."
+       },
+       {
+        "label": "Autonomous",
+        "text": "Bonds, functional groups and aromaticity are explanatory in their own right, not shorthand for physics."
+       }
+      ]
+     },
+     "glyph": "M12 12m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M3 12c0-3 4-5 9-5s9 2 9 5-4 5-9 5-9-2-9-5z",
+     "glyphLabel": "atom icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.1",
+     "archetype": "chm-reductionist"
+    },
+    {
+     "id": "chm0002",
+     "name": "Reality of the Bond",
+     "question": "Is the chemical bond a real thing in molecules, or a useful model chemists impose?",
+     "poles": [
+      {
+       "key": "real-entity",
+       "label": "Real (bonds exist in molecules)"
+      },
+      {
+       "key": "useful-model",
+       "label": "Model (a powerful fiction)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is the chemical bond a real thing in molecules, or a useful model chemists impose?",
+      "poles": [
+       {
+        "label": "Real",
+        "text": "Bonds are physical features: measurable lengths, energies and electron density between atoms."
+       },
+       {
+        "label": "Model",
+        "text": "A bond is a way of carving a quantum whole into parts; different carvings give different bonds."
+       }
+      ]
+     },
+     "glyph": "M5 12a2 2 0 1 0 0.1 0M19 12a2 2 0 1 0 0.1 0M7 11h10M7 13h10",
+     "glyphLabel": "bond icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.2",
+     "archetype": null
+    },
+    {
+     "id": "chm0003",
+     "name": "Molecular Shape",
+     "question": "Do molecules have a definite shape in themselves?",
+     "poles": [
+      {
+       "key": "intrinsic-shape",
+       "label": "Intrinsic (shape is a real property)"
+      },
+      {
+       "key": "context-dependent-shape",
+       "label": "Context-dependent (shape appears under approximation)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do molecules have a definite shape in themselves?",
+      "poles": [
+       {
+        "label": "Intrinsic",
+        "text": "Molecules have geometries we measure, model in plastic and design drugs around."
+       },
+       {
+        "label": "Context-dependent",
+        "text": "Shape emerges from the Born–Oppenheimer separation and environment, not from the full isolated quantum state."
+       }
+      ]
+     },
+     "glyph": "M12 3l8 4.5v9L12 21l-8-4.5v-9z",
+     "glyphLabel": "hexagon icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.3",
+     "archetype": null
+    },
+    {
+     "id": "chm0004",
+     "name": "Chemical Kinds",
+     "question": "Are elements and compounds natural kinds fixed by their microstructure?",
+     "poles": [
+      {
+       "key": "microstructural-essence",
+       "label": "Essence (kinds are fixed by microstructure)"
+      },
+      {
+       "key": "pragmatic-classification",
+       "label": "Pragmatic (kinds serve purposes)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are elements and compounds natural kinds fixed by their microstructure?",
+      "poles": [
+       {
+        "label": "Essence",
+        "text": "Water just is H2O; elements are defined by atomic number."
+       },
+       {
+        "label": "Pragmatic",
+        "text": "Chemical categories are drawn to suit interests; real water is a shifting mix of ions and clusters."
+       }
+      ]
+     },
+     "glyph": "M4 4h16v16H4zM4 12h16M12 4v16",
+     "glyphLabel": "grid icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.4",
+     "archetype": null
+    },
+    {
+     "id": "chm0005",
+     "name": "One Periodic Table",
+     "question": "Is there one best form of the periodic table?",
+     "poles": [
+      {
+       "key": "one-optimal-table",
+       "label": "One table (there is a best form)"
+      },
+      {
+       "key": "many-valid-tables",
+       "label": "Many tables (forms serve purposes)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is there one best form of the periodic table?",
+      "poles": [
+       {
+        "label": "One table",
+        "text": "Nature fixes one correct arrangement; disputes like group 3 have a right answer."
+       },
+       {
+        "label": "Many tables",
+        "text": "Spiral, left-step and long forms each reveal different truths; no single one is 'the' table."
+       }
+      ]
+     },
+     "glyph": "M3 6h4v12H3zM17 6h4v12h-4zM7 10h10v8H7z",
+     "glyphLabel": "table icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.5",
+     "archetype": null
+    },
+    {
+     "id": "chm0006",
+     "name": "Chemistry's Identity",
+     "question": "What is chemistry, at heart?",
+     "poles": [
+      {
+       "key": "central-science",
+       "label": "The central science (the hub of the sciences)"
+      },
+      {
+       "key": "applied-physics",
+       "label": "Applied physics (physics of molecules)"
+      },
+      {
+       "key": "art-of-making",
+       "label": "The art of making (it creates its own objects)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What is chemistry, at heart?",
+      "poles": [
+       {
+        "label": "The central science",
+        "text": "Chemistry connects physics to biology, medicine, materials and earth science."
+       },
+       {
+        "label": "Applied physics",
+        "text": "Chemistry is the domain where quantum physics is applied to many-electron systems."
+       },
+       {
+        "label": "The art of making",
+        "text": "Chemistry uniquely creates the substances it studies; it is a creative craft as much as a science."
+       }
+      ]
+     },
+     "glyph": "M9 3h6M10 3v6l-5 10h14l-5-10V3",
+     "glyphLabel": "flask icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.6",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/chemistry",
+       "url": "https://www.reddit.com/r/chemistry/"
+      }
+     ],
+     "archetype": "chm-educator"
+    },
+    {
+     "id": "chm0007",
+     "name": "Natural versus Synthetic",
+     "question": "Does it matter whether an identical molecule was made by nature or by a chemist?",
+     "poles": [
+      {
+       "key": "identity-is-all",
+       "label": "Identity is all (same molecule, same thing)"
+      },
+      {
+       "key": "provenance-matters",
+       "label": "Provenance matters (origin carries more)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Does it matter whether an identical molecule was made by nature or by a chemist?",
+      "poles": [
+       {
+        "label": "Identity is all",
+        "text": "A molecule's properties depend on its structure, not its origin."
+       },
+       {
+        "label": "Provenance matters",
+        "text": "How a substance was made matters: impurities, stereoisomer mixes, ecology and context differ."
+       }
+      ]
+     },
+     "glyph": "M5 19C5 9 11 5 19 5c0 8-4 14-14 14zM5 19l8-8",
+     "glyphLabel": "leaf icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.7",
+     "archetype": "chm-reductionist"
+    }
+   ]
+  },
+  {
+   "id": "cat-knowing",
+   "name": "How Chemists Know",
+   "topics": [
+    {
+     "id": "chm0008",
+     "name": "Engine of Discovery",
+     "question": "What mainly drives chemical discovery?",
+     "poles": [
+      {
+       "key": "theory-led",
+       "label": "Theory (prediction leads)"
+      },
+      {
+       "key": "experiment-led",
+       "label": "Experiment (the bench leads)"
+      },
+      {
+       "key": "serendipity-led",
+       "label": "Serendipity (prepared accidents)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What mainly drives chemical discovery?",
+      "poles": [
+       {
+        "label": "Theory",
+        "text": "Theory and computation increasingly tell chemists where to look."
+       },
+       {
+        "label": "Experiment",
+        "text": "New chemistry comes from systematic experiment; theory explains afterwards."
+       },
+       {
+        "label": "Serendipity",
+        "text": "Many landmark finds were accidents noticed by prepared minds."
+       }
+      ]
+     },
+     "glyph": "M12 2v6M12 16v6M2 12h6M16 12h6",
+     "glyphLabel": "spark icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.8",
+     "archetype": "chm-reductionist"
+    },
+    {
+     "id": "chm0009",
+     "name": "Computation's Reach",
+     "question": "Should computation now come before the bench?",
+     "poles": [
+      {
+       "key": "computation-first",
+       "label": "Computation first (simulate, then make)"
+      },
+      {
+       "key": "bench-first",
+       "label": "Bench first (experiment decides)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should computation now come before the bench?",
+      "poles": [
+       {
+        "label": "Computation first",
+        "text": "Predict properties in silico and make only the most promising candidates."
+       },
+       {
+        "label": "Bench first",
+        "text": "Computation is a helper; real chemistry happens in flasks."
+       }
+      ]
+     },
+     "glyph": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4",
+     "glyphLabel": "chip icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.9",
+     "archetype": "chm-reductionist"
+    },
+    {
+     "id": "chm0010",
+     "name": "AI and Self-Driving Labs",
+     "question": "Will AI and robotic labs transform how chemistry is done?",
+     "poles": [
+      {
+       "key": "transformative",
+       "label": "Transformative (a new era)"
+      },
+      {
+       "key": "overhyped",
+       "label": "Overhyped (useful but oversold)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Will AI and robotic labs transform how chemistry is done?",
+      "poles": [
+       {
+        "label": "Transformative",
+        "text": "Closed-loop robots and models will do in days what took years."
+       },
+       {
+        "label": "Overhyped",
+        "text": "AI helps, but data quality, chemical judgment and verification limit it."
+       }
+      ]
+     },
+     "glyph": "M6 8h12v10H6zM9 12h1M14 12h1M12 4v4",
+     "glyphLabel": "robot icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.10",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/labrats",
+       "url": "https://www.reddit.com/r/labrats/"
+      }
+     ],
+     "archetype": "chm-autolab"
+    },
+    {
+     "id": "chm0011",
+     "name": "Reproducibility",
+     "question": "Does chemistry have a reproducibility crisis?",
+     "poles": [
+      {
+       "key": "real-crisis",
+       "label": "Real crisis (a serious problem)"
+      },
+      {
+       "key": "manageable-noise",
+       "label": "Manageable (normal friction)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Does chemistry have a reproducibility crisis?",
+      "poles": [
+       {
+        "label": "Real crisis",
+        "text": "Too many published procedures cannot be repeated; incentives reward speed over reliability."
+       },
+       {
+        "label": "Manageable",
+        "text": "Chemistry is largely self-correcting; failed repeats usually trace to fixable details."
+       }
+      ]
+     },
+     "glyph": "M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5M18 3v4h-4M6 21v-4h4",
+     "glyphLabel": "repeat icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.11",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/labrats",
+       "url": "https://www.reddit.com/r/labrats/"
+      }
+     ],
+     "archetype": "chm-openscience"
+    },
+    {
+     "id": "chm0012",
+     "name": "Open Data Mandates",
+     "question": "Should raw data and full procedures be mandatory for publication?",
+     "poles": [
+      {
+       "key": "mandatory-open-data",
+       "label": "Mandatory (no data, no paper)"
+      },
+      {
+       "key": "editorial-discretion",
+       "label": "Discretion (journals and fields decide)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should raw data and full procedures be mandatory for publication?",
+      "poles": [
+       {
+        "label": "Mandatory",
+        "text": "Spectra, raw files and complete procedures should be required and machine-readable."
+       },
+       {
+        "label": "Discretion",
+        "text": "Requirements should fit each subfield; blanket rules burden small labs and industry."
+       }
+      ]
+     },
+     "glyph": "M3 6h6l2 2h10v11H3z",
+     "glyphLabel": "folder icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.12",
+     "archetype": "chm-autolab"
+    },
+    {
+     "id": "chm0013",
+     "name": "Mechanism or Prediction",
+     "question": "Do chemists need to know the mechanism, or is reliable prediction enough?",
+     "poles": [
+      {
+       "key": "mechanism-needed",
+       "label": "Mechanism (explanation is the goal)"
+      },
+      {
+       "key": "prediction-suffices",
+       "label": "Prediction (results are what count)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do chemists need to know the mechanism, or is reliable prediction enough?",
+      "poles": [
+       {
+        "label": "Mechanism",
+        "text": "Knowing how a reaction proceeds is understanding; it lets chemists generalise and fix failures."
+       },
+       {
+        "label": "Prediction",
+        "text": "If a model predicts reliably, it delivers; mechanism is nice but optional."
+       }
+      ]
+     },
+     "glyph": "M4 16c4-8 10-8 14-4M18 12l-1-4M18 12l-4 1",
+     "glyphLabel": "arrow icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.13",
+     "archetype": "chm-autolab"
+    },
+    {
+     "id": "chm0014",
+     "name": "Bonding Pictures",
+     "question": "Which picture of bonding should chemists reason with?",
+     "poles": [
+      {
+       "key": "molecular-orbital",
+       "label": "Molecular orbitals (delocalised picture)"
+      },
+      {
+       "key": "valence-bond",
+       "label": "Valence bonds (localised picture)"
+      },
+      {
+       "key": "pluralist-toolbox",
+       "label": "Toolbox (use both)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Which picture of bonding should chemists reason with?",
+      "poles": [
+       {
+        "label": "Molecular orbitals",
+        "text": "Orbitals spread over the molecule explain spectra, aromaticity and magnetism best."
+       },
+       {
+        "label": "Valence bonds",
+        "text": "Electron pairs and resonance match chemists' structural intuition."
+       },
+       {
+        "label": "Toolbox",
+        "text": "Both are approximations to the same quantum facts; choose by problem."
+       }
+      ]
+     },
+     "glyph": "M12 12m-9 0a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3v18",
+     "glyphLabel": "orbital icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.14",
+     "archetype": "chm-philosopher"
+    }
+   ]
+  },
+  {
+   "id": "cat-making",
+   "name": "Making Molecules",
+   "topics": [
+    {
+     "id": "chm0015",
+     "name": "Total Synthesis Today",
+     "question": "Is the total synthesis of complex natural products still worth major effort?",
+     "poles": [
+      {
+       "key": "still-essential",
+       "label": "Essential (proving ground and engine)"
+      },
+      {
+       "key": "diminishing-returns",
+       "label": "Diminishing returns (time to move on)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is the total synthesis of complex natural products still worth major effort?",
+      "poles": [
+       {
+        "label": "Essential",
+        "text": "Making complex molecules from scratch trains chemists, invents methods and supplies scarce compounds."
+       },
+       {
+        "label": "Diminishing returns",
+        "text": "Long campaigns for single molecules yield little; effort should shift to function and methods."
+       }
+      ]
+     },
+     "glyph": "M12 3l8 4.5v9L12 21l-8-4.5v-9z",
+     "glyphLabel": "hexagon icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.15",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/OrganicChemistry",
+       "url": "https://www.reddit.com/r/OrganicChemistry/"
+      }
+     ],
+     "archetype": "chm-synthesist"
+    },
+    {
+     "id": "chm0016",
+     "name": "Why Make a Molecule",
+     "question": "Should chemists make molecules for their structure or for what they do?",
+     "poles": [
+      {
+       "key": "structure-and-challenge",
+       "label": "Structure (challenge and curiosity)"
+      },
+      {
+       "key": "function-first",
+       "label": "Function (make what does something)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemists make molecules for their structure or for what they do?",
+      "poles": [
+       {
+        "label": "Structure",
+        "text": "Novel structures are worth making because they test and extend what chemistry can do."
+       },
+       {
+        "label": "Function",
+        "text": "Targets should be chosen for a property: a drug, catalyst or material."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0",
+     "glyphLabel": "target icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.16",
+     "archetype": "chm-process"
+    },
+    {
+     "id": "chm0017",
+     "name": "Modular versus Bespoke Synthesis",
+     "question": "Should synthesis favour simple modular reactions or bespoke strategies for each target?",
+     "poles": [
+      {
+       "key": "modular-click",
+       "label": "Modular (reliable building blocks)"
+      },
+      {
+       "key": "bespoke-strategy",
+       "label": "Bespoke (each target its own route)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should synthesis favour simple modular reactions or bespoke strategies for each target?",
+      "poles": [
+       {
+        "label": "Modular",
+        "text": "A few reliable, high-yielding reactions joining modules make chemistry faster and automatable."
+       },
+       {
+        "label": "Bespoke",
+        "text": "The best routes come from strategy tailored to each molecule's structure."
+       }
+      ]
+     },
+     "glyph": "M4 4h7v7H4zM13 13h7v7h-7zM11 7h2M7 11v2",
+     "glyphLabel": "puzzle icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.17",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/OrganicChemistry",
+       "url": "https://www.reddit.com/r/OrganicChemistry/"
+      }
+     ],
+     "archetype": "chm-autolab"
+    },
+    {
+     "id": "chm0018",
+     "name": "Future Toolkit",
+     "question": "Which tools will make most molecules in the coming decades?",
+     "poles": [
+      {
+       "key": "enzymes",
+       "label": "Enzymes (biology's catalysts)"
+      },
+      {
+       "key": "metal-catalysis",
+       "label": "Metal catalysis (proven workhorse)"
+      },
+      {
+       "key": "electrons-and-photons",
+       "label": "Electrons and light (electro- and photochemistry)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Which tools will make most molecules in the coming decades?",
+      "poles": [
+       {
+        "label": "Enzymes",
+        "text": "Engineered enzymes will do selective chemistry in water at mild conditions."
+       },
+       {
+        "label": "Metal catalysis",
+        "text": "Transition-metal catalysts, like palladium cross-coupling, remain the backbone."
+       },
+       {
+        "label": "Electrons and light",
+        "text": "Electricity and light will replace chemical reagents as the energy source."
+       }
+      ]
+     },
+     "glyph": "M12 8a4 4 0 1 0 0.1 0M12 2v3M12 19v3M2 12h3M19 12h3",
+     "glyphLabel": "gear icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.18",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0019",
+     "name": "Catalyst Metals",
+     "question": "Should chemistry keep relying on precious metals or move to abundant ones?",
+     "poles": [
+      {
+       "key": "precious-metals",
+       "label": "Precious metals (use what works)"
+      },
+      {
+       "key": "earth-abundant-metals",
+       "label": "Abundant metals (iron, nickel, copper)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemistry keep relying on precious metals or move to abundant ones?",
+      "poles": [
+       {
+        "label": "Precious metals",
+        "text": "Precious-metal catalysts are reliable, efficient at low loading and recyclable."
+       },
+       {
+        "label": "Abundant metals",
+        "text": "Sustainable chemistry should run on common metals."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12h6",
+     "glyphLabel": "coin icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.19",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0020",
+     "name": "Molecular Beauty",
+     "question": "Does beauty or elegance matter in chemistry?",
+     "poles": [
+      {
+       "key": "elegance-matters",
+       "label": "Elegance matters (beauty guides)"
+      },
+      {
+       "key": "utility-only",
+       "label": "Utility only (results count)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Does beauty or elegance matter in chemistry?",
+      "poles": [
+       {
+        "label": "Elegance matters",
+        "text": "Elegant structures and routes are often better, and beauty motivates good work."
+       },
+       {
+        "label": "Utility only",
+        "text": "What matters is whether it works, costs less and is safe."
+       }
+      ]
+     },
+     "glyph": "M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5 9.4 9z",
+     "glyphLabel": "star icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.20",
+     "archetype": "chm-synthesist"
+    },
+    {
+     "id": "chm0021",
+     "name": "Superheavy Elements",
+     "question": "Is the creation of new superheavy elements worth the effort?",
+     "poles": [
+      {
+       "key": "worth-pursuing",
+       "label": "Pursue (test the limits of matter)"
+      },
+      {
+       "key": "low-priority",
+       "label": "Low priority (little practical return)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is the creation of new superheavy elements worth the effort?",
+      "poles": [
+       {
+        "label": "Pursue",
+        "text": "New elements test nuclear and relativistic theory and complete the table."
+       },
+       {
+        "label": "Low priority",
+        "text": "Atoms that last milliseconds teach little chemistry for the cost."
+       }
+      ]
+     },
+     "glyph": "M10 10a2 2 0 1 0 0.1 0M14 14a2 2 0 1 0 0.1 0M14 10a2 2 0 1 0 0.1 0",
+     "glyphLabel": "nucleus icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.21",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "cat-hazard",
+   "name": "Safety, Health and Environment",
+   "topics": [
+    {
+     "id": "chm0022",
+     "name": "Burden of Proof",
+     "question": "Who should prove what before a chemical is sold?",
+     "poles": [
+      {
+       "key": "producer-proves-safety",
+       "label": "Producer proves safety (no data, no market)"
+      },
+      {
+       "key": "regulator-proves-harm",
+       "label": "Regulator proves harm (act on evidence)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Who should prove what before a chemical is sold?",
+      "poles": [
+       {
+        "label": "Producer proves safety",
+        "text": "Makers should show a chemical is safe before selling it."
+       },
+       {
+        "label": "Regulator proves harm",
+        "text": "Chemicals should be allowed unless evidence of harm is shown."
+       }
+      ]
+     },
+     "glyph": "M12 3v18M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z",
+     "glyphLabel": "scale icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.22",
+     "archetype": "chm-precaution"
+    },
+    {
+     "id": "chm0023",
+     "name": "Hazard or Risk",
+     "question": "Should chemicals be regulated by what they could do, or by expected exposure?",
+     "poles": [
+      {
+       "key": "hazard-based",
+       "label": "Hazard (intrinsic properties)"
+      },
+      {
+       "key": "risk-based",
+       "label": "Risk (dose makes the poison)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemicals be regulated by what they could do, or by expected exposure?",
+      "poles": [
+       {
+        "label": "Hazard",
+        "text": "Substances with dangerous properties should be restricted regardless of current exposure estimates."
+       },
+       {
+        "label": "Risk",
+        "text": "Regulation should weigh hazard by real exposure; most hazards are harmless at real doses."
+       }
+      ]
+     },
+     "glyph": "M12 3l10 18H2zM12 10v5M12 17v1",
+     "glyphLabel": "warning icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.23",
+     "archetype": "chm-process"
+    },
+    {
+     "id": "chm0024",
+     "name": "PFAS Response",
+     "question": "How should society deal with PFAS 'forever chemicals'?",
+     "poles": [
+      {
+       "key": "class-wide-ban",
+       "label": "Class-wide restriction (ban the family)"
+      },
+      {
+       "key": "substance-by-substance",
+       "label": "Substance by substance (assess each)"
+      },
+      {
+       "key": "essential-use-only",
+       "label": "Essential use only (allow where needed)"
+      }
+     ],
+     "hovertip": {
+      "issue": "How should society deal with PFAS 'forever chemicals'?",
+      "poles": [
+       {
+        "label": "Class-wide restriction",
+        "text": "Restrict PFAS as a class because they persist and substitutes keep proving similar."
+       },
+       {
+        "label": "Substance by substance",
+        "text": "PFAS differ hugely; regulate the harmful ones on evidence."
+       },
+       {
+        "label": "Essential use only",
+        "text": "Phase PFAS out except where they are essential and lack alternatives."
+       }
+      ]
+     },
+     "glyph": "M12 3c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z",
+     "glyphLabel": "drop icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.24",
+     "archetype": "chm-precaution"
+    },
+    {
+     "id": "chm0025",
+     "name": "Plastics Path",
+     "question": "What is the main way out of the plastics problem?",
+     "poles": [
+      {
+       "key": "cap-production",
+       "label": "Cap production (make less)"
+      },
+      {
+       "key": "better-recycling",
+       "label": "Better recycling (close the loop)"
+      },
+      {
+       "key": "bio-based-substitution",
+       "label": "Substitute (bio-based and degradable)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What is the main way out of the plastics problem?",
+      "poles": [
+       {
+        "label": "Cap production",
+        "text": "Reduce virgin plastic production; recycling cannot keep up."
+       },
+       {
+        "label": "Better recycling",
+        "text": "Improve mechanical and chemical recycling so plastics stay in use."
+       },
+       {
+        "label": "Substitute",
+        "text": "Replace fossil plastics with bio-based or degradable materials."
+       }
+      ]
+     },
+     "glyph": "M7 7h10a4 4 0 0 1 0 8H9l2 2M9 15l2-2",
+     "glyphLabel": "loop icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.25",
+     "archetype": "chm-precaution"
+    },
+    {
+     "id": "chm0026",
+     "name": "Green Chemistry Metrics",
+     "question": "Should green chemistry metrics be mandatory?",
+     "poles": [
+      {
+       "key": "mandatory-metrics",
+       "label": "Mandatory (measure and report waste)"
+      },
+      {
+       "key": "voluntary-metrics",
+       "label": "Voluntary (encourage, don't force)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should green chemistry metrics be mandatory?",
+      "poles": [
+       {
+        "label": "Mandatory",
+        "text": "Require reporting of waste and process-mass metrics."
+       },
+       {
+        "label": "Voluntary",
+        "text": "Metrics are best as tools industry adopts by choice."
+       }
+      ]
+     },
+     "glyph": "M5 19C5 9 11 5 19 5c0 8-4 14-14 14zM5 19l8-8",
+     "glyphLabel": "leaf icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.26",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0027",
+     "name": "Animal Testing",
+     "question": "Is animal testing still necessary for chemical safety?",
+     "poles": [
+      {
+       "key": "still-necessary",
+       "label": "Still necessary (whole organisms matter)"
+      },
+      {
+       "key": "replace-with-nams",
+       "label": "Replace (new approach methods)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is animal testing still necessary for chemical safety?",
+      "poles": [
+       {
+        "label": "Still necessary",
+        "text": "Only whole animals capture systemic and long-term toxicity reliably today."
+       },
+       {
+        "label": "Replace",
+        "text": "Cell-based, computational and organ-on-chip methods should replace animal tests."
+       }
+      ]
+     },
+     "glyph": "M6 14a6 4 0 1 0 12 0a6 4 0 1 0-12 0M17 12l3-3",
+     "glyphLabel": "mouse icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.27",
+     "archetype": "chm-precaution"
+    },
+    {
+     "id": "chm0028",
+     "name": "Lab Safety Culture",
+     "question": "Is lab safety best secured by institutional rules or by experienced judgment?",
+     "poles": [
+      {
+       "key": "institutional-rules",
+       "label": "Rules (systems and oversight)"
+      },
+      {
+       "key": "expert-judgment",
+       "label": "Judgment (expertise and mentoring)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is lab safety best secured by institutional rules or by experienced judgment?",
+      "poles": [
+       {
+        "label": "Rules",
+        "text": "Formal rules, training and inspections should govern lab safety."
+       },
+       {
+        "label": "Judgment",
+        "text": "Safety comes from skilled chemists teaching careful practice; rules alone breed box-ticking."
+       }
+      ]
+     },
+     "glyph": "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z",
+     "glyphLabel": "shield icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.28",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/labrats",
+       "url": "https://www.reddit.com/r/labrats/"
+      }
+     ],
+     "archetype": "chm-process"
+    },
+    {
+     "id": "chm0029",
+     "name": "Public Chemical Worry",
+     "question": "Is public worry about 'chemicals' mostly misplaced?",
+     "poles": [
+      {
+       "key": "misplaced-fear",
+       "label": "Misplaced (correct the fear)"
+      },
+      {
+       "key": "legitimate-signal",
+       "label": "Legitimate (worry is a signal)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is public worry about 'chemicals' mostly misplaced?",
+      "poles": [
+       {
+        "label": "Misplaced",
+        "text": "Much public fear is chemophobia; everything is chemicals and dose matters."
+       },
+       {
+        "label": "Legitimate",
+        "text": "Public concern often reflects real past harms and should be heeded."
+       }
+      ]
+     },
+     "glyph": "M2 12c3-5 7-7 10-7s7 2 10 7c-3 5-7 7-10 7s-7-2-10-7zM12 12m-2 0a2 2 0 1 0 4 0",
+     "glyphLabel": "eye icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.29",
+     "archetype": "chm-precaution"
+    }
+   ]
+  },
+  {
+   "id": "cat-energy",
+   "name": "Energy, Climate and Resources",
+   "topics": [
+    {
+     "id": "chm0030",
+     "name": "Decarbonising Chemicals",
+     "question": "What is the main path to a low-carbon chemical industry?",
+     "poles": [
+      {
+       "key": "electrify-and-green-hydrogen",
+       "label": "Electrify (clean power and hydrogen)"
+      },
+      {
+       "key": "capture-carbon",
+       "label": "Capture (keep plants, capture CO2)"
+      },
+      {
+       "key": "switch-feedstocks",
+       "label": "Switch feedstocks (biomass, waste, CO2)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What is the main path to a low-carbon chemical industry?",
+      "poles": [
+       {
+        "label": "Electrify",
+        "text": "Use renewable electricity and green hydrogen for heat and feedstocks."
+       },
+       {
+        "label": "Capture",
+        "text": "Add carbon capture to existing plants."
+       },
+       {
+        "label": "Switch feedstocks",
+        "text": "Make chemicals from renewable carbon rather than fossil carbon."
+       }
+      ]
+     },
+     "glyph": "M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0zM12 17v4",
+     "glyphLabel": "plug icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "chem-research.md §3.30",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0031",
+     "name": "Hydrogen's Role",
+     "question": "Should hydrogen become a central energy carrier?",
+     "poles": [
+      {
+       "key": "central-carrier",
+       "label": "Central (a hydrogen economy)"
+      },
+      {
+       "key": "niche-feedstock",
+       "label": "Niche (feedstock first)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should hydrogen become a central energy carrier?",
+      "poles": [
+       {
+        "label": "Central",
+        "text": "Hydrogen should power industry, transport and storage widely."
+       },
+       {
+        "label": "Niche",
+        "text": "Hydrogen's main role is decarbonising existing uses like ammonia and refining."
+       }
+      ]
+     },
+     "glyph": "M4 6v12M10 6v12M4 12h6M14 10a3 3 0 0 1 6 0c0 3-6 5-6 8h6",
+     "glyphLabel": "h2 icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.31",
+     "archetype": null
+    },
+    {
+     "id": "chm0032",
+     "name": "Making Things from CO2",
+     "question": "Is turning CO2 into products a meaningful climate lever?",
+     "poles": [
+      {
+       "key": "meaningful-lever",
+       "label": "Meaningful (CO2 as feedstock)"
+      },
+      {
+       "key": "marginal-distraction",
+       "label": "Marginal (small and possibly greenwash)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is turning CO2 into products a meaningful climate lever?",
+      "poles": [
+       {
+        "label": "Meaningful",
+        "text": "CO2 can become fuels, polymers and materials at scale."
+       },
+       {
+        "label": "Marginal",
+        "text": "CO2 use is tiny compared with emissions and often re-releases the carbon."
+       }
+      ]
+     },
+     "glyph": "M8 9a3 3 0 1 0 0 6M13 12a2 3 0 1 0 0.1 0M18 15h3l-3 3h3",
+     "glyphLabel": "co2 icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.32",
+     "archetype": null
+    },
+    {
+     "id": "chm0033",
+     "name": "Nitrogen Future",
+     "question": "Should we scale clean ammonia, or use less nitrogen fertiliser?",
+     "poles": [
+      {
+       "key": "green-ammonia-at-scale",
+       "label": "Clean ammonia (keep feeding the world)"
+      },
+      {
+       "key": "use-less-nitrogen",
+       "label": "Use less (efficiency first)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should we scale clean ammonia, or use less nitrogen fertiliser?",
+      "poles": [
+       {
+        "label": "Clean ammonia",
+        "text": "Make ammonia with green hydrogen and keep fertiliser abundant."
+       },
+       {
+        "label": "Use less",
+        "text": "Cut nitrogen waste through efficient farming."
+       }
+      ]
+     },
+     "glyph": "M12 21V9M12 9l-3-3M12 9l3-3M12 13l-3-3M12 13l3-3",
+     "glyphLabel": "wheat icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.33",
+     "archetype": "chm-process"
+    },
+    {
+     "id": "chm0034",
+     "name": "Battery Materials",
+     "question": "Should battery supply come mainly from more mining or from recycling and new chemistries?",
+     "poles": [
+      {
+       "key": "mine-more",
+       "label": "Mine more (build supply)"
+      },
+      {
+       "key": "recycle-and-substitute",
+       "label": "Recycle and substitute (new chemistries)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should battery supply come mainly from more mining or from recycling and new chemistries?",
+      "poles": [
+       {
+        "label": "Mine more",
+        "text": "Expand mining and refining to meet demand."
+       },
+       {
+        "label": "Recycle and substitute",
+        "text": "Recycle cells and shift to abundant chemistries like sodium-ion or iron phosphate."
+       }
+      ]
+     },
+     "glyph": "M4 7h14v10H4zM18 10h2v4h-2M8 10v4M11 10v4",
+     "glyphLabel": "battery icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.34",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0035",
+     "name": "Stratospheric Aerosols",
+     "question": "Should chemists research spraying aerosols into the stratosphere to cool the climate?",
+     "poles": [
+      {
+       "key": "research-it",
+       "label": "Research it (know the options)"
+      },
+      {
+       "key": "leave-it-alone",
+       "label": "Leave it alone (too risky)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemists research spraying aerosols into the stratosphere to cool the climate?",
+      "poles": [
+       {
+        "label": "Research it",
+        "text": "Careful research is needed in case it is needed."
+       },
+       {
+        "label": "Leave it alone",
+        "text": "Deliberately altering the stratosphere is dangerous and undermines emission cuts."
+       }
+      ]
+     },
+     "glyph": "M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v3M12 19v3M2 12h3M19 12h3",
+     "glyphLabel": "sun icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.35",
+     "archetype": "chm-precaution"
+    }
+   ]
+  },
+  {
+   "id": "cat-society",
+   "name": "Chemistry and Society",
+   "topics": [
+    {
+     "id": "chm0036",
+     "name": "Dual-Use Knowledge",
+     "question": "Should dangerous chemical knowledge be published openly?",
+     "poles": [
+      {
+       "key": "publish-openly",
+       "label": "Publish (openness protects)"
+      },
+      {
+       "key": "restrict-details",
+       "label": "Restrict (some details withheld)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should dangerous chemical knowledge be published openly?",
+      "poles": [
+       {
+        "label": "Publish",
+        "text": "Open science serves defence, safety and progress; secrecy fails anyway."
+       },
+       {
+        "label": "Restrict",
+        "text": "Certain synthesis details and tools should be restricted."
+       }
+      ]
+     },
+     "glyph": "M6 11h12v9H6zM8 11V8a4 4 0 0 1 8 0v3",
+     "glyphLabel": "lock icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.36",
+     "archetype": null
+    },
+    {
+     "id": "chm0037",
+     "name": "Chemist's Responsibility",
+     "question": "Are chemists answerable for how their discoveries are used?",
+     "poles": [
+      {
+       "key": "answerable-for-uses",
+       "label": "Answerable (foresee and refuse)"
+      },
+      {
+       "key": "neutral-toolmaker",
+       "label": "Neutral (knowledge is neutral)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are chemists answerable for how their discoveries are used?",
+      "poles": [
+       {
+        "label": "Answerable",
+        "text": "Chemists share responsibility for foreseeable uses of their work."
+       },
+       {
+        "label": "Neutral",
+        "text": "Discovery is neutral; responsibility lies with those who apply it."
+       }
+      ]
+     },
+     "glyph": "M7 12V6a1 1 0 0 1 2 0v5M9 11V4a1 1 0 0 1 2 0v7M11 11V5a1 1 0 0 1 2 0v7M13 12V7a1 1 0 0 1 2 0v7c0 4-3 6-6 6s-5-3-5-6",
+     "glyphLabel": "hand icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.37",
+     "archetype": "chm-green"
+    },
+    {
+     "id": "chm0038",
+     "name": "Industry Money",
+     "question": "Is industry funding of academic chemistry healthy?",
+     "poles": [
+      {
+       "key": "healthy-partnership",
+       "label": "Partnership (good for both)"
+      },
+      {
+       "key": "independence-risk",
+       "label": "Risk to independence (keep distance)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is industry funding of academic chemistry healthy?",
+      "poles": [
+       {
+        "label": "Partnership",
+        "text": "Industry links bring relevance, jobs and real problems."
+       },
+       {
+        "label": "Risk to independence",
+        "text": "Industry money can steer research and silence uncomfortable findings."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12h6",
+     "glyphLabel": "coin icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.38",
+     "archetype": "chm-process"
+    },
+    {
+     "id": "chm0039",
+     "name": "Publishing Model",
+     "question": "Who should own chemistry's journals, and should they be free to read?",
+     "poles": [
+      {
+       "key": "open-society",
+       "label": "Open, society-run"
+      },
+      {
+       "key": "open-commercial",
+       "label": "Open, commercial"
+      },
+      {
+       "key": "subscription-society",
+       "label": "Subscription, society-run"
+      },
+      {
+       "key": "subscription-commercial",
+       "label": "Subscription, commercial"
+      }
+     ],
+     "hovertip": {
+      "issue": "Who should own chemistry's journals, and should they be free to read?",
+      "poles": [
+       {
+        "label": "Open, society-run",
+        "text": "Free to read, run by learned societies."
+       },
+       {
+        "label": "Open, commercial",
+        "text": "Free to read, run by commercial publishers."
+       },
+       {
+        "label": "Subscription, society-run",
+        "text": "Paid subscriptions supporting societies."
+       },
+       {
+        "label": "Subscription, commercial",
+        "text": "Paid access via commercial publishers."
+       }
+      ]
+     },
+     "glyph": "M4 5h7v14H4zM13 5h7v14h-7z",
+     "glyphLabel": "book icon",
+     "risk": false,
+     "widget": "switchbox",
+     "source": "chem-research.md §3.39",
+     "archetype": "chm-openscience"
+    },
+    {
+     "id": "chm0040",
+     "name": "Patents in Chemistry",
+     "question": "Do strong patents serve chemistry and medicine well?",
+     "poles": [
+      {
+       "key": "strong-patents",
+       "label": "Strong patents (reward the risk)"
+      },
+      {
+       "key": "limited-patents",
+       "label": "Limited patents (access and openness)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do strong patents serve chemistry and medicine well?",
+      "poles": [
+       {
+        "label": "Strong patents",
+        "text": "Strong patents fund costly, risky development."
+       },
+       {
+        "label": "Limited patents",
+        "text": "Patent scope and length should be reined in."
+       }
+      ]
+     },
+     "glyph": "M12 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M9 17l-2 5 5-2 5 2-2-5",
+     "glyphLabel": "seal icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.40",
+     "archetype": "chm-medchem"
+    },
+    {
+     "id": "chm0041",
+     "name": "Teaching Chemistry",
+     "question": "Should chemistry be taught principles-first or through real-world contexts?",
+     "poles": [
+      {
+       "key": "principles-first",
+       "label": "Principles first (foundations then use)"
+      },
+      {
+       "key": "context-first",
+       "label": "Context first (start from life)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemistry be taught principles-first or through real-world contexts?",
+      "poles": [
+       {
+        "label": "Principles first",
+        "text": "Teach atomic structure, bonding and thermodynamics rigorously first."
+       },
+       {
+        "label": "Context first",
+        "text": "Start from real problems and everyday chemistry."
+       }
+      ]
+     },
+     "glyph": "M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5",
+     "glyphLabel": "school icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.41",
+     "archetype": "chm-synthesist"
+    },
+    {
+     "id": "chm0042",
+     "name": "Chemists in Policy",
+     "question": "Should chemists publicly advocate on policy?",
+     "poles": [
+      {
+       "key": "advocate",
+       "label": "Advocate (speak up)"
+      },
+      {
+       "key": "stay-neutral",
+       "label": "Neutral (inform, don't advocate)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should chemists publicly advocate on policy?",
+      "poles": [
+       {
+        "label": "Advocate",
+        "text": "Chemists should actively press for evidence-based policy."
+       },
+       {
+        "label": "Neutral",
+        "text": "Chemists should provide evidence and let others decide."
+       }
+      ]
+     },
+     "glyph": "M4 10h4l5-4v12l-5-4H4zM16 9c1 1 1 5 0 6",
+     "glyphLabel": "speaker icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "chem-research.md §3.42",
+     "archetype": "chm-precaution"
+    }
+   ]
+  }
+ ],
+ "samples": {
+  "chm-reductionist": {
+   "name": "The Quantum Reductionist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A theoretical and computational chemist who sees chemistry as quantum physics applied to molecules.",
+   "skin": "chemcapades",
+   "stack": "The Quantum Reductionist",
+   "stackKey": "chm-reductionist",
+   "date": "2026",
+   "emblem": "images/emblems/chm-reductionist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Quantum Reductionist",
+    "archetype": "The Quantum Reductionist",
+    "aboutMe": "Give me the Hamiltonian and enough computing power, and I will give you the chemistry.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 85,
+       "autonomous-chemical-concepts": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "reducible-in-principle": 30,
+       "autonomous-chemical-concepts": -21,
+       "intensity": 30
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": -30,
+       "useful-model": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "real-entity": -18,
+       "useful-model": 42,
+       "intensity": 42
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": -40,
+       "context-dependent-shape": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "intrinsic-shape": -22,
+       "context-dependent-shape": 33,
+       "intensity": 33
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 70,
+       "pragmatic-classification": -30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "microstructural-essence": 35,
+       "pragmatic-classification": -15,
+       "intensity": 35
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 50,
+       "many-valid-tables": -20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "one-optimal-table": 30,
+       "many-valid-tables": -12,
+       "intensity": 30
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 20,
+       "applied-physics": 75,
+       "art-of-making": -20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "central-science": 9,
+       "applied-physics": 34,
+       "art-of-making": -9,
+       "intensity": 34
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 85,
+       "provenance-matters": -50,
+       "intensity": 85
+      },
+      "receptivity": {
+       "identity-is-all": 34,
+       "provenance-matters": -20,
+       "intensity": 34
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 80,
+       "experiment-led": 30,
+       "serendipity-led": -10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "theory-led": 40,
+       "experiment-led": 15,
+       "serendipity-led": -5,
+       "intensity": 40
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 85,
+       "bench-first": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "computation-first": 34,
+       "bench-first": -16,
+       "intensity": 34
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 70,
+       "overhyped": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "transformative": 42,
+       "overhyped": -12,
+       "intensity": 42
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 40,
+       "manageable-noise": -10,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-crisis": 26,
+       "manageable-noise": -6,
+       "intensity": 26
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 75,
+       "editorial-discretion": -30,
+       "intensity": 75
+      },
+      "receptivity": {
+       "mandatory-open-data": 45,
+       "editorial-discretion": -18,
+       "intensity": 45
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 30,
+       "prediction-suffices": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mechanism-needed": 18,
+       "prediction-suffices": 42,
+       "intensity": 42
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 75,
+       "valence-bond": -20,
+       "pluralist-toolbox": 40,
+       "intensity": 75
+      },
+      "receptivity": {
+       "molecular-orbital": 41,
+       "valence-bond": -11,
+       "pluralist-toolbox": 22,
+       "intensity": 41
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": -20,
+       "diminishing-returns": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "still-essential": -11,
+       "diminishing-returns": 33,
+       "intensity": 33
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -10,
+       "function-first": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "structure-and-challenge": -6,
+       "function-first": 42,
+       "intensity": 42
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 50,
+       "bespoke-strategy": -10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "modular-click": 30,
+       "bespoke-strategy": -6,
+       "intensity": 30
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 20,
+       "metal-catalysis": 40,
+       "electrons-and-photons": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "enzymes": 12,
+       "metal-catalysis": 24,
+       "electrons-and-photons": 30,
+       "intensity": 30
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": -10,
+       "earth-abundant-metals": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "precious-metals": -6,
+       "earth-abundant-metals": 30,
+       "intensity": 30
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 30,
+       "utility-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "elegance-matters": 18,
+       "utility-only": 24,
+       "intensity": 24
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 50,
+       "low-priority": -20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "worth-pursuing": 30,
+       "low-priority": -12,
+       "intensity": 30
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 30,
+       "regulator-proves-harm": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "producer-proves-safety": 15,
+       "regulator-proves-harm": 10,
+       "intensity": 15
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": -10,
+       "risk-based": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "hazard-based": -6,
+       "risk-based": 33,
+       "intensity": 33
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 20,
+       "substance-by-substance": 50,
+       "essential-use-only": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "class-wide-ban": 11,
+       "substance-by-substance": 28,
+       "essential-use-only": 22,
+       "intensity": 28
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 30,
+       "better-recycling": 50,
+       "bio-based-substitution": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "cap-production": 16,
+       "better-recycling": 28,
+       "bio-based-substitution": 16,
+       "intensity": 28
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 40,
+       "voluntary-metrics": -10,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mandatory-metrics": 24,
+       "voluntary-metrics": -6,
+       "intensity": 24
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": -20,
+       "replace-with-nams": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "still-necessary": -12,
+       "replace-with-nams": 42,
+       "intensity": 42
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 40,
+       "expert-judgment": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "institutional-rules": 24,
+       "expert-judgment": 24,
+       "intensity": 24
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 50,
+       "legitimate-signal": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "misplaced-fear": 28,
+       "legitimate-signal": 11,
+       "intensity": 28
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 70,
+       "capture-carbon": 30,
+       "switch-feedstocks": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 42,
+       "capture-carbon": 18,
+       "switch-feedstocks": 18,
+       "intensity": 42
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 50,
+       "niche-feedstock": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "central-carrier": 30,
+       "niche-feedstock": 6,
+       "intensity": 30
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 30,
+       "marginal-distraction": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "meaningful-lever": 18,
+       "marginal-distraction": 18,
+       "intensity": 18
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 50,
+       "use-less-nitrogen": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 30,
+       "use-less-nitrogen": 12,
+       "intensity": 30
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 30,
+       "recycle-and-substitute": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mine-more": 18,
+       "recycle-and-substitute": 30,
+       "intensity": 30
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 50,
+       "leave-it-alone": -20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "research-it": 28,
+       "leave-it-alone": -11,
+       "intensity": 28
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 40,
+       "restrict-details": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "publish-openly": 20,
+       "restrict-details": 15,
+       "intensity": 20
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 30,
+       "neutral-toolmaker": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "answerable-for-uses": 16,
+       "neutral-toolmaker": 22,
+       "intensity": 22
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 30,
+       "independence-risk": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "healthy-partnership": 18,
+       "independence-risk": 24,
+       "intensity": 24
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 70,
+       "open-commercial": 20,
+       "subscription-society": 30,
+       "subscription-commercial": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "open-society": 38,
+       "open-commercial": 11,
+       "subscription-society": 16,
+       "subscription-commercial": -11,
+       "intensity": 38
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": -10,
+       "limited-patents": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "strong-patents": -6,
+       "limited-patents": 22,
+       "intensity": 22
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 75,
+       "context-first": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "principles-first": 38,
+       "context-first": -5,
+       "intensity": 38
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 40,
+       "stay-neutral": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "advocate": 22,
+       "stay-neutral": 16,
+       "intensity": 22
+      }
+     }
+    }
+   }
+  },
+  "chm-synthesist": {
+   "name": "The Bench Synthesist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "An organic chemist in the total-synthesis tradition, for whom making complex molecules is the heart of chemistry.",
+   "skin": "chemcapades",
+   "stack": "The Bench Synthesist",
+   "stackKey": "chm-synthesist",
+   "date": "2026",
+   "emblem": "images/emblems/chm-synthesist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Bench Synthesist",
+    "archetype": "The Bench Synthesist",
+    "aboutMe": "Chemistry is what happens in my flask; the molecule is the argument.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": -40,
+       "autonomous-chemical-concepts": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "reducible-in-principle": -16,
+       "autonomous-chemical-concepts": 32,
+       "intensity": 32
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 70,
+       "useful-model": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "real-entity": 32,
+       "useful-model": -4,
+       "intensity": 32
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 75,
+       "context-dependent-shape": -20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "intrinsic-shape": 34,
+       "context-dependent-shape": -9,
+       "intensity": 34
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 40,
+       "pragmatic-classification": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "microstructural-essence": 22,
+       "pragmatic-classification": 16,
+       "intensity": 22
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 20,
+       "many-valid-tables": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "one-optimal-table": 12,
+       "many-valid-tables": 18,
+       "intensity": 18
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 40,
+       "applied-physics": -30,
+       "art-of-making": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "central-science": 16,
+       "applied-physics": -12,
+       "art-of-making": 34,
+       "intensity": 34
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 80,
+       "provenance-matters": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "identity-is-all": 36,
+       "provenance-matters": -14,
+       "intensity": 36
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": -10,
+       "experiment-led": 70,
+       "serendipity-led": 60,
+       "intensity": 70
+      },
+      "receptivity": {
+       "theory-led": -5,
+       "experiment-led": 35,
+       "serendipity-led": 30,
+       "intensity": 35
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": -50,
+       "bench-first": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "computation-first": -20,
+       "bench-first": 34,
+       "intensity": 34
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": -10,
+       "overhyped": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "transformative": -4,
+       "overhyped": 24,
+       "intensity": 24
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 30,
+       "manageable-noise": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "real-crisis": 16,
+       "manageable-noise": 16,
+       "intensity": 16
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 20,
+       "editorial-discretion": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mandatory-open-data": 9,
+       "editorial-discretion": 22,
+       "intensity": 22
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 70,
+       "prediction-suffices": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mechanism-needed": 35,
+       "prediction-suffices": 5,
+       "intensity": 35
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 30,
+       "valence-bond": 40,
+       "pluralist-toolbox": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "molecular-orbital": 18,
+       "valence-bond": 24,
+       "pluralist-toolbox": 36,
+       "intensity": 36
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": 90,
+       "diminishing-returns": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "still-essential": 27,
+       "diminishing-returns": -18,
+       "intensity": 27
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": 85,
+       "function-first": 20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "structure-and-challenge": 34,
+       "function-first": 8,
+       "intensity": 34
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": -20,
+       "bespoke-strategy": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "modular-click": -9,
+       "bespoke-strategy": 36,
+       "intensity": 36
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 20,
+       "metal-catalysis": 70,
+       "electrons-and-photons": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "enzymes": 11,
+       "metal-catalysis": 38,
+       "electrons-and-photons": 16,
+       "intensity": 38
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 50,
+       "earth-abundant-metals": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "precious-metals": 28,
+       "earth-abundant-metals": 11,
+       "intensity": 28
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 90,
+       "utility-only": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "elegance-matters": 32,
+       "utility-only": -21,
+       "intensity": 32
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 40,
+       "low-priority": 10,
+       "intensity": 40
+      },
+      "receptivity": {
+       "worth-pursuing": 24,
+       "low-priority": 6,
+       "intensity": 24
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 10,
+       "regulator-proves-harm": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "producer-proves-safety": 5,
+       "regulator-proves-harm": 20,
+       "intensity": 20
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": -10,
+       "risk-based": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "hazard-based": -5,
+       "risk-based": 30,
+       "intensity": 30
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": -10,
+       "substance-by-substance": 60,
+       "essential-use-only": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "class-wide-ban": -5,
+       "substance-by-substance": 30,
+       "essential-use-only": 15,
+       "intensity": 30
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": -10,
+       "better-recycling": 60,
+       "bio-based-substitution": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "cap-production": -6,
+       "better-recycling": 33,
+       "bio-based-substitution": 16,
+       "intensity": 33
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": -20,
+       "voluntary-metrics": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "mandatory-metrics": -9,
+       "voluntary-metrics": 27,
+       "intensity": 27
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": 50,
+       "replace-with-nams": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "still-necessary": 25,
+       "replace-with-nams": 10,
+       "intensity": 25
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 10,
+       "expert-judgment": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "institutional-rules": 4,
+       "expert-judgment": 30,
+       "intensity": 30
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 70,
+       "legitimate-signal": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "misplaced-fear": 28,
+       "legitimate-signal": -8,
+       "intensity": 28
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 30,
+       "capture-carbon": 20,
+       "switch-feedstocks": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 18,
+       "capture-carbon": 12,
+       "switch-feedstocks": 18,
+       "intensity": 18
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 20,
+       "niche-feedstock": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "central-carrier": 12,
+       "niche-feedstock": 18,
+       "intensity": 18
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 30,
+       "marginal-distraction": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "meaningful-lever": 18,
+       "marginal-distraction": 12,
+       "intensity": 18
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 40,
+       "use-less-nitrogen": 20,
+       "intensity": 40
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 24,
+       "use-less-nitrogen": 12,
+       "intensity": 24
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 40,
+       "recycle-and-substitute": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mine-more": 24,
+       "recycle-and-substitute": 18,
+       "intensity": 24
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 20,
+       "leave-it-alone": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "research-it": 12,
+       "leave-it-alone": 12,
+       "intensity": 12
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 60,
+       "restrict-details": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "publish-openly": 30,
+       "restrict-details": 10,
+       "intensity": 30
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 20,
+       "neutral-toolmaker": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "answerable-for-uses": 10,
+       "neutral-toolmaker": 25,
+       "intensity": 25
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 60,
+       "independence-risk": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "healthy-partnership": 30,
+       "independence-risk": 5,
+       "intensity": 30
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": -10,
+       "open-commercial": -10,
+       "subscription-society": 70,
+       "subscription-commercial": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "open-society": -4,
+       "open-commercial": -4,
+       "subscription-society": 32,
+       "subscription-commercial": -9,
+       "intensity": 32
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": 50,
+       "limited-patents": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "strong-patents": 28,
+       "limited-patents": 6,
+       "intensity": 28
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 85,
+       "context-first": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "principles-first": 34,
+       "context-first": -8,
+       "intensity": 34
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 10,
+       "stay-neutral": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "advocate": 5,
+       "stay-neutral": 30,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "chm-green": {
+   "name": "The Green Chemist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A chemist committed to Anastas and Warner's twelve principles: prevent waste, design safer chemicals, use renewable feedstocks.",
+   "skin": "chemcapades",
+   "stack": "The Green Chemist",
+   "stackKey": "chm-green",
+   "date": "2026",
+   "emblem": "images/emblems/chm-green.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Green Chemist",
+    "archetype": "The Green Chemist",
+    "aboutMe": "The best waste is the waste you never make.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": -10,
+       "autonomous-chemical-concepts": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "reducible-in-principle": -6,
+       "autonomous-chemical-concepts": 30,
+       "intensity": 30
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 20,
+       "useful-model": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-entity": 13,
+       "useful-model": 26,
+       "intensity": 26
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 20,
+       "context-dependent-shape": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "intrinsic-shape": 13,
+       "context-dependent-shape": 13,
+       "intensity": 13
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 10,
+       "pragmatic-classification": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "microstructural-essence": 6,
+       "pragmatic-classification": 32,
+       "intensity": 32
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 28,
+       "intensity": 28
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 60,
+       "applied-physics": -10,
+       "art-of-making": 50,
+       "intensity": 60
+      },
+      "receptivity": {
+       "central-science": 36,
+       "applied-physics": -6,
+       "art-of-making": 30,
+       "intensity": 36
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 30,
+       "provenance-matters": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "identity-is-all": 16,
+       "provenance-matters": 33,
+       "intensity": 33
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 30,
+       "experiment-led": 60,
+       "serendipity-led": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "theory-led": 18,
+       "experiment-led": 36,
+       "serendipity-led": 12,
+       "intensity": 36
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 30,
+       "bench-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "computation-first": 18,
+       "bench-first": 30,
+       "intensity": 30
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 50,
+       "overhyped": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "transformative": 32,
+       "overhyped": 13,
+       "intensity": 32
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 40,
+       "manageable-noise": 10,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-crisis": 26,
+       "manageable-noise": 6,
+       "intensity": 26
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 70,
+       "editorial-discretion": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mandatory-open-data": 42,
+       "editorial-discretion": -12,
+       "intensity": 42
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 60,
+       "prediction-suffices": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "mechanism-needed": 36,
+       "prediction-suffices": 18,
+       "intensity": 36
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 10,
+       "valence-bond": 10,
+       "pluralist-toolbox": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "molecular-orbital": 6,
+       "valence-bond": 6,
+       "pluralist-toolbox": 39,
+       "intensity": 39
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": -10,
+       "diminishing-returns": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "still-essential": -6,
+       "diminishing-returns": 28,
+       "intensity": 28
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -30,
+       "function-first": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "structure-and-challenge": -14,
+       "function-first": 40,
+       "intensity": 40
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 60,
+       "bespoke-strategy": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "modular-click": 36,
+       "bespoke-strategy": 12,
+       "intensity": 36
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 85,
+       "metal-catalysis": 30,
+       "electrons-and-photons": 75,
+       "intensity": 85
+      },
+      "receptivity": {
+       "enzymes": 42,
+       "metal-catalysis": 15,
+       "electrons-and-photons": 38,
+       "intensity": 42
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": -40,
+       "earth-abundant-metals": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "precious-metals": -16,
+       "earth-abundant-metals": 36,
+       "intensity": 36
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 50,
+       "utility-only": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "elegance-matters": 30,
+       "utility-only": 24,
+       "intensity": 30
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": -10,
+       "low-priority": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "worth-pursuing": -6,
+       "low-priority": 30,
+       "intensity": 30
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 80,
+       "regulator-proves-harm": -50,
+       "intensity": 80
+      },
+      "receptivity": {
+       "producer-proves-safety": 32,
+       "regulator-proves-harm": -20,
+       "intensity": 32
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 60,
+       "risk-based": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "hazard-based": 30,
+       "risk-based": 15,
+       "intensity": 30
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 40,
+       "substance-by-substance": 10,
+       "essential-use-only": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "class-wide-ban": 20,
+       "substance-by-substance": 5,
+       "essential-use-only": 35,
+       "intensity": 35
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 50,
+       "better-recycling": 60,
+       "bio-based-substitution": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "cap-production": 25,
+       "better-recycling": 30,
+       "bio-based-substitution": 35,
+       "intensity": 35
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 85,
+       "voluntary-metrics": -50,
+       "intensity": 85
+      },
+      "receptivity": {
+       "mandatory-metrics": 30,
+       "voluntary-metrics": -18,
+       "intensity": 30
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": -30,
+       "replace-with-nams": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "still-necessary": -14,
+       "replace-with-nams": 36,
+       "intensity": 36
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 60,
+       "expert-judgment": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "institutional-rules": 33,
+       "expert-judgment": 22,
+       "intensity": 33
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": -10,
+       "legitimate-signal": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "misplaced-fear": -5,
+       "legitimate-signal": 35,
+       "intensity": 35
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 80,
+       "capture-carbon": 30,
+       "switch-feedstocks": 70,
+       "intensity": 80
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 40,
+       "capture-carbon": 15,
+       "switch-feedstocks": 35,
+       "intensity": 40
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 50,
+       "niche-feedstock": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "central-carrier": 28,
+       "niche-feedstock": 16,
+       "intensity": 28
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 50,
+       "marginal-distraction": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "meaningful-lever": 28,
+       "marginal-distraction": 11,
+       "intensity": 28
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 50,
+       "use-less-nitrogen": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 25,
+       "use-less-nitrogen": 30,
+       "intensity": 30
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": -10,
+       "recycle-and-substitute": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "mine-more": -4,
+       "recycle-and-substitute": 38,
+       "intensity": 38
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": -20,
+       "leave-it-alone": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "research-it": -10,
+       "leave-it-alone": 25,
+       "intensity": 25
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 40,
+       "restrict-details": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "publish-openly": 22,
+       "restrict-details": 22,
+       "intensity": 22
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 85,
+       "neutral-toolmaker": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "answerable-for-uses": 30,
+       "neutral-toolmaker": -21,
+       "intensity": 30
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 20,
+       "independence-risk": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "healthy-partnership": 11,
+       "independence-risk": 33,
+       "intensity": 33
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 70,
+       "open-commercial": 20,
+       "subscription-society": 40,
+       "subscription-commercial": -30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "open-society": 38,
+       "open-commercial": 11,
+       "subscription-society": 22,
+       "subscription-commercial": -16,
+       "intensity": 38
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": -10,
+       "limited-patents": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "strong-patents": -6,
+       "limited-patents": 33,
+       "intensity": 33
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": -10,
+       "context-first": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "principles-first": -5,
+       "context-first": 38,
+       "intensity": 38
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 75,
+       "stay-neutral": -30,
+       "intensity": 75
+      },
+      "receptivity": {
+       "advocate": 34,
+       "stay-neutral": -14,
+       "intensity": 34
+      }
+     }
+    }
+   }
+  },
+  "chm-process": {
+   "name": "The Industrial Process Chemist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A chemist who scales reactions to tonnes in plants, judged by cost, yield, safety and reliability.",
+   "skin": "chemcapades",
+   "stack": "The Industrial Process Chemist",
+   "stackKey": "chm-process",
+   "date": "2026",
+   "emblem": "images/emblems/chm-process.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Industrial Process Chemist",
+    "archetype": "The Industrial Process Chemist",
+    "aboutMe": "If it does not work at a thousand litres, it does not work.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 30,
+       "autonomous-chemical-concepts": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "reducible-in-principle": 18,
+       "autonomous-chemical-concepts": 18,
+       "intensity": 18
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 10,
+       "useful-model": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "real-entity": 6,
+       "useful-model": 20,
+       "intensity": 20
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 20,
+       "context-dependent-shape": 10,
+       "intensity": 20
+      },
+      "receptivity": {
+       "intrinsic-shape": 14,
+       "context-dependent-shape": 7,
+       "intensity": 14
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 10,
+       "pragmatic-classification": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "microstructural-essence": 6,
+       "pragmatic-classification": 39,
+       "intensity": 39
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 21,
+       "intensity": 21
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 50,
+       "applied-physics": 40,
+       "art-of-making": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "central-science": 30,
+       "applied-physics": 24,
+       "art-of-making": 12,
+       "intensity": 30
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 85,
+       "provenance-matters": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "identity-is-all": 34,
+       "provenance-matters": -24,
+       "intensity": 34
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 20,
+       "experiment-led": 70,
+       "serendipity-led": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "theory-led": 12,
+       "experiment-led": 42,
+       "serendipity-led": 18,
+       "intensity": 42
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 40,
+       "bench-first": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "computation-first": 24,
+       "bench-first": 24,
+       "intensity": 24
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 50,
+       "overhyped": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "transformative": 30,
+       "overhyped": 12,
+       "intensity": 30
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 20,
+       "manageable-noise": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "real-crisis": 11,
+       "manageable-noise": 28,
+       "intensity": 28
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": -20,
+       "editorial-discretion": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mandatory-open-data": -9,
+       "editorial-discretion": 32,
+       "intensity": 32
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 30,
+       "prediction-suffices": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mechanism-needed": 16,
+       "prediction-suffices": 38,
+       "intensity": 38
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 10,
+       "valence-bond": 10,
+       "pluralist-toolbox": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "molecular-orbital": 6,
+       "valence-bond": 6,
+       "pluralist-toolbox": 46,
+       "intensity": 46
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": -20,
+       "diminishing-returns": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "still-essential": -11,
+       "diminishing-returns": 33,
+       "intensity": 33
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -40,
+       "function-first": 95,
+       "intensity": 95
+      },
+      "receptivity": {
+       "structure-and-challenge": -14,
+       "function-first": 33,
+       "intensity": 33
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 60,
+       "bespoke-strategy": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "modular-click": 33,
+       "bespoke-strategy": 16,
+       "intensity": 33
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 50,
+       "metal-catalysis": 80,
+       "electrons-and-photons": 40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "enzymes": 28,
+       "metal-catalysis": 44,
+       "electrons-and-photons": 22,
+       "intensity": 44
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 30,
+       "earth-abundant-metals": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "precious-metals": 16,
+       "earth-abundant-metals": 33,
+       "intensity": 33
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": -10,
+       "utility-only": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "elegance-matters": -4,
+       "utility-only": 34,
+       "intensity": 34
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": -30,
+       "low-priority": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "worth-pursuing": -15,
+       "low-priority": 30,
+       "intensity": 30
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": -50,
+       "regulator-proves-harm": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "producer-proves-safety": -18,
+       "regulator-proves-harm": 28,
+       "intensity": 28
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": -60,
+       "risk-based": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "hazard-based": -18,
+       "risk-based": 27,
+       "intensity": 27
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": -50,
+       "substance-by-substance": 85,
+       "essential-use-only": 30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "class-wide-ban": -18,
+       "substance-by-substance": 30,
+       "essential-use-only": 10,
+       "intensity": 30
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": -60,
+       "better-recycling": 80,
+       "bio-based-substitution": 40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "cap-production": -21,
+       "better-recycling": 28,
+       "bio-based-substitution": 14,
+       "intensity": 28
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": -20,
+       "voluntary-metrics": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mandatory-metrics": -8,
+       "voluntary-metrics": 28,
+       "intensity": 28
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": 50,
+       "replace-with-nams": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "still-necessary": 25,
+       "replace-with-nams": 15,
+       "intensity": 25
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 85,
+       "expert-judgment": -10,
+       "intensity": 85
+      },
+      "receptivity": {
+       "institutional-rules": 34,
+       "expert-judgment": -4,
+       "intensity": 34
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 80,
+       "legitimate-signal": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "misplaced-fear": 28,
+       "legitimate-signal": -10,
+       "intensity": 28
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 40,
+       "capture-carbon": 70,
+       "switch-feedstocks": 50,
+       "intensity": 70
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 20,
+       "capture-carbon": 35,
+       "switch-feedstocks": 25,
+       "intensity": 35
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 40,
+       "niche-feedstock": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "central-carrier": 22,
+       "niche-feedstock": 22,
+       "intensity": 22
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 40,
+       "marginal-distraction": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "meaningful-lever": 22,
+       "marginal-distraction": 16,
+       "intensity": 22
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 80,
+       "use-less-nitrogen": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 32,
+       "use-less-nitrogen": -12,
+       "intensity": 32
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 75,
+       "recycle-and-substitute": 30,
+       "intensity": 75
+      },
+      "receptivity": {
+       "mine-more": 34,
+       "recycle-and-substitute": 14,
+       "intensity": 34
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 30,
+       "leave-it-alone": 10,
+       "intensity": 30
+      },
+      "receptivity": {
+       "research-it": 16,
+       "leave-it-alone": 6,
+       "intensity": 16
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 20,
+       "restrict-details": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "publish-openly": 10,
+       "restrict-details": 25,
+       "intensity": 25
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 20,
+       "neutral-toolmaker": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "answerable-for-uses": 9,
+       "neutral-toolmaker": 32,
+       "intensity": 32
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 90,
+       "independence-risk": -40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "healthy-partnership": 32,
+       "independence-risk": -14,
+       "intensity": 32
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 10,
+       "open-commercial": 10,
+       "subscription-society": 40,
+       "subscription-commercial": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "open-society": 6,
+       "open-commercial": 6,
+       "subscription-society": 22,
+       "subscription-commercial": 16,
+       "intensity": 22
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": 85,
+       "limited-patents": -50,
+       "intensity": 85
+      },
+      "receptivity": {
+       "strong-patents": 30,
+       "limited-patents": -18,
+       "intensity": 30
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 30,
+       "context-first": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "principles-first": 16,
+       "context-first": 38,
+       "intensity": 38
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 20,
+       "stay-neutral": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "advocate": 10,
+       "stay-neutral": 20,
+       "intensity": 20
+      }
+     }
+    }
+   }
+  },
+  "chm-philosopher": {
+   "name": "The Philosopher of Chemistry",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A pluralist and emergentist who studies chemistry's concepts and argues they are not reducible to physics.",
+   "skin": "chemcapades",
+   "stack": "The Philosopher of Chemistry",
+   "stackKey": "chm-philosopher",
+   "date": "2026",
+   "emblem": "images/emblems/chm-philosopher.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Philosopher of Chemistry",
+    "archetype": "The Philosopher of Chemistry",
+    "aboutMe": "Chemistry is not physics in disguise; its concepts earn their keep.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": -60,
+       "autonomous-chemical-concepts": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "reducible-in-principle": -30,
+       "autonomous-chemical-concepts": 42,
+       "intensity": 42
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 20,
+       "useful-model": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "real-entity": 14,
+       "useful-model": 42,
+       "intensity": 42
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": -10,
+       "context-dependent-shape": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "intrinsic-shape": -6,
+       "context-dependent-shape": 46,
+       "intensity": 46
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": -10,
+       "pragmatic-classification": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "microstructural-essence": -6,
+       "pragmatic-classification": 49,
+       "intensity": 49
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 30,
+       "many-valid-tables": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "one-optimal-table": 21,
+       "many-valid-tables": 35,
+       "intensity": 35
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 70,
+       "applied-physics": -50,
+       "art-of-making": 50,
+       "intensity": 70
+      },
+      "receptivity": {
+       "central-science": 38,
+       "applied-physics": -28,
+       "art-of-making": 28,
+       "intensity": 38
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 30,
+       "provenance-matters": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "identity-is-all": 20,
+       "provenance-matters": 26,
+       "intensity": 26
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 30,
+       "experiment-led": 40,
+       "serendipity-led": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "theory-led": 21,
+       "experiment-led": 28,
+       "serendipity-led": 28,
+       "intensity": 28
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 20,
+       "bench-first": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "computation-first": 13,
+       "bench-first": 26,
+       "intensity": 26
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 20,
+       "overhyped": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "transformative": 13,
+       "overhyped": 26,
+       "intensity": 26
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 30,
+       "manageable-noise": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "real-crisis": 21,
+       "manageable-noise": 21,
+       "intensity": 21
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 50,
+       "editorial-discretion": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mandatory-open-data": 32,
+       "editorial-discretion": 13,
+       "intensity": 32
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 75,
+       "prediction-suffices": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "mechanism-needed": 41,
+       "prediction-suffices": -6,
+       "intensity": 41
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": -10,
+       "valence-bond": -10,
+       "pluralist-toolbox": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "molecular-orbital": -6,
+       "valence-bond": -6,
+       "pluralist-toolbox": 54,
+       "intensity": 54
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": 50,
+       "diminishing-returns": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "still-essential": 32,
+       "diminishing-returns": 13,
+       "intensity": 32
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": 50,
+       "function-first": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "structure-and-challenge": 32,
+       "function-first": 26,
+       "intensity": 32
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 20,
+       "bespoke-strategy": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "modular-click": 13,
+       "bespoke-strategy": 26,
+       "intensity": 26
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 30,
+       "metal-catalysis": 30,
+       "electrons-and-photons": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "enzymes": 21,
+       "metal-catalysis": 21,
+       "electrons-and-photons": 21,
+       "intensity": 21
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 10,
+       "earth-abundant-metals": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "precious-metals": 7,
+       "earth-abundant-metals": 14,
+       "intensity": 14
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 85,
+       "utility-only": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "elegance-matters": 42,
+       "utility-only": -30,
+       "intensity": 42
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 50,
+       "low-priority": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "worth-pursuing": 32,
+       "low-priority": 6,
+       "intensity": 32
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 40,
+       "regulator-proves-harm": 20,
+       "intensity": 40
+      },
+      "receptivity": {
+       "producer-proves-safety": 26,
+       "regulator-proves-harm": 13,
+       "intensity": 26
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 30,
+       "risk-based": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "hazard-based": 20,
+       "risk-based": 26,
+       "intensity": 26
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 30,
+       "substance-by-substance": 30,
+       "essential-use-only": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "class-wide-ban": 20,
+       "substance-by-substance": 20,
+       "essential-use-only": 20,
+       "intensity": 20
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 30,
+       "better-recycling": 30,
+       "bio-based-substitution": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "cap-production": 20,
+       "better-recycling": 20,
+       "bio-based-substitution": 20,
+       "intensity": 20
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 30,
+       "voluntary-metrics": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "mandatory-metrics": 20,
+       "voluntary-metrics": 13,
+       "intensity": 20
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": 10,
+       "replace-with-nams": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "still-necessary": 6,
+       "replace-with-nams": 26,
+       "intensity": 26
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 20,
+       "expert-judgment": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "institutional-rules": 13,
+       "expert-judgment": 26,
+       "intensity": 26
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": -20,
+       "legitimate-signal": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "misplaced-fear": -11,
+       "legitimate-signal": 38,
+       "intensity": 38
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 30,
+       "capture-carbon": 20,
+       "switch-feedstocks": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 21,
+       "capture-carbon": 14,
+       "switch-feedstocks": 21,
+       "intensity": 21
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 20,
+       "niche-feedstock": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "central-carrier": 14,
+       "niche-feedstock": 14,
+       "intensity": 14
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 20,
+       "marginal-distraction": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "meaningful-lever": 14,
+       "marginal-distraction": 14,
+       "intensity": 14
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 20,
+       "use-less-nitrogen": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 14,
+       "use-less-nitrogen": 21,
+       "intensity": 21
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 20,
+       "recycle-and-substitute": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "mine-more": 14,
+       "recycle-and-substitute": 21,
+       "intensity": 21
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 20,
+       "leave-it-alone": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "research-it": 13,
+       "leave-it-alone": 20,
+       "intensity": 20
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 40,
+       "restrict-details": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "publish-openly": 24,
+       "restrict-details": 24,
+       "intensity": 24
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 70,
+       "neutral-toolmaker": -40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "answerable-for-uses": 38,
+       "neutral-toolmaker": -22,
+       "intensity": 38
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 20,
+       "independence-risk": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "healthy-partnership": 13,
+       "independence-risk": 32,
+       "intensity": 32
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 70,
+       "open-commercial": 10,
+       "subscription-society": 30,
+       "subscription-commercial": -30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "open-society": 42,
+       "open-commercial": 6,
+       "subscription-society": 18,
+       "subscription-commercial": -18,
+       "intensity": 42
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": 10,
+       "limited-patents": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "strong-patents": 6,
+       "limited-patents": 26,
+       "intensity": 26
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 40,
+       "context-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "principles-first": 26,
+       "context-first": 32,
+       "intensity": 32
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 50,
+       "stay-neutral": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "advocate": 30,
+       "stay-neutral": 12,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "chm-precaution": {
+   "name": "The Precautionary Regulator",
+   "kind": "archetype",
+   "count": 42,
+   "about": "An environmental-health advocate and regulator who puts the burden of proof on producers and acts early on hazards.",
+   "skin": "chemcapades",
+   "stack": "The Precautionary Regulator",
+   "stackKey": "chm-precaution",
+   "date": "2026",
+   "emblem": "images/emblems/chm-precaution.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Precautionary Regulator",
+    "archetype": "The Precautionary Regulator",
+    "aboutMe": "We should not have to count the bodies before we act.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 10,
+       "autonomous-chemical-concepts": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "reducible-in-principle": 7,
+       "autonomous-chemical-concepts": 7,
+       "intensity": 7
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 0,
+       "useful-model": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "real-entity": 0,
+       "useful-model": 16,
+       "intensity": 16
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 0,
+       "context-dependent-shape": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "intrinsic-shape": 0,
+       "context-dependent-shape": 8,
+       "intensity": 8
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 10,
+       "pragmatic-classification": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "microstructural-essence": 7,
+       "pragmatic-classification": 28,
+       "intensity": 28
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 16,
+       "intensity": 16
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 40,
+       "applied-physics": 0,
+       "art-of-making": 10,
+       "intensity": 40
+      },
+      "receptivity": {
+       "central-science": 28,
+       "applied-physics": 0,
+       "art-of-making": 7,
+       "intensity": 28
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": -30,
+       "provenance-matters": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "identity-is-all": -10,
+       "provenance-matters": 30,
+       "intensity": 30
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 10,
+       "experiment-led": 50,
+       "serendipity-led": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "theory-led": 6,
+       "experiment-led": 32,
+       "serendipity-led": 6,
+       "intensity": 32
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 30,
+       "bench-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "computation-first": 16,
+       "bench-first": 28,
+       "intensity": 28
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 20,
+       "overhyped": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "transformative": 11,
+       "overhyped": 28,
+       "intensity": 28
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 70,
+       "manageable-noise": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "real-crisis": 35,
+       "manageable-noise": -10,
+       "intensity": 35
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 90,
+       "editorial-discretion": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "mandatory-open-data": 32,
+       "editorial-discretion": -21,
+       "intensity": 32
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 50,
+       "prediction-suffices": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mechanism-needed": 30,
+       "prediction-suffices": 24,
+       "intensity": 30
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 0,
+       "valence-bond": 0,
+       "pluralist-toolbox": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "molecular-orbital": 0,
+       "valence-bond": 0,
+       "pluralist-toolbox": 32,
+       "intensity": 32
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": -10,
+       "diminishing-returns": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "still-essential": -6,
+       "diminishing-returns": 20,
+       "intensity": 20
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -20,
+       "function-first": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "structure-and-challenge": -10,
+       "function-first": 40,
+       "intensity": 40
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 30,
+       "bespoke-strategy": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "modular-click": 20,
+       "bespoke-strategy": 13,
+       "intensity": 20
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 60,
+       "metal-catalysis": 30,
+       "electrons-and-photons": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "enzymes": 36,
+       "metal-catalysis": 18,
+       "electrons-and-photons": 24,
+       "intensity": 36
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": -30,
+       "earth-abundant-metals": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "precious-metals": -15,
+       "earth-abundant-metals": 35,
+       "intensity": 35
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 0,
+       "utility-only": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "elegance-matters": 0,
+       "utility-only": 35,
+       "intensity": 35
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": -20,
+       "low-priority": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "worth-pursuing": -12,
+       "low-priority": 36,
+       "intensity": 36
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 95,
+       "regulator-proves-harm": -80,
+       "intensity": 95
+      },
+      "receptivity": {
+       "producer-proves-safety": 24,
+       "regulator-proves-harm": -20,
+       "intensity": 24
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 90,
+       "risk-based": -40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "hazard-based": 27,
+       "risk-based": -12,
+       "intensity": 27
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 90,
+       "substance-by-substance": -30,
+       "essential-use-only": 40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "class-wide-ban": 27,
+       "substance-by-substance": -9,
+       "essential-use-only": 12,
+       "intensity": 27
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 85,
+       "better-recycling": 40,
+       "bio-based-substitution": 40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "cap-production": 34,
+       "better-recycling": 16,
+       "bio-based-substitution": 16,
+       "intensity": 34
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 85,
+       "voluntary-metrics": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "mandatory-metrics": 30,
+       "voluntary-metrics": -21,
+       "intensity": 30
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": -40,
+       "replace-with-nams": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "still-necessary": -16,
+       "replace-with-nams": 34,
+       "intensity": 34
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 85,
+       "expert-judgment": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "institutional-rules": 30,
+       "expert-judgment": -10,
+       "intensity": 30
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": -60,
+       "legitimate-signal": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "misplaced-fear": -18,
+       "legitimate-signal": 27,
+       "intensity": 27
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 70,
+       "capture-carbon": -30,
+       "switch-feedstocks": 50,
+       "intensity": 70
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 28,
+       "capture-carbon": -12,
+       "switch-feedstocks": 20,
+       "intensity": 28
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 30,
+       "niche-feedstock": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "central-carrier": 16,
+       "niche-feedstock": 22,
+       "intensity": 22
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": -10,
+       "marginal-distraction": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "meaningful-lever": -4,
+       "marginal-distraction": 27,
+       "intensity": 27
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 30,
+       "use-less-nitrogen": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 15,
+       "use-less-nitrogen": 35,
+       "intensity": 35
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": -30,
+       "recycle-and-substitute": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "mine-more": -14,
+       "recycle-and-substitute": 36,
+       "intensity": 36
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": -20,
+       "leave-it-alone": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "research-it": -7,
+       "leave-it-alone": 28,
+       "intensity": 28
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": -10,
+       "restrict-details": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "publish-openly": -4,
+       "restrict-details": 32,
+       "intensity": 32
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 85,
+       "neutral-toolmaker": -60,
+       "intensity": 85
+      },
+      "receptivity": {
+       "answerable-for-uses": 26,
+       "neutral-toolmaker": -18,
+       "intensity": 26
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": -30,
+       "independence-risk": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "healthy-partnership": -9,
+       "independence-risk": 26,
+       "intensity": 26
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 80,
+       "open-commercial": 10,
+       "subscription-society": 30,
+       "subscription-commercial": -40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "open-society": 40,
+       "open-commercial": 5,
+       "subscription-society": 15,
+       "subscription-commercial": -20,
+       "intensity": 40
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": -20,
+       "limited-patents": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "strong-patents": -10,
+       "limited-patents": 30,
+       "intensity": 30
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": -10,
+       "context-first": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "principles-first": -6,
+       "context-first": 33,
+       "intensity": 33
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 85,
+       "stay-neutral": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "advocate": 30,
+       "stay-neutral": -14,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "chm-autolab": {
+   "name": "The Automation Builder",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A chemist building self-driving labs and machine-learning models, convinced data and robots will remake chemistry.",
+   "skin": "chemcapades",
+   "stack": "The Automation Builder",
+   "stackKey": "chm-autolab",
+   "date": "2026",
+   "emblem": "images/emblems/chm-autolab.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Automation Builder",
+    "archetype": "The Automation Builder",
+    "aboutMe": "Let the robot run the experiments; let the model choose the next one.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 75,
+       "autonomous-chemical-concepts": -30,
+       "intensity": 75
+      },
+      "receptivity": {
+       "reducible-in-principle": 38,
+       "autonomous-chemical-concepts": -15,
+       "intensity": 38
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": -10,
+       "useful-model": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "real-entity": -6,
+       "useful-model": 39,
+       "intensity": 39
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": -10,
+       "context-dependent-shape": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "intrinsic-shape": -6,
+       "context-dependent-shape": 26,
+       "intensity": 26
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 20,
+       "pragmatic-classification": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "microstructural-essence": 12,
+       "pragmatic-classification": 36,
+       "intensity": 36
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 10,
+       "many-valid-tables": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "one-optimal-table": 6,
+       "many-valid-tables": 32,
+       "intensity": 32
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 30,
+       "applied-physics": 60,
+       "art-of-making": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "central-science": 16,
+       "applied-physics": 33,
+       "art-of-making": 6,
+       "intensity": 33
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 80,
+       "provenance-matters": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "identity-is-all": 40,
+       "provenance-matters": -15,
+       "intensity": 40
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 70,
+       "experiment-led": 40,
+       "serendipity-led": -30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "theory-led": 35,
+       "experiment-led": 20,
+       "serendipity-led": -15,
+       "intensity": 35
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 80,
+       "bench-first": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "computation-first": 36,
+       "bench-first": -14,
+       "intensity": 36
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 95,
+       "overhyped": -70,
+       "intensity": 95
+      },
+      "receptivity": {
+       "transformative": 28,
+       "overhyped": -21,
+       "intensity": 28
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 70,
+       "manageable-noise": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "real-crisis": 35,
+       "manageable-noise": -10,
+       "intensity": 35
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 95,
+       "editorial-discretion": -50,
+       "intensity": 95
+      },
+      "receptivity": {
+       "mandatory-open-data": 28,
+       "editorial-discretion": -15,
+       "intensity": 28
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": -20,
+       "prediction-suffices": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "mechanism-needed": -8,
+       "prediction-suffices": 36,
+       "intensity": 36
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 30,
+       "valence-bond": 0,
+       "pluralist-toolbox": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "molecular-orbital": 18,
+       "valence-bond": 0,
+       "pluralist-toolbox": 36,
+       "intensity": 36
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": -40,
+       "diminishing-returns": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "still-essential": -16,
+       "diminishing-returns": 30,
+       "intensity": 30
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -10,
+       "function-first": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "structure-and-challenge": -4,
+       "function-first": 38,
+       "intensity": 38
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 85,
+       "bespoke-strategy": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "modular-click": 34,
+       "bespoke-strategy": -12,
+       "intensity": 34
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 40,
+       "metal-catalysis": 50,
+       "electrons-and-photons": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "enzymes": 24,
+       "metal-catalysis": 30,
+       "electrons-and-photons": 36,
+       "intensity": 36
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 10,
+       "earth-abundant-metals": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "precious-metals": 6,
+       "earth-abundant-metals": 30,
+       "intensity": 30
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": -10,
+       "utility-only": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "elegance-matters": -6,
+       "utility-only": 38,
+       "intensity": 38
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 20,
+       "low-priority": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "worth-pursuing": 12,
+       "low-priority": 18,
+       "intensity": 18
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 30,
+       "regulator-proves-harm": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "producer-proves-safety": 16,
+       "regulator-proves-harm": 22,
+       "intensity": 22
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 10,
+       "risk-based": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "hazard-based": 6,
+       "risk-based": 33,
+       "intensity": 33
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 20,
+       "substance-by-substance": 50,
+       "essential-use-only": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "class-wide-ban": 11,
+       "substance-by-substance": 28,
+       "essential-use-only": 16,
+       "intensity": 28
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 20,
+       "better-recycling": 50,
+       "bio-based-substitution": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "cap-production": 11,
+       "better-recycling": 28,
+       "bio-based-substitution": 22,
+       "intensity": 28
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 60,
+       "voluntary-metrics": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "mandatory-metrics": 33,
+       "voluntary-metrics": 6,
+       "intensity": 33
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": -30,
+       "replace-with-nams": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "still-necessary": -12,
+       "replace-with-nams": 34,
+       "intensity": 34
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 70,
+       "expert-judgment": 0,
+       "intensity": 70
+      },
+      "receptivity": {
+       "institutional-rules": 38,
+       "expert-judgment": 0,
+       "intensity": 38
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 50,
+       "legitimate-signal": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "misplaced-fear": 28,
+       "legitimate-signal": 11,
+       "intensity": 28
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 60,
+       "capture-carbon": 30,
+       "switch-feedstocks": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 36,
+       "capture-carbon": 18,
+       "switch-feedstocks": 24,
+       "intensity": 36
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 40,
+       "niche-feedstock": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "central-carrier": 24,
+       "niche-feedstock": 18,
+       "intensity": 24
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 50,
+       "marginal-distraction": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "meaningful-lever": 30,
+       "marginal-distraction": 12,
+       "intensity": 30
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 50,
+       "use-less-nitrogen": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 30,
+       "use-less-nitrogen": 18,
+       "intensity": 30
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 40,
+       "recycle-and-substitute": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mine-more": 24,
+       "recycle-and-substitute": 30,
+       "intensity": 30
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 60,
+       "leave-it-alone": -10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "research-it": 33,
+       "leave-it-alone": -6,
+       "intensity": 33
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 75,
+       "restrict-details": -20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "publish-openly": 30,
+       "restrict-details": -8,
+       "intensity": 30
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 20,
+       "neutral-toolmaker": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "answerable-for-uses": 10,
+       "neutral-toolmaker": 30,
+       "intensity": 30
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 75,
+       "independence-risk": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "healthy-partnership": 34,
+       "independence-risk": -4,
+       "intensity": 34
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 85,
+       "open-commercial": 20,
+       "subscription-society": -20,
+       "subscription-commercial": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "open-society": 38,
+       "open-commercial": 9,
+       "subscription-society": -9,
+       "subscription-commercial": -18,
+       "intensity": 38
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": -10,
+       "limited-patents": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "strong-patents": -5,
+       "limited-patents": 30,
+       "intensity": 30
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 50,
+       "context-first": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "principles-first": 28,
+       "context-first": 22,
+       "intensity": 28
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 40,
+       "stay-neutral": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "advocate": 22,
+       "stay-neutral": 16,
+       "intensity": 22
+      }
+     }
+    }
+   }
+  },
+  "chm-educator": {
+   "name": "The Chemistry Educator",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A teacher and public communicator who wants chemistry understood, enjoyed and trusted.",
+   "skin": "chemcapades",
+   "stack": "The Chemistry Educator",
+   "stackKey": "chm-educator",
+   "date": "2026",
+   "emblem": "images/emblems/chm-educator.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Chemistry Educator",
+    "archetype": "The Chemistry Educator",
+    "aboutMe": "Everything is chemistry; my job is to help people see it.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 0,
+       "autonomous-chemical-concepts": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "reducible-in-principle": 0,
+       "autonomous-chemical-concepts": 35,
+       "intensity": 35
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 40,
+       "useful-model": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-entity": 28,
+       "useful-model": 28,
+       "intensity": 28
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 50,
+       "context-dependent-shape": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "intrinsic-shape": 35,
+       "context-dependent-shape": 14,
+       "intensity": 35
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 30,
+       "pragmatic-classification": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "microstructural-essence": 21,
+       "pragmatic-classification": 28,
+       "intensity": 28
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 30,
+       "many-valid-tables": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "one-optimal-table": 21,
+       "many-valid-tables": 42,
+       "intensity": 42
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 90,
+       "applied-physics": -20,
+       "art-of-making": 30,
+       "intensity": 90
+      },
+      "receptivity": {
+       "central-science": 45,
+       "applied-physics": -10,
+       "art-of-making": 15,
+       "intensity": 45
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 70,
+       "provenance-matters": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "identity-is-all": 35,
+       "provenance-matters": -5,
+       "intensity": 35
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 30,
+       "experiment-led": 60,
+       "serendipity-led": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "theory-led": 20,
+       "experiment-led": 39,
+       "serendipity-led": 26,
+       "intensity": 39
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 20,
+       "bench-first": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "computation-first": 12,
+       "bench-first": 42,
+       "intensity": 42
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 30,
+       "overhyped": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "transformative": 20,
+       "overhyped": 26,
+       "intensity": 26
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 30,
+       "manageable-noise": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-crisis": 20,
+       "manageable-noise": 26,
+       "intensity": 26
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 50,
+       "editorial-discretion": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mandatory-open-data": 32,
+       "editorial-discretion": 13,
+       "intensity": 32
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 80,
+       "prediction-suffices": -10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "mechanism-needed": 40,
+       "prediction-suffices": -5,
+       "intensity": 40
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 50,
+       "valence-bond": 40,
+       "pluralist-toolbox": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "molecular-orbital": 30,
+       "valence-bond": 24,
+       "pluralist-toolbox": 30,
+       "intensity": 30
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": 40,
+       "diminishing-returns": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "still-essential": 26,
+       "diminishing-returns": 20,
+       "intensity": 26
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": 40,
+       "function-first": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structure-and-challenge": 26,
+       "function-first": 26,
+       "intensity": 26
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 50,
+       "bespoke-strategy": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "modular-click": 32,
+       "bespoke-strategy": 13,
+       "intensity": 32
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 40,
+       "metal-catalysis": 40,
+       "electrons-and-photons": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "enzymes": 28,
+       "metal-catalysis": 28,
+       "electrons-and-photons": 28,
+       "intensity": 28
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 20,
+       "earth-abundant-metals": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "precious-metals": 14,
+       "earth-abundant-metals": 28,
+       "intensity": 28
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 80,
+       "utility-only": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "elegance-matters": 44,
+       "utility-only": -11,
+       "intensity": 44
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 60,
+       "low-priority": 0,
+       "intensity": 60
+      },
+      "receptivity": {
+       "worth-pursuing": 36,
+       "low-priority": 0,
+       "intensity": 36
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 40,
+       "regulator-proves-harm": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "producer-proves-safety": 24,
+       "regulator-proves-harm": 18,
+       "intensity": 24
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 20,
+       "risk-based": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "hazard-based": 12,
+       "risk-based": 24,
+       "intensity": 24
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 30,
+       "substance-by-substance": 40,
+       "essential-use-only": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "class-wide-ban": 18,
+       "substance-by-substance": 24,
+       "essential-use-only": 18,
+       "intensity": 24
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 40,
+       "better-recycling": 40,
+       "bio-based-substitution": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "cap-production": 24,
+       "better-recycling": 24,
+       "bio-based-substitution": 18,
+       "intensity": 24
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 40,
+       "voluntary-metrics": 20,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mandatory-metrics": 24,
+       "voluntary-metrics": 12,
+       "intensity": 24
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": 10,
+       "replace-with-nams": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "still-necessary": 6,
+       "replace-with-nams": 26,
+       "intensity": 26
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 70,
+       "expert-judgment": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "institutional-rules": 38,
+       "expert-judgment": 6,
+       "intensity": 38
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 70,
+       "legitimate-signal": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "misplaced-fear": 42,
+       "legitimate-signal": 18,
+       "intensity": 42
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 40,
+       "capture-carbon": 20,
+       "switch-feedstocks": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 26,
+       "capture-carbon": 13,
+       "switch-feedstocks": 20,
+       "intensity": 26
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 30,
+       "niche-feedstock": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "central-carrier": 20,
+       "niche-feedstock": 20,
+       "intensity": 20
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 30,
+       "marginal-distraction": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "meaningful-lever": 20,
+       "marginal-distraction": 20,
+       "intensity": 20
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 40,
+       "use-less-nitrogen": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 26,
+       "use-less-nitrogen": 20,
+       "intensity": 26
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 30,
+       "recycle-and-substitute": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mine-more": 20,
+       "recycle-and-substitute": 26,
+       "intensity": 26
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 30,
+       "leave-it-alone": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "research-it": 18,
+       "leave-it-alone": 18,
+       "intensity": 18
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 50,
+       "restrict-details": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "publish-openly": 30,
+       "restrict-details": 18,
+       "intensity": 30
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 60,
+       "neutral-toolmaker": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "answerable-for-uses": 36,
+       "neutral-toolmaker": 6,
+       "intensity": 36
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 20,
+       "independence-risk": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "healthy-partnership": 12,
+       "independence-risk": 30,
+       "intensity": 30
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 60,
+       "open-commercial": 10,
+       "subscription-society": 40,
+       "subscription-commercial": -20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "open-society": 36,
+       "open-commercial": 6,
+       "subscription-society": 24,
+       "subscription-commercial": -12,
+       "intensity": 36
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": 10,
+       "limited-patents": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "strong-patents": 6,
+       "limited-patents": 24,
+       "intensity": 24
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 30,
+       "context-first": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "principles-first": 12,
+       "context-first": 34,
+       "intensity": 34
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 60,
+       "stay-neutral": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "advocate": 36,
+       "stay-neutral": 12,
+       "intensity": 36
+      }
+     }
+    }
+   }
+  },
+  "chm-openscience": {
+   "name": "The Open-Science Reformer",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A researcher campaigning for reproducibility, open data and open access in chemistry.",
+   "skin": "chemcapades",
+   "stack": "The Open-Science Reformer",
+   "stackKey": "chm-openscience",
+   "date": "2026",
+   "emblem": "images/emblems/chm-openscience.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Open-Science Reformer",
+    "archetype": "The Open-Science Reformer",
+    "aboutMe": "If I cannot see your data, I cannot trust your result.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 20,
+       "autonomous-chemical-concepts": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "reducible-in-principle": 13,
+       "autonomous-chemical-concepts": 20,
+       "intensity": 20
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 10,
+       "useful-model": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-entity": 7,
+       "useful-model": 28,
+       "intensity": 28
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 10,
+       "context-dependent-shape": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "intrinsic-shape": 7,
+       "context-dependent-shape": 14,
+       "intensity": 14
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 10,
+       "pragmatic-classification": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "microstructural-essence": 7,
+       "pragmatic-classification": 28,
+       "intensity": 28
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 28,
+       "intensity": 28
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 50,
+       "applied-physics": 10,
+       "art-of-making": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "central-science": 32,
+       "applied-physics": 6,
+       "art-of-making": 13,
+       "intensity": 32
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 50,
+       "provenance-matters": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "identity-is-all": 30,
+       "provenance-matters": 18,
+       "intensity": 30
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 30,
+       "experiment-led": 70,
+       "serendipity-led": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "theory-led": 18,
+       "experiment-led": 42,
+       "serendipity-led": 12,
+       "intensity": 42
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 40,
+       "bench-first": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "computation-first": 24,
+       "bench-first": 24,
+       "intensity": 24
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 60,
+       "overhyped": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "transformative": 36,
+       "overhyped": 12,
+       "intensity": 36
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 90,
+       "manageable-noise": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "real-crisis": 32,
+       "manageable-noise": -21,
+       "intensity": 32
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 95,
+       "editorial-discretion": -80,
+       "intensity": 95
+      },
+      "receptivity": {
+       "mandatory-open-data": 24,
+       "editorial-discretion": -20,
+       "intensity": 24
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 40,
+       "prediction-suffices": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "mechanism-needed": 24,
+       "prediction-suffices": 36,
+       "intensity": 36
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 10,
+       "valence-bond": 10,
+       "pluralist-toolbox": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "molecular-orbital": 7,
+       "valence-bond": 7,
+       "pluralist-toolbox": 35,
+       "intensity": 35
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": 10,
+       "diminishing-returns": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "still-essential": 6,
+       "diminishing-returns": 26,
+       "intensity": 26
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": 20,
+       "function-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "structure-and-challenge": 13,
+       "function-first": 32,
+       "intensity": 32
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 60,
+       "bespoke-strategy": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "modular-click": 36,
+       "bespoke-strategy": 12,
+       "intensity": 36
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 40,
+       "metal-catalysis": 40,
+       "electrons-and-photons": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "enzymes": 28,
+       "metal-catalysis": 28,
+       "electrons-and-photons": 28,
+       "intensity": 28
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 10,
+       "earth-abundant-metals": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "precious-metals": 7,
+       "earth-abundant-metals": 28,
+       "intensity": 28
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 20,
+       "utility-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "elegance-matters": 14,
+       "utility-only": 28,
+       "intensity": 28
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": 20,
+       "low-priority": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "worth-pursuing": 13,
+       "low-priority": 20,
+       "intensity": 20
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 60,
+       "regulator-proves-harm": -10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "producer-proves-safety": 33,
+       "regulator-proves-harm": -6,
+       "intensity": 33
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": 40,
+       "risk-based": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "hazard-based": 24,
+       "risk-based": 18,
+       "intensity": 24
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": 50,
+       "substance-by-substance": 30,
+       "essential-use-only": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "class-wide-ban": 28,
+       "substance-by-substance": 16,
+       "essential-use-only": 22,
+       "intensity": 28
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 40,
+       "better-recycling": 40,
+       "bio-based-substitution": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "cap-production": 24,
+       "better-recycling": 24,
+       "bio-based-substitution": 18,
+       "intensity": 24
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 70,
+       "voluntary-metrics": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mandatory-metrics": 35,
+       "voluntary-metrics": -10,
+       "intensity": 35
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": -10,
+       "replace-with-nams": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "still-necessary": -6,
+       "replace-with-nams": 36,
+       "intensity": 36
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 60,
+       "expert-judgment": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "institutional-rules": 36,
+       "expert-judgment": 12,
+       "intensity": 36
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 20,
+       "legitimate-signal": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "misplaced-fear": 12,
+       "legitimate-signal": 30,
+       "intensity": 30
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 40,
+       "capture-carbon": 20,
+       "switch-feedstocks": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 26,
+       "capture-carbon": 13,
+       "switch-feedstocks": 20,
+       "intensity": 26
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 30,
+       "niche-feedstock": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "central-carrier": 20,
+       "niche-feedstock": 20,
+       "intensity": 20
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 30,
+       "marginal-distraction": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "meaningful-lever": 20,
+       "marginal-distraction": 20,
+       "intensity": 20
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 30,
+       "use-less-nitrogen": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 20,
+       "use-less-nitrogen": 26,
+       "intensity": 26
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 20,
+       "recycle-and-substitute": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "mine-more": 13,
+       "recycle-and-substitute": 32,
+       "intensity": 32
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 50,
+       "leave-it-alone": -10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "research-it": 30,
+       "leave-it-alone": -6,
+       "intensity": 30
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 70,
+       "restrict-details": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "publish-openly": 35,
+       "restrict-details": -5,
+       "intensity": 35
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 60,
+       "neutral-toolmaker": -10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "answerable-for-uses": 33,
+       "neutral-toolmaker": -6,
+       "intensity": 33
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": -10,
+       "independence-risk": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "healthy-partnership": -4,
+       "independence-risk": 34,
+       "intensity": 34
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 95,
+       "open-commercial": 10,
+       "subscription-society": 10,
+       "subscription-commercial": -85,
+       "intensity": 95
+      },
+      "receptivity": {
+       "open-society": 24,
+       "open-commercial": 2,
+       "subscription-society": 2,
+       "subscription-commercial": -21,
+       "intensity": 24
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": -40,
+       "limited-patents": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "strong-patents": -16,
+       "limited-patents": 34,
+       "intensity": 34
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 40,
+       "context-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "principles-first": 26,
+       "context-first": 32,
+       "intensity": 32
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 60,
+       "stay-neutral": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "advocate": 33,
+       "stay-neutral": 11,
+       "intensity": 33
+      }
+     }
+    }
+   }
+  },
+  "chm-medchem": {
+   "name": "The Medicinal Chemist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A drug-discovery chemist in industry who designs molecules for biological function under clinical and commercial pressure.",
+   "skin": "chemcapades",
+   "stack": "The Medicinal Chemist",
+   "stackKey": "chm-medchem",
+   "date": "2026",
+   "emblem": "images/emblems/chm-medchem.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Medicinal Chemist",
+    "archetype": "The Medicinal Chemist",
+    "aboutMe": "A molecule is only as good as what it does in a patient.",
+    "skin": "chemcapades",
+    "ratings": {
+     "chm0001": {
+      "advocacy": {
+       "reducible-in-principle": 20,
+       "autonomous-chemical-concepts": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "reducible-in-principle": 12,
+       "autonomous-chemical-concepts": 30,
+       "intensity": 30
+      }
+     },
+     "chm0002": {
+      "advocacy": {
+       "real-entity": 40,
+       "useful-model": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-entity": 26,
+       "useful-model": 26,
+       "intensity": 26
+      }
+     },
+     "chm0003": {
+      "advocacy": {
+       "intrinsic-shape": 70,
+       "context-dependent-shape": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "intrinsic-shape": 38,
+       "context-dependent-shape": 6,
+       "intensity": 38
+      }
+     },
+     "chm0004": {
+      "advocacy": {
+       "microstructural-essence": 20,
+       "pragmatic-classification": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "microstructural-essence": 13,
+       "pragmatic-classification": 32,
+       "intensity": 32
+      }
+     },
+     "chm0005": {
+      "advocacy": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "one-optimal-table": 0,
+       "many-valid-tables": 21,
+       "intensity": 21
+      }
+     },
+     "chm0006": {
+      "advocacy": {
+       "central-science": 50,
+       "applied-physics": 20,
+       "art-of-making": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "central-science": 30,
+       "applied-physics": 12,
+       "art-of-making": 30,
+       "intensity": 30
+      }
+     },
+     "chm0007": {
+      "advocacy": {
+       "identity-is-all": 85,
+       "provenance-matters": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "identity-is-all": 34,
+       "provenance-matters": -16,
+       "intensity": 34
+      }
+     },
+     "chm0008": {
+      "advocacy": {
+       "theory-led": 30,
+       "experiment-led": 50,
+       "serendipity-led": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "theory-led": 18,
+       "experiment-led": 30,
+       "serendipity-led": 36,
+       "intensity": 36
+      }
+     },
+     "chm0009": {
+      "advocacy": {
+       "computation-first": 60,
+       "bench-first": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "computation-first": 33,
+       "bench-first": 22,
+       "intensity": 33
+      }
+     },
+     "chm0010": {
+      "advocacy": {
+       "transformative": 70,
+       "overhyped": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "transformative": 38,
+       "overhyped": -6,
+       "intensity": 38
+      }
+     },
+     "chm0011": {
+      "advocacy": {
+       "real-crisis": 50,
+       "manageable-noise": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "real-crisis": 30,
+       "manageable-noise": 6,
+       "intensity": 30
+      }
+     },
+     "chm0012": {
+      "advocacy": {
+       "mandatory-open-data": 30,
+       "editorial-discretion": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mandatory-open-data": 16,
+       "editorial-discretion": 22,
+       "intensity": 22
+      }
+     },
+     "chm0013": {
+      "advocacy": {
+       "mechanism-needed": 30,
+       "prediction-suffices": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mechanism-needed": 16,
+       "prediction-suffices": 38,
+       "intensity": 38
+      }
+     },
+     "chm0014": {
+      "advocacy": {
+       "molecular-orbital": 20,
+       "valence-bond": 10,
+       "pluralist-toolbox": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "molecular-orbital": 13,
+       "valence-bond": 6,
+       "pluralist-toolbox": 39,
+       "intensity": 39
+      }
+     },
+     "chm0015": {
+      "advocacy": {
+       "still-essential": 30,
+       "diminishing-returns": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "still-essential": 18,
+       "diminishing-returns": 30,
+       "intensity": 30
+      }
+     },
+     "chm0016": {
+      "advocacy": {
+       "structure-and-challenge": -20,
+       "function-first": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "structure-and-challenge": -8,
+       "function-first": 36,
+       "intensity": 36
+      }
+     },
+     "chm0017": {
+      "advocacy": {
+       "modular-click": 80,
+       "bespoke-strategy": 10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "modular-click": 40,
+       "bespoke-strategy": 5,
+       "intensity": 40
+      }
+     },
+     "chm0018": {
+      "advocacy": {
+       "enzymes": 60,
+       "metal-catalysis": 70,
+       "electrons-and-photons": 50,
+       "intensity": 70
+      },
+      "receptivity": {
+       "enzymes": 36,
+       "metal-catalysis": 42,
+       "electrons-and-photons": 30,
+       "intensity": 42
+      }
+     },
+     "chm0019": {
+      "advocacy": {
+       "precious-metals": 40,
+       "earth-abundant-metals": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "precious-metals": 24,
+       "earth-abundant-metals": 24,
+       "intensity": 24
+      }
+     },
+     "chm0020": {
+      "advocacy": {
+       "elegance-matters": 30,
+       "utility-only": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "elegance-matters": 18,
+       "utility-only": 30,
+       "intensity": 30
+      }
+     },
+     "chm0021": {
+      "advocacy": {
+       "worth-pursuing": -10,
+       "low-priority": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "worth-pursuing": -6,
+       "low-priority": 30,
+       "intensity": 30
+      }
+     },
+     "chm0022": {
+      "advocacy": {
+       "producer-proves-safety": 40,
+       "regulator-proves-harm": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "producer-proves-safety": 22,
+       "regulator-proves-harm": 16,
+       "intensity": 22
+      }
+     },
+     "chm0023": {
+      "advocacy": {
+       "hazard-based": -30,
+       "risk-based": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "hazard-based": -12,
+       "risk-based": 32,
+       "intensity": 32
+      }
+     },
+     "chm0024": {
+      "advocacy": {
+       "class-wide-ban": -20,
+       "substance-by-substance": 60,
+       "essential-use-only": 50,
+       "intensity": 60
+      },
+      "receptivity": {
+       "class-wide-ban": -9,
+       "substance-by-substance": 27,
+       "essential-use-only": 22,
+       "intensity": 27
+      }
+     },
+     "chm0025": {
+      "advocacy": {
+       "cap-production": 0,
+       "better-recycling": 40,
+       "bio-based-substitution": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "cap-production": 0,
+       "better-recycling": 26,
+       "bio-based-substitution": 20,
+       "intensity": 26
+      }
+     },
+     "chm0026": {
+      "advocacy": {
+       "mandatory-metrics": 20,
+       "voluntary-metrics": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "mandatory-metrics": 11,
+       "voluntary-metrics": 22,
+       "intensity": 22
+      }
+     },
+     "chm0027": {
+      "advocacy": {
+       "still-necessary": 70,
+       "replace-with-nams": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "still-necessary": 32,
+       "replace-with-nams": 14,
+       "intensity": 32
+      }
+     },
+     "chm0028": {
+      "advocacy": {
+       "institutional-rules": 70,
+       "expert-judgment": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "institutional-rules": 38,
+       "expert-judgment": 11,
+       "intensity": 38
+      }
+     },
+     "chm0029": {
+      "advocacy": {
+       "misplaced-fear": 70,
+       "legitimate-signal": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "misplaced-fear": 32,
+       "legitimate-signal": 4,
+       "intensity": 32
+      }
+     },
+     "chm0030": {
+      "advocacy": {
+       "electrify-and-green-hydrogen": 30,
+       "capture-carbon": 30,
+       "switch-feedstocks": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "electrify-and-green-hydrogen": 20,
+       "capture-carbon": 20,
+       "switch-feedstocks": 20,
+       "intensity": 20
+      }
+     },
+     "chm0031": {
+      "advocacy": {
+       "central-carrier": 20,
+       "niche-feedstock": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "central-carrier": 14,
+       "niche-feedstock": 14,
+       "intensity": 14
+      }
+     },
+     "chm0032": {
+      "advocacy": {
+       "meaningful-lever": 20,
+       "marginal-distraction": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "meaningful-lever": 14,
+       "marginal-distraction": 14,
+       "intensity": 14
+      }
+     },
+     "chm0033": {
+      "advocacy": {
+       "green-ammonia-at-scale": 30,
+       "use-less-nitrogen": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "green-ammonia-at-scale": 21,
+       "use-less-nitrogen": 14,
+       "intensity": 21
+      }
+     },
+     "chm0034": {
+      "advocacy": {
+       "mine-more": 30,
+       "recycle-and-substitute": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "mine-more": 21,
+       "recycle-and-substitute": 21,
+       "intensity": 21
+      }
+     },
+     "chm0035": {
+      "advocacy": {
+       "research-it": 20,
+       "leave-it-alone": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "research-it": 13,
+       "leave-it-alone": 13,
+       "intensity": 13
+      }
+     },
+     "chm0036": {
+      "advocacy": {
+       "publish-openly": 30,
+       "restrict-details": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "publish-openly": 14,
+       "restrict-details": 27,
+       "intensity": 27
+      }
+     },
+     "chm0037": {
+      "advocacy": {
+       "answerable-for-uses": 40,
+       "neutral-toolmaker": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "answerable-for-uses": 22,
+       "neutral-toolmaker": 28,
+       "intensity": 28
+      }
+     },
+     "chm0038": {
+      "advocacy": {
+       "healthy-partnership": 85,
+       "independence-risk": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "healthy-partnership": 34,
+       "independence-risk": -8,
+       "intensity": 34
+      }
+     },
+     "chm0039": {
+      "advocacy": {
+       "open-society": 20,
+       "open-commercial": 30,
+       "subscription-society": 30,
+       "subscription-commercial": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "open-society": 12,
+       "open-commercial": 18,
+       "subscription-society": 18,
+       "subscription-commercial": 18,
+       "intensity": 18
+      }
+     },
+     "chm0040": {
+      "advocacy": {
+       "strong-patents": 90,
+       "limited-patents": -50,
+       "intensity": 90
+      },
+      "receptivity": {
+       "strong-patents": 27,
+       "limited-patents": -15,
+       "intensity": 27
+      }
+     },
+     "chm0041": {
+      "advocacy": {
+       "principles-first": 60,
+       "context-first": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "principles-first": 36,
+       "context-first": 24,
+       "intensity": 36
+      }
+     },
+     "chm0042": {
+      "advocacy": {
+       "advocate": 30,
+       "stay-neutral": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "advocate": 16,
+       "stay-neutral": 22,
+       "intensity": 22
+      }
+     }
+    }
+   }
+  }
+ },
+ "scribe": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Write an informed indaba among the stances recorded on this map of chemistry: bring the holders together to look for where they can agree.",
+   "rules": [
+    "Explore the principles, practical rationale, trade-offs and implications of each stance in depth, without introducing topics that are not on the map.",
+    "Attribute every position to its holder and state the conviction with which it is held; never flatten, soften or invert an affirmed stance.",
+    "For each position, list the reasons and the statistics that back it, drawn from the skin's research, and say plainly when no reliable statistic exists.",
+    "Name the meeting points where holders already agree and the gaps where they part, ordering topics by the holders' receptivity.",
+    "Close with the open question: what evidence or argument would it take for this group to reach consensus?"
+   ],
+   "rigor": "At maximum depth, write at the standard of a careful review article: state each position precisely, give its strongest evidence and its weakest point, and show exactly what would move each holder."
+  },
+  "phases": []
+ },
+ "sceneSetter": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Set a scene where the holders on this map meet over a real chemical question — a seminar room, a plant control room, a regulatory hearing or a teaching lab — chosen to fit the topics they rated.",
+   "rules": [
+    "Use only topics on the map.",
+    "Give each holder a plausible role and setting that fits their stance.",
+    "Keep the scene neutral: it frames the meeting, it does not decide it."
+   ],
+   "rigor": "At maximum depth, ground the setting in concrete chemical detail: the substance, the process or the decision at stake."
+  },
+  "phases": []
+ }
+}

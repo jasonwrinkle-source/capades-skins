@@ -1,0 +1,598 @@
+# VALIDATION — run01
+
+## chem
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 34, 'triangle': 7, 'switchbox': 1}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  10
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  930 receptivity + 840 intensity values recomputed; float would differ on 4; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  160
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  50218 bytes
+PASS unheld poles (no archetype >=56) all named in §5  9 unheld: [('One Periodic Table', 'One table'), ('Reproducibility', 'Manageable'), ('Bonding Pictures', 'Valence bonds'), ('Catalyst Metals', 'Precious metals'), ("Hydrogen's Role", 'Central'), ("Hydrogen's Role", 'Niche'), ('Making Things from CO2', 'Meaningful'), ('Publishing Model', 'Open, commercial'), ('Publishing Model', 'Subscription, commercial')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+## theori
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 38, 'triangle': 4, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  11
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  968 receptivity + 924 intensity values recomputed; float would differ on 10; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  161
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  47050 bytes
+PASS unheld poles (no archetype >=56) all named in §5  6 unheld: [('When Is a Proof Accepted', 'Refereed publication'), ('Credit for Machine Contributions', 'Tools, not authors'), ('Publishing', 'Traditional journals'), ('Fields Medal Age Limit', 'Drop'), ('Gender Gap', 'Preferences and choices'), ('Competitions', 'Distorting')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+## quanta
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 40, 'triangle': 2, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  12
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1032 receptivity + 1008 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  219
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  71474 bytes
+PASS unheld poles (no archetype >=56) all named in §5  4 unheld: [('Dark Matter', 'Modified gravity'), ('Time Travel', 'Possible'), ('Hubble Tension', 'Systematics'), ('Representation in Physics', 'Individual choices')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+## experi
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 40, 'triangle': 2, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  13
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1118 receptivity + 1092 intensity values recomputed; float would differ on 1; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  114
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  62530 bytes
+PASS unheld poles (no archetype >=56) all named in §5  4 unheld: [('Null Results', 'Secondary'), ('Muon g-2', 'Still a hint'), ('Collider after the LHC', 'Linear'), ('Teaching Labs', 'Reinforce concepts')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+## simul
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 39, 'triangle': 3, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  14
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1218 receptivity + 1176 intensity values recomputed; float would differ on 3; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  64
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  73871 bytes
+PASS unheld poles (no archetype >=56) all named in §5  1 unheld: [('Climate Models for Policy', 'Unfit')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+## matter
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 40, 'triangle': 1, 'switchbox': 1}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  15
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1305 receptivity + 1260 intensity values recomputed; float would differ on 3; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  52
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  66923 bytes
+PASS unheld poles (no archetype >=56) all named in §5  1 unheld: [('Radiofrequency Exposure', 'Precaution')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## praxi
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 40, 'triangle': 1, 'switchbox': 1}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  15
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1305 receptivity + 1260 intensity values recomputed; float would differ on 1; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  41
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  71285 bytes
+PASS unheld poles (no archetype >=56) all named in §5  1 unheld: [('Independence of Official Statistics', 'Ministerial accountability')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## bio
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 42, 'triangle': 0, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  15
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1260 receptivity + 1260 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  54
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  65371 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## aesth
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  taste
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 32, 'triangle': 10, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  19
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1786 receptivity + 1596 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  85
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  85146 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## lingua
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  usage
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 36, 'triangle': 6, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  17
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1530 receptivity + 1428 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  71
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  85576 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## nous
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  awareness
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 36, 'triangle': 6, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  17
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  1530 receptivity + 1428 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  65
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  81343 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## philos
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  45
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 18, 'triangle': 25, 'switchbox': 2}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  18
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  2142 receptivity + 1620 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  155
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  98437 bytes
+PASS unheld poles (no archetype >=56) all named in §5  2 unheld: [('When Do Parts Make a Whole?', 'Never'), ('Is It Wrong to Have Children?', 'Coming into existence is a harm')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## dharma
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  devotion
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 13, 'triangle': 29, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  20
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  2260 receptivity + 1680 intensity values recomputed; float would differ on 2; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  239
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  107288 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## fores
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  fidelity
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 3, 'triangle': 37, 'switchbox': 2}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  24
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  3000 receptivity + 2016 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  454
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  121472 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+## fast
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  practice
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 17, 'triangle': 24, 'switchbox': 1}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  26
+PASS ratings complete; count=len; single shape (activity skin, no advocacy/receptivity split); intensity signed-max (positive wins); emblems parse  2860 receptivity + 1092 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  166
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  89292 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS activity skin: scribe/sceneSetter genre and output are story (guide §4.5)  
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Activity skin (guide §4.3): single-shape ratings, so there is no openness CSV and no receptivity values; the ratings check reports per-pole values recomputed under the single shape. Scribe and sceneSetter are genre/output "story" (extra activity check).
+
+## dance
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  practice
+PASS topic count 40-110  42
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 27, 'triangle': 15, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  27
+PASS ratings complete; count=len; single shape (activity skin, no advocacy/receptivity split); intensity signed-max (positive wins); emblems parse  2673 receptivity + 1134 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  162
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  108828 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS activity skin: scribe/sceneSetter genre and output are story (guide §4.5)  
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Activity skin (guide §4.3), as Fast: single-shape ratings, no openness CSV; scribe and sceneSetter are genre/output "story".
+
+## quest
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  practice
+PASS topic count 40-110  44
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 34, 'triangle': 10, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  27
+PASS ratings complete; count=len; single shape (activity skin, no advocacy/receptivity split); intensity signed-max (positive wins); emblems parse  2646 receptivity + 1188 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  177
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  100513 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS activity skin: scribe/sceneSetter genre and output are story (guide §4.5)  
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Activity skin (guide §4.3), as Fast and Dance: single-shape ratings, no openness CSV; scribe and sceneSetter are genre/output "story".
+
+## voca
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  44
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 33, 'triangle': 11, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  27
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  2673 receptivity + 2376 intensity values recomputed; float would differ on 2; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  228
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  88171 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Stance skin: advocacy/receptivity shape with openness in `research/voca-openness.csv`; scribe and sceneSetter are "discussion".
+
+## tech
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  44
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 23, 'triangle': 21, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  30
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  3270 receptivity + 2640 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  245
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  110943 bytes
+PASS unheld poles (no archetype >=56) all named in §5  1 unheld: [('Police Facial Recognition', 'Use it freely')]; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+Stance skin: advocacy/receptivity shape with openness in `research/tech-openness.csv`; scribe and sceneSetter are "discussion".
+
+## polis
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  44
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 33, 'triangle': 11, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  35
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (positive wins); emblems parse  3465 receptivity + 3080 intensity values recomputed; float would differ on 1; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  307
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  82431 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Stance skin: advocacy/receptivity shape with openness in `research/polis-openness.csv`; scribe and sceneSetter are "discussion".
+
+## Guide §7 checklist (all skins)
+| Item | Chem | Theori | Quanta | Experi | Simul | Matter | Praxi | Bio | Aesth | Lingua | Nous | Philos | Dharma | Fores | Fast | Dance | Quest | Voca | Tech | Polis |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---| --- |
+| Clean room (no existing skin/research opened) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+| Valid JSON, only §2.1 keys | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+| Topic fields + `source` → §3 | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (45) | PASS (42) | PASS (42) | PASS (42) | PASS (42) | PASS (44) | PASS (44) | PASS (44) | PASS (44) |
+| 2–4 poles, widget matches | PASS (34/7/1) | PASS (38/4/0) | PASS (40/2/0) | PASS (40/2/0) | PASS (39/3/0) | PASS (40/1/1) | PASS (40/1/1) | PASS (42/0/0) | PASS (32/10/0) | PASS (36/6/0) | PASS (36/6/0) | PASS (18/25/2) | PASS (13/29/0) | PASS (3/37/2) | PASS (17/24/1) | PASS (27/15/0) | PASS (34/10/0) | PASS (33/11/0) | PASS (23/21/0) | PASS (33/11/0) |
+| Every archetype rates every topic, count = len | PASS (10×42) | PASS (11×42) | PASS (12×42) | PASS (13×42) | PASS (14×42) | PASS (15×42) | PASS (15×42) | PASS (15×42) | PASS (19×42) | PASS (17×42) | PASS (17×42) | PASS (18×45) | PASS (20×42) | PASS (24×42) | PASS (26×42) | PASS (27×42) | PASS (27×44) | PASS (27×44) | PASS (30×44) | PASS (35×44) |
+| Receptivity/intensity exact fractions; positive wins | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS (single shape; intensity signed-max) | PASS (single shape; intensity signed-max) | PASS (single shape; intensity signed-max) | PASS | PASS | PASS |
+| No sign flipped | PASS (160 neg.) | PASS (161) | PASS (219) | PASS (114) | PASS (64) | PASS (52) | PASS (41) | PASS (54) | PASS (85) | PASS (71) | PASS (65) | PASS (155) | PASS (239) | PASS (454) | PASS (166) | PASS (162) | PASS (177) | PASS (228) | PASS (245) | PASS (307) |
+| Emblem per archetype | PASS (10) | PASS (11) | PASS (12) | PASS (13) | PASS (14) | PASS (15) | PASS (15) | PASS (15) | PASS (19) | PASS (17) | PASS (17) | PASS (18) | PASS (20) | PASS (24) | PASS (26) | PASS (27) | PASS (27) | PASS (27) | PASS (30) | PASS (35) |
+| Research: reasons + stat/none + move per pole | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+| Key results line per pole | n/a | n/a | PASS (86/86) | PASS (86/86) | PASS (87/87) | PASS (87/87) | PASS (87/87) | PASS (84/84) | PASS (94/94) | PASS (90/90) | PASS (90/90) | PASS (119/119) | PASS (113/113) | PASS (125/125) | PASS (110/110) | PASS (99/99) | PASS (98/98) | PASS (99/99) | PASS (109/109) | PASS (99/99) |
+| Key results spot-checked online, listed in §6 | n/a | n/a | PASS (26 checked; 2 removed, 1 corrected) | PASS (20 checked; 2 replaced, 1 corrected) | PASS (21 checked; 0 removed, 0 corrected) | PASS (22 checked; 2 replaced/removed, 2 corrected) | PASS (25 checked; 0 removed, 2 made precise) | PASS (22 checked; 1 removed, 1 corrected, 1 moved) | PASS (36 checked; 0 removed, 1 corrected) | PASS (46 checked; 1 corrected, 3 replaced/removed) | PASS (48 checked; 3 corrected, 4 replaced/removed) | PASS (all 206 cited works verified: 188 by Crossref/Open Library, 18 by hand; 0 removed; 3 stats corrected) | PASS (all 124 cited works verified: 111 by Crossref/Open Library, 13 by hand; 14 unused drafts dropped, 0 failed; 1 stat corrected) | PASS (all 119 cited works verified: 109 by Crossref/Open Library, 10 by hand; 1 unused draft dropped, 0 failed; 3 registry years corrected to the verified edition) | PASS (all 54 cited works verified: 52 by Crossref/Open Library, 2 by hand; 1 unused draft dropped, 0 failed; 2 registry titles corrected to the DOI record) + 31 official/religious/company/news texts quoted from fetched pages | PASS (all 24 cited works verified: 20 by Crossref/Open Library, 4 by hand; Savigliano entry replaced by the verified 2018 DOI edition) + 42 rule/code/heritage/news texts quoted from fetched pages, every quote string-checked against the fetched text (2 by eye: PDF line numbers, hyphen break; 7 re-quoted to exact wording) | PASS (all 25 cited works verified: 25 by Crossref/Open Library, 0 by hand) + 39 licence/rule/policy/safety-tool/claim texts quoted from fetched pages, every quote string-checked against the fetched text (2 by eye: two-column PDF, link markup); company and executive claims labelled | PASS (all 44 cited works verified by Crossref/Open Library, 0 by hand) + 33 official, court, church and labelled-claim texts quoted from fetched pages, every quote string-checked by script (0 misses); company and organisation claims labelled | PASS (all 47 cited works verified: 45 by Crossref/Open Library, 2 by hand; 2 DOIs corrected, 1 unverifiable work removed) + 58 official, court, standards, church, press and labelled-claim texts quoted from fetched pages, 114 quoted spans string-checked by script (0 misses); 15 poles say no key text found; company and organisation claims labelled | PASS (all 33 cited works verified by Crossref/Open Library; 1 unverifiable book dropped) + 45 official, court, treaty and labelled-claim texts; 54 quoted spans string-checked, 0 misses |
+| Fast-moving stats carry [Revision] tag | n/a | n/a | PASS (23 tags) | PASS (28 tags) | PASS (15 tags; re-verified at build) | PASS (27 tagged pole stats; re-verified at build) | PASS (7 tagged pole stats; re-verified at build) | PASS (14 [Revision] tags; re-verified at build) | PASS (18 [Revision] tags; re-verified at build) | PASS (10 [Revision] tags; re-verified at build) | PASS (12 [Revision] tags; re-verified at build, with published critiques) | PASS (3 [Revision] tags; re-verified at build) | PASS (7 tagged pole stats; re-verified at build) | PASS (12 tagged pole stats; re-verified at build) | PASS (42 [Revision] tags; re-verified at build) | PASS (52 [Revision] tags; re-verified at build) | PASS (28 [Revision] tags; re-verified at build) | PASS (24 [Revision] tags; re-verified at build) | PASS (30 [Revision] tags; re-verified at build) | PASS (13 [Revision] tags; re-verified at build) |
+| No invented statistic | PASS (all re-verified; 3 corrected) | PASS | PASS | PASS (28 source entries checked online) | PASS (22 source entries checked online) | PASS (32 source entries checked online) | PASS (36 source entries checked online) | PASS (29 source entries checked online) | PASS (29 source entries checked online) | PASS (26 source entries checked online) | PASS (28 source entries checked online) | PASS (28 PhilPapers stat lines + 14 other sources checked online; 3 corrected to abstracts) | PASS (7 statistical + 10 official/primary source entries checked online; 1 corrected to source wording) | PASS (17 statistical + 6 fast-moving + 11 official/primary source entries checked online; 3 corrected to source wording) | PASS (14 stat lines + 31 W sources checked online; Pew Orthodox-Lent and Yom Kippur figures dropped, not fetchable) | PASS (6 study stat lines checked against abstracts, 1 corrected to exact wording; USA Dance, British Dance Council and Sport England figures dropped, not fetchable) | PASS (14 stat lines checked against fetched pages and abstracts; Wizards' 2020 diversity page, its AI FAQ, the AL Organizer's Guide and market-size figures dropped, not fetchable) | PASS (30 stat lines checked against fetched pages and abstracts; EPI CEO pay, OECD pension ages and the Frey–Osborne jobs-at-risk share dropped as not fetchable or not in the verified text) | PASS (28 stat lines checked against fetched pages and abstracts; eSafety follow-up count, CCW conference number, Access Now shutdown count and EU Council CSAM status dropped as summary-only or not fetchable) | PASS (4 stat lines, all from fetched primary texts; summary-only figures dropped) |
+| Research size (13 KB – 5 MB) | PASS (50,218 B) | PASS (47,050 B) | PASS (71,474 B) | PASS (62,530 B after Starlink fix) | PASS (73,871 B) | PASS (66,923 B) | PASS (71,285 B) | PASS (65,371 B) | PASS (85,146 B) | PASS (85,576 B) | PASS (81,343 B) | PASS (98,437 B) | PASS (107,288 B) | PASS (121,472 B) | PASS (89,366 B) | PASS (108,828 B) | PASS (100,513 B) | PASS (88,171 B) | PASS (110,943 B) | PASS (82,431 B) |
+| Unheld poles named in §5 | PASS (9) | PASS (6) | PASS (4) | PASS (4) | PASS (1) | PASS (1) | PASS (1) | PASS (0) | PASS (0) | PASS (0) | PASS (0) | PASS (2) | PASS (0) | PASS (0) | PASS (0) | PASS (0) | PASS (0) | PASS (0) | PASS (1) | PASS (0) |
+| ≥1 institutional archetype | n/a | n/a | PASS (2) | PASS (2) | PASS (3) | PASS (5) | PASS (3) | PASS (3) | PASS (4) | PASS (4) | PASS (4) | PASS (3) | PASS (4) | PASS (4) | PASS (6) | PASS (5) | PASS (3) | PASS (3) | PASS (5) | PASS (7) |
+| Null topic `archetype` listed in §5 (allowed) | — | — | 7 | 10 | 3 | 4 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Scribe indaba; no debate/dialectic/winner | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS (salon) | PASS (round-table) | PASS (round-table) | PASS (round-table) | PASS (round-table) | PASS (round-table) | PASS (story; activity skin) | PASS (story; activity skin) | PASS (story; activity skin) | PASS (discussion) | PASS (discussion) | PASS (discussion) |
+| Filenames exact | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+
+Openness tables: chem 420, theori 462, quanta 504, experi 546, simul 588, matter 630, praxi 630, bio 630, aesth 798, lingua 714, nous 714, philos 810, dharma 840, fores 1008 rows (`research/<prefix>-openness.csv`).
+
+**Central-holder spread (topics per central archetype):** Simul max 8 (Research Software Engineer); Matter max 3 (nine archetypes at 3, five at 2, one at 1; 4 null); Praxi max 3 (eleven at 3, two at 2, two at 1; 3 null); Bio max 3 (eleven at 3, three at 2, one at 1; 2 null); Aesth max 3 (eight at 3, seven at 2, four at 1; 0 null); Lingua max 3 (nine at 3, seven at 2, one at 1; 0 null); Nous max 3 (eight at 3, nine at 2; 0 null); Philos max 3 (nine at 3, nine at 2; 0 null); Dharma max 3 (seven at 3, eight at 2, five at 1; 0 null); Fores max 3 (four at 3, ten at 2, ten at 1; 0 null); Fast max 3 (one at 3, fourteen at 2, eleven at 1; 0 null). Dance max 3 (five at 3, eight at 2, eleven at 1, three at 0; 0 null). Quest max 3 (four at 3, nine at 2, fourteen at 1; 0 null). Voca max 3 (two at 3, thirteen at 2, twelve at 1; 0 null). Tech max 3 (two at 3, ten at 2, eighteen at 1; 0 null).
+
+
+**Builder fix (2026-12-01):** `tools/build.py` now XML-escapes archetype names in emblem `<title>` elements (`xml.sax.saxutils.escape`). All six earlier skins were rebuilt after the change: skin JSON and emblem files byte-identical to before; all validators 0 FAIL. A test title containing `&` and `<` parses.
+
+**Re-validation after Fores (2026-12-02):** all 14 skins (chem, theori, quanta, experi, simul, matter, praxi, bio, aesth, lingua, nous, philos, dharma, fores) rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN in every skin (22 PASS each; chem and theori 21, as they have no Key-results check).
+
+**Re-validation after Fast (2026-12-02):** all 15 skins rebuilt and validated after the activity-mode tool change: 0 FAIL, 0 WARN (22 PASS each; chem and theori 21; fast 23, with the extra activity-skin story check). Stance-skin code paths are untouched: the activity mode is gated by `META["shape"]=="activity"`.
+
+**Re-validation after Dance (2026-12-02):** all 16 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (22 PASS each; chem and theori 21; fast and dance 23, with the activity-skin story check). No tool code changed for Dance.
+
+**Re-validation after Quest (2026-12-02):** all 17 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (22 PASS each; chem and theori 21; fast, dance and quest 23, with the activity-skin story check). No tool code changed for Quest.
+
+**Re-validation after Voca (2026-12-02):** all 18 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (chem and theori 21 PASS; quanta to fores and voca 22; fast, dance and quest 23). No tool code changed for Voca.
+
+**Re-validation after Tech (2026-12-02):** all 19 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (chem and theori 21 PASS; quanta to fores, voca and tech 22; fast, dance and quest 23). No tool code changed for Tech.
+
+**Re-validation after Polis (2026-12-02):** all 20 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (chem and theori 21 PASS; quanta to fores, voca, tech and polis 22; fast, dance and quest 23). Polis openness table: 1,540 rows. Polis central-holder spread: max 3 (five archetypes at 3, five at 2, nineteen at 1; six with none); 0 null topics; 0 unheld poles.

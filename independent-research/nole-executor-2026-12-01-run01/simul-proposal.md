@@ -1,0 +1,8 @@
+# Simul (simulcapades) — proposal and build record
+
+- **Stance:** physics seen from the terminal and the machine room — disputes over trusting simulations, first-principles computing at scale, machine learning in simulation, big climate/plasma/cosmology codes, research software and hardware, and the institutions around computing, mapped evenly without assuming simulation is superior or inferior to measurement or theory.
+- **Boundaries:** Simul owns simulation/computation as methods. Experi = measurement; Quanta = theory content; Praxi = applied mathematics as such; Matter (next) = materials and condensed-matter claims incl. DFT of specific materials.
+- **Categories (6) / topics (42):** Trusting Simulations (8), First Principles at Scale (6), Machine Learning in Simulation (7), Climate, Plasma and the Cosmos (7), Software, Hardware and Energy (7), Institutions and Policy (7). Widgets: 39 sliders, 3 triangles (g-2; quantum advantage; languages).
+- **Archetypes (14):** Lattice QCD Theorist; Data-Driven Hadronic Phenomenologist; Climate Modeller; ML-for-Science Researcher; Quantum Simulation Researcher; Tensor-Network Classicist; Cosmological Simulator; Fusion Plasma Code Developer; Research Software Engineer; Philosopher of Simulation; Supercomputing Centre Director (institutional); Weapons-Lab Simulation Scientist (institutional); Sceptical Experimentalist; Government Science Adviser (institutional).
+- **Experi carry-over:** *Still a hint* held (Data-Driven Phenomenologist, 85, §3.9). *Linear*, *Secondary*, *Reinforce concepts* not carried (no computational counterpart).
+- **Outcome:** 0 FAIL; 1 unheld pole (*Unfit*, Climate Models for Policy); 3 null-archetype topics; 15 [Revision] tags; 21 Key-results citations spot-checked (all confirmed).

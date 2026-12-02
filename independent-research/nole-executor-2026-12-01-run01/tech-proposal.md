@@ -1,0 +1,24 @@
+# Tech (techcapades): proposal and build record
+
+- **Kind:** stance skin with the advocacy/receptivity shape and an openness CSV. The meter is *conviction*. Scribe and sceneSetter are "discussion".
+- **Stance:** the arguments about technology and digital life, seen from the lab, the start-up, the platform policy team, the courtroom, the regulator's desk, the classroom, the kitchen table and the repair bench.
+  - Laws, regulators, courts, standards bodies, international bodies and the Vatican are quoted in their own words.
+  - Conflicting official texts are given side by side (EU AI Act vs US executive orders; lawful access vs encryption).
+  - Company, organisation and press claims are labelled.
+  - Sensitive topics (12) are framed from each side's own wording.
+- **Boundaries:** Voca keeps AI and work; Nous keeps AI minds, companions and neurotech; Lingua, Aesth, Theori and Quest keep their AI topics; Praxi keeps cryptography and privacy as statistics; Polis keeps elections, hate-speech law and macro policy.
+- **Categories (7) / topics (44):** AI Rules and Risks (7); Privacy and Data (7); Platforms and Speech (7); Children, Screens and Wellbeing (7); Truth, Fakes and Elections (5); The Digital State and Security (6); Living with Machines (5). Widgets: 23 sliders and 21 triangles.
+- **Archetypes (30; 5 institutional):**
+  - AI: AI Safety Researcher; AI Ethics Researcher; Accelerationist Founder; Open-Source AI Developer; Frontier Lab Policy Lead.
+  - Rights and security: Civil Liberties Lawyer; Privacy Campaigner; Police Digital Lead; Security Cryptographer; National Security Official.
+  - Children: Smartphone-Free Parent; Developmental Psychologist; Head Teacher; Teen Online-Rights Advocate.
+  - Platforms and truth: Free-Speech Platform Founder; Trust and Safety Lead; Fact-Checker; Computational Social Scientist; Small-Business Marketer; Antitrust Scholar.
+  - Daily life: Independent Repair Technician; Data-Centre Climate Campaigner; Digital Inclusion Librarian; Bitcoin Advocate; Catholic Technology Ethicist.
+  - Institutional: EU Digital Policy Officer; US Federal Technology Official; UK Online Safety Official; Australian eSafety Official; ICRC Weapons Adviser.
+- **Central-holder spread:** at most 3 central topics per archetype (2 at 3, 10 at 2, 18 at 1). 0 null topics; 1 unheld pole (*Use it freely*, police facial recognition), named in §5.
+- **Citations:**
+  - 47 registry works: 45 verified by machine, 2 by hand.
+  - 58 fetched official, court, standards, church, press and labelled-claim texts; 114 quoted spans string-checked (0 misses).
+  - 30 [Revision] tags.
+  - 81 of 109 poles have no reliable statistic; 15 poles have no key text that states them.
+- **Outputs:** skins/techcapades.json (380,149 B); research/tech-research.md (110,943 B); research/tech-openness.csv (1,320 rows); research/tech-validation-output.txt (22 PASS, 0 FAIL); 30 emblems.

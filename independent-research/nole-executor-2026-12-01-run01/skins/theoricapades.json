@@ -1,0 +1,7442 @@
+{
+ "name": "Theoricapades",
+ "skin": "theoricapades",
+ "domain": "pure and theoretical mathematics — its nature, foundations, proofs and practice",
+ "meter": "conviction",
+ "about": "A map of the live disagreements in pure mathematics: what mathematical objects are, which foundations and axioms to accept, what a proof is for, how mathematics is best done, what machines change, how the profession should run, and how mathematics should be learned. Rate your conviction and meet people who see mathematics differently.",
+ "categories": [
+  {
+   "id": "cat-nature",
+   "name": "What Mathematics Is",
+   "topics": [
+    {
+     "id": "thr0001",
+     "name": "Existence of Mathematical Objects",
+     "question": "Do numbers, sets and functions exist, and if so, what are they?",
+     "poles": [
+      {
+       "key": "platonism",
+       "label": "Platonism (abstract objects really exist)"
+      },
+      {
+       "key": "nominalism",
+       "label": "Nominalism (there are no abstract objects)"
+      },
+      {
+       "key": "structuralism",
+       "label": "Structuralism (mathematics is about structures)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do numbers, sets and functions exist, and if so, what are they?",
+      "poles": [
+       {
+        "label": "Platonism",
+        "text": "Mathematical objects exist independently of us, outside space and time."
+       },
+       {
+        "label": "Nominalism",
+        "text": "Talk of numbers is useful fiction or shorthand; nothing abstract exists."
+       },
+       {
+        "label": "Structuralism",
+        "text": "Mathematics studies patterns and positions in structures, not individual objects."
+       }
+      ]
+     },
+     "glyph": "M9 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M15 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+     "glyphLabel": "venn icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "theori-research.md §3.1",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/math",
+       "url": "https://www.reddit.com/r/math/"
+      }
+     ],
+     "archetype": "thr-platonist"
+    },
+    {
+     "id": "thr0002",
+     "name": "Discovered or Invented",
+     "question": "Is mathematics discovered or invented?",
+     "poles": [
+      {
+       "key": "discovered",
+       "label": "Discovered (we find what is already there)"
+      },
+      {
+       "key": "invented",
+       "label": "Invented (we build it)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics discovered or invented?",
+      "poles": [
+       {
+        "label": "Discovered",
+        "text": "Theorems are found, not made; primes were infinite before anyone proved it."
+       },
+       {
+        "label": "Invented",
+        "text": "Mathematics is a human creation: we choose definitions and axioms, then explore them."
+       }
+      ]
+     },
+     "glyph": "M12 3v3M12 6l-6 15M12 6l6 15M8 15h8",
+     "glyphLabel": "compass icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.2",
+     "archetype": "thr-platonist"
+    },
+    {
+     "id": "thr0003",
+     "name": "Truth beyond Proof",
+     "question": "Can a mathematical statement be true even if it can never be proved?",
+     "poles": [
+      {
+       "key": "truth-outruns-proof",
+       "label": "Truth outruns proof (some truths are unprovable)"
+      },
+      {
+       "key": "truth-is-proof",
+       "label": "Truth is proof (true means provable)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Can a mathematical statement be true even if it can never be proved?",
+      "poles": [
+       {
+        "label": "Truth outruns proof",
+        "text": "There are true statements no fixed system can prove; truth is more than provability."
+       },
+       {
+        "label": "Truth is proof",
+        "text": "To call a statement true just is to have, or be able to have, a proof of it."
+       }
+      ]
+     },
+     "glyph": "M8 8a4 4 0 1 1 6 3c-1 1-2 2-2 4M12 19v1",
+     "glyphLabel": "question icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.3",
+     "archetype": "thr-platonist"
+    },
+    {
+     "id": "thr0004",
+     "name": "Actual Infinity",
+     "question": "Are completed infinite totalities legitimate mathematical objects?",
+     "poles": [
+      {
+       "key": "actual-infinity",
+       "label": "Actual infinity (completed infinities are fine)"
+      },
+      {
+       "key": "potential-only",
+       "label": "Potential infinity only (endless but never complete)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are completed infinite totalities legitimate mathematical objects?",
+      "poles": [
+       {
+        "label": "Actual infinity",
+        "text": "The set of all natural numbers exists as a whole, and infinities come in sizes."
+       },
+       {
+        "label": "Potential infinity only",
+        "text": "Infinity is a process that never ends, not a finished object."
+       }
+      ]
+     },
+     "glyph": "M12 12c-2-3-6-4-8-2s0 6 3 5 3-2 5-3 3-4 6-5 5 3 3 5-6 1-8-2",
+     "glyphLabel": "infinity icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.4",
+     "archetype": "thr-finitist"
+    },
+    {
+     "id": "thr0005",
+     "name": "Effectiveness in Science",
+     "question": "Is mathematics' success in describing nature a deep mystery?",
+     "poles": [
+      {
+       "key": "deep-mystery",
+       "label": "Deep mystery (it is unreasonably effective)"
+      },
+      {
+       "key": "explicable",
+       "label": "Explicable (we build mathematics to fit)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics' success in describing nature a deep mystery?",
+      "poles": [
+       {
+        "label": "Deep mystery",
+        "text": "Mathematics developed for its own sake keeps fitting the physical world; that needs explaining."
+       },
+       {
+        "label": "Explicable",
+        "text": "Mathematics is effective because we select the parts that work and build them from experience."
+       }
+      ]
+     },
+     "glyph": "M12 12m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M3 12c0-3 4-5 9-5s9 2 9 5-4 5-9 5-9-2-9-5z",
+     "glyphLabel": "atom icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.5",
+     "archetype": "thr-pragmatist"
+    },
+    {
+     "id": "thr0006",
+     "name": "Universality of Mathematics",
+     "question": "Would any intelligent beings arrive at the same mathematics?",
+     "poles": [
+      {
+       "key": "universal",
+       "label": "Universal (any mind would find it)"
+      },
+      {
+       "key": "human-contingent",
+       "label": "Human-contingent (shaped by our minds)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Would any intelligent beings arrive at the same mathematics?",
+      "poles": [
+       {
+        "label": "Universal",
+        "text": "Arithmetic and geometry would be shared by any intelligence; that is why we send primes into space."
+       },
+       {
+        "label": "Human-contingent",
+        "text": "Our mathematics reflects human perception, language and needs; others could do it differently."
+       }
+      ]
+     },
+     "glyph": "M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5 9.4 9z",
+     "glyphLabel": "star icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.6",
+     "archetype": "thr-platonist"
+    },
+    {
+     "id": "thr0007",
+     "name": "What Mathematics Most Resembles",
+     "question": "Is mathematics closest to a science, an art, or a language?",
+     "poles": [
+      {
+       "key": "science",
+       "label": "A science (it finds truths)"
+      },
+      {
+       "key": "art",
+       "label": "An art (it creates beauty)"
+      },
+      {
+       "key": "language",
+       "label": "A language (it is a way to express)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics closest to a science, an art, or a language?",
+      "poles": [
+       {
+        "label": "A science",
+        "text": "Mathematics is a science of necessary truths, with its own evidence and discoveries."
+       },
+       {
+        "label": "An art",
+        "text": "Mathematics is a creative art; its value lies in beauty and depth."
+       },
+       {
+        "label": "A language",
+        "text": "Mathematics is a precise language for describing structure and reasoning."
+       }
+      ]
+     },
+     "glyph": "M4 5h7v14H4zM13 5h7v14h-7z",
+     "glyphLabel": "book icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "theori-research.md §3.7",
+     "archetype": "thr-aesthete"
+    }
+   ]
+  },
+  {
+   "id": "cat-foundations",
+   "name": "Foundations and Axioms",
+   "topics": [
+    {
+     "id": "thr0008",
+     "name": "Foundational Framework",
+     "question": "Which framework should be the foundation of mathematics?",
+     "poles": [
+      {
+       "key": "set-theory",
+       "label": "Set theory (ZFC)"
+      },
+      {
+       "key": "type-theory",
+       "label": "Type theory (including univalent foundations)"
+      },
+      {
+       "key": "category-theory",
+       "label": "Category theory (structures and maps)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Which framework should be the foundation of mathematics?",
+      "poles": [
+       {
+        "label": "Set theory",
+        "text": "Everything can be built from sets; ZFC is the established, well-understood foundation."
+       },
+       {
+        "label": "Type theory",
+        "text": "Types and constructions should be primitive; they suit computers and mathematical meaning."
+       },
+       {
+        "label": "Category theory",
+        "text": "Mathematics is best founded on objects and the maps between them."
+       }
+      ]
+     },
+     "glyph": "M7 4l10 16M12 11l-5 9",
+     "glyphLabel": "lambda icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "theori-research.md §3.8",
+     "archetype": "thr-structuralist"
+    },
+    {
+     "id": "thr0009",
+     "name": "Law of Excluded Middle",
+     "question": "Should mathematics accept that every statement is either true or false?",
+     "poles": [
+      {
+       "key": "classical",
+       "label": "Classical (excluded middle holds)"
+      },
+      {
+       "key": "constructive",
+       "label": "Constructive (existence needs a construction)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should mathematics accept that every statement is either true or false?",
+      "poles": [
+       {
+        "label": "Classical",
+        "text": "Every statement is true or false; proof by contradiction of existence is valid."
+       },
+       {
+        "label": "Constructive",
+        "text": "To prove something exists you must show how to find it."
+       }
+      ]
+     },
+     "glyph": "M12 3v7M12 10l-7 10M12 10l7 10",
+     "glyphLabel": "split icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.9",
+     "archetype": "thr-constructivist"
+    },
+    {
+     "id": "thr0010",
+     "name": "Axiom of Choice",
+     "question": "Should the axiom of choice be accepted without restriction?",
+     "poles": [
+      {
+       "key": "accept-choice",
+       "label": "Accept (it is true and needed)"
+      },
+      {
+       "key": "restrict-choice",
+       "label": "Restrict (use with caution or avoid)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should the axiom of choice be accepted without restriction?",
+      "poles": [
+       {
+        "label": "Accept",
+        "text": "Choice is intuitively true and indispensable for analysis and algebra."
+       },
+       {
+        "label": "Restrict",
+        "text": "Choice should be avoided or weakened; its consequences show it is not obvious."
+       }
+      ]
+     },
+     "glyph": "M7 12V6a1 1 0 0 1 2 0v5M9 11V4a1 1 0 0 1 2 0v7M11 11V5a1 1 0 0 1 2 0v7M13 12V7a1 1 0 0 1 2 0v7c0 4-3 6-6 6s-5-3-5-6",
+     "glyphLabel": "hand icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.10",
+     "archetype": "thr-constructivist"
+    },
+    {
+     "id": "thr0011",
+     "name": "Continuum Hypothesis",
+     "question": "Does the continuum hypothesis have a determinate answer?",
+     "poles": [
+      {
+       "key": "determinate-answer",
+       "label": "Determinate (there is a fact)"
+      },
+      {
+       "key": "multiverse-no-fact",
+       "label": "Multiverse (no single answer)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Does the continuum hypothesis have a determinate answer?",
+      "poles": [
+       {
+        "label": "Determinate",
+        "text": "CH is true or false; new well-justified axioms will settle it."
+       },
+       {
+        "label": "Multiverse",
+        "text": "There are many universes of sets; CH holds in some and fails in others."
+       }
+      ]
+     },
+     "glyph": "M12 12c-2-3-6-4-8-2s0 6 3 5 3-2 5-3 3-4 6-5 5 3 3 5-6 1-8-2",
+     "glyphLabel": "infinity icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.11",
+     "archetype": "thr-platonist"
+    },
+    {
+     "id": "thr0012",
+     "name": "Large Cardinals",
+     "question": "Are large cardinal axioms justified?",
+     "poles": [
+      {
+       "key": "justified",
+       "label": "Justified (they extend the truth)"
+      },
+      {
+       "key": "unjustified",
+       "label": "Unjustified (speculative extras)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are large cardinal axioms justified?",
+      "poles": [
+       {
+        "label": "Justified",
+        "text": "Large cardinals are natural, form a well-ordered hierarchy and have fruitful consequences."
+       },
+       {
+        "label": "Unjustified",
+        "text": "Large cardinals go beyond any intuition and risk inconsistency."
+       }
+      ]
+     },
+     "glyph": "M8 21h8M9 21V9h6v12M10 9V5h4v4",
+     "glyphLabel": "tower icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.12",
+     "archetype": "thr-finitist"
+    },
+    {
+     "id": "thr0013",
+     "name": "Do Foundations Matter?",
+     "question": "Does the choice of foundations matter to everyday mathematics?",
+     "poles": [
+      {
+       "key": "foundations-essential",
+       "label": "Essential (foundations guarantee rigour)"
+      },
+      {
+       "key": "practice-autonomous",
+       "label": "Autonomous (practice stands on its own)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Does the choice of foundations matter to everyday mathematics?",
+      "poles": [
+       {
+        "label": "Essential",
+        "text": "Foundations are what make mathematics rigorous and coherent."
+       },
+       {
+        "label": "Autonomous",
+        "text": "Working mathematics does not depend on which foundation sits beneath it."
+       }
+      ]
+     },
+     "glyph": "M12 4l9 4-9 4-9-4zM3 12l9 4 9-4M3 16l9 4 9-4",
+     "glyphLabel": "layers icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.13",
+     "archetype": "thr-constructivist"
+    },
+    {
+     "id": "thr0014",
+     "name": "Consistency of Foundations",
+     "question": "Should mathematicians be confident that their foundations are consistent?",
+     "poles": [
+      {
+       "key": "confident-consistent",
+       "label": "Confident (no real doubt)"
+      },
+      {
+       "key": "genuinely-open",
+       "label": "Open (a real possibility of contradiction)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should mathematicians be confident that their foundations are consistent?",
+      "poles": [
+       {
+        "label": "Confident",
+        "text": "Decades of use without contradiction give strong evidence of consistency."
+       },
+       {
+        "label": "Open",
+        "text": "Consistency is unproven and should be treated as an open question."
+       }
+      ]
+     },
+     "glyph": "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z",
+     "glyphLabel": "shield icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.14",
+     "archetype": "thr-finitist"
+    }
+   ]
+  },
+  {
+   "id": "cat-proof",
+   "name": "Proof and Knowledge",
+   "topics": [
+    {
+     "id": "thr0015",
+     "name": "Purpose of Proof",
+     "question": "Is the main point of a proof certainty or understanding?",
+     "poles": [
+      {
+       "key": "certainty",
+       "label": "Certainty (proof settles truth)"
+      },
+      {
+       "key": "understanding",
+       "label": "Understanding (proof explains why)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is the main point of a proof certainty or understanding?",
+      "poles": [
+       {
+        "label": "Certainty",
+        "text": "A proof's job is to establish beyond doubt that a statement is true."
+       },
+       {
+        "label": "Understanding",
+        "text": "Proofs matter mainly because they explain and give insight."
+       }
+      ]
+     },
+     "glyph": "M6 6h12v12H6z",
+     "glyphLabel": "qed icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.15",
+     "archetype": "thr-formalist"
+    },
+    {
+     "id": "thr0016",
+     "name": "Computer-Assisted Proofs",
+     "question": "Are proofs that depend on computer calculation fully legitimate?",
+     "poles": [
+      {
+       "key": "fully-legitimate",
+       "label": "Fully legitimate (a proof is a proof)"
+      },
+      {
+       "key": "second-class",
+       "label": "Second-class (not surveyable)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are proofs that depend on computer calculation fully legitimate?",
+      "poles": [
+       {
+        "label": "Fully legitimate",
+        "text": "Computer-checked steps are as reliable as human ones, often more."
+       },
+       {
+        "label": "Second-class",
+        "text": "A proof no human can survey lacks something essential."
+       }
+      ]
+     },
+     "glyph": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4",
+     "glyphLabel": "chip icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.16",
+     "archetype": "thr-ai-optimist"
+    },
+    {
+     "id": "thr0017",
+     "name": "Formal Verification",
+     "question": "Should formal, machine-checked proof become the standard?",
+     "poles": [
+      {
+       "key": "future-standard",
+       "label": "Future standard (every proof checked)"
+      },
+      {
+       "key": "niche-tool",
+       "label": "Niche tool (useful, not required)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should formal, machine-checked proof become the standard?",
+      "poles": [
+       {
+        "label": "Future standard",
+        "text": "Formally verified proofs should become normal, especially for complex results."
+       },
+       {
+        "label": "Niche tool",
+        "text": "Formal proof is valuable for special cases, but human proof remains the norm."
+       }
+      ]
+     },
+     "glyph": "M4 12l5 5L20 6",
+     "glyphLabel": "check icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.17",
+     "archetype": "thr-formalizer"
+    },
+    {
+     "id": "thr0018",
+     "name": "Experimental Evidence",
+     "question": "Can numerical and computational evidence give mathematical knowledge without proof?",
+     "poles": [
+      {
+       "key": "counts-as-evidence",
+       "label": "Counts (evidence is evidence)"
+      },
+      {
+       "key": "proof-only",
+       "label": "Proof only (evidence is not knowledge)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Can numerical and computational evidence give mathematical knowledge without proof?",
+      "poles": [
+       {
+        "label": "Counts",
+        "text": "Massive verification gives rational confidence, even knowledge, short of proof."
+       },
+       {
+        "label": "Proof only",
+        "text": "Without proof we know nothing; patterns can fail at huge numbers."
+       }
+      ]
+     },
+     "glyph": "M5 12h.1M9 12h.1M13 12h.1M17 12h.1M21 12h.1",
+     "glyphLabel": "dots icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.18",
+     "archetype": "thr-ai-optimist"
+    },
+    {
+     "id": "thr0019",
+     "name": "Rigor and Speculation",
+     "question": "Should speculative, unproven mathematics be welcomed?",
+     "poles": [
+      {
+       "key": "rigor-first",
+       "label": "Rigor first (prove before claiming)"
+      },
+      {
+       "key": "speculation-welcome",
+       "label": "Speculation welcome (ideas lead)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should speculative, unproven mathematics be welcomed?",
+      "poles": [
+       {
+        "label": "Rigor first",
+        "text": "Unproven claims damage the field; rigour must come first."
+       },
+       {
+        "label": "Speculation welcome",
+        "text": "Heuristic and physics-inspired ideas push mathematics forward."
+       }
+      ]
+     },
+     "glyph": "M12 3v18M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z",
+     "glyphLabel": "scale icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.19",
+     "archetype": "thr-formalist"
+    },
+    {
+     "id": "thr0020",
+     "name": "When Is a Proof Accepted",
+     "question": "What makes the community accept a claimed proof?",
+     "poles": [
+      {
+       "key": "expert-understanding",
+       "label": "Expert understanding (others grasp it)"
+      },
+      {
+       "key": "formal-check",
+       "label": "Formal check (a machine confirms it)"
+      },
+      {
+       "key": "journal-refereeing",
+       "label": "Refereed publication (the journal process)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What makes the community accept a claimed proof?",
+      "poles": [
+       {
+        "label": "Expert understanding",
+        "text": "A proof is accepted when competent experts understand and agree with it."
+       },
+       {
+        "label": "Formal check",
+        "text": "A proof should be accepted when it is formally verified."
+       },
+       {
+        "label": "Refereed publication",
+        "text": "Peer-reviewed publication is the community's acceptance mechanism."
+       }
+      ]
+     },
+     "glyph": "M8 8a3 3 0 1 0 0.1 0M16 8a3 3 0 1 0 0.1 0M3 20c0-4 3-6 5-6s5 2 5 6M11 20c0-4 3-6 5-6s5 2 5 6",
+     "glyphLabel": "people icon",
+     "risk": false,
+     "widget": "triangle",
+     "source": "theori-research.md §3.20",
+     "archetype": "thr-formalizer"
+    },
+    {
+     "id": "thr0021",
+     "name": "Reliability of the Literature",
+     "question": "Is the published mathematical literature reliable?",
+     "poles": [
+      {
+       "key": "broadly-reliable",
+       "label": "Broadly reliable (errors are rare and fixable)"
+      },
+      {
+       "key": "error-prone",
+       "label": "Error-prone (more errors than admitted)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is the published mathematical literature reliable?",
+      "poles": [
+       {
+        "label": "Broadly reliable",
+        "text": "Serious errors in important results are rare and get caught."
+       },
+       {
+        "label": "Error-prone",
+        "text": "Many published proofs contain gaps or errors that go unnoticed."
+       }
+      ]
+     },
+     "glyph": "M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5M18 3v4h-4M6 21v-4h4",
+     "glyphLabel": "repeat icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.21",
+     "archetype": "thr-formalizer"
+    }
+   ]
+  },
+  {
+   "id": "cat-practice",
+   "name": "How Mathematics Is Done",
+   "topics": [
+    {
+     "id": "thr0022",
+     "name": "Pure versus Applied Worth",
+     "question": "Is pure mathematics valuable in itself, or through its uses?",
+     "poles": [
+      {
+       "key": "intrinsic-worth",
+       "label": "Intrinsic worth (valuable in itself)"
+      },
+      {
+       "key": "worth-through-use",
+       "label": "Worth through use (justified by applications)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is pure mathematics valuable in itself, or through its uses?",
+      "poles": [
+       {
+        "label": "Intrinsic worth",
+        "text": "Pure mathematics is worth pursuing for its own sake, like art or philosophy."
+       },
+       {
+        "label": "Worth through use",
+        "text": "Pure mathematics earns its support by what it eventually enables."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12h6",
+     "glyphLabel": "coin icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.22",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0023",
+     "name": "Beauty as a Guide",
+     "question": "Is mathematical beauty a guide to truth and importance?",
+     "poles": [
+      {
+       "key": "beauty-guides",
+       "label": "Beauty guides (it tracks depth)"
+      },
+      {
+       "key": "taste-only",
+       "label": "Taste only (subjective preference)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematical beauty a guide to truth and importance?",
+      "poles": [
+       {
+        "label": "Beauty guides",
+        "text": "Beautiful results and proofs are usually the deep and important ones."
+       },
+       {
+        "label": "Taste only",
+        "text": "Beauty is a matter of taste and fashion, not a guide to truth."
+       }
+      ]
+     },
+     "glyph": "M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5 9.4 9z",
+     "glyphLabel": "star icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.23",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0024",
+     "name": "Problem Solvers or Theory Builders",
+     "question": "Is mathematics advanced mainly by solving problems or building theories?",
+     "poles": [
+      {
+       "key": "problem-solving",
+       "label": "Problem solving (hard problems drive progress)"
+      },
+      {
+       "key": "theory-building",
+       "label": "Theory building (frameworks drive progress)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics advanced mainly by solving problems or building theories?",
+      "poles": [
+       {
+        "label": "Problem solving",
+        "text": "Solving difficult problems is the heart of mathematics."
+       },
+       {
+        "label": "Theory building",
+        "text": "Building general theories is what moves mathematics."
+       }
+      ]
+     },
+     "glyph": "M4 4h7v7H4zM13 13h7v7h-7zM11 7h2M7 11v2",
+     "glyphLabel": "puzzle icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.24",
+     "archetype": "thr-structuralist"
+    },
+    {
+     "id": "thr0025",
+     "name": "Abstraction",
+     "question": "Should mathematics favour high abstraction or concrete examples?",
+     "poles": [
+      {
+       "key": "rising-sea-abstraction",
+       "label": "Abstraction (let the sea rise)"
+      },
+      {
+       "key": "concrete-examples",
+       "label": "Concrete (examples first)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should mathematics favour high abstraction or concrete examples?",
+      "poles": [
+       {
+        "label": "Abstraction",
+        "text": "General frameworks make problems dissolve."
+       },
+       {
+        "label": "Concrete",
+        "text": "Mathematics should stay grounded in examples and calculation."
+       }
+      ]
+     },
+     "glyph": "M12 4l9 4-9 4-9-4zM3 12l9 4 9-4M3 16l9 4 9-4",
+     "glyphLabel": "layers icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.25",
+     "archetype": "thr-structuralist"
+    },
+    {
+     "id": "thr0026",
+     "name": "Lone or Collaborative",
+     "question": "Is mathematics best done by individuals or by collaborations?",
+     "poles": [
+      {
+       "key": "individual-insight",
+       "label": "Individual (deep insight is personal)"
+      },
+      {
+       "key": "collaboration",
+       "label": "Collaborative (mathematics is social)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics best done by individuals or by collaborations?",
+      "poles": [
+       {
+        "label": "Individual",
+        "text": "Breakthroughs come from individuals thinking deeply for long periods."
+       },
+       {
+        "label": "Collaborative",
+        "text": "Collaboration spreads ideas and speeds progress."
+       }
+      ]
+     },
+     "glyph": "M8 8a3 3 0 1 0 0.1 0M16 8a3 3 0 1 0 0.1 0M3 20c0-4 3-6 5-6s5 2 5 6M11 20c0-4 3-6 5-6s5 2 5 6",
+     "glyphLabel": "people icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.26",
+     "archetype": "thr-formalizer"
+    },
+    {
+     "id": "thr0027",
+     "name": "Peak Age",
+     "question": "Is mathematics a young person's game?",
+     "poles": [
+      {
+       "key": "young-peak",
+       "label": "Young peak (creativity peaks early)"
+      },
+      {
+       "key": "lifelong",
+       "label": "Lifelong (depth grows with age)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematics a young person's game?",
+      "poles": [
+       {
+        "label": "Young peak",
+        "text": "Mathematical creativity peaks young."
+       },
+       {
+        "label": "Lifelong",
+        "text": "Mathematicians can do major work throughout life."
+       }
+      ]
+     },
+     "glyph": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M12 7v5l3 3",
+     "glyphLabel": "clock icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.27",
+     "archetype": "thr-aesthete"
+    }
+   ]
+  },
+  {
+   "id": "cat-machines",
+   "name": "Machines and Mathematics",
+   "topics": [
+    {
+     "id": "thr0028",
+     "name": "AI Proving Theorems",
+     "question": "Will AI soon transform research mathematics?",
+     "poles": [
+      {
+       "key": "transformative-soon",
+       "label": "Transformative (a new era is close)"
+      },
+      {
+       "key": "tool-only",
+       "label": "Tool only (a helper, not a mathematician)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Will AI soon transform research mathematics?",
+      "poles": [
+       {
+        "label": "Transformative",
+        "text": "AI will soon prove significant new theorems and change research."
+       },
+       {
+        "label": "Tool only",
+        "text": "AI is a useful assistant, but research needs human ideas."
+       }
+      ]
+     },
+     "glyph": "M6 8h12v10H6zM9 12h1M14 12h1M12 4v4",
+     "glyphLabel": "robot icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.28",
+     "archetype": "thr-ai-optimist"
+    },
+    {
+     "id": "thr0029",
+     "name": "Proof without Understanding",
+     "question": "Is a verified machine proof enough if no human understands it?",
+     "poles": [
+      {
+       "key": "verified-is-enough",
+       "label": "Verified is enough (truth is established)"
+      },
+      {
+       "key": "understanding-required",
+       "label": "Understanding required (knowing why matters)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is a verified machine proof enough if no human understands it?",
+      "poles": [
+       {
+        "label": "Verified is enough",
+        "text": "If a proof is verified, the result is known, understood or not."
+       },
+       {
+        "label": "Understanding required",
+        "text": "Mathematics is human understanding; an opaque proof is not the goal."
+       }
+      ]
+     },
+     "glyph": "M2 12c3-5 7-7 10-7s7 2 10 7c-3 5-7 7-10 7s-7-2-10-7zM12 12m-2 0a2 2 0 1 0 4 0",
+     "glyphLabel": "eye icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.29",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0030",
+     "name": "Training for the AI Era",
+     "question": "What should mathematics training emphasise as machines improve?",
+     "poles": [
+      {
+       "key": "conceptual-core",
+       "label": "Conceptual core (deep ideas)"
+      },
+      {
+       "key": "formal-tools-skills",
+       "label": "Formal and tool skills (work with machines)"
+      }
+     ],
+     "hovertip": {
+      "issue": "What should mathematics training emphasise as machines improve?",
+      "poles": [
+       {
+        "label": "Conceptual core",
+        "text": "Train deep conceptual understanding that machines cannot replace."
+       },
+       {
+        "label": "Formal and tool skills",
+        "text": "Teach proof assistants and computational tools as core skills."
+       }
+      ]
+     },
+     "glyph": "M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5",
+     "glyphLabel": "school icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.30",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0031",
+     "name": "Credit for Machine Contributions",
+     "question": "How should AI's role in a result be credited?",
+     "poles": [
+      {
+       "key": "tools-not-credited",
+       "label": "Tools, not authors (credit humans)"
+      },
+      {
+       "key": "acknowledge-contribution",
+       "label": "Acknowledge contribution (be transparent)"
+      }
+     ],
+     "hovertip": {
+      "issue": "How should AI's role in a result be credited?",
+      "poles": [
+       {
+        "label": "Tools, not authors",
+        "text": "AI is a tool like a computer algebra system; humans get credit."
+       },
+       {
+        "label": "Acknowledge contribution",
+        "text": "Significant AI contributions should be clearly disclosed and acknowledged."
+       }
+      ]
+     },
+     "glyph": "M12 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M9 17l-2 5 5-2 5 2-2-5",
+     "glyphLabel": "seal icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.31",
+     "archetype": "thr-ai-optimist"
+    }
+   ]
+  },
+  {
+   "id": "cat-profession",
+   "name": "The Mathematical Profession",
+   "topics": [
+    {
+     "id": "thr0032",
+     "name": "Publishing",
+     "question": "Should mathematics move to free, community-run (diamond) open access?",
+     "poles": [
+      {
+       "key": "diamond-open",
+       "label": "Diamond open access (free to read and publish)"
+      },
+      {
+       "key": "traditional-journals",
+       "label": "Traditional journals (keep the system)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should mathematics move to free, community-run (diamond) open access?",
+      "poles": [
+       {
+        "label": "Diamond open access",
+        "text": "Journals should be free to read and publish, run by the community."
+       },
+       {
+        "label": "Traditional journals",
+        "text": "Established journals provide quality, prestige and stability."
+       }
+      ]
+     },
+     "glyph": "M4 5h7v14H4zM13 5h7v14h-7z",
+     "glyphLabel": "book icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.32",
+     "archetype": "thr-formalizer"
+    },
+    {
+     "id": "thr0033",
+     "name": "Fields Medal Age Limit",
+     "question": "Should the Fields Medal keep its under-40 age limit?",
+     "poles": [
+      {
+       "key": "keep-limit",
+       "label": "Keep (encourage the young)"
+      },
+      {
+       "key": "drop-limit",
+       "label": "Drop (honour work at any age)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should the Fields Medal keep its under-40 age limit?",
+      "poles": [
+       {
+        "label": "Keep",
+        "text": "The age limit honours early promise, as Fields intended."
+       },
+       {
+        "label": "Drop",
+        "text": "The limit excludes late bloomers and those with interrupted careers."
+       }
+      ]
+     },
+     "glyph": "M12 15m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M8 3l4 7 4-7",
+     "glyphLabel": "medal icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.33",
+     "archetype": null
+    },
+    {
+     "id": "thr0034",
+     "name": "Funding Basis",
+     "question": "Should pure mathematics be funded for curiosity or for impact?",
+     "poles": [
+      {
+       "key": "curiosity",
+       "label": "Curiosity (fund the best ideas)"
+      },
+      {
+       "key": "impact",
+       "label": "Impact (fund what helps)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should pure mathematics be funded for curiosity or for impact?",
+      "poles": [
+       {
+        "label": "Curiosity",
+        "text": "Fund the best mathematics regardless of applications."
+       },
+       {
+        "label": "Impact",
+        "text": "Public funds should favour work with likely benefits."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12h6",
+     "glyphLabel": "coin icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.34",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0035",
+     "name": "Military and Intelligence Work",
+     "question": "Should mathematicians work for military and intelligence agencies?",
+     "poles": [
+      {
+       "key": "acceptable-service",
+       "label": "Acceptable (public service)"
+      },
+      {
+       "key": "refuse",
+       "label": "Refuse (keep distance)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should mathematicians work for military and intelligence agencies?",
+      "poles": [
+       {
+        "label": "Acceptable",
+        "text": "Working for national security is legitimate public service."
+       },
+       {
+        "label": "Refuse",
+        "text": "Mathematicians should refuse to aid surveillance and weapons."
+       }
+      ]
+     },
+     "glyph": "M6 11h12v9H6zM8 11V8a4 4 0 0 1 8 0v3",
+     "glyphLabel": "lock icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.35",
+     "archetype": "thr-aesthete"
+    },
+    {
+     "id": "thr0036",
+     "name": "Gender Gap",
+     "question": "Why are women underrepresented in mathematics?",
+     "poles": [
+      {
+       "key": "structural-barriers",
+       "label": "Structural barriers (culture and bias)"
+      },
+      {
+       "key": "preferences-and-choices",
+       "label": "Preferences and choices (differing interests)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Why are women underrepresented in mathematics?",
+      "poles": [
+       {
+        "label": "Structural barriers",
+        "text": "Bias, culture and expectations of 'brilliance' keep women out."
+       },
+       {
+        "label": "Preferences and choices",
+        "text": "Differences reflect different preferences and life choices more than barriers."
+       }
+      ]
+     },
+     "glyph": "M9 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M15 12m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+     "glyphLabel": "venn icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.36",
+     "archetype": "thr-educator"
+    },
+    {
+     "id": "thr0037",
+     "name": "Ethical Responsibility",
+     "question": "Do mathematicians have special ethical responsibilities?",
+     "poles": [
+      {
+       "key": "duties-of-mathematicians",
+       "label": "Duties (mathematicians are responsible)"
+      },
+      {
+       "key": "neutral-knowledge",
+       "label": "Neutral (mathematics is neutral)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do mathematicians have special ethical responsibilities?",
+      "poles": [
+       {
+        "label": "Duties",
+        "text": "Mathematicians should consider and teach the ethics of their work."
+       },
+       {
+        "label": "Neutral",
+        "text": "Mathematics is neutral; ethics belongs to applications."
+       }
+      ]
+     },
+     "glyph": "M7 12V6a1 1 0 0 1 2 0v5M9 11V4a1 1 0 0 1 2 0v7M11 11V5a1 1 0 0 1 2 0v7M13 12V7a1 1 0 0 1 2 0v7c0 4-3 6-6 6s-5-3-5-6",
+     "glyphLabel": "hand icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.37",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "cat-learning",
+   "name": "Learning Mathematics",
+   "topics": [
+    {
+     "id": "thr0038",
+     "name": "Mathematical Talent",
+     "question": "Is mathematical ability mainly innate or developed?",
+     "poles": [
+      {
+       "key": "innate-ability",
+       "label": "Innate (talent matters most)"
+      },
+      {
+       "key": "developed-skill",
+       "label": "Developed (effort and teaching matter most)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is mathematical ability mainly innate or developed?",
+      "poles": [
+       {
+        "label": "Innate",
+        "text": "Some people are born with much greater mathematical ability."
+       },
+       {
+        "label": "Developed",
+        "text": "Mathematical ability is mainly built through practice and good teaching."
+       }
+      ]
+     },
+     "glyph": "M12 4c-4 0-7 3-7 7 0 3 2 5 4 6v3h6v-3c2-1 4-3 4-6 0-4-3-7-7-7zM12 4v13",
+     "glyphLabel": "brain icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.38",
+     "archetype": "thr-educator"
+    },
+    {
+     "id": "thr0039",
+     "name": "Proof in School",
+     "question": "Should school mathematics centre on proof and reasoning?",
+     "poles": [
+      {
+       "key": "proof-early",
+       "label": "Proof early (reasoning is mathematics)"
+      },
+      {
+       "key": "fluency-first",
+       "label": "Fluency first (skills then proof)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should school mathematics centre on proof and reasoning?",
+      "poles": [
+       {
+        "label": "Proof early",
+        "text": "Proof and reasoning should be at the core from early on."
+       },
+       {
+        "label": "Fluency first",
+        "text": "Students need fluent procedures before abstract proof."
+       }
+      ]
+     },
+     "glyph": "M6 6h12v12H6z",
+     "glyphLabel": "qed icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.39",
+     "archetype": "thr-formalist"
+    },
+    {
+     "id": "thr0040",
+     "name": "Calculators and Technology",
+     "question": "Should calculators and software be embraced in learning mathematics?",
+     "poles": [
+      {
+       "key": "embrace-tools",
+       "label": "Embrace (tools help learning)"
+      },
+      {
+       "key": "restrict-tools",
+       "label": "Restrict (build skills by hand)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Should calculators and software be embraced in learning mathematics?",
+      "poles": [
+       {
+        "label": "Embrace",
+        "text": "Calculators and software free students for deeper thinking."
+       },
+       {
+        "label": "Restrict",
+        "text": "Students should master computation by hand first."
+       }
+      ]
+     },
+     "glyph": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4",
+     "glyphLabel": "chip icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.40",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/learnmath",
+       "url": "https://www.reddit.com/r/learnmath/"
+      }
+     ],
+     "archetype": "thr-ai-optimist"
+    },
+    {
+     "id": "thr0041",
+     "name": "Competitions",
+     "question": "Are mathematics competitions good preparation for mathematics?",
+     "poles": [
+      {
+       "key": "valuable-training",
+       "label": "Valuable (they build talent)"
+      },
+      {
+       "key": "distorting",
+       "label": "Distorting (speed and tricks)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Are mathematics competitions good preparation for mathematics?",
+      "poles": [
+       {
+        "label": "Valuable",
+        "text": "Competitions identify and develop talent."
+       },
+       {
+        "label": "Distorting",
+        "text": "Competitions reward speed and tricks unlike research."
+       }
+      ]
+     },
+     "glyph": "M12 15m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M8 3l4 7 4-7",
+     "glyphLabel": "medal icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.41",
+     "archetype": "thr-problem-solver"
+    },
+    {
+     "id": "thr0042",
+     "name": "Mathematics Anxiety",
+     "question": "Is widespread fear of mathematics mainly caused by how it is taught?",
+     "poles": [
+      {
+       "key": "teaching-and-culture",
+       "label": "Teaching and culture (it is made)"
+      },
+      {
+       "key": "inherent-difficulty",
+       "label": "Inherent difficulty (it is hard)"
+      }
+     ],
+     "hovertip": {
+      "issue": "Is widespread fear of mathematics mainly caused by how it is taught?",
+      "poles": [
+       {
+        "label": "Teaching and culture",
+        "text": "Anxiety comes mainly from teaching methods and cultural attitudes."
+       },
+       {
+        "label": "Inherent difficulty",
+        "text": "Mathematics is genuinely hard; some anxiety is natural."
+       }
+      ]
+     },
+     "glyph": "M12 3l10 18H2zM12 10v5M12 17v1",
+     "glyphLabel": "warning icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "theori-research.md §3.42",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/learnmath",
+       "url": "https://www.reddit.com/r/learnmath/"
+      }
+     ],
+     "archetype": "thr-educator"
+    }
+   ]
+  }
+ ],
+ "samples": {
+  "thr-platonist": {
+   "name": "The Platonist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A realist in the tradition of Gödel who holds that mathematical objects exist and mathematicians discover truths about them.",
+   "skin": "theoricapades",
+   "stack": "The Platonist",
+   "stackKey": "thr-platonist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-platonist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Platonist",
+    "archetype": "The Platonist",
+    "aboutMe": "The primes were infinite before anyone counted them.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 90,
+       "nominalism": -70,
+       "structuralism": 10,
+       "intensity": 90
+      },
+      "receptivity": {
+       "platonism": 32,
+       "nominalism": -24,
+       "structuralism": 4,
+       "intensity": 32
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 90,
+       "invented": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "discovered": 32,
+       "invented": -21,
+       "intensity": 32
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 90,
+       "truth-is-proof": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "truth-outruns-proof": 32,
+       "truth-is-proof": -21,
+       "intensity": 32
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 85,
+       "potential-only": -50,
+       "intensity": 85
+      },
+      "receptivity": {
+       "actual-infinity": 34,
+       "potential-only": -20,
+       "intensity": 34
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 70,
+       "explicable": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "deep-mystery": 35,
+       "explicable": -10,
+       "intensity": 35
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 90,
+       "human-contingent": -40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "universal": 36,
+       "human-contingent": -16,
+       "intensity": 36
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 80,
+       "art": 20,
+       "language": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "science": 40,
+       "art": 10,
+       "language": -10,
+       "intensity": 40
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 80,
+       "type-theory": -10,
+       "category-theory": 10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "set-theory": 36,
+       "type-theory": -4,
+       "category-theory": 4,
+       "intensity": 36
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 85,
+       "constructive": -50,
+       "intensity": 85
+      },
+      "receptivity": {
+       "classical": 34,
+       "constructive": -20,
+       "intensity": 34
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 80,
+       "restrict-choice": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "accept-choice": 36,
+       "restrict-choice": -14,
+       "intensity": 36
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 90,
+       "multiverse-no-fact": -50,
+       "intensity": 90
+      },
+      "receptivity": {
+       "determinate-answer": 32,
+       "multiverse-no-fact": -18,
+       "intensity": 32
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 85,
+       "unjustified": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "justified": 38,
+       "unjustified": -14,
+       "intensity": 38
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 60,
+       "practice-autonomous": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "foundations-essential": 33,
+       "practice-autonomous": 16,
+       "intensity": 33
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 80,
+       "genuinely-open": 10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "confident-consistent": 40,
+       "genuinely-open": 5,
+       "intensity": 40
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 40,
+       "understanding": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "certainty": 24,
+       "understanding": 36,
+       "intensity": 36
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 30,
+       "second-class": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "fully-legitimate": 18,
+       "second-class": 18,
+       "intensity": 18
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 20,
+       "niche-tool": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "future-standard": 12,
+       "niche-tool": 24,
+       "intensity": 24
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 50,
+       "proof-only": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "counts-as-evidence": 30,
+       "proof-only": 24,
+       "intensity": 30
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 40,
+       "speculation-welcome": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rigor-first": 24,
+       "speculation-welcome": 30,
+       "intensity": 30
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 70,
+       "formal-check": 20,
+       "journal-refereeing": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "expert-understanding": 38,
+       "formal-check": 11,
+       "journal-refereeing": 16,
+       "intensity": 38
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 60,
+       "error-prone": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "broadly-reliable": 36,
+       "error-prone": 12,
+       "intensity": 36
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 85,
+       "worth-through-use": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "intrinsic-worth": 38,
+       "worth-through-use": -9,
+       "intensity": 38
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 80,
+       "taste-only": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "beauty-guides": 36,
+       "taste-only": -14,
+       "intensity": 36
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 30,
+       "theory-building": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "problem-solving": 18,
+       "theory-building": 36,
+       "intensity": 36
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 60,
+       "concrete-examples": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 36,
+       "concrete-examples": 18,
+       "intensity": 36
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 50,
+       "collaboration": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "individual-insight": 30,
+       "collaboration": 18,
+       "intensity": 30
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 30,
+       "lifelong": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "young-peak": 18,
+       "lifelong": 24,
+       "intensity": 24
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": -10,
+       "tool-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "transformative-soon": -6,
+       "tool-only": 33,
+       "intensity": 33
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": -40,
+       "understanding-required": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "verified-is-enough": -16,
+       "understanding-required": 34,
+       "intensity": 34
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 80,
+       "formal-tools-skills": -10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "conceptual-core": 40,
+       "formal-tools-skills": -5,
+       "intensity": 40
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 20,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 12,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 40,
+       "traditional-journals": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "diamond-open": 24,
+       "traditional-journals": 18,
+       "intensity": 24
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 30,
+       "drop-limit": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "keep-limit": 20,
+       "drop-limit": 20,
+       "intensity": 20
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 80,
+       "impact": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "curiosity": 40,
+       "impact": -10,
+       "intensity": 40
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 20,
+       "refuse": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 12,
+       "refuse": 24,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 30,
+       "neutral-knowledge": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 18,
+       "neutral-knowledge": 30,
+       "intensity": 30
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 50,
+       "developed-skill": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "innate-ability": 30,
+       "developed-skill": 24,
+       "intensity": 30
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 60,
+       "fluency-first": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "proof-early": 36,
+       "fluency-first": 18,
+       "intensity": 36
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": -10,
+       "restrict-tools": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "embrace-tools": -6,
+       "restrict-tools": 24,
+       "intensity": 24
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 50,
+       "distorting": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "valuable-training": 30,
+       "distorting": 12,
+       "intensity": 30
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 40,
+       "inherent-difficulty": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "teaching-and-culture": 24,
+       "inherent-difficulty": 24,
+       "intensity": 24
+      }
+     }
+    }
+   }
+  },
+  "thr-formalist": {
+   "name": "The Formalist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A Hilbert-style formalist who treats mathematics as the rigorous manipulation of formal systems and prizes consistency and proof.",
+   "skin": "theoricapades",
+   "stack": "The Formalist",
+   "stackKey": "thr-formalist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-formalist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Formalist",
+    "archetype": "The Formalist",
+    "aboutMe": "Show me the axioms and the derivation; the rest is commentary.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": -30,
+       "nominalism": 60,
+       "structuralism": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "platonism": -16,
+       "nominalism": 33,
+       "structuralism": 22,
+       "intensity": 33
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": -40,
+       "invented": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "discovered": -18,
+       "invented": 36,
+       "intensity": 36
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": -50,
+       "truth-is-proof": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "truth-outruns-proof": -22,
+       "truth-is-proof": 36,
+       "intensity": 36
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 60,
+       "potential-only": -10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "actual-infinity": 33,
+       "potential-only": -6,
+       "intensity": 33
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": -10,
+       "explicable": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "deep-mystery": -6,
+       "explicable": 33,
+       "intensity": 33
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 10,
+       "human-contingent": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "universal": 6,
+       "human-contingent": 30,
+       "intensity": 30
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 10,
+       "art": 20,
+       "language": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "science": 5,
+       "art": 10,
+       "language": 40,
+       "intensity": 40
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 80,
+       "type-theory": 30,
+       "category-theory": 10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "set-theory": 40,
+       "type-theory": 15,
+       "category-theory": 5,
+       "intensity": 40
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 80,
+       "constructive": -40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "classical": 36,
+       "constructive": -18,
+       "intensity": 36
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 75,
+       "restrict-choice": -20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "accept-choice": 38,
+       "restrict-choice": -10,
+       "intensity": 38
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": -20,
+       "multiverse-no-fact": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "determinate-answer": -10,
+       "multiverse-no-fact": 35,
+       "intensity": 35
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 40,
+       "unjustified": 20,
+       "intensity": 40
+      },
+      "receptivity": {
+       "justified": 24,
+       "unjustified": 12,
+       "intensity": 24
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 80,
+       "practice-autonomous": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "foundations-essential": 36,
+       "practice-autonomous": -14,
+       "intensity": 36
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 50,
+       "genuinely-open": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "confident-consistent": 28,
+       "genuinely-open": 22,
+       "intensity": 28
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 85,
+       "understanding": -10,
+       "intensity": 85
+      },
+      "receptivity": {
+       "certainty": 38,
+       "understanding": -4,
+       "intensity": 38
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 70,
+       "second-class": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "fully-legitimate": 38,
+       "second-class": -11,
+       "intensity": 38
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 70,
+       "niche-tool": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "future-standard": 38,
+       "niche-tool": -6,
+       "intensity": 38
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": -20,
+       "proof-only": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "counts-as-evidence": -9,
+       "proof-only": 36,
+       "intensity": 36
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 85,
+       "speculation-welcome": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "rigor-first": 34,
+       "speculation-welcome": -16,
+       "intensity": 34
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 30,
+       "formal-check": 75,
+       "journal-refereeing": 40,
+       "intensity": 75
+      },
+      "receptivity": {
+       "expert-understanding": 15,
+       "formal-check": 38,
+       "journal-refereeing": 20,
+       "intensity": 38
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 40,
+       "error-prone": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "broadly-reliable": 24,
+       "error-prone": 18,
+       "intensity": 24
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 50,
+       "worth-through-use": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "intrinsic-worth": 30,
+       "worth-through-use": 18,
+       "intensity": 30
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 20,
+       "taste-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "beauty-guides": 11,
+       "taste-only": 33,
+       "intensity": 33
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 40,
+       "theory-building": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "problem-solving": 26,
+       "theory-building": 26,
+       "intensity": 26
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 50,
+       "concrete-examples": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 30,
+       "concrete-examples": 18,
+       "intensity": 30
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 40,
+       "collaboration": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "individual-insight": 26,
+       "collaboration": 26,
+       "intensity": 26
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 30,
+       "lifelong": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "young-peak": 20,
+       "lifelong": 26,
+       "intensity": 26
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 40,
+       "tool-only": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "transformative-soon": 24,
+       "tool-only": 18,
+       "intensity": 24
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 70,
+       "understanding-required": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "verified-is-enough": 35,
+       "understanding-required": -5,
+       "intensity": 35
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 30,
+       "formal-tools-skills": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "conceptual-core": 16,
+       "formal-tools-skills": 33,
+       "intensity": 33
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 50,
+       "acknowledge-contribution": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "tools-not-credited": 30,
+       "acknowledge-contribution": 12,
+       "intensity": 30
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 40,
+       "traditional-journals": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "diamond-open": 24,
+       "traditional-journals": 18,
+       "intensity": 24
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 30,
+       "drop-limit": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "keep-limit": 20,
+       "drop-limit": 20,
+       "intensity": 20
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 60,
+       "impact": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "curiosity": 36,
+       "impact": 12,
+       "intensity": 36
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 30,
+       "refuse": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "acceptable-service": 18,
+       "refuse": 18,
+       "intensity": 18
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 30,
+       "preferences-and-choices": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 18,
+       "preferences-and-choices": 24,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 20,
+       "neutral-knowledge": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 11,
+       "neutral-knowledge": 33,
+       "intensity": 33
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 30,
+       "developed-skill": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "innate-ability": 18,
+       "developed-skill": 30,
+       "intensity": 30
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 80,
+       "fluency-first": -10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "proof-early": 40,
+       "fluency-first": -5,
+       "intensity": 40
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 20,
+       "restrict-tools": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "embrace-tools": 12,
+       "restrict-tools": 24,
+       "intensity": 24
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 50,
+       "distorting": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "valuable-training": 30,
+       "distorting": 12,
+       "intensity": 30
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 40,
+       "inherent-difficulty": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "teaching-and-culture": 24,
+       "inherent-difficulty": 24,
+       "intensity": 24
+      }
+     }
+    }
+   }
+  },
+  "thr-constructivist": {
+   "name": "The Constructivist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "An intuitionist or Bishop-style constructivist for whom existence means construction and excluded middle is not a law.",
+   "skin": "theoricapades",
+   "stack": "The Constructivist",
+   "stackKey": "thr-constructivist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-constructivist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Constructivist",
+    "archetype": "The Constructivist",
+    "aboutMe": "If you claim it exists, show me how to build it.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": -20,
+       "nominalism": 40,
+       "structuralism": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "platonism": -11,
+       "nominalism": 22,
+       "structuralism": 16,
+       "intensity": 22
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": -30,
+       "invented": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "discovered": -14,
+       "invented": 36,
+       "intensity": 36
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": -70,
+       "truth-is-proof": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "truth-outruns-proof": -24,
+       "truth-is-proof": 32,
+       "intensity": 32
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": -80,
+       "potential-only": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "actual-infinity": -24,
+       "potential-only": 27,
+       "intensity": 27
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 20,
+       "explicable": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "deep-mystery": 12,
+       "explicable": 24,
+       "intensity": 24
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 20,
+       "human-contingent": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "universal": 12,
+       "human-contingent": 30,
+       "intensity": 30
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 40,
+       "art": 20,
+       "language": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "science": 24,
+       "art": 12,
+       "language": 24,
+       "intensity": 24
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": -40,
+       "type-theory": 85,
+       "category-theory": 30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "set-theory": -16,
+       "type-theory": 34,
+       "category-theory": 12,
+       "intensity": 34
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": -60,
+       "constructive": 95,
+       "intensity": 95
+      },
+      "receptivity": {
+       "classical": -18,
+       "constructive": 28,
+       "intensity": 28
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": -60,
+       "restrict-choice": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "accept-choice": -21,
+       "restrict-choice": 30,
+       "intensity": 30
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": -70,
+       "multiverse-no-fact": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "determinate-answer": -28,
+       "multiverse-no-fact": 30,
+       "intensity": 30
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": -50,
+       "unjustified": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "justified": -22,
+       "unjustified": 32,
+       "intensity": 32
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 85,
+       "practice-autonomous": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "foundations-essential": 38,
+       "practice-autonomous": -14,
+       "intensity": 38
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 30,
+       "genuinely-open": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "confident-consistent": 16,
+       "genuinely-open": 33,
+       "intensity": 33
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 40,
+       "understanding": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "certainty": 22,
+       "understanding": 38,
+       "intensity": 38
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 50,
+       "second-class": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "fully-legitimate": 28,
+       "second-class": 11,
+       "intensity": 28
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 70,
+       "niche-tool": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "future-standard": 38,
+       "niche-tool": -6,
+       "intensity": 38
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": -10,
+       "proof-only": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "counts-as-evidence": -5,
+       "proof-only": 35,
+       "intensity": 35
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 70,
+       "speculation-welcome": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rigor-first": 38,
+       "speculation-welcome": -6,
+       "intensity": 38
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 40,
+       "formal-check": 70,
+       "journal-refereeing": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "expert-understanding": 22,
+       "formal-check": 38,
+       "journal-refereeing": 16,
+       "intensity": 38
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 40,
+       "error-prone": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "broadly-reliable": 24,
+       "error-prone": 24,
+       "intensity": 24
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 50,
+       "worth-through-use": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "intrinsic-worth": 30,
+       "worth-through-use": 24,
+       "intensity": 30
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 40,
+       "taste-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "beauty-guides": 24,
+       "taste-only": 24,
+       "intensity": 24
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 40,
+       "theory-building": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "problem-solving": 24,
+       "theory-building": 30,
+       "intensity": 30
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": -10,
+       "concrete-examples": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rising-sea-abstraction": -6,
+       "concrete-examples": 38,
+       "intensity": 38
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 40,
+       "collaboration": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "individual-insight": 26,
+       "collaboration": 26,
+       "intensity": 26
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 20,
+       "lifelong": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "young-peak": 13,
+       "lifelong": 32,
+       "intensity": 32
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 30,
+       "tool-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "transformative-soon": 18,
+       "tool-only": 24,
+       "intensity": 24
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 40,
+       "understanding-required": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "verified-is-enough": 22,
+       "understanding-required": 28,
+       "intensity": 28
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 50,
+       "formal-tools-skills": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "conceptual-core": 30,
+       "formal-tools-skills": 24,
+       "intensity": 30
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 30,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 18,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 60,
+       "traditional-journals": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "diamond-open": 36,
+       "traditional-journals": 12,
+       "intensity": 36
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 30,
+       "drop-limit": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "keep-limit": 20,
+       "drop-limit": 20,
+       "intensity": 20
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 60,
+       "impact": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "curiosity": 36,
+       "impact": 18,
+       "intensity": 36
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 20,
+       "refuse": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 12,
+       "refuse": 24,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 40,
+       "neutral-knowledge": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 24,
+       "neutral-knowledge": 24,
+       "intensity": 24
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 20,
+       "developed-skill": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "innate-ability": 13,
+       "developed-skill": 32,
+       "intensity": 32
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 60,
+       "fluency-first": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "proof-early": 36,
+       "fluency-first": 18,
+       "intensity": 36
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 20,
+       "restrict-tools": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "embrace-tools": 12,
+       "restrict-tools": 24,
+       "intensity": 24
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 40,
+       "distorting": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "valuable-training": 24,
+       "distorting": 18,
+       "intensity": 24
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 50,
+       "inherent-difficulty": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "teaching-and-culture": 30,
+       "inherent-difficulty": 18,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "thr-structuralist": {
+   "name": "The Structuralist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A category-minded mathematician in Grothendieck's spirit, for whom mathematics is the study of structures and the maps between them.",
+   "skin": "theoricapades",
+   "stack": "The Structuralist",
+   "stackKey": "thr-structuralist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-structuralist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Structuralist",
+    "archetype": "The Structuralist",
+    "aboutMe": "Do not look at the object; look at how it relates to everything else.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 10,
+       "nominalism": 10,
+       "structuralism": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "platonism": 4,
+       "nominalism": 4,
+       "structuralism": 40,
+       "intensity": 40
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 50,
+       "invented": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "discovered": 30,
+       "invented": 24,
+       "intensity": 30
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 40,
+       "truth-is-proof": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "truth-outruns-proof": 24,
+       "truth-is-proof": 24,
+       "intensity": 24
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 70,
+       "potential-only": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "actual-infinity": 38,
+       "potential-only": -6,
+       "intensity": 38
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 50,
+       "explicable": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "deep-mystery": 30,
+       "explicable": 24,
+       "intensity": 30
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 60,
+       "human-contingent": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "universal": 36,
+       "human-contingent": 18,
+       "intensity": 36
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 40,
+       "art": 50,
+       "language": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "science": 24,
+       "art": 30,
+       "language": 24,
+       "intensity": 30
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 10,
+       "type-theory": 40,
+       "category-theory": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "set-theory": 4,
+       "type-theory": 16,
+       "category-theory": 36,
+       "intensity": 36
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 70,
+       "constructive": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "classical": 38,
+       "constructive": 16,
+       "intensity": 38
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 70,
+       "restrict-choice": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "accept-choice": 38,
+       "restrict-choice": -6,
+       "intensity": 38
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 10,
+       "multiverse-no-fact": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "determinate-answer": 6,
+       "multiverse-no-fact": 33,
+       "intensity": 33
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 50,
+       "unjustified": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "justified": 30,
+       "unjustified": 12,
+       "intensity": 30
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 60,
+       "practice-autonomous": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "foundations-essential": 33,
+       "practice-autonomous": 16,
+       "intensity": 33
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 50,
+       "genuinely-open": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "confident-consistent": 30,
+       "genuinely-open": 18,
+       "intensity": 30
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 20,
+       "understanding": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "certainty": 8,
+       "understanding": 34,
+       "intensity": 34
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 40,
+       "second-class": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "fully-legitimate": 24,
+       "second-class": 18,
+       "intensity": 24
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 50,
+       "niche-tool": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "future-standard": 30,
+       "niche-tool": 18,
+       "intensity": 30
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 20,
+       "proof-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "counts-as-evidence": 12,
+       "proof-only": 36,
+       "intensity": 36
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 40,
+       "speculation-welcome": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rigor-first": 24,
+       "speculation-welcome": 36,
+       "intensity": 36
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 80,
+       "formal-check": 30,
+       "journal-refereeing": 30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "expert-understanding": 40,
+       "formal-check": 15,
+       "journal-refereeing": 15,
+       "intensity": 40
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 50,
+       "error-prone": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "broadly-reliable": 30,
+       "error-prone": 18,
+       "intensity": 30
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 85,
+       "worth-through-use": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "intrinsic-worth": 38,
+       "worth-through-use": -14,
+       "intensity": 38
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 80,
+       "taste-only": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "beauty-guides": 40,
+       "taste-only": -10,
+       "intensity": 40
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": -40,
+       "theory-building": 95,
+       "intensity": 95
+      },
+      "receptivity": {
+       "problem-solving": -12,
+       "theory-building": 28,
+       "intensity": 28
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 95,
+       "concrete-examples": -50,
+       "intensity": 95
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 28,
+       "concrete-examples": -15,
+       "intensity": 28
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 60,
+       "collaboration": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "individual-insight": 33,
+       "collaboration": 22,
+       "intensity": 33
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 20,
+       "lifelong": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "young-peak": 12,
+       "lifelong": 24,
+       "intensity": 24
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 10,
+       "tool-only": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "transformative-soon": 6,
+       "tool-only": 30,
+       "intensity": 30
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": -30,
+       "understanding-required": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "verified-is-enough": -14,
+       "understanding-required": 36,
+       "intensity": 36
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 85,
+       "formal-tools-skills": -10,
+       "intensity": 85
+      },
+      "receptivity": {
+       "conceptual-core": 38,
+       "formal-tools-skills": -4,
+       "intensity": 38
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 20,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 12,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 50,
+       "traditional-journals": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "diamond-open": 30,
+       "traditional-journals": 18,
+       "intensity": 30
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 20,
+       "drop-limit": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "keep-limit": 12,
+       "drop-limit": 24,
+       "intensity": 24
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 85,
+       "impact": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "curiosity": 34,
+       "impact": -12,
+       "intensity": 34
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": -10,
+       "refuse": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "acceptable-service": -6,
+       "refuse": 33,
+       "intensity": 33
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 40,
+       "neutral-knowledge": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 24,
+       "neutral-knowledge": 18,
+       "intensity": 24
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 40,
+       "developed-skill": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "innate-ability": 24,
+       "developed-skill": 24,
+       "intensity": 24
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 50,
+       "fluency-first": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "proof-early": 30,
+       "fluency-first": 18,
+       "intensity": 30
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 10,
+       "restrict-tools": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "embrace-tools": 6,
+       "restrict-tools": 24,
+       "intensity": 24
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 20,
+       "distorting": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "valuable-training": 12,
+       "distorting": 30,
+       "intensity": 30
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 40,
+       "inherent-difficulty": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "teaching-and-culture": 24,
+       "inherent-difficulty": 24,
+       "intensity": 24
+      }
+     }
+    }
+   }
+  },
+  "thr-formalizer": {
+   "name": "The Formalizer",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A proof-assistant builder (in the line of Voevodsky and the Lean community) who wants mathematics machine-checked.",
+   "skin": "theoricapades",
+   "stack": "The Formalizer",
+   "stackKey": "thr-formalizer",
+   "date": "2026",
+   "emblem": "images/emblems/thr-formalizer.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Formalizer",
+    "archetype": "The Formalizer",
+    "aboutMe": "If Lean accepts it, I believe it.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 10,
+       "nominalism": 30,
+       "structuralism": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "platonism": 6,
+       "nominalism": 18,
+       "structuralism": 30,
+       "intensity": 30
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 30,
+       "invented": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "discovered": 18,
+       "invented": 30,
+       "intensity": 30
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 20,
+       "truth-is-proof": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "truth-outruns-proof": 12,
+       "truth-is-proof": 36,
+       "intensity": 36
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 50,
+       "potential-only": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "actual-infinity": 30,
+       "potential-only": 12,
+       "intensity": 30
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 30,
+       "explicable": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "deep-mystery": 20,
+       "explicable": 26,
+       "intensity": 26
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 50,
+       "human-contingent": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "universal": 30,
+       "human-contingent": 18,
+       "intensity": 30
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 50,
+       "art": 20,
+       "language": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "science": 30,
+       "art": 12,
+       "language": 36,
+       "intensity": 36
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 10,
+       "type-theory": 90,
+       "category-theory": 40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "set-theory": 4,
+       "type-theory": 36,
+       "category-theory": 16,
+       "intensity": 36
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 70,
+       "constructive": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "classical": 38,
+       "constructive": 22,
+       "intensity": 38
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 70,
+       "restrict-choice": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "accept-choice": 38,
+       "restrict-choice": 11,
+       "intensity": 38
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 20,
+       "multiverse-no-fact": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "determinate-answer": 12,
+       "multiverse-no-fact": 30,
+       "intensity": 30
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 40,
+       "unjustified": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "justified": 24,
+       "unjustified": 18,
+       "intensity": 24
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 85,
+       "practice-autonomous": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "foundations-essential": 34,
+       "practice-autonomous": -8,
+       "intensity": 34
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 40,
+       "genuinely-open": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "confident-consistent": 22,
+       "genuinely-open": 33,
+       "intensity": 33
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 75,
+       "understanding": 40,
+       "intensity": 75
+      },
+      "receptivity": {
+       "certainty": 38,
+       "understanding": 20,
+       "intensity": 38
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 90,
+       "second-class": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "fully-legitimate": 27,
+       "second-class": -18,
+       "intensity": 27
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 95,
+       "niche-tool": -70,
+       "intensity": 95
+      },
+      "receptivity": {
+       "future-standard": 24,
+       "niche-tool": -18,
+       "intensity": 24
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 10,
+       "proof-only": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "counts-as-evidence": 6,
+       "proof-only": 38,
+       "intensity": 38
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 85,
+       "speculation-welcome": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "rigor-first": 38,
+       "speculation-welcome": -9,
+       "intensity": 38
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 30,
+       "formal-check": 90,
+       "journal-refereeing": 10,
+       "intensity": 90
+      },
+      "receptivity": {
+       "expert-understanding": 12,
+       "formal-check": 36,
+       "journal-refereeing": 4,
+       "intensity": 36
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": -20,
+       "error-prone": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "broadly-reliable": -8,
+       "error-prone": 34,
+       "intensity": 34
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 50,
+       "worth-through-use": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "intrinsic-worth": 30,
+       "worth-through-use": 24,
+       "intensity": 30
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 40,
+       "taste-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "beauty-guides": 24,
+       "taste-only": 24,
+       "intensity": 24
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 40,
+       "theory-building": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "problem-solving": 24,
+       "theory-building": 30,
+       "intensity": 30
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 60,
+       "concrete-examples": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 36,
+       "concrete-examples": 18,
+       "intensity": 36
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 20,
+       "collaboration": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "individual-insight": 8,
+       "collaboration": 36,
+       "intensity": 36
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 20,
+       "lifelong": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "young-peak": 12,
+       "lifelong": 36,
+       "intensity": 36
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 70,
+       "tool-only": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "transformative-soon": 38,
+       "tool-only": 11,
+       "intensity": 38
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 70,
+       "understanding-required": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "verified-is-enough": 35,
+       "understanding-required": 15,
+       "intensity": 35
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 20,
+       "formal-tools-skills": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "conceptual-core": 8,
+       "formal-tools-skills": 34,
+       "intensity": 34
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 40,
+       "acknowledge-contribution": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "tools-not-credited": 24,
+       "acknowledge-contribution": 30,
+       "intensity": 30
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 85,
+       "traditional-journals": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "diamond-open": 38,
+       "traditional-journals": -9,
+       "intensity": 38
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 30,
+       "drop-limit": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "keep-limit": 18,
+       "drop-limit": 24,
+       "intensity": 24
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 60,
+       "impact": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "curiosity": 36,
+       "impact": 24,
+       "intensity": 36
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 30,
+       "refuse": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 18,
+       "refuse": 24,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 50,
+       "neutral-knowledge": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 30,
+       "neutral-knowledge": 18,
+       "intensity": 30
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 20,
+       "developed-skill": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "innate-ability": 13,
+       "developed-skill": 32,
+       "intensity": 32
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 60,
+       "fluency-first": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "proof-early": 36,
+       "fluency-first": 18,
+       "intensity": 36
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 70,
+       "restrict-tools": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "embrace-tools": 38,
+       "restrict-tools": -6,
+       "intensity": 38
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 40,
+       "distorting": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "valuable-training": 24,
+       "distorting": 18,
+       "intensity": 24
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 50,
+       "inherent-difficulty": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "teaching-and-culture": 30,
+       "inherent-difficulty": 18,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "thr-problem-solver": {
+   "name": "The Problem Solver",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A combinatorialist in Erdős's mould who loves hard, concrete problems and works with many collaborators.",
+   "skin": "theoricapades",
+   "stack": "The Problem Solver",
+   "stackKey": "thr-problem-solver",
+   "date": "2026",
+   "emblem": "images/emblems/thr-problem-solver.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Problem Solver",
+    "archetype": "The Problem Solver",
+    "aboutMe": "A good problem is worth a thousand theories.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 70,
+       "nominalism": -20,
+       "structuralism": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "platonism": 35,
+       "nominalism": -10,
+       "structuralism": 5,
+       "intensity": 35
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 85,
+       "invented": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "discovered": 38,
+       "invented": -14,
+       "intensity": 38
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 70,
+       "truth-is-proof": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "truth-outruns-proof": 38,
+       "truth-is-proof": -6,
+       "intensity": 38
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 50,
+       "potential-only": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "actual-infinity": 30,
+       "potential-only": 12,
+       "intensity": 30
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 30,
+       "explicable": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "deep-mystery": 20,
+       "explicable": 26,
+       "intensity": 26
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 70,
+       "human-contingent": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "universal": 42,
+       "human-contingent": 12,
+       "intensity": 42
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 40,
+       "art": 60,
+       "language": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "science": 24,
+       "art": 36,
+       "language": 6,
+       "intensity": 36
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 50,
+       "type-theory": 10,
+       "category-theory": -20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "set-theory": 28,
+       "type-theory": 6,
+       "category-theory": -11,
+       "intensity": 28
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 80,
+       "constructive": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "classical": 40,
+       "constructive": -10,
+       "intensity": 40
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 60,
+       "restrict-choice": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "accept-choice": 36,
+       "restrict-choice": 6,
+       "intensity": 36
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 30,
+       "multiverse-no-fact": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "determinate-answer": 20,
+       "multiverse-no-fact": 20,
+       "intensity": 20
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 30,
+       "unjustified": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "justified": 20,
+       "unjustified": 20,
+       "intensity": 20
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": -20,
+       "practice-autonomous": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "foundations-essential": -9,
+       "practice-autonomous": 36,
+       "intensity": 36
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 50,
+       "genuinely-open": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "confident-consistent": 30,
+       "genuinely-open": 12,
+       "intensity": 30
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 50,
+       "understanding": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "certainty": 30,
+       "understanding": 36,
+       "intensity": 36
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 60,
+       "second-class": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "fully-legitimate": 36,
+       "second-class": 12,
+       "intensity": 36
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 20,
+       "niche-tool": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "future-standard": 12,
+       "niche-tool": 30,
+       "intensity": 30
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 70,
+       "proof-only": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "counts-as-evidence": 38,
+       "proof-only": 11,
+       "intensity": 38
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 30,
+       "speculation-welcome": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rigor-first": 16,
+       "speculation-welcome": 33,
+       "intensity": 33
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 80,
+       "formal-check": 10,
+       "journal-refereeing": 30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "expert-understanding": 40,
+       "formal-check": 5,
+       "journal-refereeing": 15,
+       "intensity": 40
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 50,
+       "error-prone": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "broadly-reliable": 30,
+       "error-prone": 18,
+       "intensity": 30
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 80,
+       "worth-through-use": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "intrinsic-worth": 40,
+       "worth-through-use": -10,
+       "intensity": 40
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 85,
+       "taste-only": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "beauty-guides": 38,
+       "taste-only": -14,
+       "intensity": 38
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 95,
+       "theory-building": -40,
+       "intensity": 95
+      },
+      "receptivity": {
+       "problem-solving": 28,
+       "theory-building": -12,
+       "intensity": 28
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": -30,
+       "concrete-examples": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "rising-sea-abstraction": -12,
+       "concrete-examples": 34,
+       "intensity": 34
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 30,
+       "collaboration": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "individual-insight": 12,
+       "collaboration": 34,
+       "intensity": 34
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 40,
+       "lifelong": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "young-peak": 24,
+       "lifelong": 30,
+       "intensity": 30
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 20,
+       "tool-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "transformative-soon": 11,
+       "tool-only": 33,
+       "intensity": 33
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": -10,
+       "understanding-required": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "verified-is-enough": -6,
+       "understanding-required": 38,
+       "intensity": 38
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 70,
+       "formal-tools-skills": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "conceptual-core": 38,
+       "formal-tools-skills": -6,
+       "intensity": 38
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 30,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 18,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 40,
+       "traditional-journals": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "diamond-open": 24,
+       "traditional-journals": 24,
+       "intensity": 24
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 50,
+       "drop-limit": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "keep-limit": 30,
+       "drop-limit": 12,
+       "intensity": 30
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 80,
+       "impact": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "curiosity": 40,
+       "impact": -10,
+       "intensity": 40
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": -10,
+       "refuse": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "acceptable-service": -6,
+       "refuse": 28,
+       "intensity": 28
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 30,
+       "neutral-knowledge": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 18,
+       "neutral-knowledge": 24,
+       "intensity": 24
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 60,
+       "developed-skill": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "innate-ability": 33,
+       "developed-skill": 16,
+       "intensity": 33
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 60,
+       "fluency-first": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "proof-early": 36,
+       "fluency-first": 18,
+       "intensity": 36
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 10,
+       "restrict-tools": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "embrace-tools": 6,
+       "restrict-tools": 24,
+       "intensity": 24
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 90,
+       "distorting": -50,
+       "intensity": 90
+      },
+      "receptivity": {
+       "valuable-training": 32,
+       "distorting": -18,
+       "intensity": 32
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 40,
+       "inherent-difficulty": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "teaching-and-culture": 24,
+       "inherent-difficulty": 24,
+       "intensity": 24
+      }
+     }
+    }
+   }
+  },
+  "thr-aesthete": {
+   "name": "The Aesthete",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A Hardy-style pure mathematician for whom mathematics is an art valued for beauty and seriousness, not use.",
+   "skin": "theoricapades",
+   "stack": "The Aesthete",
+   "stackKey": "thr-aesthete",
+   "date": "2026",
+   "emblem": "images/emblems/thr-aesthete.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Aesthete",
+    "archetype": "The Aesthete",
+    "aboutMe": "Beauty is the first test: there is no permanent place in the world for ugly mathematics.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 85,
+       "nominalism": -60,
+       "structuralism": 20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "platonism": 34,
+       "nominalism": -24,
+       "structuralism": 8,
+       "intensity": 34
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 80,
+       "invented": -40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "discovered": 36,
+       "invented": -18,
+       "intensity": 36
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 70,
+       "truth-is-proof": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "truth-outruns-proof": 38,
+       "truth-is-proof": -11,
+       "intensity": 38
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 60,
+       "potential-only": -10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "actual-infinity": 36,
+       "potential-only": -6,
+       "intensity": 36
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 40,
+       "explicable": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "deep-mystery": 24,
+       "explicable": 18,
+       "intensity": 24
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 70,
+       "human-contingent": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "universal": 42,
+       "human-contingent": 12,
+       "intensity": 42
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 20,
+       "art": 90,
+       "language": 10,
+       "intensity": 90
+      },
+      "receptivity": {
+       "science": 8,
+       "art": 36,
+       "language": 4,
+       "intensity": 36
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 30,
+       "type-theory": -10,
+       "category-theory": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "set-theory": 18,
+       "type-theory": -6,
+       "category-theory": 24,
+       "intensity": 24
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 70,
+       "constructive": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "classical": 38,
+       "constructive": -11,
+       "intensity": 38
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 50,
+       "restrict-choice": 10,
+       "intensity": 50
+      },
+      "receptivity": {
+       "accept-choice": 30,
+       "restrict-choice": 6,
+       "intensity": 30
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 50,
+       "multiverse-no-fact": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "determinate-answer": 30,
+       "multiverse-no-fact": 12,
+       "intensity": 30
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 50,
+       "unjustified": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "justified": 30,
+       "unjustified": 12,
+       "intensity": 30
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": -10,
+       "practice-autonomous": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "foundations-essential": -6,
+       "practice-autonomous": 38,
+       "intensity": 38
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 50,
+       "genuinely-open": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "confident-consistent": 30,
+       "genuinely-open": 12,
+       "intensity": 30
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 20,
+       "understanding": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "certainty": 8,
+       "understanding": 34,
+       "intensity": 34
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": -50,
+       "second-class": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "fully-legitimate": -18,
+       "second-class": 28,
+       "intensity": 28
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": -40,
+       "niche-tool": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "future-standard": -16,
+       "niche-tool": 30,
+       "intensity": 30
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 20,
+       "proof-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "counts-as-evidence": 11,
+       "proof-only": 33,
+       "intensity": 33
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 40,
+       "speculation-welcome": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rigor-first": 24,
+       "speculation-welcome": 30,
+       "intensity": 30
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 85,
+       "formal-check": -20,
+       "journal-refereeing": 20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "expert-understanding": 38,
+       "formal-check": -9,
+       "journal-refereeing": 9,
+       "intensity": 38
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 50,
+       "error-prone": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "broadly-reliable": 30,
+       "error-prone": 12,
+       "intensity": 30
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 95,
+       "worth-through-use": -70,
+       "intensity": 95
+      },
+      "receptivity": {
+       "intrinsic-worth": 24,
+       "worth-through-use": -18,
+       "intensity": 24
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 95,
+       "taste-only": -70,
+       "intensity": 95
+      },
+      "receptivity": {
+       "beauty-guides": 24,
+       "taste-only": -18,
+       "intensity": 24
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 30,
+       "theory-building": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "problem-solving": 18,
+       "theory-building": 36,
+       "intensity": 36
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 70,
+       "concrete-examples": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 38,
+       "concrete-examples": 16,
+       "intensity": 38
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 70,
+       "collaboration": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "individual-insight": 38,
+       "collaboration": 16,
+       "intensity": 38
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 85,
+       "lifelong": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "young-peak": 30,
+       "lifelong": -14,
+       "intensity": 30
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": -40,
+       "tool-only": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "transformative-soon": -16,
+       "tool-only": 32,
+       "intensity": 32
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": -70,
+       "understanding-required": 95,
+       "intensity": 95
+      },
+      "receptivity": {
+       "verified-is-enough": -21,
+       "understanding-required": 28,
+       "intensity": 28
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 90,
+       "formal-tools-skills": -40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "conceptual-core": 36,
+       "formal-tools-skills": -16,
+       "intensity": 36
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 30,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 18,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 30,
+       "traditional-journals": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "diamond-open": 18,
+       "traditional-journals": 24,
+       "intensity": 24
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 70,
+       "drop-limit": -20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "keep-limit": 35,
+       "drop-limit": -10,
+       "intensity": 35
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 95,
+       "impact": -60,
+       "intensity": 95
+      },
+      "receptivity": {
+       "curiosity": 28,
+       "impact": -18,
+       "intensity": 28
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": -30,
+       "refuse": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "acceptable-service": -10,
+       "refuse": 30,
+       "intensity": 30
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 20,
+       "preferences-and-choices": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "structural-barriers": 12,
+       "preferences-and-choices": 18,
+       "intensity": 18
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": -10,
+       "neutral-knowledge": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "duties-of-mathematicians": -5,
+       "neutral-knowledge": 35,
+       "intensity": 35
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 80,
+       "developed-skill": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "innate-ability": 36,
+       "developed-skill": -9,
+       "intensity": 36
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 70,
+       "fluency-first": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "proof-early": 38,
+       "fluency-first": -6,
+       "intensity": 38
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": -30,
+       "restrict-tools": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "embrace-tools": -15,
+       "restrict-tools": 35,
+       "intensity": 35
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 40,
+       "distorting": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "valuable-training": 24,
+       "distorting": 18,
+       "intensity": 24
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 20,
+       "inherent-difficulty": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "teaching-and-culture": 11,
+       "inherent-difficulty": 33,
+       "intensity": 33
+      }
+     }
+    }
+   }
+  },
+  "thr-pragmatist": {
+   "name": "The Pragmatist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A mathematician who judges mathematics by its uses in science and technology and sees it as invented to fit experience.",
+   "skin": "theoricapades",
+   "stack": "The Pragmatist",
+   "stackKey": "thr-pragmatist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-pragmatist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Pragmatist",
+    "archetype": "The Pragmatist",
+    "aboutMe": "Mathematics earns its keep by what it lets us do.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": -10,
+       "nominalism": 50,
+       "structuralism": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "platonism": -6,
+       "nominalism": 30,
+       "structuralism": 24,
+       "intensity": 30
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": -10,
+       "invented": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "discovered": -5,
+       "invented": 40,
+       "intensity": 40
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 10,
+       "truth-is-proof": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "truth-outruns-proof": 6,
+       "truth-is-proof": 30,
+       "intensity": 30
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 30,
+       "potential-only": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "actual-infinity": 20,
+       "potential-only": 20,
+       "intensity": 20
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": -20,
+       "explicable": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "deep-mystery": -8,
+       "explicable": 34,
+       "intensity": 34
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 10,
+       "human-contingent": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "universal": 6,
+       "human-contingent": 36,
+       "intensity": 36
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 80,
+       "art": -20,
+       "language": 40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "science": 40,
+       "art": -10,
+       "language": 20,
+       "intensity": 40
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 50,
+       "type-theory": 30,
+       "category-theory": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "set-theory": 30,
+       "type-theory": 18,
+       "category-theory": 12,
+       "intensity": 30
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 80,
+       "constructive": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "classical": 40,
+       "constructive": -10,
+       "intensity": 40
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 70,
+       "restrict-choice": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "accept-choice": 38,
+       "restrict-choice": -6,
+       "intensity": 38
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": -20,
+       "multiverse-no-fact": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "determinate-answer": -11,
+       "multiverse-no-fact": 33,
+       "intensity": 33
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": -10,
+       "unjustified": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "justified": -6,
+       "unjustified": 30,
+       "intensity": 30
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": -30,
+       "practice-autonomous": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "foundations-essential": -14,
+       "practice-autonomous": 36,
+       "intensity": 36
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 70,
+       "genuinely-open": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "confident-consistent": 38,
+       "genuinely-open": 6,
+       "intensity": 38
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 70,
+       "understanding": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "certainty": 38,
+       "understanding": 11,
+       "intensity": 38
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 80,
+       "second-class": -40,
+       "intensity": 80
+      },
+      "receptivity": {
+       "fully-legitimate": 36,
+       "second-class": -18,
+       "intensity": 36
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 50,
+       "niche-tool": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "future-standard": 30,
+       "niche-tool": 12,
+       "intensity": 30
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 80,
+       "proof-only": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "counts-as-evidence": 36,
+       "proof-only": -14,
+       "intensity": 36
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 20,
+       "speculation-welcome": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rigor-first": 11,
+       "speculation-welcome": 38,
+       "intensity": 38
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 60,
+       "formal-check": 40,
+       "journal-refereeing": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "expert-understanding": 36,
+       "formal-check": 24,
+       "journal-refereeing": 24,
+       "intensity": 36
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 40,
+       "error-prone": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "broadly-reliable": 24,
+       "error-prone": 18,
+       "intensity": 24
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": -40,
+       "worth-through-use": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "intrinsic-worth": -14,
+       "worth-through-use": 32,
+       "intensity": 32
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": -20,
+       "taste-only": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "beauty-guides": -10,
+       "taste-only": 35,
+       "intensity": 35
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 70,
+       "theory-building": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "problem-solving": 38,
+       "theory-building": 11,
+       "intensity": 38
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": -40,
+       "concrete-examples": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "rising-sea-abstraction": -16,
+       "concrete-examples": 34,
+       "intensity": 34
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 20,
+       "collaboration": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "individual-insight": 11,
+       "collaboration": 38,
+       "intensity": 38
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 20,
+       "lifelong": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "young-peak": 13,
+       "lifelong": 32,
+       "intensity": 32
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 70,
+       "tool-only": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "transformative-soon": 35,
+       "tool-only": 5,
+       "intensity": 35
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 60,
+       "understanding-required": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "verified-is-enough": 33,
+       "understanding-required": 6,
+       "intensity": 33
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 20,
+       "formal-tools-skills": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "conceptual-core": 10,
+       "formal-tools-skills": 40,
+       "intensity": 40
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 40,
+       "acknowledge-contribution": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "tools-not-credited": 24,
+       "acknowledge-contribution": 24,
+       "intensity": 24
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 60,
+       "traditional-journals": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "diamond-open": 36,
+       "traditional-journals": 12,
+       "intensity": 36
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 10,
+       "drop-limit": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "keep-limit": 6,
+       "drop-limit": 30,
+       "intensity": 30
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": -30,
+       "impact": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "curiosity": -12,
+       "impact": 34,
+       "intensity": 34
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 70,
+       "refuse": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "acceptable-service": 35,
+       "refuse": -5,
+       "intensity": 35
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 50,
+       "preferences-and-choices": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "structural-barriers": 30,
+       "preferences-and-choices": 18,
+       "intensity": 30
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 60,
+       "neutral-knowledge": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 33,
+       "neutral-knowledge": 6,
+       "intensity": 33
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 20,
+       "developed-skill": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "innate-ability": 12,
+       "developed-skill": 36,
+       "intensity": 36
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": -10,
+       "fluency-first": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "proof-early": -6,
+       "fluency-first": 38,
+       "intensity": 38
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 85,
+       "restrict-tools": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "embrace-tools": 34,
+       "restrict-tools": -12,
+       "intensity": 34
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 30,
+       "distorting": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "valuable-training": 18,
+       "distorting": 24,
+       "intensity": 24
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 70,
+       "inherent-difficulty": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "teaching-and-culture": 38,
+       "inherent-difficulty": 11,
+       "intensity": 38
+      }
+     }
+    }
+   }
+  },
+  "thr-finitist": {
+   "name": "The Finitist",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A strict finitist (or ultrafinitist) who accepts only what can be computed or exhibited, and doubts infinite totalities.",
+   "skin": "theoricapades",
+   "stack": "The Finitist",
+   "stackKey": "thr-finitist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-finitist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Finitist",
+    "archetype": "The Finitist",
+    "aboutMe": "Infinity is a promise, never a thing.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": -60,
+       "nominalism": 80,
+       "structuralism": 10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "platonism": -24,
+       "nominalism": 32,
+       "structuralism": 4,
+       "intensity": 32
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": -40,
+       "invented": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "discovered": -16,
+       "invented": 34,
+       "intensity": 34
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": -60,
+       "truth-is-proof": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "truth-outruns-proof": -21,
+       "truth-is-proof": 30,
+       "intensity": 30
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": -95,
+       "potential-only": 95,
+       "intensity": 95
+      },
+      "receptivity": {
+       "actual-infinity": -19,
+       "potential-only": 19,
+       "intensity": 19
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 10,
+       "explicable": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "deep-mystery": 6,
+       "explicable": 33,
+       "intensity": 33
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 10,
+       "human-contingent": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "universal": 6,
+       "human-contingent": 33,
+       "intensity": 33
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 70,
+       "art": 10,
+       "language": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "science": 38,
+       "art": 6,
+       "language": 22,
+       "intensity": 38
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": -50,
+       "type-theory": 40,
+       "category-theory": -20,
+       "intensity": -50
+      },
+      "receptivity": {
+       "set-theory": -22,
+       "type-theory": 18,
+       "category-theory": -9,
+       "intensity": -22
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": -40,
+       "constructive": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "classical": -18,
+       "constructive": 36,
+       "intensity": 36
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": -80,
+       "restrict-choice": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "accept-choice": -24,
+       "restrict-choice": 26,
+       "intensity": 26
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": -60,
+       "multiverse-no-fact": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "determinate-answer": -24,
+       "multiverse-no-fact": 28,
+       "intensity": 28
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": -90,
+       "unjustified": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "justified": -22,
+       "unjustified": 22,
+       "intensity": 22
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 70,
+       "practice-autonomous": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "foundations-essential": 35,
+       "practice-autonomous": -5,
+       "intensity": 35
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": -20,
+       "genuinely-open": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "confident-consistent": -8,
+       "genuinely-open": 34,
+       "intensity": 34
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 70,
+       "understanding": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "certainty": 38,
+       "understanding": 22,
+       "intensity": 38
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 85,
+       "second-class": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "fully-legitimate": 34,
+       "second-class": -16,
+       "intensity": 34
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 60,
+       "niche-tool": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "future-standard": 33,
+       "niche-tool": 6,
+       "intensity": 33
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 80,
+       "proof-only": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "counts-as-evidence": 36,
+       "proof-only": -9,
+       "intensity": 36
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 30,
+       "speculation-welcome": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rigor-first": 16,
+       "speculation-welcome": 33,
+       "intensity": 33
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 30,
+       "formal-check": 60,
+       "journal-refereeing": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "expert-understanding": 16,
+       "formal-check": 33,
+       "journal-refereeing": 11,
+       "intensity": 33
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": -10,
+       "error-prone": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "broadly-reliable": -5,
+       "error-prone": 35,
+       "intensity": 35
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 20,
+       "worth-through-use": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "intrinsic-worth": 12,
+       "worth-through-use": 36,
+       "intensity": 36
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 20,
+       "taste-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "beauty-guides": 12,
+       "taste-only": 36,
+       "intensity": 36
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 80,
+       "theory-building": -10,
+       "intensity": 80
+      },
+      "receptivity": {
+       "problem-solving": 40,
+       "theory-building": -5,
+       "intensity": 40
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": -60,
+       "concrete-examples": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "rising-sea-abstraction": -21,
+       "concrete-examples": 30,
+       "intensity": 30
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 40,
+       "collaboration": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "individual-insight": 24,
+       "collaboration": 24,
+       "intensity": 24
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 20,
+       "lifelong": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "young-peak": 12,
+       "lifelong": 24,
+       "intensity": 24
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 85,
+       "tool-only": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "transformative-soon": 34,
+       "tool-only": -12,
+       "intensity": 34
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 80,
+       "understanding-required": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "verified-is-enough": 36,
+       "understanding-required": -9,
+       "intensity": 36
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 20,
+       "formal-tools-skills": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "conceptual-core": 10,
+       "formal-tools-skills": 35,
+       "intensity": 35
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": -20,
+       "acknowledge-contribution": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "tools-not-credited": -9,
+       "acknowledge-contribution": 36,
+       "intensity": 36
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 70,
+       "traditional-journals": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "diamond-open": 38,
+       "traditional-journals": -6,
+       "intensity": 38
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 20,
+       "drop-limit": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "keep-limit": 12,
+       "drop-limit": 24,
+       "intensity": 24
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 40,
+       "impact": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "curiosity": 24,
+       "impact": 24,
+       "intensity": 24
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 20,
+       "refuse": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 12,
+       "refuse": 24,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 30,
+       "preferences-and-choices": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 18,
+       "preferences-and-choices": 24,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 30,
+       "neutral-knowledge": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 18,
+       "neutral-knowledge": 24,
+       "intensity": 24
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 30,
+       "developed-skill": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "innate-ability": 18,
+       "developed-skill": 24,
+       "intensity": 24
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 30,
+       "fluency-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "proof-early": 18,
+       "fluency-first": 30,
+       "intensity": 30
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 80,
+       "restrict-tools": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "embrace-tools": 36,
+       "restrict-tools": -9,
+       "intensity": 36
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 40,
+       "distorting": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "valuable-training": 24,
+       "distorting": 18,
+       "intensity": 24
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 50,
+       "inherent-difficulty": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "teaching-and-culture": 30,
+       "inherent-difficulty": 18,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "thr-educator": {
+   "name": "The Mathematics Educator",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A teacher and education researcher who wants mathematics understood, enjoyed and open to all.",
+   "skin": "theoricapades",
+   "stack": "The Mathematics Educator",
+   "stackKey": "thr-educator",
+   "date": "2026",
+   "emblem": "images/emblems/thr-educator.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Mathematics Educator",
+    "archetype": "The Mathematics Educator",
+    "aboutMe": "Anyone can learn mathematics; how we teach it decides who does.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 20,
+       "nominalism": 20,
+       "structuralism": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "platonism": 13,
+       "nominalism": 13,
+       "structuralism": 26,
+       "intensity": 26
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 40,
+       "invented": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "discovered": 24,
+       "invented": 36,
+       "intensity": 36
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 30,
+       "truth-is-proof": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "truth-outruns-proof": 20,
+       "truth-is-proof": 26,
+       "intensity": 26
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 40,
+       "potential-only": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "actual-infinity": 26,
+       "potential-only": 20,
+       "intensity": 26
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 60,
+       "explicable": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "deep-mystery": 36,
+       "explicable": 18,
+       "intensity": 36
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 50,
+       "human-contingent": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "universal": 30,
+       "human-contingent": 24,
+       "intensity": 30
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 50,
+       "art": 50,
+       "language": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "science": 28,
+       "art": 28,
+       "language": 33,
+       "intensity": 33
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 50,
+       "type-theory": 20,
+       "category-theory": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "set-theory": 30,
+       "type-theory": 12,
+       "category-theory": 12,
+       "intensity": 30
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 60,
+       "constructive": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "classical": 36,
+       "constructive": 18,
+       "intensity": 36
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 40,
+       "restrict-choice": 20,
+       "intensity": 40
+      },
+      "receptivity": {
+       "accept-choice": 26,
+       "restrict-choice": 13,
+       "intensity": 26
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 20,
+       "multiverse-no-fact": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "determinate-answer": 13,
+       "multiverse-no-fact": 20,
+       "intensity": 20
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 20,
+       "unjustified": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "justified": 13,
+       "unjustified": 20,
+       "intensity": 20
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": -10,
+       "practice-autonomous": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "foundations-essential": -6,
+       "practice-autonomous": 36,
+       "intensity": 36
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 50,
+       "genuinely-open": 20,
+       "intensity": 50
+      },
+      "receptivity": {
+       "confident-consistent": 30,
+       "genuinely-open": 12,
+       "intensity": 30
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 30,
+       "understanding": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "certainty": 12,
+       "understanding": 34,
+       "intensity": 34
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 50,
+       "second-class": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "fully-legitimate": 30,
+       "second-class": 18,
+       "intensity": 30
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 40,
+       "niche-tool": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "future-standard": 24,
+       "niche-tool": 24,
+       "intensity": 24
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 60,
+       "proof-only": 30,
+       "intensity": 60
+      },
+      "receptivity": {
+       "counts-as-evidence": 33,
+       "proof-only": 16,
+       "intensity": 33
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 30,
+       "speculation-welcome": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "rigor-first": 16,
+       "speculation-welcome": 33,
+       "intensity": 33
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 50,
+       "formal-check": 30,
+       "journal-refereeing": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "expert-understanding": 30,
+       "formal-check": 18,
+       "journal-refereeing": 24,
+       "intensity": 30
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": 40,
+       "error-prone": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "broadly-reliable": 24,
+       "error-prone": 18,
+       "intensity": 24
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 40,
+       "worth-through-use": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "intrinsic-worth": 24,
+       "worth-through-use": 30,
+       "intensity": 30
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 70,
+       "taste-only": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "beauty-guides": 38,
+       "taste-only": 11,
+       "intensity": 38
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 50,
+       "theory-building": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "problem-solving": 30,
+       "theory-building": 24,
+       "intensity": 30
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": -10,
+       "concrete-examples": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "rising-sea-abstraction": -4,
+       "concrete-examples": 36,
+       "intensity": 36
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 20,
+       "collaboration": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "individual-insight": 10,
+       "collaboration": 40,
+       "intensity": 40
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": -40,
+       "lifelong": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "young-peak": -16,
+       "lifelong": 34,
+       "intensity": 34
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 20,
+       "tool-only": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "transformative-soon": 11,
+       "tool-only": 33,
+       "intensity": 33
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": -30,
+       "understanding-required": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "verified-is-enough": -12,
+       "understanding-required": 34,
+       "intensity": 34
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 85,
+       "formal-tools-skills": 10,
+       "intensity": 85
+      },
+      "receptivity": {
+       "conceptual-core": 38,
+       "formal-tools-skills": 4,
+       "intensity": 38
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": 30,
+       "acknowledge-contribution": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "tools-not-credited": 16,
+       "acknowledge-contribution": 33,
+       "intensity": 33
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 70,
+       "traditional-journals": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "diamond-open": 38,
+       "traditional-journals": 6,
+       "intensity": 38
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 20,
+       "drop-limit": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "keep-limit": 12,
+       "drop-limit": 30,
+       "intensity": 30
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 50,
+       "impact": 40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "curiosity": 30,
+       "impact": 24,
+       "intensity": 30
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 20,
+       "refuse": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 12,
+       "refuse": 24,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 85,
+       "preferences-and-choices": -40,
+       "intensity": 85
+      },
+      "receptivity": {
+       "structural-barriers": 30,
+       "preferences-and-choices": -14,
+       "intensity": 30
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 70,
+       "neutral-knowledge": -10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 38,
+       "neutral-knowledge": -6,
+       "intensity": 38
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": -50,
+       "developed-skill": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "innate-ability": -15,
+       "developed-skill": 27,
+       "intensity": 27
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 40,
+       "fluency-first": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "proof-early": 22,
+       "fluency-first": 33,
+       "intensity": 33
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 60,
+       "restrict-tools": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "embrace-tools": 33,
+       "restrict-tools": 11,
+       "intensity": 33
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 40,
+       "distorting": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "valuable-training": 24,
+       "distorting": 30,
+       "intensity": 30
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 90,
+       "inherent-difficulty": -40,
+       "intensity": 90
+      },
+      "receptivity": {
+       "teaching-and-culture": 32,
+       "inherent-difficulty": -14,
+       "intensity": 32
+      }
+     }
+    }
+   }
+  },
+  "thr-ai-optimist": {
+   "name": "The AI Mathematician",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A researcher building AI systems for mathematics who expects machines to become research collaborators soon.",
+   "skin": "theoricapades",
+   "stack": "The AI Mathematician",
+   "stackKey": "thr-ai-optimist",
+   "date": "2026",
+   "emblem": "images/emblems/thr-ai-optimist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The AI Mathematician",
+    "archetype": "The AI Mathematician",
+    "aboutMe": "The next great theorem may be found by a machine and checked by another.",
+    "skin": "theoricapades",
+    "ratings": {
+     "thr0001": {
+      "advocacy": {
+       "platonism": 10,
+       "nominalism": 40,
+       "structuralism": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "platonism": 6,
+       "nominalism": 24,
+       "structuralism": 24,
+       "intensity": 24
+      }
+     },
+     "thr0002": {
+      "advocacy": {
+       "discovered": 30,
+       "invented": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "discovered": 18,
+       "invented": 36,
+       "intensity": 36
+      }
+     },
+     "thr0003": {
+      "advocacy": {
+       "truth-outruns-proof": 20,
+       "truth-is-proof": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "truth-outruns-proof": 12,
+       "truth-is-proof": 30,
+       "intensity": 30
+      }
+     },
+     "thr0004": {
+      "advocacy": {
+       "actual-infinity": 40,
+       "potential-only": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "actual-infinity": 24,
+       "potential-only": 18,
+       "intensity": 24
+      }
+     },
+     "thr0005": {
+      "advocacy": {
+       "deep-mystery": 30,
+       "explicable": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "deep-mystery": 18,
+       "explicable": 30,
+       "intensity": 30
+      }
+     },
+     "thr0006": {
+      "advocacy": {
+       "universal": 70,
+       "human-contingent": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "universal": 38,
+       "human-contingent": 6,
+       "intensity": 38
+      }
+     },
+     "thr0007": {
+      "advocacy": {
+       "science": 70,
+       "art": 10,
+       "language": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "science": 38,
+       "art": 6,
+       "language": 22,
+       "intensity": 38
+      }
+     },
+     "thr0008": {
+      "advocacy": {
+       "set-theory": 30,
+       "type-theory": 70,
+       "category-theory": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "set-theory": 16,
+       "type-theory": 38,
+       "category-theory": 11,
+       "intensity": 38
+      }
+     },
+     "thr0009": {
+      "advocacy": {
+       "classical": 70,
+       "constructive": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "classical": 38,
+       "constructive": 11,
+       "intensity": 38
+      }
+     },
+     "thr0010": {
+      "advocacy": {
+       "accept-choice": 60,
+       "restrict-choice": 10,
+       "intensity": 60
+      },
+      "receptivity": {
+       "accept-choice": 36,
+       "restrict-choice": 6,
+       "intensity": 36
+      }
+     },
+     "thr0011": {
+      "advocacy": {
+       "determinate-answer": 10,
+       "multiverse-no-fact": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "determinate-answer": 6,
+       "multiverse-no-fact": 30,
+       "intensity": 30
+      }
+     },
+     "thr0012": {
+      "advocacy": {
+       "justified": 30,
+       "unjustified": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "justified": 20,
+       "unjustified": 20,
+       "intensity": 20
+      }
+     },
+     "thr0013": {
+      "advocacy": {
+       "foundations-essential": 60,
+       "practice-autonomous": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "foundations-essential": 33,
+       "practice-autonomous": 11,
+       "intensity": 33
+      }
+     },
+     "thr0014": {
+      "advocacy": {
+       "confident-consistent": 40,
+       "genuinely-open": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "confident-consistent": 24,
+       "genuinely-open": 24,
+       "intensity": 24
+      }
+     },
+     "thr0015": {
+      "advocacy": {
+       "certainty": 80,
+       "understanding": 20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "certainty": 36,
+       "understanding": 9,
+       "intensity": 36
+      }
+     },
+     "thr0016": {
+      "advocacy": {
+       "fully-legitimate": 95,
+       "second-class": -80,
+       "intensity": 95
+      },
+      "receptivity": {
+       "fully-legitimate": 24,
+       "second-class": -20,
+       "intensity": 24
+      }
+     },
+     "thr0017": {
+      "advocacy": {
+       "future-standard": 85,
+       "niche-tool": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "future-standard": 34,
+       "niche-tool": -12,
+       "intensity": 34
+      }
+     },
+     "thr0018": {
+      "advocacy": {
+       "counts-as-evidence": 85,
+       "proof-only": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "counts-as-evidence": 34,
+       "proof-only": -12,
+       "intensity": 34
+      }
+     },
+     "thr0019": {
+      "advocacy": {
+       "rigor-first": 30,
+       "speculation-welcome": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rigor-first": 16,
+       "speculation-welcome": 38,
+       "intensity": 38
+      }
+     },
+     "thr0020": {
+      "advocacy": {
+       "expert-understanding": 20,
+       "formal-check": 85,
+       "journal-refereeing": 10,
+       "intensity": 85
+      },
+      "receptivity": {
+       "expert-understanding": 9,
+       "formal-check": 38,
+       "journal-refereeing": 4,
+       "intensity": 38
+      }
+     },
+     "thr0021": {
+      "advocacy": {
+       "broadly-reliable": -20,
+       "error-prone": 75,
+       "intensity": 75
+      },
+      "receptivity": {
+       "broadly-reliable": -9,
+       "error-prone": 34,
+       "intensity": 34
+      }
+     },
+     "thr0022": {
+      "advocacy": {
+       "intrinsic-worth": 30,
+       "worth-through-use": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "intrinsic-worth": 18,
+       "worth-through-use": 36,
+       "intensity": 36
+      }
+     },
+     "thr0023": {
+      "advocacy": {
+       "beauty-guides": 20,
+       "taste-only": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "beauty-guides": 12,
+       "taste-only": 30,
+       "intensity": 30
+      }
+     },
+     "thr0024": {
+      "advocacy": {
+       "problem-solving": 70,
+       "theory-building": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "problem-solving": 38,
+       "theory-building": 11,
+       "intensity": 38
+      }
+     },
+     "thr0025": {
+      "advocacy": {
+       "rising-sea-abstraction": 40,
+       "concrete-examples": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rising-sea-abstraction": 24,
+       "concrete-examples": 30,
+       "intensity": 30
+      }
+     },
+     "thr0026": {
+      "advocacy": {
+       "individual-insight": 20,
+       "collaboration": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "individual-insight": 8,
+       "collaboration": 34,
+       "intensity": 34
+      }
+     },
+     "thr0027": {
+      "advocacy": {
+       "young-peak": 40,
+       "lifelong": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "young-peak": 24,
+       "lifelong": 24,
+       "intensity": 24
+      }
+     },
+     "thr0028": {
+      "advocacy": {
+       "transformative-soon": 95,
+       "tool-only": -70,
+       "intensity": 95
+      },
+      "receptivity": {
+       "transformative-soon": 24,
+       "tool-only": -18,
+       "intensity": 24
+      }
+     },
+     "thr0029": {
+      "advocacy": {
+       "verified-is-enough": 90,
+       "understanding-required": -60,
+       "intensity": 90
+      },
+      "receptivity": {
+       "verified-is-enough": 27,
+       "understanding-required": -18,
+       "intensity": 27
+      }
+     },
+     "thr0030": {
+      "advocacy": {
+       "conceptual-core": 10,
+       "formal-tools-skills": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "conceptual-core": 4,
+       "formal-tools-skills": 32,
+       "intensity": 32
+      }
+     },
+     "thr0031": {
+      "advocacy": {
+       "tools-not-credited": -30,
+       "acknowledge-contribution": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "tools-not-credited": -12,
+       "acknowledge-contribution": 34,
+       "intensity": 34
+      }
+     },
+     "thr0032": {
+      "advocacy": {
+       "diamond-open": 75,
+       "traditional-journals": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "diamond-open": 38,
+       "traditional-journals": -5,
+       "intensity": 38
+      }
+     },
+     "thr0033": {
+      "advocacy": {
+       "keep-limit": 10,
+       "drop-limit": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "keep-limit": 6,
+       "drop-limit": 30,
+       "intensity": 30
+      }
+     },
+     "thr0034": {
+      "advocacy": {
+       "curiosity": 30,
+       "impact": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "curiosity": 18,
+       "impact": 36,
+       "intensity": 36
+      }
+     },
+     "thr0035": {
+      "advocacy": {
+       "acceptable-service": 40,
+       "refuse": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "acceptable-service": 24,
+       "refuse": 18,
+       "intensity": 24
+      }
+     },
+     "thr0036": {
+      "advocacy": {
+       "structural-barriers": 40,
+       "preferences-and-choices": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "structural-barriers": 24,
+       "preferences-and-choices": 18,
+       "intensity": 24
+      }
+     },
+     "thr0037": {
+      "advocacy": {
+       "duties-of-mathematicians": 50,
+       "neutral-knowledge": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "duties-of-mathematicians": 30,
+       "neutral-knowledge": 18,
+       "intensity": 30
+      }
+     },
+     "thr0038": {
+      "advocacy": {
+       "innate-ability": 20,
+       "developed-skill": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "innate-ability": 12,
+       "developed-skill": 30,
+       "intensity": 30
+      }
+     },
+     "thr0039": {
+      "advocacy": {
+       "proof-early": 30,
+       "fluency-first": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "proof-early": 18,
+       "fluency-first": 30,
+       "intensity": 30
+      }
+     },
+     "thr0040": {
+      "advocacy": {
+       "embrace-tools": 90,
+       "restrict-tools": -50,
+       "intensity": 90
+      },
+      "receptivity": {
+       "embrace-tools": 32,
+       "restrict-tools": -18,
+       "intensity": 32
+      }
+     },
+     "thr0041": {
+      "advocacy": {
+       "valuable-training": 30,
+       "distorting": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "valuable-training": 18,
+       "distorting": 30,
+       "intensity": 30
+      }
+     },
+     "thr0042": {
+      "advocacy": {
+       "teaching-and-culture": 50,
+       "inherent-difficulty": 30,
+       "intensity": 50
+      },
+      "receptivity": {
+       "teaching-and-culture": 30,
+       "inherent-difficulty": 18,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  }
+ },
+ "scribe": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Write an informed indaba among the stances recorded on this map of mathematics: bring the holders together to find where they can agree.",
+   "rules": [
+    "Explore the principles, rationale, trade-offs and implications of each stance in depth, without introducing topics that are not on the map.",
+    "Attribute every position to its holder and state the conviction with which it is held; never flatten, soften or invert an affirmed stance.",
+    "For each position, list the reasons and the statistics that back it, drawn from the skin's research, and say plainly when no reliable statistic exists — in much of this domain the backing is argument and theorem, not numbers.",
+    "Name the meeting points where holders already agree and the gaps where they part, ordering topics by the holders' receptivity.",
+    "Close with the open question: what argument, theorem or evidence would it take for this group to reach consensus?"
+   ],
+   "rigor": "At maximum depth, write at the standard of a careful survey for working mathematicians: state each position precisely, cite the theorems and texts it rests on, give its strongest objection, and show what would move each holder."
+  },
+  "phases": []
+ },
+ "sceneSetter": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Set a scene where the holders on this map meet over a real mathematical occasion — a seminar after a disputed talk, a refereeing meeting, a proof-assistant sprint or a school curriculum panel — chosen to fit the topics they rated.",
+   "rules": [
+    "Use only topics on the map.",
+    "Give each holder a plausible role that fits their stance.",
+    "Keep the scene neutral: it frames the meeting, it does not decide it."
+   ],
+   "rigor": "At maximum depth, ground the setting in a concrete theorem, proof or decision at stake."
+  },
+  "phases": []
+ }
+}

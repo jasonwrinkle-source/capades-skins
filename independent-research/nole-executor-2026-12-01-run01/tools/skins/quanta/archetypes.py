@@ -1,0 +1,88 @@
+# Quanta archetypes. ratings: 42 entries "a,b[,c]|openness" in topic order (see topics.py).
+A = {}
+def a(i,name,about,me,why,open_,closed,r):
+    A[i]=dict(name=name,about=about,me=me,why=why,open=open_,closed=closed,r=[x.strip() for x in r.split(";") if x.strip()])
+a("qnt-string","The String Theorist",
+ "A high-energy theorist who sees string theory and holography as the best route to quantum gravity and a unified theory.",
+ "Holography taught us that spacetime is a hologram of entanglement.",
+ "Holds Strings, Quantum gravity, Emergent spacetime, Preserved information, Final theory, Beauty as a guide, Non-empirical support and Earned dominance because string theory's internal consistency and its black-hole results are the deepest clues available (§3.8–§3.11, §3.25, §3.27, §3.29, §3.37).",
+ "Receptive to emergent and information-theoretic views of spacetime and to dynamical dark energy.",
+ "Closed to information loss, the 'crisis' story and the charge of monoculture.",
+ "30,40,-40|55;50,20|60;-40,60|55;20,40|60;20,50|60;40,30|60;-20,60|55;95,-40,10|25;90,-70|30;-50,85|35;95,-80|25;75,-40|50;20,60|55;60,-20|55;-30,65|50;70,-30|50;65,-30|50;60,-20|55;65,-20|55;20,30|60;40,40|60;50,30|60;55,30|55;70,-30|45;80,-30|40;80,-20|45;80,-40|40;60,-20|55;20,75|40;30,60|60;-60,85|35;40,50|60;60,40|55;65,-10|55;10,40|60;40,40|60;85,-60|30;70,10|55;30,40|60;60,20|55;50,20|60;30,50|60")
+a("qnt-loop","The Loop Quantum Gravity Theorist",
+ "A relativist who quantises geometry directly, insists on background independence and is sceptical of string theory's dominance.",
+ "Space is woven from loops; there is no stage, only the actors.",
+ "Holds Loops, Quantum gravity, Passage, No beginning, Philosophy useful and Monoculture because general relativity's lesson is background independence and the field needs a plurality of approaches (§3.8, §3.14, §3.20, §3.35, §3.37).",
+ "Receptive to relational readings of quantum mechanics and to testability demands.",
+ "Closed to the multiverse, anthropic reasoning and string theory's claim to have earned its lead.",
+ "30,-40,0|55;20,50|60;-10,40|60;10,50|60;75,-50|45;20,40|60;55,30|55;-40,95,40|25;85,-60|35;45,50|55;65,-20|50;60,10|60;50,30|60;-30,80|45;-20,60|55;-20,60|50;-50,75|40;-40,70|45;50,-10|60;-40,80|40;50,30|60;30,55|55;-20,60|55;-30,65|50;40,30|55;40,40|60;10,50|55;20,40|55;65,-30|45;60,30|55;70,-30|45;10,70|55;30,50|60;50,20|60;85,-70|35;10,70|55;-70,90|25;40,40|60;30,40|60;30,60|55;60,10|60;-20,70|50")
+a("qnt-everettian","The Everettian",
+ "A foundations theorist who takes the Schrödinger equation literally: no collapse, a real universal wavefunction, many branching worlds.",
+ "Every outcome happens; we just find ourselves in one branch.",
+ "Holds Many worlds, Ontic, No collapse, Local, Interpretation matters, Deterministic, Physical observer and Block time because unitary quantum mechanics, read literally, needs nothing added (§3.1–§3.7, §3.14).",
+ "Receptive to emergent spacetime, the multiverse and the value of philosophy.",
+ "Closed to physical collapse, agent-centred readings and 'shut up and calculate'.",
+ "-40,95,-20|25;90,-60|30;-80,95|25;-30,80|40;90,-70|30;90,-60|30;-70,90|30;40,20,20|60;60,-20|55;30,50|60;75,-40|45;50,10|60;40,20|60;80,-50|40;-10,50|60;50,10|60;75,-50|40;60,-20|50;30,40|60;20,30|60;30,30|65;65,20|50;30,40|60;30,30|60;40,40|60;40,30|60;20,40|60;40,20|60;30,50|55;50,40|60;20,50|60;30,50|60;70,30|55;-30,60|50;85,-70|35;30,40|60;20,30|60;50,30|60;30,30|65;50,40|60;50,20|60;30,40|60")
+a("qnt-bohmian","The Bohmian",
+ "A mathematical physicist in the de Broglie–Bohm tradition: real particles with definite positions, a guiding wave, open nonlocality and rigour.",
+ "Particles have positions all the time; the wave tells them where to go.",
+ "Holds Pilot wave, Ontic, Nonlocal, Interpretation matters, Deterministic, Rigour, Information derivative and Philosophy useful because a clear ontology and rigorous mathematics are what physics owes its users (§3.1, §3.4, §3.5, §3.30, §3.34).",
+ "Receptive to collapse theories as fellow clear ontologies.",
+ "Closed to Copenhagen, agent-centred readings and 'it from bit'.",
+ "-60,-50,95|25;85,-60|35;-30,60|50;95,-70|25;95,-80|25;85,-50|35;-70,90|30;10,10,30|60;40,20|60;60,10|55;50,10|60;40,20|60;30,30|65;40,30|60;-10,40|60;30,30|60;-20,40|55;-20,40|55;30,30|60;20,20|65;30,30|65;70,-20|50;-10,30|60;0,40|60;40,30|60;20,40|60;-20,50|55;20,30|60;60,-20|50;85,-40|35;60,-10|55;10,60|60;60,30|55;-70,85|35;90,-70|30;0,60|55;-40,65|45;40,40|60;20,40|60;20,60|55;40,20|60;-10,50|60")
+a("qnt-qbist","The QBist Operationalist",
+ "A quantum-information theorist who reads quantum states as an agent's degrees of belief and the theory as a tool for agents.",
+ "A quantum state is my bet, not the world's furniture.",
+ "Holds Copenhagen, Epistemic, Local, Special observer and It from bit because quantum theory is best understood as a calculus for agents' expectations (§3.1, §3.2, §3.4, §3.7, §3.34).",
+ "Receptive to indeterminism and passage, and to information-theoretic reconstructions.",
+ "Closed to a real wavefunction and to treating observers as just systems.",
+ "85,-50,-60|35;-70,90|30;-40,40|55;-40,75|40;60,-20|55;-40,70|45;90,-60|30;20,20,30|60;50,10|60;20,50|60;40,10|60;40,20|60;30,20|65;-40,65|45;-10,30|65;40,20|60;-30,50|55;-20,40|60;10,40|60;10,10|65;30,30|65;30,30|65;20,30|65;20,30|65;-20,60|55;20,40|60;30,30|60;30,30|60;50,10|60;30,40|60;20,40|60;30,50|60;20,50|60;85,-60|35;70,-40|45;20,50|60;-10,40|60;40,40|60;30,40|60;40,40|60;60,10|60;20,40|60")
+a("qnt-collapse","The Collapse Theorist",
+ "A foundations physicist who thinks the wavefunction physically collapses — perhaps triggered by gravity — and that this can be tested.",
+ "Big things don't stay in superposition, and I want to know why.",
+ "Holds Physical collapse, Ontic, Nonlocal, Indeterministic, Classical gravity, Information lost, Fundamental spacetime and Required testability because definite outcomes need new dynamics that experiments can catch (§3.3, §3.6, §3.9, §3.11, §3.29).",
+ "Receptive to Penrose-style cosmology without a beginning and to the role of beauty.",
+ "Closed to many worlds and to observers playing a special role.",
+ "-30,-60,10|45;85,-60|35;95,-80|25;70,-30|45;90,-70|30;-50,85|35;-60,80|35;-30,0,40|55;-40,70|40;60,-30|50;-30,70|45;50,10|60;30,30|60;40,60|55;-10,50|60;-20,50|55;-30,50|55;-40,60|50;60,-10|55;-30,65|50;40,30|60;70,-10|50;0,40|60;-10,40|60;50,20|60;30,40|60;60,10|55;30,30|60;80,-50|40;50,40|60;60,-10|55;0,70|55;40,50|60;-50,70|45;75,-50|45;20,50|60;-40,60|50;30,40|60;30,30|65;30,50|60;40,20|60;0,50|60")
+a("qnt-phenomenologist","The Particle Phenomenologist",
+ "A theorist who works closely with collider experiments, computing what the data can test and arguing for the next machine.",
+ "Show me a prediction the next run can check.",
+ "Holds Shut up and calculate, Dark-matter particles, Naturalness as a guide, Symmetry, Build the collider, Required testability, Intuition and Collective credit because physics progresses by predictions confronted with data (§3.5, §3.12, §3.23, §3.28–§3.30, §3.39).",
+ "Receptive to effective-field-theory thinking and to big science.",
+ "Closed to non-empirical confirmation and to waiting on a collider.",
+ "60,10,-30|55;20,30|65;-20,40|60;20,30|65;-40,70|45;20,30|65;10,40|65;50,10,20|60;70,-30|50;30,30|65;60,-20|55;85,-50|40;50,30|60;20,20|65;-10,40|60;70,-20|55;-20,40|55;-30,50|55;50,20|60;20,20|65;50,40|60;40,20|60;75,-20|45;50,20|55;20,70|50;75,-20|50;40,40|60;90,-60|30;75,-50|40;-10,80|45;20,50|60;40,50|60;60,40|55;-10,50|60;-40,65|50;80,-20|45;40,30|60;50,50|60;80,-30|45;50,40|60;50,20|60;70,-10|50")
+a("qnt-cosmologist","The Standard-Model Cosmologist",
+ "A theoretical cosmologist working within ΛCDM and inflation, comfortable with anthropic and multiverse reasoning where the physics leads.",
+ "The CMB is the cleanest data set we have, and it says inflation plus cold dark matter.",
+ "Holds Established inflation, Dark-matter particles, Cosmological constant, Multiverse as science, Legitimate anthropics, Fine-tuning puzzle, Beginning, New physics in the Hubble tension and the Past Hypothesis because precision cosmology rewards the standard model and takes its extensions seriously (§3.12–§3.13, §3.16–§3.22).",
+ "Receptive to evolving dark energy and early-dark-energy fixes.",
+ "Closed to modified gravity and to dismissing inflation as untestable.",
+ "40,40,-20|60;30,30|65;-20,40|60;20,30|65;20,50|60;20,30|65;-10,50|60;40,20,30|60;70,-30|50;20,40|60;60,-20|55;90,-60|30;65,40|50;30,20|65;-20,60|55;90,-60|30;60,-20|50;65,-20|50;70,-20|50;60,20|55;60,50|55;75,10|50;40,30|60;20,30|60;40,40|60;50,30|60;40,30|60;50,30|60;50,40|55;20,50|65;10,60|55;50,50|60;50,40|60;20,40|60;30,30|65;70,20|55;30,30|60;50,40|60;50,30|60;60,40|55;50,20|60;50,30|60")
+a("qnt-critic","The Contrarian Critic",
+ "A theorist-turned-critic who argues that fundamental physics has lost its way through untestable theories, aesthetics and groupthink.",
+ "If no experiment can prove you wrong, you're not doing physics.",
+ "Holds Required testability, Beauty misleading, Naturalness failed, Crisis, Monoculture, Restrain hype, Multiverse not science, Anthropic cop-out, No fine-tuning puzzle, Supersymmetry unlikely and Wait on the collider because theory without tests drifts into fashion (§3.17–§3.19, §3.23–§3.24, §3.27–§3.29, §3.31, §3.37, §3.40).",
+ "Receptive to superdeterminism and to open competition for funding.",
+ "Closed to non-empirical confirmation and to bold public claims.",
+ "20,-30,20|55;50,20|60;20,30|60;-30,70|45;75,-50|45;80,-40|40;-30,60|55;-40,-10,50|50;40,30|60;40,40|60;40,30|60;40,40|55;40,40|60;40,30|60;-10,40|60;-10,60|50;-60,90|25;-60,85|30;-60,75|40;20,20|60;30,50|55;50,20|60;-60,85|30;-60,80|35;30,40|60;20,50|60;-70,90|25;-50,80|35;95,-80|20;60,40|55;90,-60|30;30,60|55;50,40|60;-20,50|60;60,-20|55;-20,60|50;-60,90|25;60,20|55;20,40|60;-40,90|30;40,30|60;-30,65|50")
+a("qnt-emergentist","The Emergentist",
+ "A condensed-matter-minded theorist who thinks new laws emerge at every level, symmetries are often emergent and there may be no final theory.",
+ "More is different — and the vacuum may be the most complex material of all.",
+ "Holds Emergence, Effective tower, Emergent symmetry, Emergent spacetime, Other routes to quantum gravity, Dynamical arrow and Small science because universality and emergence, not reduction, explain most of physics (§3.8, §3.10, §3.22, §3.25–§3.26, §3.33, §3.36).",
+ "Receptive to AI as a tool and to open competition.",
+ "Closed to reductionism, a final theory and flagship colliders.",
+ "50,0,-10|60;20,30|65;-10,40|60;10,30|65;-10,50|60;10,30|65;-20,50|60;-20,0,70|50;50,20|60;-20,75|45;50,10|60;60,20|60;40,30|60;20,30|65;-10,40|60;40,30|60;-20,50|55;-20,50|55;-10,50|60;10,20|65;30,40|60;20,60|55;-30,60|50;-20,50|55;-60,90|30;-40,85|35;-20,60|55;-40,65|45;60,-10|55;-20,70|50;30,40|60;20,70|55;-70,95|25;20,40|60;20,30|60;-50,85|35;-30,60|50;40,40|60;20,40|60;20,60|55;60,20|60;-20,60|50")
+a("qnt-lab-director","The Big-Lab Director",
+ "An institutional archetype: the director of a major international laboratory, responsible for flagship facilities, collaborations of thousands and a decades-long roadmap.",
+ "Our job is to make sure the next generation has a machine to work on.",
+ "Holds Build the collider, Big science, Community roadmap, Collective credit, Engage boldly, Healthy field, AI as discoverer and Structural barriers because a laboratory lives on long-term commitments, public support and people (§3.28, §3.31–§3.32, §3.36, §3.39–§3.42).",
+ "Receptive to most physics positions; leaves interpretation to others.",
+ "Closed to the crisis narrative and to waiting on new facilities.",
+ "40,10,-10|60;20,20|70;0,30|70;10,30|70;-10,50|60;10,20|70;0,40|65;30,10,20|65;50,10|65;20,30|65;40,10|65;75,-30|50;40,30|60;10,10|70;-10,30|70;50,10|60;-10,30|60;-10,30|60;30,20|65;10,10|70;50,40|60;20,20|70;50,20|60;40,30|60;40,40|60;60,10|60;30,30|65;95,-80|20;70,-30|50;10,40|65;-60,75|40;60,40|60;40,40|65;10,30|65;10,30|65;95,-50|25;10,20|70;30,60|60;85,-40|35;80,-30|45;65,10|55;90,-50|30")
+a("qnt-programme-officer","The Funding Programme Officer",
+ "An institutional archetype: a programme officer at a national science funder who must balance big and small science, accountability, careers and fairness.",
+ "Every grant is a bet with public money; I need to explain the odds.",
+ "Holds Journals needed, Individual credit, Structural barriers, Community roadmap, Required testability and AI as discoverer because funders answer for quality, careers and equity (§3.29, §3.32, §3.38–§3.39, §3.41–§3.42).",
+ "Receptive to almost every theory position — that is not the funder's call.",
+ "Closed to unrefereed preprints as the only record and to hype.",
+ "20,10,0|70;10,10|75;0,20|75;0,20|75;20,40|65;0,20|75;0,30|70;30,30,30|60;30,20|70;20,20|70;30,10|70;50,10|65;30,30|65;0,10|75;-10,30|70;40,20|65;-20,40|60;-10,30|65;20,20|70;0,10|75;40,40|65;10,20|70;30,30|65;20,30|65;20,40|65;30,20|70;-10,40|65;40,40|55;70,-30|50;30,40|65;30,40|60;60,40|55;30,40|65;10,30|70;30,20|65;50,55|55;10,40|60;-30,75|45;30,60|50;-20,70|50;80,-20|45;80,-10|45")

@@ -1,0 +1,10 @@
+# Nous (nouscapades) — proposal and build record
+
+- **Stance:** consciousness seen from the seminar room, the scanner, the AI lab, the farm, the intensive-care unit, the clinic and the courtroom — disputes mapped evenly, assuming no theory, discipline, company or policy is right; medical topics mapped, not advised on.
+- **Boundaries:** Nous = consciousness, mind, self, free will, mental disorder and diagnosis, brain technology as questions about minds. Lingua keeps LLM understanding of language, relativity, thought vs communication, bilingual advantage, critical period; Bio keeps biology; Philos gets general metaphysics/epistemology/ethics; Polis gets abortion, assisted-dying and AI-regulation law as policy; Tech gets AI in daily life; Praxi keeps statistical method.
+- **Categories (6) / topics (42):** Theories of Consciousness (7); Machine Minds (7); Animal and Edge-Case Minds (7); Self, Will and Agency (7); Mental Health and Diagnosis (7); Altered States, Death and Neurotech (7). Widgets: 36 sliders, 6 triangles.
+- **Archetypes (17; 4 institutional):** Physicalist Philosopher; Dualist-Panpsychist Philosopher; Consciousness Neuroscientist; Illusionist; AI Lab Researcher; AI-Safety Regulator (inst.); Animal Sentience Scientist; Animal Welfare Policy Officer (inst.); Neurologist; Bioethics Council Member (inst.); Biological Psychiatrist; Psychiatric Classification Committee Member (inst.); Critical Psychiatry Advocate; Neurodiversity Advocate; Neurolaw Scholar; Contemplative Teacher; Neurotech Entrepreneur.
+- **Spread:** max 3 central topics per archetype (8×3, 9×2; 0 null).
+- **Carry-over:** none (Lingua had 0 unheld poles).
+- **Risk topics:** Fetal Pain; Psychedelic Therapy; Antidepressants and the Serotonin Story; Autism: Difference or Disorder?; Compulsory Treatment; Brain Death as Death.
+- **Outcome:** 0 FAIL; 0 unheld; 0 null; 56/90 NS poles, 4 without a key text; 48 key-results spot-checks (3 corrected, 4 replaced/removed); 12 [Revision] tags; 28 source entries checked.

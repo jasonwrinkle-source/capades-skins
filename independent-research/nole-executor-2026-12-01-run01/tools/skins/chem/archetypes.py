@@ -1,0 +1,86 @@
+# Archetypes: id -> (name, about, aboutMe, research blurb dict, ratings string)
+# ratings: 42 entries "a,b[,c,d]|openness" in topic order (advocacy per pole, -100..100; openness 0..100)
+A = {}
+def a(i,name,about,me,who,why,open_,closed,r):
+    v=[x.strip() for x in r.split(";") if x.strip()]
+    A[i]=dict(name=name,about=about,me=me,who=who,why=why,open=open_,closed=closed,r=v)
+a("chm-reductionist","The Quantum Reductionist",
+ "A theoretical and computational chemist who sees chemistry as quantum physics applied to molecules.",
+ "Give me the Hamiltonian and enough computing power, and I will give you the chemistry.",
+ "Theoretical/computational chemistry in the Dirac tradition.",
+ "Holds Reducible and Computation first because ab initio success (§3.1, §3.9) shows physics underwrites chemical fact; treats bonds and shapes as models (§3.2, §3.3).",
+ "Open to data-driven claims on reproducibility and open data, and to energy arguments framed quantitatively.",
+ "Closed to the autonomy of chemical concepts and to 'natural is different' arguments, which it sees as unphysical.",
+ "85,-60|35;-30,70|60;-40,60|55;70,-30|50;50,-20|60;20,75,-20|45;85,-50|40;80,30,-10|50;85,-40|40;70,-20|60;40,-10|65;75,-30|60;30,70|60;75,-20,40|55;-20,60|55;-10,70|60;50,-10|60;20,40,50|60;-10,50|60;30,40|60;50,-20|60;30,20|50;-10,60|55;20,50,40|55;30,50,30|55;40,-10|60;-20,70|60;40,40|60;50,20|55;70,30,30|60;50,10|60;30,30|60;50,20|60;30,50|60;50,-20|55;40,30|50;30,40|55;30,40|60;70,20,30,-20|55;-10,40|55;75,-10|50;40,30|55")
+a("chm-synthesist","The Bench Synthesist",
+ "An organic chemist in the total-synthesis tradition, for whom making complex molecules is the heart of chemistry.",
+ "Chemistry is what happens in my flask; the molecule is the argument.",
+ "The synthetic organic tradition (Woodward, Corey and successors).",
+ "Holds Autonomous and Art of making because synthesis creates its objects and reasons in chemical concepts (§3.1, §3.6); holds Total synthesis essential and Elegance matters (§3.15, §3.20).",
+ "Open to bonding pluralism, to serendipity, and to industry partnership that values synthetic skill.",
+ "Closed to computation-first and AI hype, and to treating synthesis as a commodity.",
+ "-40,80|40;70,-10|45;75,-20|45;40,30|55;20,30|60;40,-30,85|40;80,-30|45;-10,70,60|50;-50,85|40;-10,60|40;30,30|55;20,50|45;70,10|50;30,40,60|60;90,-60|30;85,20|40;-20,80|45;20,70,30|55;50,20|55;90,-60|35;40,10|60;10,40|50;-10,60|50;-10,60,30|50;-10,60,30|55;-20,60|45;50,20|50;10,75|40;70,-20|40;30,20,30|60;20,30|60;30,20|60;40,20|60;40,30|60;20,20|60;60,20|50;20,50|50;60,10|50;-10,-10,70,-20|45;50,10|55;85,-20|40;10,60|50")
+a("chm-green","The Green Chemist",
+ "A chemist committed to Anastas and Warner's twelve principles: prevent waste, design safer chemicals, use renewable feedstocks.",
+ "The best waste is the waste you never make.",
+ "The green chemistry movement (Anastas & Warner 1998).",
+ "Holds Function first, Earth-abundant metals, Mandatory metrics and Producer proves safety because waste and hazard should be designed out (§3.16, §3.19, §3.22, §3.26).",
+ "Open to enzymes and electrochemistry, to feedstock switching, and to open data that exposes waste.",
+ "Closed to the neutral-toolmaker view and to precious-metal dependence.",
+ "-10,50|60;20,40|65;20,20|65;10,50|65;0,40|70;60,-10,50|60;30,60|55;30,60,20|60;30,50|60;50,20|65;40,10|65;70,-20|60;60,30|60;10,10,60|65;-10,50|55;-30,90|45;60,20|60;85,30,75|50;-40,90|40;50,40|60;-10,50|60;80,-50|40;60,30|50;40,10,70|50;50,60,70|50;85,-50|35;-30,80|45;60,40|55;-10,70|50;80,30,70|50;50,30|55;50,20|55;50,60|50;-10,85|45;-20,50|50;40,40|55;85,-60|35;20,60|55;70,20,40,-30|55;-10,60|55;-10,75|50;75,-30|45")
+a("chm-process","The Industrial Process Chemist",
+ "A chemist who scales reactions to tonnes in plants, judged by cost, yield, safety and reliability.",
+ "If it does not work at a thousand litres, it does not work.",
+ "Industrial and process chemistry.",
+ "Holds Function first, Utility only and Risk-based regulation because plants live on cost and real exposure (§3.16, §3.20, §3.23); favours strong patents and industry partnership (§3.38, §3.40).",
+ "Open to green metrics framed as cost savings, carbon capture, and clean ammonia.",
+ "Closed to class-wide bans, production caps and the 'worry is a signal' view.",
+ "30,30|60;10,30|65;20,10|70;10,60|65;0,30|70;50,40,20|60;85,-60|40;20,70,30|60;40,40|60;50,20|60;20,50|55;-20,70|45;30,70|55;10,10,70|65;-20,60|55;-40,95|35;60,30|55;50,80,40|55;30,60|55;-10,85|40;-30,60|50;-50,80|35;-60,90|30;-50,85,30|35;-60,80,40|35;-20,70|40;50,30|50;85,-10|40;80,-30|35;40,70,50|50;40,40|55;40,30|55;80,-30|40;75,30|45;30,10|55;20,50|50;20,70|45;90,-40|35;10,10,40,30|55;85,-50|35;30,70|55;20,40|50")
+a("chm-philosopher","The Philosopher of Chemistry",
+ "A pluralist and emergentist who studies chemistry's concepts and argues they are not reducible to physics.",
+ "Chemistry is not physics in disguise; its concepts earn their keep.",
+ "Philosophy of chemistry (e.g. Scerri, Hoffmann, Woolley).",
+ "Holds Autonomous, Model, Context-dependent shape and Pragmatic kinds because chemical concepts are irreducible and purpose-relative (§3.1–§3.4); holds Toolbox and Mechanism needed (§3.13, §3.14).",
+ "Highly open across practical and policy topics; listens to all bonding pictures.",
+ "Closed to strict reductionism and to utility-only views of beauty.",
+ "-60,85|50;20,60|70;-10,70|65;-10,75|65;30,50|70;70,-50,50|55;30,40|65;30,40,40|70;20,40|65;20,40|65;30,30|70;50,20|65;75,-10|55;-10,-10,90|60;50,20|65;50,40|65;20,40|65;30,30,30|70;10,20|70;85,-60|50;50,10|65;40,20|65;30,40|65;30,30,30|65;30,30,30|65;30,20|65;10,40|65;20,40|65;-20,70|55;30,20,30|70;20,20|70;20,20|70;20,30|70;20,30|70;20,30|65;40,40|60;70,-40|55;20,50|65;70,10,30,-30|60;10,40|65;40,50|65;50,20|60")
+a("chm-precaution","The Precautionary Regulator",
+ "An environmental-health advocate and regulator who puts the burden of proof on producers and acts early on hazards.",
+ "We should not have to count the bodies before we act.",
+ "Environmental health and precautionary regulation (Rio Declaration Principle 15; REACH).",
+ "Holds Producer proves safety, Hazard-based, Class-wide PFAS restriction and Legitimate signal because harms like CFCs and PFAS appeared long after release (§3.22–§3.24, §3.29).",
+ "Open on foundational and laboratory-method topics; receptive to essential-use compromises.",
+ "Closed to regulator-proves-harm, industry funding and carbon-capture-led plans.",
+ "10,10|70;0,20|80;0,10|80;10,40|70;0,20|80;40,0,10|70;-30,85|35;10,50,10|65;30,50|55;20,50|55;70,-20|50;90,-60|35;50,40|60;0,0,40|80;-10,30|65;-20,80|50;30,20|65;60,30,40|60;-30,70|50;0,50|70;-20,60|60;95,-80|25;90,-40|30;90,-30,40|30;85,40,40|40;85,-60|35;-40,85|40;85,-30|35;-60,90|30;70,-30,50|40;30,40|55;-10,60|45;30,70|50;-30,80|45;-20,80|35;-10,70|45;85,-60|30;-30,85|30;80,10,30,-40|50;-20,60|50;-10,60|55;85,-40|35")
+a("chm-autolab","The Automation Builder",
+ "A chemist building self-driving labs and machine-learning models, convinced data and robots will remake chemistry.",
+ "Let the robot run the experiments; let the model choose the next one.",
+ "Lab automation and chemical machine learning.",
+ "Holds Transformative, Mandatory open data, Prediction suffices and Modular synthesis because automation needs structured data and modular steps (§3.10, §3.12, §3.13, §3.17).",
+ "Open on catalysis, energy and teaching topics; receptive to reductionist arguments.",
+ "Closed to AI-skeptic claims and to subscription publishing that locks data away.",
+ "75,-30|50;-10,60|65;-10,40|65;20,60|60;10,50|65;30,60,10|55;80,-30|50;70,40,-30|50;80,-30|45;95,-70|30;70,-20|50;95,-50|30;-20,90|40;30,0,60|60;-40,75|40;-10,85|45;85,-30|40;40,50,60|60;10,50|60;-10,70|55;20,30|60;30,40|55;10,60|55;20,50,30|55;20,50,40|55;60,10|55;-30,85|40;70,0|55;50,20|55;60,30,40|60;40,30|60;50,20|60;50,30|60;40,50|60;60,-10|55;75,-20|40;20,60|50;75,-10|45;85,20,-20,-40|45;-10,60|50;50,40|55;40,30|55")
+a("chm-educator","The Chemistry Educator",
+ "A teacher and public communicator who wants chemistry understood, enjoyed and trusted.",
+ "Everything is chemistry; my job is to help people see it.",
+ "Chemical education and public engagement.",
+ "Holds Central science, Context first and Advocate because chemistry's relevance must be shown (§3.6, §3.41, §3.42); leans Misplaced fear but respects concern (§3.29).",
+ "Broadly open; moderate on most policy topics and receptive to every bonding picture.",
+ "Closed to principles-only teaching and to the applied-physics self-image.",
+ "0,50|70;40,40|70;50,20|70;30,40|70;30,60|70;90,-20,30|50;70,-10|50;30,60,40|65;20,70|60;30,40|65;30,40|65;50,20|65;80,-10|50;50,40,50|60;40,30|65;40,40|65;50,20|65;40,40,40|70;20,40|70;80,-20|55;60,0|60;40,30|60;20,40|60;30,40,30|60;40,40,30|60;40,20|60;10,40|65;70,10|55;70,30|60;40,20,30|65;30,30|65;30,30|65;40,30|65;30,40|65;30,30|60;50,30|60;60,10|60;20,50|60;60,10,40,-20|60;10,40|60;30,85|40;60,20|60")
+a("chm-openscience","The Open-Science Reformer",
+ "A researcher campaigning for reproducibility, open data and open access in chemistry.",
+ "If I cannot see your data, I cannot trust your result.",
+ "The open-science and research-integrity movement.",
+ "Holds Real crisis, Mandatory open data and Open, society-run publishing because hidden data and paywalls undermine trust (§3.11, §3.12, §3.39); holds Limited patents (§3.40).",
+ "Open on foundations, catalysis and energy topics.",
+ "Closed to commercial subscription publishing, editorial discretion on data, and strong patents.",
+ "20,30|65;10,40|70;10,20|70;10,40|70;0,40|70;50,10,20|65;50,30|60;30,70,20|60;40,40|60;60,20|60;90,-60|35;95,-80|25;40,60|60;10,10,50|70;10,40|65;20,50|65;60,20|60;40,40,40|70;10,40|70;20,40|70;20,30|65;60,-10|55;40,30|60;50,30,40|55;40,40,30|60;70,-20|50;-10,60|60;60,20|60;20,50|60;40,20,30|65;30,30|65;30,30|65;30,40|65;20,50|65;50,-10|60;70,-10|50;60,-10|55;-10,75|45;95,10,10,-85|25;-40,85|40;40,50|65;60,20|55")
+a("chm-medchem","The Medicinal Chemist",
+ "A drug-discovery chemist in industry who designs molecules for biological function under clinical and commercial pressure.",
+ "A molecule is only as good as what it does in a patient.",
+ "Pharmaceutical medicinal chemistry.",
+ "Holds Function first, Modular synthesis, Strong patents and Risk-based regulation because drug discovery is costly and failure-prone (§3.16, §3.17, §3.23, §3.40); keeps animal testing for now (§3.27).",
+ "Open on foundational, energy and catalysis topics.",
+ "Closed to limited patents and to hazard-based class bans that remove useful chemistry.",
+ "20,50|60;40,40|65;70,10|55;20,50|65;0,30|70;50,20,50|60;85,-40|40;30,50,60|60;60,40|55;70,-10|55;50,10|60;30,40|55;30,70|55;20,10,60|65;30,50|60;-20,90|40;80,10|50;60,70,50|60;40,40|60;30,50|60;-10,50|60;40,30|55;-30,80|40;-20,60,50|45;0,40,30|65;20,40|55;70,30|45;70,20|55;70,10|45;30,30,30|65;20,20|70;20,20|70;30,20|70;30,30|70;20,20|65;30,60|45;40,50|55;85,-20|40;20,30,30,30|60;90,-50|30;60,40|60;30,40|55")
