@@ -70,3 +70,24 @@ GLYPH_EXTRA = {
  "cloud":"M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18z",
  "code":"M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16",
 }
+
+# ---- Post-hoc rules retrofit, owner-approved 2026-12-02 08:51 CST (see RETROFIT-2026-12-02.md) ----
+S1 += """
+**Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** This skin was built before the standing rule that no archetype is a central (80+) holder on more than 3 topics. The retrofit applied it. It supersedes any spread statement above.
+- The old maximum was 10 central topics for one archetype (The Weapons-Lab Simulation Scientist); 3 topics had no central holder. The new maximum is 3, and every topic now has at least one central holder. Spread: 12 archetypes on 3 topics, 3 on 2, 3 on 1.
+- Four archetypes were added (18 in all): The GPU Performance Engineer, The Reproducibility Editor, The AI-for-Science Founder and The Computational Physics Educator. The skin already had 3 institutional archetypes (supercomputing centre, weapons laboratory, government adviser), so no new institutional voice was needed.
+- Original archetypes keep 80+ only on the holdings their own profiles name as defining; other 80+ values were lowered by new = min(78, old − 8), so each stays held (56+). Two understated holdings were raised. Each profile's derived "Holds at 80+" list is recomputed from the new values. Every change and its reason is listed in tools/skins/simul/RETROFIT-2026-12-02.md.
+- Topics and poles are unchanged. This is not blind-compromising: only this run's own files and the guides already read were used; no production skin content and no earlier reconstruction was consulted.
+"""
+S5 += """
+- **Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** Cap now met (old maximum 10, new maximum 3; spread 12×3, 3×2, 3×1); 3 institutional archetypes, unchanged. Subgrid Physics, Physicists Modelling Society and Supercomputer Rankings, the three topics without a central holder, now have one (Cosmological Simulator, Government Science Adviser, GPU Performance Engineer). *Unfit* (Climate Models for Policy) is still unheld. Weak spots: the four new voices are drawn from the field's open arguments and add no new statistics or Key results; the AI-for-Science Founder is a commercial voice whose claims would be company claims if quoted; two holdings were raised from 70–75 to 80. Not blind-compromising; no production content consulted.
+"""
+S6 += """
+Post-hoc rules retrofit (2026-12-02): no new sources, statistics or citations were added; the four new archetypes cite no works.
+"""
+SHAPES.update({
+ "sim-perf":'<path d="M8 50a24 24 0 0 1 48 0" fill="none"/><path d="M32 50l14-18" fill="none"/><circle cx="32" cy="50" r="3"/>',
+ "sim-repro":'<rect x="10" y="12" width="20" height="26" rx="2" fill="none"/><rect x="34" y="26" width="20" height="26" rx="2" fill="none"/><path d="M20 44v8h10M44 20v-8H34" fill="none"/>',
+ "sim-aistartup":'<path d="M32 6c10 8 12 22 8 34H24c-4-12-2-26 8-34z" fill="none"/><circle cx="32" cy="22" r="4" fill="none"/><path d="M24 40l-6 10 8-4M40 40l6 10-8-4M28 46h8l-4 10z" fill="none"/>',
+ "sim-educator":'<rect x="8" y="10" width="48" height="32" rx="2" fill="none"/><path d="M18 22l6 6-6 6M30 34h12M24 42l-6 12M40 42l6 12" fill="none"/>',
+})

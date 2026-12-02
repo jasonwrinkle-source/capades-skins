@@ -805,11 +805,11 @@ voca: 22 PASS, 0 FAIL, 0 WARN
 
 | Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
 |---|---|---|---|---|---|---|---|
-| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
-| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
-| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
-| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
-| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Chem | stance | 42 | 17 | 3 (IUPAC, REACH/ECHA, OPCW; added in the 2026-12-02 rules retrofit) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected; retrofit works: 2 of 2 verified by script. | No scripted check (no official-text quotes); retrofit: 11 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Theori | stance | 42 | 17 | 3 (IMU, Clay Mathematics Institute, England's DfE; added in the 2026-12-02 rules retrofit) | No registry; statistics checked online; retrofit works: 2 of 2 verified by script. | No scripted check; retrofit: 8 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Quanta | stance | 42 | 17 | 2 | 26 key-results works spot-checked online; retrofit works: 2 of 2 verified by script. | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
+| Experi | stance | 42 | 18 | 3 (IAU CPS added in the 2026-12-02 rules retrofit) | 20 spot-checked | No scripted check; retrofit: 2 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Simul | stance | 42 | 18 | 3 | 21 spot-checked | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
 | Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
 | Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
 | Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
@@ -830,4 +830,21 @@ voca: 22 PASS, 0 FAIL, 0 WARN
 | Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
 | Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
 | Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
-| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+| **Total** | 22 stance, 3 activity | **1,078** | **567** | **104** | | | |
+
+## Post-hoc rules retrofit, 2026-12-02 (owner-approved at 8:51 AM CST)
+
+Chem, Theori, Quanta, Experi and Simul were rebuilt with `tools/build.py` after the retrofit (cap 3 central topics per archetype; every topic centrally held; at least 2 institutional archetypes). Then all 25 skins were validated with `tools/validate.py`: **0 FAIL in every skin** (Chem 22 PASS, Theori 22, Quanta 23, Experi 23, Simul 23; the other 20 skins 23–24 PASS each, including the new give_receive check). Validation outputs of the other 20 skins were not committed by this step.
+
+| Skin | Max central (old → new) | Spread (new) | Archetypes | Institutional | Topics with no central holder | Unheld poles | Changed profiles | Official-text spans (misses) | Works verified |
+|---|---|---|---|---|---|---|---|---|---|
+| Chem | 17 → 3 | 13×3, 2×2, 2×1 | 10 → 17 | 0 → 3 | 8 → 0 | 9 → 2 | 52 | 11 (0) | 2/2 |
+| Theori | 17 → 3 | 13×3, 3×2, 1×1 | 11 → 17 | 0 → 3 | 2 → 0 | 6 → 1 | 96 | 8 (0) | 2/2 |
+| Quanta | 11 → 3 | 14×3, 3×2 | 12 → 17 | 2 → 2 | 7 → 0 | 4 → 1 | 40 | — | 2/2 |
+| Experi | 9 → 3 | 10×3, 6×2, 2×1 | 13 → 18 | 2 → 3 | 10 → 0 | 4 → 4 | 38 | 2 (0) | — |
+| Simul | 10 → 3 | 12×3, 3×2, 3×1 | 14 → 18 | 3 → 3 | 3 → 0 | 1 → 1 | 27 | — | — |
+
+- Cap checked by script (any pole at 80+ counts as a central holding, as in the final-QA cross-skin check): maximum 3 in all five skins.
+- Emblems: 567 files for 567 archetypes (27 new), all parse.
+- Receptivity re-derived by the builder from unchanged openness; the validator's exact-fraction check passes.
+- Change logs with reasons: tools/skins/<skin>/RETROFIT-2026-12-02.md. Not blind-compromising; no production content consulted.

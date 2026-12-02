@@ -93,3 +93,94 @@ a("exp-early","The Early-Career Experimentalist",
  "Receptive to skills-based teaching and citizen science.",
  "Closed to the claim that long postdocs are just training.",
  "60,30|60;60,30|60;40,40,60|60;40,40|60;75,-20|50;60,30|60;40,60|55;10,40|65;30,30|65;20,40|65;30,40|65;20,30|65;20,60|55;40,30|60;30,30|65;20,20,60|60;50,40|60;30,30|65;50,20|60;60,30|55;70,20|55;30,30|65;80,-20|45;85,-10|45;20,50|60;20,60|55;30,50|60;30,40|60;30,40|60;40,40|60;0,65|50;60,30|55;70,10|55;-10,50|60;75,-10|50;80,-10|45;90,-60|30;70,20|55;-40,85|35;80,-10|45;50,30|60;50,60|55")
+
+# ======================================================================================================
+# Post-hoc rules retrofit — owner-approved 2026-12-02 08:51 CST (America/Chicago).
+# Brings this pre-rule skin up to the standing rules adopted later in the run: cap of 3 topics per archetype
+# as a central (80+) holder (owner ruling 15), >=1 central holder per topic, >=2 institutional archetypes
+# (ruling 5 as applied from Bio onward). Not blind-compromising: the retrofit used only this run's own files,
+# the guides already read, and official texts fetched from the open web; no production skin content and no
+# earlier reconstruction was consulted. Full change log with reasons: RETROFIT-2026-12-02.md (same folder).
+# Method:
+#  - NEW: archetypes added below with a(...); ratings = defaults by pole count + per-topic overrides
+#    (the matrix method of ruling 13). Openness is one value per new archetype unless overridden.
+#  - KEEP: for each original archetype, the topics (by §3 number) on which it stays a central holder —
+#    chosen from the holdings its own profile ("Why") names as defining. Every other 80+ value it holds is
+#    lowered by new = min(78, old - 8): still a strong holding (>=56), no longer a defining one.
+#  - SET: explicit value changes, each with its reason (applied before KEEP-lowering; old value asserted).
+# ======================================================================================================
+from topics import T as _T
+def nb(i,name,about,me,who,why,open_,closed,op,dflt,ov):
+    """New archetype from defaults by pole count (dflt: {2:'a,b',3:'a,b,c',4:'a,b,c,d'}) and overrides {sec:'a,b' or 'a,b|op'}."""
+    r=[]
+    for k,t in enumerate(_T,1):
+        s=ov.get(k,dflt[len(t["poles"])])
+        if "|" not in s: s=f"{s}|{op}"
+        assert len(s.split("|")[0].split(","))==len(t["poles"]),(i,k,s)
+        r.append(s)
+    import inspect
+    if len(inspect.signature(a).parameters)==9: a(i,name,about,me,who,why,open_,closed,";".join(r))
+    else: a(i,name,about,me,why+" Grounding: "+who,open_,closed,";".join(r))
+RETRO_LOG=[]
+def _retro(KEEP,SET):
+    for aid,sec,j,old,new,why in SET:
+        advs,op=A[aid]["r"][sec-1].split("|"); v=[int(x) for x in advs.split(",")]
+        assert v[j]==old,(aid,sec,j,v,old); v2=list(v); v2[j]=new
+        A[aid]["r"][sec-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,sec,v,v2,why))
+    for aid,secs in KEEP.items():
+        for k,s in enumerate(A[aid]["r"],1):
+            if k in secs: continue
+            advs,op=s.split("|"); v=[int(x) for x in advs.split(",")]
+            v2=[min(78,x-8) if x>=80 else x for x in v]
+            if v2!=v: A[aid]["r"][k-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,k,v,v2,"cap"))
+
+D2={2:"20,20",3:"20,20,20"}
+nb("exp-smtheorist","The Standard-Model Theorist",
+ "A precision theorist (lattice QCD and global fits) who works hand in hand with experiments and has watched most anomalies dissolve under better theory and data.",
+ "Most anomalies are the Standard Model wearing a disguise; the job is to compute it well enough to tell.",
+ "Precision Standard-Model theory: lattice QCD and global fits.",
+ "Holds Resolved (§3.10) because lattice-QCD predictions of the muon's magnetic moment agree with experiment, and Ruled out (§3.12) because the single light sterile neutrino no longer fits the combined short-baseline data; leans Systematics first and Self-correcting (§3.4, §3.26). Added in the 2026-12-02 rules retrofit.",
+ "Open to big machines, to open data and to Bayesian global fits.",
+ "Closed to reading every tension as new physics before the theory error is understood.",
+ 55,D2,{3:"30,40,60",4:"-20,70",10:"-30,85",11:"30,60",12:"-30,80",24:"50,40",26:"60,30",27:"60,20",23:"60,20"})
+nb("exp-datasteward","The Open-Data Steward",
+ "A physicist who runs data preservation and open-data releases for a large experiment and argues that public money buys public data.",
+ "The data outlive the collaboration; if they are not released and documented, they are lost.",
+ "Data preservation and open data in physics.",
+ "Holds Release (§3.23) because data released after a delay allow reuse, re-analysis and teaching long after a collaboration ends; leans Concern on reproducibility and Real research for citizen science (§3.27, §3.41). Added in the 2026-12-02 rules retrofit.",
+ "Open to machine learning on public data, to external review and to citizen science.",
+ "Closed to collaborations keeping publicly funded data closed indefinitely.",
+ 55,D2,{6:"70,20",23:"90,-50",24:"60,30",25:"40,60",27:"-20,65",28:"30,60",41:"70,20"})
+nb("exp-industry","The Industry Physicist",
+ "A physicist who left a postdoc for industry (sensors, semiconductors, defence-adjacent R&D) and sees that path as a success, not a loss.",
+ "I still do physics every day; I just ship it.",
+ "Industrial physics careers.",
+ "Holds Embrace ML (§3.24), Acceptable military funding (§3.31) and leans Success on leaving academia (§3.42) because industry and defence fund large shares of applied physics and use machine learning routinely. Added in the 2026-12-02 rules retrofit.",
+ "Open to project-driven R&D, to private fusion and to quantum sensors as transformative.",
+ "Closed to treating industry careers as failure and to blanket refusal of defence funding.",
+ 55,D2,{20:"20,70",21:"70,30",24:"85,-20",29:"50,40",30:"60,40",31:"80,-20",37:"60,30",42:"75,-20"})
+nb("exp-iaucps","The IAU Dark-Sky Officer",
+ "Institutional archetype. An officer of the International Astronomical Union's Centre for the Protection of the Dark and Quiet Sky from Satellite Constellation Interference (IAU CPS). Organisation claims are labelled as such.",
+ "The night sky is shared infrastructure for science and a heritage for everyone; it needs rules.",
+ "IAU CPS home and About pages (organisation claim).",
+ "Holds Regulate (§3.19) because the IAU says it 'is deeply concerned about the increasing number of launched and planned satellite constellations in mainly low Earth orbits' and that the CPS works to 'help mitigate the negative impact of satellite constellations on ground-based optical and radio astronomy observations' (organisation claims); leans Priority on facilities' carbon footprint and Formal codes (§3.33, §3.40).",
+ "Open to industry cooperation on mitigation, to open data and to citizen science.",
+ "Closed to leaving the sky to astronomers' software fixes alone.",
+ 60,D2,{19:"90,-30",23:"60,20",33:"60,30",40:"60,30",41:"60,30",32:"60,20"})
+nb("exp-accelerator","The Accelerator Physicist",
+ "An accelerator physicist working on plasma wakefield acceleration and the next generation of machines.",
+ "Every frontier machine has cost more and taken longer than planned — and every one was worth it.",
+ "Accelerator physics: plasma wakefield and advanced acceleration.",
+ "Holds Plasma acceleration (§3.22) because wakefields reach gradients far beyond radio-frequency cavities, and Accept (§3.34) because overruns are the price of building what has never been built; leans Muon collider (§3.16). Added in the 2026-12-02 rules retrofit.",
+ "Open to blue-sky detector and accelerator R&D, to big machines and to international collaboration.",
+ "Closed to strict cost caps that cancel frontier machines midway.",
+ 55,D2,{16:"40,30,70",17:"-20,70",20:"70,30",22:"85,-20",34:"80,-20",32:"70,-20"})
+
+KEEP={"exp-collider":{16,17,28},"exp-precision":{20,36,38},"exp-galaxy":{7,8},"exp-ladder":{4,9,11},"exp-dm":{1,5,13},
+      "exp-gw":{18,41},"exp-neutrino":{2,6},"exp-quantum":{14,15,21},"exp-fusion":{29,30,42},"exp-statistician":{3,26,27},
+      "exp-facility":{33,35,40},"exp-editor":{25,28,32},"exp-early":{37,39,40}}
+SET=[("exp-ladder",11,1,70,80,"Its profile names Systematic neutron lifetime (§3.11) and its outlook is calibration first; 70 understated it."),
+     ("exp-gw",18,0,70,80,"Its profile names Ground-based detectors first (§3.18) as a holding; 70 understated it."),
+     ("exp-statistician",26,1,75,80,"Its profile names Reform of misconduct handling (§3.26) as a holding; 75 understated it."),
+     ("exp-statistician",27,1,70,80,"Its profile names Reproducibility concern (§3.27) as a holding; 70 understated it.")]
+_retro(KEEP,SET)

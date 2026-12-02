@@ -93,3 +93,25 @@ GLYPH_EXTRA = {
  "question":"M8 8a4 4 0 1 1 6 3c-1 1-2 2-2 4M12 19v1",
  "layers":"M12 4l9 4-9 4-9-4zM3 12l9 4 9-4M3 16l9 4 9-4",
 }
+
+# ---- Post-hoc rules retrofit, owner-approved 2026-12-02 08:51 CST (see RETROFIT-2026-12-02.md) ----
+S1 += """
+**Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** This skin was built before the standing rule that no archetype is a central (80+) holder on more than 3 topics. The retrofit applied it. It supersedes any spread statement above.
+- The old maximum was 11 central topics for one archetype (The Contrarian Critic); the new maximum is 3, and every topic keeps at least one central holder. Spread: 14 archetypes on 3 topics, 3 on 2.
+- Five archetypes were added (17 in all): The Philosopher of Cosmology, The Philosopher of Physics, The Survey Astronomer, The Supersymmetry Phenomenologist and The Machine-Learning Physicist. The skin already had 2 institutional archetypes (the laboratory director and the programme officer), so no new institutional voice was needed.
+- Original archetypes keep 80+ only on the holdings their own profiles name as defining; other 80+ values were lowered by new = min(78, old − 8), so each stays held (56+). Two understated holdings were raised. Every change and its reason is listed in tools/skins/quanta/RETROFIT-2026-12-02.md.
+- Topics and poles are unchanged. This is not blind-compromising: only this run's own files and the guides already read were used; no production skin content and no earlier reconstruction was consulted.
+"""
+S5 += """
+- **Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** Cap now met (old maximum 11, new maximum 3; spread 14×3, 3×2); 2 institutional archetypes, unchanged. The new archetypes now hold three poles the first bullet lists as unheld: *Possible* (Philosopher of Physics, 80), *Systematics* (Survey Astronomer, 85) and *Modified gravity* (Philosopher of Physics, 60). Still unheld: *Individual choices* (Representation in Physics). Weak spots: the two institutional voices are generic (a laboratory director, a funder's programme officer) and are not grounded in a named body's texts; the Supersymmetry Phenomenologist and Survey Astronomer are described from the field's open arguments, with no new statistics; the new archetypes' 80+ holdings come with no new Key results. Not blind-compromising; no production content consulted.
+"""
+S6 += """
+Post-hoc rules retrofit (2026-12-02) — works named in new archetype profiles, verified by script: Albert, *Time and Chance* (2000) (Open Library); Merritt, *A Philosophical Approach to MOND* (2020) (Open Library). No new statistics were added.
+"""
+SHAPES.update({
+ "qnt-philcosmo":'<circle cx="32" cy="32" r="6"/><circle cx="32" cy="32" r="16" fill="none"/><circle cx="32" cy="32" r="26" fill="none" stroke-dasharray="4 5"/>',
+ "qnt-philphys":'<path d="M12 52C12 30 52 34 52 12" fill="none"/><path d="M12 12c0 22 40 18 40 40" fill="none"/><circle cx="32" cy="32" r="4"/>',
+ "qnt-survey":'<path d="M10 50l20-34 6 4-20 34z" fill="none"/><path d="M26 44l10 12M22 44l-8 12" fill="none"/><circle cx="48" cy="12" r="2"/><circle cx="54" cy="24" r="2"/><circle cx="44" cy="26" r="2"/>',
+ "qnt-susy":'<circle cx="20" cy="32" r="10" fill="none"/><circle cx="44" cy="32" r="10"/><path d="M30 32h4" fill="none"/>',
+ "qnt-mlphys":'<circle cx="14" cy="18" r="4"/><circle cx="14" cy="46" r="4"/><circle cx="32" cy="12" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="32" cy="52" r="4"/><circle cx="50" cy="32" r="4"/><path d="M14 18L32 12M14 18L32 32M14 18L32 52M14 46L32 12M14 46L32 32M14 46L32 52M32 12L50 32M32 32L50 32M32 52L50 32" fill="none" stroke-width="1.5"/>',
+})

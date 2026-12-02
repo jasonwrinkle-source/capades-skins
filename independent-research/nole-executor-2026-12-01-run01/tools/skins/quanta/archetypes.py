@@ -86,3 +86,92 @@ a("qnt-programme-officer","The Funding Programme Officer",
  "Receptive to almost every theory position — that is not the funder's call.",
  "Closed to unrefereed preprints as the only record and to hype.",
  "20,10,0|70;10,10|75;0,20|75;0,20|75;20,40|65;0,20|75;0,30|70;30,30,30|60;30,20|70;20,20|70;30,10|70;50,10|65;30,30|65;0,10|75;-10,30|70;40,20|65;-20,40|60;-10,30|65;20,20|70;0,10|75;40,40|65;10,20|70;30,30|65;20,30|65;20,40|65;30,20|70;-10,40|65;40,40|55;70,-30|50;30,40|65;30,40|60;60,40|55;30,40|65;10,30|70;30,20|65;50,55|55;10,40|60;-30,75|45;30,60|50;-20,70|50;80,-20|45;80,-10|45")
+
+# ======================================================================================================
+# Post-hoc rules retrofit — owner-approved 2026-12-02 08:51 CST (America/Chicago).
+# Brings this pre-rule skin up to the standing rules adopted later in the run: cap of 3 topics per archetype
+# as a central (80+) holder (owner ruling 15), >=1 central holder per topic, >=2 institutional archetypes
+# (ruling 5 as applied from Bio onward). Not blind-compromising: the retrofit used only this run's own files,
+# the guides already read, and official texts fetched from the open web; no production skin content and no
+# earlier reconstruction was consulted. Full change log with reasons: RETROFIT-2026-12-02.md (same folder).
+# Method:
+#  - NEW: archetypes added below with a(...); ratings = defaults by pole count + per-topic overrides
+#    (the matrix method of ruling 13). Openness is one value per new archetype unless overridden.
+#  - KEEP: for each original archetype, the topics (by §3 number) on which it stays a central holder —
+#    chosen from the holdings its own profile ("Why") names as defining. Every other 80+ value it holds is
+#    lowered by new = min(78, old - 8): still a strong holding (>=56), no longer a defining one.
+#  - SET: explicit value changes, each with its reason (applied before KEEP-lowering; old value asserted).
+# ======================================================================================================
+from topics import T as _T
+def nb(i,name,about,me,who,why,open_,closed,op,dflt,ov):
+    """New archetype from defaults by pole count (dflt: {2:'a,b',3:'a,b,c',4:'a,b,c,d'}) and overrides {sec:'a,b' or 'a,b|op'}."""
+    r=[]
+    for k,t in enumerate(_T,1):
+        s=ov.get(k,dflt[len(t["poles"])])
+        if "|" not in s: s=f"{s}|{op}"
+        assert len(s.split("|")[0].split(","))==len(t["poles"]),(i,k,s)
+        r.append(s)
+    import inspect
+    if len(inspect.signature(a).parameters)==9: a(i,name,about,me,who,why,open_,closed,";".join(r))
+    else: a(i,name,about,me,why+" Grounding: "+who,open_,closed,";".join(r))
+RETRO_LOG=[]
+def _retro(KEEP,SET):
+    for aid,sec,j,old,new,why in SET:
+        advs,op=A[aid]["r"][sec-1].split("|"); v=[int(x) for x in advs.split(",")]
+        assert v[j]==old,(aid,sec,j,v,old); v2=list(v); v2[j]=new
+        A[aid]["r"][sec-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,sec,v,v2,why))
+    for aid,secs in KEEP.items():
+        for k,s in enumerate(A[aid]["r"],1):
+            if k in secs: continue
+            advs,op=s.split("|"); v=[int(x) for x in advs.split(",")]
+            v2=[min(78,x-8) if x>=80 else x for x in v]
+            if v2!=v: A[aid]["r"][k-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,k,v,v2,"cap"))
+
+D2={2:"20,20",3:"20,20,20"}
+nb("qnt-philcosmo","The Philosopher of Cosmology",
+ "A philosopher of cosmology and statistical physics who treats the low-entropy beginning, fine-tuning and observer selection as real explanatory problems.",
+ "Why the universe started so special is a question physics raised and has not answered.",
+ "Philosophy of cosmology and of statistical mechanics (e.g. Albert, *Time and Chance*, 2000, on the Past Hypothesis).",
+ "Holds Boundary condition (§3.22) because the arrow of time traces to a low-entropy initial state, Puzzle (§3.19) because constants poised for complexity call for explanation, and Legitimate (§3.18) because observer selection is a sound inference when the ensemble is real. Added in the 2026-12-02 rules retrofit.",
+ "Open to inflation, to the multiverse as a hypothesis and to philosophy-physics collaboration.",
+ "Closed to dismissing fine-tuning as a pseudo-problem and to purely dynamical arrows that smuggle in the initial condition.",
+ 55,D2,{14:"60,40",16:"50,40",17:"50,40",18:"80,-30",19:"80,-30",20:"50,30",22:"85,-30",35:"75,-30"})
+nb("qnt-philphys","The Philosopher of Physics",
+ "A philosopher of spacetime and physical theory who asks what general relativity and quantum theory actually permit, and who defends philosophy's role inside physics.",
+ "If the equations allow a closed timelike curve, the burden is on you to show nature forbids it.",
+ "Philosophy of spacetime and of physics (e.g. Merritt, *A Philosophical Approach to MOND*, 2020, on dark matter as a test of method).",
+ "Holds Possible (§3.15) because general relativity has solutions with closed timelike curves and consistency conditions remove the paradoxes, and Useful (§3.35) because conceptual clarity has driven foundations work; leans Modified gravity on dark matter (§3.12) as a live methodological rival. Added in the 2026-12-02 rules retrofit.",
+ "Open to every interpretation of quantum mechanics as a serious research programme, and to pluralism in quantum gravity.",
+ "Closed to the view that philosophy is useless to physics and to declaring questions meaningless by fiat.",
+ 60,D2,{5:"75,-30",12:"40,60",15:"80,-20",14:"55,40",20:"30,40",35:"90,-60",37:"20,60",10:"40,50"})
+nb("qnt-survey","The Survey Astronomer",
+ "An observational astronomer on large distance-ladder and survey programmes who has watched exciting signals fade under better calibration.",
+ "Before new physics, check the calibration — then check it again with a different method.",
+ "Observational cosmology: distance-ladder cross-checks and large galaxy surveys.",
+ "Holds Systematics (§3.21) because independent distance indicators disagree among themselves and cross-checks have shrunk claimed tensions before, and Restrain hype (§3.40) because premature announcements (such as early claims of primordial gravitational waves later traced to dust) erode trust. Added in the 2026-12-02 rules retrofit.",
+ "Open to the cosmological constant as the working model, to collider and survey big science and to required testability.",
+ "Closed to announcing new physics from a single method's tension.",
+ 55,D2,{13:"70,40",16:"60,30",21:"30,85",29:"75,-20",36:"70,30",38:"30,60",40:"-40,85",12:"60,30"})
+nb("qnt-susy","The Supersymmetry Phenomenologist",
+ "A particle phenomenologist who still sees supersymmetry and naturalness as the best guides to physics beyond the Standard Model, despite the LHC's null results so far.",
+ "The Higgs mass is still unnatural; something has to protect it, and supersymmetry is the most elegant candidate.",
+ "Beyond-Standard-Model phenomenology (naturalness and supersymmetry).",
+ "Holds Promising (§3.24), Guide (§3.23) and Reliable guide (§3.27) because supersymmetry solves the hierarchy problem, improves gauge-coupling unification and offers dark-matter candidates; it reads the LHC's null results as narrowing, not refuting, the space. Added in the 2026-12-02 rules retrofit.",
+ "Open to building the next collider, to dark-matter particles and to string-inspired model building.",
+ "Closed to declaring naturalness dead and to the 'crisis' narrative.",
+ 55,D2,{8:"60,10,20",12:"75,-20",23:"80,-30",24:"85,-30",25:"60,30",26:"70,20",27:"80,-20",28:"75,-20",31:"-30,70",37:"60,30"})
+nb("qnt-mlphys","The Machine-Learning Physicist",
+ "A theorist using machine learning to search for structures, conjectures and new solutions in theoretical physics.",
+ "Models are already finding patterns we missed; the open question is how fast they become collaborators.",
+ "Machine learning for theoretical physics.",
+ "Holds Discoverer (§3.32) because machine-learning systems have begun to suggest conjectures and solutions humans then prove, and Preprints suffice (§3.38) because the field already lives on the arXiv and open code. Added in the 2026-12-02 rules retrofit.",
+ "Open to big collaborations, to open competition for funding and to bold public communication.",
+ "Closed to journals as gatekeepers and to dismissing AI as a mere calculator.",
+ 55,D2,{31:"30,60",32:"85,-20",36:"60,40",38:"80,-30",39:"60,30",40:"60,20",42:"20,60",30:"30,60"})
+
+KEEP={"qnt-string":{8,10,11},"qnt-loop":{8,9,20},"qnt-everettian":{1,3,14},"qnt-bohmian":{1,4,5},"qnt-qbist":{2,7,34},
+      "qnt-collapse":{3,6,29},"qnt-phenomenologist":{12,28,30},"qnt-cosmologist":{12,13,16},"qnt-critic":{17,31,37},
+      "qnt-emergentist":{25,26,33},"qnt-lab-director":{28,36,39},"qnt-programme-officer":{38,41,42}}
+SET=[("qnt-cosmologist",13,0,65,80,"Its profile names the cosmological constant (§3.13) as a holding; the precision-cosmology standard model it defends is Lambda-CDM, so 65 understated it."),
+     ("qnt-programme-officer",38,1,75,80,"Its profile names Journals needed (§3.38) as a holding; a funder answerable for quality relies on peer review, so 75 understated it.")]
+_retro(KEEP,SET)

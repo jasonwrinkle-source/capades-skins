@@ -80,3 +80,30 @@ GLYPH_EXTRA = {
  "medal":"M12 15m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M8 3l4 7 4-7",
  "brain":"M12 4c-4 0-7 3-7 7 0 3 2 5 4 6v3h6v-3c2-1 4-3 4-6 0-4-3-7-7-7zM12 4v13",
 }
+
+# ---- Post-hoc rules retrofit, owner-approved 2026-12-02 08:51 CST (see RETROFIT-2026-12-02.md) ----
+S1 += """
+**Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** This skin was built before two standing rules: no archetype is a central (80+) holder on more than 3 topics, and each skin has at least 2 institutional archetypes. The retrofit applied them. It supersedes any spread or institution statement above.
+- The old maximum was 17 central topics for one archetype (The Platonist); the new maximum is 3, and every topic keeps at least one central holder. Spread: 13 archetypes on 3 topics, 3 on 2, 1 on 1.
+- Six archetypes were added (17 in all): The Ethnomathematician, The Ethics-in-Mathematics Advocate, The Working Research Mathematician, and three institutional voices grounded in official texts — The IMU Prize Committee Officer (International Mathematical Union), The Clay Institute Prize Officer (Clay Mathematics Institute) and The National Curriculum Official (Department for Education, England). Their official-text quotes are organisation claims and were checked by script against the fetched pages.
+- Original archetypes keep 80+ only on the holdings their own profiles name as defining; other 80+ values were lowered by new = min(78, old − 8), so each stays held (56+). Every change and its reason is listed in tools/skins/theori/RETROFIT-2026-12-02.md.
+- Topics and poles are unchanged. This is not blind-compromising: only this run's own files, the guides already read, and official texts fetched from the open web were used; no production skin content and no earlier reconstruction was consulted.
+"""
+S5 += """
+- **Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** Cap now met (old maximum 17, new maximum 3; spread 13×3, 3×2, 1×1); 3 institutional archetypes (IMU, Clay Mathematics Institute, England's Department for Education). The new archetypes now hold five poles the first bullet lists as unheld: *Refereed publication* (Clay Institute Prize Officer, 85), *Traditional journals* (Clay, 60), *Drop* (Working Research Mathematician, 70), *Tools, not authors* (Working Research Mathematician, 60), *Distorting* (Ethnomathematician, 60). Still unheld: *Preferences and choices* (Gender Gap) — no voice here argues it, and inventing one to fill the slot would not be honest research. Weak spots: the three institutional voices are Western (UK, US-founded CMI, IMU in Berlin) and each rests on one official page; the IMU voice holds only one topic centrally; the curriculum voice speaks for England only. Not blind-compromising; no production content consulted.
+"""
+S6 += """
+Post-hoc rules retrofit (2026-12-02) — official texts behind the three institutional archetypes (quoted spans checked by script, 0 misses; saved copies in the work folder):
+- ✓ International Mathematical Union, "Fields Medal". https://www.mathunion.org/imu-awards/fields-medal (organisation claim)
+- ✓ Clay Mathematics Institute, "Rules for the Millennium Prizes". https://www.claymath.org/millennium-problems/rules/ (organisation claim)
+- ✓ Department for Education, "National curriculum in England: mathematics programmes of study". https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study (organisation claim)
+- ✓ Works named in new archetype profiles, verified by script: Thurston, "On proof and progress in mathematics", *Bull. AMS* 30 (1994) (Crossref); D'Ambrosio, *Ethnomathematics: Link between Traditions and Modernity* (2006) (Crossref 10.1163/9789460911415).
+"""
+SHAPES.update({
+ "thr-ethno":'<circle cx="32" cy="32" r="24" fill="none"/><path d="M8 32h48M32 8c-10 8-10 40 0 48M32 8c10 8 10 40 0 48" fill="none"/>',
+ "thr-ethics":'<path d="M32 10v44M16 54h32M12 18h40" fill="none"/><path d="M12 18l-6 16h12zM52 18l-6 16h12z" fill="none"/>',
+ "thr-imu":'<circle cx="32" cy="38" r="16" fill="none"/><path d="M24 8l8 14 8-14" fill="none"/><path d="M26 38h12M32 32v12" fill="none"/>',
+ "thr-clay":'<path d="M14 10h28l8 8v36H14z" fill="none"/><path d="M42 10v8h8M20 30h22M20 38h22M20 46h14" fill="none"/>',
+ "thr-curriculum":'<path d="M10 52V22l22-12 22 12v30z" fill="none"/><path d="M22 52V34h20v18M10 22h44" fill="none"/>',
+ "thr-researcher":'<circle cx="26" cy="26" r="14" fill="none"/><path d="M36 36l18 18" fill="none"/><path d="M20 26h12M26 20v12" fill="none"/>',
+})

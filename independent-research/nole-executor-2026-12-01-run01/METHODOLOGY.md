@@ -262,11 +262,11 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 
 | Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
 |---|---|---|---|---|---|---|---|
-| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
-| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
-| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
-| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
-| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Chem | stance | 42 | 17 | 3 (IUPAC, REACH/ECHA, OPCW; added in the 2026-12-02 rules retrofit) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected; retrofit works: 2 of 2 verified by script. | No scripted check (no official-text quotes); retrofit: 11 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Theori | stance | 42 | 17 | 3 (IMU, Clay Mathematics Institute, England's DfE; added in the 2026-12-02 rules retrofit) | No registry; statistics checked online; retrofit works: 2 of 2 verified by script. | No scripted check; retrofit: 8 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Quanta | stance | 42 | 17 | 2 | 26 key-results works spot-checked online; retrofit works: 2 of 2 verified by script. | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
+| Experi | stance | 42 | 18 | 3 (IAU CPS added in the 2026-12-02 rules retrofit) | 20 spot-checked | No scripted check; retrofit: 2 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Simul | stance | 42 | 18 | 3 | 21 spot-checked | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
 | Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
 | Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
 | Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
@@ -287,7 +287,7 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 | Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
 | Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
 | Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
-| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+| **Total** | 22 stance, 3 activity | **1,078** | **567** | **104** | | | |
 
 **Blind status and exposures.**
 - **Blind (22 skins):** Chem, Theori, Quanta, Experi, Simul, Matter, Praxi, Bio, Aesth, Lingua, Philos, Dharma, Fores, Fast, Dance, Quest, Voca, Tech, Polis, Sage, Discourse, Meta-Indaba, plus Sex's core categories. No production skin JSON, populated page or earlier independent run was opened for any of them.
@@ -303,3 +303,7 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 6. **Quotes not re-confirmable by script today.** Philos: 4 spans (UN Declaration on Future Generations; the French philosophy programme, 2 spans; Goodwin and Darley). Fores: 1 (Bahá'í International Community). Fast: the Pew 2012 Ramadan figure (Pew blocks direct fetch). These were checked by hand at build time.
 7. **Commission text.** Not found on the box (see PROVENANCE, final summary). All work followed the parent's written briefs and notes/03.
 8. **Compare phase.** Not started; needs separate owner authorisation.
+
+## Post-hoc rules retrofit, 2026-12-02 (owner-approved at 8:51 AM CST)
+
+The five earliest skins were retrofitted to the cap and institution rules. Method: KEEP (each original archetype keeps 80+ only on the holdings its own profile names as defining), lower other 80+ values by new = min(78, old − 8), SET (explicit raises with reasons), and new archetypes authored with defaults by pole count plus per-topic overrides (ruling 13's matrix method). The code is appended to each skin's archetypes.py; reasons are in tools/skins/<skin>/RETROFIT-2026-12-02.md. See INDEPENDENT-AUDIT 159–168.

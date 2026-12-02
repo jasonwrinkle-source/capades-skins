@@ -66,3 +66,26 @@ GLYPH_EXTRA = {
  "question":"M8 8a4 4 0 1 1 6 3c-1 1-2 2-2 4M12 19v1",
  "layers":"M12 4l9 4-9 4-9-4zM3 12l9 4 9-4M3 16l9 4 9-4",
 }
+
+# ---- Post-hoc rules retrofit, owner-approved 2026-12-02 08:51 CST (see RETROFIT-2026-12-02.md) ----
+S1 += """
+**Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** This skin was built before the standing rule that no archetype is a central (80+) holder on more than 3 topics. The retrofit applied it. It supersedes any spread statement above.
+- The old maximum was 9 central topics for one archetype (The Tabletop Precision Physicist); 10 topics had no central holder. The new maximum is 3, and every topic now has at least one central holder. Spread: 10 archetypes on 3 topics, 6 on 2, 2 on 1.
+- Five archetypes were added (18 in all): The Standard-Model Theorist, The Open-Data Steward, The Industry Physicist, The Accelerator Physicist, and one institutional voice grounded in official text — The IAU Dark-Sky Officer (International Astronomical Union, Centre for the Protection of the Dark and Quiet Sky). Its quotes are organisation claims and were checked by script. Institutional archetypes now number 3 (with the user-facility director and the journal editor).
+- Original archetypes keep 80+ only on the holdings their own profiles name as defining; other 80+ values were lowered by new = min(78, old − 8), so each stays held (56+). Four understated named holdings were raised. Every change and its reason is listed in tools/skins/experi/RETROFIT-2026-12-02.md.
+- Topics and poles are unchanged. This is not blind-compromising: only this run's own files, the guides already read, and official texts fetched from the open web were used; no production skin content and no earlier reconstruction was consulted.
+"""
+S5 += """
+- **Post-hoc rules retrofit (2026-12-02, owner-approved at 8:51 AM CST).** Cap now met (old maximum 9, new maximum 3; spread 10×3, 6×2, 2×1); 3 institutional archetypes (adds the IAU Dark-Sky Officer). No topic is now without a central holder (10 were before). The four unheld poles listed above are unchanged: *Secondary*, *Still a hint* (held in Simul), *Linear* and *Reinforce concepts*. Weak spots: the Standard-Model Theorist's and Accelerator Physicist's 80+ holdings rest on this skin's existing §3 evidence, with no new statistics; the IAU voice rests on two IAU CPS pages; four holdings were raised from 70–75 to 80 because the profiles already named them. Not blind-compromising; no production content consulted.
+"""
+S6 += """
+Post-hoc rules retrofit (2026-12-02) — official text behind the new institutional archetype (quoted spans checked by script, 0 misses; saved copies in the work folder):
+- ✓ IAU Centre for the Protection of the Dark and Quiet Sky from Satellite Constellation Interference, home page https://cps.iau.org/ and About page https://cps.iau.org/about/ (organisation claims). No new statistics were added.
+"""
+SHAPES.update({
+ "exp-smtheorist":'<path d="M8 32h48M32 8v48" fill="none"/><path d="M14 50C22 30 42 34 50 14" fill="none"/><circle cx="20" cy="40" r="2"/><circle cx="28" cy="34" r="2"/><circle cx="38" cy="28" r="2"/><circle cx="46" cy="20" r="2"/>',
+ "exp-datasteward":'<ellipse cx="32" cy="14" rx="18" ry="6" fill="none"/><path d="M14 14v36c0 3 8 6 18 6s18-3 18-6V14M14 26c0 3 8 6 18 6s18-3 18-6M14 38c0 3 8 6 18 6s18-3 18-6" fill="none"/>',
+ "exp-industry":'<circle cx="32" cy="32" r="10" fill="none"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M15 49l6-6M43 21l6-6" fill="none"/>',
+ "exp-iaucps":'<path d="M40 10a22 22 0 1 0 14 34A18 18 0 0 1 40 10z" fill="none"/><circle cx="18" cy="16" r="2"/><circle cx="12" cy="30" r="2"/><path d="M44 50l12-12" fill="none" stroke-dasharray="3 4"/>',
+ "exp-accelerator":'<circle cx="32" cy="32" r="22" fill="none"/><path d="M10 32h8l4-8 4 16 4-16 4 16 4-8h16" fill="none"/>',
+})

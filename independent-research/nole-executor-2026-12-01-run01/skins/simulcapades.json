@@ -171,7 +171,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": "sim-rse"
+     "archetype": "sim-repro"
     },
     {
      "id": "sim0005",
@@ -335,7 +335,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": "sim-rse"
+     "archetype": "sim-repro"
     }
    ]
   },
@@ -562,7 +562,7 @@
        "url": "https://www.reddit.com/r/CFD/"
       }
      ],
-     "archetype": "sim-centre"
+     "archetype": "sim-perf"
     },
     {
      "id": "sim0014",
@@ -650,7 +650,7 @@
        "url": "https://www.reddit.com/r/MachineLearning/"
       }
      ],
-     "archetype": "sim-ml"
+     "archetype": "sim-aistartup"
     },
     {
      "id": "sim0016",
@@ -732,7 +732,7 @@
        "url": "https://www.reddit.com/r/climatechange/"
       }
      ],
-     "archetype": "sim-climate"
+     "archetype": "sim-ml"
     },
     {
      "id": "sim0018",
@@ -855,7 +855,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": "sim-stockpile"
+     "archetype": "sim-aistartup"
     },
     {
      "id": "sim0021",
@@ -1107,7 +1107,7 @@
        "url": "https://www.reddit.com/r/Astronomy/"
       }
      ],
-     "archetype": null
+     "archetype": "sim-cosmo"
     },
     {
      "id": "sim0027",
@@ -1148,7 +1148,7 @@
        "url": "https://www.reddit.com/r/Physics/"
       }
      ],
-     "archetype": null
+     "archetype": "sim-adviser"
     },
     {
      "id": "sim0028",
@@ -1326,7 +1326,7 @@
        "url": "https://discourse.julialang.org/"
       }
      ],
-     "archetype": "sim-ml"
+     "archetype": "sim-educator"
     },
     {
      "id": "sim0032",
@@ -1408,7 +1408,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": "sim-centre"
+     "archetype": "sim-aistartup"
     },
     {
      "id": "sim0034",
@@ -1449,7 +1449,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": "sim-rse"
+     "archetype": "sim-perf"
     },
     {
      "id": "sim0035",
@@ -1490,7 +1490,7 @@
        "url": "https://www.reddit.com/r/CFD/"
       }
      ],
-     "archetype": "sim-rse"
+     "archetype": "sim-educator"
     }
    ]
   },
@@ -1701,7 +1701,7 @@
        "url": "https://www.reddit.com/r/Physics/"
       }
      ],
-     "archetype": "sim-rse"
+     "archetype": "sim-educator"
     },
     {
      "id": "sim0041",
@@ -1783,7 +1783,7 @@
        "url": "https://www.reddit.com/r/HPC/"
       }
      ],
-     "archetype": null
+     "archetype": "sim-perf"
     }
    ]
   }
@@ -2898,14 +2898,14 @@
      },
      "sim0003": {
       "advocacy": {
-       "essential": 80,
+       "essential": 72,
        "limited": -10,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "essential": 40,
+       "essential": 36,
        "limited": -5,
-       "intensity": 40
+       "intensity": 36
       }
      },
      "sim0004": {
@@ -3071,13 +3071,13 @@
      "sim0017": {
       "advocacy": {
        "ai-led": 10,
-       "physics-led": 85,
-       "intensity": 85
+       "physics-led": 77,
+       "intensity": 77
       },
       "receptivity": {
        "ai-led": 4,
-       "physics-led": 34,
-       "intensity": 34
+       "physics-led": 31,
+       "intensity": 31
       }
      },
      "sim0018": {
@@ -3578,14 +3578,14 @@
      },
      "sim0015": {
       "advocacy": {
-       "replace": 85,
+       "replace": 77,
        "supplement": -20,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "replace": 38,
+       "replace": 35,
        "supplement": -9,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0016": {
@@ -3772,14 +3772,14 @@
       "advocacy": {
        "keep": -20,
        "julia": 40,
-       "python": 85,
-       "intensity": 85
+       "python": 77,
+       "intensity": 77
       },
       "receptivity": {
        "keep": -8,
        "julia": 16,
-       "python": 34,
-       "intensity": 34
+       "python": 31,
+       "intensity": 31
       }
      },
      "sim0032": {
@@ -3796,14 +3796,14 @@
      },
      "sim0033": {
       "advocacy": {
-       "cloud": 80,
+       "cloud": 72,
        "centres": -10,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "cloud": 40,
+       "cloud": 36,
        "centres": -5,
-       "intensity": 40
+       "intensity": 36
       }
      },
      "sim0034": {
@@ -3880,14 +3880,14 @@
      },
      "sim0040": {
       "advocacy": {
-       "core": 80,
+       "core": 72,
        "elective": -20,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "core": 36,
+       "core": 32,
        "elective": -9,
-       "intensity": 36
+       "intensity": 32
       }
      },
      "sim0041": {
@@ -5306,14 +5306,14 @@
      },
      "sim0026": {
       "advocacy": {
-       "predictive": 75,
+       "predictive": 80,
        "tuned": 20,
-       "intensity": 75
+       "intensity": 80
       },
       "receptivity": {
-       "predictive": 38,
+       "predictive": 40,
        "tuned": 10,
-       "intensity": 38
+       "intensity": 40
       }
      },
      "sim0027": {
@@ -6102,14 +6102,14 @@
      },
      "sim0004": {
       "advocacy": {
-       "bitwise": 80,
+       "bitwise": 72,
        "statistical": -20,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "bitwise": 36,
+       "bitwise": 32,
        "statistical": -9,
-       "intensity": 36
+       "intensity": 32
       }
      },
      "sim0005": {
@@ -6150,14 +6150,14 @@
      },
      "sim0008": {
       "advocacy": {
-       "review": 80,
+       "review": 72,
        "infeasible": -20,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "review": 36,
+       "review": 32,
        "infeasible": -9,
-       "intensity": 36
+       "intensity": 32
       }
      },
      "sim0009": {
@@ -6468,26 +6468,26 @@
      },
      "sim0034": {
       "advocacy": {
-       "portable": 80,
+       "portable": 72,
        "native": -10,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "portable": 40,
+       "portable": 36,
        "native": -5,
-       "intensity": 40
+       "intensity": 36
       }
      },
      "sim0035": {
       "advocacy": {
-       "open": 85,
+       "open": 77,
        "commercial": -30,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "open": 38,
+       "open": 35,
        "commercial": -14,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0036": {
@@ -6540,14 +6540,14 @@
      },
      "sim0040": {
       "advocacy": {
-       "core": 85,
+       "core": 77,
        "elective": -30,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "core": 38,
+       "core": 35,
        "elective": -14,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0041": {
@@ -7278,14 +7278,14 @@
      },
      "sim0013": {
       "advocacy": {
-       "brute": 80,
+       "brute": 72,
        "model": 0,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "brute": 40,
+       "brute": 36,
        "model": 0,
-       "intensity": 40
+       "intensity": 36
       }
      },
      "sim0014": {
@@ -7470,14 +7470,14 @@
      },
      "sim0029": {
       "advocacy": {
-       "career": 85,
+       "career": 77,
        "scientists": -10,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "career": 38,
+       "career": 35,
        "scientists": -4,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0030": {
@@ -7521,13 +7521,13 @@
      "sim0033": {
       "advocacy": {
        "cloud": -30,
-       "centres": 90,
-       "intensity": 90
+       "centres": 78,
+       "intensity": 78
       },
       "receptivity": {
        "cloud": -10,
-       "centres": 32,
-       "intensity": 32
+       "centres": 27,
+       "intensity": 27
       }
      },
      "sim0034": {
@@ -7604,14 +7604,14 @@
      },
      "sim0040": {
       "advocacy": {
-       "core": 80,
+       "core": 72,
        "elective": -10,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "core": 40,
+       "core": 36,
        "elective": -5,
-       "intensity": 40
+       "intensity": 36
       }
      },
      "sim0041": {
@@ -7735,13 +7735,13 @@
      "sim0007": {
       "advocacy": {
        "mandatory": -30,
-       "discretion": 85,
-       "intensity": 85
+       "discretion": 77,
+       "intensity": 77
       },
       "receptivity": {
        "mandatory": -12,
-       "discretion": 34,
-       "intensity": 34
+       "discretion": 31,
+       "intensity": 31
       }
      },
      "sim0008": {
@@ -7784,14 +7784,14 @@
      },
      "sim0011": {
       "advocacy": {
-       "worth": 85,
+       "worth": 77,
        "diminishing": -20,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "worth": 38,
+       "worth": 35,
        "diminishing": -9,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0012": {
@@ -7835,13 +7835,13 @@
      "sim0015": {
       "advocacy": {
        "replace": -20,
-       "supplement": 80,
-       "intensity": 80
+       "supplement": 72,
+       "intensity": 72
       },
       "receptivity": {
        "replace": -9,
-       "supplement": 36,
-       "intensity": 36
+       "supplement": 32,
+       "intensity": 32
       }
      },
      "sim0016": {
@@ -7895,13 +7895,13 @@
      "sim0020": {
       "advocacy": {
        "welcome": -30,
-       "restrict": 80,
-       "intensity": 80
+       "restrict": 72,
+       "intensity": 72
       },
       "receptivity": {
        "welcome": -14,
-       "restrict": 36,
-       "intensity": 36
+       "restrict": 32,
+       "intensity": 32
       }
      },
      "sim0021": {
@@ -8026,16 +8026,16 @@
      },
      "sim0031": {
       "advocacy": {
-       "keep": 85,
+       "keep": 77,
        "julia": -10,
        "python": 20,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "keep": 34,
+       "keep": 31,
        "julia": -4,
        "python": 8,
-       "intensity": 34
+       "intensity": 31
       }
      },
      "sim0032": {
@@ -8053,13 +8053,13 @@
      "sim0033": {
       "advocacy": {
        "cloud": -40,
-       "centres": 85,
-       "intensity": 85
+       "centres": 77,
+       "intensity": 77
       },
       "receptivity": {
        "cloud": -16,
-       "centres": 34,
-       "intensity": 34
+       "centres": 31,
+       "intensity": 31
       }
      },
      "sim0034": {
@@ -8088,14 +8088,14 @@
      },
      "sim0036": {
       "advocacy": {
-       "capability": 80,
+       "capability": 72,
        "broad": -10,
-       "intensity": 80
+       "intensity": 72
       },
       "receptivity": {
-       "capability": 36,
+       "capability": 32,
        "broad": -4,
-       "intensity": 36
+       "intensity": 32
       }
      },
      "sim0037": {
@@ -8194,14 +8194,14 @@
     "ratings": {
      "sim0001": {
       "advocacy": {
-       "formal": 85,
+       "formal": 77,
        "judgement": -30,
-       "intensity": 85
+       "intensity": 77
       },
       "receptivity": {
-       "formal": 38,
+       "formal": 35,
        "judgement": -14,
-       "intensity": 38
+       "intensity": 35
       }
      },
      "sim0002": {
@@ -8367,13 +8367,13 @@
      "sim0015": {
       "advocacy": {
        "replace": -40,
-       "supplement": 80,
-       "intensity": 80
+       "supplement": 72,
+       "intensity": 72
       },
       "receptivity": {
        "replace": -18,
-       "supplement": 36,
-       "intensity": 36
+       "supplement": 32,
+       "intensity": 32
       }
      },
      "sim0016": {
@@ -8487,13 +8487,13 @@
      "sim0025": {
       "advocacy": {
        "predictive": -30,
-       "experiment-led": 85,
-       "intensity": 85
+       "experiment-led": 77,
+       "intensity": 77
       },
       "receptivity": {
        "predictive": -12,
-       "experiment-led": 34,
-       "intensity": 34
+       "experiment-led": 31,
+       "intensity": 31
       }
      },
      "sim0026": {
@@ -9042,14 +9042,14 @@
      },
      "sim0027": {
       "advocacy": {
-       "welcome": 70,
+       "welcome": 80,
        "overreach": 30,
-       "intensity": 70
+       "intensity": 80
       },
       "receptivity": {
-       "welcome": 38,
+       "welcome": 44,
        "overreach": 16,
-       "intensity": 38
+       "intensity": 44
       }
      },
      "sim0028": {
@@ -9220,6 +9220,2134 @@
        "computation": 12,
        "experiments": 30,
        "intensity": 30
+      }
+     },
+     "sim0042": {
+      "advocacy": {
+       "useful": 30,
+       "misleading": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "useful": 18,
+       "misleading": 30,
+       "intensity": 30
+      }
+     }
+    }
+   }
+  },
+  "sim-perf": {
+   "name": "The GPU Performance Engineer",
+   "kind": "archetype",
+   "count": 42,
+   "about": "An HPC performance engineer who tunes simulation kernels for each new GPU generation and benchmarks real applications.",
+   "skin": "simulcapades",
+   "stack": "The GPU Performance Engineer",
+   "stackKey": "sim-perf",
+   "date": "2026",
+   "emblem": "images/emblems/sim-perf.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The GPU Performance Engineer",
+    "archetype": "The GPU Performance Engineer",
+    "aboutMe": "Peak flops are marketing; time to solution on a real code is the only number that matters.",
+    "skin": "simulcapades",
+    "ratings": {
+     "sim0001": {
+      "advocacy": {
+       "formal": 20,
+       "judgement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "formal": 11,
+       "judgement": 11,
+       "intensity": 11
+      }
+     },
+     "sim0002": {
+      "advocacy": {
+       "equivalent": 20,
+       "inferior": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "equivalent": 11,
+       "inferior": 11,
+       "intensity": 11
+      }
+     },
+     "sim0003": {
+      "advocacy": {
+       "essential": 20,
+       "limited": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "essential": 11,
+       "limited": 11,
+       "intensity": 11
+      }
+     },
+     "sim0004": {
+      "advocacy": {
+       "bitwise": 20,
+       "statistical": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "bitwise": 11,
+       "statistical": 11,
+       "intensity": 11
+      }
+     },
+     "sim0005": {
+      "advocacy": {
+       "legit": 20,
+       "masks": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legit": 11,
+       "masks": 11,
+       "intensity": 11
+      }
+     },
+     "sim0006": {
+      "advocacy": {
+       "embrace": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "embrace": 11,
+       "caution": 11,
+       "intensity": 11
+      }
+     },
+     "sim0007": {
+      "advocacy": {
+       "mandatory": 20,
+       "discretion": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "mandatory": 11,
+       "discretion": 11,
+       "intensity": 11
+      }
+     },
+     "sim0008": {
+      "advocacy": {
+       "review": 20,
+       "infeasible": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "review": 11,
+       "infeasible": 11,
+       "intensity": 11
+      }
+     },
+     "sim0009": {
+      "advocacy": {
+       "settled": 20,
+       "hint": 20,
+       "both": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "settled": 11,
+       "hint": 11,
+       "both": 11,
+       "intensity": 11
+      }
+     },
+     "sim0010": {
+      "advocacy": {
+       "predictive": 20,
+       "phenomenology": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "phenomenology": 11,
+       "intensity": 11
+      }
+     },
+     "sim0011": {
+      "advocacy": {
+       "worth": 70,
+       "diminishing": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "worth": 38,
+       "diminishing": 16,
+       "intensity": 38
+      }
+     },
+     "sim0012": {
+      "advocacy": {
+       "digital": 20,
+       "classical": 20,
+       "analogue": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "digital": 11,
+       "classical": 11,
+       "analogue": 11,
+       "intensity": 11
+      }
+     },
+     "sim0013": {
+      "advocacy": {
+       "brute": 80,
+       "model": 20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "brute": 44,
+       "model": 11,
+       "intensity": 44
+      }
+     },
+     "sim0014": {
+      "advocacy": {
+       "explains": 20,
+       "reproduces": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "explains": 11,
+       "reproduces": 11,
+       "intensity": 11
+      }
+     },
+     "sim0015": {
+      "advocacy": {
+       "replace": 20,
+       "supplement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "replace": 11,
+       "supplement": 11,
+       "intensity": 11
+      }
+     },
+     "sim0016": {
+      "advocacy": {
+       "constraints": 20,
+       "data": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "constraints": 11,
+       "data": 11,
+       "intensity": 11
+      }
+     },
+     "sim0017": {
+      "advocacy": {
+       "ai-led": 20,
+       "physics-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "ai-led": 11,
+       "physics-led": 11,
+       "intensity": 11
+      }
+     },
+     "sim0018": {
+      "advocacy": {
+       "reform": 20,
+       "fine": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "reform": 11,
+       "fine": 11,
+       "intensity": 11
+      }
+     },
+     "sim0019": {
+      "advocacy": {
+       "promising": 20,
+       "hype": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "promising": 11,
+       "hype": 11,
+       "intensity": 11
+      }
+     },
+     "sim0020": {
+      "advocacy": {
+       "welcome": 20,
+       "restrict": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 11,
+       "restrict": 11,
+       "intensity": 11
+      }
+     },
+     "sim0021": {
+      "advocacy": {
+       "required": 20,
+       "accuracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "required": 11,
+       "accuracy": 11,
+       "intensity": 11
+      }
+     },
+     "sim0022": {
+      "advocacy": {
+       "fit": 20,
+       "unfit": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "fit": 11,
+       "unfit": 11,
+       "intensity": 11
+      }
+     },
+     "sim0023": {
+      "advocacy": {
+       "weight": 20,
+       "democracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "weight": 11,
+       "democracy": 11,
+       "intensity": 11
+      }
+     },
+     "sim0024": {
+      "advocacy": {
+       "resolution": 70,
+       "ensembles": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "resolution": 38,
+       "ensembles": 22,
+       "intensity": 38
+      }
+     },
+     "sim0025": {
+      "advocacy": {
+       "predictive": 20,
+       "experiment-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "experiment-led": 11,
+       "intensity": 11
+      }
+     },
+     "sim0026": {
+      "advocacy": {
+       "predictive": 20,
+       "tuned": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "tuned": 11,
+       "intensity": 11
+      }
+     },
+     "sim0027": {
+      "advocacy": {
+       "welcome": 20,
+       "overreach": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 11,
+       "overreach": 11,
+       "intensity": 11
+      }
+     },
+     "sim0028": {
+      "advocacy": {
+       "archive": 20,
+       "regenerate": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "archive": 11,
+       "regenerate": 11,
+       "intensity": 11
+      }
+     },
+     "sim0029": {
+      "advocacy": {
+       "career": 20,
+       "scientists": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "career": 11,
+       "scientists": 11,
+       "intensity": 11
+      }
+     },
+     "sim0030": {
+      "advocacy": {
+       "cite": 20,
+       "papers": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "cite": 11,
+       "papers": 11,
+       "intensity": 11
+      }
+     },
+     "sim0031": {
+      "advocacy": {
+       "keep": 75,
+       "julia": 20,
+       "python": 30,
+       "intensity": 75
+      },
+      "receptivity": {
+       "keep": 41,
+       "julia": 11,
+       "python": 16,
+       "intensity": 41
+      }
+     },
+     "sim0032": {
+      "advocacy": {
+       "priority": 20,
+       "secondary": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "priority": 11,
+       "secondary": 11,
+       "intensity": 11
+      }
+     },
+     "sim0033": {
+      "advocacy": {
+       "cloud": -20,
+       "centres": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "cloud": -11,
+       "centres": 38,
+       "intensity": 38
+      }
+     },
+     "sim0034": {
+      "advocacy": {
+       "portable": 20,
+       "native": 85,
+       "intensity": 85
+      },
+      "receptivity": {
+       "portable": 11,
+       "native": 47,
+       "intensity": 47
+      }
+     },
+     "sim0035": {
+      "advocacy": {
+       "open": 20,
+       "commercial": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "open": 11,
+       "commercial": 11,
+       "intensity": 11
+      }
+     },
+     "sim0036": {
+      "advocacy": {
+       "capability": 20,
+       "broad": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "capability": 11,
+       "broad": 11,
+       "intensity": 11
+      }
+     },
+     "sim0037": {
+      "advocacy": {
+       "necessary": 20,
+       "harmful": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "necessary": 11,
+       "harmful": 11,
+       "intensity": 11
+      }
+     },
+     "sim0038": {
+      "advocacy": {
+       "legitimate": 20,
+       "troubling": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legitimate": 11,
+       "troubling": 11,
+       "intensity": 11
+      }
+     },
+     "sim0039": {
+      "advocacy": {
+       "rely": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "rely": 11,
+       "caution": 11,
+       "intensity": 11
+      }
+     },
+     "sim0040": {
+      "advocacy": {
+       "core": 20,
+       "elective": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "core": 11,
+       "elective": 11,
+       "intensity": 11
+      }
+     },
+     "sim0041": {
+      "advocacy": {
+       "computation": 20,
+       "experiments": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "computation": 11,
+       "experiments": 11,
+       "intensity": 11
+      }
+     },
+     "sim0042": {
+      "advocacy": {
+       "useful": -20,
+       "misleading": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "useful": -11,
+       "misleading": 44,
+       "intensity": 44
+      }
+     }
+    }
+   }
+  },
+  "sim-repro": {
+   "name": "The Reproducibility Editor",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A journal reproducibility editor who runs artifact evaluation for computational papers.",
+   "skin": "simulcapades",
+   "stack": "The Reproducibility Editor",
+   "stackKey": "sim-repro",
+   "date": "2026",
+   "emblem": "images/emblems/sim-repro.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Reproducibility Editor",
+    "archetype": "The Reproducibility Editor",
+    "aboutMe": "Give me the code, the inputs and the environment, and I should get your figure.",
+    "skin": "simulcapades",
+    "ratings": {
+     "sim0001": {
+      "advocacy": {
+       "formal": 20,
+       "judgement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "formal": 11,
+       "judgement": 11,
+       "intensity": 11
+      }
+     },
+     "sim0002": {
+      "advocacy": {
+       "equivalent": 20,
+       "inferior": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "equivalent": 11,
+       "inferior": 11,
+       "intensity": 11
+      }
+     },
+     "sim0003": {
+      "advocacy": {
+       "essential": 20,
+       "limited": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "essential": 11,
+       "limited": 11,
+       "intensity": 11
+      }
+     },
+     "sim0004": {
+      "advocacy": {
+       "bitwise": 85,
+       "statistical": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "bitwise": 47,
+       "statistical": -11,
+       "intensity": 47
+      }
+     },
+     "sim0005": {
+      "advocacy": {
+       "legit": 20,
+       "masks": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legit": 11,
+       "masks": 11,
+       "intensity": 11
+      }
+     },
+     "sim0006": {
+      "advocacy": {
+       "embrace": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "embrace": 11,
+       "caution": 11,
+       "intensity": 11
+      }
+     },
+     "sim0007": {
+      "advocacy": {
+       "mandatory": 75,
+       "discretion": -20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "mandatory": 41,
+       "discretion": -11,
+       "intensity": 41
+      }
+     },
+     "sim0008": {
+      "advocacy": {
+       "review": 85,
+       "infeasible": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "review": 47,
+       "infeasible": -16,
+       "intensity": 47
+      }
+     },
+     "sim0009": {
+      "advocacy": {
+       "settled": 20,
+       "hint": 20,
+       "both": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "settled": 11,
+       "hint": 11,
+       "both": 11,
+       "intensity": 11
+      }
+     },
+     "sim0010": {
+      "advocacy": {
+       "predictive": 20,
+       "phenomenology": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "phenomenology": 11,
+       "intensity": 11
+      }
+     },
+     "sim0011": {
+      "advocacy": {
+       "worth": 20,
+       "diminishing": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "worth": 11,
+       "diminishing": 11,
+       "intensity": 11
+      }
+     },
+     "sim0012": {
+      "advocacy": {
+       "digital": 20,
+       "classical": 20,
+       "analogue": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "digital": 11,
+       "classical": 11,
+       "analogue": 11,
+       "intensity": 11
+      }
+     },
+     "sim0013": {
+      "advocacy": {
+       "brute": 20,
+       "model": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "brute": 11,
+       "model": 11,
+       "intensity": 11
+      }
+     },
+     "sim0014": {
+      "advocacy": {
+       "explains": 20,
+       "reproduces": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "explains": 11,
+       "reproduces": 11,
+       "intensity": 11
+      }
+     },
+     "sim0015": {
+      "advocacy": {
+       "replace": 20,
+       "supplement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "replace": 11,
+       "supplement": 11,
+       "intensity": 11
+      }
+     },
+     "sim0016": {
+      "advocacy": {
+       "constraints": 20,
+       "data": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "constraints": 11,
+       "data": 11,
+       "intensity": 11
+      }
+     },
+     "sim0017": {
+      "advocacy": {
+       "ai-led": 20,
+       "physics-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "ai-led": 11,
+       "physics-led": 11,
+       "intensity": 11
+      }
+     },
+     "sim0018": {
+      "advocacy": {
+       "reform": 20,
+       "fine": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "reform": 11,
+       "fine": 11,
+       "intensity": 11
+      }
+     },
+     "sim0019": {
+      "advocacy": {
+       "promising": 20,
+       "hype": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "promising": 11,
+       "hype": 11,
+       "intensity": 11
+      }
+     },
+     "sim0020": {
+      "advocacy": {
+       "welcome": -20,
+       "restrict": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "welcome": -11,
+       "restrict": 38,
+       "intensity": 38
+      }
+     },
+     "sim0021": {
+      "advocacy": {
+       "required": 20,
+       "accuracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "required": 11,
+       "accuracy": 11,
+       "intensity": 11
+      }
+     },
+     "sim0022": {
+      "advocacy": {
+       "fit": 20,
+       "unfit": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "fit": 11,
+       "unfit": 11,
+       "intensity": 11
+      }
+     },
+     "sim0023": {
+      "advocacy": {
+       "weight": 20,
+       "democracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "weight": 11,
+       "democracy": 11,
+       "intensity": 11
+      }
+     },
+     "sim0024": {
+      "advocacy": {
+       "resolution": 20,
+       "ensembles": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "resolution": 11,
+       "ensembles": 11,
+       "intensity": 11
+      }
+     },
+     "sim0025": {
+      "advocacy": {
+       "predictive": 20,
+       "experiment-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "experiment-led": 11,
+       "intensity": 11
+      }
+     },
+     "sim0026": {
+      "advocacy": {
+       "predictive": 20,
+       "tuned": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 11,
+       "tuned": 11,
+       "intensity": 11
+      }
+     },
+     "sim0027": {
+      "advocacy": {
+       "welcome": 20,
+       "overreach": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 11,
+       "overreach": 11,
+       "intensity": 11
+      }
+     },
+     "sim0028": {
+      "advocacy": {
+       "archive": 70,
+       "regenerate": 20,
+       "intensity": 70
+      },
+      "receptivity": {
+       "archive": 38,
+       "regenerate": 11,
+       "intensity": 38
+      }
+     },
+     "sim0029": {
+      "advocacy": {
+       "career": 20,
+       "scientists": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "career": 11,
+       "scientists": 11,
+       "intensity": 11
+      }
+     },
+     "sim0030": {
+      "advocacy": {
+       "cite": 75,
+       "papers": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "cite": 41,
+       "papers": -6,
+       "intensity": 41
+      }
+     },
+     "sim0031": {
+      "advocacy": {
+       "keep": 20,
+       "julia": 20,
+       "python": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "keep": 11,
+       "julia": 11,
+       "python": 11,
+       "intensity": 11
+      }
+     },
+     "sim0032": {
+      "advocacy": {
+       "priority": 20,
+       "secondary": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "priority": 11,
+       "secondary": 11,
+       "intensity": 11
+      }
+     },
+     "sim0033": {
+      "advocacy": {
+       "cloud": 20,
+       "centres": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "cloud": 11,
+       "centres": 11,
+       "intensity": 11
+      }
+     },
+     "sim0034": {
+      "advocacy": {
+       "portable": 20,
+       "native": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "portable": 11,
+       "native": 11,
+       "intensity": 11
+      }
+     },
+     "sim0035": {
+      "advocacy": {
+       "open": 70,
+       "commercial": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "open": 38,
+       "commercial": 6,
+       "intensity": 38
+      }
+     },
+     "sim0036": {
+      "advocacy": {
+       "capability": 20,
+       "broad": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "capability": 11,
+       "broad": 11,
+       "intensity": 11
+      }
+     },
+     "sim0037": {
+      "advocacy": {
+       "necessary": 20,
+       "harmful": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "necessary": 11,
+       "harmful": 11,
+       "intensity": 11
+      }
+     },
+     "sim0038": {
+      "advocacy": {
+       "legitimate": 20,
+       "troubling": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legitimate": 11,
+       "troubling": 11,
+       "intensity": 11
+      }
+     },
+     "sim0039": {
+      "advocacy": {
+       "rely": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "rely": 11,
+       "caution": 11,
+       "intensity": 11
+      }
+     },
+     "sim0040": {
+      "advocacy": {
+       "core": 20,
+       "elective": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "core": 11,
+       "elective": 11,
+       "intensity": 11
+      }
+     },
+     "sim0041": {
+      "advocacy": {
+       "computation": 20,
+       "experiments": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "computation": 11,
+       "experiments": 11,
+       "intensity": 11
+      }
+     },
+     "sim0042": {
+      "advocacy": {
+       "useful": 20,
+       "misleading": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "useful": 11,
+       "misleading": 11,
+       "intensity": 11
+      }
+     }
+    }
+   }
+  },
+  "sim-aistartup": {
+   "name": "The AI-for-Science Founder",
+   "kind": "archetype",
+   "count": 42,
+   "about": "The founder of a start-up selling machine-learned surrogates and AI coding tools to engineering and physics teams, running everything on commercial cloud.",
+   "skin": "simulcapades",
+   "stack": "The AI-for-Science Founder",
+   "stackKey": "sim-aistartup",
+   "date": "2026",
+   "emblem": "images/emblems/sim-aistartup.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The AI-for-Science Founder",
+    "archetype": "The AI-for-Science Founder",
+    "aboutMe": "The surrogate is a thousand times faster; the solver becomes the training-data generator.",
+    "skin": "simulcapades",
+    "ratings": {
+     "sim0001": {
+      "advocacy": {
+       "formal": 20,
+       "judgement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "formal": 10,
+       "judgement": 10,
+       "intensity": 10
+      }
+     },
+     "sim0002": {
+      "advocacy": {
+       "equivalent": 20,
+       "inferior": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "equivalent": 10,
+       "inferior": 10,
+       "intensity": 10
+      }
+     },
+     "sim0003": {
+      "advocacy": {
+       "essential": 20,
+       "limited": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "essential": 10,
+       "limited": 10,
+       "intensity": 10
+      }
+     },
+     "sim0004": {
+      "advocacy": {
+       "bitwise": 20,
+       "statistical": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "bitwise": 10,
+       "statistical": 10,
+       "intensity": 10
+      }
+     },
+     "sim0005": {
+      "advocacy": {
+       "legit": 20,
+       "masks": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legit": 10,
+       "masks": 10,
+       "intensity": 10
+      }
+     },
+     "sim0006": {
+      "advocacy": {
+       "embrace": 75,
+       "caution": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "embrace": 38,
+       "caution": -5,
+       "intensity": 38
+      }
+     },
+     "sim0007": {
+      "advocacy": {
+       "mandatory": 20,
+       "discretion": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "mandatory": 10,
+       "discretion": 10,
+       "intensity": 10
+      }
+     },
+     "sim0008": {
+      "advocacy": {
+       "review": 20,
+       "infeasible": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "review": 10,
+       "infeasible": 10,
+       "intensity": 10
+      }
+     },
+     "sim0009": {
+      "advocacy": {
+       "settled": 20,
+       "hint": 20,
+       "both": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "settled": 10,
+       "hint": 10,
+       "both": 10,
+       "intensity": 10
+      }
+     },
+     "sim0010": {
+      "advocacy": {
+       "predictive": 20,
+       "phenomenology": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 10,
+       "phenomenology": 10,
+       "intensity": 10
+      }
+     },
+     "sim0011": {
+      "advocacy": {
+       "worth": 20,
+       "diminishing": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "worth": 10,
+       "diminishing": 10,
+       "intensity": 10
+      }
+     },
+     "sim0012": {
+      "advocacy": {
+       "digital": 20,
+       "classical": 20,
+       "analogue": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "digital": 10,
+       "classical": 10,
+       "analogue": 10,
+       "intensity": 10
+      }
+     },
+     "sim0013": {
+      "advocacy": {
+       "brute": 20,
+       "model": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "brute": 10,
+       "model": 10,
+       "intensity": 10
+      }
+     },
+     "sim0014": {
+      "advocacy": {
+       "explains": 20,
+       "reproduces": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "explains": 10,
+       "reproduces": 10,
+       "intensity": 10
+      }
+     },
+     "sim0015": {
+      "advocacy": {
+       "replace": 80,
+       "supplement": -20,
+       "intensity": 80
+      },
+      "receptivity": {
+       "replace": 40,
+       "supplement": -10,
+       "intensity": 40
+      }
+     },
+     "sim0016": {
+      "advocacy": {
+       "constraints": 20,
+       "data": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "constraints": 10,
+       "data": 10,
+       "intensity": 10
+      }
+     },
+     "sim0017": {
+      "advocacy": {
+       "ai-led": 75,
+       "physics-led": 20,
+       "intensity": 75
+      },
+      "receptivity": {
+       "ai-led": 38,
+       "physics-led": 10,
+       "intensity": 38
+      }
+     },
+     "sim0018": {
+      "advocacy": {
+       "reform": 20,
+       "fine": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "reform": 10,
+       "fine": 10,
+       "intensity": 10
+      }
+     },
+     "sim0019": {
+      "advocacy": {
+       "promising": 75,
+       "hype": -10,
+       "intensity": 75
+      },
+      "receptivity": {
+       "promising": 38,
+       "hype": -5,
+       "intensity": 38
+      }
+     },
+     "sim0020": {
+      "advocacy": {
+       "welcome": 85,
+       "restrict": -20,
+       "intensity": 85
+      },
+      "receptivity": {
+       "welcome": 42,
+       "restrict": -10,
+       "intensity": 42
+      }
+     },
+     "sim0021": {
+      "advocacy": {
+       "required": 20,
+       "accuracy": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "required": 10,
+       "accuracy": 30,
+       "intensity": 30
+      }
+     },
+     "sim0022": {
+      "advocacy": {
+       "fit": 20,
+       "unfit": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "fit": 10,
+       "unfit": 10,
+       "intensity": 10
+      }
+     },
+     "sim0023": {
+      "advocacy": {
+       "weight": 20,
+       "democracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "weight": 10,
+       "democracy": 10,
+       "intensity": 10
+      }
+     },
+     "sim0024": {
+      "advocacy": {
+       "resolution": 20,
+       "ensembles": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "resolution": 10,
+       "ensembles": 10,
+       "intensity": 10
+      }
+     },
+     "sim0025": {
+      "advocacy": {
+       "predictive": 20,
+       "experiment-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 10,
+       "experiment-led": 10,
+       "intensity": 10
+      }
+     },
+     "sim0026": {
+      "advocacy": {
+       "predictive": 20,
+       "tuned": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 10,
+       "tuned": 10,
+       "intensity": 10
+      }
+     },
+     "sim0027": {
+      "advocacy": {
+       "welcome": 20,
+       "overreach": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 10,
+       "overreach": 10,
+       "intensity": 10
+      }
+     },
+     "sim0028": {
+      "advocacy": {
+       "archive": 20,
+       "regenerate": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "archive": 10,
+       "regenerate": 10,
+       "intensity": 10
+      }
+     },
+     "sim0029": {
+      "advocacy": {
+       "career": 20,
+       "scientists": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "career": 10,
+       "scientists": 10,
+       "intensity": 10
+      }
+     },
+     "sim0030": {
+      "advocacy": {
+       "cite": 20,
+       "papers": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "cite": 10,
+       "papers": 10,
+       "intensity": 10
+      }
+     },
+     "sim0031": {
+      "advocacy": {
+       "keep": -10,
+       "julia": 30,
+       "python": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "keep": -5,
+       "julia": 15,
+       "python": 35,
+       "intensity": 35
+      }
+     },
+     "sim0032": {
+      "advocacy": {
+       "priority": 20,
+       "secondary": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "priority": 10,
+       "secondary": 10,
+       "intensity": 10
+      }
+     },
+     "sim0033": {
+      "advocacy": {
+       "cloud": 80,
+       "centres": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "cloud": 40,
+       "centres": -15,
+       "intensity": 40
+      }
+     },
+     "sim0034": {
+      "advocacy": {
+       "portable": 20,
+       "native": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "portable": 10,
+       "native": 10,
+       "intensity": 10
+      }
+     },
+     "sim0035": {
+      "advocacy": {
+       "open": 20,
+       "commercial": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "open": 10,
+       "commercial": 10,
+       "intensity": 10
+      }
+     },
+     "sim0036": {
+      "advocacy": {
+       "capability": 20,
+       "broad": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "capability": 10,
+       "broad": 10,
+       "intensity": 10
+      }
+     },
+     "sim0037": {
+      "advocacy": {
+       "necessary": 20,
+       "harmful": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "necessary": 10,
+       "harmful": 10,
+       "intensity": 10
+      }
+     },
+     "sim0038": {
+      "advocacy": {
+       "legitimate": 20,
+       "troubling": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legitimate": 10,
+       "troubling": 10,
+       "intensity": 10
+      }
+     },
+     "sim0039": {
+      "advocacy": {
+       "rely": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "rely": 10,
+       "caution": 10,
+       "intensity": 10
+      }
+     },
+     "sim0040": {
+      "advocacy": {
+       "core": 20,
+       "elective": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "core": 10,
+       "elective": 10,
+       "intensity": 10
+      }
+     },
+     "sim0041": {
+      "advocacy": {
+       "computation": 20,
+       "experiments": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "computation": 10,
+       "experiments": 10,
+       "intensity": 10
+      }
+     },
+     "sim0042": {
+      "advocacy": {
+       "useful": 20,
+       "misleading": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "useful": 10,
+       "misleading": 10,
+       "intensity": 10
+      }
+     }
+    }
+   }
+  },
+  "sim-educator": {
+   "name": "The Computational Physics Educator",
+   "kind": "archetype",
+   "count": 42,
+   "about": "A physics lecturer who built a department's computational curriculum around Python, notebooks and open codes.",
+   "skin": "simulcapades",
+   "stack": "The Computational Physics Educator",
+   "stackKey": "sim-educator",
+   "date": "2026",
+   "emblem": "images/emblems/sim-educator.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Computational Physics Educator",
+    "archetype": "The Computational Physics Educator",
+    "aboutMe": "Every physics graduate should be able to write, test and share a simulation.",
+    "skin": "simulcapades",
+    "ratings": {
+     "sim0001": {
+      "advocacy": {
+       "formal": 20,
+       "judgement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "formal": 12,
+       "judgement": 12,
+       "intensity": 12
+      }
+     },
+     "sim0002": {
+      "advocacy": {
+       "equivalent": 20,
+       "inferior": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "equivalent": 12,
+       "inferior": 12,
+       "intensity": 12
+      }
+     },
+     "sim0003": {
+      "advocacy": {
+       "essential": 20,
+       "limited": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "essential": 12,
+       "limited": 12,
+       "intensity": 12
+      }
+     },
+     "sim0004": {
+      "advocacy": {
+       "bitwise": 20,
+       "statistical": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "bitwise": 12,
+       "statistical": 12,
+       "intensity": 12
+      }
+     },
+     "sim0005": {
+      "advocacy": {
+       "legit": 20,
+       "masks": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legit": 12,
+       "masks": 12,
+       "intensity": 12
+      }
+     },
+     "sim0006": {
+      "advocacy": {
+       "embrace": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "embrace": 12,
+       "caution": 12,
+       "intensity": 12
+      }
+     },
+     "sim0007": {
+      "advocacy": {
+       "mandatory": 70,
+       "discretion": 10,
+       "intensity": 70
+      },
+      "receptivity": {
+       "mandatory": 42,
+       "discretion": 6,
+       "intensity": 42
+      }
+     },
+     "sim0008": {
+      "advocacy": {
+       "review": 65,
+       "infeasible": 20,
+       "intensity": 65
+      },
+      "receptivity": {
+       "review": 39,
+       "infeasible": 12,
+       "intensity": 39
+      }
+     },
+     "sim0009": {
+      "advocacy": {
+       "settled": 20,
+       "hint": 20,
+       "both": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "settled": 12,
+       "hint": 12,
+       "both": 12,
+       "intensity": 12
+      }
+     },
+     "sim0010": {
+      "advocacy": {
+       "predictive": 20,
+       "phenomenology": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 12,
+       "phenomenology": 12,
+       "intensity": 12
+      }
+     },
+     "sim0011": {
+      "advocacy": {
+       "worth": 20,
+       "diminishing": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "worth": 12,
+       "diminishing": 12,
+       "intensity": 12
+      }
+     },
+     "sim0012": {
+      "advocacy": {
+       "digital": 20,
+       "classical": 20,
+       "analogue": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "digital": 12,
+       "classical": 12,
+       "analogue": 12,
+       "intensity": 12
+      }
+     },
+     "sim0013": {
+      "advocacy": {
+       "brute": 20,
+       "model": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "brute": 12,
+       "model": 12,
+       "intensity": 12
+      }
+     },
+     "sim0014": {
+      "advocacy": {
+       "explains": 20,
+       "reproduces": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "explains": 12,
+       "reproduces": 12,
+       "intensity": 12
+      }
+     },
+     "sim0015": {
+      "advocacy": {
+       "replace": 20,
+       "supplement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "replace": 12,
+       "supplement": 12,
+       "intensity": 12
+      }
+     },
+     "sim0016": {
+      "advocacy": {
+       "constraints": 20,
+       "data": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "constraints": 12,
+       "data": 12,
+       "intensity": 12
+      }
+     },
+     "sim0017": {
+      "advocacy": {
+       "ai-led": 20,
+       "physics-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "ai-led": 12,
+       "physics-led": 12,
+       "intensity": 12
+      }
+     },
+     "sim0018": {
+      "advocacy": {
+       "reform": 20,
+       "fine": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "reform": 12,
+       "fine": 12,
+       "intensity": 12
+      }
+     },
+     "sim0019": {
+      "advocacy": {
+       "promising": 20,
+       "hype": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "promising": 12,
+       "hype": 12,
+       "intensity": 12
+      }
+     },
+     "sim0020": {
+      "advocacy": {
+       "welcome": 20,
+       "restrict": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 12,
+       "restrict": 12,
+       "intensity": 12
+      }
+     },
+     "sim0021": {
+      "advocacy": {
+       "required": 20,
+       "accuracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "required": 12,
+       "accuracy": 12,
+       "intensity": 12
+      }
+     },
+     "sim0022": {
+      "advocacy": {
+       "fit": 20,
+       "unfit": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "fit": 12,
+       "unfit": 12,
+       "intensity": 12
+      }
+     },
+     "sim0023": {
+      "advocacy": {
+       "weight": 20,
+       "democracy": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "weight": 12,
+       "democracy": 12,
+       "intensity": 12
+      }
+     },
+     "sim0024": {
+      "advocacy": {
+       "resolution": 20,
+       "ensembles": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "resolution": 12,
+       "ensembles": 12,
+       "intensity": 12
+      }
+     },
+     "sim0025": {
+      "advocacy": {
+       "predictive": 20,
+       "experiment-led": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 12,
+       "experiment-led": 12,
+       "intensity": 12
+      }
+     },
+     "sim0026": {
+      "advocacy": {
+       "predictive": 20,
+       "tuned": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "predictive": 12,
+       "tuned": 12,
+       "intensity": 12
+      }
+     },
+     "sim0027": {
+      "advocacy": {
+       "welcome": 20,
+       "overreach": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "welcome": 12,
+       "overreach": 12,
+       "intensity": 12
+      }
+     },
+     "sim0028": {
+      "advocacy": {
+       "archive": 20,
+       "regenerate": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "archive": 12,
+       "regenerate": 12,
+       "intensity": 12
+      }
+     },
+     "sim0029": {
+      "advocacy": {
+       "career": 70,
+       "scientists": 30,
+       "intensity": 70
+      },
+      "receptivity": {
+       "career": 42,
+       "scientists": 18,
+       "intensity": 42
+      }
+     },
+     "sim0030": {
+      "advocacy": {
+       "cite": 65,
+       "papers": 20,
+       "intensity": 65
+      },
+      "receptivity": {
+       "cite": 39,
+       "papers": 12,
+       "intensity": 39
+      }
+     },
+     "sim0031": {
+      "advocacy": {
+       "keep": 10,
+       "julia": 40,
+       "python": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "keep": 6,
+       "julia": 24,
+       "python": 48,
+       "intensity": 48
+      }
+     },
+     "sim0032": {
+      "advocacy": {
+       "priority": 20,
+       "secondary": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "priority": 12,
+       "secondary": 12,
+       "intensity": 12
+      }
+     },
+     "sim0033": {
+      "advocacy": {
+       "cloud": 20,
+       "centres": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "cloud": 12,
+       "centres": 12,
+       "intensity": 12
+      }
+     },
+     "sim0034": {
+      "advocacy": {
+       "portable": 20,
+       "native": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "portable": 12,
+       "native": 12,
+       "intensity": 12
+      }
+     },
+     "sim0035": {
+      "advocacy": {
+       "open": 80,
+       "commercial": -30,
+       "intensity": 80
+      },
+      "receptivity": {
+       "open": 48,
+       "commercial": -18,
+       "intensity": 48
+      }
+     },
+     "sim0036": {
+      "advocacy": {
+       "capability": 20,
+       "broad": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "capability": 12,
+       "broad": 12,
+       "intensity": 12
+      }
+     },
+     "sim0037": {
+      "advocacy": {
+       "necessary": 20,
+       "harmful": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "necessary": 12,
+       "harmful": 12,
+       "intensity": 12
+      }
+     },
+     "sim0038": {
+      "advocacy": {
+       "legitimate": 20,
+       "troubling": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "legitimate": 12,
+       "troubling": 12,
+       "intensity": 12
+      }
+     },
+     "sim0039": {
+      "advocacy": {
+       "rely": 20,
+       "caution": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "rely": 12,
+       "caution": 12,
+       "intensity": 12
+      }
+     },
+     "sim0040": {
+      "advocacy": {
+       "core": 85,
+       "elective": -30,
+       "intensity": 85
+      },
+      "receptivity": {
+       "core": 51,
+       "elective": -18,
+       "intensity": 51
+      }
+     },
+     "sim0041": {
+      "advocacy": {
+       "computation": 20,
+       "experiments": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "computation": 12,
+       "experiments": 12,
+       "intensity": 12
       }
      },
      "sim0042": {

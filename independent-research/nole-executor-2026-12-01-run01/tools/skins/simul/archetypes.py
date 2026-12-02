@@ -137,3 +137,92 @@ a("adv","The Government Science Adviser",
  "Speaks for the policy institutions that consume simulation results.",
  "Receptive to model weighting and interpretability.","Closed to ignoring models in emergencies.")
 assert list(A)==[ID[k] for k in ORDER]
+
+# ======================================================================================================
+# Post-hoc rules retrofit — owner-approved 2026-12-02 08:51 CST (America/Chicago).
+# Brings this pre-rule skin up to the standing rules adopted later in the run: cap of 3 topics per archetype
+# as a central (80+) holder (owner ruling 15), >=1 central holder per topic, >=2 institutional archetypes
+# (ruling 5 as applied from Bio onward). Not blind-compromising: the retrofit used only this run's own files,
+# the guides already read, and official texts fetched from the open web; no production skin content and no
+# earlier reconstruction was consulted. Full change log with reasons: RETROFIT-2026-12-02.md (same folder).
+# Method:
+#  - NEW: archetypes added below with a(...); ratings = defaults by pole count + per-topic overrides
+#    (the matrix method of ruling 13). Openness is one value per new archetype unless overridden.
+#  - KEEP: for each original archetype, the topics (by §3 number) on which it stays a central holder —
+#    chosen from the holdings its own profile ("Why") names as defining. Every other 80+ value it holds is
+#    lowered by new = min(78, old - 8): still a strong holding (>=56), no longer a defining one.
+#  - SET: explicit value changes, each with its reason (applied before KEEP-lowering; old value asserted).
+# ======================================================================================================
+from topics import T as _T
+def nb(i,name,about,me,who,why,open_,closed,op,dflt,ov):
+    """New archetype from defaults by pole count (dflt: {2:'a,b',3:'a,b,c',4:'a,b,c,d'}) and overrides {sec:'a,b' or 'a,b|op'}."""
+    r=[]
+    for k,t in enumerate(_T,1):
+        s=ov.get(k,dflt[len(t["poles"])])
+        if "|" not in s: s=f"{s}|{op}"
+        assert len(s.split("|")[0].split(","))==len(t["poles"]),(i,k,s)
+        r.append(s)
+    import inspect
+    if len(inspect.signature(a).parameters)==9: a(i,name,about,me,who,why,open_,closed,";".join(r))
+    else: a(i,name,about,me,why+" Grounding: "+who,open_,closed,";".join(r))
+RETRO_LOG=[]
+def _retro(KEEP,SET):
+    for aid,sec,j,old,new,why in SET:
+        advs,op=A[aid]["r"][sec-1].split("|"); v=[int(x) for x in advs.split(",")]
+        assert v[j]==old,(aid,sec,j,v,old); v2=list(v); v2[j]=new
+        A[aid]["r"][sec-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,sec,v,v2,why))
+    for aid,secs in KEEP.items():
+        for k,s in enumerate(A[aid]["r"],1):
+            if k in secs: continue
+            advs,op=s.split("|"); v=[int(x) for x in advs.split(",")]
+            v2=[min(78,x-8) if x>=80 else x for x in v]
+            if v2!=v: A[aid]["r"][k-1]=",".join(map(str,v2))+"|"+op; RETRO_LOG.append((aid,k,v,v2,"cap"))
+
+D2={2:"20,20",3:"20,20,20"}
+def nbs(i,name,about,me,why,open_,closed,op,dflt,ov):
+    """New archetype for this matrix-built skin: defaults by pole count + overrides; 'Holds at 80+' recomputed below."""
+    r=[]
+    for k,t in enumerate(_T,1):
+        s=ov.get(k,dflt[len(t["poles"])])
+        if "|" not in s: s=f"{s}|{op}"
+        assert len(s.split("|")[0].split(","))==len(t["poles"]),(i,k,s)
+        r.append(s)
+    A[i]=dict(name=name,about=about,me=me,why=why+" Holds at 80+: (computed).",open=open_,closed=closed,r=r,kind="archetype")
+nbs("sim-perf","The GPU Performance Engineer",
+ "An HPC performance engineer who tunes simulation kernels for each new GPU generation and benchmarks real applications.",
+ "Peak flops are marketing; time to solution on a real code is the only number that matters.",
+ "Holds Native (§3.34) because hand-tuned kernels still beat portability layers on new hardware, Misleading (§3.42) because LINPACK rankings reward a dense-matrix benchmark few science codes resemble, and Brute force (§3.13) because direct simulation at scale removes closure assumptions; leans Keep Fortran/C++ (§3.31). Added in the 2026-12-02 rules retrofit.",
+ "Receptive to exascale investment and to resolution-first digital twins.","Closed to judging machines by one benchmark.",
+ 55,D2,{11:"70,30",13:"80,20",24:"70,40",31:"75,20,30",33:"-20,70",34:"20,85",42:"-20,80"})
+nbs("sim-repro","The Reproducibility Editor",
+ "A journal reproducibility editor who runs artifact evaluation for computational papers.",
+ "Give me the code, the inputs and the environment, and I should get your figure.",
+ "Holds Bitwise (§3.4) where it can be had and Review (§3.8) because a computational result is only as good as the code behind it; leans Restrict on AI-written research code until it can be reviewed (§3.20). Added in the 2026-12-02 rules retrofit.",
+ "Receptive to open code, software citation and archiving outputs.","Closed to unreviewed code behind published results.",
+ 55,D2,{4:"85,-20",7:"75,-20",8:"85,-30",20:"-20,70",28:"70,20",30:"75,-10",35:"70,10"})
+nbs("sim-aistartup","The AI-for-Science Founder",
+ "The founder of a start-up selling machine-learned surrogates and AI coding tools to engineering and physics teams, running everything on commercial cloud.",
+ "The surrogate is a thousand times faster; the solver becomes the training-data generator.",
+ "Holds Replace (§3.15), Welcome (§3.20) and Cloud (§3.33) because learned surrogates and AI-written code already cut cost and time, and elastic cloud suits bursty workloads better than national queues. Added in the 2026-12-02 rules retrofit.",
+ "Receptive to foundation models, AI weather forecasting and simulation-based inference.","Closed to national-centre monopolies and to blanket bans on AI-written code.",
+ 50,D2,{6:"75,-10",15:"80,-20",17:"75,20",19:"75,-10",20:"85,-20",31:"-10,30,70",33:"80,-30",21:"20,60"})
+nbs("sim-educator","The Computational Physics Educator",
+ "A physics lecturer who built a department's computational curriculum around Python, notebooks and open codes.",
+ "Every physics graduate should be able to write, test and share a simulation.",
+ "Holds Core (§3.40), Python over compiled kernels (§3.31) and Open source (§3.35) because students learn by reading and changing real code, and teaching depends on tools anyone can install. Added in the 2026-12-02 rules retrofit.",
+ "Receptive to RSE careers, code review and software citation.","Closed to computation as an optional extra.",
+ 60,D2,{7:"70,10",8:"65,20",29:"70,30",30:"65,20",31:"10,40,80",35:"80,-30",40:"85,-30",42:"30,50"})
+
+KEEP={"sim-lattice":{9,10},"sim-dispersive":{9},"sim-climate":{22,23,32},"sim-ml":{6,17,19},"sim-quantum":{12},"sim-tensor":{12},
+      "sim-cosmo":{3,26,28},"sim-plasma":{16,18,25},"sim-rse":{7,29,30},"sim-philosopher":{14,21},"sim-centre":{11,24,36},
+      "sim-stockpile":{1,37,38},"sim-sceptic":{2,5,41},"sim-adviser":{22,27,39}}
+SET=[("sim-cosmo",26,0,75,80,"Its profile defends 'the predictive power of calibrated simulations' (§3.26 is exactly that question); 75 understated it."),
+     ("sim-adviser",27,0,70,80,"An adviser who brings models to ministers in emergencies relies on physicists' epidemic and network models; 70 understated Welcome (§3.27).")]
+_retro(KEEP,SET)
+def _holds(r):
+    h=[]
+    for i,(s,t) in enumerate(zip(r,_T),1):
+        for p,x in zip(t["poles"],[int(v) for v in s.split("|")[0].split(",")]):
+            if x>=80: h.append(f"*{p[1].split(' (')[0]}* ({t['name']}, §3.{i})")
+    return "; ".join(h) if h else "no pole at 80+"
+for _k,_a in A.items(): _a["why"]=_a["why"].split(" Holds at 80+:")[0]+f" Holds at 80+: {_holds(_a['r'])}."

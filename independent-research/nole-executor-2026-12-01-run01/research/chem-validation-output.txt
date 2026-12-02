@@ -2,20 +2,21 @@ PASS top-level keys only allowed  []
 PASS meter is one word  conviction
 PASS topic count 40-110  42
 PASS required topic fields  
+PASS give_receive topics: no widget key, 2 hovertip flanks, only valid in action (activity) skins  0
 PASS 2-4 poles & widget matches  {'slider': 34, 'triangle': 7, 'switchbox': 1}
 PASS unique topic ids / names  
 PASS category names distinct from topic names  
 PASS no category over 8 direct topics without subcategories  
 PASS every source -> existing §3 section  
-PASS archetypes >= 6  10
-PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (tie -> first-declared pole); emblems parse  930 receptivity + 840 intensity values recomputed; float would differ on 4; violations=[]
-PASS negative advocacy values present (sign preserved verbatim by builder)  160
+PASS archetypes >= 6  17
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (tie -> first-declared pole); emblems parse  1581 receptivity + 1428 intensity values recomputed; float would differ on 3; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  182
 PASS §2 covers every topic  
 PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
 PASS §4 covers every archetype  
 PASS six sections in order  
-PASS research size 13 KB .. 5 MB (owner override)  50218 bytes
-PASS unheld poles (no archetype >=56) all named in §5  9 unheld: [('One Periodic Table', 'One table'), ('Reproducibility', 'Manageable'), ('Bonding Pictures', 'Valence bonds'), ('Catalyst Metals', 'Precious metals'), ("Hydrogen's Role", 'Central'), ("Hydrogen's Role", 'Niche'), ('Making Things from CO2', 'Meaningful'), ('Publishing Model', 'Open, commercial'), ('Publishing Model', 'Subscription, commercial')]; not named: []
+PASS research size 13 KB .. 5 MB (owner override)  59849 bytes
+PASS unheld poles (no archetype >=56) all named in §5  2 unheld: [('Publishing Model', 'Open, commercial'), ('Publishing Model', 'Subscription, commercial')]; not named: []
 PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
 PASS scribe/sceneSetter avoid debate/dialectic/winner  
 PASS filenames exact  

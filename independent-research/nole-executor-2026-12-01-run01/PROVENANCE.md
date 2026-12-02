@@ -222,11 +222,11 @@ No worker in this run has read the commission text (see notes/00). Every skin fo
 
 | Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
 |---|---|---|---|---|---|---|---|
-| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
-| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
-| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
-| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
-| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Chem | stance | 42 | 17 | 3 (IUPAC, REACH/ECHA, OPCW; added in the 2026-12-02 rules retrofit) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected; retrofit works: 2 of 2 verified by script. | No scripted check (no official-text quotes); retrofit: 11 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Theori | stance | 42 | 17 | 3 (IMU, Clay Mathematics Institute, England's DfE; added in the 2026-12-02 rules retrofit) | No registry; statistics checked online; retrofit works: 2 of 2 verified by script. | No scripted check; retrofit: 8 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Quanta | stance | 42 | 17 | 2 | 26 key-results works spot-checked online; retrofit works: 2 of 2 verified by script. | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
+| Experi | stance | 42 | 18 | 3 (IAU CPS added in the 2026-12-02 rules retrofit) | 20 spot-checked | No scripted check; retrofit: 2 official-text spans, 0 misses. | Blind; post-hoc rules retrofit 2026-12-02 (cap 3, institutions), not blind-compromising |
+| Simul | stance | 42 | 18 | 3 | 21 spot-checked | No scripted check | Blind; post-hoc rules retrofit 2026-12-02 (cap 3), not blind-compromising |
 | Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
 | Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
 | Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
@@ -247,7 +247,7 @@ No worker in this run has read the commission text (see notes/00). Every skin fo
 | Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
 | Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
 | Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
-| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+| **Total** | 22 stance, 3 activity | **1,078** | **567** | **104** | | | |
 
 **Blind status and exposures.**
 - **Blind (22 skins):** Chem, Theori, Quanta, Experi, Simul, Matter, Praxi, Bio, Aesth, Lingua, Philos, Dharma, Fores, Fast, Dance, Quest, Voca, Tech, Polis, Sage, Discourse, Meta-Indaba, plus Sex's core categories. No production skin JSON, populated page or earlier independent run was opened for any of them.
@@ -275,3 +275,10 @@ No worker in this run has read the commission text (see notes/00). Every skin fo
 - **Concurrent work noted.** During this step another worker was editing Chem and Theori (RETROFIT-2026-12-02.md files, owner-approved). Those files were not touched and are not part of this commit.
 - **Commission text.** `/workspace/flexcapades-commission.txt` was supplied to the parent after the owner was asked for it; it was read in full by this step's agent. It had not been on the box during the main run.
 - **Open item 1 above is closed by this step; open item 7 (commission text) is now on file.** The compare phase is still not started.
+
+## Post-hoc rules retrofit, 2026-12-02 (owner-approved at 8:51 AM CST)
+
+- **What:** Chem, Theori, Quanta, Experi and Simul were brought up to the standing rules adopted after they were built: cap of 3 central (80+) topics per archetype, a central holder on every topic, at least 2 institutional archetypes. 27 archetypes were added (7 institutional), and 253 topic profiles of existing archetypes were changed; topics and poles were not changed.
+- **Inputs:** this run's own tool files (topics.py, archetypes.py, meta.py of the five skins), the three guides already read, and official texts fetched from the open web on 2026-12-02 (IUPAC 2015 new-elements release; REACH Articles 1 and 25 via legislation.gov.uk; OPCW Hague Ethical Guidelines and CWC Article XI; IMU Fields Medal page; Clay Mathematics Institute Millennium Prize rules; England's national curriculum for mathematics; IAU CPS home and About pages). Six works were verified through Crossref and Open Library.
+- **Not consulted:** production skin JSON, earlier reconstructions, the prior run folders, and the comparison/ files committed by another worker during this step. A repo-wide search was not run. Commit authorship was read only with `git log --author=Nole -1`.
+- **Blind status:** not blind-compromising. The retrofit is a post-hoc application of the run's own rules, recorded in §1 and §5 of each skin, in INDEPENDENT-AUDIT items 159–168 and in VALIDATION.
