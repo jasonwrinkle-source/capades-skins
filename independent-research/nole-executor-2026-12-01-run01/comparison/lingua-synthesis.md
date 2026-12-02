@@ -1,8 +1,20 @@
 # Linguacapades: recommended synthesis (Phase 6)
 
-**Recommendation:** **Combine: keep production's topics and voice, replace archetypes with the independent set, add independent evidence**
+**Recommendation:** **Two layers (owner decision). Stance from independent policy and archetypes; inventory from existing writing, script and learning habits**
 
 **Why.** Topics are near-equivalent in scope; production's three-position poles and voice are good; its archetypes and sourcing are weak.
+
+## Two layers (owner decision, 2026-12-02)
+
+The owner decided on 2026-12-02 that each skin has both a **stance map** (what you hold to be true, right or wise) and an **inventory layer** (what you do, prefer or practise). The earlier question of which one to keep is closed. Nothing in production was changed; this is a recommendation of what feeds each layer.
+
+### Stance map
+- Independent Language Policy and Rights, Identity, Power and Speech, and overlapping debates (prescriptivism, endangered languages); the 17 archetypes; sourced statistics.
+
+### Inventory layer
+- Existing writing and script, learning methods, emoji and texting — personal language habits. Keep production's three-position poles where they describe practice.
+
+**Fit.** Reasonable.
 
 ## Retain from the existing skin
 - Writing and script, Learning and machines, three-pole topics.
@@ -20,6 +32,6 @@
 - None needed.
 
 ## Outstanding questions and uncertainties
-- Is 'sensibility' or 'usage' the better meter?
+- Is 'sensibility' or 'usage' the better meter? Usage fits the inventory; the stance map may want a different meter.
 
-*Basis:* this synthesis rests on the comparison file for this skin (lingua-comparison.md). It is a recommendation for the owner; nothing in production was changed. 
+*Basis:* this synthesis rests on the comparison file for this skin (lingua-comparison.md). Layer assignments record the owner decision of 2026-12-02 (both layers). Nothing in production was changed. 

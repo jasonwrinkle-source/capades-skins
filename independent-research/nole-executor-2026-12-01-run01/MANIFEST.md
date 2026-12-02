@@ -2,7 +2,13 @@
 
 Phase 7 and the consolidated report: [CONSOLIDATED-REPORT.md](CONSOLIDATED-REPORT.md) (done).
 
-Frozen SHA = the commit that first added the skin's JSON on this branch. "Compared" = Phase 5 (`comparison/<skin>-comparison.md`) and Phase 6 (`comparison/<skin>-synthesis.md`) written. Phase 7 and the consolidated report are left to the final batch.
+**Owner decisions (2026-12-02), all four closed.** Syntheses updated; frozen and production skins not edited.
+1. Both layers: each skin has a stance map and an inventory layer. See each `comparison/<skin>-synthesis.md`.
+2. Nous: Levin-centred, plus mainstream interpretations and surrounding topics from frozen `da15f36`, including the 28 topics dropped in the later redo.
+3. Flex and Meta-Indaba: treated as remaining skins, each with both layers (no separate wording received beyond "all four decisions are now resolved").
+4. Sex: yes to a physical-positions preference layer (e.g. missionary, cowgirl) alongside the interest inventory; rate as personal preference with neutral wording.
+
+Frozen SHA = the commit that first added the skin's JSON on this branch. "Compared" = Phase 5 (`comparison/<skin>-comparison.md`) and Phase 6 (`comparison/<skin>-synthesis.md`) written. Syntheses were revised on 2026-12-02 to record the layer assignments. Phase 7 and the consolidated report are done.
 
 | Skin | Frozen SHA | Later commits / status | Exposure notes | Phase 5-6 |
 |---|---|---|---|---|
@@ -16,7 +22,7 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | bio | `da15f36` | 15df8bc | blind (baseline exposure only) | done, batch 2: [comparison](comparison/bio-comparison.md), [synthesis](comparison/bio-synthesis.md) |
 | aesth | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/aesth-comparison.md), [synthesis](comparison/aesth-synthesis.md) |
 | lingua | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/lingua-comparison.md), [synthesis](comparison/lingua-synthesis.md) |
-| nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind | done, batch 2: [comparison](comparison/nous-comparison.md), [synthesis](comparison/nous-synthesis.md) |
+| nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind. Owner decision: Levin-centred plus mainstream, including 28 dropped topics | done, batch 2, layer update: [comparison](comparison/nous-comparison.md), [synthesis](comparison/nous-synthesis.md) |
 | philos | `da15f36` | none | blind (baseline exposure only) | done, batch 3: [comparison](comparison/philos-comparison.md), [synthesis](comparison/philos-synthesis.md) |
 | dharma | `da15f36` | 810c450, 15df8bc | blind (baseline exposure only) | done, batch 3: [comparison](comparison/dharma-comparison.md), [synthesis](comparison/dharma-synthesis.md) |
 | fores | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 3: [comparison](comparison/fores-comparison.md), [synthesis](comparison/fores-synthesis.md) |
@@ -26,7 +32,7 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | voca | `da15f36` | none | blind (baseline exposure only) | done, batch 4: [comparison](comparison/voca-comparison.md), [synthesis](comparison/voca-synthesis.md) |
 | tech | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 4: [comparison](comparison/tech-comparison.md), [synthesis](comparison/tech-synthesis.md) |
 | polis | `da15f36` | 810c450 | guide example seen | done, batch 4: [comparison](comparison/polis-comparison.md), [synthesis](comparison/polis-synthesis.md) |
-| sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core | done, batch 4: [comparison](comparison/sex-comparison.md), [synthesis](comparison/sex-synthesis.md) |
+| sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core. Owner decision: physical-positions preference layer, neutral wording, alongside interest inventory | done, batch 4, layer update: [comparison](comparison/sex-comparison.md), [synthesis](comparison/sex-synthesis.md) |
 | sage | `1720a95` | none | Flex-doc wording | done, batch 5: [comparison](comparison/sage-comparison.md), [synthesis](comparison/sage-synthesis.md) |
 | discourse | `0b80f9c` | none | app Indaba wording | done, batch 5: [comparison](comparison/discourse-comparison.md), [synthesis](comparison/discourse-synthesis.md) |
 | metaindaba | `d5d3297` | none | app framing | done, batch 5: [comparison](comparison/metaindaba-comparison.md), [synthesis](comparison/metaindaba-synthesis.md) |

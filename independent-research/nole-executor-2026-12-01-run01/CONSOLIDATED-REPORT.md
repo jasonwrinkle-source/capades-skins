@@ -8,7 +8,30 @@ Researcher: **Grok Bot (Nole)**. Written 2026-12-02. Branch `independent-researc
 - The independent side of every comparison is the **frozen** version (see MANIFEST.md for SHAs), not later revisions. Nine independent skins are not fully blind (see PHASE0-ADDENDUM.md and each comparison's header).
 - The existing side was read by **structural measures computed by script** (topic, pole and archetype counts; regex counts of statistics and author-year strings) and by **reading each skin's outline and a sample of poles**. I did **not** read all 4,644 production poles, and I did **not** re-verify production citations. Every "existing skin lacks X" statement in the comparison files rests on topic names, category lists and samples, and could be wrong where a topic is named differently.
 - The measures are crude. "Statistic carried" is a regex over the research document's per-pole `Stat` or `Statistic` lines. "Author-year strings" is a rough regex count and not a count of verified citations.
-- Comparison and synthesis files are one reader's judgement. They are recommendations to the owner, not decisions.
+- Comparison and synthesis files are one reader's judgement. Layer assignments in the syntheses now record the owner decisions below; production was not changed.
+
+## Resolved owner decisions (2026-12-02)
+
+These were the four blocking decisions in section 6. All four are now closed. Syntheses were updated to match; production skins were not changed.
+
+1. **Both layers.** Each skin has a **stance map** (what you hold to be true, right or wise) and an **inventory layer** (what you do, prefer or practise). What feeds each layer is set out in `comparison/<skin>-synthesis.md`.
+2. **Nous.** Levin-centred, but with mainstream interpretations and surrounding topics too. Keep the Levin core, and restore the frozen independent mainstream map (`da15f36`), including the 28 topics dropped in the later redo, on the same stance map — not as a rival skin.
+3. **Flex and Meta-Indaba as skins.** This update treats both as remaining skins and gives each a stance map and an inventory layer. I did not receive separate wording for this decision beyond the instruction that all four blocking decisions are now closed.
+4. **Sex positions layer.** Yes. A physical-positions preference layer (for example missionary, cowgirl) sits alongside the existing interest inventory. Rate each position as a personal preference, in neutral wording. Seed it from the ordinary physical-position topics already in production (69, Cowgirl, Doggystyle, Missionary, Reverse cowgirl, Spooning, Standing Sex); move Queening and Gorean Slave Positions into the broader interest inventory. Under the catalog-wide both-layers rule, the frozen independent policy topics feed a stance map; that was not the wording of this decision.
+
+**Spec and platform implications of both layers.**
+
+- Each skin is two products, and they should be ratable separately — otherwise the burden roughly doubles (production already has 1,850 topics).
+- The layers want different widgets: inventory often uses give/receive or a single preference rating; stance uses multi-pole lines, triangles and compasses. Meters may also differ (conviction vs. interest, taste or practice).
+- The schema and the creation guides need a layer field, or two documents per skin, and a rule for how archetypes are shared or split across layers.
+- Pairing must say whether matches use stance, inventory, or both.
+- Core-versus-advanced is a second axis; do not conflate it with stance-versus-inventory.
+- Some domains have little existing inventory material (see below). Building those inventories needs new work, or the inventory layer will be thin.
+- Sex's physical-positions layer needs a plain preference shape and a neutrality check on wording.
+- Nous is one stance map with a Levin centre and a mainstream block, plus only a thin practice inventory.
+
+**Where two layers fit poorly.** Natural splits: Aesth, Dance, Quest, Fast, Voca, Tech, Sage, Sex (interest inventory plus physical positions), Flex (usage vs. design), and reasonably Experi, Simul, Praxi, Lingua, Dharma. Awkward or poor, because both versions are almost entirely stance maps and the inventory would have to be newly built or stretched from method topics: **Quanta, Bio, Philos, Polis, Discourse**, and to a lesser extent Chem, Theori, Matter, Fores and Nous. Sex's policy stance map is a third kind of thing and is the weaker of its three pieces (unsourced at freeze).
+
 
 ## 1. Findings across all 25 skins (computed)
 
@@ -25,7 +48,7 @@ Researcher: **Grok Bot (Nole)**. Written 2026-12-02. Branch `independent-researc
 
 Caveats. The cap rule (an archetype 80+ on at most three topics) came from the creation guide that governed the independent work; production skins were presumably not built under it, so "over the cap" measures distance from that rule and is not a defect by production's own standard. Production action maps carry sparse archetype ratings, so null counts there partly reflect unrated topics.
 
-**Verdicts from the 25 syntheses.** Combine: 21 (including the two-layer cases). Preserve production as base: 2 (Discourse, Sex). Preserve independent as base: 1 (Matter). Owner decision needed first: 1 (Nous).
+**Verdicts from the 25 syntheses.** The original combine/preserve counts (combine 21, preserve existing 2, preserve independent 1, owner decision first 1) are historical. All 25 syntheses now follow the owner rule of both layers; see the resolved decisions above and each synthesis.
 
 **A warning about my own verdicts.** Twenty-one of 25 recommendations say "combine". The commission warns that synthesis is not necessarily better than either original. Two causes make "combine" the easy answer: the two sides often cover different parts of a domain (the scopes differ more than the quality does), and I may be inclined to find something to keep on each side. The combines I trust least are those where the scopes barely overlap (Sage, Sex, Dance, Quest, Flex, Meta-Indaba): there the honest finding is "two different skins", and "combine" may mean "keep both as separate layers or separate skins". The combines I trust most are where scopes overlap and one side clearly has a strength the other lacks (Chem, Lingua, Fores, Fast).
 
@@ -43,7 +66,7 @@ Caveats. The cap rule (an archetype 80+ on at most three topics) came from the c
 | Bio | Closest match; existing is well sourced (30%) but has 6 archetypes | Combine, existing categories | |
 | Aesth | Existing is a taste inventory; independent is philosophy and policy | Combine as two layers | |
 | Lingua | Near-equal scope; existing has 5 archetypes and a placeholder domain line | Combine, existing topics, independent archetypes | |
-| Nous | Existing is Levin-centred; frozen independent is a mainstream map | Owner decision | Later redo was directed, not blind |
+| Nous | Existing is Levin-centred; frozen independent is a mainstream map | Resolved: Levin-centred plus mainstream (including 28 dropped topics) | Later redo was directed, not blind |
 | Philos | Existing is compact with well-formed multi-position topics; independent is wider | Combine | |
 | Dharma | Similar coverage; existing has tradition archetypes, independent has evidence | Combine | |
 | Fores | Existing uses 58 creeds as archetypes and 118 doctrinal topics; independent is a cross-tradition core | Combine as two layers | |
@@ -53,11 +76,11 @@ Caveats. The cap rule (an archetype 80+ on at most three topics) came from the c
 | Voca | Existing is a compact work-values core; independent adds labour policy | Combine | |
 | Tech | Existing is personal life with ideology archetypes; independent is policy | Combine | |
 | Polis | Existing is US-centred with 51 platform archetypes; independent is multi-jurisdiction with only 4% sourced | Combine | Not fully blind (guide example) |
-| Sex | Existing is a 370-topic interest inventory; frozen independent is a small positions map with zero sourced figures | Preserve existing; independent only as a separate layer | Not blind after freeze (positions category) |
+| Sex | Existing is a 370-topic interest inventory; frozen independent is a small positions map with zero sourced figures | Resolved: interest inventory plus physical-positions preference layer; stance from independent policy topics | Not blind after freeze (positions category) |
 | Sage | Existing is a consumer's map with product archetypes; independent is about models as objects of debate | Combine as two layers | Not fully blind |
 | Discourse | Existing is compact, abstract and fits the project's purpose; independent is concrete rhetoric | Preserve existing | Not fully blind |
-| Meta-Indaba | Existing is abstract values; independent is meeting procedure | Combine as two layers | Not fully blind |
-| Flex | Existing is first-person app features; independent is design questions | Combine | Not blind (owner order) |
+| Meta-Indaba | Existing is abstract values; independent is meeting procedure | Two layers (values stance, procedure inventory); remains a skin | Not fully blind |
+| Flex | Existing is first-person app features; independent is design questions | Two layers (usage inventory, design stance); remains a skin | Not blind (owner order) |
 
 ## 2. Recurring methodological weaknesses
 
@@ -141,18 +164,18 @@ Candidates that appear in the independent skins' margins or that the catalog doe
 1. **Layered skins** (core of about 30 topics plus advanced layers) instead of one flat map, which solves the rating-burden and the specialist-vs-public problem seen in most comparisons.
 2. **Cross-skin linked topics** (one AI topic referenced from Sage, Tech, Nous) so rating it once informs several maps.
 3. **Documentary archetypes** (creeds, platforms, charters, codes of practice) where such documents exist, because they are checkable; Fores and Polis in production already do this, and the independent skins' institution archetypes are an attempt at the same.
-4. **Two rating products**: stance maps (conviction) and action or taste maps (give/receive, single). The production catalogue already does this implicitly; the guides do not.
+4. **Two rating products per skin**: stance maps and inventory layers. This is now an owner decision, not only a suggestion. The guides and schema still do not define it; see the implications under Resolved owner decisions.
 5. **Calibration against survey data** (PhilPapers, Pew, professional surveys) where available, to anchor archetype ratings that are currently authored.
 
 ## 6. Prioritised recommendations for subsequent development
 
-1. **Owner decisions first** (they block the rest): for each skin pair, choose stance map vs. inventory vs. two layers; decide Nous (Levin-centred or mainstream); decide whether Flex and Meta-Indaba are skins at all; decide whether Sex gets a positions layer.
+1. **Owner decisions (resolved 2026-12-02).** Both layers for every skin; Nous is Levin-centred plus mainstream (including the 28 dropped topics); Flex and Meta-Indaba remain skins under this update; Sex gets a physical-positions preference layer with neutral wording, alongside the interest inventory. Implementation work can proceed from the syntheses.
 2. **Cheap defect fixes in production** (no research needed): placeholder domain lines (Fast, Flex, Lingua), label-duplicating poles (Fores, Polis), one-word topic names, loaded wording (Bio, Tech, Sage, Aesth), the person-specific archetype (Flex), near-duplicate topics.
 3. **Archetype contrast fixes** across the 19 skins whose archetypes are all over the cap: re-rate so each archetype is strongly marked on a few topics and neutral elsewhere.
 4. **Graft the independent evidence** (sourced statistics and Move lines) onto production poles after re-verifying the sources, since the independent figures were verified at build time against the open web only. Start with Chem, Quanta, Experi, Simul, Matter, Praxi, Lingua, Aesth where production sourcing is under 10%.
 5. **Graft production depth into thin independent areas** (Theori branches, Simul epistemology, Chem sub-fields, Philos multi-position topics, Fores creeds as an advanced layer).
 6. **Spec changes** in section 4, starting with the widget documentation, receptivity field, topic and category size limits and the neutrality check.
-7. **Cross-skin work** in section 5 (shared AI module, shared science-practice module) once the owner has settled the per-skin decisions.
+7. **Cross-skin work** in section 5 (shared AI module, shared science-practice module).
 8. **Further research** (not done here): an actual read of every production pole for neutrality; survey calibration; the missing-domain candidates.
 
 ## 7. What was not done
