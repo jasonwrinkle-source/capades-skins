@@ -25,7 +25,7 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | tech | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 4: [comparison](comparison/tech-comparison.md), [synthesis](comparison/tech-synthesis.md) |
 | polis | `da15f36` | 810c450 | guide example seen | done, batch 4: [comparison](comparison/polis-comparison.md), [synthesis](comparison/polis-synthesis.md) |
 | sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core | done, batch 4: [comparison](comparison/sex-comparison.md), [synthesis](comparison/sex-synthesis.md) |
-| sage | `1720a95` | none | Flex-doc wording | pending |
-| discourse | `0b80f9c` | none | app Indaba wording | pending |
-| metaindaba | `d5d3297` | none | app framing | pending |
-| flex | `fbc2d1b` | none | NOT fully blind (owner order) | pending |
+| sage | `1720a95` | none | Flex-doc wording | done, batch 5: [comparison](comparison/sage-comparison.md), [synthesis](comparison/sage-synthesis.md) |
+| discourse | `0b80f9c` | none | app Indaba wording | done, batch 5: [comparison](comparison/discourse-comparison.md), [synthesis](comparison/discourse-synthesis.md) |
+| metaindaba | `d5d3297` | none | app framing | done, batch 5: [comparison](comparison/metaindaba-comparison.md), [synthesis](comparison/metaindaba-synthesis.md) |
+| flex | `fbc2d1b` | none | NOT fully blind (owner order) | done, batch 5: [comparison](comparison/flex-comparison.md), [synthesis](comparison/flex-synthesis.md) |
