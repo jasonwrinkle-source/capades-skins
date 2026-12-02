@@ -639,6 +639,55 @@
      "widget": "slider",
      "source": "fast-research.md §3.13",
      "archetype": "fas-progressive-rabbi"
+    },
+    {
+     "id": "fas0043",
+     "name": "Advance Directives to Stop Eating in Dementia",
+     "question": "If a person wrote in advance that they want no food or drink by mouth once dementia is advanced, do carers honour it, offer comfort feeding only, or keep offering food and drink?",
+     "poles": [
+      {
+       "key": "honour",
+       "label": "Honour the directive"
+      },
+      {
+       "key": "comfort",
+       "label": "Comfort feeding only"
+      },
+      {
+       "key": "feed",
+       "label": "Keep offering food and drink"
+      }
+     ],
+     "hovertip": {
+      "issue": "If a person wrote in advance that they want no food or drink by mouth once dementia is advanced, do carers honour it, offer comfort feeding only, or keep offering food and drink?",
+      "poles": [
+       {
+        "label": "Honour the directive",
+        "text": "Stop offering food and drink by mouth, as the person asked in advance."
+       },
+       {
+        "label": "Comfort feeding only",
+        "text": "Offer careful hand feeding for comfort, stopping when the person shows distress; no tube feeding."
+       },
+       {
+        "label": "Keep offering food and drink",
+        "text": "Offer food and drink whenever the person will accept it."
+       }
+      ]
+     },
+     "glyph": "M12 20s-7-4.5-9-9c-1.5-3.5 1-7 4.5-7 2 0 3.5 1 4.5 2.5C13 5 14.5 4 16.5 4 20 4 22.5 7.5 21 11c-2 4.5-9 9-9 9z",
+     "glyphLabel": "heart icon",
+     "risk": true,
+     "widget": "triangle",
+     "source": "fast-research.md §3.43",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/medicine",
+       "url": "https://www.reddit.com/r/medicine/"
+      }
+     ],
+     "archetype": "fas-palliative-care-nurse"
     }
    ]
   },
@@ -1199,6 +1248,47 @@
       }
      ],
      "archetype": "fas-eating-disorder-clinician"
+    },
+    {
+     "id": "fas0044",
+     "name": "Fasting Later in Life",
+     "question": "Do older adults use fasting or narrow eating windows, adding protein and strength work, or avoid fasting for weight because of muscle loss?",
+     "poles": [
+      {
+       "key": "fast",
+       "label": "Fast, with protein and strength work"
+      },
+      {
+       "key": "avoid",
+       "label": "Avoid fasting for weight late in life"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do older adults use fasting or narrow eating windows, adding protein and strength work, or avoid fasting for weight because of muscle loss?",
+      "poles": [
+       {
+        "label": "Fast, with protein and strength work",
+        "text": "Use time-restricted eating or intermittent fasting in later life, while protecting muscle."
+       },
+       {
+        "label": "Avoid fasting for weight late in life",
+        "text": "Keep regular meals and protect muscle rather than fast."
+       }
+      ]
+     },
+     "glyph": "M12 3v18M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z",
+     "glyphLabel": "scale icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "fast-research.md §3.44",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/nutrition",
+       "url": "https://www.reddit.com/r/nutrition/"
+      }
+     ],
+     "archetype": "fas-registered-dietitian"
     }
    ]
   },
@@ -1716,6 +1806,52 @@
       }
      ],
      "archetype": "fas-public-health-officer"
+    },
+    {
+     "id": "fas0045",
+     "name": "Glucose Monitors Without Diabetes",
+     "question": "Do people without diabetes wear continuous glucose monitors to guide their fasting and eating, or see them as unnecessary?",
+     "poles": [
+      {
+       "key": "wear",
+       "label": "Wear one to guide fasting"
+      },
+      {
+       "key": "skip",
+       "label": "Not needed without diabetes"
+      }
+     ],
+     "hovertip": {
+      "issue": "Do people without diabetes wear continuous glucose monitors to guide their fasting and eating, or see them as unnecessary?",
+      "poles": [
+       {
+        "label": "Wear one to guide fasting",
+        "text": "Use a CGM to see how meals, fasts and exercise move blood sugar."
+       },
+       {
+        "label": "Not needed without diabetes",
+        "text": "Healthy people's glucose stays in range almost all day; the readings add little."
+       }
+      ]
+     },
+     "glyph": "M12 3c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z",
+     "glyphLabel": "drop icon",
+     "risk": false,
+     "widget": "slider",
+     "source": "fast-research.md §3.45",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/diabetes",
+       "url": "https://www.reddit.com/r/diabetes/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/nutrition",
+       "url": "https://www.reddit.com/r/nutrition/"
+      }
+     ],
+     "archetype": "fas-longevity-biohacker"
     }
    ]
   },
@@ -1981,7 +2117,7 @@
   "fas-mosque-imam": {
    "name": "The Mosque Imam",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "Imam of a city mosque who answers his congregation's Ramadan questions.",
    "skin": "fastcapades",
    "stack": "The Mosque Imam",
@@ -2232,6 +2368,22 @@
       "public": 75,
       "private": 30,
       "intensity": 75
+     },
+     "fas0043": {
+      "honour": -40,
+      "comfort": 30,
+      "feed": 60,
+      "intensity": 60
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -2239,7 +2391,7 @@
   "fas-observant-muslim-faster": {
    "name": "The Observant Muslim Faster",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A practising Muslim who keeps every Ramadan and voluntary fasts besides.",
    "skin": "fastcapades",
    "stack": "The Observant Muslim Faster",
@@ -2490,6 +2642,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -2497,7 +2665,7 @@
   "fas-ramadan-diabetes-clinician": {
    "name": "The Ramadan Diabetes Clinician",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A diabetologist who runs a pre-Ramadan clinic. Institutional archetype: follows the IDF-DAR Practical Guidelines and the 2026 risk calculator.",
    "skin": "fastcapades",
    "stack": "The Ramadan Diabetes Clinician",
@@ -2748,6 +2916,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": -10,
+      "skip": 50,
+      "intensity": 50
      }
     }
    }
@@ -2755,7 +2939,7 @@
   "fas-orthodox-posek": {
    "name": "The Orthodox Posek",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A rabbi who decides questions of Jewish law for his community.",
    "skin": "fastcapades",
    "stack": "The Orthodox Posek",
@@ -3006,6 +3190,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": -50,
+      "comfort": 40,
+      "feed": 65,
+      "intensity": 65
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -3013,7 +3213,7 @@
   "fas-progressive-rabbi": {
    "name": "The Progressive Rabbi",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A Reform rabbi who leads interfaith work in her city.",
    "skin": "fastcapades",
    "stack": "The Progressive Rabbi",
@@ -3264,6 +3464,22 @@
       "public": 85,
       "private": -20,
       "intensity": 85
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -3271,7 +3487,7 @@
   "fas-catholic-parish-priest": {
    "name": "The Catholic Parish Priest",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A Latin-rite parish priest. Institutional archetype: follows the Code of Canon Law (cann. 919, 1250–1253).",
    "skin": "fastcapades",
    "stack": "The Catholic Parish Priest",
@@ -3522,6 +3738,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": -60,
+      "comfort": 40,
+      "feed": 70,
+      "intensity": 70
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -3529,7 +3761,7 @@
   "fas-orthodox-monastic": {
    "name": "The Orthodox Monastic",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A monk on Mount Athos who keeps the full typikon.",
    "skin": "fastcapades",
    "stack": "The Orthodox Monastic",
@@ -3780,6 +4012,22 @@
       "public": -10,
       "private": 60,
       "intensity": 60
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -3787,7 +4035,7 @@
   "fas-charismatic-pastor": {
    "name": "The Charismatic Pastor",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "Pastor of a charismatic church that leads a 21-day Daniel fast every January.",
    "skin": "fastcapades",
    "stack": "The Charismatic Pastor",
@@ -4038,6 +4286,22 @@
       "public": 60,
       "private": 20,
       "intensity": 60
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -4045,7 +4309,7 @@
   "fas-jain-shravika": {
    "name": "The Jain Shravika",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A lay Jain woman who keeps long fasts each Paryushana.",
    "skin": "fastcapades",
    "stack": "The Jain Shravika",
@@ -4296,6 +4560,22 @@
       "public": 20,
       "private": 56,
       "intensity": 56
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -4303,7 +4583,7 @@
   "fas-jain-youth-organiser": {
    "name": "The Jain Youth Organiser",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "Organises a Jain youth group in the diaspora.",
    "skin": "fastcapades",
    "stack": "The Jain Youth Organiser",
@@ -4554,6 +4834,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -4561,7 +4857,7 @@
   "fas-hunger-striking-activist": {
    "name": "The Hunger-Striking Activist",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "An activist who has taken part in prison and public hunger strikes.",
    "skin": "fastcapades",
    "stack": "The Hunger-Striking Activist",
@@ -4812,6 +5108,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -4819,7 +5131,7 @@
   "fas-medical-ethics-officer": {
    "name": "The Medical Ethics Officer",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A medical association's ethics officer. Institutional archetype: follows the WMA Declaration of Malta.",
    "skin": "fastcapades",
    "stack": "The Medical Ethics Officer",
@@ -5070,6 +5382,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 40,
+      "comfort": 65,
+      "feed": 10,
+      "intensity": 65
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -5077,7 +5405,7 @@
   "fas-civil-liberties-advocate": {
    "name": "The Civil-Liberties Advocate",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A lawyer for a civil-liberties group in North Africa.",
    "skin": "fastcapades",
    "stack": "The Civil-Liberties Advocate",
@@ -5328,6 +5656,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 72,
+      "comfort": 30,
+      "feed": -40,
+      "intensity": 72
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -5335,7 +5679,7 @@
   "fas-palliative-care-nurse": {
    "name": "The Palliative Care Nurse",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A hospice nurse who has cared for patients who stopped eating and drinking.",
    "skin": "fastcapades",
    "stack": "The Palliative Care Nurse",
@@ -5586,6 +5930,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 10,
+      "comfort": 85,
+      "feed": 20,
+      "intensity": 85
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -5593,7 +5953,7 @@
   "fas-intermittent-fasting-enthusiast": {
    "name": "The Intermittent-Fasting Enthusiast",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "An office worker who has fasted 16:8 for years and runs a forum.",
    "skin": "fastcapades",
    "stack": "The Intermittent-Fasting Enthusiast",
@@ -5844,6 +6204,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 75,
+      "avoid": -30,
+      "intensity": 75
+     },
+     "fas0045": {
+      "wear": 60,
+      "skip": 0,
+      "intensity": 60
      }
     }
    }
@@ -5851,7 +6227,7 @@
   "fas-longevity-biohacker": {
    "name": "The Longevity Biohacker",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A tech founder who tracks biomarkers and fasts for longevity.",
    "skin": "fastcapades",
    "stack": "The Longevity Biohacker",
@@ -6102,6 +6478,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 70,
+      "avoid": -20,
+      "intensity": 70
+     },
+     "fas0045": {
+      "wear": 88,
+      "skip": -40,
+      "intensity": 88
      }
     }
    }
@@ -6109,7 +6501,7 @@
   "fas-fasting-clinic-director": {
    "name": "The Fasting Clinic Director",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "Medical director of a therapeutic fasting clinic.",
    "skin": "fastcapades",
    "stack": "The Fasting Clinic Director",
@@ -6360,6 +6752,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -6367,7 +6775,7 @@
   "fas-wellness-influencer": {
    "name": "The Wellness Influencer",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A wellness influencer with a fasting programme to sell; claims are labelled as claims.",
    "skin": "fastcapades",
    "stack": "The Wellness Influencer",
@@ -6618,6 +7026,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 75,
+      "skip": -30,
+      "intensity": 75
      }
     }
    }
@@ -6625,7 +7049,7 @@
   "fas-registered-dietitian": {
    "name": "The Registered Dietitian",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A dietitian in the NHS. Institutional archetype: follows the British Dietetic Association.",
    "skin": "fastcapades",
    "stack": "The Registered Dietitian",
@@ -6876,6 +7300,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 20,
+      "avoid": 82,
+      "intensity": 82
+     },
+     "fas0045": {
+      "wear": -30,
+      "skip": 65,
+      "intensity": 65
      }
     }
    }
@@ -6883,7 +7323,7 @@
   "fas-endocrinologist": {
    "name": "The Endocrinologist",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A hospital endocrinologist who sees diabetes and obesity.",
    "skin": "fastcapades",
    "stack": "The Endocrinologist",
@@ -7134,6 +7574,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 30,
+      "avoid": 60,
+      "intensity": 60
+     },
+     "fas0045": {
+      "wear": -20,
+      "skip": 70,
+      "intensity": 70
      }
     }
    }
@@ -7141,7 +7597,7 @@
   "fas-eating-disorder-clinician": {
    "name": "The Eating-Disorder Clinician",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A clinician in an eating-disorder service, guided by Beat.",
    "skin": "fastcapades",
    "stack": "The Eating-Disorder Clinician",
@@ -7392,6 +7848,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -7399,7 +7871,7 @@
   "fas-nutrition-trial-researcher": {
    "name": "The Nutrition Trial Researcher",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A trialist who runs randomised diet trials.",
    "skin": "fastcapades",
    "stack": "The Nutrition Trial Researcher",
@@ -7650,6 +8122,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 40,
+      "avoid": 60,
+      "intensity": 60
+     },
+     "fas0045": {
+      "wear": -30,
+      "skip": 72,
+      "intensity": 72
      }
     }
    }
@@ -7657,7 +8145,7 @@
   "fas-muslim-professional-athlete": {
    "name": "The Muslim Professional Athlete",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A Muslim footballer who fasts through Ramadan in season.",
    "skin": "fastcapades",
    "stack": "The Muslim Professional Athlete",
@@ -7908,6 +8396,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -7915,7 +8419,7 @@
   "fas-anaesthetist": {
    "name": "The Anaesthetist",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A consultant anaesthetist. Institutional archetype: follows the ASA practice guidelines.",
    "skin": "fastcapades",
    "stack": "The Anaesthetist",
@@ -8166,6 +8670,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 0,
+      "avoid": 0,
+      "intensity": 0
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
+      "intensity": 0
      }
     }
    }
@@ -8173,7 +8693,7 @@
   "fas-public-health-officer": {
    "name": "The Public-Health Officer",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "A public-health officer. Institutional archetype: follows WHO guidance.",
    "skin": "fastcapades",
    "stack": "The Public-Health Officer",
@@ -8424,6 +8944,22 @@
       "public": 0,
       "private": 0,
       "intensity": 0
+     },
+     "fas0043": {
+      "honour": 0,
+      "comfort": 0,
+      "feed": 0,
+      "intensity": 0
+     },
+     "fas0044": {
+      "fast": 10,
+      "avoid": 40,
+      "intensity": 40
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 45,
+      "intensity": 45
      }
     }
    }
@@ -8431,7 +8967,7 @@
   "fas-secular-non-faster": {
    "name": "The Secular Non-Faster",
    "kind": "archetype",
-   "count": 42,
+   "count": 45,
    "about": "Someone who has never fasted and eats three meals.",
    "skin": "fastcapades",
    "stack": "The Secular Non-Faster",
@@ -8681,6 +9217,22 @@
      "fas0042": {
       "public": 0,
       "private": 0,
+      "intensity": 0
+     },
+     "fas0043": {
+      "honour": 50,
+      "comfort": 40,
+      "feed": -20,
+      "intensity": 50
+     },
+     "fas0044": {
+      "fast": -30,
+      "avoid": 50,
+      "intensity": 50
+     },
+     "fas0045": {
+      "wear": 0,
+      "skip": 0,
       "intensity": 0
      }
     }

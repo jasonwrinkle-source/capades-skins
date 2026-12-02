@@ -762,3 +762,72 @@ PASS filenames exact
 Stance skin: advocacy/receptivity shape with openness in `research/flex-openness.csv` (1,380 rows); scribe and sceneSetter are "discussion". Scope: guide registry entry 'The Flexcapades app itself (features, flows, growth)'. Central-holder spread: max 3 (7 at 3, 6 at 2, 14 at 1, 3 at 0); 0 null; 0 unheld (Sex's *Leave it to the cast* carried as *Leave it to the people involved*, §3.37, held 86). Guide §7 checklist for Flex: clean room **NOT fully blind** by owner order (app docs read; commit-subject incident; audit 117–119, 137); no Flex skin file opened; valid JSON PASS; 46 topics, 37 sliders / 8 triangles / 1 switchbox; 30×46 ratings; exact fractions PASS; built with the current tools (tie → first-declared pole); 177 negative values; 30 emblems; Key results 102/102; 40 registry works verified (30 articles: 29 Crossref + 1 DataCite; 10 books: 9 Open Library by script + 1 by hand); 7 [Revision] occurrences; 19 statistics + 39 official/organisation/app-doc/report texts, 69 quoted spans string-checked (0 misses); research 88,473 B; 0 unheld; 7 institutional; 0 null; scribe template PASS; filenames PASS.
 
 **Re-validation after Flex (2026-12-02, America/Chicago):** all 25 built skins validated with the current `tools/validate.py`: 0 FAIL. Only Flex was built by me in this step; other skins were validated, not rebuilt, and their regenerated validation-output files are not in my commit.
+
+
+## Final QA, 2026-12-02 (final summary)
+
+Re-validation of all 25 skins after final QA. All 23 skins other than Dance and Quest were rebuilt first. Dance and Quest were validated without a rebuild, so their files are unchanged.
+
+```
+aesth: 22 PASS, 0 FAIL, 0 WARN
+bio: 22 PASS, 0 FAIL, 0 WARN
+chem: 21 PASS, 0 FAIL, 0 WARN
+dance: 23 PASS, 0 FAIL, 0 WARN
+dharma: 22 PASS, 0 FAIL, 0 WARN
+discourse: 22 PASS, 0 FAIL, 0 WARN
+experi: 22 PASS, 0 FAIL, 0 WARN
+fast: 23 PASS, 0 FAIL, 0 WARN
+flex: 22 PASS, 0 FAIL, 0 WARN
+fores: 22 PASS, 0 FAIL, 0 WARN
+lingua: 22 PASS, 0 FAIL, 0 WARN
+matter: 22 PASS, 0 FAIL, 0 WARN
+metaindaba: 22 PASS, 0 FAIL, 0 WARN
+nous: 22 PASS, 0 FAIL, 0 WARN
+philos: 22 PASS, 0 FAIL, 0 WARN
+polis: 22 PASS, 0 FAIL, 0 WARN
+praxi: 22 PASS, 0 FAIL, 0 WARN
+quanta: 22 PASS, 0 FAIL, 0 WARN
+quest: 23 PASS, 0 FAIL, 0 WARN
+sage: 22 PASS, 0 FAIL, 0 WARN
+sex: 22 PASS, 0 FAIL, 0 WARN
+simul: 22 PASS, 0 FAIL, 0 WARN
+tech: 22 PASS, 0 FAIL, 0 WARN
+theori: 21 PASS, 0 FAIL, 0 WARN
+voca: 22 PASS, 0 FAIL, 0 WARN
+```
+
+**Checklist additions from the final pass:**
+- Exact duplicate topic titles across skins: 0 (1,078 topics). It was 1 before the Nous rename.
+- Emblems: 540 files for 540 archetypes, 0 orphans. 6 were removed.
+- Cap of 3 (80+ holders): met by every skin from Matter onward, including Fast after its additions (3×3, 13×2, 10×1) and Bio after its fix. Not met by Chem, Theori, Quanta, Experi or Simul, which predate the rule.
+- Institutional archetypes: at least 2 in every skin from Quanta onward; Chem and Theori have 0 (before the rule).
+- Fast: 45 topics, 26 archetypes, 23 PASS. The three new topics have Key results on every pole, and their 23 spans have 0 misses.
+
+| Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
+|---|---|---|---|---|---|---|---|
+| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
+| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
+| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
+| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
+| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
+| Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
+| Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
+| Aesth | stance | 42 | 19 | 4 | 36 spot-checked | No scripted check | Blind |
+| Lingua | stance | 42 | 17 | 4 | 46 spot-checked | No scripted check | Blind |
+| Nous | stance | 44 | 24 | 4 | 43 new works by script (43/43); 58 kept works re-verified (57 script, 1 by hand) | 21 spans, 0 misses | **Directed correction, not blind** (Levin redo, owner order) |
+| Philos | stance | 45 | 18 | 3 | 209 registry entries, all verified (script or by hand) | 16 quoted spans: 6 re-confirmed; 6 are report titles; 4 not re-confirmable today (UN Declaration on Future Generations, the French philosophy programme ×2, Goodwin and Darley) | Blind |
+| Dharma | stance | 42 | 20 | 4 | 124 (111 script, 13 by hand) | 32 spans: all confirmed (Sri Lanka Art. 9 by eye: margin text in the PDF) | Blind |
+| Fores | stance | 42 | 24 | 4 | 119 (109 script, 10 by hand) | 125 spans: all confirmed except 1 (Bahá'í International Community, not re-fetched); 1 unmarked omission fixed (Al-Azhar fatwa, now shows "…"); 1 report title | Blind |
+| Fast | activity | 45 | 26 | 6 | 59 (57 script, 2 by hand) | 56 spans in older topics: all confirmed except the Pew 2012 Ramadan figure (Pew blocks direct fetch; read through the search index at build time); 23 spans in the 3 new topics, 0 misses | Blind (final-QA additions used only this run's files and the open web) |
+| Dance | activity | 42 | 27 | 5 | 24 (20 script, 4 by hand) | 2 flagged, both text-extraction artefacts (PDF line numbers, a hyphen break), wording confirmed | Blind; give/receive format pending |
+| Quest | activity | 44 | 27 | 3 | 25 (all script) | 2 flagged, both extraction artefacts (two-column PDF, spacing), wording confirmed | Blind; give/receive format pending |
+| Voca | stance | 44 | 27 | 3 | 44 (all script) | 0 misses | Blind |
+| Tech | stance | 44 | 30 | 5 | 47 (45 script, 2 by hand) | 0 misses | Blind |
+| Polis | stance | 44 | 35 | 7 | 33 (all script) | 54 spans, 0 misses | Blind; the guide's worked politics example was seen before the run (audit 108; notes/00 item 3) |
+| Sex | stance | 47 | 25 | 3 | 39 (29 + 10 for positions) | 20 spans + 7 positions spans: 0 real misses (2 flags are positions quotes whose source file is stored with the positions work) | Blind core; scope reworked mid-build (audit 113); **positions category is a directed correction, not blind** |
+| Sage | stance | 44 | 30 | 5 | 56 (36 DataCite, 13 Crossref, 7 books incl. 1 by hand) | 76 spans, 0 misses | Blind, with the carried Flex-doc exposure note (audit 119) |
+| Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
+| Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
+| Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
+| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |

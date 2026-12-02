@@ -13,7 +13,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-01/02). Every sta
 **Stance of the skin.** Philosophy seen from the seminar room, the pulpit, the ethics council and the classroom. Disputes are mapped evenly, without assuming that any tradition, theory or religion is right; theism, atheism and agnosticism get equal weight.
 
 **Boundaries with neighbouring skins.**
-- Nous keeps consciousness, free will, personal identity, the hard problem, physicalism, panpsychism, introspection, brain death and moral status (sentience, animals, AI). Philos does not repeat them.
+- Nous keeps consciousness (*The Hard Problem*, *Leading Scientific Theories*, *Panpsychism*), *Free Will*, *Personal Identity* and moral status (*Is Sentience What Matters Morally?*, animals, AI). Physicalism is now covered inside the hard problem and panpsychism; introspection and brain death were dropped from Nous in its 2026-12-02 redo and no skin now holds them as topics. Philos does not repeat them.
 - Theori keeps mathematical objects (Platonism about numbers); Philos asks about properties and universals.
 - Quanta keeps whether physics shows time flows, determinism, fine-tuning and the beginning of the universe; Philos asks the metaphysics of which times exist and why there is anything.
 - Aesth keeps beauty, art and aesthetic testimony; Lingua keeps meaning and reference.
@@ -551,7 +551,7 @@ A philosopher in the existentialist tradition. Why: Holds that we create meaning
   - Goodwin & Darley's folk objectivism (§3.30), which varied widely across statements and people;
   - Pew's rule-by-experts figure (§3.39), which measures openness to technocracy, not epistocracy as philosophers define it.
 - **Organiser figures.** Giving What We Can's pledger count (§3.23) is an organiser figure and is labelled as such.
-- **Boundaries kept.** Nous keeps free will, personal identity, consciousness, physicalism, panpsychism, introspection, brain death and moral status; Theori keeps mathematical objects; Quanta keeps physical time, determinism and fine-tuning; Aesth keeps beauty, art and aesthetic testimony; Lingua keeps meaning and reference; Polis keeps law and policy; Fores and Dharma keep faith-internal disputes; Praxi keeps statistical method.
+- **Boundaries kept.** Nous keeps free will, personal identity, consciousness (the hard problem, which now covers physicalism, and panpsychism) and moral status (introspection and brain death were dropped from Nous in its 2026-12-02 redo and are held by no skin); Theori keeps mathematical objects; Quanta keeps physical time, determinism and fine-tuning; Aesth keeps beauty, art and aesthetic testimony; Lingua keeps meaning and reference; Polis keeps law and policy; Fores and Dharma keep faith-internal disputes; Praxi keeps statistical method.
 - **Fast-moving items to re-check in a later revision:**
   - the World Bank poverty count (next Poverty and Inequality Platform update);
   - Giving What We Can's pledger count;

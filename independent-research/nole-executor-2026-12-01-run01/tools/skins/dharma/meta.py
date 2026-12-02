@@ -34,7 +34,7 @@ S1 = """## §1 Domain framing
 
 **Boundaries with neighbouring skins.**
 - Philos keeps general philosophy of religion: whether God exists, the arguments for God, the problem of evil, religious experience as evidence, faith and evidence, morality and God, and the general debate on religious pluralism. Dharma asks the faith-internal versions (for example, which Vedānta school is right about Brahman; how karma works).
-- Nous keeps consciousness, personal identity, meditation as neuroscience and near-death experiences; Dharma keeps the doctrinal dispute over self and no-self.
+- Nous keeps consciousness (*The Hard Problem*) and *Personal Identity*. Meditation as neuroscience and near-death experiences were dropped from Nous in its 2026-12-02 redo, and no skin now holds them as topics. Dharma keeps the doctrinal dispute over self and no-self.
 - Fast keeps fasting, including religious fasts and the Jain practice of fasting unto death (sallekhanā).
 - Fores keeps the Abrahamic faiths.
 - Polis keeps law and electoral politics as policy; Dharma keeps the religious questions in court cases and state religious policy.

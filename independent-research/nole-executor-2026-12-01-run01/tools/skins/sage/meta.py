@@ -37,7 +37,7 @@ S1 = """## §1 Domain framing
 
 **Boundaries with neighbouring skins.**
 - Tech keeps AI governance and law (the AI Act, frontier-safety laws, pausing frontier AI, open or closed weights, extinction risk, liability, autonomous weapons), privacy and data, and AI labelling of content. Sage quotes the GPAI Code of Practice and EO 14319 only as they bear on testing and model behaviour.
-- Nous keeps machine consciousness, AI welfare and moral status in general, chatbots' feeling-claims and AI companions. Sage keeps only two product questions with a welfare angle: ending abusive chats and what happens to retired models.
+- Nous keeps machine consciousness (*Could AI Be Conscious?*), AI welfare (*AI Welfare*) and moral status in general (*Is Sentience What Matters Morally?*). Chatbots' feeling-claims and AI companions were dropped from Nous in its 2026-12-02 redo, and no skin now holds them as topics. Sage keeps only two product questions with a welfare angle: ending abusive chats and what happens to retired models.
 - Lingua keeps whether LLMs understand language; Sage's 'Do models reason?' and 'world models' topics are about inference and internal representation, not meaning.
 - Voca keeps AI at work and jobs; Theori keeps AI proving theorems; Aesth keeps AI art and training-data copyright; Quest keeps AI in tabletop games; Philos keeps general ethics; Flex (later) keeps the app's own use of AI.
 

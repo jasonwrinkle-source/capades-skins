@@ -33,16 +33,18 @@ S1 = """## §1 Domain framing
 
 **Health topics are mapped, never advised on.** Each trial finding is paired with a critique (for example, the TREAT and Liu trials against popular claims; the AHA's 2024 abstract against its own stated limits; FMD trials against the inventor's stake). Official bodies are quoted in their own words. Company and influencer claims (Zero, Prolon, Buchinger Wilhelmi, popular books) are labelled as claims.
 
-**Sensitive topics (flagged).** Eating disorders (§3.24–3.25), sallekhanā and its unresolved legal status (§3.9), VSED (§3.10), hunger strikes and force-feeding (§3.11–3.12), fasting in pregnancy and diabetes (§3.2–3.3, 3.21), extended dry and water fasts (§3.19, 3.28), fasting in cancer (§3.18) and laws on public fasting (§3.37).
+**Sensitive topics (flagged).** Eating disorders (§3.24–3.25), sallekhanā and its unresolved legal status (§3.9), VSED (§3.10), advance directives to stop eating in dementia (§3.43), hunger strikes and force-feeding (§3.11–3.12), fasting in pregnancy and diabetes (§3.2–3.3, 3.21), extended dry and water fasts (§3.19, 3.28), fasting in cancer (§3.18) and laws on public fasting (§3.37).
 
 **Boundaries with neighbouring skins.**
 - Fores keeps faith-internal doctrine of the Abrahamic faiths; Fast keeps their fasts as practice (Ramadan, Yom Kippur, Lent, the Eucharistic fast).
 - Dharma keeps Dharmic doctrine and vegetarianism; Fast keeps Jain fasting and sallekhanā as practice and does not repeat Dharma's vegetarianism topic or any Pew report Dharma or Fores used.
 - Bio keeps the biology of ageing; Fast keeps fasting for longevity as a practice.
 - Polis keeps law as policy; Fast keeps the practice questions in public-fasting laws, force-feeding and sallekhanā.
-- Dance (next) keeps movement; Fast keeps exercising while fasting only.
+- Dance keeps movement; Fast keeps exercising while fasting only.
 
-**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (1 on 3, 14 on 2, 11 on 1).
+**Final-QA additions (2026-12-02).** Three topics were added to the three thinnest categories, appended as §3.43–3.45 so earlier section numbers stay stable: advance directives to stop eating in dementia (Fasting unto Death and Protest), fasting later in life (Metabolic Conditions and Vulnerable Groups) and glucose monitors without diabetes (Fasting Culture and Industry). Each category now has 6 topics.
+
+**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (3 on 3, 13 on 2, 10 on 1; was 1, 14, 11 before the final-QA additions).
 
 **Institutional archetypes.** Six: The Ramadan Diabetes Clinician (IDF-DAR), The Catholic Parish Priest (Code of Canon Law), The Medical Ethics Officer (WMA Malta), The Registered Dietitian (BDA), The Anaesthetist (ASA) and The Public-Health Officer (WHO).
 

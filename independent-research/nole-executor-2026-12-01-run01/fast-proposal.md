@@ -17,3 +17,11 @@
 - **Central-holder spread:** at most 3 central topics per archetype (1 at 3, 14 at 2, 11 at 1). There are 0 null topics and 0 unheld poles.
 - **Citations:** 54 registry works verified (52 machine, 2 by hand) and 31 fetched official, religious, news and company texts.
 - **Outputs:** skins/fastcapades.json (182,216 B); research/fast-research.md (89,366 B); research/fast-validation-output.txt (23 PASS, 0 FAIL); 26 emblems.
+
+## Final QA additions (2026-12-02)
+The three thinnest categories (5 topics each) each gained a topic, appended as §3.43–3.45 so earlier section numbers stay stable:
+- *Advance Directives to Stop Eating in Dementia* (Fasting unto Death and Protest). Central holder: the Palliative Care Nurse. Sources: Menzel and Chandler-Cramer 2014; Palecek et al. 2010.
+- *Fasting Later in Life* (Metabolic Conditions and Vulnerable Groups). Central holder: the Registered Dietitian. Sources: Anton et al. 2019; the TREAT trial, Lowe et al. 2020.
+- *Glucose Monitors Without Diabetes* (Fasting Culture and Industry). Central holder: the Longevity Biohacker. Sources: the FDA OTC CGM release of 5 March 2024; Shah et al. 2019; Hall et al. 2018.
+
+Fast now has 45 topics and 26 archetypes; the cap of 3 holds (3×3, 13×2, 10×1); it validates 23 PASS, 0 FAIL.

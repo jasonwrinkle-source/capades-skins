@@ -54,6 +54,9 @@ M=[
  {"ana":(88,-70),"end":(60,-20),"pal":(20,56),"ph":(50,-20)}, #40 surgery
  {"ana":(82,-30),"end":(50,56),"tri":(70,-10),"ph":(60,-20)}, #41 blood tests
  {"lib":(85,-20),"imm":(75,30),"mon":(-10,60),"jai":(20,56),"pas":(60,20)}, #42 shared fast-breaking
+ {"pal":(10,85,20),"eth":(40,65,10),"civ":(72,30,-40),"cat":(-60,40,70),"rab":(-50,40,65),"imm":(-40,30,60),"sec":(50,40,-20)}, #43 dementia directives (added in final QA)
+ {"rd":(20,82),"tri":(40,60),"ife":(75,-30),"bio":(70,-20),"end":(30,60),"sec":(-30,50),"ph":(10,40)}, #44 later life (added in final QA)
+ {"bio":(88,-40),"inf":(75,-30),"ife":(60,0),"end":(-20,70),"tri":(-30,72),"rd":(-30,65),"dar":(-10,50),"ph":(0,45)}, #45 CGM without diabetes (added in final QA)
 ]
 assert len(M)==len(T)
 def val(i,k):
@@ -134,7 +137,7 @@ a("civ","The Civil-Liberties Advocate","A lawyer for a civil-liberties group in 
  "Force-feeding and laws enforcing religious fasting.")
 a("pal","The Palliative Care Nurse","A hospice nurse who has cared for patients who stopped eating and drinking.",
  "Accompany, don't abandon.",
- "Supports VSED within palliative care (§3.10).",
+ "Supports VSED within palliative care and offers comfort feeding only when a dementia directive refuses food (§3.10, 3.43).",
  "Not fasting when at risk.",
  "VSED without symptom support.")
 a("ife","The Intermittent-Fasting Enthusiast","An office worker who has fasted 16:8 for years and runs a forum.",
@@ -144,7 +147,7 @@ a("ife","The Intermittent-Fasting Enthusiast","An office worker who has fasted 1
  "Three meals and snacking.")
 a("bio","The Longevity Biohacker","A tech founder who tracks biomarkers and fasts for longevity.",
  "Ageing is a programme you can edit.",
- "Uses fasting-mimicking diets and fasts for longevity and autophagy (§3.17, 3.20).",
+ "Uses fasting-mimicking diets, fasts for longevity and autophagy and wears a glucose monitor to guide fasts (§3.17, 3.20, 3.45).",
  "Narrow eating windows, combining GLP-1 medicines with fasting.",
  "Three meals and waiting for proof.")
 a("cli","The Fasting Clinic Director","Medical director of a therapeutic fasting clinic.",
@@ -159,7 +162,7 @@ a("inf","The Wellness Influencer","A wellness influencer with a fasting programm
  "Breakfast and three meals.")
 a("rd","The Registered Dietitian","A dietitian in the NHS. Institutional archetype: follows the British Dietetic Association.",
  "No pill or juice does your liver's job better.",
- "Avoids fasting apps for at-risk clients and rejects detox fasts (§3.32, 3.35).",
+ "Avoids fasting apps for at-risk clients, rejects detox fasts and steers older adults away from fasting for weight (§3.32, 3.35, 3.44).",
  "Ordinary meals, scepticism of claims and no diet fasting for teens.",
  "Dry fasts, long unsupervised fasts and detox.")
 a("end","The Endocrinologist","A hospital endocrinologist who sees diabetes and obesity.",

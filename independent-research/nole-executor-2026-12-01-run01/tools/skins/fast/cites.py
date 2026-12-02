@@ -19,6 +19,7 @@ def _fmt(k):
     return f"{au} ({yr}) *{ti}*"
 def K(*ks): return "; ".join(_fmt(k) for k in ks)
 W={
+"fdacgm":"FDA news release, 5 March 2024: the Dexcom Stelo is 'the first over-the-counter (OTC) continuous glucose monitor', intended also for 'those without diabetes who want to better understand how diet and exercise may impact blood sugar levels'; 'Users should not make medical decisions based on the device's output without talking to their healthcare provider' (fda.gov). Regulator statement; the device is a company product",
 "q2_184":"Qur'an 2:184: 'whoever of you is ill or on a journey, then ˹let them fast˺ an equal number of days ˹after Ramaḍân˺. For those who can only fast with extreme difficulty, compensation can be made by feeding a needy person ˹for every day not fasted˺' (Khattab, quran.com)",
 "q2_185":"Qur'an 2:185: 'Allah intends ease for you, not hardship' (Khattab, quran.com)",
 "q2_187":"Qur'an 2:187: '˹You may˺ eat and drink until you see the light of dawn breaking the darkness of night, then complete the fast until nightfall' (Khattab, quran.com)",

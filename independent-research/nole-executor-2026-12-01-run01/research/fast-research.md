@@ -12,16 +12,18 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 **Health topics are mapped, never advised on.** Each trial finding is paired with a critique (for example, the TREAT and Liu trials against popular claims; the AHA's 2024 abstract against its own stated limits; FMD trials against the inventor's stake). Official bodies are quoted in their own words. Company and influencer claims (Zero, Prolon, Buchinger Wilhelmi, popular books) are labelled as claims.
 
-**Sensitive topics (flagged).** Eating disorders (§3.24–3.25), sallekhanā and its unresolved legal status (§3.9), VSED (§3.10), hunger strikes and force-feeding (§3.11–3.12), fasting in pregnancy and diabetes (§3.2–3.3, 3.21), extended dry and water fasts (§3.19, 3.28), fasting in cancer (§3.18) and laws on public fasting (§3.37).
+**Sensitive topics (flagged).** Eating disorders (§3.24–3.25), sallekhanā and its unresolved legal status (§3.9), VSED (§3.10), advance directives to stop eating in dementia (§3.43), hunger strikes and force-feeding (§3.11–3.12), fasting in pregnancy and diabetes (§3.2–3.3, 3.21), extended dry and water fasts (§3.19, 3.28), fasting in cancer (§3.18) and laws on public fasting (§3.37).
 
 **Boundaries with neighbouring skins.**
 - Fores keeps faith-internal doctrine of the Abrahamic faiths; Fast keeps their fasts as practice (Ramadan, Yom Kippur, Lent, the Eucharistic fast).
 - Dharma keeps Dharmic doctrine and vegetarianism; Fast keeps Jain fasting and sallekhanā as practice and does not repeat Dharma's vegetarianism topic or any Pew report Dharma or Fores used.
 - Bio keeps the biology of ageing; Fast keeps fasting for longevity as a practice.
 - Polis keeps law as policy; Fast keeps the practice questions in public-fasting laws, force-feeding and sallekhanā.
-- Dance (next) keeps movement; Fast keeps exercising while fasting only.
+- Dance keeps movement; Fast keeps exercising while fasting only.
 
-**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (1 on 3, 14 on 2, 11 on 1).
+**Final-QA additions (2026-12-02).** Three topics were added to the three thinnest categories, appended as §3.43–3.45 so earlier section numbers stay stable: advance directives to stop eating in dementia (Fasting unto Death and Protest), fasting later in life (Metabolic Conditions and Vulnerable Groups) and glucose monitors without diabetes (Fasting Culture and Industry). Each category now has 6 topics.
+
+**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (3 on 3, 13 on 2, 10 on 1; was 1, 14, 11 before the final-QA additions).
 
 **Institutional archetypes.** Six: The Ramadan Diabetes Clinician (IDF-DAR), The Catholic Parish Priest (Code of Canon Law), The Medical Ethics Officer (WMA Malta), The Registered Dietitian (BDA), The Anaesthetist (ASA) and The Public-Health Officer (WHO).
 
@@ -59,6 +61,8 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 - **Solidarity and Symbolic Fasts** (§3.13). Short public fasts are common in faith and activist groups. Poles: Join short solidarity fasts / Prefer other action
 
+- **Advance Directives to Stop Eating in Dementia** (§3.43). Sensitive topic: the written wishes of the earlier self and the present wishes of the person with dementia can conflict. Mapped, not advised on. Poles: Honour the directive / Comfort feeding only / Keep offering food and drink
+
 ### Fasting for Health: the Evidence
 
 - **Intermittent Fasting for Weight Loss** (§3.14). Trials compare fasting with daily calorie restriction. Mapped, not advised on. Poles: Better than calorie cutting / Another way to cut calories / Not used
@@ -87,6 +91,8 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 - **Fasting and Eating Disorders** (§3.25). Sensitive topic: mapped, not advised on. Poles: Off limits / Only with a clinical plan
 
+- **Fasting Later in Life** (§3.44). Health topic: mapped, not advised on. Most fasting trials enrol younger adults; trials in people over 65 are small. Poles: Fast, with protein and strength work / Avoid fasting for weight late in life
+
 ### How People Fast
 
 - **The Daily Window** (§3.26). The most common question in fasting communities. Poles: 16:8 / One meal a day / 5:2 / Ordinary meals
@@ -112,6 +118,8 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 - **Juice Cleanses and Detox Fasts** (§3.35). The BDA rejects detox claims. Poles: Do them / Reject detox
 
 - **GLP-1 Medicines or Fasting?** (§3.36). Fast-moving: WHO guidance from December 2025; apps and fasting firms now market to GLP-1 users. Poles: Use GLP-1 medicines / Fast instead / Combine them
+
+- **Glucose Monitors Without Diabetes** (§3.45). Fast-moving: the first over-the-counter CGM was cleared in the US in March 2024. Health topic: mapped, not advised on. Poles: Wear one to guide fasting / Not needed without diabetes
 
 ### Fasting in Public Life
 
@@ -238,7 +246,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 - **Another way to cut calories.** Liu et al. found no added benefit of time restriction to calorie restriction; Trepanowski found alternate-day fasting no better than daily restriction. *Stat:* No reliable statistic found. *Move:* A trial showing benefit at matched calories. *Key results:* Liu et al. (2022, *New England Journal of Medicine* 386, 1495-1504) 'Calorie Restriction with or without Time-Restricted Eating in Weight Loss' doi:10.1056/NEJMoa2114833; Trepanowski et al. (2017, *JAMA Internal Medicine* 177, 930) 'Effect of Alternate-Day Fasting on Weight Loss, Weight Maintenance, and Cardioprotection Among Metabolically Healthy Obese Adults' doi:10.1001/jamainternmed.2017.0936
 
-- **Not used.** Lowe et al. found no significant weight benefit from 16:8 over three meals; Hunger and dropout. *Stat:* No reliable statistic found. *Move:* A pattern that suits one's life. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity' doi:10.1001/jamainternmed.2020.4153
+- **Not used.** Lowe et al. found no significant weight benefit from 16:8 over three meals; Hunger and dropout. *Stat:* No reliable statistic found. *Move:* A pattern that suits one's life. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial' doi:10.1001/jamainternmed.2020.4153
 
 ### §3.15 Time-Restricted Eating and Heart Risk
 
@@ -320,13 +328,13 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 ### §3.26 The Daily Window
 
-- **16:8.** The most popular window; Lowe et al. tested it. *Stat:* 15% of US adults say they followed intermittent fasting in the past year, tied with calorie counting (IFIC 2025 Food & Health Survey, n=3,000, fielded March 2025, published Jan 2026). [Revision: latest IFIC survey] *Move:* A trial showing no benefit. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity' doi:10.1001/jamainternmed.2020.4153
+- **16:8.** The most popular window; Lowe et al. tested it. *Stat:* 15% of US adults say they followed intermittent fasting in the past year, tied with calorie counting (IFIC 2025 Food & Health Survey, n=3,000, fielded March 2025, published Jan 2026). [Revision: latest IFIC survey] *Move:* A trial showing no benefit. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial' doi:10.1001/jamainternmed.2020.4153
 
 - **One meal a day.** Stote et al. tested one meal a day; Simple. *Stat:* No reliable statistic found. *Move:* Hunger. *Key results:* Stote et al. (2007, *The American Journal of Clinical Nutrition* 85, 981-988) 'A controlled trial of reduced meal frequency without caloric restriction in healthy, normal-weight, middle-aged adults' doi:10.1093/ajcn/85.4.981
 
 - **5:2.** The Fast Diet; Flexible days. *Stat:* No reliable statistic found. *Move:* Daily patterns. *Key results:* Mosley (2013) *The Fast Diet*; Carter et al. (2018, *JAMA Network Open* 1, e180756) 'Effect of Intermittent Compared With Continuous Energy Restricted Diet on Glycemic Control in Patients With Type 2 Diabetes' doi:10.1001/jamanetworkopen.2018.0756
 
-- **Ordinary meals.** Habit; Family meals. *Stat:* No reliable statistic found. *Move:* A pattern that suits. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity' doi:10.1001/jamainternmed.2020.4153
+- **Ordinary meals.** Habit; Family meals. *Stat:* No reliable statistic found. *Move:* A pattern that suits. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial' doi:10.1001/jamainternmed.2020.4153
 
 ### §3.27 What Breaks a Fast?
 
@@ -376,7 +384,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 - **Follow them.** The Obesity Code argues insulin drives weight; Accessible. *Stat:* No reliable statistic found. *Move:* Trials contradicting a claim. *Key results:* Fung (2016) *The Obesity Code*; Fung (2016) *The Complete Guide to Fasting*; Pelz (2022) *Fast Like a Girl*
 
-- **Sceptical.** Liu et al. found no benefit of timing at equal calories; Claims outrun evidence. *Stat:* No reliable statistic found. *Move:* A trial confirming a claim. *Key results:* Liu et al. (2022, *New England Journal of Medicine* 386, 1495-1504) 'Calorie Restriction with or without Time-Restricted Eating in Weight Loss' doi:10.1056/NEJMoa2114833; Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity' doi:10.1001/jamainternmed.2020.4153
+- **Sceptical.** Liu et al. found no benefit of timing at equal calories; Claims outrun evidence. *Stat:* No reliable statistic found. *Move:* A trial confirming a claim. *Key results:* Liu et al. (2022, *New England Journal of Medicine* 386, 1495-1504) 'Calorie Restriction with or without Time-Restricted Eating in Weight Loss' doi:10.1056/NEJMoa2114833; Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial' doi:10.1001/jamainternmed.2020.4153
 
 ### §3.34 Fasting Retreats and Clinics
 
@@ -434,6 +442,26 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Activity ski
 
 - **Keep it private.** Privacy; Matthew 6 warns against show. *Stat:* No reliable statistic found. *Move:* An invitation. *Key results:* Matthew 6:16–18: 'when you fast, anoint your head and wash your face, that your fasting may not be seen by men but by your Father who is in secret' (as quoted by goarch.org)
 
+### §3.43 Advance Directives to Stop Eating in Dementia
+
+- **Honour the directive.** Menzel and Chandler-Cramer argue such directives can be honoured; It extends a competent person's right to refuse food and fluids. *Stat:* No reliable statistic found. *Move:* Signs that the person now eats with evident pleasure. *Key results:* Menzel and Chandler-Cramer (2014, *Hastings Center Report* 44, 23-37) 'Advance Directives, Dementia, and Withholding Food and Water by Mouth' doi:10.1002/hast.313
+
+- **Comfort feeding only.** Palecek et al. propose a 'comfort feeding only' order; It avoids the false choice between tube feeding and 'do not feed'. *Stat:* No reliable statistic found. *Move:* A clear written refusal of all feeding by mouth. *Key results:* Palecek et al. (2010, *Journal of the American Geriatrics Society* 58, 580-584) 'Comfort Feeding Only: A Proposal to Bring Clarity to Decision-Making Regarding Difficulty with Eating for Persons with Advanced Dementia' doi:10.1111/j.1532-5415.2010.02740.x
+
+- **Keep offering food and drink.** Many carers and faith traditions see feeding as basic care, not treatment; The person in front of us may no longer hold the old wish. *Stat:* No reliable statistic found. *Move:* Repeated choking or distress at meals. *Key results:* Palecek et al. (2010, *Journal of the American Geriatrics Society* 58, 580-584) 'Comfort Feeding Only: A Proposal to Bring Clarity to Decision-Making Regarding Difficulty with Eating for Persons with Advanced Dementia' doi:10.1111/j.1532-5415.2010.02740.x; Menzel and Chandler-Cramer (2014, *Hastings Center Report* 44, 23-37) 'Advance Directives, Dementia, and Withholding Food and Water by Mouth' doi:10.1002/hast.313
+
+### §3.44 Fasting Later in Life
+
+- **Fast, with protein and strength work.** A small pilot in adults over 65 found 16-hour fasting feasible; Weight loss can help mobility in overweight older adults. *Stat:* In a four-week pilot with ten overweight, sedentary adults aged 65 or over, fasting about 16 hours a day, adherence was 84% and mean weight loss 2.6 kg; body composition was not measured, so muscle loss could not be ruled out (Anton et al., 2019). *Move:* A measured loss of muscle or strength. *Key results:* Anton et al. (2019, *Nutrients* 11, 1500) 'The Effects of Time Restricted Feeding on Overweight, Older Adults: A Pilot Study' doi:10.3390/nu11071500
+
+- **Avoid fasting for weight late in life.** In TREAT, lean mass fell more on time-restricted eating; Losing muscle matters more as people age. *Stat:* In a 12-week trial of 116 adults with overweight or obesity, 16:8 time-restricted eating did not beat three meals a day for weight (between-group difference -0.26 kg, not significant); in the in-person cohort, appendicular lean mass index fell more on time-restricted eating (-0.16 kg/m2) (Lowe et al., 2020). *Move:* A trial in older adults showing no extra muscle loss. *Key results:* Lowe et al. (2020, *JAMA Internal Medicine* 180, 1491) 'Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial' doi:10.1001/jamainternmed.2020.4153
+
+### §3.45 Glucose Monitors Without Diabetes
+
+- **Wear one to guide fasting.** The FDA cleared an over-the-counter CGM partly for people without diabetes; Hall et al. reported varied glucose patterns ('glucotypes') in people classed as normal. *Stat:* No reliable statistic found. *Move:* Months of readings that never change how one eats. *Key results:* FDA news release, 5 March 2024: the Dexcom Stelo is 'the first over-the-counter (OTC) continuous glucose monitor', intended also for 'those without diabetes who want to better understand how diet and exercise may impact blood sugar levels'; 'Users should not make medical decisions based on the device's output without talking to their healthcare provider' (fda.gov). Regulator statement; the device is a company product; Hall et al. (2018, *PLOS Biology* 16, e2005143) 'Glucotypes reveal new patterns of glucose dysregulation' doi:10.1371/journal.pbio.2005143
+
+- **Not needed without diabetes.** Shah et al. found healthy people in 70–140 mg/dL about 96% of the time; The FDA tells users not to make medical decisions on the readings alone. *Stat:* In 153 healthy people without diabetes wearing a blinded CGM for up to 10 days, median time with glucose between 70 and 140 mg/dL was 96%, and mean glucose was 98 to 99 mg/dL (104 mg/dL over age 60) (Shah et al., 2019). *Move:* A trial showing CGM-guided eating improves outcomes in people without diabetes. *Key results:* Shah et al. (2019, *The Journal of Clinical Endocrinology & Metabolism* 104, 4356-4364) 'Continuous Glucose Monitoring Profiles in Healthy Nondiabetic Participants: A Multicenter Prospective Study' doi:10.1210/jc.2018-02763; FDA news release, 5 March 2024: the Dexcom Stelo is 'the first over-the-counter (OTC) continuous glucose monitor', intended also for 'those without diabetes who want to better understand how diet and exercise may impact blood sugar levels'; 'Users should not make medical decisions based on the device's output without talking to their healthcare provider' (fda.gov). Regulator statement; the device is a company product
+
 
 ## §4 Archetype research
 
@@ -477,13 +505,13 @@ A medical association's ethics officer. Institutional archetype: follows the WMA
 A lawyer for a civil-liberties group in North Africa. Why: Campaigns to repeal laws punishing public eating in Ramadan (§3.37). Practises at 80+: *Repeal* (Laws on Public Fasting, §3.37). Practises: VSED as a competent choice, hunger strikes as protest and the 2015 Rajasthan ban. Avoids: Force-feeding and laws enforcing religious fasting. Emblem: `fas-civil-liberties-advocate.svg`.
 
 ### The Palliative Care Nurse (`fas-palliative-care-nurse`)
-A hospice nurse who has cared for patients who stopped eating and drinking. Why: Supports VSED within palliative care (§3.10). Practises at 80+: *Only within palliative care* (Voluntarily Stopping Eating and Drinking (VSED), §3.10). Practises: Not fasting when at risk. Avoids: VSED without symptom support. Emblem: `fas-palliative-care-nurse.svg`.
+A hospice nurse who has cared for patients who stopped eating and drinking. Why: Supports VSED within palliative care and offers comfort feeding only when a dementia directive refuses food (§3.10, 3.43). Practises at 80+: *Only within palliative care* (Voluntarily Stopping Eating and Drinking (VSED), §3.10); *Comfort feeding only* (Advance Directives to Stop Eating in Dementia, §3.43). Practises: Not fasting when at risk. Avoids: VSED without symptom support. Emblem: `fas-palliative-care-nurse.svg`.
 
 ### The Intermittent-Fasting Enthusiast (`fas-intermittent-fasting-enthusiast`)
 An office worker who has fasted 16:8 for years and runs a forum. Why: Practises 16:8 and alternate-day or 5:2 fasting (§3.16, 3.26). Practises at 80+: *Alternate-day or 5:2* (Alternate-Day and 5:2 Fasting, §3.16); *16:8* (The Daily Window, §3.26). Practises: Skipping breakfast, fasted training, fasting apps and black coffee. Avoids: Three meals and snacking. Emblem: `fas-intermittent-fasting-enthusiast.svg`.
 
 ### The Longevity Biohacker (`fas-longevity-biohacker`)
-A tech founder who tracks biomarkers and fasts for longevity. Why: Uses fasting-mimicking diets and fasts for longevity and autophagy (§3.17, 3.20). Practises at 80+: *Use them* (Fasting-Mimicking Diets, §3.17); *Fast for longevity* (Longevity and Autophagy Claims, §3.20). Practises: Narrow eating windows, combining GLP-1 medicines with fasting. Avoids: Three meals and waiting for proof. Emblem: `fas-longevity-biohacker.svg`.
+A tech founder who tracks biomarkers and fasts for longevity. Why: Uses fasting-mimicking diets, fasts for longevity and autophagy and wears a glucose monitor to guide fasts (§3.17, 3.20, 3.45). Practises at 80+: *Use them* (Fasting-Mimicking Diets, §3.17); *Fast for longevity* (Longevity and Autophagy Claims, §3.20); *Wear one to guide fasting* (Glucose Monitors Without Diabetes, §3.45). Practises: Narrow eating windows, combining GLP-1 medicines with fasting. Avoids: Three meals and waiting for proof. Emblem: `fas-longevity-biohacker.svg`.
 
 ### The Fasting Clinic Director (`fas-fasting-clinic-director`)
 Medical director of a therapeutic fasting clinic. Why: Runs supervised water fasts, gentle refeeding and residential fasting stays (§3.19, 3.29, 3.34). Practises at 80+: *Under supervision* (Extended Water Fasting, §3.19); *Gentle refeeding* (Breaking the Fast, §3.29); *Go to a clinic or retreat* (Fasting Retreats and Clinics, §3.34). Practises: Water fasting and fasting instead of GLP-1s. Avoids: Dry fasts and unsupervised long fasts. Emblem: `fas-fasting-clinic-director.svg`.
@@ -492,7 +520,7 @@ Medical director of a therapeutic fasting clinic. Why: Runs supervised water fas
 A wellness influencer with a fasting programme to sell; claims are labelled as claims. Why: Promotes fasting by menstrual cycle and influencer protocols (§3.23, 3.33). Practises at 80+: *Adapt to the cycle* (Fasting and Women's Hormones, §3.23); *Follow them* (Influencer Fasting Protocols, §3.33). Practises: OMAD, long fasts, cleanses and apps. Avoids: Breakfast and three meals. Emblem: `fas-wellness-influencer.svg`.
 
 ### The Registered Dietitian (`fas-registered-dietitian`)
-A dietitian in the NHS. Institutional archetype: follows the British Dietetic Association. Why: Avoids fasting apps for at-risk clients and rejects detox fasts (§3.32, 3.35). Practises at 80+: *Avoid apps* (Fasting Apps, §3.32); *Reject detox* (Juice Cleanses and Detox Fasts, §3.35). Practises: Ordinary meals, scepticism of claims and no diet fasting for teens. Avoids: Dry fasts, long unsupervised fasts and detox. Emblem: `fas-registered-dietitian.svg`.
+A dietitian in the NHS. Institutional archetype: follows the British Dietetic Association. Why: Avoids fasting apps for at-risk clients, rejects detox fasts and steers older adults away from fasting for weight (§3.32, 3.35, 3.44). Practises at 80+: *Avoid apps* (Fasting Apps, §3.32); *Reject detox* (Juice Cleanses and Detox Fasts, §3.35); *Avoid fasting for weight late in life* (Fasting Later in Life, §3.44). Practises: Ordinary meals, scepticism of claims and no diet fasting for teens. Avoids: Dry fasts, long unsupervised fasts and detox. Emblem: `fas-registered-dietitian.svg`.
 
 ### The Endocrinologist (`fas-endocrinologist`)
 A hospital endocrinologist who sees diabetes and obesity. Why: Supervises fasting in type 2 diabetes and reads the 2024 heart signal as weak (§3.15, 3.21). Practises at 80+: *The association is weak* (Time-Restricted Eating and Heart Risk, §3.15); *With supervision* (Fasting with Type 2 Diabetes, §3.21). Practises: GLP-1 medicines and avoiding fasting in pregnancy. Avoids: Fasting to 'reverse' diabetes. Emblem: `fas-endocrinologist.svg`.
@@ -529,6 +557,8 @@ Someone who has never fasted and eats three meals. Why: Eats breakfast and three
 
 **Archetype gaps.** There is no Hindu ascetic, Baháʼí faster, prison doctor or app company spokesperson; company claims are quoted from company pages instead. The Secular Non-Faster stands in for people who do not fast.
 
+**Thin categories (final QA, 2026-12-02).** Three categories had 5 topics each. One topic was added to each (§3.43–3.45). §3.43 (dementia directives) has no reliable statistic on any pole; its key texts are an ethics argument (Menzel and Chandler-Cramer 2014) and a care-order proposal (Palecek et al. 2010), not outcome data. §3.44 rests on small or short trials: the only older-adult trial is a ten-person pilot (Anton et al. 2019), and the lean-mass finding comes from TREAT's in-person cohort of 50 adults aged 18–64 (Lowe et al. 2020). §3.45 has no outcome trial of CGM-guided eating in people without diabetes; the *Wear one to guide fasting* pole has no reliable statistic.
+
 
 
 ## §6 Sources
@@ -543,6 +573,8 @@ All sources were read online on 2026-12-02. Articles were checked against Crossr
 
 **Surveys.** Pew Research Center, 'The World's Muslims: Unity and Diversity' (2012; direct fetch was blocked, so it was read through the search index); IFIC 2025 Food & Health Survey.
 
+**Added in final QA (2026-12-02).** FDA news release 'FDA Clears First Over-the-Counter Continuous Glucose Monitor' (5 Mar 2024, fda.gov, fetched directly; quoted spans string-checked). Statistics for §3.44–3.45 (TREAT, Anton et al., Shah et al.) were string-checked against their PubMed abstracts (qa-work/quotecheck_qa.py, 0 misses). Six new registry articles (Menzel and Chandler-Cramer 2014; Palecek et al. 2010; Lowe et al. 2020; Anton et al. 2019; Shah et al. 2019; Hall et al. 2018) verified on Crossref works/{doi}, 6/6 OK.
+
 **Company claims (labelled).** Zero (zerolongevity.com); Prolon / L-Nutra (prolonfast.com); Buchinger Wilhelmi (buchinger-wilhelmi.com).
 
-**Registry.** 36 journal articles and 18 books (one unused draft, Ellmann 1993, dropped) are listed in cites_src.py, with their verification records in cites_verified.json.
+**Registry.** 41 journal articles and 18 books (35 articles before the final-QA additions; the earlier figure of 36 was a miscount) (one unused draft, Ellmann 1993, dropped) are listed in cites_src.py, with their verification records in cites_verified.json.

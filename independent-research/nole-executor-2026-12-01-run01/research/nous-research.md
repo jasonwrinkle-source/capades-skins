@@ -92,7 +92,7 @@ Independent whole-cloth research (Nole / Grok Bot run). Redone on 2026-12-02 as 
 
 - **Paradigm Shift or Oversold?** (§3.27). Directed correction (2026-12-02): added when Nous was re-centred on Levin's work after the owner's ruling; not blind. The work draws wide interest and sharp criticism; the dispute is often about interpretation, not data. Poles: A paradigm shift / Solid findings, oversold interpretation / Mostly hype
 
-- **Independent Replication** (§3.28). Directed correction (2026-12-02): added when Nous was re-centred on Levin's work after the owner's ruling; not blind. Many headline results come from one lab network; other labs work on ion channels in development. Poles: Enough support / More needed
+- **Replicating the Bioelectric Findings** (§3.28). Directed correction (2026-12-02): added when Nous was re-centred on Levin's work after the owner's ruling; not blind. Many headline results come from one lab network; other labs work on ion channels in development. Poles: Enough support / More needed
 
 - **Does Basal Cognition Mean Basal Experience?** (§3.29). Directed correction (2026-12-02): added when Nous was re-centred on Levin's work after the owner's ruling; not blind. This joins Levin's programme to the classic consciousness questions below. Poles: Some experience / Cognition without experience / We cannot tell
 
@@ -315,7 +315,7 @@ Independent whole-cloth research (Nole / Grok Bot run). Redone on 2026-12-02 as 
 
 - **Mostly hype.** Few independent replications; Popular reach exceeds peer acceptance; Unfalsifiable framing. *Stat:* No reliable statistic found. *Move:* Independent replication of the central findings. *Key results:* No single key text identified; the position is held in practice (see §5).
 
-### §3.28 Independent Replication
+### §3.28 Replicating the Bioelectric Findings
 
 - **Enough support.** Other labs show ion-channel roles in patterning; Channelopathies affect human development; Convergent evidence. *Stat:* No reliable statistic found. *Move:* Failed independent replications of headline results. *Key results:* Bates (2015, *Annual Review of Cell and Developmental Biology* 31, 231-247) 'Ion Channels in Development and Cancer' doi:10.1146/annurev-cellbio-100814-125338; Levin (2014, *Molecular Biology of the Cell* 25, 3835-3850) 'Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo' doi:10.1091/mbc.e13-12-0708
 

@@ -242,3 +242,64 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Carry-over.** Sex's unheld *Leave it to the cast* became *Leave it to the people involved* (§3.37), held 86 by The Experienced Scene Player.
 - **Evidence.** 39 official, organisation, app-doc and report texts and 19 statistics; 69 quoted spans string-checked (`flex-work/quotecheck.py`, 0 misses). 40 registry works verified online (one book by hand). 77 of 102 poles have no statistic; 26 have no key text. No figure about the app itself was used.
 - **Boundaries.** Tech keeps platform, AI and privacy law in general; Sage keeps model behaviour; Sex keeps sexuality as subject; Discourse and Meta-Indaba keep dialogue and meeting practice; Praxi keeps statistics as method.
+
+
+## Final QA, 2026-12-02 (final summary)
+
+**Method of the final pass.**
+- **Fast.** Three thin categories (5 topics each) got one topic each, appended as §3.43–3.45 so earlier section numbers (cited by Dance and notes) stay stable. The usual pipeline was followed: Crossref lookup by title, then verification of works/{doi} with fast-work's verifyfast.py (6/6 OK); statistics taken only from PubMed abstracts; the FDA release fetched directly; spans string-checked (qa-work/quotecheck_qa.py, 23 spans, 0 misses). Ratings were authored in the matrix with exactly one 80+ holder per new topic; spread is now 3×3, 13×2, 10×1.
+- **Boundary notes.** Each stale Nous pointer now names a current Nous topic, or says the subject was dropped in the redo and no skin holds it.
+- **Orphan emblems.** An SVG counts as an orphan if its basename appears in no skin JSON, research doc, run doc or tool file in the run folder. Six were found, all from archetypes dropped in the Nous redo, and removed. build.py writes emblems only for current archetypes, so a rebuild does not bring them back.
+- **Cross-skin check** (qa-work/xcheck.py), on the built JSON:
+  - exact duplicate titles across skins;
+  - near-duplicate titles (similarity > 0.85);
+  - question-wording overlap (token Jaccard ≥ 0.25);
+  - the cap (archetypes with a pole at 80+ on more than 3 topics);
+  - the count of 80+ holders per topic;
+  - institutional archetypes per skin.
+- **Quote re-check.** The saved quotecheck scripts were re-run for Dance, Quest, Voca, Tech, Polis, Sex (and the positions), Nous, Sage, Discourse, Meta-Indaba and Flex. A generic checker (qa-work/qc_generic.py and qc_fuzzy.py) was run for Fast, Fores, Dharma and Philos, which had no scripted check. Sources that were missing or blocked were re-fetched by curl, by WebFetch, or from a search-index copy that reproduces the page (saved in qa-work/refetch/).
+- **Rebuild and validation.** All 23 skins other than Dance and Quest were rebuilt. Dance and Quest were validated only, so their files are unchanged. All 25 were validated.
+
+| Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
+|---|---|---|---|---|---|---|---|
+| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
+| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
+| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
+| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
+| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
+| Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
+| Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
+| Aesth | stance | 42 | 19 | 4 | 36 spot-checked | No scripted check | Blind |
+| Lingua | stance | 42 | 17 | 4 | 46 spot-checked | No scripted check | Blind |
+| Nous | stance | 44 | 24 | 4 | 43 new works by script (43/43); 58 kept works re-verified (57 script, 1 by hand) | 21 spans, 0 misses | **Directed correction, not blind** (Levin redo, owner order) |
+| Philos | stance | 45 | 18 | 3 | 209 registry entries, all verified (script or by hand) | 16 quoted spans: 6 re-confirmed; 6 are report titles; 4 not re-confirmable today (UN Declaration on Future Generations, the French philosophy programme ×2, Goodwin and Darley) | Blind |
+| Dharma | stance | 42 | 20 | 4 | 124 (111 script, 13 by hand) | 32 spans: all confirmed (Sri Lanka Art. 9 by eye: margin text in the PDF) | Blind |
+| Fores | stance | 42 | 24 | 4 | 119 (109 script, 10 by hand) | 125 spans: all confirmed except 1 (Bahá'í International Community, not re-fetched); 1 unmarked omission fixed (Al-Azhar fatwa, now shows "…"); 1 report title | Blind |
+| Fast | activity | 45 | 26 | 6 | 59 (57 script, 2 by hand) | 56 spans in older topics: all confirmed except the Pew 2012 Ramadan figure (Pew blocks direct fetch; read through the search index at build time); 23 spans in the 3 new topics, 0 misses | Blind (final-QA additions used only this run's files and the open web) |
+| Dance | activity | 42 | 27 | 5 | 24 (20 script, 4 by hand) | 2 flagged, both text-extraction artefacts (PDF line numbers, a hyphen break), wording confirmed | Blind; give/receive format pending |
+| Quest | activity | 44 | 27 | 3 | 25 (all script) | 2 flagged, both extraction artefacts (two-column PDF, spacing), wording confirmed | Blind; give/receive format pending |
+| Voca | stance | 44 | 27 | 3 | 44 (all script) | 0 misses | Blind |
+| Tech | stance | 44 | 30 | 5 | 47 (45 script, 2 by hand) | 0 misses | Blind |
+| Polis | stance | 44 | 35 | 7 | 33 (all script) | 54 spans, 0 misses | Blind; the guide's worked politics example was seen before the run (audit 108; notes/00 item 3) |
+| Sex | stance | 47 | 25 | 3 | 39 (29 + 10 for positions) | 20 spans + 7 positions spans: 0 real misses (2 flags are positions quotes whose source file is stored with the positions work) | Blind core; scope reworked mid-build (audit 113); **positions category is a directed correction, not blind** |
+| Sage | stance | 44 | 30 | 5 | 56 (36 DataCite, 13 Crossref, 7 books incl. 1 by hand) | 76 spans, 0 misses | Blind, with the carried Flex-doc exposure note (audit 119) |
+| Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
+| Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
+| Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
+| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+
+**Blind status and exposures.**
+- **Blind (22 skins):** Chem, Theori, Quanta, Experi, Simul, Matter, Praxi, Bio, Aesth, Lingua, Philos, Dharma, Fores, Fast, Dance, Quest, Voca, Tech, Polis, Sage, Discourse, Meta-Indaba, plus Sex's core categories. No production skin JSON, populated page or earlier independent run was opened for any of them.
+- **Recorded exposures** (none involved opening a skin file): the guides' incidental content and directory names seen at setup (notes/00 items 1–6); the guide's worked politics example, avoided in Polis (audit 108); the app's own Flex docs and one git-log subject naming a Flex topic (audit 117–118), carried as a contamination note into Sage, Discourse and Meta-Indaba (audit 119, 124, 128).
+- **Directed or not fully blind (3):** the Nous Levin redo and the Sex positions category are owner-directed corrections (audit 133); Flex is not fully blind by owner order, with access to everything except the Flex skin files (audit 137–138).
+
+**Open items.**
+1. **Dance and Quest give/receive.** Not done: no format is defined in the guides or tools. Proposal (shape A, with alternatives B and C) is in FIXES-2026-12-02.md, awaiting the owner. Dance and Quest files were not touched in final QA.
+2. **Cap of 3 in the five earliest skins.** Chem, Theori, Quanta, Experi and Simul were built before the cap (ruling 15, Matter onward) and before the institutional-archetype rule (ruling 5; Chem and Theori have none). Their central holders reach 6–17 topics (Chem 17, Theori 17, Quanta 11, Simul 10, Experi 9). Rebalancing them means re-authoring their rating matrices and probably adding archetypes; not done in final QA.
+3. **Nous overlaps Bio after the Levin redo.** *Agential Materials and Evolution* sits next to Bio's *Extended Evolutionary Synthesis*; *Cancer: Mutation or Lost Coordination?*, *Genes or Patterns?*, *Regrowing Limbs* and *Governing Synthetic Organisms* sit inside Bio's stated domain (genomes, biomedicine, bio-governance); *Goal Language in Biology* and *Are Organisms Machines?* sit where Bio's note sends the philosophy of biology to Philos. These follow from the owner-directed redo and are left for the owner.
+4. **Other near-overlaps found by the cross-skin check** (question wording, token overlap ≥ 0.25): Praxi *Algorithms in Public Decisions* vs Tech *Algorithms in Public Services*; Quanta *Passage of Time* vs Philos *Do Past and Future Exist?* (boundary recorded in Philos §1); Lingua *Screens and Children's Language* vs Tech *Screen Time for Young Children* (different questions: harm to language vs limits); Theori *Beauty as a Guide* vs Quanta *Beauty in Theory* (recorded in Aesth §1); Chem/Experi reproducibility and open data; Dance/Quest codes of conduct. None is an exact duplicate.
+5. **Topics no skin now holds.** The Nous redo dropped AI companions, chatbots' feeling-claims, brain implants and neurorights, mental health as a field, meditation science, near-death experiences, brain death, introspection and others (28 topics). Final QA corrected the boundary notes that pointed to them; it did not re-home them.
+6. **Quotes not re-confirmable by script today.** Philos: 4 spans (UN Declaration on Future Generations; the French philosophy programme, 2 spans; Goodwin and Darley). Fores: 1 (Bahá'í International Community). Fast: the Pew 2012 Ramadan figure (Pew blocks direct fetch). These were checked by hand at build time.
+7. **Commission text.** Not found on the box (see PROVENANCE, final summary). All work followed the parent's written briefs and notes/03.
+8. **Compare phase.** Not started; needs separate owner authorisation.

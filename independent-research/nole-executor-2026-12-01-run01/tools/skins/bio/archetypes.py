@@ -9,7 +9,7 @@ ID={k:"bio-"+v for k,v in dict(evo="population-geneticist",ees="evo-devo",eco="f
     fun="funder",edu="educator",ind="indigenous").items()}
 DEF={2:((35,30),60),3:((30,30,30),60),4:((25,25,25,25),60)}
 M=[
- {"ees":((85,-20),45),"evo":((-30,80),40)},              #1 EES
+ {"ees":((85,-20),45),"evo":((-30,78),40)},              #1 EES (final QA: 80->78 so the cap of 3 holds at 80+)
  {"evo":((85,-30),40),"ees":((-10,70),50)},              #2 levels
  {"eco":((80,10),50),"ees":((10,75),50),"evo":((20,70),50)}, #3 adaptationism
  {"evo":((85,-10),45),"eco":((10,70),50)},               #4 neutral

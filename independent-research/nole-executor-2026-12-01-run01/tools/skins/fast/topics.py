@@ -604,4 +604,43 @@ t("cat-soc","Shared Fast-Breaking","Do people host or join public and interfaith
   NS,"An invitation.",
   J(W["matt6"])),
  ],[R_ISL,R_JUD])
-assert len(T)==42, len(T)
+
+# ---------- Added in final QA, 2026-12-02 (appended so earlier section numbers stay stable) ----------
+t("cat-death","Advance Directives to Stop Eating in Dementia","If a person wrote in advance that they want no food or drink by mouth once dementia is advanced, do carers honour it, offer comfort feeding only, or keep offering food and drink?",
+ "Sensitive topic: the written wishes of the earlier self and the present wishes of the person with dementia can conflict. Mapped, not advised on.","heart",[
+ ("honour","Honour the directive","Stop offering food and drink by mouth, as the person asked in advance.",
+  ["Menzel and Chandler-Cramer argue such directives can be honoured","It extends a competent person's right to refuse food and fluids"],
+  NS,"Signs that the person now eats with evident pleasure.",
+  K("menzel2014")),
+ ("comfort","Comfort feeding only","Offer careful hand feeding for comfort, stopping when the person shows distress; no tube feeding.",
+  ["Palecek et al. propose a 'comfort feeding only' order","It avoids the false choice between tube feeding and 'do not feed'"],
+  NS,"A clear written refusal of all feeding by mouth.",
+  K("palecek2010")),
+ ("feed","Keep offering food and drink","Offer food and drink whenever the person will accept it.",
+  ["Many carers and faith traditions see feeding as basic care, not treatment","The person in front of us may no longer hold the old wish"],
+  NS,"Repeated choking or distress at meals.",
+  K("palecek2010","menzel2014")),
+ ],[R_MED],risk=True)
+t("cat-meta","Fasting Later in Life","Do older adults use fasting or narrow eating windows, adding protein and strength work, or avoid fasting for weight because of muscle loss?",
+ "Health topic: mapped, not advised on. Most fasting trials enrol younger adults; trials in people over 65 are small.","scale",[
+ ("fast","Fast, with protein and strength work","Use time-restricted eating or intermittent fasting in later life, while protecting muscle.",
+  ["A small pilot in adults over 65 found 16-hour fasting feasible","Weight loss can help mobility in overweight older adults"],
+  ANTON10,"A measured loss of muscle or strength.",
+  K("anton2019")),
+ ("avoid","Avoid fasting for weight late in life","Keep regular meals and protect muscle rather than fast.",
+  ["In TREAT, lean mass fell more on time-restricted eating","Losing muscle matters more as people age"],
+  TREAT,"A trial in older adults showing no extra muscle loss.",
+  K("lowe2020")),
+ ],[R_NUT])
+t("cat-cul","Glucose Monitors Without Diabetes","Do people without diabetes wear continuous glucose monitors to guide their fasting and eating, or see them as unnecessary?",
+ "Fast-moving: the first over-the-counter CGM was cleared in the US in March 2024. Health topic: mapped, not advised on.","drop",[
+ ("wear","Wear one to guide fasting","Use a CGM to see how meals, fasts and exercise move blood sugar.",
+  ["The FDA cleared an over-the-counter CGM partly for people without diabetes","Hall et al. reported varied glucose patterns ('glucotypes') in people classed as normal"],
+  NS,"Months of readings that never change how one eats.",
+  J(W["fdacgm"],K("hall2018"))),
+ ("skip","Not needed without diabetes","Healthy people's glucose stays in range almost all day; the readings add little.",
+  ["Shah et al. found healthy people in 70–140 mg/dL about 96% of the time","The FDA tells users not to make medical decisions on the readings alone"],
+  SHAH96,"A trial showing CGM-guided eating improves outcomes in people without diabetes.",
+  J(K("shah2019"),W["fdacgm"])),
+ ],[R_DIAB,R_NUT])
+assert len(T)==45, len(T)

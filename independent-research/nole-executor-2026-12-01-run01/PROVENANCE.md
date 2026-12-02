@@ -200,3 +200,66 @@ The registry has 29 Key-results works (19 articles, 10 books), all verified by C
 - **Exposures, recorded:** (1) the app docs shaped the topic list (most topics ask whether a documented feature is the right choice); (2) the earlier commit-subject incident (audit 117–119) revealed production Flex's prefix 'xfl' and a Circle Minus explainer topic; this skin uses 'flx' and leaves Circle Minus out; (3) the docs' description of Sexcapades markers (Hard Limit, Not Interested, Fantasy only) shaped §3.13 and §3.38.
 - **Sources (fetched 2026-12-02):** legislation.gov.uk (GDPR Arts. 7, 9, 20, 25; ePrivacy Art. 5; Online Safety Act s.81), w3.org (WCAG 2.2), developer.apple.com (App Review Guidelines), artificialintelligenceact.eu (AI Act Art. 50, unofficial), opensource.org, creativecommons.org, contributor-covenant.org, ecfr.gov (16 CFR 255), webaim.org, inkandswitch.com, nngroup.com, eff.org, campushealth.tulane.edu (Scarleteen inventory PDF); saved Ofcom passage reused from the Tech build; search-index text for SAG-AFTRA's coordinator standards (site 403) and Variety's report of Sean Bean's remarks. Crossref, OpenAlex, DataCite and Open Library for the registry. Work files: /workspace/flexcapades-research/flex-work/ (outside the repo).
 - Commit author read with `git log --author=Nole -1` only.
+
+
+## Final QA, 2026-12-02 (final summary)
+
+Final QA was done by a fresh Nole (Grok Bot) worker in the same run folder. Files opened: notes 02 and 03, FIXES-2026-12-02.md, this run's own tools, skin files, research and docs, and the open web. No production skin JSON, populated page or earlier independent run was opened. No repo-wide search was run outside the run folder. The commit author was read only with `git log --author=Nole -1`.
+
+**Commission file.** The commission file named in the briefs (`715e7aa2…txt`) is not on the box at either path checked on 2026-12-02 at about 06:20 CST:
+- `/home/box/agent-data/agents/ff39a86e-56cc-438f-99df-119be7f9550e/attachments/` exists but is empty (created 1 Dec 21:12 CST).
+- `/cursor/stores/store-b4cb2205-b938-4dc1-851f-2629d527386d/grok-bot/agents/ff39a86e-56cc-438f-99df-119be7f9550e/attachments/` does not exist; the store root is empty.
+- The agent folder under `/cursor/stores/user/grok-bot/agents/ff39a86e-…/` holds only `assets/`, and no file there names the commission.
+No worker in this run has read the commission text (see notes/00). Every skin followed the parent's written briefs and notes/03. notes/03 now says this.
+
+**What final QA changed.**
+- Fast: three topics added to its three thinnest categories (§3.43–3.45), with 6 new registry works and 1 FDA release.
+- Stale Nous pointers fixed in Sage, Voca, Philos, Dharma and Tech.
+- Six orphan Nous emblems removed.
+- One Nous topic renamed to remove a duplicate title.
+- One Bio rating lowered from 80 to 78 to keep the cap.
+- One unmarked omission in a Fores quote now shows "…".
+
+| Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
+|---|---|---|---|---|---|---|---|
+| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
+| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
+| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
+| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
+| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
+| Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
+| Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
+| Aesth | stance | 42 | 19 | 4 | 36 spot-checked | No scripted check | Blind |
+| Lingua | stance | 42 | 17 | 4 | 46 spot-checked | No scripted check | Blind |
+| Nous | stance | 44 | 24 | 4 | 43 new works by script (43/43); 58 kept works re-verified (57 script, 1 by hand) | 21 spans, 0 misses | **Directed correction, not blind** (Levin redo, owner order) |
+| Philos | stance | 45 | 18 | 3 | 209 registry entries, all verified (script or by hand) | 16 quoted spans: 6 re-confirmed; 6 are report titles; 4 not re-confirmable today (UN Declaration on Future Generations, the French philosophy programme ×2, Goodwin and Darley) | Blind |
+| Dharma | stance | 42 | 20 | 4 | 124 (111 script, 13 by hand) | 32 spans: all confirmed (Sri Lanka Art. 9 by eye: margin text in the PDF) | Blind |
+| Fores | stance | 42 | 24 | 4 | 119 (109 script, 10 by hand) | 125 spans: all confirmed except 1 (Bahá'í International Community, not re-fetched); 1 unmarked omission fixed (Al-Azhar fatwa, now shows "…"); 1 report title | Blind |
+| Fast | activity | 45 | 26 | 6 | 59 (57 script, 2 by hand) | 56 spans in older topics: all confirmed except the Pew 2012 Ramadan figure (Pew blocks direct fetch; read through the search index at build time); 23 spans in the 3 new topics, 0 misses | Blind (final-QA additions used only this run's files and the open web) |
+| Dance | activity | 42 | 27 | 5 | 24 (20 script, 4 by hand) | 2 flagged, both text-extraction artefacts (PDF line numbers, a hyphen break), wording confirmed | Blind; give/receive format pending |
+| Quest | activity | 44 | 27 | 3 | 25 (all script) | 2 flagged, both extraction artefacts (two-column PDF, spacing), wording confirmed | Blind; give/receive format pending |
+| Voca | stance | 44 | 27 | 3 | 44 (all script) | 0 misses | Blind |
+| Tech | stance | 44 | 30 | 5 | 47 (45 script, 2 by hand) | 0 misses | Blind |
+| Polis | stance | 44 | 35 | 7 | 33 (all script) | 54 spans, 0 misses | Blind; the guide's worked politics example was seen before the run (audit 108; notes/00 item 3) |
+| Sex | stance | 47 | 25 | 3 | 39 (29 + 10 for positions) | 20 spans + 7 positions spans: 0 real misses (2 flags are positions quotes whose source file is stored with the positions work) | Blind core; scope reworked mid-build (audit 113); **positions category is a directed correction, not blind** |
+| Sage | stance | 44 | 30 | 5 | 56 (36 DataCite, 13 Crossref, 7 books incl. 1 by hand) | 76 spans, 0 misses | Blind, with the carried Flex-doc exposure note (audit 119) |
+| Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
+| Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
+| Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
+| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+
+**Blind status and exposures.**
+- **Blind (22 skins):** Chem, Theori, Quanta, Experi, Simul, Matter, Praxi, Bio, Aesth, Lingua, Philos, Dharma, Fores, Fast, Dance, Quest, Voca, Tech, Polis, Sage, Discourse, Meta-Indaba, plus Sex's core categories. No production skin JSON, populated page or earlier independent run was opened for any of them.
+- **Recorded exposures** (none involved opening a skin file): the guides' incidental content and directory names seen at setup (notes/00 items 1–6); the guide's worked politics example, avoided in Polis (audit 108); the app's own Flex docs and one git-log subject naming a Flex topic (audit 117–118), carried as a contamination note into Sage, Discourse and Meta-Indaba (audit 119, 124, 128).
+- **Directed or not fully blind (3):** the Nous Levin redo and the Sex positions category are owner-directed corrections (audit 133); Flex is not fully blind by owner order, with access to everything except the Flex skin files (audit 137–138).
+
+**Open items.**
+1. **Dance and Quest give/receive.** Not done: no format is defined in the guides or tools. Proposal (shape A, with alternatives B and C) is in FIXES-2026-12-02.md, awaiting the owner. Dance and Quest files were not touched in final QA.
+2. **Cap of 3 in the five earliest skins.** Chem, Theori, Quanta, Experi and Simul were built before the cap (ruling 15, Matter onward) and before the institutional-archetype rule (ruling 5; Chem and Theori have none). Their central holders reach 6–17 topics (Chem 17, Theori 17, Quanta 11, Simul 10, Experi 9). Rebalancing them means re-authoring their rating matrices and probably adding archetypes; not done in final QA.
+3. **Nous overlaps Bio after the Levin redo.** *Agential Materials and Evolution* sits next to Bio's *Extended Evolutionary Synthesis*; *Cancer: Mutation or Lost Coordination?*, *Genes or Patterns?*, *Regrowing Limbs* and *Governing Synthetic Organisms* sit inside Bio's stated domain (genomes, biomedicine, bio-governance); *Goal Language in Biology* and *Are Organisms Machines?* sit where Bio's note sends the philosophy of biology to Philos. These follow from the owner-directed redo and are left for the owner.
+4. **Other near-overlaps found by the cross-skin check** (question wording, token overlap ≥ 0.25): Praxi *Algorithms in Public Decisions* vs Tech *Algorithms in Public Services*; Quanta *Passage of Time* vs Philos *Do Past and Future Exist?* (boundary recorded in Philos §1); Lingua *Screens and Children's Language* vs Tech *Screen Time for Young Children* (different questions: harm to language vs limits); Theori *Beauty as a Guide* vs Quanta *Beauty in Theory* (recorded in Aesth §1); Chem/Experi reproducibility and open data; Dance/Quest codes of conduct. None is an exact duplicate.
+5. **Topics no skin now holds.** The Nous redo dropped AI companions, chatbots' feeling-claims, brain implants and neurorights, mental health as a field, meditation science, near-death experiences, brain death, introspection and others (28 topics). Final QA corrected the boundary notes that pointed to them; it did not re-home them.
+6. **Quotes not re-confirmable by script today.** Philos: 4 spans (UN Declaration on Future Generations; the French philosophy programme, 2 spans; Goodwin and Darley). Fores: 1 (Bahá'í International Community). Fast: the Pew 2012 Ramadan figure (Pew blocks direct fetch). These were checked by hand at build time.
+7. **Commission text.** Not found on the box (see PROVENANCE, final summary). All work followed the parent's written briefs and notes/03.
+8. **Compare phase.** Not started; needs separate owner authorisation.

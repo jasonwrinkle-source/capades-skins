@@ -37,6 +37,12 @@ A={  # key: (display author, year, title, doi)
 "scanlan2008":("Scanlan",2008,"Starving for change: The hunger strike and nonviolent action, 1906–2004","10.1016/s0163-786x(08)28010-9"),
 "pope2021":("Pope",2021,"Legal Issues","10.1093/med/9780190080730.003.0011"),
 "afandi2026":("Afandi",2025,"The 2026 Update of the IDF-DAR Risk Calculator for Fasting in People with Diabetes","10.1055/s-0045-1813010"),
+"menzel2014":("Menzel",2014,"Advance Directives, Dementia, and Withholding Food and Water by Mouth","10.1002/hast.313"),
+"palecek2010":("Palecek",2010,"Comfort Feeding Only: A Proposal to Bring Clarity to Decision-Making Regarding Difficulty with Eating for Persons with Advanced Dementia","10.1111/j.1532-5415.2010.02740.x"),
+"lowe2020":("Lowe",2020,"Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial","10.1001/jamainternmed.2020.4153"),
+"anton2019":("Anton",2019,"The Effects of Time Restricted Feeding on Overweight, Older Adults: A Pilot Study","10.3390/nu11071500"),
+"shah2019":("Shah",2019,"Continuous Glucose Monitoring Profiles in Healthy Nondiabetic Participants: A Multicenter Prospective Study","10.1210/jc.2018-02763"),
+"hall2018":("Hall",2018,"Glucotypes reveal new patterns of glucose dysregulation","10.1371/journal.pbio.2005143"),
 }
 B={
 "jaini1979":("Jaini",1979,"The Jaina Path of Purification"),
@@ -58,4 +64,4 @@ B={
 "gregory2010":("Gregory",2010,"The Daniel Fast"),
 "beresford1987":("Beresford",1987,"Ten Men Dead"),
 }
-DISPLAY={"asa2017":"American Society of Anesthesiologists Task Force","chaouachi2009":"Chaouachi et al.","wilhelmi2019":"Wilhelmi de Toledo et al.","afandi2026":"Afandi et al."}
+DISPLAY={"menzel2014":"Menzel and Chandler-Cramer","palecek2010":"Palecek et al.","lowe2020":"Lowe et al.","anton2019":"Anton et al.","shah2019":"Shah et al.","hall2018":"Hall et al.","asa2017":"American Society of Anesthesiologists Task Force","chaouachi2009":"Chaouachi et al.","wilhelmi2019":"Wilhelmi de Toledo et al.","afandi2026":"Afandi et al."}

@@ -301,3 +301,83 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - 13 short passages from the docs are used as key results for the app's current choices, labelled as the app's claims. They are not evidence that those choices are right.
 141. **Commission text not read by this worker.**
     - The commission file listed in the brief was not present in the attachments folder; work followed notes/03 and the parent's brief.
+
+
+## Final QA, 2026-12-02 (final summary)
+
+142. **The commission path was wrong, and the commission was never read.**
+    - The attachments folder named in the briefs is empty. The store path does not exist.
+    - No worker in this run read the commission text. Every skin followed the parent's briefs and notes/03.
+    - notes/03 now records this. It corrects the Flex worker's note ("not in the attachments folder").
+143. **Fast's thin categories were filled with honest evidence.**
+    - Three topics were added (§3.43–3.45). §3.43 has no statistic; its texts are an ethics argument and a care-order proposal.
+    - §3.44 rests on a ten-person pilot and on the lean-mass finding from TREAT's in-person cohort (ages 18–64).
+    - §3.45 has no outcome trial for people without diabetes.
+    - These limits are written into Fast §5.
+144. **Stale Nous pointers fixed.**
+    - Sage, Voca, Philos (§1 and §5), Dharma (§1 and §5) and Tech (§1 and §5) now name current Nous topics, or say a subject was dropped in the redo and no skin holds it.
+    - Fores, Lingua, Aesth and Bio point only to subjects Nous still holds, so they were left alone. Sex's note had already been corrected.
+145. **Six orphan emblems removed.**
+    - nou-biological-psychiatrist, nou-classification-committee, nou-critical-psychiatry, nou-neurodiversity-advocate, nou-neurolaw-scholar and nou-neurotech-entrepreneur (.svg).
+    - Nothing in the run folder referenced them, and a rebuild does not recreate them. 540 emblems remain, one per archetype.
+146. **Duplicate title removed.**
+    - Nous *Independent Replication* (nous0028) is now *Replicating the Bioelectric Findings*, distinct from Experi *Independent Replication*.
+    - The cross-skin check now finds 0 exact duplicate titles among 1,078 topics.
+147. **Bio cap edge case.**
+    - The Population Geneticist rated *Standard synthesis suffices* (bio0001) at exactly 80. That made it an 80+ holder on 4 topics, although its designated central topics were 3.
+    - The value was lowered to 78. Two values in that profile changed (advocacy and receptivity); nothing else changed.
+148. **Cap and institutions not met by the five earliest skins.**
+    - Chem, Theori, Quanta, Experi and Simul predate ruling 15 (cap 3), and Chem and Theori predate ruling 5 (institutions). Their 80+ holders reach up to 17 topics.
+    - Left as an open item: fixing them means re-authoring their matrices.
+149. **Quote re-check found 1 real fault, now fixed.**
+    - The Al-Azhar 2002 fatwa quote (Fores) left out a transliterated parenthetical without marking it; it now shows "…".
+    - Every other flag was a text-extraction artefact, a report title, or a source blocked today and confirmed another way.
+    - 6 spans remain unconfirmable by script today: Philos 4, Fores 1, Fast 1 (Pew).
+150. **A source URL had moved.**
+    - The GOARCH fasting article is at /-/when-you-fast. The URL in fast-work/urls.txt (/-/fasting) now returns 404, and goarch.org blocks scripts.
+    - The quotes were confirmed from a search-index copy of the article.
+151. **Boundary overlaps left for the owner.**
+    - The Nous redo overlaps Bio, and there are a few near-overlaps elsewhere, listed under Open items. None is an exact duplicate.
+152. **Flex exposure file.**
+    - tools/skins/flex/EXPOSURE-AND-PLAN.md was already committed with the Flex skin, before this pass.
+    - Final QA did not change it.
+
+| Skin | Mode | Topics | Archetypes | Institutional | Citations verified | Quote check (re-run in final QA, 2026-12-02) | Blind status |
+|---|---|---|---|---|---|---|---|
+| Chem | stance | 42 | 10 | 0 (before ruling 5) | No registry (before the Philos rule); every statistic re-verified online, 3 corrected | No scripted check (no official-text quotes) | Blind |
+| Theori | stance | 42 | 11 | 0 (before ruling 5) | No registry; statistics checked online | No scripted check | Blind |
+| Quanta | stance | 42 | 12 | 2 | 26 key-results works spot-checked online | No scripted check | Blind |
+| Experi | stance | 42 | 13 | 2 | 20 spot-checked | No scripted check | Blind |
+| Simul | stance | 42 | 14 | 3 | 21 spot-checked | No scripted check | Blind |
+| Matter | stance | 42 | 15 | 5 | 22 spot-checked | No scripted check | Blind |
+| Praxi | stance | 42 | 15 | 3 | 25 spot-checked | No scripted check | Blind |
+| Bio | stance | 42 | 15 | 3 | 22 spot-checked | No scripted check | Blind |
+| Aesth | stance | 42 | 19 | 4 | 36 spot-checked | No scripted check | Blind |
+| Lingua | stance | 42 | 17 | 4 | 46 spot-checked | No scripted check | Blind |
+| Nous | stance | 44 | 24 | 4 | 43 new works by script (43/43); 58 kept works re-verified (57 script, 1 by hand) | 21 spans, 0 misses | **Directed correction, not blind** (Levin redo, owner order) |
+| Philos | stance | 45 | 18 | 3 | 209 registry entries, all verified (script or by hand) | 16 quoted spans: 6 re-confirmed; 6 are report titles; 4 not re-confirmable today (UN Declaration on Future Generations, the French philosophy programme ×2, Goodwin and Darley) | Blind |
+| Dharma | stance | 42 | 20 | 4 | 124 (111 script, 13 by hand) | 32 spans: all confirmed (Sri Lanka Art. 9 by eye: margin text in the PDF) | Blind |
+| Fores | stance | 42 | 24 | 4 | 119 (109 script, 10 by hand) | 125 spans: all confirmed except 1 (Bahá'í International Community, not re-fetched); 1 unmarked omission fixed (Al-Azhar fatwa, now shows "…"); 1 report title | Blind |
+| Fast | activity | 45 | 26 | 6 | 59 (57 script, 2 by hand) | 56 spans in older topics: all confirmed except the Pew 2012 Ramadan figure (Pew blocks direct fetch; read through the search index at build time); 23 spans in the 3 new topics, 0 misses | Blind (final-QA additions used only this run's files and the open web) |
+| Dance | activity | 42 | 27 | 5 | 24 (20 script, 4 by hand) | 2 flagged, both text-extraction artefacts (PDF line numbers, a hyphen break), wording confirmed | Blind; give/receive format pending |
+| Quest | activity | 44 | 27 | 3 | 25 (all script) | 2 flagged, both extraction artefacts (two-column PDF, spacing), wording confirmed | Blind; give/receive format pending |
+| Voca | stance | 44 | 27 | 3 | 44 (all script) | 0 misses | Blind |
+| Tech | stance | 44 | 30 | 5 | 47 (45 script, 2 by hand) | 0 misses | Blind |
+| Polis | stance | 44 | 35 | 7 | 33 (all script) | 54 spans, 0 misses | Blind; the guide's worked politics example was seen before the run (audit 108; notes/00 item 3) |
+| Sex | stance | 47 | 25 | 3 | 39 (29 + 10 for positions) | 20 spans + 7 positions spans: 0 real misses (2 flags are positions quotes whose source file is stored with the positions work) | Blind core; scope reworked mid-build (audit 113); **positions category is a directed correction, not blind** |
+| Sage | stance | 44 | 30 | 5 | 56 (36 DataCite, 13 Crossref, 7 books incl. 1 by hand) | 76 spans, 0 misses | Blind, with the carried Flex-doc exposure note (audit 119) |
+| Discourse | stance | 44 | 30 | 6 | 48 (all script) | 69 spans, 0 misses | Blind, with exposure to the app's Indaba wording (audit 124) |
+| Meta-Indaba | stance | 41 | 26 | 6 | 31 (all script) | 39 spans, 0 misses | Blind, with two exposures to the app's framing (audit 128) |
+| Flex | stance | 46 | 30 | 7 | 40 (39 script, 1 by hand) | 69 spans, 0 misses | **Not fully blind** by owner order (audit 117–119, 137–138) |
+| **Total** | 22 stance, 3 activity | **1,078** | **540** | **97** | | | |
+
+**Blind status.** See PROVENANCE, final summary. Directed or not fully blind: Nous (Levin redo), the Sex positions category, and Flex. Earlier exposures: notes/00 items 1–6 and audit 108, 117–119, 124, 128, 133, 137–138.
+
+**Open items.** These are listed in full in PROVENANCE and METHODOLOGY, final summary:
+- Dance and Quest give/receive is pending the owner.
+- The cap of 3 and the institutional rule are not met by the five earliest skins.
+- Nous overlaps Bio.
+- Topics dropped from Nous are held by no skin.
+- 6 quotes could not be re-confirmed by script.
+- The commission text has not been read.
+- The compare phase needs authorisation.

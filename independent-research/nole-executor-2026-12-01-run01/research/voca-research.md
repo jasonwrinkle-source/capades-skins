@@ -15,7 +15,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Positions ar
 **Boundaries with neighbouring skins.**
 - Polis keeps political economy as policy: tax, welfare, universal basic income, minimum-wage law as macro policy and trade. Voca keeps what employers and workers owe each other (living wage, tipping, gig status).
 - Tech (next) keeps AI governance, privacy and digital life in general. Voca keeps AI as it meets jobs and hiring (§3.39–3.41) and workplace monitoring (§3.30).
-- Nous keeps mental health as a field (diagnosis, treatment); Voca keeps burnout and wellness as workplace questions.
+- Mental health as a field (diagnosis, treatment) was dropped from Nous in its 2026-12-02 redo, and no skin now holds it as a topic; Voca keeps burnout and wellness as workplace questions.
 - Fores and Dharma keep religious doctrine; Voca quotes papal encyclicals only on work.
 - Fast, Dance and Quest keep their activities; no topic repeats them.
 

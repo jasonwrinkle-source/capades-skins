@@ -32,7 +32,7 @@ S1 = """## §1 Domain framing
 **Stance of the skin.** Philosophy seen from the seminar room, the pulpit, the ethics council and the classroom. Disputes are mapped evenly, without assuming that any tradition, theory or religion is right; theism, atheism and agnosticism get equal weight.
 
 **Boundaries with neighbouring skins.**
-- Nous keeps consciousness, free will, personal identity, the hard problem, physicalism, panpsychism, introspection, brain death and moral status (sentience, animals, AI). Philos does not repeat them.
+- Nous keeps consciousness (*The Hard Problem*, *Leading Scientific Theories*, *Panpsychism*), *Free Will*, *Personal Identity* and moral status (*Is Sentience What Matters Morally?*, animals, AI). Physicalism is now covered inside the hard problem and panpsychism; introspection and brain death were dropped from Nous in its 2026-12-02 redo and no skin now holds them as topics. Philos does not repeat them.
 - Theori keeps mathematical objects (Platonism about numbers); Philos asks about properties and universals.
 - Quanta keeps whether physics shows time flows, determinism, fine-tuning and the beginning of the universe; Philos asks the metaphysics of which times exist and why there is anything.
 - Aesth keeps beauty, art and aesthetic testimony; Lingua keeps meaning and reference.

@@ -35,7 +35,7 @@ S1 = """## §1 Domain framing
 
 **Boundaries with neighbouring skins.**
 - Voca keeps AI as it meets jobs (will AI take jobs, using AI at work, algorithmic hiring and NYC Local Law 144, responding to automation) and workplace monitoring. Tech has no topic on employment.
-- Nous keeps AI consciousness and welfare, chatbots' feeling-claims, AI companions, brain-computer interfaces and neurorights; and mental health as a field. Tech's teen-mental-health topic asks only about social media as a cause.
+- Nous keeps AI consciousness and welfare (*Could AI Be Conscious?*, *AI Welfare*). Chatbots' feeling-claims, AI companions, brain-computer interfaces, neurorights and mental health as a field were dropped from Nous in its 2026-12-02 redo, and no skin now holds them as topics. Tech's teen-mental-health topic asks only about social media as a cause.
 - Lingua keeps whether LLMs understand language and machine translation; Aesth keeps AI art and training-data copyright; Theori keeps AI proving theorems; Quest keeps AI in tabletop games.
 - Praxi keeps statistics and modelling as methods (including census differential privacy, voting methods and post-quantum cryptography as statistics); Tech's encryption topic is about lawful access, not cryptographic method.
 - Matter keeps applied physics and devices (including RF exposure); Simul keeps simulation and HPC as methods; Chem keeps batteries and e-waste chemistry.

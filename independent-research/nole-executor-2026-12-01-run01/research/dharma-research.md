@@ -14,7 +14,7 @@ Independent whole-cloth research (Nole / Grok Bot run, 2026-12-02). Traditions a
 
 **Boundaries with neighbouring skins.**
 - Philos keeps general philosophy of religion: whether God exists, the arguments for God, the problem of evil, religious experience as evidence, faith and evidence, morality and God, and the general debate on religious pluralism. Dharma asks the faith-internal versions (for example, which Vedānta school is right about Brahman; how karma works).
-- Nous keeps consciousness, personal identity, meditation as neuroscience and near-death experiences; Dharma keeps the doctrinal dispute over self and no-self.
+- Nous keeps consciousness (*The Hard Problem*) and *Personal Identity*. Meditation as neuroscience and near-death experiences were dropped from Nous in its 2026-12-02 redo, and no skin now holds them as topics. Dharma keeps the doctrinal dispute over self and no-self.
 - Fast keeps fasting, including religious fasts and the Jain practice of fasting unto death (sallekhanā).
 - Fores keeps the Abrahamic faiths.
 - Polis keeps law and electoral politics as policy; Dharma keeps the religious questions in court cases and state religious policy.
@@ -535,7 +535,7 @@ An academic historian of Asian religions. Why: Holds that modern postural yoga i
   Each quotes primary wording from both sides: the Dalai Lama and the PRC Foreign Ministry; the Indian Constitution and Supreme Court; Savarkar and Golwalkar alongside Jaffrelot, Tharoor and Nussbaum; Article 48 alongside Jha. No side is endorsed. The Hindu Nationalist Organiser is modelled on published founding texts and public positions, not on any individual.
 - **Thin topics.** Of 113 poles, 68 carry "No reliable statistic found." and every pole names a key text. Survey data on Eastern religions mostly covers India (Pew 2021), China (Pew 2023) and Japan (the Agency for Cultural Affairs). Seventeen topics have no statistic on any pole: §3.1, 3.5, 3.6, 3.8, 3.12, 3.16–3.18, 3.21–3.24, 3.28, 3.33, 3.36, 3.40 and 3.41. These are doctrinal disputes, or areas without credible polling, such as Tibet or monastic opinion on women's ordination.
 - **Indicative statistics.** Some figures are close to a topic without measuring the stance itself. For example, Indian Hindus' belief in 'one God with many manifestations' is cited for Vedānta debates, and Japanese adherent counts are cited for the question of whether Shinto is a religion. Each is stated as what it measures.
-- **Boundaries kept.** Philos keeps general philosophy of religion; Nous keeps consciousness and meditation science; Fast keeps fasting, including sallekhanā; Fores keeps the Abrahamic faiths; Polis keeps law and policy as politics.
+- **Boundaries kept.** Philos keeps general philosophy of religion; Nous keeps consciousness (meditation science was dropped from Nous in its 2026-12-02 redo and is held by no skin); Fast keeps fasting, including sallekhanā; Fores keeps the Abrahamic faiths; Polis keeps law and policy as politics.
 - **Fast-moving items to re-check in a later revision:**
   - the Sabarimala nine-judge bench verdict, expected by mid-December 2026;
   - the Dalai Lama's succession, and any PRC or Gaden Phodrang Trust action;

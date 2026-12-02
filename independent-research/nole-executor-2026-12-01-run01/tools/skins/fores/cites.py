@@ -85,6 +85,6 @@ W={
 "hg36":"Pius XII, *Humani Generis* 36 (1950): the Church 'does not forbid' research on 'the doctrine of evolution, in as far as it inquires into the origin of the human body', 'for the Catholic faith obliges us to hold that souls are immediately created by God' (vatican.va)",
 "q2_275":"Qur'an 2:275: 'Allah has permitted trading and forbidden interest' (Khattab, quran.com)",
 "iifa":"OIC International Islamic Fiqh Academy, Resolution 10 (10/2) (28 December 1985): any increase on a matured debt for deferral, and stipulated interest on a loan, 'is prohibited riba' (muamalat.org summary)",
-"azhar02":"Al-Azhar Islamic Research Institute fatwa (December 2002): 'investing funds with banks that predetermine profits is Islamic-Legally permissible, and there is no harm therein' (islamicfinance.com translation)",
+"azhar02":"Al-Azhar Islamic Research Institute fatwa (December 2002): 'investing funds with banks that predetermine profits … is Islamic-Legally permissible, and there is no harm therein' (islamicfinance.com translation)",
 "ctc":"Cape Town Commitment (Lausanne, 2010), II-E-5: prosperity gospel is 'the teaching that believers have a right to the blessings of health and wealth and that they can obtain these blessings through positive confessions of faith and the \"sowing of seeds\"' (lausanne.org)",
 }
