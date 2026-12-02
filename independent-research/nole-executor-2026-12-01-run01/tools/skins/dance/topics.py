@@ -20,7 +20,7 @@ T = []
 def t(cat,name,q,why,glyph,poles,comm=None,risk=False,gr=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk,gr=gr))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
 R_BALL,R_SWING,R_LINDY,R_TANGO,R_SALSA,R_BACH,R_KIZ,R_WCS,R_CONTRA,R_DANCE,R_FOLK=(R("ballroom"),R("SwingDancing"),R("lindyhop"),
- R("tango"),R("Salsa"),R("Bachata"),R("Kizomba"),R("WestCoastSwing"),R("contradance"),R("Dance"),R("ContraDance"))
+ R("tango"),R("Salsa"),R("Bachata"),R("Kizomba"),R("WestCoastSwing"),R("contradance"),R("Dance"),R("folkdance"))
 from stats import *
 from cites import K, W
 def J(*parts): return "; ".join(p for p in parts if p)
@@ -82,7 +82,7 @@ t("cat-lead","Role Names","What should the roles be called: gendered terms (gent
   ["Gives options to dancers for whom gendered language is a barrier","In contra, 'lead' and 'follow' make clumsy calls such as 'follows lead a hey'","Positional calling makes callers look at the whole dance"],
   CDSSCAMP,"Halls emptying of long-time dancers after a switch.",
   J(W["cdsslang"],W["cdsstool"])),
- ],[R_CONTRA],risk=True)   # NOLE-002: r/folkdance -> r/ContraDance; Reddit names are case-insensitive, so that is the r/contradance link already here (deduped)
+ ],[R_CONTRA,R_FOLK],risk=True)   # owner 2026-12-02: keep r/folkdance alongside r/contradance
 t("cat-lead","Couples in Competition","Should competitive couples be a man and a woman only, any pairing in the same events, or same-sex couples in their own events?",
  "The world federation and the US council have opposite rules; Buenos Aires's tango championship is open to any gender. "+SENS,"seal",[
  ("mixed","A man and a woman only","Keep the man-woman couple as the competitive unit.",
