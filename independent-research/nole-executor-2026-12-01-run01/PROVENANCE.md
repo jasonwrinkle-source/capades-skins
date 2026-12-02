@@ -132,3 +132,16 @@ Not used:
 - Figures seen only in search summaries (El Salvador homicide and detention counts, Palestine Action arrest count, tariff revenue) were not used.
 
 Fast-moving items carry *[Revision]* tags (13) and were re-checked at build. The registry has 33 Key-results works, all verified by Crossref (works/{doi}) or Open Library; Saez and Zucman (2019) failed matching and was dropped. Nothing was committed or pushed.
+
+## Sex (sexcapades), 2026-12-02
+
+Built blind, in the same run folder and under the same rules. I opened only my own run files: the tools, my Polis skin files for format, the topic *names* in my 20 earlier skins (read to avoid overlap), and my notes 02 and 03. The rest came from the open web. **Scope change:** the first draft followed my notes/03 brief (abortion, gender medicine, fertility). Mid-build the parent relayed the guide registry's entry, 'Intimacy, eroticism, BDSM, and power exchange', and said it was authoritative, so the draft was reworked in place: 16 topics kept, 25 new. The registry text was relayed; I did not re-open the guide. The new registry entries (Sage, Discourse, Meta-Indaba) were seen as names and one-line scopes only. The prior run folder `meta-indaba-2026-11-30` was not opened.
+- **Health bodies:** who.int (HPV and HIV fact sheets); nhs.uk (HPV vaccine; PrEP).
+- **Laws and prosecutors:** legislation.gov.uk (Domestic Abuse Act 2021 ss.70–71; Serious Crime Act 2015 s.76; Crime and Policing Act 2026 s.104); cps.gov.uk (consent guidance, chapter 6); boe.es (Spain Organic Law 10/2022).
+- **Claims (labelled):** amnesty.org (2016 sex-work policy).
+- **Build-time status:** Crime and Policing Act 2026 s.104 commencement (legislation.gov.uk); Spain LO 4/2023 (Spanish legal commentary via WebSearch; the BOE consolidated text was not fetched). Logged in `sex-work/status.md`.
+
+Not used: the CDC doxycycline page (blocked), the WHO ICD-11 browser (JS-gated; Reed et al. 2016 is cited instead), and the first draft's abortion, gender, sport, fertility and marriage-age texts (dropped with the scope change). Figures seen only in summaries were not used. The skin uses no statistics.
+
+The registry has 29 Key-results works (19 articles, 10 books), all verified by Crossref (works/{doi}) or Open Library. 3 [Revision] tags were checked at build.
+

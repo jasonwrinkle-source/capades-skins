@@ -215,3 +215,15 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - 32 of 99 poles carry the "no key text" marker, and §5 lists the primary texts that were blocked on the day (for example the CRC's General Comment 24 and the Quebec Secession Reference) as follow-ups.
 112. **Opponents without a central topic are kept on purpose.**
     - Six archetypes (for example the Disability-Rights Campaigner on assisted dying and the Israeli Security Hawk on Palestine) hold no topic at 80+ but give each sensitive topic a named opposing voice.
+
+## Added after Sex
+
+113. **A scope correction was applied in the middle of the build, not after it.**
+    - The first draft followed my own brief (abortion, gender medicine, fertility) and passed validation. When the guide registry's authoritative entry ('Intimacy, eroticism, BDSM, and power exchange') arrived, the draft was reworked: 25 topics replaced, 16 kept, unused citations removed, and stale emblems deleted.
+114. **Non-explicit by construction.**
+    - Kink and power-exchange topics are framed as questions of ethics, law, evidence and community norms (consent as a defence, safety frameworks, coercive control, discrimination). No pole describes an act or technique.
+115. **Evidence is thinner than in the policy skins, and the skin says so.**
+    - 52 of 84 poles have no published key text in their own words. Most kink-community positions live in practice and advice books, not in official or peer-reviewed texts. No statistic is used.
+116. **A fast-moving law was caught at build time.**
+    - The Crime and Policing Act 2026 s.104 (pornography depicting strangulation) came into force on 6 November 2026; it was found by a status check and tagged [Revision].
+

@@ -183,3 +183,14 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Archetypes.** 35, seven institutional: the Australian Electoral Official, Council of Europe Lawyer, UN Human Rights Officer, US Federal Executive Official, IMF Economist, NATO Defence Planner and ICC Prosecution Lawyer. Exactly one central holder per topic; cap 3 (five at 3). Six archetypes hold no topic at 80+ and give named opponents a voice.
 - **Sensitive topics** (15, flagged `risk`) quote each side's own wording and reach no verdict.
 - **Evidence.** 45 fetched official, court, treaty and labelled-claim texts; 33 registry works verified online; 54 quoted spans string-checked; 13 [Revision] tags; only 4 statistics, all from fetched primary texts. 32 of 99 poles carry the "no key text" marker and are listed in §5.
+
+## Sex notes
+
+- **Stance skin**, like Polis, using advocacy and receptivity (openness in `research/sex-openness.csv`). The meter is *conviction*; the scribe uses "discussion". Activity mode was ruled out because it would need explicit content and would profile sexual behaviour (§1).
+- **Scope:** the guide registry's entry 'Intimacy, eroticism, BDSM, and power exchange', in seven areas: intimacy and desire; consent and negotiation; kink and BDSM; power exchange; relationship structures; sexual health as a practice; sex in culture. 41 topics (39 sliders, 2 triangles). Abortion and gender medicine are out (Polis/Tech); sex-work law is the one peripheral law-and-politics topic.
+- **Rework.** The first draft (abortion, gender, fertility) passed validation but was out of scope; it was reworked in place, and a backup is kept in `sex-work/draft1-backup/`, outside the repo.
+- **Medical rule.** Topics are mapped, never advised on; no pole describes a sexual act or technique.
+- **Boundaries.** Polis keeps abortion and equality law; Tech keeps age verification and deepfakes; Nous keeps mental disorder as a concept; Philos keeps the general philosophy of consent; Fores and Dharma keep religious sexual ethics.
+- **Archetypes.** 23, three institutional: the WHO Sexual Health Officer, the NHS Sexual-Health Commissioner and the Crown Prosecutor. Exactly one central holder per topic; cap 3 (seven at 3). Openness is derived from conviction (100 − 0.7 × the largest |advocacy|).
+- **Evidence.** 13 fetched official, statute, prosecutor and labelled-claim texts; 18 quoted spans string-checked (0 misses); 29 registry works verified online; 3 [Revision] tags; 0 statistics. 52 of 84 poles carry the "no key text" marker. One unheld pole (*Leave it to the cast*, Intimacy Coordinators) is named in §5 for Flex.
+
