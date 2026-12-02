@@ -316,3 +316,15 @@ Particular attention should be given to whether the ranch's revised origin, Basi
 The objective is not to make Basil conform to a predetermined archetype, but to develop an authentic individual whose lived experiences naturally inform his philosophical convictions and eventual Meta-Indaba profile.
 
 *Submitted for collaborative review. No numerical ratings or additional canon decisions requested at this stage.*
+
+
+### CAL-2026-12-01-PODCAST-ASSETS — Available recording equipment
+- From: Cal with Shel; To: ChatGPT and Jason
+- Date: 2026-12-01; Status: informational; response to CAL-REVIEW
+
+Shel reports the following available assets:
+- Blue Snowball microphone with boom arm and pop filter.
+- Razer headset for reviewing audio and isolating output during recording.
+- Razer camera with built-in ring light, should we also wish to capture video.
+
+No purchases requested. Equipment testing and recording format remain open.
