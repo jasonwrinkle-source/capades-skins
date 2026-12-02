@@ -15,11 +15,11 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | aesth | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/aesth-comparison.md), [synthesis](comparison/aesth-synthesis.md) |
 | lingua | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/lingua-comparison.md), [synthesis](comparison/lingua-synthesis.md) |
 | nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind | done, batch 2: [comparison](comparison/nous-comparison.md), [synthesis](comparison/nous-synthesis.md) |
-| philos | `da15f36` | none | blind (baseline exposure only) | pending |
-| dharma | `da15f36` | 810c450, 15df8bc | blind (baseline exposure only) | pending |
-| fores | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
-| fast | `da15f36` | 15df8bc | blind (baseline exposure only) | pending |
-| dance | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | pending |
+| philos | `da15f36` | none | blind (baseline exposure only) | done, batch 3: [comparison](comparison/philos-comparison.md), [synthesis](comparison/philos-synthesis.md) |
+| dharma | `da15f36` | 810c450, 15df8bc | blind (baseline exposure only) | done, batch 3: [comparison](comparison/dharma-comparison.md), [synthesis](comparison/dharma-synthesis.md) |
+| fores | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 3: [comparison](comparison/fores-comparison.md), [synthesis](comparison/fores-synthesis.md) |
+| fast | `da15f36` | 15df8bc | blind (baseline exposure only) | done, batch 3: [comparison](comparison/fast-comparison.md), [synthesis](comparison/fast-synthesis.md) |
+| dance | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | done, batch 3: [comparison](comparison/dance-comparison.md), [synthesis](comparison/dance-synthesis.md) |
 | quest | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | pending |
 | voca | `da15f36` | none | blind (baseline exposure only) | pending |
 | tech | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
