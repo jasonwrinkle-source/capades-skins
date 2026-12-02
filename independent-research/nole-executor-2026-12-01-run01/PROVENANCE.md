@@ -163,3 +163,13 @@ The registry has 29 Key-results works (19 articles, 10 books), all verified by C
 - **Developer documents (labelled claims):** github.com/openai/model_spec; openai.com (terms of use; sycophancy post; GPT-4o retirement); anthropic.com (constitution; ending conversations; deprecation commitments).
 - **Organisations (labelled claims):** metr.org (two pages); arcprize.org; apolloresearch.ai; cip.org; incompleteideas.net (Sutton, via fetch).
 - **Registry:** 56 works (36 arXiv preprints verified on DataCite because the arXiv API returned 403; 13 articles on Crossref; 7 books on Open Library, 1 by hand). Abstracts for statistics from Crossref, DataCite and OpenAlex. 76 quoted spans string-checked, 0 misses. 18 [Revision] tags.
+
+
+## Discourse (discoursecapades), 2026-12-02
+
+- Built blind to all existing skin content, under the same rules. Opened only my own run files (tools; Sage skin files for format; my notes 00–03; INDEPENDENT-AUDIT 117–123; tools/skins/flex/EXPOSURE-AND-PLAN.md), the guide's registry line for Discourse (one grep of FRESH-AI-WHOLE-CLOTH-SKIN-GUIDE.md for the skin name) and the open web. Commit author read with `git log --author=Nole -1` only.
+- **Carried contamination:** the Flex docs pages read before this build define the app's Indaba as 'a meeting to talk and reach consensus' and 'not a debate', and Circle Minus as the disagreement view. Discourse was not built around that framing (debate formats have central defenders); recorded in §1, §5 and INDEPENDENT-AUDIT 124.
+- **Public bodies and texts:** provost.uchicago.edu (Chicago free-expression report; Kalven report); gov.uk (DfE political impartiality in schools); bbc.co.uk/editorialguidelines (impartiality); gov.wales and bbc.co.uk/news (Senedd Act 2026); debates.org; classics.mit.edu (Aristotle, Plato); en.wikisource.org (Mill).
+- **Organisations (labelled claims):** ifcncodeofprinciples.poynter.org; fire.org (two lists; neutrality list via WebFetch); braverangels.org; deliberation.stanford.edu; speechanddebate.org; 2028tracker.com (absence of a 2028 sponsor only).
+- **Blocked:** Project Gutenberg (maintenance), Ofcom (bot check), apnews.com (bot check).
+- **Registry:** 48 works (35 Crossref articles, 13 Open Library books), all machine-verified; 4 drafted DOIs/years corrected from Crossref before use; 1 unused book removed. Abstracts from Crossref and OpenAlex (23); 6 works verified at metadata level only. 69 quoted spans string-checked, 0 misses.

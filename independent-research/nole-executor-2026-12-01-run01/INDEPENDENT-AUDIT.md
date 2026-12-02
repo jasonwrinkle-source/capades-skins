@@ -249,3 +249,15 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - 36 of 49 articles are arXiv preprints, and the striking figures (14% alignment faking, 85% persistence of deception, 36% accuracy drop) come from the authors' own test setups. §3 reports them as results of those setups, not as rates in ordinary use.
 123. **arXiv verification went through DataCite.**
     - The arXiv API returned 403 on the build day; the verifier checked title, year and authors against DataCite's record of each arXiv DOI instead. This is the same metadata, from the DOI registrar.
+
+
+## Added after Discourse
+
+124. **Discourse was built after seeing the app's own framing of discussion.**
+    - The Flex docs read earlier call the Indaba consensus-seeking and 'not a debate'. To avoid echoing it, debate is mapped as a contested format with central defenders (Agonist Political Theorist, Public Forum Debate Coach, Circuit Policy Debater), and the skin takes no view on whether public talk should aim at consensus. The Tannen 'argument culture' topic is standard in the literature but a reviewer should know the researcher had seen the app's wording.
+125. **The Scribe template cannot say 'debate'.**
+    - validate.py (following the guide) fails any scribe or sceneSetter containing 'debate', 'dialectic' or 'winner'. A Discourse skin has debate as a subject, so the scene setter had to say 'televised candidates' forum'. Recommendation: allow the word when it names a topic rather than a mode of the Scribe.
+126. **Many norms have no citable text.**
+    - 40 of 110 poles carry the 'no published key text' marker (civility as a duty, calling out, 'don't feed the trolls'); they are widely held but argued in essays and advice rather than codes or studies. 73 poles have no statistic.
+127. **Anglophone bias.**
+    - Five of six institutions are UK or US; non-Western rhetorical traditions (Confucian, nyāya, African oratory) are absent. Listed in §5 as a real gap.

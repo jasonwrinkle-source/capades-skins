@@ -204,3 +204,13 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Evidence.** 22 fetched official, developer and organisation texts and 20 statistics, 76 quoted spans string-checked (`sage-work/quotecheck.py`, 0 misses). 56 registry works verified online. arXiv's API refused requests, so preprints were checked on DataCite (the registrar of arXiv DOIs). 92 of 116 poles have no statistic; 15 have no key text.
 - **Self-interest.** Because the researcher is an AI system, developers speak only as labelled claims and no pole is the skin's own view.
 - **Contamination carried from Flex:** recorded in §1 and INDEPENDENT-AUDIT 117–119.
+
+
+## Discourse notes
+
+- **Stance skin** (advocacy/receptivity, openness in `research/discourse-openness.csv`; meter *conviction*; scribe "discussion"). Activity mode was considered (arguing is a practice) but the disputes are about what good practice is, so stance fits.
+- **Scope:** registry 'Dialogue — rhetoric, argument, and public discussion', in seven areas: persuasion and rhetoric; the craft of argument; debate as a format; civility, tone and calling out; facts, corrections and truth-telling; deliberation and talking across divides; discussion in institutions and online. 44 topics (22 sliders, 22 triangles).
+- **Boundaries.** Lingua keeps language structure, slurs and plain language; Philos keeps logic and epistemology as theory; Polis keeps speech and election law (the Welsh political-lies Act is mapped as a norm); Tech keeps platform moderation, community notes and feed experiments; Sage keeps AI persuasion; Meta-Indaba keeps consensus vs majority, facilitation, seats and dissent.
+- **Archetypes.** 30, six institutional (BBC standards, IFCN fact-checker, university free-expression office, DfE, debate commission, Senedd standards). One central holder per topic; cap 3 (1 at 3). Openness derived as in Sage.
+- **Evidence.** 17 fetched official and organisation texts and 25 statistics, 69 quoted spans string-checked (`discourse-work/quotecheck.py`, 0 misses). 48 registry works verified online. 73 of 110 poles have no statistic; 40 have no key text.
+- **Template tension.** The guide's Scribe rule bans 'debate' from scribe/sceneSetter text; for a skin about argument this is a constraint, recorded in §5 and audit 125.

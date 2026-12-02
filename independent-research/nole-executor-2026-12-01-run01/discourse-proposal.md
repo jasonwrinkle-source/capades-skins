@@ -1,0 +1,11 @@
+# Discourse (discoursecapades): proposal and build record
+
+- **Kind:** stance skin with the advocacy/receptivity shape and an openness CSV. The meter is *conviction*. Scribe and sceneSetter are "discussion".
+- **Scope:** guide registry entry 'Dialogue — rhetoric, argument, and public discussion'.
+- **Categories (7) / topics (44):** Persuasion and Rhetoric (7); The Craft of Argument (6); Debate as a Format (7); Civility, Tone and Calling Out (7); Facts, Corrections and Truth-Telling (6); Deliberation and Talking Across Divides (6); Discussion in Institutions and Online (5).
+- **Archetypes (30; 6 institutional):** BBC Editorial Standards Adviser; IFCN Signatory Fact-Checker; University Free-Expression Officer; DfE Schools Guidance Official; Debate Commission Official; Senedd Standards Official; Rhetoric Teacher; Socratic Philosophy Tutor; Political Speechwriter; Campaign Strategist; Moral Psychologist; Argumentative-Theory Scientist; Public Forum Debate Coach; Circuit Policy Debater; Science Communicator; Misinformation Researcher; Investigative Journalist; Opinion Columnist; Deliberation Scholar; Deep Canvasser; Bridge-Building Organiser; Social-Justice Organiser; Free-Speech Advocate; Campus Activist; Political Satirist; Trauma Therapist; Civics Teacher; Online Community Moderator; Everyday Social Media User; Agonist Political Theorist.
+- **Central-holder spread:** at most 3 per archetype (1 at 3, 12 at 2, 17 at 1); 0 null topics; 0 unheld poles. Sex's *Leave it to the cast* not carried (left for Flex).
+- **Citations:** 48 registry works (35 Crossref, 13 Open Library), all machine-verified; 17 fetched official and organisation texts; 25 statistics; 69 quoted spans string-checked (0 misses); 6 fast-moving items ([Revision]); 73 of 110 poles without a statistic, 40 without a key text.
+- **Sensitive topics:** civility, cancel culture, content warnings, heckling, balance vs due weight, sanctioning political lies, long conversations on prejudice, university stances, teaching controversial issues.
+- **Contamination:** app docs' Indaba wording seen before the build (§1, §5, audit 124).
+- **Outputs:** skins/discoursecapades.json (388,637 B); research/discourse-research.md (95,636 B); research/discourse-openness.csv (1,320 rows); research/discourse-validation-output.txt (22 PASS, 0 FAIL); 30 emblems.

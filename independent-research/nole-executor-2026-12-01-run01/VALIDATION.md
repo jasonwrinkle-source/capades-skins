@@ -658,3 +658,35 @@ Openness tables: chem 420, theori 462, quanta 504, experi 546, simul 588, matter
 **Re-validation after Sage (2026-12-02):** all 22 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (chem and theori 21 PASS; sage and the other stance skins 22; fast, dance and quest 23); rebuilding changed no tracked file of the earlier 21. Flex is paused (no skin built; `tools/skins/flex/` holds only an exposure note and plan) and is skipped by the rebuild.
 
 **Re-validation after Sex (2026-12-02):** all 21 skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN in every skin; rebuilding changed no tracked file.
+
+
+## discourse
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  44
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 22, 'triangle': 22, 'switchbox': 0}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  30
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (tie -> first-declared pole); emblems parse  3300 receptivity + 2640 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  205
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  95636 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact
+```
+
+Stance skin: advocacy/receptivity shape with openness in `research/discourse-openness.csv` (1,320 rows); scribe and sceneSetter are "discussion". Scope: guide registry entry 'Dialogue — rhetoric, argument, and public discussion'. Central-holder spread: max 3 (1 at 3, 12 at 2, 17 at 1); 0 null; 0 unheld. Guide §7 checklist for Discourse (column not added to the shared table, to keep edits to appended sections): clean room PASS (Flex docs read first; audit 117–119, 124); valid JSON PASS; 44 topics, 22 sliders / 22 triangles / 0 switchboxes; 30×44 ratings; exact fractions PASS; rebuilt and validated again at ~05:45 CST with the updated tools (tie → first-declared pole), skin JSON byte-identical to the earlier build (no opposite-sign exact ties in Discourse); 205 negative values; 30 emblems; Key results 110/110; 48 registry works verified, 7 spot-checked; 6 fast-moving items, 11 [Revision] occurrences; 25 statistics + 17 official/organisation texts, 69 quoted spans string-checked (0 misses); research 95,636 B; 0 unheld; 6 institutional; 0 null; scribe template PASS; filenames PASS.
+
+**Re-validation after Discourse (2026-12-02 ~05:40 CST):** all 23 built skins rebuilt with `tools/build.py` and validated with `tools/validate.py`: 0 FAIL, 0 WARN (chem and theori 21 PASS; stance skins incl. discourse 22; fast, dance and quest 23); rebuilding changed no tracked file of the earlier 22. Flex (no skin) skipped. Note: another worker changed the tie rule in build.py/validate.py in parallel and is rebuilding Nous, Dance, Quest and Sex; the other skins' rebuilt files and the tool changes are theirs and are not in my commit. Discourse was rebuilt with the updated tools before this final validation.

@@ -1,0 +1,612 @@
+# Discoursecapades taxonomy data (Nole/Grok Bot independent run, 2026-12-02). Whole-cloth, blind.
+# Stance skin: each pole is a position people hold about how public argument and discussion should be conducted
+# (persuasion, argument craft, debate formats, civility, facts and corrections, deliberation, institutions and online
+# talk); ratings say how strongly a holder affirms it (advocacy) and how open they are on the topic (openness, CSV).
+# Pole tuple: (key, label, hover, [reasons], stat, move, key_results). Fast-moving items carry [Revision: ...].
+# Key results: official and organisation texts in their own words (cites.W, fetched 2026-12-02; organisation claims
+# labelled) plus registry works verified online (cites.py / cites_verified.json); none from memory.
+NS = "No reliable statistic found."
+KNONE = "No published key text found that states this position in its own words; it is stated here from public argument."
+CATS = [
+ ("cat-pers","Persuasion and Rhetoric"),
+ ("cat-arg","The Craft of Argument"),
+ ("cat-deb","Debate as a Format"),
+ ("cat-civ","Civility, Tone and Calling Out"),
+ ("cat-fact","Facts, Corrections and Truth-Telling"),
+ ("cat-delib","Deliberation and Talking Across Divides"),
+ ("cat-inst","Discussion in Institutions and Online"),
+]
+T = []
+def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
+def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
+R_CMV,R_DEB,R_RHET,R_JRN,R_MOD,R_TEA,R_PD,R_PROF=(R("changemyview"),R("Debate"),R("rhetoric"),R("Journalism"),R("moderatepolitics"),R("Teachers"),R("PoliticalDiscussion"),R("Professors"))
+from stats import *
+from cites import K, W
+def J(*parts): return "; ".join(p for p in parts if p)
+SENS="Sensitive topic: mapped, not ruled on; each side's own published wording is given."
+
+# ---------- Persuasion and Rhetoric ----------
+t("cat-pers","Is Rhetoric the Enemy of Truth?","Is the art of persuasion a servant of truth, a craft of manipulation, or a neutral tool whose worth depends on the user?",
+ "The quarrel is as old as Plato's Gorgias and Aristotle's Rhetoric, and it returns whenever a skilled speaker wins a vote. Teachers of speaking say good rhetoric helps true arguments land; critics say it rewards whoever is most persuasive, true or not.","speaker",[
+ ("serves","Rhetoric serves truth","Truth needs a good speaker to be heard.",
+  ["True arguments still have to be made persuasive to an audience","Aristotle treats persuasion as reasoning fitted to listeners","Refusing rhetoric hands the field to bad speakers"],
+  NS,"Evidence that skilled speech helps false claims as much as true ones.",
+  W["aristotle"]),
+ ("manip","Rhetoric manipulates","Persuasion skill rewards the clever, not the right.",
+  ["Socrates calls rhetoric flattery, aimed at pleasure not good","Persuasive technique works whatever the facts","Audiences cannot easily tell skill from truth"],
+  NS,"Evidence that trained audiences reliably prefer true arguments to merely skilful ones.",
+  J(W["gorgias"],K("stanley2015"))),
+ ("tool","A neutral tool","It depends on who uses it and for what.",
+  ["The same techniques serve teachers and propagandists","Judging the tool distracts from judging the claim","Education can teach people to see the techniques"],
+  NS,"A technique that only ever serves deception.",
+  K("bowell2002")),
+ ],[R_RHET,R_DEB])
+t("cat-pers","Are Emotional Appeals Fair?","In public argument, is appealing to fear, hope, anger or compassion a legitimate part of persuasion, acceptable only alongside evidence, or a way around reason?",
+ "Public-health campaigns use fear and campaigns use anger; critics call this bypassing judgment. A large meta-analysis finds fear appeals do change attitudes on average, which makes the question one of ethics rather than effect.","drop",[
+ ("legit","Legitimate","Emotion is part of how people weigh what matters.",
+  ["Aristotle counts the hearer's emotions among the modes of persuasion","Values are felt, not only reasoned","Dry facts often fail to move anyone"],
+  TANNEN,"Evidence that emotional appeals mainly produce backlash or worse decisions.",
+  J(W["aristotle"],K("tannenbaum2015"))),
+ ("withfacts","Only alongside evidence","Feelings are fine if facts back them.",
+  ["Emotion without facts is manipulation","Fear appeals work better with practical advice","Audiences deserve the reasons, not only the feeling"],
+  TANNEN,"Evidence that evidence adds nothing to the effect of emotional appeals.",
+  K("tannenbaum2015","lewandowsky2012")),
+ ("bypass","A way around reason","They short-circuit judgment.",
+  ["Strong emotion narrows attention","Moral-emotional language spreads within groups more than across them","It rewards outrage"],
+  BRADY,"Evidence that emotional framing improves the quality of decisions.",
+  K("brady2017","stanley2015")),
+ ],[R_RHET,R_CMV])
+t("cat-pers","Stories or Statistics?","When trying to persuade the public, should speakers lead with personal stories or with statistics?",
+ "Charities and campaigns favour the single identifiable person; scientists and analysts favour the numbers. Studies find stories persuade modestly and that people give more to one identified victim than to statistics.","book",[
+ ("stories","Lead with stories","People are moved by people.",
+  ["Narratives shift beliefs and attitudes","One identified person draws more sympathy than a number","Stories are remembered"],
+  BRADDOCK,"Evidence that stories mislead audiences about how common a problem is.",
+  K("braddock2016","small2007")),
+ ("stats","Lead with statistics","Numbers show the real scale.",
+  ["Stories can be unrepresentative","Policy should follow scale, not vividness","Statistics can be checked"],
+  NS,"Evidence that statistics change attitudes as well as stories do.",
+  K("small2007","lewandowsky2012")),
+ ("both","Pair them","A story to open, the numbers to support.",
+  ["Stories gain attention and statistics keep them honest","Different audiences respond to different forms","It avoids both coldness and anecdote"],
+  NS,"Evidence that mixing the two weakens both.",
+  K("braddock2016")),
+ ],[R_RHET,R_CMV])
+t("cat-pers","Speak to Their Values?","To persuade people on the other side, should you reframe your case in their moral values, or argue in your own terms?",
+ "Moral-reframing studies find arguments framed in the audience's values persuade more. Critics call it pandering, or worry it hides the speaker's real reasons.","compass",[
+ ("reframe","Reframe in their values","Meet people where they stand.",
+  ["Reframed arguments are typically more effective","People hear arguments that fit their values","It shows respect for their commitments"],
+  FEINB,"Evidence that reframed arguments do not last or backfire once the speaker's real reasons are known.",
+  K("feinberg2015","feinberg2019","haidt2012")),
+ ("own","Argue in your own terms","Say why you really believe it.",
+  ["Borrowed values can be insincere","Listeners deserve your real reasons","Real change needs facing different values"],
+  KNONE,"Evidence that people resent reframing once they notice it.",
+  KNONE),
+ ],[R_CMV,R_PD])
+t("cat-pers","Does It Matter Who Is Speaking?","Should a listener judge an argument by the speaker's credentials and record, by the argument alone, or by the speaker's interests and motives?",
+ "Logic textbooks call attacking the speaker a fallacy; in daily life people rely on who is speaking because they cannot check everything. The question is when 'consider the source' is wise and when it is a dodge.","eye",[
+ ("cred","Credentials and record matter","Expertise and track record are evidence.",
+  ["Nobody can check every claim","Experts are right more often in their field","A record of honesty earns trust"],
+  NS,"Evidence that credentials predict accuracy poorly.",
+  K("mercier2017")),
+ ("argonly","Only the argument matters","Judge what is said, not who says it.",
+  ["Attacking the speaker is a classic fallacy","Outsiders are sometimes right","Credentials can protect bad arguments"],
+  NS,"Cases where judging only the argument led audiences astray.",
+  K("bowell2002")),
+ ("motive","Motives and interests matter","Ask who benefits.",
+  ["Paid advocates shape what they say","Interests explain which facts are chosen","Disclosure lets audiences weigh bias"],
+  NS,"Evidence that knowing motives does not change how claims should be judged.",
+  KNONE),
+ ],[R_CMV,R_DEB])
+t("cat-pers","Do We Argue to Win or to Find the Truth?","Is human argument mainly a tool for winning, mainly a search for truth, or a tool for winning that, in groups, still tends to find the truth?",
+ "The argumentative theory of reasoning holds that reasoning evolved to make and judge arguments, which explains bias in lone thinkers and better results in groups. It changes what good discussion should look like.","puzzle",[
+ ("win","Mostly to win","People reason to defend what they already think.",
+  ["Lone reasoners mostly find arguments for their side","Confirmation bias is everywhere","Debates reward winning"],
+  NS,"Evidence that people readily give up positions when shown good arguments.",
+  K("mercier2011")),
+ ("truth","Mostly to find the truth","Reasoning aims at getting things right.",
+  ["People do change their minds on good evidence","Science runs on argument","Most everyday arguments are cooperative"],
+  NS,"Evidence that reasoning fails even in cooperative settings.",
+  K("hahn2013")),
+ ("groups","To win, but groups find truth","Biased arguers still reach truth together.",
+  ["Arguers are better at judging others' arguments than making their own","Groups solve problems lone reasoners miss","Bias is useful when someone checks it"],
+  NS,"Evidence that groups converge on errors as often as truth.",
+  K("mercier2011","mercier2017")),
+ ],[R_CMV,R_DEB])
+t("cat-pers","Are Repetition and Slogans Fair Tools?","Is repeating a message and using slogans a fair way to get a point across, or does it corrode careful thought?",
+ "Repeated statements feel more true, even to people who know better. Campaigners call repetition basic communication; critics call it propaganda's engine.","repeat",[
+ ("fair","A fair tool","Repetition is how messages get through.",
+  ["Busy audiences need to hear things many times","Slogans summarise real positions","Teachers repeat too"],
+  NS,"Evidence that repetition mainly spreads false claims.",
+  KNONE),
+ ("corrode","Corrodes thought","Familiar starts to feel true.",
+  ["Repeated statements are judged more truthful","Knowledge does not fully protect against it","Slogans replace arguments"],
+  FAZIO,"Evidence that the illusory-truth effect fades fast in real campaigns.",
+  K("fazio2015","stanley2015")),
+ ],[R_RHET])
+
+# ---------- The Craft of Argument ----------
+t("cat-arg","Steelman Before You Rebut?","Should you state the strongest version of an opponent's view before answering it, answer what they actually said, or is steelmanning itself a risk?",
+ "Philosophers and bridge-builders recommend restating the other view so well its holder agrees. Critics say a steelman can replace what someone believes with what you wish they believed.","shield",[
+ ("always","Always steelman first","Answer the best version.",
+  ["Rebutting a weak version proves nothing","It earns the other side's trust","It tests your own view"],
+  NS,"Evidence that steelmanning does not improve discussions or persuasion.",
+  K("dennett2013","mill1859")),
+ ("actual","Answer what they said","Respond to the real person.",
+  ["The opponent's actual words are what is in dispute","Steelmen can be condescending","Listening matters more than improving"],
+  NS,"Evidence that people prefer having their view improved.",
+  KNONE),
+ ("risk","Steelmanning can mislead","It can swap in a view nobody holds.",
+  ["An improved version may not be what anyone believes","It can launder fringe views","It can be a show of fairness"],
+  NS,"Evidence that steelmen reliably match what holders believe.",
+  KNONE),
+ ],[R_CMV,R_DEB])
+t("cat-arg","Is Naming Fallacies Useful?","In public argument, is calling out fallacies by name a useful skill, or mostly a way to dismiss people?",
+ "Critical-thinking courses teach fallacy names; online, the names often become put-downs. Some theorists argue many so-called fallacies are reasonable in context.","warning",[
+ ("useful","A useful skill","Naming errors helps everyone see them.",
+  ["Common errors recur and have names","Students reason better when taught them","It gives shared vocabulary"],
+  NS,"Evidence that fallacy training does not improve reasoning.",
+  K("bowell2002")),
+ ("putdown","Mostly a put-down","Naming a fallacy is not answering.",
+  ["Many 'fallacies' are reasonable in context","Shouting a name ends discussion","It signals superiority"],
+  NS,"Evidence that named fallacies are usually real errors.",
+  K("hahn2013")),
+ ],[R_DEB,R_CMV])
+t("cat-arg","Who Carries the Burden of Proof?","In a public dispute, must the person making a claim prove it, must the person challenging an established view prove the challenge, or should the burden be shared?",
+ "Who must prove what often decides arguments before they start. Scientists, courts and online debaters put the burden in different places.","scale",[
+ ("claimant","The claimant","Whoever asserts must show.",
+  ["Unsupported claims cost nothing to make","It blocks endless demands to disprove","It is how science works"],
+  NS,"Cases where it lets harmful claims stand.",
+  K("bowell2002")),
+ ("challenger","The challenger of consensus","Settled views get the benefit of the doubt.",
+  ["Established findings have already met tests","Disrupters should show new evidence","It protects against noise"],
+  NS,"Cases where consensus was wrong and challengers were blocked.",
+  KNONE),
+ ("shared","Shared","Both sides owe reasons.",
+  ["Public disputes are not trials","Each side should explain its view","It keeps discussion cooperative"],
+  NS,"Evidence that shared burdens stall decisions.",
+  KNONE),
+ ],[R_DEB,R_CMV])
+t("cat-arg","Answer Every Bad Claim?","When a speaker piles up many weak claims, should you rebut each one, expose the technique, or not engage?",
+ "It takes more effort to refute a falsehood than to make one. Experiments on rebutting science denial find rebuttals help and do not backfire.","target",[
+ ("each","Rebut each claim","Leave nothing unanswered.",
+  ["Unanswered claims look conceded","Audiences need the facts","Specific corrections stick"],
+  SCHMID,"Evidence that point-by-point rebuttal spreads the claims further.",
+  K("schmid2019","walter2018")),
+ ("technique","Expose the technique","Name the method, not every claim.",
+  ["One answer can cover many claims","It inoculates the audience","It saves time"],
+  SCHMID,"Evidence that technique rebuttals do worse than topic rebuttals.",
+  K("schmid2019","lewandowsky2012")),
+ ("ignore","Do not engage","Engaging gives them a stage.",
+  ["Replies spread the claims","Time is better spent elsewhere","Some speakers want attention"],
+  NS,"Evidence that silence lets claims spread unchallenged.",
+  KNONE),
+ ],[R_DEB,R_CMV])
+t("cat-arg","Does Admitting You Were Wrong Cost You?","In public life, does admitting a mistake cost a person credibility, or build it?",
+ "Politicians fear being called flip-floppers; scientists fear failed replications. Survey evidence among scientists suggests admitting error helps reputation more than refusing does.","hand",[
+ ("costs","It costs credibility","Admitting error is punished.",
+  ["Opponents use admissions as weapons","Voters punish changing positions","Confidence is rewarded"],
+  NS,"Evidence that admitting error is rewarded with trust.",
+  KNONE),
+ ("builds","It builds credibility","Owning mistakes earns trust.",
+  ["Admitting wrongness is less harmful than not admitting","Humble people judge changing minds less harshly","It sets norms for others"],
+  J(FETTER,LEARY),"Evidence from public life that admissions end careers.",
+  K("fetterman2015","leary2017")),
+ ],[R_CMV])
+t("cat-arg","Humility or Conviction?","In public argument, should people lead with intellectual humility, or is firm conviction what moves things forward?",
+ "Intellectual humility is linked to openness and to better judging of arguments. Activists answer that history moves when people hold firm.","seal",[
+ ("humble","Lead with humility","Hold views as possibly wrong.",
+  ["Humble people are more attuned to argument strength","It invites others to listen","Certainty blocks learning"],
+  LEARY,"Evidence that humility makes people easy to exploit.",
+  K("leary2017","mill1859")),
+ ("convict","Conviction is needed","Firm voices move history.",
+  ["Movements need people who will not bend","Humility can become false balance","Some questions are settled"],
+  NS,"Evidence that convinced advocates win fewer changes.",
+  KNONE),
+ ],[R_CMV,R_PD])
+
+# ---------- Debate as a Format ----------
+t("cat-deb","Is the Argument Culture Good for Us?","Does treating public questions as two-sided debates sharpen thinking, push people apart, or depend on the format?",
+ "Tannen's The Argument Culture argued that framing everything as a fight distorts public talk. Defenders of debate say clash tests ideas.","speech",[
+ ("sharpen","Clash sharpens thinking","Ideas improve under attack.",
+  ["Opposition exposes weak points","Conflict is normal in democracy","Debate trains clear thinking"],
+  NS,"Evidence that adversarial formats reduce understanding.",
+  K("mouffe2013","mill1859")),
+ ("divide","It pushes people apart","Two sides become two camps.",
+  ["Many questions have more than two sides","Fights reward attack over listening","Audiences learn to see opponents as enemies"],
+  NS,"Evidence that debate audiences end up better informed and less hostile.",
+  K("tannen1998")),
+ ("format","It depends on the format","Some formats help, some harm.",
+  ["Structured formats differ from shouting matches","Cooperative and adversarial talk suit different aims","Rules shape behaviour"],
+  NS,"Evidence that format makes little difference.",
+  K("tannen1998","dryzek2019")),
+ ],[R_DEB,R_CMV])
+t("cat-deb","Should Debaters Argue Both Sides?","Is switching sides in competitive debate good training in thinking, or does it teach people to argue without conviction?",
+ "School and college debate assigns sides regardless of belief. Critics, including scholars of the Cold War debate tradition, say it separates speech from conviction.","loop",[
+ ("train","Good training","Arguing both sides teaches understanding.",
+  ["You learn the other side's best case","It builds empathy","It separates ideas from identity"],
+  NS,"Evidence that switch-side debaters become cynical.",
+  K("mill1859")),
+ ("cynic","Teaches arguing without conviction","Speech cut loose from belief.",
+  ["It rewards persuasion over truth","It trains future spin doctors","It separates speech from conviction"],
+  NS,"Evidence that debaters hold views no less sincerely.",
+  K("greene2005")),
+ ],[R_DEB])
+t("cat-deb","Speed and Jargon in Competitive Debate?","Is fast, technical competitive debate a legitimate skill, or should debate be judged as persuasion of an ordinary audience?",
+ "Some high-school and college debate formats reward very fast delivery and technical argument; formats such as Public Forum were built around current events for broader audiences.","clock",[
+ ("skill","A legitimate skill","Technical debate is an expert craft.",
+  ["Speed packs in more argument","Expert judges can follow it","It trains research depth"],
+  NS,"Evidence that technical debate harms students' public speaking.",
+  KNONE),
+ ("lay","Judge it as public persuasion","Debate should speak to citizens.",
+  ["Public life needs plain speech","Speed excludes newcomers","Audiences, not insiders, are the real judges"],
+  NS,"Evidence that lay-judged formats teach less.",
+  W["nsda"]),
+ ],[R_DEB])
+t("cat-deb","Should Experts Debate Cranks?","Should scientists and experts debate people who deny established findings in public, refuse because it lends legitimacy, or engage only with tested rebuttal methods?",
+ "Some scientists refuse to share a stage with deniers; others say empty chairs look like defeat. Experiments find public rebuttals help and do not backfire.","target",[
+ ("engage","Debate them","Ideas should meet in the open.",
+  ["Refusal looks like fear","Audiences need to see answers","Sunlight works"],
+  SCHMID,"Evidence that debates raise deniers' standing.",
+  K("mill1859","schmid2019")),
+ ("refuse","Refuse","A stage gives them legitimacy.",
+  ["Sharing a stage implies equal standing","Debate rewards performance, not evidence","Experts lose to confident speakers"],
+  NS,"Evidence that refusal lets denial spread unanswered.",
+  KNONE),
+ ("method","Only with tested rebuttal methods","Engage, but with what works.",
+  ["Topic and technique rebuttals both help","Rebuttal did not backfire even in vulnerable groups","Preparation beats improvisation"],
+  SCHMID,"Evidence that trained rebuttal fails in live settings.",
+  K("schmid2019","lewandowsky2012")),
+ ],[R_DEB])
+t("cat-deb","Do TV Election Debates Matter?","Do televised election debates change how people vote, mostly reinforce existing views, or serve mainly as theatre?",
+ "Debates draw the largest audiences of a campaign, yet a 62-election study found no effect on how voters form their choice.","speaker",[
+ ("change","They change votes","Debates move undecided voters.",
+  ["Many voters decide late","Debates are seen by millions","Single moments can shift a race"],
+  NS,"Evidence across elections that debates do not shift vote choice.",
+  KNONE),
+ ("reinforce","They reinforce views","People hear their side win.",
+  ["Partisans judge their own candidate the winner","Debates inform more than they persuade","Vote choice forms from many sources"],
+  LEPENNEC,"Evidence that debates shift vote intentions.",
+  K("lepennec2023")),
+ ("theatre","Mostly theatre","Performance, not policy.",
+  ["Moments and gaffes dominate coverage","Formats reward sound bites","Substance is thin"],
+  NS,"Evidence that debate viewers learn real policy differences.",
+  KNONE),
+ ],[R_PD])
+t("cat-deb","Who Should Run Election Debates?","Should general-election debates be run by an independent commission, negotiated by campaigns and broadcasters, or left optional?",
+ "In the United States a nonprofit commission ran every general-election debate from 1988 to 2020; in 2024 the campaigns bypassed it. Similar questions arise wherever broadcasters and parties bargain over debates.","seal",[
+ ("comm","An independent commission","A neutral sponsor guards the public interest.",
+  ["Neutral rules stop haggling over format","Debates belong to voters, not campaigns","Continuity builds a tradition"],
+  CPD,"Evidence that commission debates serve voters no better than network ones.",
+  W["cpd"]),
+ ("nego","Campaigns and broadcasters negotiate","Let the participants agree.",
+  ["Candidates must consent anyway","Networks can innovate formats","Commissions can be biased"],
+  CPD,"Evidence that negotiated debates exclude voters or candidates.",
+  KNONE),
+ ("optional","Leave debates optional","No one should be made to debate.",
+  ["Debates reward performance","Candidates can reach voters other ways","Pressure to debate is not a duty"],
+  NS,"Evidence that skipping debates harms voters' knowledge.",
+  KNONE),
+ ],[R_PD])
+t("cat-deb","Should Moderators Fact-Check Live?","Should debate moderators correct false claims on air, or leave rebuttal to the candidates?",
+ "Moderators have corrected candidates in recent debates, and campaigns have complained of bias. Fact-checkers argue live correction serves viewers.","eye",[
+ ("live","Correct claims live","Viewers deserve accurate facts.",
+  ["False claims spread before later fact-checks","Moderators can be held to one standard","Corrections modestly improve beliefs"],
+  WALTER,"Evidence that live corrections are seen as biased and harden views.",
+  J(W["ifcn"],K("walter2018"))),
+ ("leave","Leave it to the candidates","Moderators should not be players.",
+  ["Correction looks like taking sides","Opponents can rebut","Moderators can get facts wrong"],
+  NS,"Evidence that candidates fail to correct each other.",
+  KNONE),
+ ],[R_JRN,R_PD])
+
+# ---------- Civility, Tone and Calling Out ----------
+t("cat-civ","Is Civility a Duty?","Is civility a duty of public argument, a norm that can silence people with less power, or something whose demands depend on who holds power?",
+ "Calls for civility are common after angry protests; critics call them tone-policing. University free-expression statements value civility but refuse to use it to close discussion.","hand",[
+ ("duty","A duty","Civil talk keeps argument possible.",
+  ["Insults end conversations","Civility protects the weaker side too","It is respect for persons"],
+  NS,"Evidence that civility norms mainly silence the marginalised.",
+  KNONE),
+ ("silence","It can silence","Tone rules protect the comfortable.",
+  ["Anger can be justified","Demands for calm shift attention from substance","Civility has been used against movements"],
+  NS,"Evidence that incivility hurts the causes that use it.",
+  W["chicago"]),
+ ("power","Depends on power","Different duties for the powerful and the powerless.",
+  ["Officials owe more restraint","Protesters face higher stakes","Context changes what is fair"],
+  NS,"A clear test for when power changes the duty.",
+  KNONE),
+ ],[R_CMV,R_PD],risk=True)
+t("cat-civ","Is Ridicule an Argument?","Is mockery and satire a legitimate way to argue in public, or does it undermine discussion?",
+ "Satire has long targeted the powerful; critics say mockery replaces reasons with laughter and hardens camps.","mask",[
+ ("legit","Legitimate","Laughter exposes what argument cannot.",
+  ["Satire checks the powerful","Absurd claims deserve ridicule","Humour reaches people arguments do not"],
+  NS,"Evidence that ridicule hardens the targeted side.",
+  KNONE),
+ ("undermine","Undermines discussion","Mockery is not a reason.",
+  ["Ridicule humiliates rather than persuades","It deepens contempt","It works on the weak as well as the strong"],
+  NS,"Evidence that satire improves understanding.",
+  KNONE),
+ ],[R_PD])
+t("cat-civ","Call Out or Call In?","When someone says something harmful, should others challenge them in public, or privately and with care?",
+ "Activist Loretta Ross argued for 'calling in' as an alternative to public call-outs. Others say public wrongs need public answers.","speech",[
+ ("out","Call it out publicly","Public harm needs a public answer.",
+  ["Others need to see the challenge","Private talk lets harm stand","It shows solidarity with those hurt"],
+  NS,"Evidence that public call-outs change behaviour less than private talk.",
+  KNONE),
+ ("in","Call in privately","Talk with them, not at them.",
+  ["People change more when not humiliated","It keeps allies","It focuses on growth"],
+  NS,"Evidence that calling in lets harm continue.",
+  K("ross2025")),
+ ],[R_CMV])
+t("cat-civ","Is Cancel Culture Real?","Is 'cancel culture' a form of accountability, a disproportionate mob punishment, or largely overstated?",
+ "Few phrases in public discussion are more fought over. A global survey of political scientists found it is 'not simply a rhetorical myth'; others say it names ordinary criticism.","warning",[
+ ("account","Accountability","Consequences for speech are fair.",
+  ["Free speech does not mean freedom from criticism","Those with power long avoided consequences","Boycotts are speech too"],
+  NS,"Evidence of widespread punishment for mainstream views.",
+  KNONE),
+ ("mob","Disproportionate punishment","Mobs punish without process.",
+  ["Punishments are often out of proportion","People self-censor","Pile-ons skip due process"],
+  NORRIS,"Evidence that self-censorship is no higher than before.",
+  K("norris2021","lukianoff2018")),
+ ("overstated","Largely overstated","A label for ordinary criticism.",
+  ["Most targets keep their platforms","The term is used to avoid criticism","Cases are few and recycled"],
+  NS,"Systematic evidence of many lost jobs or platforms.",
+  KNONE),
+ ],[R_CMV,R_PROF],risk=True)
+t("cat-civ","Do Content Warnings Help?","Do trigger and content warnings help people engage with distressing material, fail to help or even harm, or are they simply a courtesy?",
+ "Warnings spread across classrooms and media; a meta-analysis and a preregistered trial found they do not reduce distress.","shield",[
+ ("help","They help","Warnings let people prepare.",
+  ["People can choose when to engage","It respects those with trauma","It costs little"],
+  NS,"New trials showing that warnings reduce distress.",
+  KNONE),
+ ("harm","They do not help, and may harm","They raise anticipatory dread.",
+  ["Warnings had no effect on distress or learning","They increased anticipatory affect","They may reinforce trauma as central to identity"],
+  J(BRIDG,JONES),"Evidence from new trials that warnings reduce distress.",
+  K("bridgland2023","jones2020","lukianoff2018")),
+ ("courtesy","A courtesy","Like a film rating, not therapy.",
+  ["They inform without promising therapy","Audiences like to know what is coming","They are harmless information"],
+  BRIDG,"Evidence that they cause real harm.",
+  KNONE),
+ ],[R_PROF,R_TEA],risk=True)
+t("cat-civ","Politics at the Family Table?","Should families talk politics at shared meals and holidays, or keep the peace by avoiding it?",
+ "A study of 2016 Thanksgiving dinners found mixed-party gatherings were up to 50 minutes shorter. Dialogue groups encourage talk; many families choose silence.","table",[
+ ("talk","Talk it out","Family is where minds can meet.",
+  ["Trust makes hard talks possible","Avoidance hardens camps","Children learn disagreement"],
+  NS,"Evidence that family political talk damages ties.",
+  W["braver"]),
+ ("peace","Keep the peace","Some meals are not for politics.",
+  ["Relationships matter more than winning","Holiday talks rarely change minds","Partisan gatherings already shorten"],
+  CHEN,"Evidence that families who talk politics stay closer.",
+  K("chen2018")),
+ ],[R_PD])
+t("cat-civ","Is Heckling Free Speech?","When an invited speaker comes to campus or a public venue, is heckling or disrupting the talk a legitimate form of protest speech, or does it violate others' freedom to speak and hear?",
+ "University free-expression statements say critics may contest but 'may not obstruct'. Some students say disruption is the only voice they have.","speaker",[
+ ("legit","Legitimate protest speech","Hecklers speak too.",
+  ["Disruption has a long history","Some views do harm","Speakers have bigger platforms"],
+  NS,"Evidence that disruption wins support for the protesters' cause.",
+  KNONE),
+ ("violates","Violates others' freedom","Contest the speaker; do not stop the talk.",
+  ["Members may not obstruct others' expression","Audiences have a right to hear","Disruption invites retaliation"],
+  FIRE_C,"Evidence that protecting speakers chills protest.",
+  W["chicago"]),
+ ],[R_PROF],risk=True)
+
+# ---------- Facts, Corrections and Truth-Telling ----------
+t("cat-fact","Do Corrections Change Minds?","When people are shown a factual correction, do they update, dig in (the 'backfire effect'), or update only slightly and briefly?",
+ "A 2010 study reported corrections can backfire; later large studies rarely found backfire. A meta-analysis finds corrections work moderately and less well in politics.","check",[
+ ("work","They work","People do update on facts.",
+  ["Backfire turned out to be rare","Corrections have a moderate effect","Facts matter to most people"],
+  WALTER,"Evidence that corrections rarely change minds outside the lab.",
+  K("wood2019","walter2018")),
+ ("backfire","They can backfire","Corrections can strengthen the false belief.",
+  ["Early studies found backfire among committed partisans","Threats to identity provoke resistance","Repetition of the myth can spread it"],
+  NS,"Large replications finding no backfire.",
+  K("nyhan2010")),
+ ("small","Small and fading","Beliefs shift a little, votes do not.",
+  ["Effects are weakest in politics","Beliefs drift back","Fact-checks change beliefs but not views of candidates"],
+  WALTER,"Evidence of large, lasting effects.",
+  K("nyhan2020","walter2018","lewandowsky2012")),
+ ],[R_JRN,R_CMV])
+t("cat-fact","Should Fact-Checkers Rate Politicians?","Should independent fact-checkers rate politicians' statements as true or false, are such ratings biased, or should they stick to narrowly checkable facts?",
+ "Fact-checking organisations sign codes of nonpartisanship; critics say choice of claims and ratings show bias.","check",[
+ ("rate","Rate them","Voters need verdicts.",
+  ["Claims should be checked by one standard","Ratings are clear","Public figures should be accountable"],
+  NS,"Evidence that ratings are applied unevenly.",
+  J(W["ifcn"],K("graves2016"))),
+ ("bias","The ratings are biased","Choosing claims is itself a judgment.",
+  ["Which claims get checked is selective","Verdict scales mix fact and framing","Fact-checkers share a milieu"],
+  NS,"Evidence of balanced selection across parties.",
+  KNONE),
+ ("narrow","Stick to checkable facts","Facts, not opinions or forecasts.",
+  ["Predictions cannot be fact-checked","Opinions are not false","Narrow checks keep trust"],
+  NS,"Evidence that narrow checks miss the main falsehoods.",
+  KNONE),
+ ],[R_JRN])
+t("cat-fact","Balance or Due Weight?","Should news coverage give competing views equal airtime, or weight them by the evidence?",
+ "Studies of climate coverage argued that balance became bias. The BBC's guidelines now say 'false equivalence does not achieve impartiality'.","scale",[
+ ("equal","Equal airtime","Let audiences decide.",
+  ["Gatekeepers can be wrong","Equal time builds trust across camps","Minority views deserve a hearing"],
+  NS,"Evidence that equal time misleads audiences about expert agreement.",
+  K("mill1859")),
+ ("due","Weight by evidence","Due weight, not false equivalence.",
+  ["False equivalence does not achieve impartiality","Balance can become bias","Audiences misjudge consensus"],
+  NS,"Evidence that weighting by evidence costs trust.",
+  J(W["bbc"],W["bbc_due"],K("boykoff2004"))),
+ ],[R_JRN],risk=True)
+t("cat-fact","Should Journalists Say 'Lie'?","When a public figure says something false, should journalists call it a lie, or say only that it is false?",
+ "Newsrooms have long avoided 'lie' because it implies intent; some editors changed course as false claims multiplied.","eye",[
+ ("lie","Call it a lie","Plain words for knowing falsehood.",
+  ["Repeated falsehoods after correction show intent","Euphemism misleads readers","Trust needs candour"],
+  NS,"Evidence that the word reduces trust among the speaker's supporters.",
+  KNONE),
+ ("false","Say it is false","Report the facts, not the mind.",
+  ["Intent is hard to prove","The word sounds partisan","False claims can be mistakes"],
+  NS,"Evidence that 'false' misleads readers about intent.",
+  KNONE),
+ ],[R_JRN])
+t("cat-fact","Should Lying by Politicians Be Sanctioned?","Should knowingly false statements by politicians carry a special sanction, such as an offence or recall, or be left to voters and the press, or to parliamentary standards only?",
+ "Wales passed a law in 2026 requiring ministers to make election lies an offence; committees warned it could chill debate. The duty took effect in June 2026, but no offence had been made by December 2026. (Polis keeps speech law in general; this topic is about the norm of truthful public argument.)","seal",[
+ ("offence","Make deception an offence","Lies in elections should be unlawful.",
+  ["Voters cannot check every claim","Other professions are bound to honesty","Lies corrode trust in all politicians"],
+  WALES,"Evidence that such laws are used against opponents.",
+  W["wales"]),
+ ("voters","Leave it to voters and press","Courts should not judge political truth.",
+  ["Defining 'misleading' is political","It can chill debate","Voters and journalists can punish lies"],
+  WALES,"Evidence that voters reliably punish lies.",
+  K("mill1859")),
+ ("parl","Parliamentary sanction only","Let parliaments police their members.",
+  ["Standards committees already exist","It avoids criminal courts","Recall gives voters the final say"],
+  NS,"Evidence that parliamentary standards systems work.",
+  KNONE),
+ ],[R_PD],risk=True)
+t("cat-fact","Should Experts Speak With One Voice?","When experts largely agree, should they present the consensus with one voice, or show their disagreements openly?",
+ "Telling people that scientists agree raises belief in climate change; critics say masking disagreement costs trust when it surfaces.","layers",[
+ ("one","Present the consensus","One clear message.",
+  ["Perceived consensus is a gateway belief","Mixed messages confuse","Doubt is manufactured"],
+  VDL,"Evidence that consensus messages backfire with sceptics.",
+  K("vanderlinden2015")),
+ ("open","Show disagreement openly","Let the public see the debate.",
+  ["Hidden disagreement surfaces later","Openness builds trust","Science is argument"],
+  NS,"Evidence that open disagreement lowers belief in settled findings.",
+  K("mill1859")),
+ ],[R_JRN])
+
+# ---------- Deliberation and Talking Across Divides ----------
+t("cat-delib","Do Deliberative Polls Show Informed Opinion?","Do deliberative polls, which gather a random sample to learn and discuss before answering, show what the public would think if informed, create an artificial public, or help only in limited ways?",
+ "Deliberative Polling combines a random sample with briefing and small-group discussion. Supporters say it reveals considered opinion; critics say the setting is artificial.","layers",[
+ ("yes","They show informed opinion","A representative sample that has thought it through.",
+  ["The sample is random and representative","Participants learn and change","It cuts through rational ignorance"],
+  NS,"Evidence that changes vanish soon after the event.",
+  J(W["stanford"],K("fishkin2005","fishkin2018"))),
+ ("artificial","An artificial public","Real publics never deliberate like this.",
+  ["Organisers shape briefings","Small groups can sway","Results cannot bind"],
+  NS,"Evidence that opinion shifts are independent of organisers' materials.",
+  KNONE),
+ ("limited","Useful but limited","A test, not a decision.",
+  ["Good for hard trade-offs","Few people take part","Hard to scale"],
+  NS,"Evidence of policy decisions that improved from such polls.",
+  K("dryzek2019")),
+ ],[R_PD])
+t("cat-delib","Does Group Talk Make Views More Extreme?","When like-minded people discuss together, do they tend to become more extreme, do structured discussions moderate them, or does it depend on who is in the room?",
+ "Group polarisation is a classic finding; deliberation researchers say diverse, structured discussion moderates instead.","layers",[
+ ("extreme","It makes views extreme","Like-minded groups drift to the edge.",
+  ["Group polarisation is well documented","People hear more arguments for their side","Status rewards boldness"],
+  NS,"Evidence that groups converge on moderate views.",
+  K("sunstein2002")),
+ ("moderate","Structured talk moderates","Diverse, guided discussion calms.",
+  ["Mixed groups hear both sides","Facilitation curbs dominance","Deliberation depolarises"],
+  NS,"Evidence that structured groups also polarise.",
+  J(W["aior"],K("dryzek2019"))),
+ ("depends","It depends on the room","Who is there decides.",
+  ["Homogeneous groups polarise","Diverse groups do not","Norms of the group matter"],
+  NS,"Evidence that composition makes little difference.",
+  K("sunstein2002","mercier2017")),
+ ],[R_PD])
+t("cat-delib","Can a Long Conversation Change Minds?","Can a single, long, non-judgmental conversation durably change someone's attitudes, or is it a narrow effect?",
+ "Field experiments with door-to-door canvassers found that exchanging personal stories, not arguments alone, reduced prejudice for months.","speech",[
+ ("yes","Yes, durably","Listening and stories move people.",
+  ["Effects lasted for months","Narrative exchange worked where arguments did not","It reaches people campaigns miss"],
+  J(KALLA,BROOCK),"Replications finding no lasting effect.",
+  K("kalla2020","broockman2016")),
+ ("narrow","A narrow effect","Small, costly and hard to scale.",
+  ["Each conversation is labour-intensive","Effects are on attitudes, not votes","Not all issues may respond"],
+  NS,"Evidence of large-scale effects.",
+  KNONE),
+ ],[R_CMV],risk=True)
+t("cat-delib","Do Cross-Party Dialogue Groups Work?","Do structured cross-partisan dialogues reduce hostility, or paper over real conflict?",
+ "Groups such as Braver Angels run workshops that bring opponents together. Experiments find such talks cut hostility, but effects decay and talking about disagreement had no effect.","link",[
+ ("reduce","They reduce hostility","Meeting the other side humanises them.",
+  ["Conversations dramatically decreased hostility","People find shared values","It rebuilds trust"],
+  SANTORO,"Evidence that effects vanish within weeks.",
+  J(W["braver"],K("santoro2022"))),
+ ("paper","They paper over conflict","Niceness is not justice.",
+  ["Effects decay","Talks that avoid disagreement change little that matters","Real conflicts are about power"],
+  SANTORO,"Evidence that dialogue changes votes or policy.",
+  K("santoro2022","mouffe2013")),
+ ],[R_PD,R_MOD])
+t("cat-delib","Should You Seek Out the Other Side?","Should people deliberately expose themselves to opposing views, or can exposure harden views?",
+ "Mill argued you must know the other side to know your own. A Twitter experiment found Republicans who followed a liberal bot became more conservative.","compass",[
+ ("seek","Seek it out","Know the other side's best case.",
+  ["He who knows only his own side knows little","Cross-cutting talk builds tolerance","It tests your views"],
+  NS,"Evidence that exposure regularly hardens views.",
+  J(W["mill"],K("mill1859","mutz2006"))),
+ ("harden","Exposure can harden views","Contact with the other side's worst can backfire.",
+  ["Some exposure increased polarisation","Online exposure shows the loudest voices","Defensiveness grows"],
+  BAIL,"Evidence that thoughtful exposure reduces polarisation.",
+  K("bail2018")),
+ ],[R_CMV,R_MOD])
+t("cat-delib","Listen First, Then Argue?","Should a hard conversation start with listening to understand, or with stating your case clearly?",
+ "Research on listening at work and on canvassing suggests being heard makes people less defensive. Others say clarity first saves time and avoids false hope.","hand",[
+ ("listen","Listen first","Being heard lowers defences.",
+  ["High-quality listening reduces defensiveness","It shows respect","You learn what matters to them"],
+  NS,"Evidence that listening first changes no minds.",
+  K("kluger2022","kalla2020")),
+ ("state","State your case first","Clarity is a courtesy.",
+  ["People want to know where you stand","Listening can become stalling","Clear claims can be answered"],
+  NS,"Evidence that leading with a clear case hardens views.",
+  KNONE),
+ ],[R_CMV])
+
+# ---------- Discussion in Institutions and Online ----------
+t("cat-inst","Should Universities Take Stances?","Should universities as institutions stay neutral on social and political issues, or speak out on matters of value?",
+ "The 1967 Kalven Report said a university 'is not itself the critic'; dozens of US universities have adopted neutrality positions since 2023.","school",[
+ ("neutral","Institutional neutrality","The university hosts critics; it is not one.",
+  ["Official stances chill dissenting members","Neutrality protects free inquiry","Members remain free to speak"],
+  FIRE_N,"Evidence that neutrality policies chill debate on campus.",
+  J(W["kalven"],W["fire"])),
+ ("speak","Speak on values","Silence is a stance too.",
+  ["Some issues threaten the mission","Communities expect leadership","Neutrality favours the status quo"],
+  NS,"Evidence that institutional statements chill dissent.",
+  KNONE),
+ ],[R_PROF],risk=True)
+t("cat-inst","How Should Schools Teach Controversial Issues?","Should schools present controversial political issues in a balanced way with teachers keeping their views private, let teachers share their views, or steer clear of them?",
+ "English schools must by law prohibit promoting partisan political views and present opposing views in a balanced way. Elsewhere, teachers argue that neutrality on some questions is itself a stance.","school",[
+ ("balanced","Balanced presentation","Teach the debate, not the answer.",
+  ["Pupils should form their own views","Teachers hold power over pupils","It is the law in England"],
+  NS,"Evidence that balanced teaching confuses pupils.",
+  J(W["dfe"],W["dfe_ext"])),
+ ("share","Teachers may share views","Modelling reasoned conviction.",
+  ["Pupils see how adults reason","Pretended neutrality is dishonest","Some views are not up for debate"],
+  NS,"Evidence that teachers' views sway pupils.",
+  KNONE),
+ ("avoid","Steer clear","Leave it to families.",
+  ["Politics divides classrooms","Parents should guide","Schools should focus on basics"],
+  NS,"Evidence that avoiding controversy leaves pupils less able to discuss it.",
+  KNONE),
+ ],[R_TEA],risk=True)
+t("cat-inst","Keep the Comment Section?","Should news sites keep open comment sections, close them, or keep them only with active moderation?",
+ "Comment sections are where readers argue back; studies find incivility is common and can polarise readers' views.","speech",[
+ ("open","Keep them open","Readers deserve a voice.",
+  ["Comments correct reporters","They build community","Uncivil commenters still use evidence"],
+  COE,"Evidence that comments mostly drive readers away.",
+  K("coe2014")),
+ ("close","Close them","They polarise and drive readers off.",
+  ["Uncivil comments polarise risk perceptions","Moderation is costly","Debate moved elsewhere"],
+  ANDER,"Evidence that moderated comments are mostly civil.",
+  K("anderson2014")),
+ ("moderate","Keep them, moderated","Open, but with active care.",
+  ["Moderation reduces incivility","It keeps the reader voice","Clear rules set norms"],
+  COE,"Evidence that moderation fails at scale.",
+  K("coe2014","anderson2014")),
+ ],[R_JRN])
+t("cat-inst","Pile-Ons and Dunking: Fair Rebuttal?","Is publicly mocking or 'dunking on' a bad post a fair rebuttal, or a cruel pile-on?",
+ "Quote-posting a bad take to ridicule it can draw thousands of replies in hours. Some see it as public accountability; others see disproportionate cruelty.","warning",[
+ ("fair","Fair public rebuttal","Public claims get public answers.",
+  ["Public posts invite public response","It warns others","Ridicule checks bad ideas"],
+  NS,"Evidence that pile-ons change minds or behaviour.",
+  KNONE),
+ ("cruel","A cruel pile-on","Thousands against one.",
+  ["Scale makes it disproportionate","Moral outrage spreads within groups","It punishes the wrong people"],
+  BRADY,"Evidence that most dunks are proportionate.",
+  K("brady2017")),
+ ],[R_MOD])
+t("cat-inst","Argue With Strangers Online?","Is arguing with strangers online worthwhile for the onlookers, or mostly pointless?",
+ "Many forum users say they argue for the silent readers; others say online arguments only feed trolls.","speech",[
+ ("worth","Worth it for onlookers","Readers, not the opponent, change.",
+  ["Lurkers outnumber posters","Answers stay public","Some minds do change"],
+  NS,"Evidence that onlookers are not swayed.",
+  KNONE),
+ ("pointless","Mostly pointless","Don't feed the trolls.",
+  ["Online exposure can harden views","Text strips tone","Time is better spent offline"],
+  BAIL,"Evidence that online arguments change views.",
+  K("bail2018")),
+ ],[R_CMV,R_MOD])
