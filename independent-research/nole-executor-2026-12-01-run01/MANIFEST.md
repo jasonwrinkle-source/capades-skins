@@ -20,11 +20,11 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | fores | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 3: [comparison](comparison/fores-comparison.md), [synthesis](comparison/fores-synthesis.md) |
 | fast | `da15f36` | 15df8bc | blind (baseline exposure only) | done, batch 3: [comparison](comparison/fast-comparison.md), [synthesis](comparison/fast-synthesis.md) |
 | dance | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | done, batch 3: [comparison](comparison/dance-comparison.md), [synthesis](comparison/dance-synthesis.md) |
-| quest | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | pending |
-| voca | `da15f36` | none | blind (baseline exposure only) | pending |
-| tech | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
-| polis | `da15f36` | 810c450 | guide example seen | pending |
-| sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core | pending |
+| quest | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | done, batch 4: [comparison](comparison/quest-comparison.md), [synthesis](comparison/quest-synthesis.md) |
+| voca | `da15f36` | none | blind (baseline exposure only) | done, batch 4: [comparison](comparison/voca-comparison.md), [synthesis](comparison/voca-synthesis.md) |
+| tech | `da15f36` | 810c450 | blind (baseline exposure only) | done, batch 4: [comparison](comparison/tech-comparison.md), [synthesis](comparison/tech-synthesis.md) |
+| polis | `da15f36` | 810c450 | guide example seen | done, batch 4: [comparison](comparison/polis-comparison.md), [synthesis](comparison/polis-synthesis.md) |
+| sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core | done, batch 4: [comparison](comparison/sex-comparison.md), [synthesis](comparison/sex-synthesis.md) |
 | sage | `1720a95` | none | Flex-doc wording | pending |
 | discourse | `0b80f9c` | none | app Indaba wording | pending |
 | metaindaba | `d5d3297` | none | app framing | pending |
