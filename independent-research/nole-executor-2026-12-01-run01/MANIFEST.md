@@ -1,5 +1,7 @@
 # Progress manifest (commission 2026-12-02)
 
+Phase 7 and the consolidated report: [CONSOLIDATED-REPORT.md](CONSOLIDATED-REPORT.md) (done).
+
 Frozen SHA = the commit that first added the skin's JSON on this branch. "Compared" = Phase 5 (`comparison/<skin>-comparison.md`) and Phase 6 (`comparison/<skin>-synthesis.md`) written. Phase 7 and the consolidated report are left to the final batch.
 
 | Skin | Frozen SHA | Later commits / status | Exposure notes | Phase 5-6 |
