@@ -32,6 +32,8 @@ These were the four blocking decisions in section 6. All four are now closed. Sy
 
 **Where two layers fit poorly.** Natural splits: Aesth, Dance, Quest, Fast, Voca, Tech, Sage, Sex (interest inventory plus physical positions), Flex (usage vs. design), and reasonably Experi, Simul, Praxi, Lingua, Dharma. Awkward or poor, because both versions are almost entirely stance maps and the inventory would have to be newly built or stretched from method topics: **Quanta, Bio, Philos, Polis, Discourse**, and to a lesser extent Chem, Theori, Matter, Fores and Nous. Sex's policy stance map is a third kind of thing and is the weaker of its three pieces (unsourced at freeze).
 
+**Interest inventory layers built (post-comparison synthesis, 2026-12-02).** For the poor-fit skins above, inventory layers were built from scratch in `comparison/inventory/`. They use the platform format: meter `interest`, plain-affinity `single` topics, and archetype samples. These files are not frozen independent work. Each topic asks how much you enjoy doing, following or visiting something, not whether you agree. Each topic names a real activity or source, and no statistics are used. Archetype ratings are authored by rule, and glyphs are not drawn. The id prefixes (topics from 5001, categories from c51) and the `<skin>capades-inventory` names are proposals. Counts and validation results are in MANIFEST.
+
 
 ## 1. Findings across all 25 skins (computed)
 

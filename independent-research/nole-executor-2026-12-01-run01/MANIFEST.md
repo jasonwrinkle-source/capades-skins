@@ -37,3 +37,15 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | discourse | `0b80f9c` | none | app Indaba wording | done, batch 5: [comparison](comparison/discourse-comparison.md), [synthesis](comparison/discourse-synthesis.md) |
 | metaindaba | `d5d3297` | none | app framing | done, batch 5: [comparison](comparison/metaindaba-comparison.md), [synthesis](comparison/metaindaba-synthesis.md) |
 | flex | `fbc2d1b` | none | NOT fully blind (owner order) | done, batch 5: [comparison](comparison/flex-comparison.md), [synthesis](comparison/flex-synthesis.md) |
+
+## Interest inventory layers (post-comparison synthesis work, 2026-12-02)
+
+Built from scratch on the owner's instruction for the skins whose versions were nearly all stance maps. These files are **not frozen independent work**. See [comparison/inventory/README.md](comparison/inventory/README.md). Validated with `comparison/inventory/validate_inventory.py`; run01's `tools/validate.py` targets the stance-skin format, so it does not apply.
+
+| skin | file | topics | categories | archetypes | validation | batch |
+|---|---|---|---|---|---|---|
+| quanta | [quanta-inventory.json](comparison/inventory/quanta-inventory.json) | 25 | 6 | 6 | 0 fail, 0 warn | 1 |
+| bio | [bio-inventory.json](comparison/inventory/bio-inventory.json) | 24 | 6 | 6 | 0 fail, 0 warn | 1 |
+| philos | [philos-inventory.json](comparison/inventory/philos-inventory.json) | 26 | 6 | 7 | 0 fail, 0 warn | 1 |
+| polis | [polis-inventory.json](comparison/inventory/polis-inventory.json) | 28 | 6 | 6 | 0 fail, 0 warn | 1 |
+| discourse | [discourse-inventory.json](comparison/inventory/discourse-inventory.json) | 28 | 6 | 6 | 0 fail, 0 warn | 1 |

@@ -1,0 +1,52 @@
+SKIN = dict(short="philos", skin="philoscapades-inventory", prefix="xph", name="Philoscapades — interests",
+ domain="philosophy as something you read, discuss, practise and write",
+ about="The interest layer of Philoscapades. The stance map asks which positions you hold; this layer asks what you enjoy doing with philosophy: which traditions you read, which subjects pull you in, whether you like discussing, listening, practising or writing it. Rate each from strong aversion to strong enthusiasm.",
+ noun="philosophy", things="philosophy activities",
+ categories=[
+ ("Reading", "Which texts you enjoy.", "A good translation or an introduction that opens the text.", [
+  ("Ancient Greek and Roman philosophy", "How much do you enjoy reading ancient Greek and Roman philosophers, such as Plato's dialogues or Aristotle?", "Plato's dialogues and Aristotle's works are the starting texts of most Western philosophy courses."),
+  ("Classical Chinese and Indian philosophy", "How much do you enjoy reading classical Chinese and Indian philosophy, such as the Analects, the Daodejing or Nagarjuna?", "The Analects of Confucius, the Daodejing and Indian texts such as Nagarjuna's Mulamadhyamakakarika are core works of their traditions."),
+  ("Early modern classics", "How much do you enjoy early modern philosophers such as Descartes, Hume and Kant?", "Descartes' Meditations, Hume's Enquiries and Kant's Critique of Pure Reason anchor the early modern canon."),
+  ("Contemporary philosophy books", "How much do you enjoy recent philosophy written for general readers?", "Living philosophers write for wide audiences, for example Peter Singer, Martha Nussbaum and Kwame Anthony Appiah."),
+  ("Reference reading", "How much do you enjoy browsing philosophy reference works?", "The Stanford Encyclopedia of Philosophy is free online and written by specialists."),
+ ]),
+ ("Subjects that pull you in", "The parts of philosophy you return to.", "A puzzle or a book that reopens the subject.", [
+  ("Moral puzzles", "How much do you enjoy moral puzzles and thought experiments, such as the trolley problem?", "The trolley problem comes from Philippa Foot (1967) and Judith Jarvis Thomson, and is widely taught."),
+  ("Mind and consciousness", "How much do you enjoy questions about the mind and consciousness?", "Philosophy of mind is a major field, with well-known works by Thomas Nagel, David Chalmers and Daniel Dennett."),
+  ("Political philosophy", "How much do you enjoy political philosophy: justice, liberty and the state?", "Classic and modern texts run from Hobbes and Locke to John Rawls's A Theory of Justice (1971)."),
+  ("Logic and paradoxes", "How much do you enjoy logic and paradoxes, such as Zeno's or the liar paradox?", "Paradoxes from Zeno and the liar sentence have driven work in logic for centuries."),
+  ("Existentialism", "How much do you enjoy existentialist writers such as Camus, Sartre and de Beauvoir?", "Camus' The Myth of Sisyphus and de Beauvoir's The Ethics of Ambiguity are widely read outside academia."),
+ ]),
+ ("Discussing", "Philosophy as conversation.", "A group that welcomes newcomers and argues kindly.", [
+  ("Philosophy cafés", "How much do you enjoy philosophy cafés and open discussion evenings?", "The café philo movement began with Marc Sautet in Paris in 1992 and has spread to many cities."),
+  ("Reading groups", "How much do you enjoy reading a philosophy text slowly with a group?", "Reading groups are a standard format in universities and public libraries."),
+  ("Online philosophy forums", "How much do you enjoy online philosophy discussion?", "Forums such as Reddit's r/askphilosophy have moderated answers from people with philosophy training."),
+  ("Socratic conversation with friends", "How much do you enjoy questioning ideas back and forth with friends, in the Socratic style?", "Socratic questioning, as shown in Plato's dialogues, is a common teaching and conversation method."),
+ ]),
+ ("Listening and watching", "Philosophy through the ear and screen.", "A host who explains clearly.", [
+  ("Philosophy podcasts", "How much do you enjoy philosophy podcasts?", "Long-running podcasts include Philosophy Bites and Peter Adamson's History of Philosophy without any gaps."),
+  ("Online lecture courses", "How much do you enjoy full philosophy lecture courses online?", "Open courses include Yale's 'Death' course by Shelly Kagan."),
+  ("Philosophy on screen", "How much do you enjoy films and series built around philosophical ideas, such as The Good Place?", "The Good Place (2016–2020) built episodes around moral philosophy, with philosophers consulted."),
+  ("Talks and festivals", "How much do you enjoy philosophy talks and festivals?", "Festivals such as HowTheLightGetsIn at Hay-on-Wye are built around philosophy debates."),
+ ]),
+ ("Practising", "Philosophy as a way of living.", "A practice small enough to start this week.", [
+  ("Stoic practice", "How much do you enjoy Stoic exercises drawn from Marcus Aurelius, Epictetus or Seneca?", "Modern Stoicism runs an annual Stoic Week based on exercises from the ancient Stoics."),
+  ("Reflective journaling", "How much do you enjoy reflective writing about how to live?", "Marcus Aurelius' Meditations is a private notebook of this kind."),
+  ("Contemplative practice", "How much do you enjoy contemplative or meditative practice tied to philosophy?", "Buddhist, Stoic and Christian traditions all pair philosophy with contemplative exercises (Pierre Hadot calls these 'spiritual exercises')."),
+  ("Thought experiments for fun", "How much do you enjoy inventing or playing with thought experiments?", "Thought experiments, from Plato's cave to Parfit's teleporter cases, are a standard philosophical tool."),
+ ]),
+ ("Studying and writing", "Philosophy as work.", "A course or deadline that gives structure.", [
+  ("Writing philosophy", "How much do you enjoy writing your own philosophical essays or posts?", "Essay writing is the main assessed form in philosophy teaching."),
+  ("Taking courses", "How much do you enjoy taking philosophy courses, in person or online?", "Universities and open-course platforms offer philosophy courses to non-degree students."),
+  ("Philosophy with children", "How much do you enjoy doing philosophy with children?", "Philosophy for Children (P4C), founded by Matthew Lipman, brings structured inquiry into classrooms."),
+  ("Teaching or tutoring", "How much do you enjoy teaching or tutoring philosophy?", "Philosophy is taught in schools, universities and adult education."),
+ ])],
+ archetypes=[
+  ("The Classics Reader", "Reads the canon in order and loves a good translation.", "Plato first, then everyone who argued with him.", {0:60,1:30,2:20,3:20,4:10,5:25}, ["Ancient Greek and Roman philosophy","Early modern classics","Reading groups"], ["Philosophy on screen"]),
+  ("The Puzzle Lover", "Comes for paradoxes and thought experiments.", "Give me a paradox before breakfast.", {0:20,1:55,2:30,3:20,4:30,5:20}, ["Logic and paradoxes","Moral puzzles","Thought experiments for fun"], ["Contemplative practice"]),
+  ("The Café Talker", "Loves philosophy best out loud.", "I think by talking.", {0:10,1:30,2:60,3:30,4:5,5:10}, ["Philosophy cafés","Socratic conversation with friends"], ["Reference reading"]),
+  ("The Practical Stoic", "Wants philosophy that changes how they live.", "Philosophy is what I do on a bad Monday.", {0:20,1:15,2:15,3:20,4:60,5:5}, ["Stoic practice","Reflective journaling"], ["Logic and paradoxes"]),
+  ("The Podcast Listener", "Learns on walks and commutes.", "I've heard the whole history of philosophy, in order.", {0:15,1:25,2:10,3:60,4:10,5:-10}, ["Philosophy podcasts","Online lecture courses"], ["Writing philosophy"]),
+  ("The Teacher", "Enjoys helping others think.", "The best question I heard this year came from a nine-year-old.", {0:25,1:25,2:30,3:10,4:15,5:55}, ["Philosophy with children","Teaching or tutoring","Writing philosophy"], ["Online philosophy forums"]),
+  ("The World-Philosophy Reader", "Reads across traditions.", "The Daodejing and Hume sit on the same shelf.", {0:50,1:25,2:15,3:20,4:30,5:10}, ["Classical Chinese and Indian philosophy","Contemplative practice"], ["Political philosophy"]),
+ ])

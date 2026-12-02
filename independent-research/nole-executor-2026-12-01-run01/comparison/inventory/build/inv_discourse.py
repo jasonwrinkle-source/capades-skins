@@ -1,0 +1,53 @@
+SKIN = dict(short="discourse", skin="discoursecapades-inventory", prefix="xdi", name="Discoursecapades — interests",
+ domain="conversation and dialogue as something you enjoy doing",
+ about="The interest layer of Discoursecapades. The stance map asks what you think good dialogue requires; this layer asks which kinds of conversation you enjoy: the forms, the clubs and formats, the listening, the online spaces, the crafts of speaking and asking, and talking across difference. Rate each from strong aversion to strong enthusiasm.",
+ noun="conversation and dialogue", things="conversation activities",
+ categories=[
+ ("Kinds of conversation", "The talk you like best.", "The right person, setting and amount of time.", [
+  ("Deep one-to-one talks", "How much do you enjoy long, deep one-to-one conversations?", "Long one-to-one conversation is the basic form of personal dialogue."),
+  ("Lively group discussion", "How much do you enjoy lively discussion in a group?", "Group discussion is the format of seminars, dinner parties and meetings."),
+  ("Small talk", "How much do you enjoy small talk with strangers or acquaintances?", "Small talk ('phatic communion', in the anthropologist Bronisław Malinowski's term) is studied as a social practice in its own right."),
+  ("Friendly argument", "How much do you enjoy friendly argument for its own sake?", "Arguing for sport is the basis of debate societies and is common among friends."),
+  ("Telling and hearing stories", "How much do you enjoy telling and listening to stories in conversation?", "Personal storytelling has organised forms, such as The Moth storytelling events."),
+ ]),
+ ("Formats and clubs", "Structured ways to talk.", "A club nearby and a welcoming first session.", [
+  ("Competitive debating", "How much do you enjoy competitive debating?", "Competitive debating runs from school leagues to the World Universities Debating Championship, which uses the British Parliamentary format."),
+  ("Public-speaking clubs", "How much do you enjoy public-speaking clubs such as Toastmasters?", "Toastmasters International runs public-speaking clubs worldwide."),
+  ("Book clubs", "How much do you enjoy book clubs?", "Book clubs are a common reading-and-discussion format in homes, libraries and workplaces."),
+  ("Philosophy cafés and Socratic circles", "How much do you enjoy philosophy cafés or Socratic discussion circles?", "The café philo format began in Paris in 1992 and Socratic seminars are used in schools."),
+  ("Improv", "How much do you enjoy improvised theatre and games?", "Improv's 'yes, and' rule is a known conversational technique, taught in classes and used in workshops."),
+ ]),
+ ("Listening", "Enjoying other people's conversations.", "A format or host you trust.", [
+  ("Long-form conversation podcasts", "How much do you enjoy long-form conversation podcasts?", "Long interview and conversation podcasts are a large genre."),
+  ("Live public debates", "How much do you enjoy watching live public debates, such as Intelligence Squared?", "Intelligence Squared runs public debates with audience votes before and after."),
+  ("Radio call-ins", "How much do you enjoy radio phone-ins and call-in shows?", "Call-in shows let the public talk on air with hosts and guests."),
+  ("Practising active listening", "How much do you enjoy deliberately practising listening well?", "Active listening, associated with Carl Rogers, is taught in counselling, management and mediation training."),
+ ]),
+ ("Online talk", "Conversation on screens.", "A space with good moderation.", [
+  ("Forums and comment threads", "How much do you enjoy forums and comment threads?", "Forums and comment sections host public discussion on almost every subject."),
+  ("Group chats", "How much do you enjoy group chats with friends or communities?", "Messaging apps host much everyday group conversation."),
+  ("Question-and-answer sites", "How much do you enjoy asking and answering questions on sites such as Stack Exchange?", "Stack Exchange sites run moderated question-and-answer communities on many subjects."),
+  ("Live audio and video rooms", "How much do you enjoy live audio or video discussion rooms?", "Live audio rooms and video calls are used for open discussions and talks."),
+  ("Writing long posts and blogs", "How much do you enjoy writing long posts or blogs to start discussion?", "Blogs and newsletters often carry discussion in their comments or replies."),
+ ]),
+ ("The craft of talking", "Learning to talk well.", "A course or book with practice built in.", [
+  ("Studying rhetoric", "How much do you enjoy studying rhetoric and persuasion?", "Rhetoric has been studied since Aristotle's Rhetoric and is still taught."),
+  ("Learning negotiation", "How much do you enjoy learning negotiation?", "Negotiation is taught from texts such as Fisher and Ury's Getting to Yes, from the Harvard Negotiation Project."),
+  ("Mediation and facilitation", "How much do you enjoy mediating or facilitating other people's conversations?", "Mediation and facilitation are taught as skills in conflict resolution and community work."),
+  ("Nonviolent Communication", "How much do you enjoy Nonviolent Communication or similar structured methods?", "Nonviolent Communication was developed by Marshall Rosenberg and is taught in workshops."),
+  ("Asking good questions", "How much do you enjoy interviewing people and learning to ask good questions?", "Interviewing is a craft taught in journalism, oral history and research."),
+ ]),
+ ("Across difference", "Talking with people unlike you.", "An introduction and a shared purpose.", [
+  ("Talking with people who disagree", "How much do you enjoy organised conversations with people who disagree with you?", "Programmes such as Braver Angels and Living Room Conversations run structured conversations across divides."),
+  ("Conversations across generations", "How much do you enjoy conversations across generations?", "Oral history and intergenerational programmes bring older and younger people into conversation."),
+  ("Language exchange", "How much do you enjoy language exchange, swapping practice in each other's languages?", "Tandem language exchange pairs learners who each speak the other's target language."),
+  ("Interfaith dialogue", "How much do you enjoy interfaith or intercultural dialogue events?", "Interfaith councils and events bring members of different traditions into conversation."),
+ ])],
+ archetypes=[
+  ("The Deep Talker", "Prefers one person, late at night, no phones.", "Skip the weather; what scares you?", {0:50,1:10,2:30,3:-10,4:20,5:30}, ["Deep one-to-one talks","Practising active listening"], ["Small talk"]),
+  ("The Debater", "Argues for sport and keeps score.", "I'll take the other side, just to see.", {0:35,1:55,2:30,3:20,4:35,5:10}, ["Competitive debating","Friendly argument","Live public debates"], ["Nonviolent Communication"]),
+  ("The Host", "Gathers people and keeps the talk flowing.", "My job is everyone else's good time.", {0:40,1:40,2:10,3:15,4:30,5:30}, ["Lively group discussion","Book clubs","Small talk"], ["Forums and comment threads"]),
+  ("The Listener", "Enjoys conversation mostly by hearing it.", "Three podcasts a day, two words at dinner.", {0:15,1:-10,2:60,3:10,4:10,5:15}, ["Long-form conversation podcasts","Radio call-ins"], ["Competitive debating"]),
+  ("The Online Regular", "Lives in threads, chats and Q&A.", "I've answered four hundred questions this year.", {0:0,1:-5,2:15,3:60,4:10,5:5}, ["Question-and-answer sites","Group chats","Writing long posts and blogs"], ["Public-speaking clubs"]),
+  ("The Bridge Builder", "Seeks out people unlike them.", "The best conversation I had this month was with someone who'd vote the other way.", {0:30,1:20,2:30,3:0,4:40,5:60}, ["Talking with people who disagree","Mediation and facilitation","Interfaith dialogue"], ["Arguing online"] if False else ["Forums and comment threads"]),
+ ])

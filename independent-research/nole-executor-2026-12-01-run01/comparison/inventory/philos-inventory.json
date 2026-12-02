@@ -1,0 +1,834 @@
+{
+  "skin": "philoscapades-inventory",
+  "name": "Philoscapades — interests",
+  "domain": "philosophy as something you read, discuss, practise and write",
+  "meter": "interest",
+  "about": "The interest layer of Philoscapades. The stance map asks which positions you hold; this layer asks what you enjoy doing with philosophy: which traditions you read, which subjects pull you in, whether you like discussing, listening, practising or writing it. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xphc51",
+      "name": "Reading",
+      "about": "Which texts you enjoy.",
+      "topics": [
+        {
+          "id": "xph5001",
+          "name": "Ancient Greek and Roman philosophy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading ancient Greek and Roman philosophers, such as Plato's dialogues or Aristotle?",
+          "research": {
+            "self": {
+              "reasons": "Plato's dialogues and Aristotle's works are the starting texts of most Western philosophy courses.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good translation or an introduction that opens the text."
+            }
+          }
+        },
+        {
+          "id": "xph5002",
+          "name": "Classical Chinese and Indian philosophy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading classical Chinese and Indian philosophy, such as the Analects, the Daodejing or Nagarjuna?",
+          "research": {
+            "self": {
+              "reasons": "The Analects of Confucius, the Daodejing and Indian texts such as Nagarjuna's Mulamadhyamakakarika are core works of their traditions.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good translation or an introduction that opens the text."
+            }
+          }
+        },
+        {
+          "id": "xph5003",
+          "name": "Early modern classics",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy early modern philosophers such as Descartes, Hume and Kant?",
+          "research": {
+            "self": {
+              "reasons": "Descartes' Meditations, Hume's Enquiries and Kant's Critique of Pure Reason anchor the early modern canon.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good translation or an introduction that opens the text."
+            }
+          }
+        },
+        {
+          "id": "xph5004",
+          "name": "Contemporary philosophy books",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy recent philosophy written for general readers?",
+          "research": {
+            "self": {
+              "reasons": "Living philosophers write for wide audiences, for example Peter Singer, Martha Nussbaum and Kwame Anthony Appiah.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good translation or an introduction that opens the text."
+            }
+          }
+        },
+        {
+          "id": "xph5005",
+          "name": "Reference reading",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy browsing philosophy reference works?",
+          "research": {
+            "self": {
+              "reasons": "The Stanford Encyclopedia of Philosophy is free online and written by specialists.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good translation or an introduction that opens the text."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xphc52",
+      "name": "Subjects that pull you in",
+      "about": "The parts of philosophy you return to.",
+      "topics": [
+        {
+          "id": "xph5006",
+          "name": "Moral puzzles",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy moral puzzles and thought experiments, such as the trolley problem?",
+          "research": {
+            "self": {
+              "reasons": "The trolley problem comes from Philippa Foot (1967) and Judith Jarvis Thomson, and is widely taught.",
+              "statistic": "No reliable statistic found.",
+              "move": "A puzzle or a book that reopens the subject."
+            }
+          }
+        },
+        {
+          "id": "xph5007",
+          "name": "Mind and consciousness",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy questions about the mind and consciousness?",
+          "research": {
+            "self": {
+              "reasons": "Philosophy of mind is a major field, with well-known works by Thomas Nagel, David Chalmers and Daniel Dennett.",
+              "statistic": "No reliable statistic found.",
+              "move": "A puzzle or a book that reopens the subject."
+            }
+          }
+        },
+        {
+          "id": "xph5008",
+          "name": "Political philosophy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political philosophy: justice, liberty and the state?",
+          "research": {
+            "self": {
+              "reasons": "Classic and modern texts run from Hobbes and Locke to John Rawls's A Theory of Justice (1971).",
+              "statistic": "No reliable statistic found.",
+              "move": "A puzzle or a book that reopens the subject."
+            }
+          }
+        },
+        {
+          "id": "xph5009",
+          "name": "Logic and paradoxes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy logic and paradoxes, such as Zeno's or the liar paradox?",
+          "research": {
+            "self": {
+              "reasons": "Paradoxes from Zeno and the liar sentence have driven work in logic for centuries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A puzzle or a book that reopens the subject."
+            }
+          }
+        },
+        {
+          "id": "xph5010",
+          "name": "Existentialism",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy existentialist writers such as Camus, Sartre and de Beauvoir?",
+          "research": {
+            "self": {
+              "reasons": "Camus' The Myth of Sisyphus and de Beauvoir's The Ethics of Ambiguity are widely read outside academia.",
+              "statistic": "No reliable statistic found.",
+              "move": "A puzzle or a book that reopens the subject."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xphc53",
+      "name": "Discussing",
+      "about": "Philosophy as conversation.",
+      "topics": [
+        {
+          "id": "xph5011",
+          "name": "Philosophy cafés",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy philosophy cafés and open discussion evenings?",
+          "research": {
+            "self": {
+              "reasons": "The café philo movement began with Marc Sautet in Paris in 1992 and has spread to many cities.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that welcomes newcomers and argues kindly."
+            }
+          }
+        },
+        {
+          "id": "xph5012",
+          "name": "Reading groups",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading a philosophy text slowly with a group?",
+          "research": {
+            "self": {
+              "reasons": "Reading groups are a standard format in universities and public libraries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that welcomes newcomers and argues kindly."
+            }
+          }
+        },
+        {
+          "id": "xph5013",
+          "name": "Online philosophy forums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy online philosophy discussion?",
+          "research": {
+            "self": {
+              "reasons": "Forums such as Reddit's r/askphilosophy have moderated answers from people with philosophy training.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that welcomes newcomers and argues kindly."
+            }
+          }
+        },
+        {
+          "id": "xph5014",
+          "name": "Socratic conversation with friends",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy questioning ideas back and forth with friends, in the Socratic style?",
+          "research": {
+            "self": {
+              "reasons": "Socratic questioning, as shown in Plato's dialogues, is a common teaching and conversation method.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that welcomes newcomers and argues kindly."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xphc54",
+      "name": "Listening and watching",
+      "about": "Philosophy through the ear and screen.",
+      "topics": [
+        {
+          "id": "xph5015",
+          "name": "Philosophy podcasts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy philosophy podcasts?",
+          "research": {
+            "self": {
+              "reasons": "Long-running podcasts include Philosophy Bites and Peter Adamson's History of Philosophy without any gaps.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host who explains clearly."
+            }
+          }
+        },
+        {
+          "id": "xph5016",
+          "name": "Online lecture courses",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy full philosophy lecture courses online?",
+          "research": {
+            "self": {
+              "reasons": "Open courses include Yale's 'Death' course by Shelly Kagan.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host who explains clearly."
+            }
+          }
+        },
+        {
+          "id": "xph5017",
+          "name": "Philosophy on screen",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy films and series built around philosophical ideas, such as The Good Place?",
+          "research": {
+            "self": {
+              "reasons": "The Good Place (2016–2020) built episodes around moral philosophy, with philosophers consulted.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host who explains clearly."
+            }
+          }
+        },
+        {
+          "id": "xph5018",
+          "name": "Talks and festivals",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy philosophy talks and festivals?",
+          "research": {
+            "self": {
+              "reasons": "Festivals such as HowTheLightGetsIn at Hay-on-Wye are built around philosophy debates.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host who explains clearly."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xphc55",
+      "name": "Practising",
+      "about": "Philosophy as a way of living.",
+      "topics": [
+        {
+          "id": "xph5019",
+          "name": "Stoic practice",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy Stoic exercises drawn from Marcus Aurelius, Epictetus or Seneca?",
+          "research": {
+            "self": {
+              "reasons": "Modern Stoicism runs an annual Stoic Week based on exercises from the ancient Stoics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A practice small enough to start this week."
+            }
+          }
+        },
+        {
+          "id": "xph5020",
+          "name": "Reflective journaling",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reflective writing about how to live?",
+          "research": {
+            "self": {
+              "reasons": "Marcus Aurelius' Meditations is a private notebook of this kind.",
+              "statistic": "No reliable statistic found.",
+              "move": "A practice small enough to start this week."
+            }
+          }
+        },
+        {
+          "id": "xph5021",
+          "name": "Contemplative practice",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy contemplative or meditative practice tied to philosophy?",
+          "research": {
+            "self": {
+              "reasons": "Buddhist, Stoic and Christian traditions all pair philosophy with contemplative exercises (Pierre Hadot calls these 'spiritual exercises').",
+              "statistic": "No reliable statistic found.",
+              "move": "A practice small enough to start this week."
+            }
+          }
+        },
+        {
+          "id": "xph5022",
+          "name": "Thought experiments for fun",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy inventing or playing with thought experiments?",
+          "research": {
+            "self": {
+              "reasons": "Thought experiments, from Plato's cave to Parfit's teleporter cases, are a standard philosophical tool.",
+              "statistic": "No reliable statistic found.",
+              "move": "A practice small enough to start this week."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xphc56",
+      "name": "Studying and writing",
+      "about": "Philosophy as work.",
+      "topics": [
+        {
+          "id": "xph5023",
+          "name": "Writing philosophy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy writing your own philosophical essays or posts?",
+          "research": {
+            "self": {
+              "reasons": "Essay writing is the main assessed form in philosophy teaching.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or deadline that gives structure."
+            }
+          }
+        },
+        {
+          "id": "xph5024",
+          "name": "Taking courses",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy taking philosophy courses, in person or online?",
+          "research": {
+            "self": {
+              "reasons": "Universities and open-course platforms offer philosophy courses to non-degree students.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or deadline that gives structure."
+            }
+          }
+        },
+        {
+          "id": "xph5025",
+          "name": "Philosophy with children",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy doing philosophy with children?",
+          "research": {
+            "self": {
+              "reasons": "Philosophy for Children (P4C), founded by Matthew Lipman, brings structured inquiry into classrooms.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or deadline that gives structure."
+            }
+          }
+        },
+        {
+          "id": "xph5026",
+          "name": "Teaching or tutoring",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy teaching or tutoring philosophy?",
+          "research": {
+            "self": {
+              "reasons": "Philosophy is taught in schools, universities and adult education.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or deadline that gives structure."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "philoscapades-inventory-1": {
+      "name": "The Classics Reader",
+      "count": 26,
+      "about": "Reads the canon in order and loves a good translation.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Classics Reader",
+        "archetype": "The Classics Reader",
+        "aboutMe": "Plato first, then everyone who argued with him.",
+        "ratings": {
+          "xph5001": 86,
+          "xph5002": 61,
+          "xph5003": 95,
+          "xph5004": 62,
+          "xph5005": 64,
+          "xph5006": 33,
+          "xph5007": 23,
+          "xph5008": 34,
+          "xph5009": 24,
+          "xph5010": 35,
+          "xph5011": 15,
+          "xph5012": 88,
+          "xph5013": 16,
+          "xph5014": 27,
+          "xph5015": 17,
+          "xph5016": 28,
+          "xph5017": -60,
+          "xph5018": 29,
+          "xph5019": 9,
+          "xph5020": 20,
+          "xph5021": 10,
+          "xph5022": 0,
+          "xph5023": 26,
+          "xph5024": 16,
+          "xph5025": 27,
+          "xph5026": 17
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-2": {
+      "name": "The Puzzle Lover",
+      "count": 26,
+      "about": "Comes for paradoxes and thought experiments.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Puzzle Lover",
+        "archetype": "The Puzzle Lover",
+        "aboutMe": "Give me a paradox before breakfast.",
+        "ratings": {
+          "xph5001": 26,
+          "xph5002": 16,
+          "xph5003": 27,
+          "xph5004": 17,
+          "xph5005": 28,
+          "xph5006": 87,
+          "xph5007": 64,
+          "xph5008": 67,
+          "xph5009": 93,
+          "xph5010": 69,
+          "xph5011": 20,
+          "xph5012": 31,
+          "xph5013": 21,
+          "xph5014": 32,
+          "xph5015": 12,
+          "xph5016": 23,
+          "xph5017": 13,
+          "xph5018": 24,
+          "xph5019": 24,
+          "xph5020": 35,
+          "xph5021": -41,
+          "xph5022": 90,
+          "xph5023": 16,
+          "xph5024": 27,
+          "xph5025": 17,
+          "xph5026": 28
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-3": {
+      "name": "The Café Talker",
+      "count": 26,
+      "about": "Loves philosophy best out loud.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Café Talker",
+        "archetype": "The Café Talker",
+        "aboutMe": "I think by talking.",
+        "ratings": {
+          "xph5001": 11,
+          "xph5002": 1,
+          "xph5003": 12,
+          "xph5004": 2,
+          "xph5005": -57,
+          "xph5006": 23,
+          "xph5007": 34,
+          "xph5008": 24,
+          "xph5009": 35,
+          "xph5010": 25,
+          "xph5011": 90,
+          "xph5012": 56,
+          "xph5013": 67,
+          "xph5014": 86,
+          "xph5015": 38,
+          "xph5016": 28,
+          "xph5017": 39,
+          "xph5018": 29,
+          "xph5019": 15,
+          "xph5020": 5,
+          "xph5021": -5,
+          "xph5022": 6,
+          "xph5023": 1,
+          "xph5024": 12,
+          "xph5025": 2,
+          "xph5026": 13
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-4": {
+      "name": "The Practical Stoic",
+      "count": 26,
+      "about": "Wants philosophy that changes how they live.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Practical Stoic",
+        "archetype": "The Practical Stoic",
+        "aboutMe": "Philosophy is what I do on a bad Monday.",
+        "ratings": {
+          "xph5001": 16,
+          "xph5002": 27,
+          "xph5003": 17,
+          "xph5004": 28,
+          "xph5005": 18,
+          "xph5006": 24,
+          "xph5007": 14,
+          "xph5008": 25,
+          "xph5009": -59,
+          "xph5010": 5,
+          "xph5011": 16,
+          "xph5012": 6,
+          "xph5013": 17,
+          "xph5014": 7,
+          "xph5015": 23,
+          "xph5016": 13,
+          "xph5017": 24,
+          "xph5018": 14,
+          "xph5019": 88,
+          "xph5020": 95,
+          "xph5021": 66,
+          "xph5022": 56,
+          "xph5023": 12,
+          "xph5024": 2,
+          "xph5025": 13,
+          "xph5026": 3
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-5": {
+      "name": "The Podcast Listener",
+      "count": 26,
+      "about": "Learns on walks and commutes.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Podcast Listener",
+        "archetype": "The Podcast Listener",
+        "aboutMe": "I've heard the whole history of philosophy, in order.",
+        "ratings": {
+          "xph5001": 6,
+          "xph5002": 17,
+          "xph5003": 7,
+          "xph5004": 18,
+          "xph5005": 8,
+          "xph5006": 29,
+          "xph5007": 19,
+          "xph5008": 30,
+          "xph5009": 20,
+          "xph5010": 31,
+          "xph5011": 6,
+          "xph5012": 17,
+          "xph5013": 7,
+          "xph5014": 18,
+          "xph5015": 93,
+          "xph5016": 85,
+          "xph5017": 59,
+          "xph5018": 70,
+          "xph5019": 10,
+          "xph5020": 0,
+          "xph5021": 11,
+          "xph5022": 1,
+          "xph5023": -58,
+          "xph5024": -18,
+          "xph5025": -7,
+          "xph5026": -17
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-6": {
+      "name": "The Teacher",
+      "count": 26,
+      "about": "Enjoys helping others think.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Teacher",
+        "archetype": "The Teacher",
+        "aboutMe": "The best question I heard this year came from a nine-year-old.",
+        "ratings": {
+          "xph5001": 32,
+          "xph5002": 22,
+          "xph5003": 33,
+          "xph5004": 23,
+          "xph5005": 34,
+          "xph5006": 24,
+          "xph5007": 35,
+          "xph5008": 25,
+          "xph5009": 15,
+          "xph5010": 26,
+          "xph5011": 21,
+          "xph5012": 32,
+          "xph5013": -43,
+          "xph5014": 33,
+          "xph5015": 3,
+          "xph5016": 14,
+          "xph5017": 4,
+          "xph5018": 15,
+          "xph5019": 10,
+          "xph5020": 21,
+          "xph5021": 11,
+          "xph5022": 22,
+          "xph5023": 92,
+          "xph5024": 63,
+          "xph5025": 87,
+          "xph5026": 94
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    },
+    "philoscapades-inventory-7": {
+      "name": "The World-Philosophy Reader",
+      "count": 26,
+      "about": "Reads across traditions.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The World-Philosophy Reader",
+        "archetype": "The World-Philosophy Reader",
+        "aboutMe": "The Daodejing and Hume sit on the same shelf.",
+        "ratings": {
+          "xph5001": 52,
+          "xph5002": 91,
+          "xph5003": 53,
+          "xph5004": 43,
+          "xph5005": 54,
+          "xph5006": 19,
+          "xph5007": 30,
+          "xph5008": -60,
+          "xph5009": 31,
+          "xph5010": 21,
+          "xph5011": 22,
+          "xph5012": 12,
+          "xph5013": 23,
+          "xph5014": 13,
+          "xph5015": 29,
+          "xph5016": 19,
+          "xph5017": 30,
+          "xph5018": 20,
+          "xph5019": 20,
+          "xph5020": 31,
+          "xph5021": 85,
+          "xph5022": 32,
+          "xph5023": 2,
+          "xph5024": 13,
+          "xph5025": 3,
+          "xph5026": 14
+        },
+        "skin": "philoscapades-inventory"
+      },
+      "skin": "philoscapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in philosophy."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in philosophy — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the philosophy activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in philosophy.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific philosophy activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in philosophy — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in philosophy.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific philosophy activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of philosophy activities from two or more selected profiles.",
+      "viewNavTip": "Plan philosophy activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real philosophy activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of philosophy activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

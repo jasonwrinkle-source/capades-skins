@@ -1,0 +1,769 @@
+{
+  "skin": "quantacapades-inventory",
+  "name": "Quantacapades — interests",
+  "domain": "theoretical physics as something you read, watch, try and visit",
+  "meter": "interest",
+  "about": "The interest layer of Quantacapades. Where the stance map asks what you think is true about physics, this layer asks what you enjoy doing with it: which books and lectures, which big subjects you follow, whether you work problems yourself, and where you go to see physics done. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xqac51",
+      "name": "Reading and learning",
+      "about": "How you take physics in.",
+      "topics": [
+        {
+          "id": "xqa5001",
+          "name": "Popular-science books",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy popular-science books on physics, such as Stephen Hawking's A Brief History of Time or Carlo Rovelli's Seven Brief Lessons on Physics?",
+          "research": {
+            "self": {
+              "reasons": "Popular physics books are a long-standing genre, from Hawking's A Brief History of Time (1988) to Rovelli's Seven Brief Lessons on Physics.",
+              "statistic": "No reliable statistic found.",
+              "move": "Finding a book, course or source pitched at the right level."
+            }
+          }
+        },
+        {
+          "id": "xqa5002",
+          "name": "Working through textbooks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy studying physics from textbooks or lecture notes, such as The Feynman Lectures on Physics?",
+          "research": {
+            "self": {
+              "reasons": "The Feynman Lectures on Physics are published free to read online by Caltech; Leonard Susskind's The Theoretical Minimum series is written for self-learners.",
+              "statistic": "No reliable statistic found.",
+              "move": "Finding a book, course or source pitched at the right level."
+            }
+          }
+        },
+        {
+          "id": "xqa5003",
+          "name": "Online lecture courses",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy watching full university lecture courses on physics online?",
+          "research": {
+            "self": {
+              "reasons": "Complete courses are freely available, for example MIT OpenCourseWare's quantum physics courses and Susskind's Stanford lectures.",
+              "statistic": "No reliable statistic found.",
+              "move": "Finding a book, course or source pitched at the right level."
+            }
+          }
+        },
+        {
+          "id": "xqa5004",
+          "name": "Reading research preprints",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading research papers or preprints, for example on arXiv?",
+          "research": {
+            "self": {
+              "reasons": "Most theoretical physics appears first on arXiv (sections such as hep-th, gr-qc and quant-ph), which anyone can read.",
+              "statistic": "No reliable statistic found.",
+              "move": "Finding a book, course or source pitched at the right level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xqac52",
+      "name": "Big subjects you follow",
+      "about": "The parts of physics you keep coming back to.",
+      "topics": [
+        {
+          "id": "xqa5005",
+          "name": "Black holes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following black-hole physics?",
+          "research": {
+            "self": {
+              "reasons": "The Event Horizon Telescope published the first image of a black hole's shadow (M87*) in 2019 and of Sagittarius A* in 2022.",
+              "statistic": "No reliable statistic found.",
+              "move": "A striking new result or a good explainer in that area."
+            }
+          }
+        },
+        {
+          "id": "xqa5006",
+          "name": "Quantum foundations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading about what quantum mechanics means: measurement, entanglement and interpretations?",
+          "research": {
+            "self": {
+              "reasons": "Interpretations of quantum mechanics are a live research field and a popular-science staple; the 2022 Nobel Prize in Physics went to experiments on entanglement.",
+              "statistic": "No reliable statistic found.",
+              "move": "A striking new result or a good explainer in that area."
+            }
+          }
+        },
+        {
+          "id": "xqa5007",
+          "name": "Cosmology and the early universe",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following cosmology: the Big Bang, the cosmic microwave background, dark matter and dark energy?",
+          "research": {
+            "self": {
+              "reasons": "Missions such as ESA's Planck mapped the cosmic microwave background; dark matter and dark energy remain open problems.",
+              "statistic": "No reliable statistic found.",
+              "move": "A striking new result or a good explainer in that area."
+            }
+          }
+        },
+        {
+          "id": "xqa5008",
+          "name": "Particles and the Standard Model",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following particle physics and the Standard Model?",
+          "research": {
+            "self": {
+              "reasons": "The Higgs boson was discovered at CERN's Large Hadron Collider in 2012.",
+              "statistic": "No reliable statistic found.",
+              "move": "A striking new result or a good explainer in that area."
+            }
+          }
+        },
+        {
+          "id": "xqa5009",
+          "name": "Gravitational waves",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following gravitational-wave astronomy?",
+          "research": {
+            "self": {
+              "reasons": "LIGO made the first direct detection of gravitational waves in 2015, announced in 2016.",
+              "statistic": "No reliable statistic found.",
+              "move": "A striking new result or a good explainer in that area."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xqac53",
+      "name": "Doing it yourself",
+      "about": "Physics with a pencil or a keyboard.",
+      "topics": [
+        {
+          "id": "xqa5010",
+          "name": "Solving problems",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy working physics problems for their own sake?",
+          "research": {
+            "self": {
+              "reasons": "Problem-solving is the core of physics training; textbooks and sites such as Physics Stack Exchange are built around problems.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem at the right difficulty, or a tool that makes it easy to start."
+            }
+          }
+        },
+        {
+          "id": "xqa5011",
+          "name": "Derivations by hand",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy working through a derivation step by step on paper?",
+          "research": {
+            "self": {
+              "reasons": "Following and redoing derivations is how most theory courses and texts teach.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem at the right difficulty, or a tool that makes it easy to start."
+            }
+          }
+        },
+        {
+          "id": "xqa5012",
+          "name": "Coding simulations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy writing small programs to simulate physical systems?",
+          "research": {
+            "self": {
+              "reasons": "Free tools such as Python with NumPy and the QuTiP quantum toolbox let anyone simulate simple systems.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem at the right difficulty, or a tool that makes it easy to start."
+            }
+          }
+        },
+        {
+          "id": "xqa5013",
+          "name": "Trying quantum computers",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy running small programs on real or simulated quantum computers?",
+          "research": {
+            "self": {
+              "reasons": "IBM offers cloud access to quantum processors, and open-source toolkits such as Qiskit include simulators.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem at the right difficulty, or a tool that makes it easy to start."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xqac54",
+      "name": "Talking and watching",
+      "about": "Physics as conversation and show.",
+      "topics": [
+        {
+          "id": "xqa5014",
+          "name": "Physics videos and podcasts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy physics YouTube channels and podcasts?",
+          "research": {
+            "self": {
+              "reasons": "Long-running examples include PBS Space Time and Sean Carroll's Mindscape podcast.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host or community that explains well and argues fairly."
+            }
+          }
+        },
+        {
+          "id": "xqa5015",
+          "name": "Public lectures",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy going to or streaming public physics lectures?",
+          "research": {
+            "self": {
+              "reasons": "Institutions such as the Royal Institution and the Perimeter Institute run public lecture series, many streamed free.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host or community that explains well and argues fairly."
+            }
+          }
+        },
+        {
+          "id": "xqa5016",
+          "name": "Online physics forums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy asking and answering physics questions online?",
+          "research": {
+            "self": {
+              "reasons": "Physics Stack Exchange and Physics Forums are long-standing question-and-answer communities.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host or community that explains well and argues fairly."
+            }
+          }
+        },
+        {
+          "id": "xqa5017",
+          "name": "Arguing about physics with friends",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy debating physics ideas, such as interpretations or the multiverse, with friends?",
+          "research": {
+            "self": {
+              "reasons": "Interpretation and multiverse debates are common outside the profession as well as within it.",
+              "statistic": "No reliable statistic found.",
+              "move": "A host or community that explains well and argues fairly."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xqac55",
+      "name": "Places and events",
+      "about": "Seeing physics done.",
+      "topics": [
+        {
+          "id": "xqa5018",
+          "name": "Lab and observatory visits",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting physics labs and observatories?",
+          "research": {
+            "self": {
+              "reasons": "CERN runs free visits for the public, and many observatories hold public nights.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby, or an open day announced in time."
+            }
+          }
+        },
+        {
+          "id": "xqa5019",
+          "name": "Science museums and planetariums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science museums and planetarium shows?",
+          "research": {
+            "self": {
+              "reasons": "Most large cities have a science museum or planetarium with physics and astronomy galleries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby, or an open day announced in time."
+            }
+          }
+        },
+        {
+          "id": "xqa5020",
+          "name": "Science festivals",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science festivals and physics fairs?",
+          "research": {
+            "self": {
+              "reasons": "Science festivals are held in many cities, often with physics talks and demonstrations.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby, or an open day announced in time."
+            }
+          }
+        },
+        {
+          "id": "xqa5021",
+          "name": "Citizen science",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy contributing to physics or astronomy projects as a volunteer?",
+          "research": {
+            "self": {
+              "reasons": "Zooniverse hosts volunteer astronomy and physics projects, and Einstein@Home uses volunteers' computers to search gravitational-wave and radio data.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby, or an open day announced in time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xqac56",
+      "name": "History and culture",
+      "about": "Physics as story and art.",
+      "topics": [
+        {
+          "id": "xqa5022",
+          "name": "Physicists' biographies",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy biographies of physicists?",
+          "research": {
+            "self": {
+              "reasons": "Well-known examples include James Gleick's Genius (Feynman) and Walter Isaacson's Einstein.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good biography, film or history that is accurate."
+            }
+          }
+        },
+        {
+          "id": "xqa5023",
+          "name": "Physics in fiction and film",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy films and novels built on real physics?",
+          "research": {
+            "self": {
+              "reasons": "Interstellar (2014) had physicist Kip Thorne as a scientific consultant and executive producer.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good biography, film or history that is accurate."
+            }
+          }
+        },
+        {
+          "id": "xqa5024",
+          "name": "History of quantum theory",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy the history of how quantum theory and relativity were developed?",
+          "research": {
+            "self": {
+              "reasons": "The 1927 Solvay Conference, where Bohr and Einstein debated quantum mechanics, is a standard episode in physics history.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good biography, film or history that is accurate."
+            }
+          }
+        },
+        {
+          "id": "xqa5025",
+          "name": "The beauty of equations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy physics for the elegance of its mathematics?",
+          "research": {
+            "self": {
+              "reasons": "Many physicists, from Dirac onwards, have written about mathematical beauty as a motive in physics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A good biography, film or history that is accurate."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "quantacapades-inventory-1": {
+      "name": "The Armchair Cosmologist",
+      "count": 25,
+      "about": "Reads every popular book and follows black holes and the Big Bang; rarely picks up a pencil.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Armchair Cosmologist",
+        "archetype": "The Armchair Cosmologist",
+        "aboutMe": "Give me a good book on the early universe and a quiet evening.",
+        "ratings": {
+          "xqa5001": 95,
+          "xqa5002": 51,
+          "xqa5003": 62,
+          "xqa5004": 63,
+          "xqa5005": 85,
+          "xqa5006": 58,
+          "xqa5007": 95,
+          "xqa5008": 59,
+          "xqa5009": 68,
+          "xqa5010": -15,
+          "xqa5011": -59,
+          "xqa5012": -14,
+          "xqa5013": -24,
+          "xqa5014": 37,
+          "xqa5015": 27,
+          "xqa5016": 38,
+          "xqa5017": 28,
+          "xqa5018": 34,
+          "xqa5019": 24,
+          "xqa5020": 35,
+          "xqa5021": 25,
+          "xqa5022": 25,
+          "xqa5023": 36,
+          "xqa5024": 26,
+          "xqa5025": 37
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    },
+    "quantacapades-inventory-2": {
+      "name": "The Problem Solver",
+      "count": 25,
+      "about": "Learns physics by doing it: textbooks, problem sets and derivations.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Problem Solver",
+        "archetype": "The Problem Solver",
+        "aboutMe": "If I can't derive it, I don't understand it yet.",
+        "ratings": {
+          "xqa5001": 51,
+          "xqa5002": 88,
+          "xqa5003": 52,
+          "xqa5004": 42,
+          "xqa5005": 28,
+          "xqa5006": 18,
+          "xqa5007": 29,
+          "xqa5008": 19,
+          "xqa5009": 30,
+          "xqa5010": 90,
+          "xqa5011": 93,
+          "xqa5012": 61,
+          "xqa5013": 51,
+          "xqa5014": 12,
+          "xqa5015": 2,
+          "xqa5016": 13,
+          "xqa5017": 3,
+          "xqa5018": 4,
+          "xqa5019": -6,
+          "xqa5020": 5,
+          "xqa5021": -5,
+          "xqa5022": 11,
+          "xqa5023": -46,
+          "xqa5024": 12,
+          "xqa5025": 2
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    },
+    "quantacapades-inventory-3": {
+      "name": "The Code Tinkerer",
+      "count": 25,
+      "about": "Simulates things and tries cloud quantum computers.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Code Tinkerer",
+        "archetype": "The Code Tinkerer",
+        "aboutMe": "I'd rather run it than read about it.",
+        "ratings": {
+          "xqa5001": 16,
+          "xqa5002": 6,
+          "xqa5003": 17,
+          "xqa5004": 7,
+          "xqa5005": 23,
+          "xqa5006": 13,
+          "xqa5007": 24,
+          "xqa5008": 14,
+          "xqa5009": 25,
+          "xqa5010": 50,
+          "xqa5011": 61,
+          "xqa5012": 92,
+          "xqa5013": 87,
+          "xqa5014": 17,
+          "xqa5015": 28,
+          "xqa5016": 18,
+          "xqa5017": 29,
+          "xqa5018": 4,
+          "xqa5019": 15,
+          "xqa5020": 5,
+          "xqa5021": -5,
+          "xqa5022": -42,
+          "xqa5023": -19,
+          "xqa5024": -8,
+          "xqa5025": -18
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    },
+    "quantacapades-inventory-4": {
+      "name": "The Foundations Debater",
+      "count": 25,
+      "about": "Loves the meaning of quantum mechanics and arguing it out.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Foundations Debater",
+        "archetype": "The Foundations Debater",
+        "aboutMe": "Ask me what a wavefunction is and clear your afternoon.",
+        "ratings": {
+          "xqa5001": 31,
+          "xqa5002": 42,
+          "xqa5003": 32,
+          "xqa5004": 43,
+          "xqa5005": 38,
+          "xqa5006": 93,
+          "xqa5007": 39,
+          "xqa5008": 50,
+          "xqa5009": 40,
+          "xqa5010": 0,
+          "xqa5011": 11,
+          "xqa5012": 1,
+          "xqa5013": 12,
+          "xqa5014": 63,
+          "xqa5015": 64,
+          "xqa5016": 65,
+          "xqa5017": 86,
+          "xqa5018": -6,
+          "xqa5019": 5,
+          "xqa5020": -57,
+          "xqa5021": 6,
+          "xqa5022": 26,
+          "xqa5023": 37,
+          "xqa5024": 88,
+          "xqa5025": 38
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    },
+    "quantacapades-inventory-5": {
+      "name": "The Day-Tripper",
+      "count": 25,
+      "about": "Enjoys physics as an outing: museums, open days, festivals.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Day-Tripper",
+        "archetype": "The Day-Tripper",
+        "aboutMe": "Show me the collider.",
+        "ratings": {
+          "xqa5001": -4,
+          "xqa5002": 7,
+          "xqa5003": -3,
+          "xqa5004": -45,
+          "xqa5005": 18,
+          "xqa5006": 29,
+          "xqa5007": 19,
+          "xqa5008": 30,
+          "xqa5009": 20,
+          "xqa5010": -24,
+          "xqa5011": -34,
+          "xqa5012": -23,
+          "xqa5013": -33,
+          "xqa5014": 33,
+          "xqa5015": 23,
+          "xqa5016": 34,
+          "xqa5017": 24,
+          "xqa5018": 89,
+          "xqa5019": 95,
+          "xqa5020": 69,
+          "xqa5021": 61,
+          "xqa5022": 11,
+          "xqa5023": 22,
+          "xqa5024": 12,
+          "xqa5025": 23
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    },
+    "quantacapades-inventory-6": {
+      "name": "The History Buff",
+      "count": 25,
+      "about": "Comes to physics through the people and the century that made it.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The History Buff",
+        "archetype": "The History Buff",
+        "aboutMe": "The Solvay photo is on my wall.",
+        "ratings": {
+          "xqa5001": 37,
+          "xqa5002": 27,
+          "xqa5003": 38,
+          "xqa5004": 28,
+          "xqa5005": 24,
+          "xqa5006": 14,
+          "xqa5007": 25,
+          "xqa5008": 15,
+          "xqa5009": 5,
+          "xqa5010": -14,
+          "xqa5011": -24,
+          "xqa5012": -58,
+          "xqa5013": -23,
+          "xqa5014": 18,
+          "xqa5015": 8,
+          "xqa5016": 19,
+          "xqa5017": 9,
+          "xqa5018": 25,
+          "xqa5019": 15,
+          "xqa5020": 26,
+          "xqa5021": 16,
+          "xqa5022": 86,
+          "xqa5023": 57,
+          "xqa5024": 88,
+          "xqa5025": 86
+        },
+        "skin": "quantacapades-inventory"
+      },
+      "skin": "quantacapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in theoretical physics."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in theoretical physics — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the physics activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in theoretical physics.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific physics activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in theoretical physics — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in theoretical physics.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific physics activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of physics activities from two or more selected profiles.",
+      "viewNavTip": "Plan physics activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real physics activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of physics activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}
