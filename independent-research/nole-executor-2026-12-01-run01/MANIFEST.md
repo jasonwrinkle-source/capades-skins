@@ -10,11 +10,11 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 | experi | `da15f36` | retrofit in progress (other worker) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/experi-comparison.md), [synthesis](comparison/experi-synthesis.md) |
 | simul | `da15f36` | none | blind (baseline exposure only) | done, batch 1: [comparison](comparison/simul-comparison.md), [synthesis](comparison/simul-synthesis.md) |
 | matter | `da15f36` | none | blind (baseline exposure only) | done, batch 1: [comparison](comparison/matter-comparison.md), [synthesis](comparison/matter-synthesis.md) |
-| praxi | `da15f36` | none | blind (baseline exposure only) | pending |
-| bio | `da15f36` | 15df8bc | blind (baseline exposure only) | pending |
-| aesth | `da15f36` | none | blind (baseline exposure only) | pending |
-| lingua | `da15f36` | none | blind (baseline exposure only) | pending |
-| nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind | pending |
+| praxi | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/praxi-comparison.md), [synthesis](comparison/praxi-synthesis.md) |
+| bio | `da15f36` | 15df8bc | blind (baseline exposure only) | done, batch 2: [comparison](comparison/bio-comparison.md), [synthesis](comparison/bio-synthesis.md) |
+| aesth | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/aesth-comparison.md), [synthesis](comparison/aesth-synthesis.md) |
+| lingua | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/lingua-comparison.md), [synthesis](comparison/lingua-synthesis.md) |
+| nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind | done, batch 2: [comparison](comparison/nous-comparison.md), [synthesis](comparison/nous-synthesis.md) |
 | philos | `da15f36` | none | blind (baseline exposure only) | pending |
 | dharma | `da15f36` | 810c450, 15df8bc | blind (baseline exposure only) | pending |
 | fores | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
