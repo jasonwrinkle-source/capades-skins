@@ -261,3 +261,15 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - 40 of 110 poles carry the 'no published key text' marker (civility as a duty, calling out, 'don't feed the trolls'); they are widely held but argued in essays and advice rather than codes or studies. 73 poles have no statistic.
 127. **Anglophone bias.**
     - Five of six institutions are UK or US; non-Western rhetorical traditions (Confucian, nyāya, African oratory) are absent. Listed in §5 as a real gap.
+
+
+## Added after Meta-Indaba
+
+128. **Meta-Indaba was built after two exposures to the app's framing.**
+    - The Flex docs call the Indaba 'a meeting to talk and reach consensus' and 'not a debate'; an inbox entry revealed that production Meta-Indaba's 'Shared possibilities' cluster is reframed onto the Foundation's 'cultivation of shared possibilities'. Guard: no 'shared possibilities' topic, category or pole; majority by default, no blocks, 'it breeds groupthink', 'no agreement can be legitimate' and 'too many meetings' are held at 76–84. Residual risk: emphasis on consensus questions follows the registry line and may also reflect the exposures.
+129. **The COP21 indaba rests on reported text.**
+    - ENB and Reuters blocked direct fetch; their passages were read from search-index text, saved by hand and marked as reported. The Reuters line on who sits at an indaba is a delegate's reported paraphrase, not a rule text.
+130. **Traditions are thin on primary text.**
+    - No fetchable primary text on lekgotla procedure was found, and the Makwanyane judgment (ubuntu) was blocked. Ubuntu rests on the 1993 postamble and Metz 2007; the Traditional Council Elder and South African Reconciliation Veteran are types, not spokespeople.
+131. **Most poles have no statistic.**
+    - 75 of 87 poles have no reliable statistic and 32 have no published key text; meeting norms are written as rules and guides more than measured.

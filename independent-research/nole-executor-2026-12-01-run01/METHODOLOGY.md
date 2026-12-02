@@ -214,3 +214,13 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Archetypes.** 30, six institutional (BBC standards, IFCN fact-checker, university free-expression office, DfE, debate commission, Senedd standards). One central holder per topic; cap 3 (1 at 3). Openness derived as in Sage.
 - **Evidence.** 17 fetched official and organisation texts and 25 statistics, 69 quoted spans string-checked (`discourse-work/quotecheck.py`, 0 misses). 48 registry works verified online. 73 of 110 poles have no statistic; 40 have no key text.
 - **Template tension.** The guide's Scribe rule bans 'debate' from scribe/sceneSetter text; for a skin about argument this is a constraint, recorded in §5 and audit 125.
+
+
+## Meta-Indaba notes
+
+- **Stance skin** (advocacy/receptivity, openness in `research/metaindaba-openness.csv`; meter *conviction*; scribe "discussion"). Activity mode was considered (meeting is a practice) but the disputes are about how meetings should work, so stance fits.
+- **Scope:** registry 'The Indaba itself — disagreement, consensus, and the practice of meeting', in seven areas: Consensus, Consent or Majority (6); Facilitation and Process (6); Who Gets a Seat (6); Dissent and the Minority (6); Traditions of Meeting (6); Conflict and Mediation (5); How Meetings End (6). 41 topics (36 sliders, 5 triangles).
+- **Boundaries.** Discourse keeps argument, rhetoric, debate formats, deliberative polls as opinion tools and cross-party dialogue; Praxi keeps voting methods; Polis keeps law; Philos keeps social-contract theory; Flex keeps how the app runs its Indaba.
+- **Archetypes.** 26, six institutional (COP presidency official, WTO council chair, IETF working-group chair, Quaker yearly meeting clerk, IPCC plenary officer, Future Generations Commission officer). One central holder per topic; cap 3 (6 at 3). Openness derived as in Sage and Discourse.
+- **Evidence.** 14 official, organisation and report texts and 10 statistics, 39 quoted spans string-checked (`metaindaba-work/quotecheck.py`, 0 misses). 31 registry works verified online. 75 of 87 poles have no statistic; 32 have no key text.
+- **Framing guard.** Two earlier exposures (app's Indaba wording; production 'Shared possibilities' reframing) were recorded and not built around.

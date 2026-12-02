@@ -173,3 +173,14 @@ The registry has 29 Key-results works (19 articles, 10 books), all verified by C
 - **Organisations (labelled claims):** ifcncodeofprinciples.poynter.org; fire.org (two lists; neutrality list via WebFetch); braverangels.org; deliberation.stanford.edu; speechanddebate.org; 2028tracker.com (absence of a 2028 sponsor only).
 - **Blocked:** Project Gutenberg (maintenance), Ofcom (bot check), apnews.com (bot check).
 - **Registry:** 48 works (35 Crossref articles, 13 Open Library books), all machine-verified; 4 drafted DOIs/years corrected from Crossref before use; 1 unused book removed. Abstracts from Crossref and OpenAlex (23); 6 works verified at metadata level only. 69 quoted spans string-checked, 0 misses.
+
+
+## Meta-Indaba (metaindabacapades), 2026-12-02
+
+- Built blind to all existing skin content, under the same rules. Opened only my own run files (tools; Discourse skin files for format; my notes 00–03), the registry line for Meta-Indaba (from my notes) and the open web. The prior run independent-research/meta-indaba-2026-11-30 was not opened. Commit author read with `git log --author=Nole -1` only.
+- **Two earlier exposures, carried:** (1) the FlexCapades docs pages read before this build define the app's Indaba as 'a meeting to talk and reach consensus' and 'not a debate'; (2) an inbox entry seen earlier in the run revealed that production Meta-Indaba reframes its 'Shared possibilities' cluster onto the Foundation's 'cultivation of shared possibilities'. Neither framing was built around: no topic, category or pole uses 'shared possibilities', and consensus-sceptical poles have central or strong holders. Recorded in §1, §5 and INDEPENDENT-AUDIT 128.
+- **Rule texts and public bodies (fetched):** qfp.quaker.org.uk (Quaker Faith & Practice ch. 3); rfc-editor.org (RFC 7282); wto.org (Marrakesh Agreement Art. IX note); ipcc.ch (Principles Governing IPCC Work, PDF); gov.za (1993 interim Constitution, postamble); legislation.gov.uk (Well-being of Future Generations (Wales) Act 2015 s.5); futuregenerations.wales; jofreeman.com (Freeman essay).
+- **Organisations (labelled claims):** sociocracyforall.org; seedsforchange.org.uk; chathamhouse.org (via WebFetch).
+- **Search-index text only (marked as reported):** enb.iisd.org (COP21 summary, indabas) and reuters.com (11 Dec 2015, indaba explained); direct fetch blocked.
+- **Blocked or unavailable:** saflii.org (Makwanyane), the UN Guidance for Effective Mediation PDF, the Lambeth Conference indaba document, the COP15 decision PDF, the Irish Citizens' Assembly page (404).
+- **Registry:** 31 works (17 Crossref articles, 14 Open Library books), all machine-verified; 4 drafted DOIs corrected or replaced from Crossref; 2 drafted works with no DOI match dropped; 1 unused article removed. Abstracts from Crossref and OpenAlex (13 used); 4 articles verified at metadata level only. 39 quoted spans string-checked, 0 misses.

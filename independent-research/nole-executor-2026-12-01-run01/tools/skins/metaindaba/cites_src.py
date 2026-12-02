@@ -1,0 +1,37 @@
+# Meta-Indaba registry (Nole/Grok Bot run, 2026-12-02). A: (author, year, title, doi); B: (author, year, title) books
+A={
+"nemeth2001":("Nemeth",2001,"Devil's advocate versus authentic dissent: stimulating quantity and quality","10.1002/ejsp.58"),
+"nemeth1986":("Nemeth",1986,"Differential contributions of majority and minority influence","10.1037/0033-295X.93.1.23"),
+"edmondson1999":("Edmondson",1999,"Psychological Safety and Learning Behavior in Work Teams","10.2307/2666999"),
+"stasser1985":("Stasser",1985,"Pooling of unshared information in group decision making: Biased information sampling during discussion","10.1037/0022-3514.48.6.1467"),
+"woolley2010":("Woolley",2010,"Evidence for a Collective Intelligence Factor in the Performance of Human Groups","10.1126/science.1193147"),
+"karpowitz2012":("Karpowitz",2012,"Gender Inequality in Deliberative Participation","10.1017/S0003055412000329"),
+"kerr2004":("Kerr",2004,"Group Performance and Decision Making","10.1146/annurev.psych.55.090902.142009"),
+"luong2005":("Luong",2005,"Meetings and More Meetings: The Relationship Between Meeting Load and the Daily Well-Being of Employees","10.1037/1089-2699.9.1.58"),
+"dryzek2006":("Dryzek",2006,"Reconciling Pluralism and Consensus as Political Ideals","10.1111/j.1540-5907.2006.00206.x"),
+"mansbridge2010":("Mansbridge",2010,"The Place of Self-Interest and the Role of Power in Deliberative Democracy","10.1111/j.1467-9760.2009.00344.x"),
+"metz2007":("Metz",2007,"Toward an African Moral Theory","10.1111/j.1467-9760.2007.00280.x"),
+"asch1956":("Asch",1956,"Studies of independence and conformity: I. A minority of one against a unanimous majority","10.1037/h0093718"),
+"schweiger1986":("Schweiger",1986,"Group Approaches for Improving Strategic Decision Making: A Comparative Analysis of Dialectical Inquiry, Devil's Advocacy, and Consensus","10.2307/255859"),
+"strang2013":("Strang",2013,"Restorative Justice Conferencing (RJC) Using Face-to-Face Meetings of Offenders and Victims: Effects on Offender Recidivism and Victim Satisfaction","10.4073/csr.2013.12"),
+"rogelberg2006":("Rogelberg",2006,"\"Not another meeting!\" Are meeting time demands related to employee well-being?","10.1037/0021-9010.91.1.83"),
+"kew2008":("Kew",2008,"Civil Society and Peace Negotiations: Confronting Exclusion","10.1163/138234008x297896"),
+"zartman2001":("Zartman",2001,"The Timing of Peace Initiatives: Hurting Stalemates and Ripe Moments","10.1080/14718800108405087"),
+}
+B={
+"janis1982":("Janis",1982,"Groupthink"),
+"mansbridge1980":("Mansbridge",1980,"Beyond Adversary Democracy"),
+"polletta2002":("Polletta",2002,"Freedom Is an Endless Meeting"),
+"fisher1981":("Fisher",1981,"Getting to Yes"),
+"sheeran1983":("Sheeran",1983,"Beyond Majority Rule"),
+"kaner2014":("Kaner",2014,"Facilitator's Guide to Participatory Decision-Making"),
+"endenburg1998":("Endenburg",1998,"Sociocracy"),
+"laloux2014":("Laloux",2014,"Reinventing Organizations"),
+"sunstein2015":("Sunstein",2015,"Wiser"),
+"moore2014":("Moore",2014,"The Mediation Process"),
+"tutu1999":("Tutu",1999,"No Future Without Forgiveness"),
+"robertson2015":("Robertson",2015,"Holacracy"),
+"susskind1987":("Susskind",1987,"Breaking the Impasse"),
+"zehr2002":("Zehr",2002,"The Little Book of Restorative Justice"),
+}
+DISPLAY={}
