@@ -287,3 +287,17 @@ Domain-level critique: chemistry's live disputes are split between philosophy-of
     - No give/receive format is defined in the builder, the validator or the three guides, so no shape was guessed. A proposed shape is in FIXES-2026-12-02.md, pending the owner's ruling.
 136. **Stale boundary notes.**
     - Sage, Voca, Philos, Dharma and Tech §1 boundary notes still name Nous topics that the redo dropped. They were left unedited (FIXES-2026-12-02.md).
+
+
+## Added after Flex
+
+137. **Flex is not fully blind, and says so.**
+    - Built last under the owner's order allowing everything except the Flex skin files. The app's docs were read and shaped the topic list; the earlier commit-subject incident (118) exposed one production topic. Recorded in §1, §5 and PROVENANCE. No production Flex JSON, samples, bibliography or earlier Flex reconstruction was opened; no repo-wide search was run. Overlap with production Flex on documented features should be expected and would not show independent convergence.
+138. **Circle Minus left out on purpose.**
+    - To avoid echoing the exposed production topic, the skin has no topic on how the app presents disagreement between profiles. This is a known coverage gap.
+139. **Sensitive topics are not all two-sided in published text.**
+    - Of 10 sensitive topics, 5 quote both sides in their own words; on the other 5 one side has no published text this run could find (marked). The intimacy-coordinator carry rests on an actor's reported remarks (Variety, 2022) as the only published wording against required coordinators.
+140. **The app's own docs are quoted as claims.**
+    - 13 short passages from the docs are used as key results for the app's current choices, labelled as the app's claims. They are not evidence that those choices are right.
+141. **Commission text not read by this worker.**
+    - The commission file listed in the brief was not present in the attachments folder; work followed notes/03 and the parent's brief.

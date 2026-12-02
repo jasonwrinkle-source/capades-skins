@@ -232,3 +232,13 @@ Stance skins are unaffected. All 14 earlier skins were rebuilt with 0 FAIL, and 
 - **Nous redo (directed correction):** 30 Levin-centred topics plus 14 classic topics kept verbatim. The archetype matrix gives 0 with openness 50 to unlisted archetypes, where the blind version used non-zero defaults. Citations come from a registry verified by script, as in Sex and Sage.
 - **Sex positions category (directed correction):** 6 non-explicit topics on attitudes and preferences. No pole describes an act.
 - **Give/receive:** not implemented. No format is defined in the guides or the tools (FIXES-2026-12-02.md, proposal A).
+
+
+## Flex notes
+
+- **Stance skin** (advocacy/receptivity, openness in `research/flex-openness.csv`; meter *conviction*; scribe "discussion"). Activity mode was considered (using an app is a practice) but the disputes are about product decisions, so stance fits.
+- **Not fully blind, by owner order.** Built after reading the app's docs; every documented feature appears as one pole, and the opposite pole is held at 56+ by a named archetype, so the map does not assume the app's current choices are right.
+- **Topic design.** 46 topics in 7 categories: first run, rating design, comparison, AI writing, privacy and data, adult content and care, building/money/growth. Circle Minus / Indaba presentation was left out to avoid echoing the exposed production topic.
+- **Carry-over.** Sex's unheld *Leave it to the cast* became *Leave it to the people involved* (§3.37), held 86 by The Experienced Scene Player.
+- **Evidence.** 39 official, organisation, app-doc and report texts and 19 statistics; 69 quoted spans string-checked (`flex-work/quotecheck.py`, 0 misses). 40 registry works verified online (one book by hand). 77 of 102 poles have no statistic; 26 have no key text. No figure about the app itself was used.
+- **Boundaries.** Tech keeps platform, AI and privacy law in general; Sage keeps model behaviour; Sex keeps sexuality as subject; Discourse and Meta-Indaba keep dialogue and meeting practice; Praxi keeps statistics as method.

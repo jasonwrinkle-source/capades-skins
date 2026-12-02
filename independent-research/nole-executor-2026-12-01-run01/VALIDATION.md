@@ -730,3 +730,35 @@ All 22 skins this pass rebuilt were validated with the updated `tools/validate.p
 - **Nous (redone):** 44 topics, 24 archetypes (4 institutional), 22 PASS. Central spread 7×3, 9×2, 5×1, 3×0; 0 unheld; 0 null.
 - **Sex (positions added):** 47 topics, 25 archetypes, 22 PASS. Cap 3 holds; 1 unheld pole, unchanged (*Leave it to the cast*, named in §5).
 - **Tie-rule changes:** 37 intensity values across 8 skins (FIXES-2026-12-02.md).
+
+
+## flex
+
+```
+PASS top-level keys only allowed  []
+PASS meter is one word  conviction
+PASS topic count 40-110  46
+PASS required topic fields  
+PASS 2-4 poles & widget matches  {'slider': 37, 'triangle': 8, 'switchbox': 1}
+PASS unique topic ids / names  
+PASS category names distinct from topic names  
+PASS no category over 8 direct topics without subcategories  
+PASS every source -> existing §3 section  
+PASS archetypes >= 6  30
+PASS ratings complete; count=len; receptivity exact-fraction; intensity signed-max (tie -> first-declared pole); emblems parse  3060 receptivity + 2760 intensity values recomputed; float would differ on 0; violations=[]
+PASS negative advocacy values present (sign preserved verbatim by builder)  177
+PASS §2 covers every topic  
+PASS §3 every topic & pole: >=2 reasons, stat or explicit none, move sentence  []
+PASS §3 Key results line on every pole (key_results skins)  []
+PASS §4 covers every archetype  
+PASS six sections in order  
+PASS research size 13 KB .. 5 MB (owner override)  88473 bytes
+PASS unheld poles (no archetype >=56) all named in §5  0 unheld: []; not named: []
+PASS scribe asks reasons/stats, attribution, meeting points, gaps, open question  
+PASS scribe/sceneSetter avoid debate/dialectic/winner  
+PASS filenames exact  
+```
+
+Stance skin: advocacy/receptivity shape with openness in `research/flex-openness.csv` (1,380 rows); scribe and sceneSetter are "discussion". Scope: guide registry entry 'The Flexcapades app itself (features, flows, growth)'. Central-holder spread: max 3 (7 at 3, 6 at 2, 14 at 1, 3 at 0); 0 null; 0 unheld (Sex's *Leave it to the cast* carried as *Leave it to the people involved*, §3.37, held 86). Guide §7 checklist for Flex: clean room **NOT fully blind** by owner order (app docs read; commit-subject incident; audit 117–119, 137); no Flex skin file opened; valid JSON PASS; 46 topics, 37 sliders / 8 triangles / 1 switchbox; 30×46 ratings; exact fractions PASS; built with the current tools (tie → first-declared pole); 177 negative values; 30 emblems; Key results 102/102; 40 registry works verified (30 articles: 29 Crossref + 1 DataCite; 10 books: 9 Open Library by script + 1 by hand); 7 [Revision] occurrences; 19 statistics + 39 official/organisation/app-doc/report texts, 69 quoted spans string-checked (0 misses); research 88,473 B; 0 unheld; 7 institutional; 0 null; scribe template PASS; filenames PASS.
+
+**Re-validation after Flex (2026-12-02, America/Chicago):** all 25 built skins validated with the current `tools/validate.py`: 0 FAIL. Only Flex was built by me in this step; other skins were validated, not rebuilt, and their regenerated validation-output files are not in my commit.

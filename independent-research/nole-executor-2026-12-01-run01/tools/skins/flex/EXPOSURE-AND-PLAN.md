@@ -1,0 +1,21 @@
+# Flex — paused 2026-12-02 05:06 CST, then BUILT 2026-12-02 (last skin, not fully blind). See flex-proposal.md, research §1/§5, PROVENANCE, audit 137–141.
+
+## Docs pages read before the pause (coordinator source ruling; local copies repos/FlexCapades/site-tree/public_html/hosted/, FlexCapades HEAD 9ef60f9; live guide.html returned HTTP 200, headers only)
+- quickstart.html: read in full.
+- glossary.html: read in full.
+- faq.html: read in full.
+- guide.html: section headings/contents list read; read in full: Select profiles, Shared appetite, Blind Comparison, Stacks and the palimpsest, Circle Minus: the indaba, Scene Setter, Heat, Scribe 5.0 (incl. voice engines, explicitness control), Scene Sentinel and GibberLink, Share and export / Sharing Your Profile Safely (part), What the gate counts, colophon/credits. Not read: first run, rating widgets detail, hanky chart, Find Your People detail.
+
+## What they exposed
+- App features (needed for Flex, as ruled): Guided Ladder phases (First Ladder greedy-orthogonal, 3 per category round-robin, full map), By Category / list vs map view, Scan or Import, exports (.CapadesIO, PNG with embedded profile, SVG/SVGZ, PDF, sync cards, QR sheets), local-only storage ("No account. No cloud."), Veil, group profiles, Cross / Straight / Circle Minus operations, Depth/Kink Factor, Commune/Converse, palimpsest stacks, roster packs, picker and hostname routing, Scribe (bring-your-own API keys, TTS, explicitness levels 1-5, default 4), Scene Setter, Scene Sentinel + GibberWear watch over GibberLink, Heat slider, pair runs at the lower value, Blind Comparison (non-matches deleted at import), age gate on the adult skin only, anonymous gate visit counting ("There is no opt-out"), optional anonymous survey, Patreon, Muse and Hostinger referral codes, "vibe coded over 52 days", "All rights reserved", 44px touch targets.
+- EXISTING-SKIN CONTENT (contamination for other skins): archetype examples "a Sadist or a Rope Bunny" (Sexcapades); "a party platform" / "Democratic Party platform" stack across election years, Democratic donkey and Republican elephant emblems (Poliscapades); "a denominational creed", creed stacks across centuries, Methodist cross-and-flame and Lutheran rose emblems (Forescapades); "a school of thought"; samples Adam Peasant, Eve Vale, BothInches (Sexcapades); Questcapades demo roster "Friday Knights"; Sexcapades has ~400 topics, 18 categories (7 split into 44 subcategories), example categories "Power exchange", "Service & ritual"; quick start = 54 topics; one-line skin taglines for 18 skins; 757 community links (Reddit 454 / FetLife 268 / Discord 35).
+- No Flex skin topics, poles or archetypes were shown in these pages.
+
+## Incident (not a docs page)
+- `git log -5` in capades-skins (run to copy the run's commit author identity) showed owner commit subjects, including: 'Flex skin: retire user-facing "feud" in the Circle Minus explainer topic xfl0008 (owner ruling) — "disagreement" in question, hovertip and two pole texts' and 'Forescapades xfo0118: genuine re-rate on the new revelation/social-pressure poles'. This reveals the existing Flex skin uses prefix xfl and has a topic (#8) explaining Circle Minus; and that Fores topic 118 has revelation/social-pressure poles. Future workers: use `git log --format='%an <%ae>' --author=Nole` only.
+
+## Draft plan at pause (my own, not yet researched): stance skin, meter "conviction", ~45 topics / 7 cats
+First run and onboarding; Rating and measurement; Comparison and matching; AI-written output; Privacy and data; Adult content, safety and care (carry Sex's unheld *Leave it to the cast* as *Leave it to the people involved* on in-session safety tools); Building, money and growth. Institutional archetypes planned: data-protection regulator, app-store review official, W3C accessibility editor, online-safety regulator, consumer-protection official.
+
+## Build record (2026-12-02)
+Built under the owner's 05:06 CST order (everything except the Flex skin files). Additionally read: guide sections first run, ladder and list view (local copy flex-work/docs_guide.txt); Sex research §3.12/§5. Prefix 'flx' (not the exposed 'xfl'); no Circle Minus topic. 46 topics / 7 cats; 30 archetypes (7 institutional); 0 FAIL.
