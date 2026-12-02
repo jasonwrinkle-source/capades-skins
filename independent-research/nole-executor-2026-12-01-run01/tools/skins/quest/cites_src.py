@@ -22,6 +22,7 @@ A={
 "callisonburch2022":("Callison-Burch",2022,"Dungeons and Dragons as a Dialog Challenge for Artificial Intelligence","10.18653/v1/2022.emnlp-main.637"),
 "zhu2023":("Zhu",2023,"FIREBALL: A Dataset of Dungeons and Dragons Actual-Play with Structured Game State Information","10.18653/v1/2023.acl-long.229"),
 "white2020":("White",2020,"Tabletop RPG Design in Theory and Practice at the Forge, 2001–2012","10.1007/978-3-030-52819-5"),
+"sidhu2024":("Sidhu",2024,"Memorable Play in Dungeons & Dragons: Understanding the Relationship Between TTRPG Design and Peak Play Experiences","10.24251/hicss.2024.324"),
 }
 B={
 "fine1983":("Fine",1983,"Shared Fantasy"),

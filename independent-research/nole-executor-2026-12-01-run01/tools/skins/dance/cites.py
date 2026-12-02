@@ -62,3 +62,5 @@ W={
 "dcratio":"DanceCloud organiser docs: a target ratio 'determines the maximum acceptable balance between leads and follows at the activity' (docs.dancecloud.com)",
 "dcl":"Dancing Classrooms: 'launched in 1994 by world-renowned ballroom dancer Pierre Dulaine'; 'This program is about more than dance, it is about teaching children to take a bow' (Dulaine and Marceau, dancingclassrooms.org)",
 }
+# Added 2026-12-02 after the freeze (owner decision, give/receive topics): one new fetched text.
+W["ithaca"]="'Lifts - Dips - Aerials: Kurt's Guidelines & Risk Categories' (page title; Ithaca Swing Dance Club site, by Kurt Lichtmann): 'Work with a practice-partner.'; beyond a few simple dips, 'partners MUST inform each other what move is coming up! AND to verify agreement!'; of throws, 'Follower assumes sole responsibility for landing safely. Not abortable (once airborne).'; 'Leaders should maintain a protective (rather than a cavalier) attitude towards the follower at all times during these moves' (ithacadance.com; one dancer's guideline, not a rule)"

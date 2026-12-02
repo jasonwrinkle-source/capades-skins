@@ -14,9 +14,10 @@ CATS = [
  ("cat-comp","Competition and Judging"),
  ("cat-body","Body, Health and Sound"),
  ("cat-cult","Ownership and Money"),
+ ("cat-dir","Giving and Receiving"),
 ]
 T = []
-def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
+def t(cat,name,q,why,glyph,poles,comm=None,risk=False,gr=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk,gr=gr))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
 R_BALL,R_SWING,R_LINDY,R_TANGO,R_SALSA,R_BACH,R_KIZ,R_WCS,R_CONTRA,R_DANCE,R_FOLK=(R("ballroom"),R("SwingDancing"),R("lindyhop"),
  R("tango"),R("Salsa"),R("Bachata"),R("Kizomba"),R("WestCoastSwing"),R("contradance"),R("Dance"),R("folkdance"))
@@ -561,3 +562,75 @@ t("cat-cult","Studios or Clubs","Should partner dance be run mainly by commercia
   J(W["fmfhsds"],W["cdsslang"])),
  ],[R_SWING,R_CONTRA])
 assert len(T)==42, len(T)
+
+# ---------- Giving and Receiving (directional pairs; added 2026-12-02 after the freeze, owner decision) ----------
+# Directional pairs (AGENTS.md "Directional pair"): type give_receive; each topic has two flanks, rated separately and
+# never averaged. Give = the part you play toward a partner; Receive = the part you welcome from a partner. The two
+# flanks are stored as the topic's two "poles" in this file (keys "give" and "receive"); the rating is {"give": v, "receive": v}.
+GRS="Directional pair: the give and receive flanks are rated separately and never averaged."
+t("cat-dir","Taking the Lead, Taking the Follow","How much do you want to dance the leader's part (give the lead) and how much the follower's part (receive a partner's lead)?",
+ "Role rules are written per role: competitions and registries keep points, rules and exams separately for leaders and followers. "+GRS,"arrow",[
+ ("give","Lead","Dance the leader's part: choose the steps, signal them and steer through the floor.",
+  ["Leading is a craft of clear signals, floorcraft and care for a partner","Registries and exams track the leader's part as its own track","Some dancers enjoy shaping the dance as it happens"],
+  WSDCR,"Finding that dancing the follow makes a leader dance their own part better, or that a partner would rather swap.",
+  J(W["wsdcrole"],W["bfhask"],K("kaminsky2023"))),
+ ("receive","Follow","Dance the follower's part: read a partner's signals and answer them, adding your own timing and style.",
+  ["Following is active listening and interpretation, not waiting","Many dancers value being surprised by an improvised dance","Contests and exams assess the follower's part in its own right"],
+  NS,"Seeing the follow treated as a lesser or passive part, or finding that a leader never listens to the answer.",
+  J(W["wsdcrole"],W["ndcacpl"],K("barr2014"))),
+ ],[R_DANCE],gr=True)
+t("cat-dir","Asking and Being Asked","How much do you want to ask others to dance (give an invitation), and how much to be asked (receive one)?",
+ "Floor etiquette puts the first move on someone, and festival rules now say who may ask whom. "+GRS+" "+SENS,"speech",[
+ ("give","Ask others to dance","Walk up or signal across the floor and invite someone to dance.",
+  ["Festival etiquette tells dancers to ask everyone, which makes asking part of a welcoming floor","Asking is how newcomers and wallflowers get onto the floor","An invitation can be asked in a way that makes a no easy"],
+  NS,"Being turned down often enough to stop asking, or hearing from partners that the way you ask is unwelcome.",
+  J(W["bfhask"],W["herrno"])),
+ ("receive","Be asked to dance","Wait to be invited, or signal that you are open to an invitation.",
+  ["Being asked puts a partner's choice first and lets you decline without a scene","Some codes protect the right to decide 'if, when, how, and with whom' you dance","Waiting avoids pushing anyone into a yes"],
+  NS,"Waiting and never being asked, or finding that an invitation was hard to refuse.",
+  J(W["herrno"],W["bfhno"])),
+ ],[R_DANCE,R_TANGO],gr=True)
+t("cat-dir","Saying No and Hearing No","How readily do you decline a dance or a move (give a no), and how well do you take a no from a partner (receive one)?",
+ "Codes of conduct treat a no as a right and its reception as part of the duty. "+GRS+" "+SENS,"hand",[
+ ("give","Say no","Decline a dance or a move, briefly and without explaining.",
+  ["Festival codes call a no a right that 'requires no explanation or apology'","Being able to decline makes a yes meaningful","A clear short no is kinder than a long excuse"],
+  NS,"Finding that a short no leaves partners hurt and a gentler reason keeps the floor friendly.",
+  J(W["bfhno"],W["herrno"])),
+ ("receive","Hear no","Take a partner's no without asking why and keep the floor friendly.",
+  ["Herräng's code says a no is always okay","Receiving a no well keeps others willing to ask again","Safeguarding bodies treat reaction to a refusal as conduct that can be reported"],
+  NS,"Seeing refusals met with pressure that no code of conduct could answer, or a refusal that was really a misunderstanding.",
+  J(W["herrno"],W["safesport"],W["cdssproc"])),
+ ],[R_DANCE],gr=True)
+t("cat-dir","Close Embrace: Holding and Being Held","How much do you want to hold a partner in a close embrace (give), and how much to be held in one (receive)?",
+ "Close embrace is the heart of some dances and a line to ask about in others; codes ask first. "+GRS+" "+SENS,"heart",[
+ ("give","Hold a partner close","Offer a close embrace and dance chest to chest.",
+  ["Tango's connection lives in the embrace","Codes of conduct allow close dancing when it is asked about and agreed","Experienced dancers can signal comfort through the body"],
+  NS,"A partner who stiffens or steps back, or later says the embrace was unwanted.",
+  J(W["herrno"],W["dunfeed"],K("denniston2007","thompson2005"))),
+ ("receive","Be held close","Accept a close embrace from a partner and dance in it.",
+  ["Being held close can make dancing feel connected and unhurried","Dunedin's code lets close dancing happen when 'you're both comfortable'","It is a choice that can be made partner by partner"],
+  NS,"Discomfort with a stranger's closeness, or a partner who held closer than agreed.",
+  J(W["dunfeed"],W["herrno"])),
+ ],[R_TANGO,R_KIZ],gr=True)
+t("cat-dir","Lifts and Dips: Basing and Flying","How much do you want to lift, dip or throw a partner (give), and how much to be lifted, dipped or thrown (receive)?",
+ "Lifts need two people to agree and one to carry the risk; some festivals bar them from the social floor. "+GRS,"spark",[
+ ("give","Base: lift and dip a partner","Take a partner's weight in a dip, lift or throw, and keep them safe.",
+  ["A dancer's guideline asks the leader to keep 'a protective (rather than a cavalier) attitude' to the partner during these moves","A practice partner makes the moves safer and the guideline advises one","Lindy hop's history includes airsteps"],
+  NS,"A fall that injures the person carrying the weight or their partner, or a partner who does not trust the move.",
+  J(W["ithaca"],W["bfhair"])),
+ ("receive","Fly: be lifted or dipped","Go into a dip, lift or throw and trust the partner to complete it.",
+  ["In a throw the flyer takes sole responsibility for the landing","Dunedin's code notes that 'not everyone wants to be dipped'","Codes ask about 'dips, lifts, or big moves' first"],
+  NS,"A fall or a landing that hurts, or a partner who skipped the question.",
+  J(W["ithaca"],W["dunfeed"],W["herrno"])),
+ ],[R_SWING,R_LINDY],gr=True)
+t("cat-dir","Feedback on the Floor","How much do you offer a partner feedback while you dance (give), and how much do you welcome it (receive)?",
+ "Festival codes ban unsolicited teaching on the social floor; classes and practice partners are another matter. "+GRS,"eye",[
+ ("give","Offer feedback","Tell a partner what to adjust, in class, practice or on the floor.",
+  ["In class and with a practice partner, feedback is the point","Teaching bodies assess leaders and followers as two sets of candidates","A short, kind correction can save an injury"],
+  NS,"Partners who say the feedback was unwanted, or corrections that stopped a social dance from being fun.",
+  J(W["bfhteach"],W["dunfeed"],W["istdrole"])),
+ ("receive","Welcome feedback","Ask for or accept a partner's feedback and use it.",
+  ["Feedback is how dancers improve beyond what lessons cover","Asking for it keeps it solicited","Some codes allow it when something 'is hurting you, or is dangerous'"],
+  NS,"Feedback that was unwanted, repeated or from someone unqualified.",
+  J(W["dunfeed"],W["bfhteach"])),
+ ],[R_DANCE],gr=True)

@@ -16,9 +16,13 @@ ok("top-level keys only allowed",set(J)==allowed,sorted(set(J)^allowed))
 ok("meter is one word",len(J["meter"].split())==1,J["meter"])
 topics=[t for c in J["categories"] for t in c.get("topics",[])+[x for s in c.get("subcategories",[]) for x in s["topics"]]]
 ok("topic count 40-110",40<=len(topics)<=110,len(topics))
-ok("required topic fields",all(all(k in t for k in ["id","name","question","poles","widget","risk","source"]) for t in topics))
+GR=lambda t: t.get("type")=="give_receive"   # directional pair (AGENTS.md): type + give_label/receive_label, plain {give, receive} ratings
+for t in topics:
+    if GR(t): t["poles"]=[{"key":"give","label":t["give_label"]},{"key":"receive","label":t["receive_label"]}]   # flanks play the pole role below
+ok("required topic fields",all(all(k in t for k in (["id","name","question","type","give_label","receive_label","hovertip","risk","source"] if GR(t) else ["id","name","question","poles","widget","risk","source"])) for t in topics))
+ok("give_receive topics: no widget key, 2 hovertip flanks, only valid in action (activity) skins",all(("widget" not in t and len(t["hovertip"]["poles"])==2) for t in topics if GR(t)) and (ACT or not any(GR(t) for t in topics)),sum(GR(t) for t in topics))
 W={2:"slider",3:"triangle",4:"switchbox"}
-ok("2-4 poles & widget matches",all(W.get(len(t["poles"]))==t["widget"] for t in topics),{w:sum(t["widget"]==w for t in topics) for w in W.values()})
+ok("2-4 poles & widget matches",all(W.get(len(t["poles"]))==t["widget"] for t in topics if not GR(t)),{w:sum(t.get("widget")==w for t in topics) for w in W.values()})
 ok("unique topic ids / names",len({t["id"] for t in topics})==len(topics)==len({t["name"] for t in topics}))
 cn=[c["name"] for c in J["categories"]]; ok("category names distinct from topic names",not set(cn)&{t["name"] for t in topics})
 ok("no category over 8 direct topics without subcategories",all(len(c.get("topics",[]))<=8 for c in J["categories"]))
@@ -34,6 +38,11 @@ for sid,s in J["samples"].items():
     for t in topics:
         r=rt[t["id"]]; keys=[p["key"] for p in t["poles"]]
         if ACT:
+            if GR(t):
+                if set(r)!=set(keys): viol.append((sid,t["id"],"give_receive keys")); continue
+                n+=2
+                if any(not (isinstance(r[k],int) and -100<=r[k]<=100) for k in keys): viol.append((sid,t["id"],"give_receive range"))
+                continue
             if set(r)!=set(keys)|{"intensity"}: viol.append((sid,t["id"],"single-shape keys")); continue
             vals=[r[k] for k in keys]; m=max(abs(x) for x in vals); ni+=1; n+=len(keys)
             if any(not -100<=x<=100 for x in vals): viol.append((sid,t["id"],"range"))

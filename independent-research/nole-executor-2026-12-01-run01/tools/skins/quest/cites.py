@@ -66,3 +66,5 @@ W={
 "spsafe":"Company guidance — StartPlaying help centre: 'when players feel safe and like their boundaries are respected, they're far more likely to keep booking with you'; it names 'the X Card, Lines and Veils, and Stars and Wishes' (intercom.help/startplaying)",
 "dmsguild":"Creator account — The Gallant Goblin, on selling on the DMs Guild: 'By default you get 50% of your sales. The other 50% goes to Wizards of the Coast and OneBookShelf, which runs the DMs Guild marketplace.' (gallantgoblin.com)",
 }
+# Added 2026-12-02 after the freeze (owner decision, give/receive topics): one new fetched text.
+W["sow"]="Seed of Worlds blog (14 Dec 2022), pooling older community surveys: 'in old surveys people having to DM who did not want to - 12% who would rather be players, having to DM. Compare this to the 3% who are players who would prefer to DM' (seedofworlds.blogspot.com; a hobbyist's secondary analysis of self-selected surveys)"

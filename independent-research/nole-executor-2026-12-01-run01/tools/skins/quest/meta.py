@@ -35,18 +35,20 @@ S1 = """## §1 Domain framing
 
 **Company claims are labelled.** Publisher policy statements are quoted as statements. User counts, earnings and executive remarks (Roll20, StartPlaying, Hasbro's CEO, Wyrmworks' 'first' claim, Wizards' own OGL survey) are labelled as claims.
 
-**Sensitive topics (flagged).** Safety tools and table limits (§3.19–3.22); codes of conduct and harassment (§3.23); dark and sexual content (§3.24, 3.25); AI in publishing and play (§3.34, 3.35); race, species and sensitivity reading (§3.36, 3.37). Each is framed from the parties' own published wording, with no verdict. Therapy (§3.39) is mapped, not advised on.
+**Sensitive topics (flagged).** Safety tools and table limits (§3.19–3.22, 3.47); codes of conduct and harassment (§3.23); dark and sexual content (§3.24, 3.25); AI in publishing and play (§3.34, 3.35); race, species and sensitivity reading (§3.36, 3.37). Each is framed from the parties' own published wording, with no verdict. Therapy (§3.39) is mapped, not advised on.
 
 **Boundaries with neighbouring skins.**
 - Dance keeps partner dance; Aesth keeps general art judgement. Quest keeps judging and making tabletop games only as play culture.
 - Lingua keeps language; Quest keeps games' own texts and licences.
 - Voca (next) is outside Quest's domain.
 
-**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (4 on 3, 9 on 2, 14 on 1).
+**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (8 on 3, 7 on 2, 12 on 1; counts after the six directional topics were added, see below).
 
 **Institutional archetypes.** Three: The Adventurers League Organiser (D&D Adventurers League DM's Guide v2026.2), The Pathfinder Society Venture-Officer (Paizo Organized Play Code of Conduct and Pathfinder Society Guide) and The Convention Safety Lead (Gen Con policies).
 
 **Key results.** Every pole in §3 ends with a *Key results:* line naming the texts that back it.
+
+**Directional topics (added 2026-12-02, after the freeze).** §3.45–3.50 (*Running the Game or Playing in It*; *Making Rulings and Accepting Them*; *Calling a Pause and Honouring It*; *Character Death: Dealing It and Facing It*; *Selling a GM's Time and Buying It*; *Shared Authorship: Handing Over and Taking*) are directional pairs of the action-map type: `type: "give_receive"` with `give_label` and `receive_label`, rated `{"give": v, "receive": v}` (AGENTS.md, "Directional pair"; BRIEFING_HYPERMAP_TYPES.md, "direction is never contracted"). Give is the part you take toward the table; receive is the part you welcome from the person who has it. The two flanks are rated separately and never averaged. They are added at the end of the file so no existing topic id or §3 number changed. These topics were stopped at the freeze for lack of a storage format; the owner approved the give/receive flank shape on 2026-12-02, after the freeze (see PROVENANCE). They are directional companions to the stance-style topics §3.1, 3.2, 3.5, 3.9, 3.20 and 3.41; those were not edited.
 """
 _h=os.path.dirname(os.path.abspath(__file__))
 def _r(n,d=""):

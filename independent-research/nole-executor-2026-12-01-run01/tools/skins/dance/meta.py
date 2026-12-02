@@ -33,7 +33,7 @@ S1 = """## §1 Domain framing
 
 **Grounded in floor practice.** Positions come from the documents dancers dance under: federation rule books (WDSF, NDCA, WSDC), teaching-society specifications (ISTD), championship rules (Mundial de Baile), festival codes of conduct (Herräng, Black Forest Hop, Dunedin, New Year's Swing Fling), community toolkits (CDSS) and heritage decisions (UNESCO, Argentina's Ministry of Culture). Dance studies and dance science give context and limits.
 
-**Sensitive topics (flagged).** Gender and roles (§3.1, 3.4, 3.5); consent and harassment (§3.8, 3.9, 3.12, 3.13, 3.26); cultural ownership and appropriation (§3.19, 3.39, 3.40, 3.41); dress rules for children (§3.32). Each is framed from the parties' own published wording, with no verdict.
+**Sensitive topics (flagged).** Gender and roles (§3.1, 3.4, 3.5); consent and harassment (§3.8, 3.9, 3.12, 3.13, 3.26, 3.44, 3.45, 3.46); cultural ownership and appropriation (§3.19, 3.39, 3.40, 3.41); dress rules for children (§3.32). Each is framed from the parties' own published wording, with no verdict.
 
 **Health topics are mapped, never advised on.** Each trial or review is reported with its size and its authors' stated limits (Hackney and Earhart 2009; Verghese et al. 2003, observational; Karkou et al. 2019; Keijsers et al. 2023; Fong Yan et al. 2011). Moore et al. 2015 on high heels is labelled as not specific to dancing.
 
@@ -43,11 +43,13 @@ S1 = """## §1 Domain framing
 - Bio keeps the biology of ageing; Dance keeps dance as a health practice.
 - Quest (next) is outside Dance's domain.
 
-**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (5 on 3, 8 on 2, 11 on 1, 3 on none).
+**Central-holder spread.** Exactly one archetype is the central (80+) holder of each topic, and no archetype is central on more than 3 topics (8 on 3, 8 on 2, 8 on 1, 3 on none; counts after the six directional topics were added, see below).
 
 **Institutional archetypes.** Five: The Mundial Organiser (Reglamento Tango BA Mundial de Baile 2026), The Folk-Society Organiser (CDSS toolkit), The SafeSport Officer (U.S. Center for SafeSport Code), The Teaching-Society Examiner (ISTD specifications) and The DanceSport Federation Official (WDSF Competition Rules 2026).
 
 **Key results.** Every pole in §3 ends with a *Key results:* line naming the texts that back it.
+
+**Directional topics (added 2026-12-02, after the freeze).** §3.43–3.48 (*Taking the Lead, Taking the Follow*; *Asking and Being Asked*; *Saying No and Hearing No*; *Close Embrace: Holding and Being Held*; *Lifts and Dips: Basing and Flying*; *Feedback on the Floor*) are directional pairs of the action-map type: `type: "give_receive"` with `give_label` and `receive_label`, rated `{"give": v, "receive": v}` (AGENTS.md, "Directional pair"; BRIEFING_HYPERMAP_TYPES.md, "direction is never contracted"). Give is the part you play toward a partner; receive is the part you welcome from one. The two flanks are rated separately and never averaged. They are added at the end of the file so no existing topic id or §3 number changed. These topics were stopped at the freeze for lack of a storage format; the owner approved the give/receive flank shape on 2026-12-02, after the freeze (see PROVENANCE). They are directional companions to the stance-style topics §3.1, 3.7, 3.8, 3.9, 3.10 and 3.11; those were not edited.
 """
 _h=os.path.dirname(os.path.abspath(__file__))
 def _r(n,d=""):

@@ -1978,13 +1978,232 @@
      "archetype": "dan-folk-society-organiser"
     }
    ]
+  },
+  {
+   "id": "cat-dir",
+   "name": "Giving and Receiving",
+   "topics": [
+    {
+     "id": "dan0043",
+     "name": "Taking the Lead, Taking the Follow",
+     "type": "give_receive",
+     "give_label": "Lead",
+     "receive_label": "Follow",
+     "question": "How much do you want to dance the leader's part (give the lead) and how much the follower's part (receive a partner's lead)?",
+     "hovertip": {
+      "issue": "How much do you want to dance the leader's part (give the lead) and how much the follower's part (receive a partner's lead)?",
+      "poles": [
+       {
+        "label": "Lead",
+        "text": "Dance the leader's part: choose the steps, signal them and steer through the floor."
+       },
+       {
+        "label": "Follow",
+        "text": "Dance the follower's part: read a partner's signals and answer them, adding your own timing and style."
+       }
+      ]
+     },
+     "glyph": "M4 16c4-8 10-8 14-4M18 12l-1-4M18 12l-4 1",
+     "glyphLabel": "arrow icon",
+     "risk": false,
+     "source": "dance-research.md §3.43",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/Dance",
+       "url": "https://www.reddit.com/r/Dance/"
+      }
+     ],
+     "archetype": "dan-queer-switch-dancer"
+    },
+    {
+     "id": "dan0044",
+     "name": "Asking and Being Asked",
+     "type": "give_receive",
+     "give_label": "Ask others to dance",
+     "receive_label": "Be asked to dance",
+     "question": "How much do you want to ask others to dance (give an invitation), and how much to be asked (receive one)?",
+     "hovertip": {
+      "issue": "How much do you want to ask others to dance (give an invitation), and how much to be asked (receive one)?",
+      "poles": [
+       {
+        "label": "Ask others to dance",
+        "text": "Walk up or signal across the floor and invite someone to dance."
+       },
+       {
+        "label": "Be asked to dance",
+        "text": "Wait to be invited, or signal that you are open to an invitation."
+       }
+      ]
+     },
+     "glyph": "M4 4h16v11H9l-5 4z",
+     "glyphLabel": "speech icon",
+     "risk": false,
+     "source": "dance-research.md §3.44",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/Dance",
+       "url": "https://www.reddit.com/r/Dance/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/tango",
+       "url": "https://www.reddit.com/r/tango/"
+      }
+     ],
+     "archetype": "dan-consent-educator"
+    },
+    {
+     "id": "dan0045",
+     "name": "Saying No and Hearing No",
+     "type": "give_receive",
+     "give_label": "Say no",
+     "receive_label": "Hear no",
+     "question": "How readily do you decline a dance or a move (give a no), and how well do you take a no from a partner (receive one)?",
+     "hovertip": {
+      "issue": "How readily do you decline a dance or a move (give a no), and how well do you take a no from a partner (receive one)?",
+      "poles": [
+       {
+        "label": "Say no",
+        "text": "Decline a dance or a move, briefly and without explaining."
+       },
+       {
+        "label": "Hear no",
+        "text": "Take a partner's no without asking why and keep the floor friendly."
+       }
+      ]
+     },
+     "glyph": "M7 12V6a1 1 0 0 1 2 0v5M9 11V4a1 1 0 0 1 2 0v7M11 11V5a1 1 0 0 1 2 0v7M13 12V7a1 1 0 0 1 2 0v7c0 4-3 6-6 6s-5-3-5-6",
+     "glyphLabel": "hand icon",
+     "risk": false,
+     "source": "dance-research.md §3.45",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/Dance",
+       "url": "https://www.reddit.com/r/Dance/"
+      }
+     ],
+     "archetype": "dan-safesport-officer"
+    },
+    {
+     "id": "dan0046",
+     "name": "Close Embrace: Holding and Being Held",
+     "type": "give_receive",
+     "give_label": "Hold a partner close",
+     "receive_label": "Be held close",
+     "question": "How much do you want to hold a partner in a close embrace (give), and how much to be held in one (receive)?",
+     "hovertip": {
+      "issue": "How much do you want to hold a partner in a close embrace (give), and how much to be held in one (receive)?",
+      "poles": [
+       {
+        "label": "Hold a partner close",
+        "text": "Offer a close embrace and dance chest to chest."
+       },
+       {
+        "label": "Be held close",
+        "text": "Accept a close embrace from a partner and dance in it."
+       }
+      ]
+     },
+     "glyph": "M12 20s-7-4.5-9-9c-1.5-3.5 1-7 4.5-7 2 0 3.5 1 4.5 2.5C13 5 14.5 4 16.5 4 20 4 22.5 7.5 21 11c-2 4.5-9 9-9 9z",
+     "glyphLabel": "heart icon",
+     "risk": false,
+     "source": "dance-research.md §3.46",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/tango",
+       "url": "https://www.reddit.com/r/tango/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/Kizomba",
+       "url": "https://www.reddit.com/r/Kizomba/"
+      }
+     ],
+     "archetype": "dan-angolan-kizomba-teacher"
+    },
+    {
+     "id": "dan0047",
+     "name": "Lifts and Dips: Basing and Flying",
+     "type": "give_receive",
+     "give_label": "Base: lift and dip a partner",
+     "receive_label": "Fly: be lifted or dipped",
+     "question": "How much do you want to lift, dip or throw a partner (give), and how much to be lifted, dipped or thrown (receive)?",
+     "hovertip": {
+      "issue": "How much do you want to lift, dip or throw a partner (give), and how much to be lifted, dipped or thrown (receive)?",
+      "poles": [
+       {
+        "label": "Base: lift and dip a partner",
+        "text": "Take a partner's weight in a dip, lift or throw, and keep them safe."
+       },
+       {
+        "label": "Fly: be lifted or dipped",
+        "text": "Go into a dip, lift or throw and trust the partner to complete it."
+       }
+      ]
+     },
+     "glyph": "M12 2v6M12 16v6M2 12h6M16 12h6",
+     "glyphLabel": "spark icon",
+     "risk": false,
+     "source": "dance-research.md §3.47",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/SwingDancing",
+       "url": "https://www.reddit.com/r/SwingDancing/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/lindyhop",
+       "url": "https://www.reddit.com/r/lindyhop/"
+      }
+     ],
+     "archetype": "dan-lindy-hop-historian"
+    },
+    {
+     "id": "dan0048",
+     "name": "Feedback on the Floor",
+     "type": "give_receive",
+     "give_label": "Offer feedback",
+     "receive_label": "Welcome feedback",
+     "question": "How much do you offer a partner feedback while you dance (give), and how much do you welcome it (receive)?",
+     "hovertip": {
+      "issue": "How much do you offer a partner feedback while you dance (give), and how much do you welcome it (receive)?",
+      "poles": [
+       {
+        "label": "Offer feedback",
+        "text": "Tell a partner what to adjust, in class, practice or on the floor."
+       },
+       {
+        "label": "Welcome feedback",
+        "text": "Ask for or accept a partner's feedback and use it."
+       }
+      ]
+     },
+     "glyph": "M2 12c3-5 7-7 10-7s7 2 10 7c-3 5-7 7-10 7s-7-2-10-7zM12 12m-2 0a2 2 0 1 0 4 0",
+     "glyphLabel": "eye icon",
+     "risk": false,
+     "source": "dance-research.md §3.48",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/Dance",
+       "url": "https://www.reddit.com/r/Dance/"
+      }
+     ],
+     "archetype": "dan-pro-am-studio-teacher"
+    }
+   ]
   }
  ],
  "samples": {
   "dan-milonguero": {
    "name": "The Milonguero",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A Buenos Aires social tango dancer of long standing who dances at traditional milongas.",
    "skin": "dancecapades",
    "stack": "The Milonguero",
@@ -2224,6 +2443,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 70,
+      "receive": 60
+     },
+     "dan0044": {
+      "give": 60,
+      "receive": 70
+     },
+     "dan0045": {
+      "give": 60,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 78,
+      "receive": 78
+     },
+     "dan0047": {
+      "give": -60,
+      "receive": -30
+     },
+     "dan0048": {
+      "give": -20,
+      "receive": 30
      }
     }
    }
@@ -2231,7 +2474,7 @@
   "dan-neotango-dj": {
    "name": "The Neotango DJ",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A DJ and dancer who runs alternative tango nights in a European city.",
    "skin": "dancecapades",
    "stack": "The Neotango DJ",
@@ -2471,6 +2714,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 20,
+      "receive": 50
+     },
+     "dan0044": {
+      "give": 40,
+      "receive": 40
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": -10,
+      "receive": 30
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -2478,7 +2745,7 @@
   "dan-mundial-organiser": {
    "name": "The Mundial Organiser",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A cultural official who helps run Buenos Aires's tango world championship. Institutional archetype: follows the Reglamento Tango BA Mundial de Baile 2026.",
    "skin": "dancecapades",
    "stack": "The Mundial Organiser",
@@ -2718,6 +2985,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -2725,7 +3016,7 @@
   "dan-lindy-hop-historian": {
    "name": "The Lindy Hop Historian",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A swing teacher and archivist who studies the Savoy-era films and talks with elders' families.",
    "skin": "dancecapades",
    "stack": "The Lindy Hop Historian",
@@ -2965,6 +3256,30 @@
       "studio": 10,
       "club": 60,
       "intensity": 60
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 82,
+      "receive": 70
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -2972,7 +3287,7 @@
   "dan-black-vernacular-dance-artist": {
    "name": "The Black Vernacular Dance Artist",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A Black jazz and blues dancer and teacher who works in mostly white swing scenes.",
    "skin": "dancecapades",
    "stack": "The Black Vernacular Dance Artist",
@@ -3212,6 +3527,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 50,
+      "receive": 60
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 60,
+      "receive": 50
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -3219,7 +3558,7 @@
   "dan-west-coast-swing-pro": {
    "name": "The West Coast Swing Pro",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A touring West Coast Swing champion and teacher.",
    "skin": "dancecapades",
    "stack": "The West Coast Swing Pro",
@@ -3459,6 +3798,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 45,
+      "receive": 78
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 10
+     },
+     "dan0047": {
+      "give": 40,
+      "receive": 50
+     },
+     "dan0048": {
+      "give": 20,
+      "receive": 60
      }
     }
    }
@@ -3466,7 +3829,7 @@
   "dan-salsa-congress-instructor": {
    "name": "The Salsa Congress Instructor",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A New York-style salsa instructor who teaches at international congresses.",
    "skin": "dancecapades",
    "stack": "The Salsa Congress Instructor",
@@ -3706,6 +4069,30 @@
       "studio": 60,
       "club": 0,
       "intensity": 60
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -3713,7 +4100,7 @@
   "dan-cuban-casino-teacher": {
    "name": "The Cuban Casino Teacher",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A Cuban-born teacher who runs casino and rueda classes abroad.",
    "skin": "dancecapades",
    "stack": "The Cuban Casino Teacher",
@@ -3953,6 +4340,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -3960,7 +4371,7 @@
   "dan-sensual-bachata-instructor": {
    "name": "The Sensual Bachata Instructor",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A congress instructor in sensual bachata who also teaches salsa on 1.",
    "skin": "dancecapades",
    "stack": "The Sensual Bachata Instructor",
@@ -4200,6 +4611,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 70,
+      "receive": 70
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4207,7 +4642,7 @@
   "dan-dominican-bachatero": {
    "name": "The Dominican Bachatero",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A Dominican dancer and musician who teaches bachata as danced at home.",
    "skin": "dancecapades",
    "stack": "The Dominican Bachatero",
@@ -4447,6 +4882,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4454,7 +4913,7 @@
   "dan-angolan-kizomba-teacher": {
    "name": "The Angolan Kizomba Teacher",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "An Angolan teacher working in Luanda and the diaspora.",
    "skin": "dancecapades",
    "stack": "The Angolan Kizomba Teacher",
@@ -4694,6 +5153,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 88,
+      "receive": 78
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4701,7 +5184,7 @@
   "dan-queer-switch-dancer": {
    "name": "The Queer Switch Dancer",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A queer swing and blues dancer who leads and follows.",
    "skin": "dancecapades",
    "stack": "The Queer Switch Dancer",
@@ -4941,6 +5424,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 80,
+      "receive": 80
+     },
+     "dan0044": {
+      "give": 60,
+      "receive": 50
+     },
+     "dan0045": {
+      "give": 60,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4948,7 +5455,7 @@
   "dan-contra-caller": {
    "name": "The Contra Caller",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A contra and square dance caller who calls with larks and robins or positional terms.",
    "skin": "dancecapades",
    "stack": "The Contra Caller",
@@ -5188,6 +5695,30 @@
       "studio": -10,
       "club": 70,
       "intensity": 70
+     },
+     "dan0043": {
+      "give": 40,
+      "receive": 50
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -5195,7 +5726,7 @@
   "dan-folk-society-organiser": {
    "name": "The Folk-Society Organiser",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "Organiser of a volunteer-run folk and contra dance society. Institutional archetype: follows the CDSS Community Culture and Safety Toolkit.",
    "skin": "dancecapades",
    "stack": "The Folk-Society Organiser",
@@ -5435,6 +5966,30 @@
       "studio": -20,
       "club": 82,
       "intensity": 82
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 40,
+      "receive": 40
+     },
+     "dan0045": {
+      "give": 50,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": -30,
+      "receive": -30
+     },
+     "dan0048": {
+      "give": 10,
+      "receive": 30
      }
     }
    }
@@ -5442,7 +5997,7 @@
   "dan-consent-educator": {
    "name": "The Consent Educator",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A dancer who trains organisers and teachers in consent and safety.",
    "skin": "dancecapades",
    "stack": "The Consent Educator",
@@ -5682,6 +6237,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 30,
+      "receive": 30
+     },
+     "dan0044": {
+      "give": 85,
+      "receive": 40
+     },
+     "dan0045": {
+      "give": 78,
+      "receive": 70
+     },
+     "dan0046": {
+      "give": 10,
+      "receive": 40
+     },
+     "dan0047": {
+      "give": 30,
+      "receive": 20
+     },
+     "dan0048": {
+      "give": -40,
+      "receive": 30
      }
     }
    }
@@ -5689,7 +6268,7 @@
   "dan-swing-festival-organiser": {
    "name": "The Swing Festival Organiser",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "Runs a large international Lindy hop festival.",
    "skin": "dancecapades",
    "stack": "The Swing Festival Organiser",
@@ -5929,6 +6508,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 30,
+      "receive": 40
+     },
+     "dan0044": {
+      "give": 70,
+      "receive": 40
+     },
+     "dan0045": {
+      "give": 70,
+      "receive": 65
+     },
+     "dan0046": {
+      "give": 30,
+      "receive": 40
+     },
+     "dan0047": {
+      "give": 70,
+      "receive": 60
+     },
+     "dan0048": {
+      "give": 10,
+      "receive": 40
      }
     }
    }
@@ -5936,7 +6539,7 @@
   "dan-safesport-officer": {
    "name": "The SafeSport Officer",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A compliance officer for a US dancesport body. Institutional archetype: applies the U.S. Center for SafeSport Code (USOPC lists USA Dance as a Recognized Sport Organization for DanceSport).",
    "skin": "dancecapades",
    "stack": "The SafeSport Officer",
@@ -6176,6 +6779,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 50,
+      "receive": 40
+     },
+     "dan0045": {
+      "give": 70,
+      "receive": 85
+     },
+     "dan0046": {
+      "give": -10,
+      "receive": 20
+     },
+     "dan0047": {
+      "give": 10,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -6183,7 +6810,7 @@
   "dan-tea-dance-regular": {
    "name": "The Tea-Dance Regular",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A retired social ballroom dancer who dances at weekly tea dances.",
    "skin": "dancecapades",
    "stack": "The Tea-Dance Regular",
@@ -6423,6 +7050,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 65,
+      "receive": 50
+     },
+     "dan0044": {
+      "give": 70,
+      "receive": 30
+     },
+     "dan0045": {
+      "give": 30,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": -10,
+      "receive": 20
      }
     }
    }
@@ -6430,7 +7081,7 @@
   "dan-teaching-society-examiner": {
    "name": "The Teaching-Society Examiner",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "An examiner for a ballroom teaching society. Institutional archetype: follows the ISTD's graded examination specifications.",
    "skin": "dancecapades",
    "stack": "The Teaching-Society Examiner",
@@ -6670,6 +7321,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 60,
+      "receive": 60
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 70,
+      "receive": 60
      }
     }
    }
@@ -6677,7 +7352,7 @@
   "dan-pro-am-studio-teacher": {
    "name": "The Pro-Am Studio Teacher",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A US studio professional who competes Pro-Am with students in American style.",
    "skin": "dancecapades",
    "stack": "The Pro-Am Studio Teacher",
@@ -6917,6 +7592,30 @@
       "studio": 72,
       "club": -20,
       "intensity": 72
+     },
+     "dan0043": {
+      "give": 55,
+      "receive": 30
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 85,
+      "receive": 60
      }
     }
    }
@@ -6924,7 +7623,7 @@
   "dan-dancesport-federation-official": {
    "name": "The DanceSport Federation Official",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "An official of the world dancesport federation. Institutional archetype: follows the WDSF Competition Rules 2026 and its Olympic programme.",
    "skin": "dancecapades",
    "stack": "The DanceSport Federation Official",
@@ -7164,6 +7863,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7171,7 +7894,7 @@
   "dan-amateur-ballroom-competitor": {
    "name": "The Amateur Ballroom Competitor",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "An amateur Standard and Latin competitor.",
    "skin": "dancecapades",
    "stack": "The Amateur Ballroom Competitor",
@@ -7411,6 +8134,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 60,
+      "receive": 40
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 30,
+      "receive": 30
+     },
+     "dan0048": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7418,7 +8165,7 @@
   "dan-schools-dance-teacher": {
    "name": "The Schools Dance Teacher",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A teaching artist who brings ballroom and social dance into schools.",
    "skin": "dancecapades",
    "stack": "The Schools Dance Teacher",
@@ -7658,6 +8405,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 40,
+      "receive": 40
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 40,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": -30,
+      "receive": -20
+     },
+     "dan0048": {
+      "give": 65,
+      "receive": 70
      }
     }
    }
@@ -7665,7 +8436,7 @@
   "dan-dance-for-parkinsons-teacher": {
    "name": "The Dance-for-Parkinson's Teacher",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A teacher who runs partner-dance classes for people with Parkinson's disease.",
    "skin": "dancecapades",
    "stack": "The Dance-for-Parkinson's Teacher",
@@ -7905,6 +8676,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 30
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 60,
+      "receive": 50
      }
     }
    }
@@ -7912,7 +8707,7 @@
   "dan-dance-physiotherapist": {
    "name": "The Dance Physiotherapist",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A physiotherapist who treats competitive dancers.",
    "skin": "dancecapades",
    "stack": "The Dance Physiotherapist",
@@ -8152,6 +8947,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 20
+     },
+     "dan0047": {
+      "give": -20,
+      "receive": -30
+     },
+     "dan0048": {
+      "give": 60,
+      "receive": 40
      }
     }
    }
@@ -8159,7 +8978,7 @@
   "dan-casual-social-dancer": {
    "name": "The Casual Social Dancer",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "Someone who dances salsa and swing once a week for fun.",
    "skin": "dancecapades",
    "stack": "The Casual Social Dancer",
@@ -8399,6 +9218,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 40,
+      "receive": 50
+     },
+     "dan0044": {
+      "give": 30,
+      "receive": 50
+     },
+     "dan0045": {
+      "give": 40,
+      "receive": 60
+     },
+     "dan0046": {
+      "give": 20,
+      "receive": 30
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": -30,
+      "receive": 40
      }
     }
    }
@@ -8406,7 +9249,7 @@
   "dan-dance-studies-scholar": {
    "name": "The Dance-Studies Scholar",
    "kind": "archetype",
-   "count": 42,
+   "count": 48,
    "about": "A dance-studies researcher who writes on tango, Latin dance and the dance industry.",
    "skin": "dancecapades",
    "stack": "The Dance-Studies Scholar",
@@ -8646,6 +9489,30 @@
       "studio": 0,
       "club": 0,
       "intensity": 0
+     },
+     "dan0043": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0044": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "dan0048": {
+      "give": 30,
+      "receive": 60
      }
     }
    }

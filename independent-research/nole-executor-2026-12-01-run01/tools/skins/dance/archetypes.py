@@ -55,6 +55,13 @@ M=[
  {"dom":(82,-20),"cri":(-30,78),"mun":(75,-30),"kiz":(75,-10),"tra":(40,30)}, #40 heritage listing
  {"cri":(-50,82),"sal":(62,10),"bac":(58,20),"ndca":(56,0),"kiz":(-30,70),"dom":(-20,65)}, #41 selling passion
  {"org":(-20,82),"ndca":(72,-20),"ctr":(-10,70),"lin":(10,60),"sal":(60,0)}, #42 studios or clubs
+ # --- Giving and Receiving (directional pairs, added 2026-12-02 after the freeze; each value pair is (give, receive)) ---
+ {"qsw":(80,80),"wcs":(45,78),"cmp":(60,40),"tra":(70,60),"tea":(65,50),"con":(30,30),"ctr":(40,50),"ndca":(55,30),"istd":(60,60),"blk":(50,60),"neo":(20,50),"fes":(30,40),"sch":(40,40),"soc":(40,50)}, #43 lead / follow
+ {"con":(85,40),"tra":(60,70),"fes":(70,40),"soc":(30,50),"org":(40,40),"neo":(40,40),"saf":(50,40),"tea":(70,30),"qsw":(60,50)}, #44 asking / being asked
+ {"saf":(70,85),"con":(78,70),"fes":(70,65),"soc":(40,60),"tra":(60,60),"tea":(30,60),"sch":(40,60),"org":(50,60),"qsw":(60,60)}, #45 saying no / hearing no
+ {"kiz":(88,78),"bac":(70,70),"tra":(78,78),"neo":(-10,30),"con":(10,40),"saf":(-10,20),"fes":(30,40),"soc":(20,30),"hlt":(0,30),"phy":(0,20),"wcs":(0,10)}, #46 holding / being held
+ {"lin":(82,70),"fes":(70,60),"blk":(60,50),"wcs":(40,50),"phy":(-20,-30),"saf":(10,0),"con":(30,20),"cmp":(30,30),"sch":(-30,-20),"tra":(-60,-30),"org":(-30,-30)}, #47 basing / flying
+ {"ndca":(85,60),"istd":(70,60),"sch":(65,70),"con":(-40,30),"soc":(-30,40),"tra":(-20,30),"cri":(30,60),"hlt":(60,50),"phy":(60,40),"wcs":(20,60),"tea":(-10,20),"fes":(10,40),"org":(10,30)}, #48 giving / receiving feedback
 ]
 assert len(M)==len(T)
 def val(i,k):

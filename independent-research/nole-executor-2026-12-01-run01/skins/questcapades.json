@@ -1995,13 +1995,237 @@
      "archetype": "que-school-library-club-leader"
     }
    ]
+  },
+  {
+   "id": "cat-dir",
+   "name": "Running and Playing",
+   "topics": [
+    {
+     "id": "que0045",
+     "name": "Running the Game or Playing in It",
+     "type": "give_receive",
+     "give_label": "Run the game",
+     "receive_label": "Play in someone else's game",
+     "question": "How much do you want to run the game (give a table your time as GM) and how much to play in someone else's game (receive a GM's work)?",
+     "hovertip": {
+      "issue": "How much do you want to run the game (give a table your time as GM) and how much to play in someone else's game (receive a GM's work)?",
+      "poles": [
+       {
+        "label": "Run the game",
+        "text": "Prepare the world, play its people and referee the rules for others."
+       },
+       {
+        "label": "Play in someone else's game",
+        "text": "Make a character and play, leaving the world and rules to the GM."
+       }
+      ]
+     },
+     "glyph": "M4 6c5-2 11-2 16 0 0 8-3 14-8 14S4 14 4 6zM8 10h2M14 10h2M9 15c2 1 4 1 6 0",
+     "glyphLabel": "mask icon",
+     "risk": false,
+     "source": "quest-research.md §3.45",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/rpg",
+       "url": "https://www.reddit.com/r/rpg/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/DMAcademy",
+       "url": "https://www.reddit.com/r/DMAcademy/"
+      }
+     ],
+     "archetype": "que-forever-gm"
+    },
+    {
+     "id": "que0046",
+     "name": "Making Rulings and Accepting Them",
+     "type": "give_receive",
+     "give_label": "Make the ruling",
+     "receive_label": "Accept the GM's ruling",
+     "question": "How much do you want to make the call when the rules are silent (give a ruling) and how much to accept the GM's call as a player (receive one)?",
+     "hovertip": {
+      "issue": "How much do you want to make the call when the rules are silent (give a ruling) and how much to accept the GM's call as a player (receive one)?",
+      "poles": [
+       {
+        "label": "Make the ruling",
+        "text": "Decide what happens at the table when the book is silent or unclear."
+       },
+       {
+        "label": "Accept the GM's ruling",
+        "text": "Take the GM's call, argue it afterwards and keep playing."
+       }
+      ]
+     },
+     "glyph": "M12 3v18M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z",
+     "glyphLabel": "scale icon",
+     "risk": false,
+     "source": "quest-research.md §3.46",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/rpg",
+       "url": "https://www.reddit.com/r/rpg/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/osr",
+       "url": "https://www.reddit.com/r/osr/"
+      }
+     ],
+     "archetype": "que-rules-master"
+    },
+    {
+     "id": "que0047",
+     "name": "Calling a Pause and Honouring It",
+     "type": "give_receive",
+     "give_label": "Call a pause or edit",
+     "receive_label": "Honour a call and adapt",
+     "question": "How readily do you call a pause or an edit at the table (give a stop) and how readily do you honour a call and adapt (receive it)?",
+     "hovertip": {
+      "issue": "How readily do you call a pause or an edit at the table (give a stop) and how readily do you honour a call and adapt (receive it)?",
+      "poles": [
+       {
+        "label": "Call a pause or edit",
+        "text": "Tap the X-Card, name a line or ask to change the scene, with no reason owed."
+       },
+       {
+        "label": "Honour a call and adapt",
+        "text": "When someone calls a pause or an edit, stop, change the scene and carry on."
+       }
+      ]
+     },
+     "glyph": "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z",
+     "glyphLabel": "shield icon",
+     "risk": false,
+     "source": "quest-research.md §3.47",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/rpg",
+       "url": "https://www.reddit.com/r/rpg/"
+      }
+     ],
+     "archetype": "que-safety-tools-advocate"
+    },
+    {
+     "id": "que0048",
+     "name": "Character Death: Dealing It and Facing It",
+     "type": "give_receive",
+     "give_label": "Put characters at real risk",
+     "receive_label": "Risk my character's death",
+     "question": "How willing are you to put characters at real risk of death as GM (give danger) and to risk your own character's death as a player (receive it)?",
+     "hovertip": {
+      "issue": "How willing are you to put characters at real risk of death as GM (give danger) and to risk your own character's death as a player (receive it)?",
+      "poles": [
+       {
+        "label": "Put characters at real risk",
+        "text": "As GM, let dice and choices kill characters and do not rescue them."
+       },
+       {
+        "label": "Risk my character's death",
+        "text": "As a player, accept that your character can die and play on."
+       }
+      ]
+     },
+     "glyph": "M12 3l10 18H2zM12 10v5M12 17v1",
+     "glyphLabel": "warning icon",
+     "risk": false,
+     "source": "quest-research.md §3.48",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/rpg",
+       "url": "https://www.reddit.com/r/rpg/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/osr",
+       "url": "https://www.reddit.com/r/osr/"
+      }
+     ],
+     "archetype": "que-horror-keeper"
+    },
+    {
+     "id": "que0049",
+     "name": "Selling a GM's Time and Buying It",
+     "type": "give_receive",
+     "give_label": "Be paid to run",
+     "receive_label": "Pay a GM to run for me",
+     "question": "How much do you want to be paid to run games (give your time for money) and how much to pay someone to run for you (receive a GM's time)?",
+     "hovertip": {
+      "issue": "How much do you want to be paid to run games (give your time for money) and how much to pay someone to run for you (receive a GM's time)?",
+      "poles": [
+       {
+        "label": "Be paid to run",
+        "text": "Charge players for sessions as a professional or part-time GM."
+       },
+       {
+        "label": "Pay a GM to run for me",
+        "text": "Buy a seat at a paid table, a one-shot or a campaign."
+       }
+      ]
+     },
+     "glyph": "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0M9 12h6",
+     "glyphLabel": "coin icon",
+     "risk": false,
+     "source": "quest-research.md §3.49",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/DMAcademy",
+       "url": "https://www.reddit.com/r/DMAcademy/"
+      }
+     ],
+     "archetype": "que-professional-gm"
+    },
+    {
+     "id": "que0050",
+     "name": "Shared Authorship: Handing Over and Taking",
+     "type": "give_receive",
+     "give_label": "Hand authority to the players",
+     "receive_label": "Take authority as a player",
+     "question": "How much do you want to hand story authority to players (give it) and how much to take it as a player (receive it)?",
+     "hovertip": {
+      "issue": "How much do you want to hand story authority to players (give it) and how much to take it as a player (receive it)?",
+      "poles": [
+       {
+        "label": "Hand authority to the players",
+        "text": "As GM, let players frame scenes, invent facts and narrate outcomes."
+       },
+       {
+        "label": "Take authority as a player",
+        "text": "As a player, narrate outcomes, add facts and shape the world."
+       }
+      ]
+     },
+     "glyph": "M4 5h7v14H4zM13 5h7v14h-7z",
+     "glyphLabel": "book icon",
+     "risk": false,
+     "source": "quest-research.md §3.50",
+     "communities": [
+      {
+       "network": "Reddit",
+       "name": "r/rpg",
+       "url": "https://www.reddit.com/r/rpg/"
+      },
+      {
+       "network": "Reddit",
+       "name": "r/PBtA",
+       "url": "https://www.reddit.com/r/PBtA/"
+      }
+     ],
+     "archetype": "que-narrative-game-designer"
+    }
+   ]
   }
  ],
  "samples": {
   "que-old-school-referee": {
    "name": "The Old-School Referee",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A referee who runs old-school (OSR) dungeon and hex-crawl games with an open table.",
    "skin": "questcapades",
    "stack": "The Old-School Referee",
@@ -2246,6 +2470,30 @@
       "school": 10,
       "outside": 56,
       "intensity": 56
+     },
+     "que0045": {
+      "give": 60,
+      "receive": 50
+     },
+     "que0046": {
+      "give": 75,
+      "receive": 50
+     },
+     "que0047": {
+      "give": -20,
+      "receive": 30
+     },
+     "que0048": {
+      "give": 78,
+      "receive": 70
+     },
+     "que0049": {
+      "give": -30,
+      "receive": -10
+     },
+     "que0050": {
+      "give": -30,
+      "receive": -10
      }
     }
    }
@@ -2253,7 +2501,7 @@
   "que-narrative-game-designer": {
    "name": "The Narrative Game Designer",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A designer of story games built on Powered by the Apocalypse and Forged in the Dark.",
    "skin": "questcapades",
    "stack": "The Narrative Game Designer",
@@ -2498,6 +2746,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 55,
+      "receive": 60
+     },
+     "que0046": {
+      "give": 30,
+      "receive": 65
+     },
+     "que0047": {
+      "give": 50,
+      "receive": 60
+     },
+     "que0048": {
+      "give": 40,
+      "receive": 50
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 85,
+      "receive": 85
      }
     }
    }
@@ -2505,7 +2777,7 @@
   "que-campaign-dungeon-master": {
    "name": "The Campaign Dungeon Master",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A long-time D&D 5e DM who runs years-long homebrew campaigns for friends.",
    "skin": "questcapades",
    "stack": "The Campaign Dungeon Master",
@@ -2750,6 +3022,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 70,
+      "receive": 40
+     },
+     "que0046": {
+      "give": 70,
+      "receive": 50
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 60,
+      "receive": 50
+     },
+     "que0049": {
+      "give": -30,
+      "receive": 10
+     },
+     "que0050": {
+      "give": 20,
+      "receive": 50
      }
     }
    }
@@ -2757,7 +3053,7 @@
   "que-forever-gm": {
    "name": "The Forever GM",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "The person in the group who always runs the game.",
    "skin": "questcapades",
    "stack": "The Forever GM",
@@ -3002,6 +3298,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 88,
+      "receive": 10
+     },
+     "que0046": {
+      "give": 70,
+      "receive": 40
+     },
+     "que0047": {
+      "give": 40,
+      "receive": 60
+     },
+     "que0048": {
+      "give": 40,
+      "receive": 30
+     },
+     "que0049": {
+      "give": 40,
+      "receive": 10
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 20
      }
     }
    }
@@ -3009,7 +3329,7 @@
   "que-casual-player": {
    "name": "The Casual Player",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Someone who plays once or twice a month for fun with friends.",
    "skin": "questcapades",
    "stack": "The Casual Player",
@@ -3254,6 +3574,30 @@
       "school": 20,
       "outside": 40,
       "intensity": 40
+     },
+     "que0045": {
+      "give": -20,
+      "receive": 78
+     },
+     "que0046": {
+      "give": -20,
+      "receive": 70
+     },
+     "que0047": {
+      "give": 20,
+      "receive": 40
+     },
+     "que0048": {
+      "give": -30,
+      "receive": 20
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 40
+     },
+     "que0050": {
+      "give": 10,
+      "receive": 40
      }
     }
    }
@@ -3261,7 +3605,7 @@
   "que-rules-master": {
    "name": "The Rules Master",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A player who knows the rulebooks by heart and loves tactical, rules-heavy games.",
    "skin": "questcapades",
    "stack": "The Rules Master",
@@ -3506,6 +3850,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 80,
+      "receive": 40
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 60,
+      "receive": 50
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": -20,
+      "receive": 20
      }
     }
    }
@@ -3513,7 +3881,7 @@
   "que-actual-play-performer": {
    "name": "The Actual-Play Performer",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A cast member of a streamed actual-play show.",
    "skin": "questcapades",
    "stack": "The Actual-Play Performer",
@@ -3758,6 +4126,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 50,
+      "receive": 60
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 30,
+      "receive": 30
+     },
+     "que0050": {
+      "give": 60,
+      "receive": 60
      }
     }
    }
@@ -3765,7 +4157,7 @@
   "que-actual-play-newcomer": {
    "name": "The Actual-Play Newcomer",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A new player who discovered the hobby by watching actual play.",
    "skin": "questcapades",
    "stack": "The Actual-Play Newcomer",
@@ -4010,6 +4402,30 @@
       "school": 60,
       "outside": 0,
       "intensity": 60
+     },
+     "que0045": {
+      "give": -10,
+      "receive": 70
+     },
+     "que0046": {
+      "give": -20,
+      "receive": 60
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": -30,
+      "receive": 10
+     },
+     "que0049": {
+      "give": -20,
+      "receive": 56
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4017,7 +4433,7 @@
   "que-indie-zine-designer": {
    "name": "The Indie Zine Designer",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "An independent designer who publishes short games on itch.io.",
    "skin": "questcapades",
    "stack": "The Indie Zine Designer",
@@ -4262,6 +4678,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 40,
+      "receive": 50
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 70,
+      "receive": 70
      }
     }
    }
@@ -4269,7 +4709,7 @@
   "que-third-party-5e-publisher": {
    "name": "The Third-Party 5e Publisher",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A small company that publishes 5e-compatible books, funded on Kickstarter.",
    "skin": "questcapades",
    "stack": "The Third-Party 5e Publisher",
@@ -4514,6 +4954,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4521,7 +4985,7 @@
   "que-brand-licensing-manager": {
    "name": "The Brand Licensing Manager",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A licensing manager at a major RPG publisher (company statements quoted as such).",
    "skin": "questcapades",
    "stack": "The Brand Licensing Manager",
@@ -4766,6 +5230,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -4773,7 +5261,7 @@
   "que-adventurers-league-organiser": {
    "name": "The Adventurers League Organiser",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Runs D&D Adventurers League tables at a store and conventions. Institutional archetype: follows the D&D Adventurers League DM's Guide v2026.2.",
    "skin": "questcapades",
    "stack": "The Adventurers League Organiser",
@@ -5018,6 +5506,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 55,
+      "receive": 70
+     },
+     "que0047": {
+      "give": 50,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -5025,7 +5537,7 @@
   "que-pathfinder-society-venture-officer": {
    "name": "The Pathfinder Society Venture-Officer",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A regional volunteer leader in Pathfinder Society organised play. Institutional archetype: follows the Paizo Organized Play Code of Conduct and the Pathfinder Society Guide.",
    "skin": "questcapades",
    "stack": "The Pathfinder Society Venture-Officer",
@@ -5270,6 +5782,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 60,
+      "receive": 60
+     },
+     "que0047": {
+      "give": 50,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 60,
+      "receive": 65
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -5277,7 +5813,7 @@
   "que-convention-safety-lead": {
    "name": "The Convention Safety Lead",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Leads conduct and safety at a large gaming convention. Institutional archetype: follows Gen Con's published policies.",
    "skin": "questcapades",
    "stack": "The Convention Safety Lead",
@@ -5522,6 +6058,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 78,
+      "receive": 75
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -5529,7 +6089,7 @@
   "que-safety-tools-advocate": {
    "name": "The Safety-Tools Advocate",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A GM and community organiser who teaches safety tools.",
    "skin": "questcapades",
    "stack": "The Safety-Tools Advocate",
@@ -5774,6 +6334,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 82,
+      "receive": 88
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -5781,7 +6365,7 @@
   "que-sensitivity-consultant": {
    "name": "The Sensitivity Consultant",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A cultural consultant and sensitivity reader for RPG publishers.",
    "skin": "questcapades",
    "stack": "The Sensitivity Consultant",
@@ -6026,6 +6610,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 70,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 40,
+      "receive": 40
      }
     }
    }
@@ -6033,7 +6641,7 @@
   "que-horror-keeper": {
    "name": "The Horror Keeper",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A GM who runs horror campaigns such as Call of Cthulhu.",
    "skin": "questcapades",
    "stack": "The Horror Keeper",
@@ -6278,6 +6886,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 60,
+      "receive": 50
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 60,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 85,
+      "receive": 50
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -6285,7 +6917,7 @@
   "que-accessibility-advocate": {
    "name": "The Accessibility Advocate",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A disabled player who campaigns for accessible games and events.",
    "skin": "questcapades",
    "stack": "The Accessibility Advocate",
@@ -6530,6 +7162,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 65,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 40,
+      "receive": 50
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -6537,7 +7193,7 @@
   "que-drama-therapist": {
    "name": "The Drama Therapist",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A therapist who runs D&D groups for social confidence.",
    "skin": "questcapades",
    "stack": "The Drama Therapist",
@@ -6782,6 +7438,30 @@
       "school": 70,
       "outside": 0,
       "intensity": 70
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 60,
+      "receive": 65
+     },
+     "que0048": {
+      "give": -20,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -6789,7 +7469,7 @@
   "que-professional-gm": {
    "name": "The Professional GM",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Runs paid games online and at events.",
    "skin": "questcapades",
    "stack": "The Professional GM",
@@ -7034,6 +7714,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 70,
+      "receive": 20
+     },
+     "que0046": {
+      "give": 65,
+      "receive": 50
+     },
+     "que0047": {
+      "give": 45,
+      "receive": 70
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 90,
+      "receive": 30
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7041,7 +7745,7 @@
   "que-freelance-rpg-illustrator": {
    "name": "The Freelance RPG Illustrator",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A freelance artist who illustrates RPG books.",
    "skin": "questcapades",
    "stack": "The Freelance RPG Illustrator",
@@ -7286,6 +7990,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7293,7 +8021,7 @@
   "que-ai-tools-gm": {
    "name": "The AI-Tools GM",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A GM who uses AI for names, maps and session prep.",
    "skin": "questcapades",
    "stack": "The AI-Tools GM",
@@ -7538,6 +8266,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7545,7 +8297,7 @@
   "que-online-only-player": {
    "name": "The Online-Only Player",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Plays every game online through a virtual tabletop and voice chat.",
    "skin": "questcapades",
    "stack": "The Online-Only Player",
@@ -7790,6 +8542,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": 40,
+      "receive": 60
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 20,
+      "receive": 70
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -7797,7 +8573,7 @@
   "que-solo-journaling-player": {
    "name": "The Solo Journaling Player",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Plays solo journaling and oracle-driven RPGs.",
    "skin": "questcapades",
    "stack": "The Solo Journaling Player",
@@ -8042,6 +8818,30 @@
       "school": 0,
       "outside": 0,
       "intensity": 0
+     },
+     "que0045": {
+      "give": -30,
+      "receive": -20
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 60,
+      "receive": 75
      }
     }
    }
@@ -8049,7 +8849,7 @@
   "que-game-store-owner": {
    "name": "The Game Store Owner",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "Owns a local game store that hosts organised play.",
    "skin": "questcapades",
    "stack": "The Game Store Owner",
@@ -8294,6 +9094,30 @@
       "school": 65,
       "outside": 10,
       "intensity": 65
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 40,
+      "receive": 30
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -8301,7 +9125,7 @@
   "que-school-library-club-leader": {
    "name": "The School and Library Club Leader",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A teacher and librarian who runs RPG clubs for teenagers.",
    "skin": "questcapades",
    "stack": "The School and Library Club Leader",
@@ -8546,6 +9370,30 @@
       "school": 85,
       "outside": -30,
       "intensity": 85
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }
@@ -8553,7 +9401,7 @@
   "que-rpg-studies-scholar": {
    "name": "The RPG Studies Scholar",
    "kind": "archetype",
-   "count": 44,
+   "count": 50,
    "about": "A games-studies researcher who writes on race and play.",
    "skin": "questcapades",
    "stack": "The RPG Studies Scholar",
@@ -8798,6 +9646,30 @@
       "school": 50,
       "outside": 40,
       "intensity": 50
+     },
+     "que0045": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0046": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0047": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0048": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0049": {
+      "give": 0,
+      "receive": 0
+     },
+     "que0050": {
+      "give": 0,
+      "receive": 0
      }
     }
    }

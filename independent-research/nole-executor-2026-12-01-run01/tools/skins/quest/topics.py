@@ -14,9 +14,10 @@ CATS = [
  ("cat-pub","Actual Play and Publishing"),
  ("cat-ai","AI, Representation and Access"),
  ("cat-money","Money and Where We Play"),
+ ("cat-dir","Running and Playing"),
 ]
 T = []
-def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
+def t(cat,name,q,why,glyph,poles,comm=None,risk=False,gr=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk,gr=gr))
 def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
 R_RPG,R_DND,R_DM,R_OSR,R_PF2,R_PBTA,R_SOLO,R_RPGDESIGN=(R("rpg"),R("DnD"),R("DMAcademy"),R("osr"),R("Pathfinder2e"),R("PBtA"),R("Solo_Roleplaying"),R("RPGdesign"))
 from stats import *
@@ -562,3 +563,75 @@ t("cat-money","RPGs in Schools and Libraries","Should roleplaying games be run i
   K("roda2025","laycock2015")),
  ],[R_DM])
 assert len(T)==44
+
+# ---------- Running and Playing (directional pairs; added 2026-12-02 after the freeze, owner decision) ----------
+# Directional pairs (AGENTS.md "Directional pair"): type give_receive; give = the part you take toward the table,
+# receive = the part you welcome from the person who has it. Stored as two flanks keyed "give" and "receive";
+# rating {"give": v, "receive": v}. Direction is never averaged.
+GRS="Directional pair: the give and receive flanks are rated separately and never averaged."
+t("cat-dir","Running the Game or Playing in It","How much do you want to run the game (give a table your time as GM) and how much to play in someone else's game (receive a GM's work)?",
+ "Most tables have one GM and several players; surveys find many people do both, and some GMs would rather be players. "+GRS,"mask",[
+ ("give","Run the game","Prepare the world, play its people and referee the rules for others.",
+  ["Running a game lets you shape the world and keep a group together","Referees' guides describe the job as a craft with its own agenda","In most games a table needs someone in the GM's chair"],
+  SIDHU,"Finding that running costs more time and energy than the group's play is worth to you.",
+  J(W["dwagenda"],K("sidhu2024","fine1983"))),
+ ("receive","Play in someone else's game","Make a character and play, leaving the world and rules to the GM.",
+  ["Playing is the part many people came for, with no prep","It lets you be surprised by a world you did not write","It is the other half of a table that works"],
+  SOWD,"A table that has no GM unless you take the chair.",
+  J(W["sow"],K("sidhu2024","mackay2001"))),
+ ],[R_RPG,R_DM],gr=True)
+t("cat-dir","Making Rulings and Accepting Them","How much do you want to make the call when the rules are silent (give a ruling) and how much to accept the GM's call as a player (receive one)?",
+ "Old-school primers tell referees to make rulings, not rules; organised play tells GMs they are empowered; players live with the result. "+GRS,"scale",[
+ ("give","Make the ruling","Decide what happens at the table when the book is silent or unclear.",
+  ["An old-school primer says 'Most of the time in old-style gaming, you don’t use a rule; you make a ruling'","Organised play lets GMs choose what serves the table","Fast rulings keep play moving"],
+  NS,"Rulings that feel arbitrary and players who stop trying bold things.",
+  J(W["finch"],W["pfscont"],K("peterson2025"))),
+ ("receive","Accept the GM's ruling","Take the GM's call, argue it afterwards and keep playing.",
+  ["Playing on keeps the session moving","Trust in the GM is part of what a table agrees to","Dungeon World's agenda tells the GM 'You’re not trying to beat the players'"],
+  NS,"A GM whose calls favour one side or contradict each other.",
+  J(W["dwagenda"],W["finch"])),
+ ],[R_RPG,R_OSR],gr=True)
+t("cat-dir","Calling a Pause and Honouring It","How readily do you call a pause or an edit at the table (give a stop) and how readily do you honour a call and adapt (receive it)?",
+ "Safety tools such as the X-Card put the stop in anyone's hand and ask everyone else to honour it. "+GRS+" "+SENS,"shield",[
+ ("give","Call a pause or edit","Tap the X-Card, name a line or ask to change the scene, with no reason owed.",
+  ["The X-Card text says 'You don’t have to explain why'","Calling early keeps a small problem small","Lines named at session zero are topics players 'do not want in the game'"],
+  NS,"Finding that nobody honours a call, or that calls are made so often that play stalls.",
+  J(W["xcard"],W["dhlv"],K("bowmanhugaas2025"))),
+ ("receive","Honour a call and adapt","When someone calls a pause or an edit, stop, change the scene and carry on.",
+  ["The X-Card notes say it is not okay to use 'you didn't use the X-Card' as a defense","Many GMs find the tool does not limit their creativity","Organised play's DM guide says to address disruptions as soon as anyone might be uncomfortable"],
+  NS,"A call that was used to disrupt a game, or a GM who feels every edit as an attack.",
+  J(W["xcardgm"],W["aldisrupt"],W["pfscont"])),
+ ],[R_RPG],gr=True)
+t("cat-dir","Character Death: Dealing It and Facing It","How willing are you to put characters at real risk of death as GM (give danger) and to risk your own character's death as a player (receive it)?",
+ "Death is a feature of some games and the end of a story in others; organised play asks GMs to weigh the players' experience. "+GRS,"warning",[
+ ("give","Put characters at real risk","As GM, let dice and choices kill characters and do not rescue them.",
+  ["Pathfinder Society's guide says character death is 'a necessary one to maintain a sense of risk and danger in the game'","Danger gives choices weight","Old-school play treats a lethal world as the point"],
+  PFSDEATH,"Players who leave after a first death, which the organiser's guide itself reports.",
+  J(W["pfsdeath"],W["finch"])),
+ ("receive","Risk my character's death","As a player, accept that your character can die and play on.",
+  ["The same guide says death is 'a very real possibility'","A character that cannot die makes success mean less","A new character is a fresh start in some campaigns"],
+  NS,"Losing a character you loved and finding the table moves on without you.",
+  J(W["pfsdeath"],W["pfscheat"])),
+ ],[R_RPG,R_OSR],gr=True)
+t("cat-dir","Selling a GM's Time and Buying It","How much do you want to be paid to run games (give your time for money) and how much to pay someone to run for you (receive a GM's time)?",
+ "Platforms for paid GMs have grown; some tables see money as changing the hobby. "+GRS,"coin",[
+ ("give","Be paid to run","Charge players for sessions as a professional or part-time GM.",
+  ["GMing is skilled, time-consuming labour","A company claims its GMs 'have earned over $50 million' since 2020","It opens paid work to GMs who would not otherwise earn from the hobby"],
+  SPPAY,"Players who say a paid game feels like a transaction.",
+  J(W["spclaim"],W["spsafe"])),
+ ("receive","Pay a GM to run for me","Buy a seat at a paid table, a one-shot or a campaign.",
+  ["It gives players without a group a table","The platform guidance says players keep booking when 'boundaries are respected'","It rewards GMs whose games players want"],
+  NS,"Disappointing paid sessions, or a GM whose safety practices you cannot judge in advance.",
+  J(W["spsafe"],W["spclaim"])),
+ ],[R_DM],gr=True)
+t("cat-dir","Shared Authorship: Handing Over and Taking","How much do you want to hand story authority to players (give it) and how much to take it as a player (receive it)?",
+ "Some games let players narrate outcomes and invent facts; others keep the world with the GM. "+GRS,"book",[
+ ("give","Hand authority to the players","As GM, let players frame scenes, invent facts and narrate outcomes.",
+  ["It spreads the GM's workload","It lets a game be surprised by its own players","Indie designs from the Forge tradition build it into the rules"],
+  NS,"Players who say they want the GM to surprise them.",
+  J(W["dwagenda"],K("white2020","mackay2001"))),
+ ("receive","Take authority as a player","As a player, narrate outcomes, add facts and shape the world.",
+  ["The story belongs to everyone at the table","It makes a player more than a character","It is how some games are meant to be played"],
+  NS,"A GM who overrules you, or a table that wants the GM to hold all the secrets.",
+  J(W["dwagenda"],K("white2020"))),
+ ],[R_RPG,R_PBTA],gr=True)

@@ -34,7 +34,15 @@ def build(name):
     for cid,cname in CT.CATS:
         tops=[]
         for t in (x for x in T if x["cat"]==cid):
-            o={"id":t["id"],"name":t["name"],"question":t["q"],
+            if t.get("gr"):   # directional pair (action maps; AGENTS.md "Directional pair"): type give_receive + labels, no poles/widget
+                assert len(t["poles"])==2 and t["poles"][0][0]=="give" and t["poles"][1][0]=="receive",t["name"]
+                o={"id":t["id"],"name":t["name"],"type":"give_receive","give_label":t["poles"][0][1],"receive_label":t["poles"][1][1],
+                   "question":t["q"],
+                   "hovertip":{"issue":t["q"],"poles":[{"label":short(p[1]),"text":p[2]} for p in t["poles"]]},
+                   "glyph":G[t["glyph"]],"glyphLabel":t["glyph"]+" icon","risk":bool(t.get("risk",False)),
+                   "source":f"{res} §3.{t['sec']}"}
+            else:
+              o={"id":t["id"],"name":t["name"],"question":t["q"],
                "poles":[{"key":p[0],"label":p[1]} for p in t["poles"]],
                "hovertip":{"issue":t["q"],"poles":[{"label":short(p[1]),"text":p[2]} for p in t["poles"]]},
                "glyph":G[t["glyph"]],"glyphLabel":t["glyph"]+" icon","risk":bool(t.get("risk",False)),
@@ -50,7 +58,9 @@ def build(name):
             if act:
                 assert "|" not in s,(aid,t["id"],s); advs=[int(x) for x in s.split(",")]
                 assert len(advs)==len(t["poles"]),(aid,t["id"],s)
-                one={p[0]:v for p,v in zip(t["poles"],advs)}; one["intensity"]=intensity(advs); ratings[t["id"]]=one
+                one={p[0]:v for p,v in zip(t["poles"],advs)}
+                if not t.get("gr"): one["intensity"]=intensity(advs)   # give_receive: plain {"give": v, "receive": v} (AGENTS.md)
+                ratings[t["id"]]=one
             else:
                 advs,op=s.split("|"); op=int(op); advs=[int(x) for x in advs.split(",")]
                 assert len(advs)==len(t["poles"]),(aid,t["id"],s)
