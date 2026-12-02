@@ -1,0 +1,31 @@
+# Progress manifest (commission 2026-12-02)
+
+Frozen SHA = the commit that first added the skin's JSON on this branch. "Compared" = Phase 5 (`comparison/<skin>-comparison.md`) and Phase 6 (`comparison/<skin>-synthesis.md`) written. Phase 7 and the consolidated report are left to the final batch.
+
+| Skin | Frozen SHA | Later commits / status | Exposure notes | Phase 5-6 |
+|---|---|---|---|---|
+| chem | `da15f36` | retrofit in progress (other worker) | blind (baseline exposure only) | pending |
+| theori | `da15f36` | 810c450; retrofit in progress (other worker) | blind (baseline exposure only) | pending |
+| quanta | `da15f36` | 810c450; retrofit in progress (other worker) | blind (baseline exposure only) | pending |
+| experi | `da15f36` | retrofit in progress (other worker) | blind (baseline exposure only) | pending |
+| simul | `da15f36` | none | blind (baseline exposure only) | pending |
+| matter | `da15f36` | none | blind (baseline exposure only) | pending |
+| praxi | `da15f36` | none | blind (baseline exposure only) | pending |
+| bio | `da15f36` | 15df8bc | blind (baseline exposure only) | pending |
+| aesth | `da15f36` | none | blind (baseline exposure only) | pending |
+| lingua | `da15f36` | none | blind (baseline exposure only) | pending |
+| nous | `da15f36` | 810c450, 15df8bc (Levin redo) | post-freeze directed redo; frozen = blind | pending |
+| philos | `da15f36` | none | blind (baseline exposure only) | pending |
+| dharma | `da15f36` | 810c450, 15df8bc | blind (baseline exposure only) | pending |
+| fores | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
+| fast | `da15f36` | 15df8bc | blind (baseline exposure only) | pending |
+| dance | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | pending |
+| quest | `da15f36` | dbdb722 (give/receive) | post-freeze owner-shaped topics | pending |
+| voca | `da15f36` | none | blind (baseline exposure only) | pending |
+| tech | `da15f36` | 810c450 | blind (baseline exposure only) | pending |
+| polis | `da15f36` | 810c450 | guide example seen | pending |
+| sex | `ce2016c` | 810c450 (positions) | post-freeze directed positions; frozen = blind core | pending |
+| sage | `1720a95` | none | Flex-doc wording | pending |
+| discourse | `0b80f9c` | none | app Indaba wording | pending |
+| metaindaba | `d5d3297` | none | app framing | pending |
+| flex | `fbc2d1b` | none | NOT fully blind (owner order) | pending |
