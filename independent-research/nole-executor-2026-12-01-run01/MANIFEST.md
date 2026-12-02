@@ -6,10 +6,10 @@ Frozen SHA = the commit that first added the skin's JSON on this branch. "Compar
 
 | Skin | Frozen SHA | Later commits / status | Exposure notes | Phase 5-6 |
 |---|---|---|---|---|
-| chem | `da15f36` | retrofit in progress (other worker) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/chem-comparison.md), [synthesis](comparison/chem-synthesis.md) |
-| theori | `da15f36` | 810c450; retrofit in progress (other worker) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/theori-comparison.md), [synthesis](comparison/theori-synthesis.md) |
-| quanta | `da15f36` | 810c450; retrofit in progress (other worker) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/quanta-comparison.md), [synthesis](comparison/quanta-synthesis.md) |
-| experi | `da15f36` | retrofit in progress (other worker) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/experi-comparison.md), [synthesis](comparison/experi-synthesis.md) |
+| chem | `da15f36` | rules retrofit committed by another worker in db5695f (owner-approved 2026-12-02 08:51 CST) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/chem-comparison.md), [synthesis](comparison/chem-synthesis.md) |
+| theori | `da15f36` | 810c450; rules retrofit committed by another worker in db5695f (owner-approved 2026-12-02 08:51 CST) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/theori-comparison.md), [synthesis](comparison/theori-synthesis.md) |
+| quanta | `da15f36` | 810c450; rules retrofit committed by another worker in db5695f (owner-approved 2026-12-02 08:51 CST) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/quanta-comparison.md), [synthesis](comparison/quanta-synthesis.md) |
+| experi | `da15f36` | rules retrofit committed by another worker in db5695f (owner-approved 2026-12-02 08:51 CST) | blind (baseline exposure only) | done, batch 1: [comparison](comparison/experi-comparison.md), [synthesis](comparison/experi-synthesis.md) |
 | simul | `da15f36` | none | blind (baseline exposure only) | done, batch 1: [comparison](comparison/simul-comparison.md), [synthesis](comparison/simul-synthesis.md) |
 | matter | `da15f36` | none | blind (baseline exposure only) | done, batch 1: [comparison](comparison/matter-comparison.md), [synthesis](comparison/matter-synthesis.md) |
 | praxi | `da15f36` | none | blind (baseline exposure only) | done, batch 2: [comparison](comparison/praxi-comparison.md), [synthesis](comparison/praxi-synthesis.md) |

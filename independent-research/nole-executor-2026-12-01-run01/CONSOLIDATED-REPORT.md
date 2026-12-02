@@ -33,10 +33,10 @@ Caveats. The cap rule (an archetype 80+ on at most three topics) came from the c
 
 | Skin | Headline | Verdict | Flag |
 |---|---|---|---|
-| Chem | Existing is a deep disciplinary map with few statistics; independent is a lighter public-controversy map with sourced figures | Combine, existing base | Retrofit in progress by another worker |
-| Theori | Existing maps branches and foundations for mathematicians; independent is accessible and adds machines and education | Combine, independent core plus advanced layer | Retrofit in progress |
-| Quanta | Existing is bigger and richer on symmetry and fine-tuning; independent adds method and community with sourced figures | Combine | Retrofit in progress |
-| Experi | Existing is lab-culture and instruments; independent is live disputes with the best evidence density in its batch | Combine | Retrofit in progress |
+| Chem | Existing is a deep disciplinary map with few statistics; independent is a lighter public-controversy map with sourced figures | Combine, existing base | Retrofit by another worker (db5695f), not measured here |
+| Theori | Existing maps branches and foundations for mathematicians; independent is accessible and adds machines and education | Combine, independent core plus advanced layer | Retrofit by another worker (db5695f), not measured here |
+| Quanta | Existing is bigger and richer on symmetry and fine-tuning; independent adds method and community with sourced figures | Combine | Retrofit by another worker (db5695f), not measured here |
+| Experi | Existing is lab-culture and instruments; independent is live disputes with the best evidence density in its batch | Combine | Retrofit by another worker (db5695f), not measured here |
 | Simul | Existing is the stronger epistemology; independent is topical and far better evidenced | Combine | |
 | Matter | Independent is cap-compliant and 62% sourced; existing is broader across sectors | Preserve independent base | |
 | Praxi | Existing is large (225 poles, 32 'X vs. Y' names); independent covers AI and public life | Combine | |
