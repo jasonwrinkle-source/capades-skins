@@ -70,11 +70,11 @@
 
 ## 10. Where the independent skin is superior
 
-- Governance, biomedicine and publishing topics; broader and more neutral archetype set; same evidence density.
+- Research governance and publishing topics (no production topic name mentions peer review or publishing), biomedicine controversies; broader and more neutral archetype set; similar evidence density.
 
 ## 11. Where neither is satisfactory
 
-- Both under-cover plant biology and microbiology as stances.
+- No survey of how biologists divide on the contested topics was found by either.
 
 ## 12. Suitability for actual use within FlexCapades
 

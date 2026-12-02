@@ -30,7 +30,7 @@
 
 - **Existing:** Applied mathematics from the practitioner's chair: the art of modelling (13), computation and method (12), domains and arenas (11), uncertainty and data (18), rigour and validation (12), the applied life (9). Meter label 'practice'.
 - **Independent:** Applied mathematics and its public stakes: statistics and evidence (7), modelling practice (7), numerics and optimisation (7), mathematics and AI (7), mathematics in public life (7: census privacy, gerrymandering, voting), profession, industry and education (7).
-- **Practical consequence:** Production asks 'which kind of applied mathematician are you?'; independent asks 'what should applied mathematics do and be trusted for?'. They share statistics and modelling methodology and diverge on AI, fairness and civic topics, which independent covers and production does not name in its category list.
+- **Practical consequence:** Production asks 'which kind of applied mathematician are you?'; independent asks 'what should applied mathematics do and be trusted for?'. They share statistics and modelling methodology. Production has one fairness topic ('Algorithmic Fairness, Accountability & Weapons of Math Destruction') and control topics ('Classical Optimal Control & MPC vs. Reinforcement Learning'); independent has fairness, AI-benchmark, census-privacy and voting topics, and no control-theory topic.
 
 ## 3. Academic grounding and construct validity
 
@@ -71,7 +71,7 @@
 ## 10. Where the independent skin is superior
 
 - Sourced statistics on half of poles against 3%.
-- AI, fairness, privacy and voting topics.
+- More AI, privacy and voting topics (production has one fairness topic and no topic named for privacy or voting).
 - Cap-compliant archetypes and manageable size.
 
 ## 11. Where neither is satisfactory
@@ -84,4 +84,4 @@
 
 ## 13. Self-criticism of the independent version
 
-- Thin on method taxonomy (little on PDE or control specifics); may overweight statistics versus other applied mathematics.
+- Thin on method taxonomy (no control-theory or spatial-statistics topic, both of which production has); may overweight statistics versus other applied mathematics.

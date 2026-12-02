@@ -64,7 +64,7 @@
 
 ## 9. Where the existing skin is superior
 
-- Personal-taste coverage including food, fashion, architecture and music, which independent omits entirely.
+- Personal-taste coverage including food (Dining, Food, Heat), fashion and interiors, which independent omits; independent has only two music and performance topics.
 - Approachable, enjoyable topics.
 
 ## 10. Where the independent skin is superior
@@ -73,7 +73,7 @@
 
 ## 11. Where neither is satisfactory
 
-- Neither covers performing arts (theatre, dance beyond one stance) or games as an art form.
+- No topic in either names film, theatre or games.
 
 ## 12. Suitability for actual use within FlexCapades
 

@@ -30,7 +30,7 @@
 
 - **Existing:** Consciousness and mind seen through Levin's framework: what is a mind (11), what is a self (5), the new beings (7), the bioelectric pattern (7), agency at every scale (6), death and continuity (5), who counts (6), the human case (8). Meter 'conviction'.
 - **Independent:** Frozen blind version: theories of consciousness (7), machine minds (7), animal and edge-case minds (7), self, will and agency (7), mental health and diagnosis (7), altered states, death and neurotech (7). Meter 'awareness'.
-- **Practical consequence:** Almost no overlap in topics. Production is a deep, single-lineage map; the independent frozen version is a broad one. A user not aware of Levin's work cannot place themselves in production; a Levin-follower finds little to differentiate in the independent version.
+- **Practical consequence:** Small overlap in topics (mind uploading appears in both). Production is a deep, single-lineage map; the independent frozen version is a broad one. A user not aware of Levin's work cannot place themselves in production; a Levin-follower finds little to differentiate in the independent version.
 
 ## 3. Academic grounding and construct validity
 

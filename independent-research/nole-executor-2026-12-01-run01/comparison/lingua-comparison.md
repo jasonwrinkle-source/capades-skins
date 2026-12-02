@@ -72,7 +72,7 @@
 
 ## 11. Where neither is satisfactory
 
-- Neither covers sign languages as a stance or multilingual cognition in depth (not verified by full search).
+- No survey of linguists' or the public's views on the contested topics was found by either; both have bilingualism and sign-language topics.
 
 ## 12. Suitability for actual use within FlexCapades
 

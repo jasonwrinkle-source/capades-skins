@@ -14,7 +14,7 @@
 - The placeholder domain line.
 
 ## Add
-- Sign-language stances.
+- Nothing essential; fill any gaps found when merging the two topic lists.
 
 ## Reorganise or reconsider
 - None needed.
