@@ -1,0 +1,592 @@
+{
+  "skin": "theoricapades-inventory",
+  "name": "Theoricapades — interests",
+  "domain": "pure mathematics as something you solve, read, watch, make and share",
+  "meter": "interest",
+  "about": "The interest layer of Theoricapades. The stance map asks what you think mathematics is and how it should be done. This layer asks what you enjoy doing with mathematics: puzzles and competitions, reading and videos, proof assistants and computation, mathematical art, and clubs and events. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xthc51",
+      "name": "Puzzles and problems",
+      "about": "Mathematics as a challenge.",
+      "topics": [
+        {
+          "id": "xth5001",
+          "name": "Logic and number puzzles",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy logic and number puzzles such as sudoku and KenKen?",
+          "research": {
+            "self": {
+              "reasons": "Sudoku and KenKen are logic puzzles, and puzzle columns such as Martin Gardner's Mathematical Games in Scientific American popularised recreational mathematics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem just past your level."
+            }
+          }
+        },
+        {
+          "id": "xth5002",
+          "name": "Competition problems",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy olympiad-style competition problems?",
+          "research": {
+            "self": {
+              "reasons": "The International Mathematical Olympiad has been held since 1959, and the Art of Problem Solving community trains for it.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem just past your level."
+            }
+          }
+        },
+        {
+          "id": "xth5003",
+          "name": "Programming challenges",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mathematical programming challenges such as Project Euler?",
+          "research": {
+            "self": {
+              "reasons": "Project Euler has posed mathematical problems meant to be solved with short programs since 2001.",
+              "statistic": "No reliable statistic found.",
+              "move": "A problem just past your level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xthc52",
+      "name": "Reading",
+      "about": "Mathematics on the page.",
+      "topics": [
+        {
+          "id": "xth5004",
+          "name": "Popular mathematics books",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy popular mathematics books?",
+          "research": {
+            "self": {
+              "reasons": "Examples include G. H. Hardy's A Mathematician's Apology and Simon Singh's Fermat's Last Theorem.",
+              "statistic": "No reliable statistic found.",
+              "move": "A book at the right depth."
+            }
+          }
+        },
+        {
+          "id": "xth5005",
+          "name": "Textbooks for self-study",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy working through mathematics textbooks on your own?",
+          "research": {
+            "self": {
+              "reasons": "Many self-learners use free texts and course materials such as MIT OpenCourseWare.",
+              "statistic": "No reliable statistic found.",
+              "move": "A book at the right depth."
+            }
+          }
+        },
+        {
+          "id": "xth5006",
+          "name": "History of mathematics",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy the history of mathematics and mathematicians?",
+          "research": {
+            "self": {
+              "reasons": "The MacTutor History of Mathematics archive at the University of St Andrews holds biographies of mathematicians.",
+              "statistic": "No reliable statistic found.",
+              "move": "A book at the right depth."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xthc53",
+      "name": "Watching and listening",
+      "about": "Mathematics on screen.",
+      "topics": [
+        {
+          "id": "xth5007",
+          "name": "Visual explanation videos",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visual mathematics videos such as 3Blue1Brown?",
+          "research": {
+            "self": {
+              "reasons": "3Blue1Brown, by Grant Sanderson, explains mathematics with animation.",
+              "statistic": "No reliable statistic found.",
+              "move": "A video that makes it click."
+            }
+          }
+        },
+        {
+          "id": "xth5008",
+          "name": "Mathematician interviews",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy interviews and talks with mathematicians, such as Numberphile?",
+          "research": {
+            "self": {
+              "reasons": "Numberphile, produced by Brady Haran, features mathematicians explaining topics on camera.",
+              "statistic": "No reliable statistic found.",
+              "move": "A video that makes it click."
+            }
+          }
+        },
+        {
+          "id": "xth5009",
+          "name": "Lecture recordings",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy recorded university mathematics lectures?",
+          "research": {
+            "self": {
+              "reasons": "Universities publish lecture series online, for example through MIT OpenCourseWare and the Institute for Advanced Study's video archive.",
+              "statistic": "No reliable statistic found.",
+              "move": "A video that makes it click."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xthc54",
+      "name": "Tools and computation",
+      "about": "Mathematics with a machine.",
+      "topics": [
+        {
+          "id": "xth5010",
+          "name": "Proof assistants",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy formalising proofs in a proof assistant such as Lean?",
+          "research": {
+            "self": {
+              "reasons": "Lean's mathematics library, mathlib, is a community-built library of formalised mathematics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tool that checks your work."
+            }
+          }
+        },
+        {
+          "id": "xth5011",
+          "name": "Computer algebra and notebooks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy exploring mathematics with computer algebra or notebooks?",
+          "research": {
+            "self": {
+              "reasons": "Tools include SageMath, Mathematica and Jupyter notebooks.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tool that checks your work."
+            }
+          }
+        },
+        {
+          "id": "xth5012",
+          "name": "Graphing and geometry software",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy playing with graphing and geometry software?",
+          "research": {
+            "self": {
+              "reasons": "GeoGebra and Desmos are free graphing and geometry tools widely used in teaching.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tool that checks your work."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xthc55",
+      "name": "Art and making",
+      "about": "Mathematics you can see or hold.",
+      "topics": [
+        {
+          "id": "xth5013",
+          "name": "Origami and folding",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mathematical origami and paper folding?",
+          "research": {
+            "self": {
+              "reasons": "Robert J. Lang and others have used mathematics to design origami, and fold-and-cut problems are studied in computational geometry.",
+              "statistic": "No reliable statistic found.",
+              "move": "A pattern you can make yourself."
+            }
+          }
+        },
+        {
+          "id": "xth5014",
+          "name": "Mathematical knitting and crochet",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mathematical knitting or crochet, such as hyperbolic crochet?",
+          "research": {
+            "self": {
+              "reasons": "Daina Taimina's crocheted models of the hyperbolic plane, first made in 1997, are a known example.",
+              "statistic": "No reliable statistic found.",
+              "move": "A pattern you can make yourself."
+            }
+          }
+        },
+        {
+          "id": "xth5015",
+          "name": "Tilings and patterns",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy tilings, tessellations and geometric patterns?",
+          "research": {
+            "self": {
+              "reasons": "M. C. Escher's tessellations and the 2023 discovery of the aperiodic hat tile are well-known examples.",
+              "statistic": "No reliable statistic found.",
+              "move": "A pattern you can make yourself."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xthc56",
+      "name": "Clubs and events",
+      "about": "Mathematics with other people.",
+      "topics": [
+        {
+          "id": "xth5016",
+          "name": "Maths circles",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy maths circles and problem-solving groups?",
+          "research": {
+            "self": {
+              "reasons": "Math circles, with roots in Eastern Europe, meet in many cities to work on problems together.",
+              "statistic": "No reliable statistic found.",
+              "move": "A friendly room to join."
+            }
+          }
+        },
+        {
+          "id": "xth5017",
+          "name": "Pi Day and public events",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy public mathematics events such as Pi Day?",
+          "research": {
+            "self": {
+              "reasons": "Pi Day on 14 March is marked by schools and museums.",
+              "statistic": "No reliable statistic found.",
+              "move": "A friendly room to join."
+            }
+          }
+        },
+        {
+          "id": "xth5018",
+          "name": "Mathematics museums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mathematics museums and exhibitions?",
+          "research": {
+            "self": {
+              "reasons": "The National Museum of Mathematics (MoMath) in New York opened in 2012.",
+              "statistic": "No reliable statistic found.",
+              "move": "A friendly room to join."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "theoricapades-inventory-1": {
+      "name": "The Puzzler",
+      "count": 18,
+      "about": "Can't leave a problem unsolved.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Puzzler",
+        "archetype": "The Puzzler",
+        "aboutMe": "One more puzzle, then sleep.",
+        "ratings": {
+          "xth5001": 87,
+          "xth5002": 94,
+          "xth5003": 51,
+          "xth5004": 12,
+          "xth5005": 2,
+          "xth5006": 13,
+          "xth5007": 13,
+          "xth5008": 24,
+          "xth5009": -58,
+          "xth5010": 20,
+          "xth5011": 10,
+          "xth5012": 21,
+          "xth5013": 6,
+          "xth5014": 17,
+          "xth5015": 7,
+          "xth5016": 33,
+          "xth5017": 23,
+          "xth5018": 34
+        },
+        "skin": "theoricapades-inventory"
+      },
+      "skin": "theoricapades-inventory",
+      "kind": "archetype"
+    },
+    "theoricapades-inventory-2": {
+      "name": "The Self-Studier",
+      "count": 18,
+      "about": "Works through books with a pencil.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Self-Studier",
+        "archetype": "The Self-Studier",
+        "aboutMe": "Chapter four, exercise twelve.",
+        "ratings": {
+          "xth5001": 26,
+          "xth5002": 16,
+          "xth5003": 27,
+          "xth5004": 57,
+          "xth5005": 87,
+          "xth5006": 58,
+          "xth5007": 39,
+          "xth5008": 29,
+          "xth5009": 92,
+          "xth5010": 25,
+          "xth5011": 15,
+          "xth5012": 26,
+          "xth5013": -19,
+          "xth5014": -8,
+          "xth5015": -18,
+          "xth5016": 3,
+          "xth5017": -43,
+          "xth5018": 4
+        },
+        "skin": "theoricapades-inventory"
+      },
+      "skin": "theoricapades-inventory",
+      "kind": "archetype"
+    },
+    "theoricapades-inventory-3": {
+      "name": "The Video Learner",
+      "count": 18,
+      "about": "Learns by watching it animated.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Video Learner",
+        "archetype": "The Video Learner",
+        "aboutMe": "Grant Sanderson made it click.",
+        "ratings": {
+          "xth5001": 16,
+          "xth5002": 6,
+          "xth5003": 17,
+          "xth5004": 12,
+          "xth5005": 23,
+          "xth5006": 13,
+          "xth5007": 88,
+          "xth5008": 87,
+          "xth5009": 65,
+          "xth5010": -56,
+          "xth5011": 16,
+          "xth5012": 6,
+          "xth5013": 27,
+          "xth5014": 17,
+          "xth5015": 28,
+          "xth5016": 18,
+          "xth5017": 29,
+          "xth5018": 19
+        },
+        "skin": "theoricapades-inventory"
+      },
+      "skin": "theoricapades-inventory",
+      "kind": "archetype"
+    },
+    "theoricapades-inventory-4": {
+      "name": "The Formaliser",
+      "count": 18,
+      "about": "Wants the computer to check it.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Formaliser",
+        "archetype": "The Formaliser",
+        "aboutMe": "If Lean accepts it, I'm done.",
+        "ratings": {
+          "xth5001": 21,
+          "xth5002": 32,
+          "xth5003": 85,
+          "xth5004": 28,
+          "xth5005": 18,
+          "xth5006": 29,
+          "xth5007": 4,
+          "xth5008": 15,
+          "xth5009": 5,
+          "xth5010": 90,
+          "xth5011": 93,
+          "xth5012": 61,
+          "xth5013": -13,
+          "xth5014": -52,
+          "xth5015": -12,
+          "xth5016": -12,
+          "xth5017": -1,
+          "xth5018": -11
+        },
+        "skin": "theoricapades-inventory"
+      },
+      "skin": "theoricapades-inventory",
+      "kind": "archetype"
+    },
+    "theoricapades-inventory-5": {
+      "name": "The Pattern Maker",
+      "count": 18,
+      "about": "Sees mathematics in craft and art.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Pattern Maker",
+        "archetype": "The Pattern Maker",
+        "aboutMe": "Hyperbolic crochet is my love language.",
+        "ratings": {
+          "xth5001": -4,
+          "xth5002": -60,
+          "xth5003": -3,
+          "xth5004": 13,
+          "xth5005": 3,
+          "xth5006": 14,
+          "xth5007": 19,
+          "xth5008": 30,
+          "xth5009": 20,
+          "xth5010": 16,
+          "xth5011": 6,
+          "xth5012": 17,
+          "xth5013": 93,
+          "xth5014": 85,
+          "xth5015": 94,
+          "xth5016": 65,
+          "xth5017": 66,
+          "xth5018": 67
+        },
+        "skin": "theoricapades-inventory"
+      },
+      "skin": "theoricapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in mathematics."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in mathematics — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the mathematics activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in mathematics.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific mathematics activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in mathematics — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in mathematics.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific mathematics activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of mathematics activities from two or more selected profiles.",
+      "viewNavTip": "Plan mathematics activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real mathematics activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of mathematics activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

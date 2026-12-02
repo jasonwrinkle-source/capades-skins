@@ -1,0 +1,592 @@
+{
+  "skin": "mattercapades-inventory",
+  "name": "Mattercapades — interests",
+  "domain": "applied physics, materials and quantum technology as something you build, try, follow and visit",
+  "meter": "interest",
+  "about": "The interest layer of Mattercapades. The stance map asks what you think about applied-physics strategy, quantum hardware, energy and materials. This layer asks what you enjoy doing with them: building electronics, trying quantum computers online, home energy projects, materials and fabrication, following the news, and visiting labs and shows. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xmac51",
+      "name": "Electronics and building",
+      "about": "Hardware on your own bench.",
+      "topics": [
+        {
+          "id": "xma5001",
+          "name": "Electronics kits and microcontrollers",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy building with microcontrollers such as Arduino or Raspberry Pi?",
+          "research": {
+            "self": {
+              "reasons": "Arduino boards and the Raspberry Pi are widely used by hobbyists and schools.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit that works first time."
+            }
+          }
+        },
+        {
+          "id": "xma5002",
+          "name": "Amateur radio",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy amateur radio?",
+          "research": {
+            "self": {
+              "reasons": "Amateur radio operators are licensed by national regulators, and clubs such as the ARRL in the US support them.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit that works first time."
+            }
+          }
+        },
+        {
+          "id": "xma5003",
+          "name": "Repairing devices",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy repairing electronics and devices?",
+          "research": {
+            "self": {
+              "reasons": "Repair Cafés, begun in Amsterdam in 2009, and iFixit's repair guides help people fix their own devices.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit that works first time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xmac52",
+      "name": "Quantum, hands on",
+      "about": "Quantum technology you can try.",
+      "topics": [
+        {
+          "id": "xma5004",
+          "name": "Programming real quantum computers",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy running programs on real quantum computers through the cloud?",
+          "research": {
+            "self": {
+              "reasons": "IBM has offered public cloud access to quantum processors since 2016.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tutorial with real hardware at the end."
+            }
+          }
+        },
+        {
+          "id": "xma5005",
+          "name": "Quantum games and simulators",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy quantum games and simulators?",
+          "research": {
+            "self": {
+              "reasons": "Examples include the browser simulator Quirk and Quantum Moves, a citizen-science game from Aarhus University.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tutorial with real hardware at the end."
+            }
+          }
+        },
+        {
+          "id": "xma5006",
+          "name": "Quantum courses",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy online courses on quantum computing?",
+          "research": {
+            "self": {
+              "reasons": "Open materials include the Qiskit textbook and university courses on platforms such as edX.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tutorial with real hardware at the end."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xmac53",
+      "name": "Energy at home",
+      "about": "Energy you can see on your own meter.",
+      "topics": [
+        {
+          "id": "xma5007",
+          "name": "Home solar and batteries",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy planning or monitoring home solar panels and batteries?",
+          "research": {
+            "self": {
+              "reasons": "Rooftop solar owners often track generation with inverter apps and community tools such as PVOutput.",
+              "statistic": "No reliable statistic found.",
+              "move": "Numbers from your own house."
+            }
+          }
+        },
+        {
+          "id": "xma5008",
+          "name": "Energy monitoring",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy measuring and cutting your home energy use?",
+          "research": {
+            "self": {
+              "reasons": "Smart meters and open projects such as OpenEnergyMonitor let households log their energy use.",
+              "statistic": "No reliable statistic found.",
+              "move": "Numbers from your own house."
+            }
+          }
+        },
+        {
+          "id": "xma5009",
+          "name": "Electric vehicles and e-bikes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy electric vehicles and e-bikes as technology?",
+          "research": {
+            "self": {
+              "reasons": "EV and e-bike owner communities share data on range, charging and batteries.",
+              "statistic": "No reliable statistic found.",
+              "move": "Numbers from your own house."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xmac54",
+      "name": "Materials and fabrication",
+      "about": "Making things from stuff.",
+      "topics": [
+        {
+          "id": "xma5010",
+          "name": "3D printing",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy 3D printing?",
+          "research": {
+            "self": {
+              "reasons": "Desktop 3D printing grew after the RepRap project, started at the University of Bath in 2005.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to a machine and a mentor."
+            }
+          }
+        },
+        {
+          "id": "xma5011",
+          "name": "Makerspaces",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy working in a makerspace or fab lab?",
+          "research": {
+            "self": {
+              "reasons": "The Fab Lab network began at MIT's Center for Bits and Atoms in the early 2000s.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to a machine and a mentor."
+            }
+          }
+        },
+        {
+          "id": "xma5012",
+          "name": "Metalwork and casting",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy metalwork, forging or casting?",
+          "research": {
+            "self": {
+              "reasons": "Hobby metalwork, blacksmithing and casting are taught in community workshops and colleges.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to a machine and a mentor."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xmac55",
+      "name": "Following the field",
+      "about": "Keeping up with new technology.",
+      "topics": [
+        {
+          "id": "xma5013",
+          "name": "Technology news",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following news on chips, batteries and quantum hardware?",
+          "research": {
+            "self": {
+              "reasons": "Outlets such as IEEE Spectrum and Physics World cover applied physics and engineering.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust."
+            }
+          }
+        },
+        {
+          "id": "xma5014",
+          "name": "Engineering explainer videos",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy engineering and materials explainer videos?",
+          "research": {
+            "self": {
+              "reasons": "Channels such as Applied Science, by Ben Krasnow, and Practical Engineering explain technology on video.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust."
+            }
+          }
+        },
+        {
+          "id": "xma5015",
+          "name": "Lab and company talks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy talks from labs and companies about their technology?",
+          "research": {
+            "self": {
+              "reasons": "National labs and companies publish talks and lab tours online, for example CERN's and NIST's public channels.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xmac56",
+      "name": "Places and events",
+      "about": "Where technology is shown.",
+      "topics": [
+        {
+          "id": "xma5016",
+          "name": "Science and technology museums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science and technology museums?",
+          "research": {
+            "self": {
+              "reasons": "Museums such as the Deutsches Museum in Munich and the Science Museum in London show technology collections.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        },
+        {
+          "id": "xma5017",
+          "name": "Lab open days",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy lab open days, such as at CERN or national laboratories?",
+          "research": {
+            "self": {
+              "reasons": "CERN and many national laboratories hold public open days and run guided visits.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        },
+        {
+          "id": "xma5018",
+          "name": "Maker Faires and trade shows",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy Maker Faires and technology shows?",
+          "research": {
+            "self": {
+              "reasons": "Maker Faire began in 2006 in San Mateo, California, and the CES trade show is held each year in Las Vegas.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "mattercapades-inventory-1": {
+      "name": "The Tinkerer",
+      "count": 18,
+      "about": "Solder smoke is a happy smell.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Tinkerer",
+        "archetype": "The Tinkerer",
+        "aboutMe": "If it has a circuit, I can fix it.",
+        "ratings": {
+          "xma5001": 89,
+          "xma5002": 61,
+          "xma5003": 91,
+          "xma5004": 17,
+          "xma5005": 7,
+          "xma5006": 18,
+          "xma5007": 13,
+          "xma5008": 24,
+          "xma5009": 14,
+          "xma5010": 40,
+          "xma5011": 30,
+          "xma5012": 41,
+          "xma5013": 16,
+          "xma5014": 27,
+          "xma5015": -40,
+          "xma5016": 28,
+          "xma5017": 18,
+          "xma5018": 29
+        },
+        "skin": "mattercapades-inventory"
+      },
+      "skin": "mattercapades-inventory",
+      "kind": "archetype"
+    },
+    "mattercapades-inventory-2": {
+      "name": "The Quantum Curious",
+      "count": 18,
+      "about": "Wants to run a real qubit.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Quantum Curious",
+        "archetype": "The Quantum Curious",
+        "aboutMe": "My first Bell state ran on a real chip.",
+        "ratings": {
+          "xma5001": 26,
+          "xma5002": 16,
+          "xma5003": 27,
+          "xma5004": 86,
+          "xma5005": 68,
+          "xma5006": 89,
+          "xma5007": 4,
+          "xma5008": -6,
+          "xma5009": 5,
+          "xma5010": 5,
+          "xma5011": -5,
+          "xma5012": -40,
+          "xma5013": 26,
+          "xma5014": 37,
+          "xma5015": 27,
+          "xma5016": 23,
+          "xma5017": 13,
+          "xma5018": 24
+        },
+        "skin": "mattercapades-inventory"
+      },
+      "skin": "mattercapades-inventory",
+      "kind": "archetype"
+    },
+    "mattercapades-inventory-3": {
+      "name": "The Home Energy Optimiser",
+      "count": 18,
+      "about": "Watches the meter like a stock price.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Home Energy Optimiser",
+        "archetype": "The Home Energy Optimiser",
+        "aboutMe": "The battery paid for itself this month.",
+        "ratings": {
+          "xma5001": 21,
+          "xma5002": 11,
+          "xma5003": 22,
+          "xma5004": -18,
+          "xma5005": -47,
+          "xma5006": -17,
+          "xma5007": 87,
+          "xma5008": 91,
+          "xma5009": 65,
+          "xma5010": 5,
+          "xma5011": 16,
+          "xma5012": 6,
+          "xma5013": 32,
+          "xma5014": 22,
+          "xma5015": 33,
+          "xma5016": 3,
+          "xma5017": 14,
+          "xma5018": 4
+        },
+        "skin": "mattercapades-inventory"
+      },
+      "skin": "mattercapades-inventory",
+      "kind": "archetype"
+    },
+    "mattercapades-inventory-4": {
+      "name": "The Fabricator",
+      "count": 18,
+      "about": "Prints, cuts and casts.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Fabricator",
+        "archetype": "The Fabricator",
+        "aboutMe": "The makerspace knows me by name.",
+        "ratings": {
+          "xma5001": 26,
+          "xma5002": 37,
+          "xma5003": 27,
+          "xma5004": 3,
+          "xma5005": -7,
+          "xma5006": 4,
+          "xma5007": 9,
+          "xma5008": 20,
+          "xma5009": 10,
+          "xma5010": 85,
+          "xma5011": 85,
+          "xma5012": 95,
+          "xma5013": -55,
+          "xma5014": 7,
+          "xma5015": 18,
+          "xma5016": 23,
+          "xma5017": 34,
+          "xma5018": 24
+        },
+        "skin": "mattercapades-inventory"
+      },
+      "skin": "mattercapades-inventory",
+      "kind": "archetype"
+    },
+    "mattercapades-inventory-5": {
+      "name": "The Tech Spectator",
+      "count": 18,
+      "about": "Loves technology at one remove.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Tech Spectator",
+        "archetype": "The Tech Spectator",
+        "aboutMe": "Show me the lab tour.",
+        "ratings": {
+          "xma5001": -19,
+          "xma5002": -53,
+          "xma5003": -18,
+          "xma5004": 23,
+          "xma5005": 13,
+          "xma5006": 24,
+          "xma5007": 4,
+          "xma5008": 15,
+          "xma5009": 5,
+          "xma5010": 1,
+          "xma5011": -9,
+          "xma5012": 2,
+          "xma5013": 57,
+          "xma5014": 91,
+          "xma5015": 58,
+          "xma5016": 59,
+          "xma5017": 87,
+          "xma5018": 60
+        },
+        "skin": "mattercapades-inventory"
+      },
+      "skin": "mattercapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in applied physics and technology."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in applied physics and technology — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the applied physics and technology activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in applied physics and technology.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific applied physics and technology activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in applied physics and technology — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in applied physics and technology.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific applied physics and technology activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of applied physics and technology activities from two or more selected profiles.",
+      "viewNavTip": "Plan applied physics and technology activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real applied physics and technology activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of applied physics and technology activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

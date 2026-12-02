@@ -1,0 +1,592 @@
+{
+  "skin": "forescapades-inventory",
+  "name": "Forescapades — interests",
+  "domain": "the Abrahamic faiths as practice and interest: worship, study, music, community, places and conversation",
+  "meter": "interest",
+  "about": "The interest layer of Forescapades. The stance map asks what you hold about God, scripture, authority and salvation. This layer asks what you enjoy or value taking part in, whether you belong to a faith or are curious about one: worship, study, music and art, community life, pilgrimage and sacred places, and conversation across traditions. Rate each from strong aversion to strong enthusiasm. A high rating does not imply belief, and a low one does not imply rejection.",
+  "categories": [
+    {
+      "id": "xfoc51",
+      "name": "Worship and prayer",
+      "about": "Taking part in worship.",
+      "topics": [
+        {
+          "id": "xfo5001",
+          "name": "Congregational worship",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy attending congregational worship, such as a church service, synagogue service or Friday prayers?",
+          "research": {
+            "self": {
+              "reasons": "Weekly congregational worship is central in many communities: Sunday services in Christianity, Shabbat services in Judaism and Jumu'ah prayers in Islam.",
+              "statistic": "No reliable statistic found.",
+              "move": "A welcoming service at a time that works."
+            }
+          }
+        },
+        {
+          "id": "xfo5002",
+          "name": "Personal prayer",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you value a habit of personal prayer?",
+          "research": {
+            "self": {
+              "reasons": "Each tradition has fixed personal prayers, such as the Shema, the Lord's Prayer and the five daily salat.",
+              "statistic": "No reliable statistic found.",
+              "move": "A welcoming service at a time that works."
+            }
+          }
+        },
+        {
+          "id": "xfo5003",
+          "name": "Festivals and holy days",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy religious festivals and holy days?",
+          "research": {
+            "self": {
+              "reasons": "Major festivals include Passover, Easter, Christmas, Ramadan with Eid al-Fitr, and Eid al-Adha.",
+              "statistic": "No reliable statistic found.",
+              "move": "A welcoming service at a time that works."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xfoc52",
+      "name": "Study",
+      "about": "Reading and learning.",
+      "topics": [
+        {
+          "id": "xfo5004",
+          "name": "Scripture study groups",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy studying scripture in a group, such as a Bible study, Torah study or Qur'an circle?",
+          "research": {
+            "self": {
+              "reasons": "Group study is an established practice: Bible study groups, chavruta and Torah study, and Qur'an study circles (halaqa).",
+              "statistic": "No reliable statistic found.",
+              "move": "A teacher or group at your level."
+            }
+          }
+        },
+        {
+          "id": "xfo5005",
+          "name": "Commentary and theology reading",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading commentary and theology?",
+          "research": {
+            "self": {
+              "reasons": "Each tradition has major commentators, such as Rashi on the Torah, Augustine and Aquinas in Christianity, and al-Tabari on the Qur'an.",
+              "statistic": "No reliable statistic found.",
+              "move": "A teacher or group at your level."
+            }
+          }
+        },
+        {
+          "id": "xfo5006",
+          "name": "Learning a sacred language",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy learning a sacred language, such as Biblical Hebrew, Koine Greek or Classical Arabic?",
+          "research": {
+            "self": {
+              "reasons": "These languages are taught in seminaries, yeshivas, madrasas and university departments.",
+              "statistic": "No reliable statistic found.",
+              "move": "A teacher or group at your level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xfoc53",
+      "name": "Music and art",
+      "about": "Faith in sound and image.",
+      "topics": [
+        {
+          "id": "xfo5007",
+          "name": "Sacred music",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy sacred music, such as choral works, gospel, cantorial music or Qur'an recitation?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Bach's Mass in B minor, gospel choirs, hazzanut and tajwid recitation.",
+              "statistic": "No reliable statistic found.",
+              "move": "A concert or a museum room."
+            }
+          }
+        },
+        {
+          "id": "xfo5008",
+          "name": "Religious art and calligraphy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy religious art and calligraphy?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Christian icons, illuminated Hebrew manuscripts and Islamic calligraphy, shown in collections such as the British Museum's.",
+              "statistic": "No reliable statistic found.",
+              "move": "A concert or a museum room."
+            }
+          }
+        },
+        {
+          "id": "xfo5009",
+          "name": "Sacred architecture",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting churches, synagogues and mosques for their architecture?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Hagia Sophia in Istanbul and the Great Mosque of Córdoba.",
+              "statistic": "No reliable statistic found.",
+              "move": "A concert or a museum room."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xfoc54",
+      "name": "Community life",
+      "about": "Faith with other people.",
+      "topics": [
+        {
+          "id": "xfo5010",
+          "name": "Shared meals",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy shared religious meals, such as a Shabbat dinner, an iftar or a church supper?",
+          "research": {
+            "self": {
+              "reasons": "Shared meals mark many traditions' calendars, including Shabbat dinners, iftars during Ramadan and church potlucks.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that needs a hand."
+            }
+          }
+        },
+        {
+          "id": "xfo5011",
+          "name": "Faith-based volunteering",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy volunteering through a religious group?",
+          "research": {
+            "self": {
+              "reasons": "Faith groups run food banks, shelters and relief agencies, such as Catholic Charities, Islamic Relief and Jewish community federations.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that needs a hand."
+            }
+          }
+        },
+        {
+          "id": "xfo5012",
+          "name": "Youth and fellowship groups",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy fellowship and youth groups?",
+          "research": {
+            "self": {
+              "reasons": "Congregations commonly host youth groups, study fellowships and social clubs.",
+              "statistic": "No reliable statistic found.",
+              "move": "A group that needs a hand."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xfoc55",
+      "name": "Places and pilgrimage",
+      "about": "Journeys to sacred places.",
+      "topics": [
+        {
+          "id": "xfo5013",
+          "name": "Pilgrimage",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you value going on a pilgrimage, such as the Hajj, the Camino de Santiago or a visit to Jerusalem?",
+          "research": {
+            "self": {
+              "reasons": "The Hajj to Mecca is a pillar of Islam, and Christian pilgrims walk routes such as the Camino de Santiago.",
+              "statistic": "No reliable statistic found.",
+              "move": "A route and a reason."
+            }
+          }
+        },
+        {
+          "id": "xfo5014",
+          "name": "Holy Land travel",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy travelling to biblical and historic religious sites?",
+          "research": {
+            "self": {
+              "reasons": "Jerusalem holds sites sacred to all three faiths, including the Western Wall, the Church of the Holy Sepulchre and the al-Aqsa Mosque.",
+              "statistic": "No reliable statistic found.",
+              "move": "A route and a reason."
+            }
+          }
+        },
+        {
+          "id": "xfo5015",
+          "name": "Retreats",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy religious retreats?",
+          "research": {
+            "self": {
+              "reasons": "Retreat houses and monasteries host retreats, for example the Ignatian Spiritual Exercises.",
+              "statistic": "No reliable statistic found.",
+              "move": "A route and a reason."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xfoc56",
+      "name": "Conversation and history",
+      "about": "Talking and learning about faith.",
+      "topics": [
+        {
+          "id": "xfo5016",
+          "name": "Interfaith dialogue",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy interfaith events and conversation?",
+          "research": {
+            "self": {
+              "reasons": "Organisations such as the Parliament of the World's Religions, first held in Chicago in 1893, host interfaith gatherings.",
+              "statistic": "No reliable statistic found.",
+              "move": "A respectful room."
+            }
+          }
+        },
+        {
+          "id": "xfo5017",
+          "name": "History of religion",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy the history of the Abrahamic faiths?",
+          "research": {
+            "self": {
+              "reasons": "Popular histories include Karen Armstrong's A History of God.",
+              "statistic": "No reliable statistic found.",
+              "move": "A respectful room."
+            }
+          }
+        },
+        {
+          "id": "xfo5018",
+          "name": "Religion podcasts and talks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy podcasts and talks about religion?",
+          "research": {
+            "self": {
+              "reasons": "Podcasts and lecture series on religion are produced by universities, faith organisations and independent hosts.",
+              "statistic": "No reliable statistic found.",
+              "move": "A respectful room."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "forescapades-inventory-1": {
+      "name": "The Regular Worshipper",
+      "count": 18,
+      "about": "Rarely misses the weekly gathering.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Regular Worshipper",
+        "archetype": "The Regular Worshipper",
+        "aboutMe": "My week is shaped around it.",
+        "ratings": {
+          "xfo5001": 85,
+          "xfo5002": 89,
+          "xfo5003": 86,
+          "xfo5004": 27,
+          "xfo5005": 17,
+          "xfo5006": 28,
+          "xfo5007": 23,
+          "xfo5008": 34,
+          "xfo5009": 24,
+          "xfo5010": 45,
+          "xfo5011": 35,
+          "xfo5012": 46,
+          "xfo5013": 16,
+          "xfo5014": 27,
+          "xfo5015": 17,
+          "xfo5016": 13,
+          "xfo5017": 3,
+          "xfo5018": -46
+        },
+        "skin": "forescapades-inventory"
+      },
+      "skin": "forescapades-inventory",
+      "kind": "archetype"
+    },
+    "forescapades-inventory-2": {
+      "name": "The Scholar",
+      "count": 18,
+      "about": "Studies the texts closely.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Scholar",
+        "archetype": "The Scholar",
+        "aboutMe": "Give me the commentary and the original language.",
+        "ratings": {
+          "xfo5001": 26,
+          "xfo5002": 16,
+          "xfo5003": 27,
+          "xfo5004": 85,
+          "xfo5005": 68,
+          "xfo5006": 89,
+          "xfo5007": 29,
+          "xfo5008": 19,
+          "xfo5009": 30,
+          "xfo5010": 5,
+          "xfo5011": -5,
+          "xfo5012": -46,
+          "xfo5013": 6,
+          "xfo5014": 17,
+          "xfo5015": 7,
+          "xfo5016": 38,
+          "xfo5017": 28,
+          "xfo5018": 39
+        },
+        "skin": "forescapades-inventory"
+      },
+      "skin": "forescapades-inventory",
+      "kind": "archetype"
+    },
+    "forescapades-inventory-3": {
+      "name": "The Culture Lover",
+      "count": 18,
+      "about": "Drawn by music, art and buildings.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Culture Lover",
+        "archetype": "The Culture Lover",
+        "aboutMe": "Choral evensong and a cathedral roof.",
+        "ratings": {
+          "xfo5001": -4,
+          "xfo5002": -55,
+          "xfo5003": -3,
+          "xfo5004": -3,
+          "xfo5005": 8,
+          "xfo5006": -2,
+          "xfo5007": 86,
+          "xfo5008": 67,
+          "xfo5009": 93,
+          "xfo5010": 5,
+          "xfo5011": 16,
+          "xfo5012": 6,
+          "xfo5013": 37,
+          "xfo5014": 27,
+          "xfo5015": 38,
+          "xfo5016": 28,
+          "xfo5017": 39,
+          "xfo5018": 29
+        },
+        "skin": "forescapades-inventory"
+      },
+      "skin": "forescapades-inventory",
+      "kind": "archetype"
+    },
+    "forescapades-inventory-4": {
+      "name": "The Community Helper",
+      "count": 18,
+      "about": "Faith shows up as service.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Community Helper",
+        "archetype": "The Community Helper",
+        "aboutMe": "Iftar for the neighbourhood is the best night of the year.",
+        "ratings": {
+          "xfo5001": 26,
+          "xfo5002": 37,
+          "xfo5003": 27,
+          "xfo5004": 13,
+          "xfo5005": 3,
+          "xfo5006": -45,
+          "xfo5007": 9,
+          "xfo5008": 20,
+          "xfo5009": 10,
+          "xfo5010": 86,
+          "xfo5011": 87,
+          "xfo5012": 61,
+          "xfo5013": 7,
+          "xfo5014": -3,
+          "xfo5015": 8,
+          "xfo5016": 18,
+          "xfo5017": 29,
+          "xfo5018": 19
+        },
+        "skin": "forescapades-inventory"
+      },
+      "skin": "forescapades-inventory",
+      "kind": "archetype"
+    },
+    "forescapades-inventory-5": {
+      "name": "The Curious Traveller",
+      "count": 18,
+      "about": "Interested from outside or the edges.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Curious Traveller",
+        "archetype": "The Curious Traveller",
+        "aboutMe": "I want to see where it all happened.",
+        "ratings": {
+          "xfo5001": -41,
+          "xfo5002": -18,
+          "xfo5003": -28,
+          "xfo5004": -2,
+          "xfo5005": -12,
+          "xfo5006": -1,
+          "xfo5007": 24,
+          "xfo5008": 35,
+          "xfo5009": 25,
+          "xfo5010": 6,
+          "xfo5011": -4,
+          "xfo5012": 7,
+          "xfo5013": 57,
+          "xfo5014": 90,
+          "xfo5015": 58,
+          "xfo5016": 93,
+          "xfo5017": 93,
+          "xfo5018": 60
+        },
+        "skin": "forescapades-inventory"
+      },
+      "skin": "forescapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in the Abrahamic faiths."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in the Abrahamic faiths — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the faith-related activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in the Abrahamic faiths.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific faith-related activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in the Abrahamic faiths — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in the Abrahamic faiths.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific faith-related activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of faith-related activities from two or more selected profiles.",
+      "viewNavTip": "Plan faith-related activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real faith-related activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of faith-related activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

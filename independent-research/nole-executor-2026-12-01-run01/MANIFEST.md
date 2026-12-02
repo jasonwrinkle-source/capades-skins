@@ -49,3 +49,10 @@ Built from scratch on the owner's instruction for the skins whose versions were 
 | philos | [philos-inventory.json](comparison/inventory/philos-inventory.json) | 26 | 6 | 7 | 0 fail, 0 warn | 1 |
 | polis | [polis-inventory.json](comparison/inventory/polis-inventory.json) | 28 | 6 | 6 | 0 fail, 0 warn | 1 |
 | discourse | [discourse-inventory.json](comparison/inventory/discourse-inventory.json) | 28 | 6 | 6 | 0 fail, 0 warn | 1 |
+| chem | [chem-inventory.json](comparison/inventory/chem-inventory.json) | 18 | 6 | 5 | 0 fail, 0 warn | 2 (lighter) |
+| theori | [theori-inventory.json](comparison/inventory/theori-inventory.json) | 18 | 6 | 5 | 0 fail, 0 warn | 2 (lighter) |
+| matter | [matter-inventory.json](comparison/inventory/matter-inventory.json) | 18 | 6 | 5 | 0 fail, 0 warn | 2 (lighter) |
+| fores | [fores-inventory.json](comparison/inventory/fores-inventory.json) | 18 | 6 | 5 | 0 fail, 0 warn | 2 (lighter) |
+| nous | [nous-inventory.json](comparison/inventory/nous-inventory.json) | 18 | 6 | 5 | 0 fail, 0 warn | 2 (lighter) |
+
+Batch 2 notes: Nous follows the owner's Levin-centred-plus-mainstream ruling (two Levin categories, four mainstream). Fores is worded neutrally across Judaism, Christianity and Islam, and its ratings say nothing about belief. Theori covers pure mathematics, and Matter covers applied physics and quantum technology.
