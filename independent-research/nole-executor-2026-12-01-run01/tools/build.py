@@ -37,8 +37,7 @@ def build(name):
             if t.get("gr"):   # directional pair (action maps; AGENTS.md "Directional pair"): type give_receive + labels, no poles/widget
                 assert len(t["poles"])==2 and t["poles"][0][0]=="give" and t["poles"][1][0]=="receive",t["name"]
                 o={"id":t["id"],"name":t["name"],"type":"give_receive","give_label":t["poles"][0][1],"receive_label":t["poles"][1][1],
-                   "question":t["q"],
-                   "hovertip":{"issue":t["q"],"poles":[{"label":short(p[1]),"text":p[2]} for p in t["poles"]]},
+                   "question":t["q"],   # owner 2026-12-02 (NOLE-003): no poles on give_receive; flank texts stay in research §3
                    "glyph":G[t["glyph"]],"glyphLabel":t["glyph"]+" icon","risk":bool(t.get("risk",False)),
                    "source":f"{res} §3.{t['sec']}"}
             else:

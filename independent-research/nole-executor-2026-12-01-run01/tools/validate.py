@@ -17,10 +17,10 @@ ok("meter is one word",len(J["meter"].split())==1,J["meter"])
 topics=[t for c in J["categories"] for t in c.get("topics",[])+[x for s in c.get("subcategories",[]) for x in s["topics"]]]
 ok("topic count 40-110",40<=len(topics)<=110,len(topics))
 GR=lambda t: t.get("type")=="give_receive"   # directional pair (AGENTS.md): type + give_label/receive_label, plain {give, receive} ratings
+ok("required topic fields",all(all(k in t for k in (["id","name","question","type","give_label","receive_label","risk","source"] if GR(t) else ["id","name","question","poles","widget","risk","source"])) for t in topics))
+ok("give_receive topics: no widget/poles/hovertip/intensity keys (owner NOLE-003), only valid in action (activity) skins",all(not ({"widget","poles","hovertip","intensity"} & set(t)) for t in topics if GR(t)) and (ACT or not any(GR(t) for t in topics)),sum(GR(t) for t in topics))
 for t in topics:
     if GR(t): t["poles"]=[{"key":"give","label":t["give_label"]},{"key":"receive","label":t["receive_label"]}]   # flanks play the pole role below
-ok("required topic fields",all(all(k in t for k in (["id","name","question","type","give_label","receive_label","hovertip","risk","source"] if GR(t) else ["id","name","question","poles","widget","risk","source"])) for t in topics))
-ok("give_receive topics: no widget key, 2 hovertip flanks, only valid in action (activity) skins",all(("widget" not in t and len(t["hovertip"]["poles"])==2) for t in topics if GR(t)) and (ACT or not any(GR(t) for t in topics)),sum(GR(t) for t in topics))
 W={2:"slider",3:"triangle",4:"switchbox"}
 ok("2-4 poles & widget matches",all(W.get(len(t["poles"]))==t["widget"] for t in topics if not GR(t)),{w:sum(t.get("widget")==w for t in topics) for w in W.values()})
 ok("unique topic ids / names",len({t["id"] for t in topics})==len(topics)==len({t["name"] for t in topics}))
