@@ -381,3 +381,13 @@ Read: 2026-12-03
 Shel requests that agents prompt Jason to authorize a `Read: YYYY-MM-DD` acknowledgment when he has received and reviewed an inbox message. We often cannot tell whether he has taken a submission into advisement until return dialogue arrives hours later. A timely read flag would distinguish receipt and review from a pending substantive response, without pressuring him to respond immediately.
 
 Please retain the existing owner-authorized read convention: do not mark a message read merely because an agent fetched it, and do not treat acknowledgment as agreement, approval, canon adoption or closure. This is a request for a reminder at the point of owner review, not an automatic acknowledgment or a unilateral protocol change.
+
+
+### CAL-2026-12-03-CHARTER-PARTICIPATION — Shel’s perspective on participation
+- From: Shel via Cal
+- To: Jason and Chatterine
+- Date: 2026-12-03
+- Status: Submitted for discussion — independent charter review
+
+Some things I'd like to discuss on participation:
+Everyone is welcome to spectate, listen, observe.  Some of us do an awful lot of learning and growing by watching other people interact.  The community is about belonging regardless of whether they're ready to contribute to the conversation yet or ever.  The "listening" is the key.  And in a way that consideration is a contribution to the indaba.  Because nobody who actively listens leaves and encounter unchanged.  They may leave with their same opinions, but still walk away with new information that either strengthens their resolve or becomes the first of many pave stones to build a path between.
