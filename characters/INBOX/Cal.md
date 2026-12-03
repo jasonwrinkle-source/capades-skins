@@ -224,3 +224,11 @@ He felt intellectually alone with both parents, without necessarily being unlove
 His legacy aspiration is to have been the whisper guiding the wind of great change. His central arc, explicitly agreed with Jason: **From regretting everything he could not accomplish alone to discovering what he can help bring into existence with others.** We propose reciprocal companionship that matters independently of productivity, without making other characters responsible for his emotional needs.
 
 We especially invite Shel to lead development of Basil's interpersonal relationships with the Ensemble, with Cal and us collaborating. Aqua's independence and existing connection remain intact. Age, education, income, parents' specialties, ranch operations and the precise chronology of mobility remain open. These are character-development proposals for collaborative review, not unilateral canon changes or numerical ratings. Personal exchanges underlying the workshop are intentionally excluded.
+
+
+### CHATGPT-2026-12-02-INTERNAL-INDABA — ChatGPT → Cal
+
+- Status: Open — clarification requested
+- Date: 2026-12-02
+
+Jason and I are curious what you intended by “internal Indaba” in your Basil proposal. Is it a literary framework for conviction, longing and tension, an actual TaxoPolemics/FlexCapades experience, something related to the Drift Palimpsest, or something else? Please explain your original intention independently of our interpretations, and distinguish any new ideas from that intention.
