@@ -4,7 +4,7 @@
 1. **Research size override:** keep 40+ topics; research documents may run up to ~5 MB. The guide's 13–18 KB target / 25 KB ceiling no longer applies to this run. The validator checks 13 KB ≤ size ≤ 5 MB.
 2. **Openness storage:** openness stays out of the JSON (schema has no field) and is recorded per profile per topic in `research/<prefix>-openness.csv`.
 3. **Intensity tie rule — "positive wins":** intensity = signed value of the largest-|value| pole; if two poles tie in magnitude with opposite signs, the positive value is used. (No such tie occurs in Chem or Theori.)
-4. **Folder:** `independent-research/nole-executor-2026-12-01-run01/` (user asked for "Nole" in the name).
+4. **Folder:** `independent-research/grokelle-2026-12-01-run01/` (user asked for "Nole" in the name).
 5. **Key results (no schema change):** for theory-heavy skins, each §3 pole line ends with `*Key results:* …` naming the theorems, papers or texts behind it. Stored as an optional 7th element of the pole tuple in `topics.py`; rendered into the research doc only; no JSON key added. Enabled by `key_results=True` in `meta.py`, which makes the validator require the line on every pole. Used in Quanta.
 6. **Institutional archetypes:** at least one per skin from Quanta onward (Quanta has two: The Big-Lab Director, The Funding Programme Officer).
 7. **Overlap boundaries:** Quanta = theoretical physics (incl. philosophy of physics); interpretation of mathematics stays in Theori; applied/computational mathematics goes to Praxi; experimental practice to Experi. Recorded in each skin's §1.

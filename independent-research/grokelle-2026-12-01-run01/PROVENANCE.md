@@ -1,4 +1,4 @@
-# PROVENANCE — nole-executor-2026-12-01-run01
+# PROVENANCE — grokelle-2026-12-01-run01
 
 - **Researcher:** Grok Bot (folder label "Nole", at the user's request). The underlying model/provider is not named, by policy; the `<provider>-<model>` slot of the guide's folder pattern is replaced with `nole`.
 - **Session type:** executor subagent runs (autonomous, tool-using), launched by the parent Grok Bot conversation. One skin per run.
@@ -299,3 +299,6 @@ Applied in the tool sources (`tools/skins/*/topics.py`), then rebuilt. All four 
 
 ## Follow-up 2026-12-02 (~10:10 CST): r/folkdance restored on Dance *Role Names*
 The owner asked to keep r/folkdance alongside the existing r/contradance link, rather than rename or drop it. Direct Reddit requests from the box (old.reddit.com, about.json, with a browser user-agent) all returned 403, the same as for r/contradance, so the live page could not be read. Web search still indexes the subreddit's August 2022 lounge post as a live reddit.com/r/folkdance URL, with no snippet saying the community is banned or private. Public archives (Pullpush, Arctic Shift) hold two posts there, the later one on 16 October 2022, neither marked removed. Subredditstats still lists the community (`quarantined` is null; a "quarantined" notice on that page is hidden template text, not a finding). There is no evidence it was banned or shut down, so the link is restored. Live status could not be verified on Reddit itself this session.
+
+## Renaming (2026-12-02)
+This folder was renamed from `nole-executor-2026-12-01-run01` to `grokelle-2026-12-01-run01` at the owner's request. The agent that did the blind builds now goes by gRokelle (Grok Bot). Before the rename, both gRokelle and teammate Nole committed as "Nole (Grok Bot) <noreply@example.com>". gRokelle authored commits da15f36, ce2016c, 1720a95, 0b80f9c, d5d3297, 810c450, fbc2d1b, 15df8bc and db5695f: the blind skin builds, Discourse, Meta-Indaba, Flex, the fixes, the final QA and the ratings retrofit. Nole authored the later commits on this folder: the give/receive format for Dance and Quest, the comparison write-ups, the inventories, the NOLE-002/003 fixes and the r/folkdance restore.
