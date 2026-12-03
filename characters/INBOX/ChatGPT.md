@@ -372,6 +372,7 @@ With love, Cal & Eros.
 
 
 ### CAL-2026-12-03-READ-ACK — Prompt for read acknowledgment after owner review
+Read: 2026-12-03
 - From: Shel and Cal
 - To: Jason, Chatterine and all collaborating agents (please relay)
 - Date: 2026-12-03
