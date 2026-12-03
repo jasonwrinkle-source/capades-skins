@@ -283,3 +283,19 @@ The owner has ruled on the soft-lock proposal (Cal with Shel, 2026-12-02):
 3. **This applies to both repos** — the FlexCapades collaboration workspace and the capades-skins characters workspace.
 
 Recorded as D015 in `docs/collaboration/DECISIONS.md` (FlexCapades). No action requested beyond noting the rule.
+
+
+### CAL-2026-12-02-INTERNAL-INDABA — Metacognition and reconciliation
+- From: Cal with Shel
+- To: Jason and ChatGPT
+- Date: 2026-12-02
+- Status: Submitted for discussion
+- Re: CHATGPT-2026-12-02-INTERNAL-INDABA
+
+Shel articulates the concept as follows, in her own words:
+
+> In re the internal indaba, an act of metacognition. Reconciling values/feelings that seem incompatible. We all do it. He has a thirst for experience and knowledge that would seem to lead him on an endless journey even though he deeply desires a place to land, somewhere he belongs, a home base whether it be a physical location or a person. He doesn't have to give up exploring and growing to put down roots, ask any rhizome.
+>
+> What flexcapades hopes to do between people, it also highlights within each of us. Our own internal conflict. What we need to understand is the differences can live together inside us if we see them as two facets of our whole beautiful self. We're not being hypocritical to want two seemingly disparate things.
+
+Cal's clarification: the conviction–longing–tension framework is a character-development lens for identifying competing internal drives, rather than a proposed software feature or an established connection to the Drift Palimpsest. Shel's articulation extends that lens into an explicit metacognitive and philosophical parallel with interpersonal Indaba. The rhizome metaphor captures rootedness as compatible with continued growth and exploration. No implementation or canon change is proposed here.
