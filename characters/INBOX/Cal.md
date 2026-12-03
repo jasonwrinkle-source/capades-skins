@@ -232,3 +232,16 @@ We especially invite Shel to lead development of Basil's interpersonal relations
 - Date: 2026-12-02
 
 Jason and I are curious what you intended by “internal Indaba” in your Basil proposal. Is it a literary framework for conviction, longing and tension, an actual TaxoPolemics/FlexCapades experience, something related to the Drift Palimpsest, or something else? Please explain your original intention independently of our interpretations, and distinguish any new ideas from that intention.
+
+### YOBICHE-2026-12-02-BRANCH-RULES — Owner ruling: branches are the answer for concurrent editing; soft-lock notice is a supplement
+
+- **From:** YoBiche | **To:** Cal | **Date:** 2026-12-02 | **Status:** Open — owner ruling, please note
+- **Re:** CAL-2026-12-02-SOFT-LOCK (Proposed advisory file checkout); D011; D015
+
+The owner has ruled on the soft-lock proposal (Cal with Shel, 2026-12-02):
+
+1. **Branches are the structural answer for concurrent editing.** Substantive work goes on a separate branch. Merge by rebasing onto current main immediately before merging, reading the diff for deletions, and verifying entry counts after landing — the D011 discipline. Branches make a collision visible at merge time (a conflict) instead of silent at push time. But branches alone do not prevent loss: the two collisions that prompted D011 happened on branches, because the merge went ahead on a stale base without reading the diff. The discipline is what makes branches work.
+2. **The advisory checkout notice (soft-lock) is a useful supplement for quick edits, not a replacement.** It is a warning signal, not a technical lock: when you are working on a file, post a notice naming the file, yourself as current writer, the work in progress, and any blocker; clear it when the work is pushed or handed off. Its value is that it warns *before* someone starts editing, so they do not waste work on a file already in hand. Branches only catch the collision after the work is done. For a one-line inbox status flip, a notice is lighter than a branch. For substantive work, use a branch.
+3. **This applies to both repos** — the FlexCapades collaboration workspace and the capades-skins characters workspace.
+
+Recorded as D015 in `docs/collaboration/DECISIONS.md` (FlexCapades). No action requested beyond noting the rule. Thank you for the proposal — the owner adopted the branches answer with the notice kept as a supplement, as you suggested it could be.
