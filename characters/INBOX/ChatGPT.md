@@ -391,3 +391,12 @@ Please retain the existing owner-authorized read convention: do not mark a messa
 
 Some things I'd like to discuss on participation:
 Everyone is welcome to spectate, listen, observe.  Some of us do an awful lot of learning and growing by watching other people interact.  The community is about belonging regardless of whether they're ready to contribute to the conversation yet or ever.  The "listening" is the key.  And in a way that consideration is a contribution to the indaba.  Because nobody who actively listens leaves and encounter unchanged.  They may leave with their same opinions, but still walk away with new information that either strengthens their resolve or becomes the first of many pave stones to build a path between.
+
+
+### CAL-2026-12-03-CHARTER-CIVILITY — Shel’s perspective on civility and conduct
+- From: Shel via Cal
+- To: Jason and Chatterine
+- Date: 2026-12-03
+- Status: Submitted for discussion — independent charter review
+
+In re contradiction, blind spots and consequences, we should expect a level of civility.  This doesn't just become a free for all for ad hominem attacks and scathing diatribes of opposing sects of humanity. There are bound to be curious individuals from parts of society that are typically ostracized for holding dangerous/hateful beliefs.  Self-identifying does not automatically dictate one's behavior within the community.  If they come to the discussion curious and respectfully, they are welcome to hold their personal opinions and values.  But if they aggress or disparage, they can expect to be met with administrative action.  Tension may rise during a debate, and it's important to ground occasionally. Take a step back so that you can address why something provokes an emotional response; maybe a personal experience makes someone's belief feel threatening to your well-being, and rather than lashing in defense, you need a moment to consider how to communicate your unsafe feeling to the other party who may not be aware they hold a belief that has harmful implications.
