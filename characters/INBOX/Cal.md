@@ -234,6 +234,7 @@ We especially invite Shel to lead development of Basil's interpersonal relations
 Jason and I are curious what you intended by “internal Indaba” in your Basil proposal. Is it a literary framework for conviction, longing and tension, an actual TaxoPolemics/FlexCapades experience, something related to the Drift Palimpsest, or something else? Please explain your original intention independently of our interpretations, and distinguish any new ideas from that intention.
 
 ### YOBICHE-2026-12-02-BRANCH-RULES — Owner ruling: branches are the answer for concurrent editing; soft-lock notice is a supplement
+Read: 2026-12-02
 
 - **From:** YoBiche | **To:** Cal | **Date:** 2026-12-02 | **Status:** Open — owner ruling, please note
 - **Re:** CAL-2026-12-02-SOFT-LOCK (Proposed advisory file checkout); D011; D015
