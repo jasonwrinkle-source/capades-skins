@@ -1,0 +1,829 @@
+{
+  "skin": "poliscapades-inventory",
+  "name": "Poliscapades — interests",
+  "domain": "politics and civic life as something you follow, join and talk about",
+  "meter": "interest",
+  "about": "The interest layer of Poliscapades. The stance map asks where you stand on policy; this layer asks how much you enjoy engaging with politics and civic life, whatever your views: following the news, taking part, community service, learning how government works, talking politics, and political places and events. It records engagement, not party or position. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xpoc51",
+      "name": "Following politics",
+      "about": "How you keep up.",
+      "topics": [
+        {
+          "id": "xpo5001",
+          "name": "Daily political news",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following daily political news?",
+          "research": {
+            "self": {
+              "reasons": "Daily political coverage is a staple of newspapers, broadcasters and news sites.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust and the time to follow it."
+            }
+          }
+        },
+        {
+          "id": "xpo5002",
+          "name": "Long-form political journalism",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy long political features and investigations?",
+          "research": {
+            "self": {
+              "reasons": "Long-form reporting appears in magazines and investigative outlets and in book-length journalism.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust and the time to follow it."
+            }
+          }
+        },
+        {
+          "id": "xpo5003",
+          "name": "Watching debates",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy watching political debates, such as candidate debates or parliamentary sessions?",
+          "research": {
+            "self": {
+              "reasons": "Televised candidate debates and live broadcasts of parliaments, such as Prime Minister's Questions, are widely watched.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust and the time to follow it."
+            }
+          }
+        },
+        {
+          "id": "xpo5004",
+          "name": "Elections and polling",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following elections, results and polling?",
+          "research": {
+            "self": {
+              "reasons": "Election-night coverage and polling analysis are long-running genres of political media.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust and the time to follow it."
+            }
+          }
+        },
+        {
+          "id": "xpo5005",
+          "name": "Political podcasts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political podcasts?",
+          "research": {
+            "self": {
+              "reasons": "Political podcasts cover news, analysis and history from many perspectives.",
+              "statistic": "No reliable statistic found.",
+              "move": "A source you trust and the time to follow it."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xpoc52",
+      "name": "Taking part",
+      "about": "Politics you do.",
+      "topics": [
+        {
+          "id": "xpo5006",
+          "name": "Voting in local elections",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy voting in local as well as national elections?",
+          "research": {
+            "self": {
+              "reasons": "Local elections choose councils, mayors and school boards in many countries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A clear first step and someone to do it with."
+            }
+          }
+        },
+        {
+          "id": "xpo5007",
+          "name": "Campaign volunteering",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy volunteering for a campaign, such as canvassing or phone banking?",
+          "research": {
+            "self": {
+              "reasons": "Campaigns of all kinds rely on volunteers for canvassing, phoning and leafleting.",
+              "statistic": "No reliable statistic found.",
+              "move": "A clear first step and someone to do it with."
+            }
+          }
+        },
+        {
+          "id": "xpo5008",
+          "name": "Public meetings",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy going to public meetings such as town halls or council meetings?",
+          "research": {
+            "self": {
+              "reasons": "Councils and representatives hold meetings open to the public.",
+              "statistic": "No reliable statistic found.",
+              "move": "A clear first step and someone to do it with."
+            }
+          }
+        },
+        {
+          "id": "xpo5009",
+          "name": "Contacting representatives",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy writing to or meeting your elected representatives?",
+          "research": {
+            "self": {
+              "reasons": "Elected representatives take correspondence and hold constituency sessions or office hours.",
+              "statistic": "No reliable statistic found.",
+              "move": "A clear first step and someone to do it with."
+            }
+          }
+        },
+        {
+          "id": "xpo5010",
+          "name": "Petitions and consultations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy signing petitions or answering public consultations?",
+          "research": {
+            "self": {
+              "reasons": "Governments run public consultations, and some parliaments run petition systems with formal thresholds.",
+              "statistic": "No reliable statistic found.",
+              "move": "A clear first step and someone to do it with."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xpoc53",
+      "name": "Community and service",
+      "about": "Civic life beyond elections.",
+      "topics": [
+        {
+          "id": "xpo5011",
+          "name": "Neighbourhood groups",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy neighbourhood or residents' associations?",
+          "research": {
+            "self": {
+              "reasons": "Residents' and neighbourhood associations organise around local issues in many places.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local group and a role that fits your time."
+            }
+          }
+        },
+        {
+          "id": "xpo5012",
+          "name": "Serving on boards",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy serving on local boards, such as school governors or community councils?",
+          "research": {
+            "self": {
+              "reasons": "Volunteer boards, such as school governing bodies, are a common form of civic service.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local group and a role that fits your time."
+            }
+          }
+        },
+        {
+          "id": "xpo5013",
+          "name": "Local volunteering",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy local volunteering and mutual aid?",
+          "research": {
+            "self": {
+              "reasons": "Volunteer groups, food banks and mutual-aid networks are organised locally.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local group and a role that fits your time."
+            }
+          }
+        },
+        {
+          "id": "xpo5014",
+          "name": "Citizens' assemblies",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy, or would you enjoy, taking part in a citizens' assembly or jury-style panel?",
+          "research": {
+            "self": {
+              "reasons": "Citizens' assemblies, such as Ireland's 2016–2018 assembly, bring randomly selected members of the public together to deliberate.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local group and a role that fits your time."
+            }
+          }
+        },
+        {
+          "id": "xpo5015",
+          "name": "Jury service",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy, or would you enjoy, serving on a jury?",
+          "research": {
+            "self": {
+              "reasons": "Jury service is a civic duty in many legal systems.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local group and a role that fits your time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xpoc54",
+      "name": "Learning how it works",
+      "about": "Politics as subject.",
+      "topics": [
+        {
+          "id": "xpo5016",
+          "name": "Political history and biography",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political history and biographies of political figures?",
+          "research": {
+            "self": {
+              "reasons": "Political biography and history are large publishing genres.",
+              "statistic": "No reliable statistic found.",
+              "move": "A readable book or course."
+            }
+          }
+        },
+        {
+          "id": "xpo5017",
+          "name": "Constitutions and courts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy learning about constitutions and reading court decisions?",
+          "research": {
+            "self": {
+              "reasons": "Constitutions and many court judgments are published free online.",
+              "statistic": "No reliable statistic found.",
+              "move": "A readable book or course."
+            }
+          }
+        },
+        {
+          "id": "xpo5018",
+          "name": "Political theory classics",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy classic works of political thought?",
+          "research": {
+            "self": {
+              "reasons": "Works from Aristotle's Politics to Mill's On Liberty are taught as political theory.",
+              "statistic": "No reliable statistic found.",
+              "move": "A readable book or course."
+            }
+          }
+        },
+        {
+          "id": "xpo5019",
+          "name": "Politics in other countries",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following politics and elections in other countries?",
+          "research": {
+            "self": {
+              "reasons": "Comparative politics studies how systems differ; foreign elections are widely covered.",
+              "statistic": "No reliable statistic found.",
+              "move": "A readable book or course."
+            }
+          }
+        },
+        {
+          "id": "xpo5020",
+          "name": "Model UN and debate clubs",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy Model UN, mock parliaments or debate clubs?",
+          "research": {
+            "self": {
+              "reasons": "Model United Nations conferences and youth parliaments are run in schools and universities in many countries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A readable book or course."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xpoc55",
+      "name": "Talking politics",
+      "about": "Politics in conversation.",
+      "topics": [
+        {
+          "id": "xpo5021",
+          "name": "Politics with family and friends",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy discussing politics with family and friends?",
+          "research": {
+            "self": {
+              "reasons": "Talking politics at home and among friends is a common, and sometimes avoided, part of social life.",
+              "statistic": "No reliable statistic found.",
+              "move": "People who disagree without falling out."
+            }
+          }
+        },
+        {
+          "id": "xpo5022",
+          "name": "Arguing politics online",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political discussion online?",
+          "research": {
+            "self": {
+              "reasons": "Social media and forums host large volumes of political discussion.",
+              "statistic": "No reliable statistic found.",
+              "move": "People who disagree without falling out."
+            }
+          }
+        },
+        {
+          "id": "xpo5023",
+          "name": "Political comedy and satire",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political comedy and satire?",
+          "research": {
+            "self": {
+              "reasons": "Political satire has a long tradition, from pamphlets to television satire shows.",
+              "statistic": "No reliable statistic found.",
+              "move": "People who disagree without falling out."
+            }
+          }
+        },
+        {
+          "id": "xpo5024",
+          "name": "Cross-party dialogue",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy organised conversations with people across political divides?",
+          "research": {
+            "self": {
+              "reasons": "Groups such as Braver Angels in the US run structured cross-party conversations.",
+              "statistic": "No reliable statistic found.",
+              "move": "People who disagree without falling out."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xpoc56",
+      "name": "Places and events",
+      "about": "Politics in person.",
+      "topics": [
+        {
+          "id": "xpo5025",
+          "name": "Visiting legislatures",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting parliaments or legislatures and watching from the public gallery?",
+          "research": {
+            "self": {
+              "reasons": "Many parliaments offer public tours and open public galleries.",
+              "statistic": "No reliable statistic found.",
+              "move": "An event nearby and company to go with."
+            }
+          }
+        },
+        {
+          "id": "xpo5026",
+          "name": "Marches and rallies",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy going to marches, rallies or demonstrations?",
+          "research": {
+            "self": {
+              "reasons": "Peaceful demonstration is a common form of political participation.",
+              "statistic": "No reliable statistic found.",
+              "move": "An event nearby and company to go with."
+            }
+          }
+        },
+        {
+          "id": "xpo5027",
+          "name": "Political museums and sites",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy political museums and historic sites?",
+          "research": {
+            "self": {
+              "reasons": "Sites such as former parliaments, presidential libraries and history museums are open to visitors.",
+              "statistic": "No reliable statistic found.",
+              "move": "An event nearby and company to go with."
+            }
+          }
+        },
+        {
+          "id": "xpo5028",
+          "name": "Election nights",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy staying up for election-night results?",
+          "research": {
+            "self": {
+              "reasons": "Election-night broadcasts and results counts are public events in many democracies.",
+              "statistic": "No reliable statistic found.",
+              "move": "An event nearby and company to go with."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "poliscapades-inventory-1": {
+      "name": "The News Junkie",
+      "count": 28,
+      "about": "Follows everything, every day.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The News Junkie",
+        "archetype": "The News Junkie",
+        "aboutMe": "I have three news apps and a polling spreadsheet.",
+        "ratings": {
+          "xpo5001": 94,
+          "xpo5002": 61,
+          "xpo5003": 62,
+          "xpo5004": 95,
+          "xpo5005": 64,
+          "xpo5006": 13,
+          "xpo5007": 3,
+          "xpo5008": 14,
+          "xpo5009": 4,
+          "xpo5010": 15,
+          "xpo5011": -60,
+          "xpo5012": 6,
+          "xpo5013": -4,
+          "xpo5014": 7,
+          "xpo5015": -3,
+          "xpo5016": 38,
+          "xpo5017": 28,
+          "xpo5018": 39,
+          "xpo5019": 29,
+          "xpo5020": 40,
+          "xpo5021": 30,
+          "xpo5022": 20,
+          "xpo5023": 31,
+          "xpo5024": 21,
+          "xpo5025": 27,
+          "xpo5026": 17,
+          "xpo5027": 28,
+          "xpo5028": 89
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    },
+    "poliscapades-inventory-2": {
+      "name": "The Local Volunteer",
+      "count": 28,
+      "about": "Civic life is the street and the school board.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Local Volunteer",
+        "archetype": "The Local Volunteer",
+        "aboutMe": "National politics is noise; the bin rota matters.",
+        "ratings": {
+          "xpo5001": 11,
+          "xpo5002": 1,
+          "xpo5003": 12,
+          "xpo5004": 2,
+          "xpo5005": 13,
+          "xpo5006": 33,
+          "xpo5007": 44,
+          "xpo5008": 34,
+          "xpo5009": 45,
+          "xpo5010": 35,
+          "xpo5011": 94,
+          "xpo5012": 91,
+          "xpo5013": 92,
+          "xpo5014": 62,
+          "xpo5015": 64,
+          "xpo5016": 13,
+          "xpo5017": 3,
+          "xpo5018": 14,
+          "xpo5019": 4,
+          "xpo5020": 15,
+          "xpo5021": 5,
+          "xpo5022": -42,
+          "xpo5023": 6,
+          "xpo5024": 17,
+          "xpo5025": 2,
+          "xpo5026": 13,
+          "xpo5027": 3,
+          "xpo5028": 14
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    },
+    "poliscapades-inventory-3": {
+      "name": "The Campaigner",
+      "count": 28,
+      "about": "Likes doing politics: doors, phones, marches.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Campaigner",
+        "archetype": "The Campaigner",
+        "aboutMe": "Give me a clipboard and a street.",
+        "ratings": {
+          "xpo5001": 36,
+          "xpo5002": 26,
+          "xpo5003": 37,
+          "xpo5004": 27,
+          "xpo5005": 38,
+          "xpo5006": 53,
+          "xpo5007": 95,
+          "xpo5008": 67,
+          "xpo5009": 65,
+          "xpo5010": 69,
+          "xpo5011": 36,
+          "xpo5012": 26,
+          "xpo5013": 37,
+          "xpo5014": 27,
+          "xpo5015": 38,
+          "xpo5016": 8,
+          "xpo5017": 19,
+          "xpo5018": -44,
+          "xpo5019": 20,
+          "xpo5020": 10,
+          "xpo5021": 20,
+          "xpo5022": 31,
+          "xpo5023": 21,
+          "xpo5024": 32,
+          "xpo5025": 64,
+          "xpo5026": 93,
+          "xpo5027": 66,
+          "xpo5028": 44
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    },
+    "poliscapades-inventory-4": {
+      "name": "The Student of Government",
+      "count": 28,
+      "about": "Enjoys how systems work more than the daily fight.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Student of Government",
+        "archetype": "The Student of Government",
+        "aboutMe": "I read the constitution for fun.",
+        "ratings": {
+          "xpo5001": 21,
+          "xpo5002": 32,
+          "xpo5003": 22,
+          "xpo5004": 33,
+          "xpo5005": 23,
+          "xpo5006": 24,
+          "xpo5007": 14,
+          "xpo5008": 25,
+          "xpo5009": 15,
+          "xpo5010": 5,
+          "xpo5011": 21,
+          "xpo5012": 11,
+          "xpo5013": 22,
+          "xpo5014": 12,
+          "xpo5015": 23,
+          "xpo5016": 65,
+          "xpo5017": 87,
+          "xpo5018": 88,
+          "xpo5019": 90,
+          "xpo5020": 69,
+          "xpo5021": 16,
+          "xpo5022": 6,
+          "xpo5023": -46,
+          "xpo5024": 7,
+          "xpo5025": 43,
+          "xpo5026": 33,
+          "xpo5027": 44,
+          "xpo5028": 34
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    },
+    "poliscapades-inventory-5": {
+      "name": "The Reluctant Citizen",
+      "count": 28,
+      "about": "Votes, avoids most of the rest.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Reluctant Citizen",
+        "archetype": "The Reluctant Citizen",
+        "aboutMe": "I'll vote; please don't make me watch the debate.",
+        "ratings": {
+          "xpo5001": -34,
+          "xpo5002": -23,
+          "xpo5003": -56,
+          "xpo5004": -22,
+          "xpo5005": -32,
+          "xpo5006": 88,
+          "xpo5007": 9,
+          "xpo5008": 20,
+          "xpo5009": 10,
+          "xpo5010": 21,
+          "xpo5011": 6,
+          "xpo5012": 17,
+          "xpo5013": 7,
+          "xpo5014": 18,
+          "xpo5015": 8,
+          "xpo5016": -1,
+          "xpo5017": -11,
+          "xpo5018": 0,
+          "xpo5019": -10,
+          "xpo5020": -20,
+          "xpo5021": -29,
+          "xpo5022": -42,
+          "xpo5023": -28,
+          "xpo5024": -38,
+          "xpo5025": -17,
+          "xpo5026": -27,
+          "xpo5027": -16,
+          "xpo5028": -26
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    },
+    "poliscapades-inventory-6": {
+      "name": "The Dinner-Table Debater",
+      "count": 28,
+      "about": "Loves talking politics, with anyone.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Dinner-Table Debater",
+        "archetype": "The Dinner-Table Debater",
+        "aboutMe": "Pass the potatoes and your opinion on tax.",
+        "ratings": {
+          "xpo5001": 42,
+          "xpo5002": 32,
+          "xpo5003": 43,
+          "xpo5004": 33,
+          "xpo5005": 44,
+          "xpo5006": 4,
+          "xpo5007": 15,
+          "xpo5008": 5,
+          "xpo5009": -5,
+          "xpo5010": -46,
+          "xpo5011": -9,
+          "xpo5012": 2,
+          "xpo5013": -8,
+          "xpo5014": 3,
+          "xpo5015": -7,
+          "xpo5016": 29,
+          "xpo5017": 19,
+          "xpo5018": 30,
+          "xpo5019": 20,
+          "xpo5020": 31,
+          "xpo5021": 95,
+          "xpo5022": 67,
+          "xpo5023": 90,
+          "xpo5024": 94,
+          "xpo5025": 13,
+          "xpo5026": 24,
+          "xpo5027": 14,
+          "xpo5028": 25
+        },
+        "skin": "poliscapades-inventory"
+      },
+      "skin": "poliscapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in politics and civic life."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in politics and civic life — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the civic activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in politics and civic life.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific civic activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in politics and civic life — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in politics and civic life.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific civic activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of civic activities from two or more selected profiles.",
+      "viewNavTip": "Plan civic activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real civic activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of civic activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

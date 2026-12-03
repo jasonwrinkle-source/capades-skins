@@ -1,0 +1,10 @@
+# Sage (sagecapades): proposal and build record
+
+- **Kind:** stance skin with the advocacy/receptivity shape and an openness CSV. The meter is *conviction*. Scribe and sceneSetter are "discussion".
+- **Scope:** guide registry entry 'Artificial intelligence — the models themselves, their capabilities and judgment'.
+- **Categories (7) / topics (44):** Capabilities and Limits (7); Measuring Models (6); Judgment and Values (7); Honesty, Sycophancy and Deception (6); Alignment and Control (7); Models at Work in the World (6); Building and Keeping Models (5).
+- **Archetypes (30; 5 institutional):** UK AI Security Institute Evaluator; US CAISI Measurement Scientist; EU AI Office Official; FDA Digital-Health Reviewer; International AI Safety Report Author; Frontier-Lab Alignment Researcher; Chatbot Product Manager; Scaling Optimist; Accelerationist Founder; Neurosymbolic Sceptic; Cognitive Scientist; Interpretability Researcher; Independent Evaluator; Benchmark Designer; Red-Teamer; Alignment Pessimist; AI-Ethics Researcher; HCI Researcher; Democratic-Input Organiser; Conservative Bias Critic; Digital-Rights Technologist; Moral Philosopher; Hospital Physician; Maths Teacher; Lab Scientist; Software Engineer; Open-Model Developer; Everyday Chatbot User; Tech Journalist; Model-Welfare Researcher.
+- **Central-holder spread:** at most 3 per archetype (2 at 3, 10 at 2, 18 at 1); 0 null topics; 0 unheld poles. Sex's *Leave it to the cast* not carried (left for Flex).
+- **Citations:** 56 registry works (36 arXiv via DataCite, 13 Crossref, 7 books: 6 Open Library, 1 by hand); 22 fetched official, developer and organisation texts; 20 statistics; 76 quoted spans string-checked (0 misses); 18 [Revision] tags; 92 of 116 poles without a statistic, 15 without a key text.
+- **Sensitive topics:** political neutrality, medical and legal advice, deception experiments, AI diagnosis.
+- **Outputs:** skins/sagecapades.json (392,755 B); research/sage-research.md (98,111 B); research/sage-openness.csv (1,320 rows); research/sage-validation-output.txt (22 PASS, 0 FAIL); 30 emblems.

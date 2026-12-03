@@ -1,0 +1,829 @@
+{
+  "skin": "discoursecapades-inventory",
+  "name": "Discoursecapades — interests",
+  "domain": "conversation and dialogue as something you enjoy doing",
+  "meter": "interest",
+  "about": "The interest layer of Discoursecapades. The stance map asks what you think good dialogue requires; this layer asks which kinds of conversation you enjoy: the forms, the clubs and formats, the listening, the online spaces, the crafts of speaking and asking, and talking across difference. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xdic51",
+      "name": "Kinds of conversation",
+      "about": "The talk you like best.",
+      "topics": [
+        {
+          "id": "xdi5001",
+          "name": "Deep one-to-one talks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy long, deep one-to-one conversations?",
+          "research": {
+            "self": {
+              "reasons": "Long one-to-one conversation is the basic form of personal dialogue.",
+              "statistic": "No reliable statistic found.",
+              "move": "The right person, setting and amount of time."
+            }
+          }
+        },
+        {
+          "id": "xdi5002",
+          "name": "Lively group discussion",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy lively discussion in a group?",
+          "research": {
+            "self": {
+              "reasons": "Group discussion is the format of seminars, dinner parties and meetings.",
+              "statistic": "No reliable statistic found.",
+              "move": "The right person, setting and amount of time."
+            }
+          }
+        },
+        {
+          "id": "xdi5003",
+          "name": "Small talk",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy small talk with strangers or acquaintances?",
+          "research": {
+            "self": {
+              "reasons": "Small talk ('phatic communion', in the anthropologist Bronisław Malinowski's term) is studied as a social practice in its own right.",
+              "statistic": "No reliable statistic found.",
+              "move": "The right person, setting and amount of time."
+            }
+          }
+        },
+        {
+          "id": "xdi5004",
+          "name": "Friendly argument",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy friendly argument for its own sake?",
+          "research": {
+            "self": {
+              "reasons": "Arguing for sport is the basis of debate societies and is common among friends.",
+              "statistic": "No reliable statistic found.",
+              "move": "The right person, setting and amount of time."
+            }
+          }
+        },
+        {
+          "id": "xdi5005",
+          "name": "Telling and hearing stories",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy telling and listening to stories in conversation?",
+          "research": {
+            "self": {
+              "reasons": "Personal storytelling has organised forms, such as The Moth storytelling events.",
+              "statistic": "No reliable statistic found.",
+              "move": "The right person, setting and amount of time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xdic52",
+      "name": "Formats and clubs",
+      "about": "Structured ways to talk.",
+      "topics": [
+        {
+          "id": "xdi5006",
+          "name": "Competitive debating",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy competitive debating?",
+          "research": {
+            "self": {
+              "reasons": "Competitive debating runs from school leagues to the World Universities Debating Championship, which uses the British Parliamentary format.",
+              "statistic": "No reliable statistic found.",
+              "move": "A club nearby and a welcoming first session."
+            }
+          }
+        },
+        {
+          "id": "xdi5007",
+          "name": "Public-speaking clubs",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy public-speaking clubs such as Toastmasters?",
+          "research": {
+            "self": {
+              "reasons": "Toastmasters International runs public-speaking clubs worldwide.",
+              "statistic": "No reliable statistic found.",
+              "move": "A club nearby and a welcoming first session."
+            }
+          }
+        },
+        {
+          "id": "xdi5008",
+          "name": "Book clubs",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy book clubs?",
+          "research": {
+            "self": {
+              "reasons": "Book clubs are a common reading-and-discussion format in homes, libraries and workplaces.",
+              "statistic": "No reliable statistic found.",
+              "move": "A club nearby and a welcoming first session."
+            }
+          }
+        },
+        {
+          "id": "xdi5009",
+          "name": "Philosophy cafés and Socratic circles",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy philosophy cafés or Socratic discussion circles?",
+          "research": {
+            "self": {
+              "reasons": "The café philo format began in Paris in 1992 and Socratic seminars are used in schools.",
+              "statistic": "No reliable statistic found.",
+              "move": "A club nearby and a welcoming first session."
+            }
+          }
+        },
+        {
+          "id": "xdi5010",
+          "name": "Improv",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy improvised theatre and games?",
+          "research": {
+            "self": {
+              "reasons": "Improv's 'yes, and' rule is a known conversational technique, taught in classes and used in workshops.",
+              "statistic": "No reliable statistic found.",
+              "move": "A club nearby and a welcoming first session."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xdic53",
+      "name": "Listening",
+      "about": "Enjoying other people's conversations.",
+      "topics": [
+        {
+          "id": "xdi5011",
+          "name": "Long-form conversation podcasts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy long-form conversation podcasts?",
+          "research": {
+            "self": {
+              "reasons": "Long interview and conversation podcasts are a large genre.",
+              "statistic": "No reliable statistic found.",
+              "move": "A format or host you trust."
+            }
+          }
+        },
+        {
+          "id": "xdi5012",
+          "name": "Live public debates",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy watching live public debates, such as Intelligence Squared?",
+          "research": {
+            "self": {
+              "reasons": "Intelligence Squared runs public debates with audience votes before and after.",
+              "statistic": "No reliable statistic found.",
+              "move": "A format or host you trust."
+            }
+          }
+        },
+        {
+          "id": "xdi5013",
+          "name": "Radio call-ins",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy radio phone-ins and call-in shows?",
+          "research": {
+            "self": {
+              "reasons": "Call-in shows let the public talk on air with hosts and guests.",
+              "statistic": "No reliable statistic found.",
+              "move": "A format or host you trust."
+            }
+          }
+        },
+        {
+          "id": "xdi5014",
+          "name": "Practising active listening",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy deliberately practising listening well?",
+          "research": {
+            "self": {
+              "reasons": "Active listening, associated with Carl Rogers, is taught in counselling, management and mediation training.",
+              "statistic": "No reliable statistic found.",
+              "move": "A format or host you trust."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xdic54",
+      "name": "Online talk",
+      "about": "Conversation on screens.",
+      "topics": [
+        {
+          "id": "xdi5015",
+          "name": "Forums and comment threads",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy forums and comment threads?",
+          "research": {
+            "self": {
+              "reasons": "Forums and comment sections host public discussion on almost every subject.",
+              "statistic": "No reliable statistic found.",
+              "move": "A space with good moderation."
+            }
+          }
+        },
+        {
+          "id": "xdi5016",
+          "name": "Group chats",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy group chats with friends or communities?",
+          "research": {
+            "self": {
+              "reasons": "Messaging apps host much everyday group conversation.",
+              "statistic": "No reliable statistic found.",
+              "move": "A space with good moderation."
+            }
+          }
+        },
+        {
+          "id": "xdi5017",
+          "name": "Question-and-answer sites",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy asking and answering questions on sites such as Stack Exchange?",
+          "research": {
+            "self": {
+              "reasons": "Stack Exchange sites run moderated question-and-answer communities on many subjects.",
+              "statistic": "No reliable statistic found.",
+              "move": "A space with good moderation."
+            }
+          }
+        },
+        {
+          "id": "xdi5018",
+          "name": "Live audio and video rooms",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy live audio or video discussion rooms?",
+          "research": {
+            "self": {
+              "reasons": "Live audio rooms and video calls are used for open discussions and talks.",
+              "statistic": "No reliable statistic found.",
+              "move": "A space with good moderation."
+            }
+          }
+        },
+        {
+          "id": "xdi5019",
+          "name": "Writing long posts and blogs",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy writing long posts or blogs to start discussion?",
+          "research": {
+            "self": {
+              "reasons": "Blogs and newsletters often carry discussion in their comments or replies.",
+              "statistic": "No reliable statistic found.",
+              "move": "A space with good moderation."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xdic55",
+      "name": "The craft of talking",
+      "about": "Learning to talk well.",
+      "topics": [
+        {
+          "id": "xdi5020",
+          "name": "Studying rhetoric",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy studying rhetoric and persuasion?",
+          "research": {
+            "self": {
+              "reasons": "Rhetoric has been studied since Aristotle's Rhetoric and is still taught.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or book with practice built in."
+            }
+          }
+        },
+        {
+          "id": "xdi5021",
+          "name": "Learning negotiation",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy learning negotiation?",
+          "research": {
+            "self": {
+              "reasons": "Negotiation is taught from texts such as Fisher and Ury's Getting to Yes, from the Harvard Negotiation Project.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or book with practice built in."
+            }
+          }
+        },
+        {
+          "id": "xdi5022",
+          "name": "Mediation and facilitation",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mediating or facilitating other people's conversations?",
+          "research": {
+            "self": {
+              "reasons": "Mediation and facilitation are taught as skills in conflict resolution and community work.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or book with practice built in."
+            }
+          }
+        },
+        {
+          "id": "xdi5023",
+          "name": "Nonviolent Communication",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy Nonviolent Communication or similar structured methods?",
+          "research": {
+            "self": {
+              "reasons": "Nonviolent Communication was developed by Marshall Rosenberg and is taught in workshops.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or book with practice built in."
+            }
+          }
+        },
+        {
+          "id": "xdi5024",
+          "name": "Asking good questions",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy interviewing people and learning to ask good questions?",
+          "research": {
+            "self": {
+              "reasons": "Interviewing is a craft taught in journalism, oral history and research.",
+              "statistic": "No reliable statistic found.",
+              "move": "A course or book with practice built in."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xdic56",
+      "name": "Across difference",
+      "about": "Talking with people unlike you.",
+      "topics": [
+        {
+          "id": "xdi5025",
+          "name": "Talking with people who disagree",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy organised conversations with people who disagree with you?",
+          "research": {
+            "self": {
+              "reasons": "Programmes such as Braver Angels and Living Room Conversations run structured conversations across divides.",
+              "statistic": "No reliable statistic found.",
+              "move": "An introduction and a shared purpose."
+            }
+          }
+        },
+        {
+          "id": "xdi5026",
+          "name": "Conversations across generations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy conversations across generations?",
+          "research": {
+            "self": {
+              "reasons": "Oral history and intergenerational programmes bring older and younger people into conversation.",
+              "statistic": "No reliable statistic found.",
+              "move": "An introduction and a shared purpose."
+            }
+          }
+        },
+        {
+          "id": "xdi5027",
+          "name": "Language exchange",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy language exchange, swapping practice in each other's languages?",
+          "research": {
+            "self": {
+              "reasons": "Tandem language exchange pairs learners who each speak the other's target language.",
+              "statistic": "No reliable statistic found.",
+              "move": "An introduction and a shared purpose."
+            }
+          }
+        },
+        {
+          "id": "xdi5028",
+          "name": "Interfaith dialogue",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy interfaith or intercultural dialogue events?",
+          "research": {
+            "self": {
+              "reasons": "Interfaith councils and events bring members of different traditions into conversation.",
+              "statistic": "No reliable statistic found.",
+              "move": "An introduction and a shared purpose."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "discoursecapades-inventory-1": {
+      "name": "The Deep Talker",
+      "count": 28,
+      "about": "Prefers one person, late at night, no phones.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Deep Talker",
+        "archetype": "The Deep Talker",
+        "aboutMe": "Skip the weather; what scares you?",
+        "ratings": {
+          "xdi5001": 95,
+          "xdi5002": 51,
+          "xdi5003": -50,
+          "xdi5004": 52,
+          "xdi5005": 64,
+          "xdi5006": 13,
+          "xdi5007": 3,
+          "xdi5008": 14,
+          "xdi5009": 4,
+          "xdi5010": 15,
+          "xdi5011": 25,
+          "xdi5012": 36,
+          "xdi5013": 26,
+          "xdi5014": 90,
+          "xdi5015": -13,
+          "xdi5016": -2,
+          "xdi5017": -12,
+          "xdi5018": -1,
+          "xdi5019": -11,
+          "xdi5020": 30,
+          "xdi5021": 20,
+          "xdi5022": 10,
+          "xdi5023": 21,
+          "xdi5024": 11,
+          "xdi5025": 32,
+          "xdi5026": 22,
+          "xdi5027": 33,
+          "xdi5028": 23
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    },
+    "discoursecapades-inventory-2": {
+      "name": "The Debater",
+      "count": 28,
+      "about": "Argues for sport and keeps score.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Debater",
+        "archetype": "The Debater",
+        "aboutMe": "I'll take the other side, just to see.",
+        "ratings": {
+          "xdi5001": 41,
+          "xdi5002": 31,
+          "xdi5003": 42,
+          "xdi5004": 91,
+          "xdi5005": 43,
+          "xdi5006": 94,
+          "xdi5007": 64,
+          "xdi5008": 54,
+          "xdi5009": 65,
+          "xdi5010": 69,
+          "xdi5011": 20,
+          "xdi5012": 93,
+          "xdi5013": 21,
+          "xdi5014": 32,
+          "xdi5015": 12,
+          "xdi5016": 23,
+          "xdi5017": 13,
+          "xdi5018": 24,
+          "xdi5019": 14,
+          "xdi5020": 40,
+          "xdi5021": 30,
+          "xdi5022": 41,
+          "xdi5023": -43,
+          "xdi5024": 42,
+          "xdi5025": 7,
+          "xdi5026": 18,
+          "xdi5027": 8,
+          "xdi5028": 19
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    },
+    "discoursecapades-inventory-3": {
+      "name": "The Host",
+      "count": 28,
+      "about": "Gathers people and keeps the talk flowing.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Host",
+        "archetype": "The Host",
+        "aboutMe": "My job is everyone else's good time.",
+        "ratings": {
+          "xdi5001": 41,
+          "xdi5002": 86,
+          "xdi5003": 95,
+          "xdi5004": 32,
+          "xdi5005": 43,
+          "xdi5006": 33,
+          "xdi5007": 44,
+          "xdi5008": 95,
+          "xdi5009": 45,
+          "xdi5010": 35,
+          "xdi5011": 16,
+          "xdi5012": 6,
+          "xdi5013": 17,
+          "xdi5014": 7,
+          "xdi5015": -45,
+          "xdi5016": 13,
+          "xdi5017": 24,
+          "xdi5018": 14,
+          "xdi5019": 25,
+          "xdi5020": 30,
+          "xdi5021": 20,
+          "xdi5022": 31,
+          "xdi5023": 21,
+          "xdi5024": 32,
+          "xdi5025": 22,
+          "xdi5026": 33,
+          "xdi5027": 23,
+          "xdi5028": 34
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    },
+    "discoursecapades-inventory-4": {
+      "name": "The Listener",
+      "count": 28,
+      "about": "Enjoys conversation mostly by hearing it.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Listener",
+        "archetype": "The Listener",
+        "aboutMe": "Three podcasts a day, two words at dinner.",
+        "ratings": {
+          "xdi5001": 11,
+          "xdi5002": 22,
+          "xdi5003": 12,
+          "xdi5004": 23,
+          "xdi5005": 13,
+          "xdi5006": -60,
+          "xdi5007": -11,
+          "xdi5008": 0,
+          "xdi5009": -10,
+          "xdi5010": -20,
+          "xdi5011": 94,
+          "xdi5012": 51,
+          "xdi5013": 88,
+          "xdi5014": 52,
+          "xdi5015": 13,
+          "xdi5016": 3,
+          "xdi5017": 14,
+          "xdi5018": 4,
+          "xdi5019": 15,
+          "xdi5020": 5,
+          "xdi5021": 16,
+          "xdi5022": 6,
+          "xdi5023": 17,
+          "xdi5024": 7,
+          "xdi5025": 23,
+          "xdi5026": 13,
+          "xdi5027": 24,
+          "xdi5028": 14
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    },
+    "discoursecapades-inventory-5": {
+      "name": "The Online Regular",
+      "count": 28,
+      "about": "Lives in threads, chats and Q&A.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Online Regular",
+        "archetype": "The Online Regular",
+        "aboutMe": "I've answered four hundred questions this year.",
+        "ratings": {
+          "xdi5001": -9,
+          "xdi5002": 2,
+          "xdi5003": -8,
+          "xdi5004": 3,
+          "xdi5005": -7,
+          "xdi5006": -1,
+          "xdi5007": -40,
+          "xdi5008": 0,
+          "xdi5009": -10,
+          "xdi5010": 1,
+          "xdi5011": 11,
+          "xdi5012": 22,
+          "xdi5013": 12,
+          "xdi5014": 23,
+          "xdi5015": 58,
+          "xdi5016": 85,
+          "xdi5017": 88,
+          "xdi5018": 70,
+          "xdi5019": 91,
+          "xdi5020": 0,
+          "xdi5021": 11,
+          "xdi5022": 1,
+          "xdi5023": 12,
+          "xdi5024": 2,
+          "xdi5025": 8,
+          "xdi5026": -2,
+          "xdi5027": 9,
+          "xdi5028": -1
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    },
+    "discoursecapades-inventory-6": {
+      "name": "The Bridge Builder",
+      "count": 28,
+      "about": "Seeks out people unlike them.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Bridge Builder",
+        "archetype": "The Bridge Builder",
+        "aboutMe": "The best conversation I had this month was with someone who'd vote the other way.",
+        "ratings": {
+          "xdi5001": 37,
+          "xdi5002": 27,
+          "xdi5003": 38,
+          "xdi5004": 28,
+          "xdi5005": 39,
+          "xdi5006": 19,
+          "xdi5007": 30,
+          "xdi5008": 20,
+          "xdi5009": 10,
+          "xdi5010": 21,
+          "xdi5011": 21,
+          "xdi5012": 32,
+          "xdi5013": 22,
+          "xdi5014": 33,
+          "xdi5015": -45,
+          "xdi5016": 4,
+          "xdi5017": -6,
+          "xdi5018": 5,
+          "xdi5019": -5,
+          "xdi5020": 69,
+          "xdi5021": 60,
+          "xdi5022": 89,
+          "xdi5023": 62,
+          "xdi5024": 63,
+          "xdi5025": 95,
+          "xdi5026": 69,
+          "xdi5027": 59,
+          "xdi5028": 93
+        },
+        "skin": "discoursecapades-inventory"
+      },
+      "skin": "discoursecapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in conversation and dialogue."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in conversation and dialogue — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the conversation activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in conversation and dialogue.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific conversation activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in conversation and dialogue — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in conversation and dialogue.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific conversation activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of conversation activities from two or more selected profiles.",
+      "viewNavTip": "Plan conversation activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real conversation activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of conversation activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

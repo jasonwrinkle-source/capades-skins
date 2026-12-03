@@ -1,0 +1,21 @@
+# Dharma (dharmacapades) — proposal and build record
+
+- **Stance:** Eastern religions seen from inside: from the monastery, the temple, the gurdwara, the shrine, the scholar's study and the state religious-affairs office. Traditions are mapped evenly, with no tradition or school assumed right, and each is quoted in its own words.
+- **Boundaries:**
+  - Philos keeps general philosophy of religion; Nous keeps consciousness and meditation science.
+  - Fast keeps fasting and sallekhanā; Fores keeps the Abrahamic faiths.
+  - Polis keeps law and policy as politics (e.g., Khalistan); Aesth keeps sacred art as art.
+- **Categories (7) / topics (42):** Self, Rebirth and Liberation (6); Ultimate Reality and the Sacred (6); Scripture, Lineage and Authority (6); Dharma, Duty and Ethics (6); Where Traditions Begin and End (6); Religion, State and Nation (6); Practice, Ritual and Modernity (6). Widgets: 13 sliders, 29 triangles.
+- **Archetypes (20; 4 institutional):**
+  - Hindu: Advaita Vedānta Teacher; Vaiṣṇava Bhakti Devotee; Traditionalist Brahmin Priest; Hindu Reformer; Hindu Nationalist Organiser; Temple Board Trustee (inst.).
+  - Buddhist: Ambedkarite Buddhist; Theravāda Monk; Tibetan Buddhist Lama; Zen Teacher; Pure Land Priest; Buddhist Modernist Teacher.
+  - Other traditions: Jain Ascetic; Gurdwara Committee Official (inst.); Confucian Scholar; Daoist Priest; Shrine Association Priest (inst.).
+  - Others: State Religious Affairs Official (inst.); Rationalist Critic; Historian of Religion.
+- **Spread:** at most 3 central topics per archetype (7×3, 8×2, 5×1; 0 null).
+- **Carry-over from Philos:** *Coming into existence is a harm* (§3.6) and *Never (only parts are real)* (§3.12) are now held, both by the Theravāda Monk.
+- **Risk topics (6):** Dalai Lama succession; caste and varṇa; Hindutva; conversion; cow slaughter; Sabarimala. Each quotes official or primary wording from each side.
+- **Outcome:** 0 FAIL (22 PASS); 0 unheld; 0 null.
+  - 68 of 113 poles carry "No reliable statistic found."; every pole has a key text.
+  - All 124 Key-results works were verified online (111 machine, 13 by hand; 0 failed).
+  - 1 drafted statistic was corrected to the source wording; 7 tagged pole stats carry [Revision].
+  - Research document 107,288 B; skin JSON 298,032 B; 20 emblems.

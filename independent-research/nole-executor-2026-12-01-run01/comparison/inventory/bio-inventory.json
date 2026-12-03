@@ -1,0 +1,749 @@
+{
+  "skin": "biocapades-inventory",
+  "name": "Biocapades — interests",
+  "domain": "living things as something you watch, grow, study and visit",
+  "meter": "interest",
+  "about": "The interest layer of Biocapades. The stance map asks what you think about evolution, genes and the governance of the life sciences; this layer asks what you enjoy doing with living things: watching wildlife, growing and keeping, contributing to citizen science, reading, looking down a microscope, and visiting gardens, zoos and museums. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xbic51",
+      "name": "Watching wildlife",
+      "about": "Looking at living things where they live.",
+      "topics": [
+        {
+          "id": "xbi5001",
+          "name": "Birdwatching",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy birdwatching?",
+          "research": {
+            "self": {
+              "reasons": "Birdwatching has organised communities and tools such as the Cornell Lab of Ornithology's eBird and Merlin apps.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local spot, a good field guide or a companion who knows names."
+            }
+          }
+        },
+        {
+          "id": "xbi5002",
+          "name": "Insects and small creatures",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy looking for insects, spiders and other small animals?",
+          "research": {
+            "self": {
+              "reasons": "Many naturalists record invertebrates through apps such as iNaturalist.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local spot, a good field guide or a companion who knows names."
+            }
+          }
+        },
+        {
+          "id": "xbi5003",
+          "name": "Rock pools and the shore",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy exploring rock pools and the seashore?",
+          "research": {
+            "self": {
+              "reasons": "Rock-pooling and shore walks are popular naturalist activities, often run by local wildlife groups.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local spot, a good field guide or a companion who knows names."
+            }
+          }
+        },
+        {
+          "id": "xbi5004",
+          "name": "Wildflowers and trees",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy identifying wildflowers and trees?",
+          "research": {
+            "self": {
+              "reasons": "Botanising with field guides and plant-identification apps is a long-standing naturalist practice.",
+              "statistic": "No reliable statistic found.",
+              "move": "A local spot, a good field guide or a companion who knows names."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xbic52",
+      "name": "Growing and keeping",
+      "about": "Living things at home.",
+      "topics": [
+        {
+          "id": "xbi5005",
+          "name": "Gardening",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy gardening?",
+          "research": {
+            "self": {
+              "reasons": "Gardening is a widespread hobby with its own societies, such as the Royal Horticultural Society in the UK.",
+              "statistic": "No reliable statistic found.",
+              "move": "Space, time and a first success."
+            }
+          }
+        },
+        {
+          "id": "xbi5006",
+          "name": "Houseplants",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy keeping houseplants?",
+          "research": {
+            "self": {
+              "reasons": "Houseplant keeping has a large community of growers and specialist nurseries.",
+              "statistic": "No reliable statistic found.",
+              "move": "Space, time and a first success."
+            }
+          }
+        },
+        {
+          "id": "xbi5007",
+          "name": "Aquariums and terrariums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy keeping an aquarium or terrarium?",
+          "research": {
+            "self": {
+              "reasons": "Fishkeeping and terrarium-keeping are established hobbies with clubs and care guides.",
+              "statistic": "No reliable statistic found.",
+              "move": "Space, time and a first success."
+            }
+          }
+        },
+        {
+          "id": "xbi5008",
+          "name": "Fermenting",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy fermenting foods, such as sourdough, yoghurt or kombucha?",
+          "research": {
+            "self": {
+              "reasons": "Home fermentation relies on living microbial cultures, such as a sourdough starter.",
+              "statistic": "No reliable statistic found.",
+              "move": "Space, time and a first success."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xbic53",
+      "name": "Citizen science",
+      "about": "Helping research as a volunteer.",
+      "topics": [
+        {
+          "id": "xbi5009",
+          "name": "Recording observations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy logging wildlife sightings for science, for example on iNaturalist?",
+          "research": {
+            "self": {
+              "reasons": "iNaturalist, run by the California Academy of Sciences and the National Geographic Society, shares research-grade observations with biodiversity databases.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project that shows what your contribution did."
+            }
+          }
+        },
+        {
+          "id": "xbi5010",
+          "name": "Bird counts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy taking part in organised bird counts?",
+          "research": {
+            "self": {
+              "reasons": "Events such as the Audubon Christmas Bird Count and eBird checklists feed long-running records.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project that shows what your contribution did."
+            }
+          }
+        },
+        {
+          "id": "xbi5011",
+          "name": "Puzzle games for science",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science puzzle games such as Foldit?",
+          "research": {
+            "self": {
+              "reasons": "Foldit, from the University of Washington, lets players solve protein-folding puzzles.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project that shows what your contribution did."
+            }
+          }
+        },
+        {
+          "id": "xbi5012",
+          "name": "BioBlitz events",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy BioBlitz events, recording as many species as possible in one place and time?",
+          "research": {
+            "self": {
+              "reasons": "BioBlitz events are organised by parks, museums and naturalist groups.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project that shows what your contribution did."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xbic54",
+      "name": "Reading and watching",
+      "about": "Biology as story and explanation.",
+      "topics": [
+        {
+          "id": "xbi5013",
+          "name": "Nature documentaries",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy nature documentaries?",
+          "research": {
+            "self": {
+              "reasons": "Series such as the BBC's Planet Earth, presented by David Attenborough, are widely watched.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation that matches your level."
+            }
+          }
+        },
+        {
+          "id": "xbi5014",
+          "name": "Books on evolution",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy books on evolution?",
+          "research": {
+            "self": {
+              "reasons": "Popular evolution books range from Darwin's On the Origin of Species to Richard Dawkins's The Selfish Gene and Stephen Jay Gould's essays.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation that matches your level."
+            }
+          }
+        },
+        {
+          "id": "xbi5015",
+          "name": "Books on the body and microbes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy books about the body, health and the microbial world?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Ed Yong's I Contain Multitudes on the microbiome.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation that matches your level."
+            }
+          }
+        },
+        {
+          "id": "xbi5016",
+          "name": "Genetics news",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following news about genetics and gene editing?",
+          "research": {
+            "self": {
+              "reasons": "CRISPR genome editing, recognised by the 2020 Nobel Prize in Chemistry, is a steady source of news.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation that matches your level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xbic55",
+      "name": "Hands-on lab",
+      "about": "Biology at the bench.",
+      "topics": [
+        {
+          "id": "xbi5017",
+          "name": "Microscopy at home",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy looking at things under a microscope?",
+          "research": {
+            "self": {
+              "reasons": "Low-cost microscopes such as the Foldscope, a folded-paper microscope developed at Stanford, are made for amateur use.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to equipment and a guide."
+            }
+          }
+        },
+        {
+          "id": "xbi5018",
+          "name": "Community biology labs",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy working in a community or DIY biology lab?",
+          "research": {
+            "self": {
+              "reasons": "Community labs such as Genspace in New York offer classes to the public.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to equipment and a guide."
+            }
+          }
+        },
+        {
+          "id": "xbi5019",
+          "name": "Anatomy and dissection classes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy anatomy or dissection classes?",
+          "research": {
+            "self": {
+              "reasons": "Anatomy and dissection are taught in schools, universities and some public workshops.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to equipment and a guide."
+            }
+          }
+        },
+        {
+          "id": "xbi5020",
+          "name": "Exploring your own DNA results",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy exploring consumer genetic-test results?",
+          "research": {
+            "self": {
+              "reasons": "Consumer genetic testing for ancestry and traits is sold directly to the public.",
+              "statistic": "No reliable statistic found.",
+              "move": "Access to equipment and a guide."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xbic56",
+      "name": "Places",
+      "about": "Where living things are shown.",
+      "topics": [
+        {
+          "id": "xbi5021",
+          "name": "Natural history museums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy natural history museums?",
+          "research": {
+            "self": {
+              "reasons": "Large natural history museums, such as London's Natural History Museum and the Smithsonian's in Washington, are among the most visited museums.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        },
+        {
+          "id": "xbi5022",
+          "name": "Zoos and aquariums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting zoos and public aquariums?",
+          "research": {
+            "self": {
+              "reasons": "Accredited zoos and aquariums combine public display with breeding and research programmes.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        },
+        {
+          "id": "xbi5023",
+          "name": "Botanic gardens",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy botanic gardens?",
+          "research": {
+            "self": {
+              "reasons": "Botanic gardens such as the Royal Botanic Gardens, Kew, hold living collections open to visitors.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        },
+        {
+          "id": "xbi5024",
+          "name": "Nature reserves and parks",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting nature reserves and national parks?",
+          "research": {
+            "self": {
+              "reasons": "National parks and reserves are designated to protect habitats and are open to visitors.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit nearby."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "biocapades-inventory-1": {
+      "name": "The Birder",
+      "count": 24,
+      "about": "Up at dawn with binoculars; keeps lists.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Birder",
+        "archetype": "The Birder",
+        "aboutMe": "I know what's singing before I see it.",
+        "ratings": {
+          "xbi5001": 86,
+          "xbi5002": 56,
+          "xbi5003": 62,
+          "xbi5004": 57,
+          "xbi5005": 2,
+          "xbi5006": 13,
+          "xbi5007": 3,
+          "xbi5008": 14,
+          "xbi5009": 39,
+          "xbi5010": 85,
+          "xbi5011": 40,
+          "xbi5012": 51,
+          "xbi5013": 21,
+          "xbi5014": 32,
+          "xbi5015": 22,
+          "xbi5016": 33,
+          "xbi5017": -12,
+          "xbi5018": -1,
+          "xbi5019": -49,
+          "xbi5020": 0,
+          "xbi5021": 30,
+          "xbi5022": 20,
+          "xbi5023": 31,
+          "xbi5024": 21
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    },
+    "biocapades-inventory-2": {
+      "name": "The Grower",
+      "count": 24,
+      "about": "Happiest with soil on their hands.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Grower",
+        "archetype": "The Grower",
+        "aboutMe": "My sourdough starter has a name.",
+        "ratings": {
+          "xbi5001": 26,
+          "xbi5002": 16,
+          "xbi5003": 27,
+          "xbi5004": 17,
+          "xbi5005": 94,
+          "xbi5006": 58,
+          "xbi5007": 69,
+          "xbi5008": 95,
+          "xbi5009": 15,
+          "xbi5010": 5,
+          "xbi5011": -43,
+          "xbi5012": 6,
+          "xbi5013": 11,
+          "xbi5014": 22,
+          "xbi5015": 12,
+          "xbi5016": 23,
+          "xbi5017": -2,
+          "xbi5018": 9,
+          "xbi5019": -1,
+          "xbi5020": 10,
+          "xbi5021": 30,
+          "xbi5022": 41,
+          "xbi5023": 89,
+          "xbi5024": 42
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    },
+    "biocapades-inventory-3": {
+      "name": "The Documentary Watcher",
+      "count": 24,
+      "about": "Loves nature on screen and in books.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Documentary Watcher",
+        "archetype": "The Documentary Watcher",
+        "aboutMe": "Attenborough's voice is my bedtime story.",
+        "ratings": {
+          "xbi5001": 11,
+          "xbi5002": 1,
+          "xbi5003": 12,
+          "xbi5004": 2,
+          "xbi5005": -2,
+          "xbi5006": -12,
+          "xbi5007": -1,
+          "xbi5008": -11,
+          "xbi5009": -5,
+          "xbi5010": -15,
+          "xbi5011": -4,
+          "xbi5012": -14,
+          "xbi5013": 94,
+          "xbi5014": 92,
+          "xbi5015": 68,
+          "xbi5016": 58,
+          "xbi5017": -6,
+          "xbi5018": -41,
+          "xbi5019": -5,
+          "xbi5020": -15,
+          "xbi5021": 20,
+          "xbi5022": 31,
+          "xbi5023": 21,
+          "xbi5024": 32
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    },
+    "biocapades-inventory-4": {
+      "name": "The Bench Tinkerer",
+      "count": 24,
+      "about": "Wants to see cells and run experiments.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Bench Tinkerer",
+        "archetype": "The Bench Tinkerer",
+        "aboutMe": "Hand me a slide and a stain.",
+        "ratings": {
+          "xbi5001": -9,
+          "xbi5002": 2,
+          "xbi5003": -43,
+          "xbi5004": 3,
+          "xbi5005": 8,
+          "xbi5006": 19,
+          "xbi5007": 9,
+          "xbi5008": 20,
+          "xbi5009": 20,
+          "xbi5010": 10,
+          "xbi5011": 21,
+          "xbi5012": 11,
+          "xbi5013": 32,
+          "xbi5014": 22,
+          "xbi5015": 33,
+          "xbi5016": 87,
+          "xbi5017": 92,
+          "xbi5018": 85,
+          "xbi5019": 65,
+          "xbi5020": 69,
+          "xbi5021": 16,
+          "xbi5022": 6,
+          "xbi5023": 17,
+          "xbi5024": 7
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    },
+    "biocapades-inventory-5": {
+      "name": "The Citizen Scientist",
+      "count": 24,
+      "about": "Logs everything and likes knowing it counts.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Citizen Scientist",
+        "archetype": "The Citizen Scientist",
+        "aboutMe": "Every sighting is a data point.",
+        "ratings": {
+          "xbi5001": 36,
+          "xbi5002": 47,
+          "xbi5003": 37,
+          "xbi5004": 48,
+          "xbi5005": -7,
+          "xbi5006": 4,
+          "xbi5007": -6,
+          "xbi5008": 5,
+          "xbi5009": 85,
+          "xbi5010": 66,
+          "xbi5011": 56,
+          "xbi5012": 89,
+          "xbi5013": 12,
+          "xbi5014": 23,
+          "xbi5015": 13,
+          "xbi5016": 24,
+          "xbi5017": 9,
+          "xbi5018": 20,
+          "xbi5019": 10,
+          "xbi5020": -49,
+          "xbi5021": 21,
+          "xbi5022": 11,
+          "xbi5023": 22,
+          "xbi5024": 12
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    },
+    "biocapades-inventory-6": {
+      "name": "The Day Visitor",
+      "count": 24,
+      "about": "Enjoys biology as an outing.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Day Visitor",
+        "archetype": "The Day Visitor",
+        "aboutMe": "Zoo in the morning, museum after lunch.",
+        "ratings": {
+          "xbi5001": 27,
+          "xbi5002": 17,
+          "xbi5003": 28,
+          "xbi5004": 18,
+          "xbi5005": 14,
+          "xbi5006": 4,
+          "xbi5007": -43,
+          "xbi5008": 5,
+          "xbi5009": -30,
+          "xbi5010": -19,
+          "xbi5011": -29,
+          "xbi5012": -18,
+          "xbi5013": 17,
+          "xbi5014": 28,
+          "xbi5015": 18,
+          "xbi5016": 29,
+          "xbi5017": -26,
+          "xbi5018": -15,
+          "xbi5019": -25,
+          "xbi5020": -14,
+          "xbi5021": 86,
+          "xbi5022": 92,
+          "xbi5023": 57,
+          "xbi5024": 68
+        },
+        "skin": "biocapades-inventory"
+      },
+      "skin": "biocapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in biology and living things."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in biology and living things — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the nature and biology activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in biology and living things.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific nature and biology activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in biology and living things — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in biology and living things.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific nature and biology activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of nature and biology activities from two or more selected profiles.",
+      "viewNavTip": "Plan nature and biology activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real nature and biology activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of nature and biology activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}

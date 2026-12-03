@@ -1,0 +1,25 @@
+# Voca (vocacapades): proposal and build record
+
+- **Kind:** stance skin with the advocacy/receptivity shape and an openness CSV. The meter is *conviction*. Scribe and sceneSetter are "discussion".
+- **Stance:** the arguments about work, seen from the shop floor, the office, the app, the boardroom, the union hall, the regulator's desk and the pulpit.
+  - Laws, regulators, courts, international bodies and churches are quoted in their own words.
+  - Conflicting official texts are given side by side.
+  - Company and organisation claims are labelled.
+  - Sensitive topics are framed from each side's own wording.
+- **Boundaries:** Polis keeps tax, welfare, UBI and minimum-wage law as policy. Tech (next) keeps AI governance and privacy outside the workplace. Nous keeps mental health as a field.
+- **Categories (7) / topics (44):** Meaning and Calling (6); Careers and Training (7); Time, Place and Health (6); Pay and Contracts (7); Voice and Power (6); Fairness and Inclusion (6); Machines and the Future of Work (6). Widgets: 33 sliders and 11 triangles.
+- **Archetypes (27; 3 institutional):**
+  - Meaning: Vocational Chaplain; Post-Work Writer; Lying-Flat Graduate; Still-Working Septuagenarian; Catholic Social Ethicist.
+  - Careers: School Careers Adviser; Master Electrician; AI-Forward Analyst; Remote-First Developer.
+  - Employers: Family Business Owner; Startup Founder; Corporate CEO; HR Director.
+  - Workers: Restaurant Server; Rideshare Driver; Union Organiser; Whistleblower Advocate.
+  - Evidence and health: Organisational Psychologist; Occupational Physician; Labour Economist.
+  - Fairness: Working-Parent Advocate; DEI Officer; Merit-Hiring Advocate; Disability Employment Advocate.
+  - Institutional: ILO Standards Officer (inst.); EU Employment Policy Officer (inst.); US Federal Employment Official (inst.).
+- **Central-holder spread:** at most 3 central topics per archetype (2 at 3, 13 at 2, 12 at 1). There are 0 null topics and 0 unheld poles.
+- **Citations:**
+  - 44 registry works, all verified by machine.
+  - 33 fetched official, court, church and labelled-claim texts, every quote string-checked (0 misses).
+  - 24 [Revision] tags.
+  - 63 of 99 poles have no reliable statistic.
+- **Outputs:** skins/vocacapades.json (332,642 B); research/voca-research.md (88,171 B); research/voca-openness.csv; research/voca-validation-output.txt (22 PASS, 0 FAIL); 27 emblems.

@@ -1,0 +1,550 @@
+# Mattercapades taxonomy data (Nole/Grok Bot independent run, 2026-12-01). Whole-cloth, blind.
+# Pole tuple: (key, label, hover, [reasons], stat, move, key_results). Fast-moving stats carry [Revision: ...].
+NS = "No reliable statistic found."
+KNONE = "No single key text identified; the position is held in practice (see §5)."
+CATS = [
+ ("cat-quantum","Quantum and Correlated Materials"),
+ ("cat-discovery","Materials Discovery and Supply"),
+ ("cat-semi","Semiconductors and Photonics"),
+ ("cat-energy","Energy Technologies"),
+ ("cat-health","Medical and Radiation Physics"),
+ ("cat-industry","Industry, Translation and Facilities"),
+]
+T = []
+def t(cat,name,q,why,glyph,poles,comm=None,risk=False): T.append(dict(cat=cat,name=name,q=q,why=why,glyph=glyph,poles=poles,comm=comm or [],risk=risk))
+def R(n): return {"network":"Reddit","name":f"r/{n}","url":f"https://www.reddit.com/r/{n}/"}
+R_PHYS,R_MAT,R_QC,R_SEMI,R_HW,R_SOLAR,R_NUC,R_MED,R_ENERGY=R("Physics"),R("materials"),R("QuantumComputing"),R("chipdesign"),R("hardware"),R("solar"),R("nuclear"),R("MedicalPhysics"),R("energy")
+MAJ="Microsoft announced 'Majorana 1' on 19 February 2025; Nature's peer-review file for the accompanying paper states that 'the results in this manuscript do not represent evidence for the presence of Majorana zero modes'. A 2018 Nature 'quantized Majorana conductance' paper was retracted on 8 March 2021."
+QHW="Late-2025 hardware milestones: Quantinuum's Helios (98 trapped-ion qubits, 99.921% two-qubit fidelity); IBM's Nighthawk (120 superconducting qubits) and Loon; a Caltech 6,100-atom tweezer array (Nature, 2025); PsiQuantum raised $1 billion at a $7 billion valuation (September 2025) for photonic machines. [Revision: vendor announcements Nov 2025; Nature 2025; Reuters 10 Sep 2025.]"
+PEROV="Perovskite/silicon tandem cells hold a certified 35.2% on the NLR (formerly NREL) Best Research-Cell Efficiency Chart (Rev. 07-17-2026); LONGi announced a certified 35.5% in July 2026, not yet on that chart revision. Oxford PV shipped its first commercial tandem modules (24.5%) in September 2024. [Revision: NLR chart rev. 2026-07-17; LONGi July 2026.]"
+
+# ---------- Quantum and Correlated Materials ----------
+t("cat-quantum","Room-Temperature Superconductivity","Will a practical room-temperature superconductor be found within a few decades?",
+ "Hydrides superconduct near room temperature only at megabar pressures; ambient-pressure claims have failed.","spark",[
+ ("within","Within reach (decades)","Hydride chemistry and metastable phases point to near-ambient superconductors.",
+  ["Hydrides reached 250 K under pressure","Pressure-quench methods retain high-pressure phases","Theory guided the hydride discoveries"],
+  "Drozdov et al. (Nature, 2019) reported superconductivity at 250 K in LaH₁₀ at about 170 GPa; a 2026 preprint reports 151 K at ambient pressure in pressure-quenched Hg-1223 (arXiv:2603.12437). [Revision: arXiv March 2026.]",
+  "A decade of failed attempts to stabilise hydride-like phases at ambient pressure.",
+  "Ashcroft (1968, *PRL* 21, 1748; 2004, *PRL* 92, 187002) on metallic hydrogen and hydrides; Drozdov et al. (2015, *Nature* 525, 73) H₃S at 203 K."),
+ ("unlikely","Unlikely (no clear route)","No mechanism gives room-temperature superconductivity at ambient pressure; claims keep failing.",
+  ["Ambient-pressure records have stood near 133–151 K for decades","LK-99 and similar claims failed","High-pressure phases collapse on release"],
+  "No room-temperature, ambient-pressure superconductor has been independently confirmed; LK-99's anomalies were traced to Cu₂S impurities (Supercond. Sci. Technol., 2024).",
+  "An independently replicated ambient-pressure superconductor above 200 K.",
+  "Replication studies of LK-99 (2023–24); Schilling et al. (1993, *Nature* 363, 56) Hg-cuprate ambient record."),
+ ],[R_PHYS])
+t("cat-quantum","The Cuprate Mechanism","After 40 years, is the mechanism of high-temperature superconductivity in cuprates essentially understood?",
+ "Cuprates were discovered in 1986; theorists still dispute the pairing mechanism.","atom",[
+ ("settled","Essentially understood (spin fluctuations)","d-wave pairing mediated by antiferromagnetic spin fluctuations explains the core phenomena.",
+  ["d-wave symmetry is established","Hubbard-model numerics now show d-wave pairing","Spin-fluctuation theory predicted key features"],
+  NS,"Numerical solutions of the Hubbard model ruling out superconductivity in the relevant regime.",
+  "Scalapino (2012, *RMP* 84, 1383) 'A common thread'; Tsuei & Kirtley (2000, *RMP*) d-wave pairing symmetry."),
+ ("open","Still open","The pseudogap, strange metal and competing orders remain unexplained.",
+  ["No theory predicts Tc quantitatively","The strange metal lacks a theory","Numerical results depend on model details"],
+  "Bednorz & Müller reported cuprate superconductivity in 1986; nearly four decades later reviews still describe the mechanism as unresolved.",
+  "A theory predicting the Tc of a new cuprate family before its synthesis.",
+  "Keimer et al. (2015, *Nature* 518, 179) 'From quantum matter to high-temperature superconductivity in copper oxides'."),
+ ],[R_PHYS])
+t("cat-quantum","Majorana Qubits","Has the case for topological (Majorana) qubits been made?",
+ "Topological qubits promise built-in error protection but rest on contested evidence.","orbital",[
+ ("credible","Credible progress","Device-level advances make topological qubits a realistic path.",
+  ["Parity measurements are now fast and accurate","Materials quality has improved","The payoff in error protection is large"],
+  MAJ,"Independent groups failing to reproduce the claimed parity signatures.",
+  "Kitaev (2001, *Phys.-Usp.* 44, 131) Majorana chains; Microsoft Azure Quantum (2025, *Nature* 638, 651) interferometric parity measurement."),
+ ("unproven","Unproven (evidence not there)","There is still no unambiguous evidence of Majorana zero modes.",
+  ["A flagship 2018 claim was retracted","Nature's editors disclaimed Majorana evidence in the 2025 paper","Trivial Andreev states mimic Majorana signatures"],
+  MAJ,"Peer-reviewed braiding or fusion experiments demonstrating non-Abelian statistics.",
+  "Zhang et al. (2021) Nature retraction note; Legg (2025) and Frolov & Mourik (2025) critiques; Physics 18, 57 (2025)."),
+ ],[R_QC])
+t("cat-quantum","Quantum Hardware Race","Which hardware platform is most likely to deliver a useful fault-tolerant quantum computer first?",
+ "Four platforms compete, each with different strengths in fidelity, speed and scaling.","chip",[
+ ("superconducting","Superconducting circuits","Fast gates and chip fabrication make superconducting qubits the leading route.",
+  ["Below-threshold error correction was shown first here","Fabrication uses semiconductor tooling","IBM and Google roadmaps target ~2029"],
+  QHW,"A failure of superconducting systems to scale past wiring and cryogenic limits.",
+  "Google Quantum AI (2024, *Nature*) below-threshold surface code; IBM roadmap (2025)."),
+ ("ions","Trapped ions","Ions offer the highest fidelities and all-to-all connectivity.",
+  ["Helios reports record fidelities","Identical qubits by nature","Logical-qubit demonstrations"],
+  QHW,"Ion systems unable to speed up gates or scale beyond a few hundred qubits.",
+  "Quantinuum Helios (arXiv:2511.05465); Bruzewicz et al. (2019, *Appl. Phys. Rev.*) trapped-ion review."),
+ ("atoms","Neutral atoms","Optical tweezers scale to thousands of qubits with flexible connectivity.",
+  ["6,100-atom arrays","Reconfigurable connectivity","Rapid logical-qubit progress"],
+  QHW,"Atom loss and slow cycles blocking fault-tolerant operation.",
+  "Manetsch et al. (2025, *Nature*) 6,100-atom array; Bluvstein et al. (2024, *Nature*) logical processor."),
+ ("photonic","Photonics","Photons at room temperature, made in silicon foundries, scale best.",
+  ["Foundry manufacturing","Networking is native","Large private investment"],
+  QHW,"Photon loss rates staying above fault-tolerance thresholds at scale.",
+  "Bartolucci et al. (2023, *Nat. Commun.*) fusion-based quantum computation (PsiQuantum)."),
+ ],[R_QC])
+t("cat-quantum","Twisted and 2D Materials","Will graphene, twisted bilayers and other 2D materials transform technology, or are they overhyped?",
+ "Graphene won the 2010 Nobel Prize; magic-angle graphene opened a new research field in 2018.","hexagon",[
+ ("transformative","Transformative","2D materials are a new platform for electronics, sensors and quantum devices.",
+  ["Tunable correlated states","Atomically thin channels","Commercial use is growing in composites and thermal films"],
+  "Cao et al. (Nature, 2018) found unconventional superconductivity (Tc up to ~1.7 K) in graphene twisted to ~1.1°.",
+  "Two more decades without a mass-market 2D-material device.",
+  "Novoselov et al. (2004, *Science* 306, 666); Cao et al. (2018, *Nature* 556, 43)."),
+ ("overhyped","Overhyped","Two decades of promises have produced few mass-market devices.",
+  ["Wafer-scale quality and transfer remain hard","Most uses are bulk additives","Hype distorted funding"],
+  NS,"A 2D-material product shipping in billions of units.",
+  "Nature Reviews Physics (2024) 'Mapping the landscape for graphene commercialization'."),
+ ],[R_MAT])
+t("cat-quantum","Topological Materials in Devices","Will topological materials find practical device uses?",
+ "Topological phases turn out to be common, but devices exploiting them are rare.","layers",[
+ ("useful","Useful soon","Robust surface states will serve low-power electronics and spintronics.",
+  ["Topology is common","Protected states resist disorder","Spin-orbit torque devices benefit"],
+  "Vergniory et al. (Nature, 2019) classified 7,385 of 26,938 stoichiometric materials (over 27%) as topological.",
+  "Device demonstrations that lose topological advantages at room temperature.",
+  "Vergniory et al. (2019, *Nature* 566, 480); Bradlyn et al. (2017, *Nature*) topological quantum chemistry."),
+ ("academic","Mostly academic","Topological effects are fragile and small at device temperatures.",
+  ["Bulk conduction swamps surface states","Effects need low temperatures","Conventional materials do the job"],
+  NS,"A commercial device whose function depends on topological protection.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-quantum","Quantum Technology Timelines","Will useful quantum computers arrive within about five years?",
+ "Vendors promise fault-tolerant machines by around 2029; sceptics expect decades.","clock",[
+ ("near","Near term (by ~2030)","Roadmaps and error-correction progress point to useful machines this decade.",
+  ["Below-threshold error correction is shown","Fidelities keep rising","Investment is at record levels"],
+  QHW,"Major roadmaps slipping by years without new error-correction milestones.",
+  "IBM (Nov 2025) roadmap to fault tolerance by 2029; Google Quantum AI (2024)."),
+ ("decades","Decades away","Useful fault tolerance needs millions of physical qubits.",
+  ["Resource estimates remain huge","Classical methods keep catching up","Hype cycles have repeated"],
+  NS,"A commercially useful quantum computation unavailable classically.",
+  "Gidney (2025, arXiv) on resources for factoring; Preskill (2018, *Quantum*) 'Quantum computing in the NISQ era and beyond'."),
+ ],[R_QC])
+
+# ---------- Materials Discovery and Supply ----------
+t("cat-discovery","ML-Predicted Crystals","Has machine learning really discovered millions of new materials?",
+ "Google DeepMind's GNoME predicted millions of stable crystals; materials chemists disputed the claim.","robot",[
+ ("breakthrough","Breakthrough","ML has expanded the map of stable inorganic crystals by an order of magnitude.",
+  ["Predictions are DFT-verified","Hundreds were independently synthesised","It accelerates screening"],
+  "Merchant et al. (Nature, 2023) reported 2.2 million structures below the known convex hull, of which about 381,000 were new entries on the updated hull (421,000 stable crystals in total).",
+  "Low realisation rates for predicted compounds over several years.",
+  "Merchant et al. (2023, *Nature* 624, 80) GNoME; Szymanski et al. (2023, *Nature* 624, 86) A-Lab."),
+ ("overstated","Overstated","Predicted compounds are mostly not novel, credible or useful.",
+  ["Many are trivial variants of known structures","Some are implausible","Synthesis claims were contested"],
+  "Cheetham & Seshadri (Chem. Mater., 2024) found scant evidence of compounds meeting novelty, credibility and utility; Leeman et al. (PRX Energy, 2024) concluded the A-Lab's 41 of 58 claimed new compounds were not shown to be new.",
+  "Independent synthesis of many GNoME compounds with new functions.",
+  "Cheetham & Seshadri (2024, *Chem. Mater.* 36, 3490); Leeman et al. (2024, *PRX Energy* 3, 011002)."),
+ ],[R_MAT])
+t("cat-discovery","DFT for Materials","Is density functional theory reliable enough to guide materials design?",
+ "DFT underpins high-throughput screening but has known systematic errors.","grid",[
+ ("reliable","Reliable enough","DFT gets trends and stabilities right enough to screen materials.",
+  ["High-throughput databases are built on it","Errors are known and correctable","Hybrid functionals fix many gaps"],
+  "The Materials Project passed 200,000 computed materials by January 2026 (Berkeley Lab). [Revision: LBL news, 13 Jan 2026.]",
+  "Systematic screening failures where DFT ranking misled synthesis.",
+  "Jain et al. (2013, *APL Mater.*) Materials Project; Kohn & Sham (1965, *Phys. Rev.* 140, A1133)."),
+ ("limited","Systematically limited","Band gaps, correlated materials and finite temperature defeat standard DFT.",
+  ["Semilocal functionals underestimate band gaps","Strongly correlated materials fail","Zero-kelvin energies miss entropy"],
+  NS,"A functional that fixes correlated materials without empirical tuning.",
+  "Perdew & Levy (1983, *PRL* 51, 1884) band-gap problem; Cohen, Mori-Sánchez & Yang (2008, *Science* 321, 792)."),
+ ],[R_MAT])
+t("cat-discovery","Open Materials Databases","Should materials data, including industrial data, be openly shared?",
+ "Open databases fuel ML; companies keep proprietary data.","folder",[
+ ("open","Open by default","Open data multiplies discovery and enables ML.",
+  ["The Materials Project serves hundreds of thousands of users","ML needs large datasets","Publicly funded data should be public"],
+  "The Materials Project held 178,627 materials in 2025 (Horton et al., Nature Materials 2025) and over 200,000 by January 2026. [Revision: LBL, Jan 2026.]",
+  "Open release reducing private investment in materials data.",
+  "Horton et al. (2025, *Nat. Mater.*) 'Accelerated data-driven materials science with the Materials Project'; Wilkinson et al. (2016) FAIR principles."),
+ ("proprietary","Proprietary allowed","Industrial data are a competitive asset; forced openness reduces investment.",
+  ["Companies fund expensive experiments","Data quality needs curation","Openness can aid rivals"],
+  NS,"Evidence that proprietary data silos slowed industrial materials development.",
+  KNONE),
+ ],[R_MAT])
+t("cat-discovery","Mission or Curiosity","Should materials research be organised around missions or around curiosity?",
+ "The Materials Genome Initiative set a mission to halve materials development time.","target",[
+ ("mission","Mission-driven","Clear goals (batteries, magnets, chips) accelerate useful outcomes.",
+  ["National needs are urgent","Missions coordinate theory, data and synthesis","Funders can measure progress"],
+  "The US Materials Genome Initiative was launched on 24 June 2011 to discover, develop and deploy materials twice as fast.",
+  "Mission programmes delivering no faster than curiosity research.",
+  "Materials Genome Initiative (2011); Mazzucato (2018) *Mission-Oriented Research & Innovation in the EU*."),
+ ("curiosity","Curiosity-driven","Transformative materials (cuprates, graphene) came from curiosity.",
+  ["Breakthroughs are unpredictable","Missions favour incremental work","Basic science feeds missions"],
+  NS,"A mission programme producing a breakthrough material class.",
+  "Bush (1945) *Science, the Endless Frontier*; Novoselov et al. (2004)."),
+ ],[R_PHYS])
+t("cat-discovery","Critical Materials","How should physics and engineering respond to concentrated supply of critical materials such as rare earths?",
+ "China dominates rare-earth refining and magnet production and imposed export controls in 2025.","warning",[
+ ("substitute","Substitute (design them out)","Physics should find magnets and devices that avoid scarce elements.",
+  ["Iron nitride and Mn-based magnets are candidates","Substitution removes the risk","It drives new science"],
+  NS,"A rare-earth-free magnet matching NdFeB performance at scale.",
+  "Coey (2020, *Engineering*) 'Perspective and prospects for rare earth permanent magnets'."),
+ ("diversify","Diversify supply","New mines and refineries outside China are the realistic fix.",
+  ["Substitutes are decades away","Supply can be built in years","Security needs redundancy"],
+  "The IEA reports China supplied 60% of mined and 91% of refined magnet rare earths and 94% of sintered magnets in 2024; China imposed export licensing on seven heavy rare earths on 4 April 2025. [Revision: IEA rare earths report 2025/26; MOFCOM Announcement No. 18 of 2025.]",
+  "Diversification failing to lower concentration by 2030.",
+  "IEA (2025) *Rare Earth Elements: pathways to secure and diversified supply chains*."),
+ ("recycle","Recycle","Recycling magnets and electronics closes the loop.",
+  ["Magnets are recoverable","It reduces mining impacts","It is locally controllable"],
+  NS,"Recycling remaining a negligible share of supply.",
+  KNONE),
+ ],[R_ENERGY])
+t("cat-discovery","Helium Security","Should helium use in research and medicine be protected by conservation and recycling mandates?",
+ "Helium is a by-product of natural gas; shocks hit cryogenics, MRI and chipmaking.","drop",[
+ ("conserve","Conserve and recycle","Users and governments should mandate recovery and secure supply.",
+  ["The US sold its federal reserve","A third of supply comes from Qatar","Research cryogenics cannot easily substitute"],
+  "The US Bureau of Land Management sold the Federal Helium System to Messer (closed 27 June 2024); in March 2026 helium spot prices roughly doubled after Qatar's LNG shutdown (Reuters, 12 March 2026). [Revision: BLM 2024; Reuters March 2026.]",
+  "Markets delivering stable supply through a major disruption.",
+  "USGS *Mineral Commodity Summaries 2026* (helium); APS/MRS/ACS (2016) helium report 'Responding to the U.S. Research Community's Liquid Helium Crisis'."),
+ ("market","Leave it to the market","New sources and helium-free technology will respond to prices.",
+  ["New US and African sources are coming online","Sealed magnets cut demand","Mandates distort markets"],
+  "USGS reports four new US helium operations began production in 2024.",
+  "Prices staying high for years despite new supply.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-discovery","Facility Data Ownership","Should data from public neutron and X-ray facilities become open after an embargo?",
+ "Large facilities generate huge datasets usually controlled by the experimenters.","eye",[
+ ("open","Open after embargo","Public facility data should become open after a few years.",
+  ["Reuse multiplies output","ML needs raw data","Facilities are publicly funded"],
+  NS,"Evidence that embargoed open data deters users.",
+  "PaNOSC / ExPaNDS European photon and neutron open-data policies; Wilkinson et al. (2016) FAIR principles."),
+ ("pi","Experimenters own it","Users design the experiments and must control their data.",
+  ["Credit and competition matter","Metadata are often unusable without the team","Industry users need confidentiality"],
+  NS,"Widespread reuse of open facility data producing major results.",
+  KNONE),
+ ],[R_PHYS])
+
+# ---------- Semiconductors and Photonics ----------
+t("cat-semi","End of Moore's Law","Is Moore's law effectively over?",
+ "Transistor density still rises, but cost per transistor and clock speeds have stalled.","chip",[
+ ("over","Over (new paradigms needed)","Classical scaling has ended; progress must come from architecture and new physics.",
+  ["Cost per transistor has stopped falling","Dennard scaling ended","Gains come from packaging and specialisation"],
+  NS,"Continued density and cost improvements through the 2030s.",
+  "Theis & Wong (2017, *Comput. Sci. Eng.*) 'The end of Moore's law'; Leiserson et al. (2020, *Science*) 'There's plenty of room at the top'."),
+ ("continuing","Continuing (in new forms)","Gate-all-around transistors, backside power and 3D stacking keep scaling.",
+  ["GAA nanosheets entered volume production","High-NA EUV is shipping","3D integration adds density"],
+  "TSMC states its N2 (2 nm-class) gate-all-around process 'started volume production in 4Q25 as planned'. [Revision: TSMC N2 page, 2026.]",
+  "Density gains below 15% per node for two consecutive nodes.",
+  "IRDS roadmap (IEEE, 2023); Moore (1965, *Electronics*)."),
+ ],[R_SEMI])
+t("cat-semi","Lithography Concentration","Is dependence on a single supplier for EUV lithography acceptable?",
+ "ASML is the only maker of EUV lithography machines.","seal",[
+ ("acceptable","Acceptable (natural monopoly)","EUV is so complex that one supplier with global partners is efficient.",
+  ["Decades of joint R&D created it","Duplication would waste billions","Allied control limits risk"],
+  "ASML's High-NA EXE:5200B, its first production High-NA tool (first shipped 2025), costs about €400 million; Samsung reportedly paid ~$773 million for two. [Revision: ASML Q2 2025 results; KED Global, Oct 2025.]",
+  "A disruption at ASML halting advanced chip production worldwide.",
+  "Miller (2022) *Chip War*; Bakshi (2009) *EUV Lithography*."),
+ ("dangerous","Dangerous single point","One supplier is a systemic risk to the world economy and security.",
+  ["Single points of failure fail","It concentrates geopolitical leverage","Alternatives (e.g. free-electron-laser sources) need investment"],
+  NS,"A credible second EUV supplier emerging without state support.",
+  KNONE),
+ ],[R_SEMI])
+t("cat-semi","Chips Industrial Policy","Are large public subsidies for chip manufacturing worth it?",
+ "The US CHIPS Act and the EU Chips Act fund domestic fabs.","coin",[
+ ("worth","Worth it","Chips are strategic; subsidies secure supply and skills.",
+  ["Advanced fabs are concentrated in Taiwan","Every major economy subsidises","Supply shocks were costly"],
+  "The US CHIPS and Science Act (2022) provided about $52.7 billion for semiconductors; in August 2025 $8.9 billion of grants were converted into a 9.9% US government stake in Intel. [Revision: Intel 8-K, 29 Aug 2025.]",
+  "Subsidised fabs failing to reach competitive yields.",
+  "CHIPS and Science Act (Pub. L. 117-167, 2022); SIA/BCG (2020) 'Government incentives and US competitiveness in semiconductor manufacturing'."),
+ ("wasteful","Wasteful","Subsidies distort markets and cannot buy leading-edge know-how.",
+  ["Know-how not money is the constraint","Subsidy races raise costs","Projects have been delayed"],
+  NS,"Subsidised fabs producing at the leading edge on schedule.",
+  KNONE),
+ ],[R_SEMI])
+t("cat-semi","Beyond-Silicon Channels","Will 2D semiconductors or carbon nanotubes replace silicon in logic?",
+ "Atomically thin channels promise scaling beyond silicon's limits.","loop",[
+ ("replace","Replace silicon (eventually)","Atomically thin channels are needed below ~1 nm nodes.",
+  ["Silicon mobility degrades at atomic thickness","MoS₂ and WSe₂ transistors are improving","Roadmaps include 2D channels"],
+  NS,"2D channels still failing contact-resistance targets by the 2030s.",
+  "Liu et al. (2021, *Nature*) 'Promises and prospects of two-dimensional transistors'; Hills et al. (2019, *Nature*) RISC-V carbon-nanotube microprocessor."),
+ ("silicon","Silicon endures","Silicon with new architectures will last for decades.",
+  ["Manufacturing ecosystem is unmatched","GAA and CFET extend silicon","New materials have repeatedly failed to scale"],
+  NS,"A 2D-channel product in high-volume logic.",
+  "IRDS (2023) more-Moore roadmap."),
+ ],[R_SEMI])
+t("cat-semi","Optical Interconnects","Should data centres move now to co-packaged optics instead of copper and pluggables?",
+ "Photonics promises lower power for AI data movement.","wave",[
+ ("now","Optics now","Co-packaged optics are needed to cut AI networking power.",
+  ["Data-centre electricity is soaring","Copper reach is shrinking","Silicon photonics is mature"],
+  "NVIDIA cites 3.5× better power efficiency for its co-packaged-optics switches versus pluggable transceivers; the IEA estimates data-centre electricity at ~415 TWh in 2024, rising to ~945 TWh by 2030. [Revision: NVIDIA 2025–26; IEA Energy and AI, 2025.]",
+  "Co-packaged optics failing on reliability or serviceability in deployment.",
+  "Miller (2017, *J. Lightwave Technol.*) 'Attojoule optoelectronics'; IEA (2025) *Energy and AI*."),
+ ("copper","Copper suffices","Copper and pluggables are cheaper and serviceable for most links.",
+  ["Copper remains cheapest at short reach","Pluggables are field-replaceable","Optics adds yield risk"],
+  NS,"Copper interconnects hitting hard limits within racks.",
+  KNONE),
+ ],[R_HW])
+t("cat-semi","Neuromorphic and Analog AI Hardware","Are neuromorphic or analog in-memory chips needed to make AI energy-sustainable?",
+ "Brain-inspired and analog chips promise orders-of-magnitude efficiency gains.","plug",[
+ ("necessary","Necessary","Digital scaling cannot meet AI energy demand; physics-based computing can.",
+  ["Data movement dominates energy","Analog in-memory compute avoids it","AI demand is rising fast"],
+  "The IEA projects data-centre electricity to more than double to ~945 TWh by 2030. [Revision: IEA Energy and AI, 2025.]",
+  "Digital accelerators improving efficiency fast enough to absorb demand.",
+  "Mead (1990, *Proc. IEEE*) 'Neuromorphic electronic systems'; Ambrogio et al. (2023, *Nature*) analog AI chip."),
+ ("digital","Digital wins","Digital accelerators keep improving; analog noise and programmability limit niche chips.",
+  ["Digital precision and tooling dominate","Analog suffers drift and noise","Software ecosystems favour digital"],
+  NS,"An analog or neuromorphic chip winning a mainstream AI benchmark at scale.",
+  KNONE),
+ ],[R_HW])
+t("cat-semi","Open Chip Design","Should chip design move to open instruction sets and open tools?",
+ "RISC-V and open-source EDA challenge proprietary architectures.","code",[
+ ("open","Open (RISC-V and open tools)","Open standards lower barriers and spread innovation.",
+  ["RISC-V has thousands of members","Open tools train students","Avoids licence lock-in"],
+  "RISC-V International reported more than 4,500 members in 70 countries in 2025. [Revision: RISC-V Annual Report 2025.]",
+  "Open designs failing to reach high-performance markets.",
+  "Asanović & Patterson (2014) 'Instruction sets should be free: the case for RISC-V'."),
+ ("proprietary","Proprietary ecosystems","Proprietary architectures and tools fund the R&D that leads.",
+  ["Verified tools are expensive","Mature ecosystems matter","Fragmentation risks"],
+  NS,"Open tools matching commercial EDA at leading nodes.",
+  KNONE),
+ ],[R_SEMI])
+
+# ---------- Energy Technologies ----------
+t("cat-energy","Perovskite Solar","Are perovskite and perovskite-silicon tandem solar cells ready for mass deployment?",
+ "Perovskites set efficiency records but their long-term stability is unproven.","sun",[
+ ("ready","Ready to scale","Tandems are entering the market with record efficiencies.",
+  ["Efficiencies beat silicon","Commercial shipments began","Degradation is improving"],
+  PEROV,"Field modules degrading much faster than silicon over five years.",
+  "Green et al. 'Solar cell efficiency tables' (*Prog. Photovolt.*, ongoing); Oxford PV (2024)."),
+ ("unproven","Stability unproven","Without decades of field data, perovskites are not bankable.",
+  ["Moisture, heat and light degrade them","Lead content raises concerns","Certification standards lag"],
+  "Oxford PV targets ~1% annual degradation but full-module long-term data are not yet public (PV Tech, 2025).",
+  "Twenty-five-year warranties backed by field data.",
+  "Khenkin et al. (2020, *Nat. Energy*) ISOS stability protocols; Science Advances review (2025) 'Stability and reliability of perovskite photovoltaics: are we there yet?'"),
+ ],[R_SOLAR])
+t("cat-energy","Cheap Solar and the Grid","Can cheap solar plus storage carry most of the grid, or do physical integration limits bind?",
+ "Solar is the cheapest new electricity in much of the world.","battery",[
+ ("solar-led","Solar-led grid","Solar plus storage can supply most electricity.",
+  ["Costs keep falling","Storage costs are falling","Deployment is fastest of any source"],
+  "IRENA reports a global weighted-average LCOE for new utility-scale PV of USD 0.043/kWh in 2024. [Revision: IRENA, Renewable Power Generation Costs in 2024.]",
+  "System costs rising steeply above 60–70% solar share.",
+  "Way et al. (2022, *Joule*) 'Empirically grounded technology forecasts and the energy transition'."),
+ ("integration","Integration limits","Inertia, seasonal storage and transmission limit solar's share.",
+  ["Seasonal variation needs firm power","Grid stability needs inertia","Transmission lags"],
+  NS,"A large grid running mostly on solar through a winter.",
+  "Sepulveda et al. (2018, *Joule*) on firm low-carbon resources."),
+ ],[R_ENERGY])
+t("cat-energy","HTS Magnets","Will high-temperature superconducting magnets transform energy and industry?",
+ "REBCO tape enables 20 T magnets for compact fusion, motors and cables.","nucleus",[
+ ("transform","Game changer","HTS magnets unlock compact fusion and efficient machines.",
+  ["20 T large-bore magnets are demonstrated","Tape production is scaling","Many applications benefit"],
+  "Commonwealth Fusion Systems and MIT tested a 20 T large-bore REBCO magnet on 5 September 2021.",
+  "Tape cost failing to fall below ~$100 per kA·m.",
+  "Hartwig et al. (2024, *IEEE Trans. Appl. Supercond.*) 'The SPARC Toroidal Field Model Coil Program' (20.1 T peak on conductor); Whyte et al. (2016, *J. Fusion Energy*)."),
+ ("niche","Niche (cost and quench limits)","Tape cost and quench protection keep HTS niche.",
+  ["Tape is expensive","Quench detection is hard","Cryogenics add cost"],
+  NS,"HTS cables and motors winning commercial tenders on cost.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-energy","Small Modular Reactors","Are small modular reactors a promising route for nuclear power?",
+ "SMRs promise factory-built economics; the first projects have struggled.","gear",[
+ ("promising","Promising","Modular construction will cut costs and risks.",
+  ["Factory production lowers cost","Smaller units fit grids","First units are under construction"],
+  "Canada's regulator authorised Ontario Power Generation in April 2025 to build a BWRX-300 at Darlington; the first unit is estimated at C$6.1 billion (C$20.9 billion for four). [Revision: CNSC April 2025; Globe and Mail, May 2025.]",
+  "First-of-a-kind SMRs exceeding large-reactor costs per MW.",
+  "IAEA (2024) SMR technology developments; Lyman (2021, UCS) for contrast."),
+ ("uneconomic","Uneconomic","Small reactors lose economies of scale.",
+  ["NuScale's flagship project was cancelled","Costs per MW are high","Supply chains are immature"],
+  "NuScale and UAMPS terminated the Carbon Free Power Project on 8 November 2023 after the projected price rose to $89/MWh.",
+  "A series of SMRs delivered on budget.",
+  "Schlissel (2024, IEEFA) 'Small modular reactors: still too expensive, too slow and too risky'."),
+ ],[R_NUC])
+t("cat-energy","Nuclear in Decarbonisation","Is nuclear power essential for deep decarbonisation?",
+ "Nuclear supplies about a tenth of world electricity.","scale",[
+ ("essential","Essential","Firm low-carbon power cuts total system costs.",
+  ["It is firm and low-carbon","Land use is small","It complements renewables"],
+  "The IEA reports nuclear supplied 9% of global electricity in 2024. [Revision: IEA Global Energy Review 2025.]",
+  "Renewable-heavy grids meeting reliability targets at lower cost.",
+  "Sepulveda et al. (2018, *Joule*); IPCC AR6 WGIII (2022) ch. 6."),
+ ("optional","Optional","Renewables plus storage can do it faster and cheaper.",
+  ["Nuclear builds are slow and costly","Renewables scale fast","Waste remains unsolved"],
+  NS,"Nuclear builds consistently delivered on time.",
+  "Jacobson et al. (2015, *PNAS*) 100% wind, water and solar."),
+ ],[R_NUC])
+t("cat-energy","Long-Duration Storage","Will the grid need new physics-based long-duration storage, or will lithium-ion suffice?",
+ "Iron-air, flow, thermal and gravity storage target multi-day needs.","repeat",[
+ ("diverse","New long-duration technologies","Multi-day storage needs cheaper chemistries and physics.",
+  ["Li-ion is costly beyond a few hours","Iron-air is cheap","Thermal storage suits industry"],
+  "Form Energy began deploying its first commercial 100-hour iron-air batteries in October 2025 (Great River Energy, Minnesota). [Revision: Latitude Media, Oct 2025.]",
+  "Long-duration systems failing to beat Li-ion plus overbuild.",
+  "Sepulveda et al. (2021, *Nat. Energy*) design space for long-duration storage."),
+ ("lithium","Lithium-ion suffices","Falling Li-ion costs plus overbuild cover most needs.",
+  ["Li-ion costs keep falling","Supply chains exist","Overbuild is cheaper"],
+  NS,"Li-ion systems routinely covering multi-day lulls.",
+  KNONE),
+ ],[R_ENERGY])
+t("cat-energy","Space-Based Solar Power","Should space-based solar power be pursued seriously?",
+ "Orbital solar arrays could beam power continuously.","star",[
+ ("pursue","Pursue","Continuous orbital power could supply firm clean energy.",
+  ["Launch costs have fallen","Wireless transfer was demonstrated in space","No night or weather"],
+  "Caltech's MAPLE demonstrated wireless power transfer in orbit in 2023, with peak received power of ~0.25 W and a few percent efficiency.",
+  "Launch costs stalling above viable thresholds.",
+  "Glaser (1968, *Science*) 'Power from the Sun'; Caltech SSPD-1 (2023)."),
+ ("impractical","Impractical","Costs and efficiencies are far from competitive with ground solar.",
+  ["End-to-end efficiency is low","Ground solar is cheap","Assembly in orbit is unproven"],
+  "ESA's SOLARIS preparatory programme ended in 2024 without proceeding to an in-orbit demonstrator.",
+  "A megawatt-scale orbital demonstration.",
+  "Frazer-Nash (2021) for UK government; NASA OTPS (2024) SBSP cost study."),
+ ],[R_ENERGY])
+
+# ---------- Medical and Radiation Physics ----------
+t("cat-health","Proton Therapy","Should proton therapy centres expand before randomised trials show benefit?",
+ "Protons spare healthy tissue physically; clinical benefit is still being tested.","target",[
+ ("expand","Expand","The dose advantage is physical and certain; patients should benefit now.",
+  ["Lower dose to healthy tissue","Paediatric cancers benefit","Costs are falling"],
+  "PTCOG lists 128 particle-therapy facilities in clinical operation worldwide (2026). [Revision: PTCOG facilities map, 2026.]",
+  "Randomised trials showing no toxicity benefit over IMRT.",
+  "Lin et al. (2020, *JCO* 38, 1569) phase IIB oesophageal trial; Wilson (1946, *Radiology*) proton therapy proposal."),
+ ("evidence","Evidence first","High costs need randomised evidence of benefit.",
+  ["Few randomised trials exist","Range uncertainty offsets gains","Costs are several times photons"],
+  "Lin's phase IIB trial (145 patients) found lower toxicity but similar survival; the phase III NRG-GI006 closed in August 2026 with results not yet reported. [Revision: NRG Oncology, 2026.]",
+  "Phase III trials showing survival benefit.",
+  "Goitein & Jermann (2003) on proton economics; NRG-GI006 protocol."),
+ ],[R_MED])
+t("cat-health","FLASH Radiotherapy","Should FLASH (ultra-high dose-rate) radiotherapy move quickly into clinics?",
+ "Ultra-high dose rates appear to spare healthy tissue in animals.","spark",[
+ ("fast","Fast-track","The FLASH effect could transform radiotherapy; trials should expand quickly.",
+  ["Strong animal data","First human trial was feasible","Short treatments help patients"],
+  "FAST-01 (JAMA Oncology, 2023) treated 10 patients with 8 Gy proton FLASH at ≥40 Gy/s; it was feasible with mild adverse events.",
+  "Larger trials showing no normal-tissue sparing.",
+  "Favaudon et al. (2014, *Sci. Transl. Med.*) FLASH effect; Mascia et al. (2023, *JAMA Oncol.* 9, 62)."),
+ ("premature","Premature","The mechanism is unknown and dosimetry is immature.",
+  ["Mechanism unexplained","Dosimetry at ultra-high rates is hard","Human data are tiny"],
+  NS,"Mechanistic consensus plus reproducible human sparing.",
+  "Reviews of FLASH dosimetry challenges (e.g. Romano et al. 2022, *Med. Phys.*)."),
+ ],[R_MED])
+t("cat-health","Linear No-Threshold","Should radiation protection keep the linear no-threshold (LNT) model?",
+ "LNT assumes cancer risk rises linearly with dose down to zero.","shield",[
+ ("keep","Keep LNT","Epidemiology supports linear risk at low doses.",
+  ["Worker cohorts show linear risk","It is precautionary","No threshold has been demonstrated"],
+  "INWORKS (BMJ, 2023) found an excess relative risk of solid-cancer mortality of 0.52 per Gy, consistent with linearity and steeper at doses below 100 mGy.",
+  "Large cohorts showing no excess risk below 100 mGy.",
+  "Richardson et al. (2023, *BMJ* 382, e074520) INWORKS; ICRP Publication 103 (2007); BEIR VII (2006)."),
+ ("threshold","Threshold or hormesis","LNT overstates low-dose risk and drives costly over-regulation.",
+  ["Biological repair mechanisms","Low-dose data are noisy","Fear of radiation harmed Fukushima evacuees"],
+  "The US NRC denied three petitions to replace LNT with a threshold or hormesis model on 17 August 2021, finding no compelling evidence for either.",
+  "Mechanistic evidence of a threshold accepted by ICRP.",
+  "Calabrese (2015, *Environ. Res.*) on hormesis; US NRC (2021) petition decision."),
+ ],[R_NUC],risk=True)
+t("cat-health","Low-Field MRI","Will low-field portable MRI democratise imaging?",
+ "Low-field scanners are cheap and portable but give lower image quality.","eye",[
+ ("democratise","Democratising","Cheap, portable MRI can reach bedsides and low-income countries.",
+  ["Runs from a wall socket","Lower cost","AI reconstruction improves images"],
+  "Hyperfine's 0.064 T Swoop received FDA 510(k) clearance in February 2020.",
+  "Low-field images missing clinically important findings in trials.",
+  "Sheth et al. (2021, *JAMA Neurol.*) bedside low-field MRI; Marques, Simonis & Webb (2019, *J. Magn. Reson. Imaging*) low-field MRI review."),
+ ("limited","Limited (quality matters)","Signal-to-noise falls with field; low-field cannot replace 1.5–3 T.",
+  ["SNR scales with field","Diagnostic accuracy is lower","AI may hallucinate detail"],
+  NS,"Equivalent diagnostic accuracy shown in large trials.",
+  KNONE),
+ ],[R_MED])
+t("cat-health","Radiofrequency Exposure","Are radiofrequency exposures from phones and 5G safe within current limits?",
+ "IARC classed RF fields as possibly carcinogenic in 2011; later reviews found no link to brain cancer.","speaker",[
+ ("safe","Safe within limits","Evidence shows no health effects below exposure limits.",
+  ["Non-ionising radiation cannot break bonds","Large reviews find no link","Limits include safety margins"],
+  "A WHO-commissioned systematic review (Karipidis et al., Environment International, 2024) found no association between mobile-phone use and brain cancers.",
+  "Replicated evidence of biological harm below limits.",
+  "Karipidis et al. (2024, *Environ. Int.* 191, 108983); ICNIRP (2020) guidelines."),
+ ("precaution","Precaution","Uncertainty and long-term exposure justify precaution.",
+  ["IARC rated RF as possibly carcinogenic","Long-term data on 5G are limited","Children are more exposed"],
+  "IARC classified RF electromagnetic fields as Group 2B ('possibly carcinogenic') in May 2011.",
+  "Long-term cohorts confirming no effect for 5G frequencies.",
+  "IARC Monographs vol. 102 (2013)."),
+ ],[R_PHYS],risk=True)
+t("cat-health","Medical Isotope Supply","Should medical isotopes such as Mo-99 come from reactors or from accelerators?",
+ "Ageing reactors cause shortages of the isotope used in tens of thousands of scans daily.","atom",[
+ ("reactors","Reactors","Research reactors remain the proven, efficient source.",
+  ["Reactors produce large volumes","Supply chains exist","New reactors are being built"],
+  "Argonne reports Mo-99/Tc-99m supports more than 40,000 US medical procedures daily.",
+  "Accelerator sources reaching commercial scale cheaply.",
+  "OECD-NEA High-level Group on Mo-99 reports; National Academies (2016) *Molybdenum-99 for Medical Imaging*."),
+ ("accelerators","Accelerators","Accelerator production avoids reactor fragility and enriched uranium.",
+  ["No reactor needed","Distributed production","Uses low-enriched or no uranium"],
+  "SHINE's accelerator-driven Mo-99 plant in Janesville remained under construction in 2026; NorthStar stopped Mo-99 production at the end of 2023. [Revision: 2026 industry reports.]",
+  "Accelerator plants operating reliably at scale.",
+  "National Academies (2016); SHINE technology descriptions."),
+ ],[R_MED])
+
+# ---------- Industry, Translation and Facilities ----------
+t("cat-industry","Corporate Research Labs","Should industry revive Bell Labs-style corporate basic research?",
+ "Corporate science publications declined from the 1980s while patents held steady.","flask",[
+ ("revive","Revive","Corporate basic research produced the transistor and laser and should return.",
+  ["Integration of science and engineering","Long horizons yield breakthroughs","AI labs show the model can work"],
+  "Arora, Belenzon & Patacconi (Strategic Management Journal, 2018) documented declining scientific publications by US corporate R&D firms from 1980 to 2006 while patenting held steady.",
+  "Revived corporate labs yielding little beyond product R&D.",
+  "Arora, Belenzon & Patacconi (2018, *SMJ* 39, 3); Gertner (2012) *The Idea Factory*."),
+ ("startups","Universities and startups suffice","A division of labour between universities and startups works.",
+  ["Startups commercialise faster","Universities do basic research","Shareholders reject long horizons"],
+  NS,"Evidence that the division of labour slowed physical-science innovation.",
+  "Arora et al. (2018) on division of innovative labour."),
+ ],[R_PHYS])
+t("cat-industry","University Spin-out Equity","Should universities take small equity stakes in physics spin-outs?",
+ "Universities' equity demands can deter investors.","hand",[
+ ("low","Low stakes","Small stakes attract investment and grow more companies.",
+  ["Investors avoid heavy university stakes","Founders need incentives","Economic impact matters more"],
+  "The UK Independent Review of University Spin-out Companies (2023) recommended 10–25% equity for life-science spin-outs and at most 10% for software spin-outs.",
+  "Lower stakes failing to increase spin-out formation.",
+  "Tracey & Williamson (2023) *Independent Review of University Spin-out Companies*."),
+ ("fair","Fair share","Universities fund research and deserve returns.",
+  ["Public money built the IP","Returns fund future research","Stakes signal quality"],
+  NS,"Universities profiting little from equity.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-industry","Deep-Tech Funding","Is venture capital the right way to fund hardware-heavy physics startups?",
+ "Quantum, fusion and photonics startups raise record sums but need long horizons.","coin",[
+ ("vc","Venture capital fits","VC funds risk and speed; record rounds show it works.",
+  ["Large rounds are closing","VC brings discipline","Exits reward risk"],
+  "PsiQuantum raised $1 billion at a $7 billion valuation in September 2025. [Revision: Reuters, 10 Sep 2025.]",
+  "A wave of deep-tech VC failures without products.",
+  KNONE),
+ ("patient","Patient public capital","Hardware physics needs patient public or blended finance.",
+  ["Hardware timelines exceed fund lives","Public goods need public money","VC pushes premature hype"],
+  NS,"VC-funded hardware firms routinely surviving 15-year development.",
+  "Mazzucato (2013) *The Entrepreneurial State*; ARPA-E evaluations (National Academies 2017)."),
+ ],[R_PHYS])
+t("cat-industry","Neutron Source Strategy","Should neutron science rely on a few flagship sources or many smaller ones?",
+ "Europe lost reactors in 2019 while building the European Spallation Source.","nucleus",[
+ ("flagship","Flagship sources","A few world-class sources give the best science.",
+  ["Brightness enables new experiments","Concentrated expertise","Shared international costs"],
+  "The European Spallation Source (~€3 billion) rescheduled its beam on target to January 2027 after a moderator failure in November 2025; users are planned from 2028. [Revision: ESS presentations, 2026.]",
+  "Flagship delays leaving users without capacity for years.",
+  "ESS Technical Design Report (2013); ESFRI Roadmap (2021) analytical physics landscape."),
+ ("compact","Many compact sources","Compact accelerator sources spread access and resilience.",
+  ["Reactor closures cut capacity","Smaller sources serve training","Resilience against delays"],
+  "BER II (Berlin) closed on 11 December 2019 and Orphée (Saclay) on 29 October 2019, prompting warnings of a European 'neutron gap'.",
+  "Compact sources failing to deliver useful flux.",
+  "LENS Initiative (2019); ELENS reports on compact accelerator-driven neutron sources."),
+ ],[R_PHYS])
+t("cat-industry","Light-Source Upgrades","Should synchrotron budgets go to fourth-generation upgrades of a few rings?",
+ "Diffraction-limited upgrades raise brightness by orders of magnitude but cause long dark periods.","sun",[
+ ("upgrade","Upgrade the flagships","Brightness gains open new science.",
+  ["Hundreds-fold brightness gains","Competitive pressure","Upgrades reuse buildings"],
+  "Argonne's APS Upgrade ($815 million), with beams up to 500× brighter, was formally completed in 2026 after first light in 2024; ESRF-EBS opened in 2020 as the first high-energy fourth-generation source. [Revision: APS news, Feb 2026.]",
+  "Upgrades delivering less science than their dark time cost.",
+  "Eriksson, van der Veen & Quitmann (2014, *J. Synchrotron Rad.*) diffraction-limited storage rings; Raimondi et al. (2023, *Commun. Phys.*) ESRF-EBS."),
+ ("spread","Spread across users","Budgets should fund beamtime, staff and smaller facilities.",
+  ["Dark periods hurt users","Most experiments don't need peak brightness","Staff are the bottleneck"],
+  NS,"Evidence that upgrades did not displace user capacity.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-industry","Applied Physics Prestige","Is applied physics undervalued relative to fundamental physics?",
+ "Prizes and prestige tend to favour fundamental discoveries.","star",[
+ ("undervalued","Applied undervalued","Applied physics creates most of physics' economic and social impact.",
+  ["Most physicists work in applied fields","Inventions like the LED and MRI changed the world","Hiring favours fundamental work"],
+  NS,"Evidence that applied physicists are rewarded equally.",
+  "Nobel Prizes for the blue LED (2014) and integrated circuit (2000) as counterexamples; Stokes (1997) *Pasteur's Quadrant*."),
+ ("fundamental","Fundamental first","Fundamental discoveries enable applications; prestige follows depth.",
+  ["Applications rest on fundamentals","Depth sets standards","Applied work is rewarded by industry"],
+  NS,"Applied fields outpacing fundamental ones in physics talent.",
+  "Bush (1945) *Science, the Endless Frontier*."),
+ ],[R_PHYS])
+t("cat-industry","Physics Degrees for Industry","Should physics degrees add more engineering, coding and entrepreneurship?",
+ "Most physics graduates work outside academia.","school",[
+ ("add","Add industry skills","Degrees should reflect where graduates work.",
+  ["Most PhDs go to the private sector","Employers want engineering skills","Quantum industry needs engineers"],
+  "AIP reported that 73–74% of new US physics PhDs with potentially permanent positions worked in the private sector (classes of 2017–18).",
+  "Graduates with added skills faring no better in employment.",
+  "AIP Statistical Research Center (2020); APS/AAPT (2016) *Phys21: Preparing Physics Students for 21st-Century Careers*."),
+ ("fundamentals","Keep fundamentals","Deep physics training is what makes physicists valuable.",
+  ["Fundamentals transfer","Skills date quickly","Curricula are full"],
+  NS,"Employers preferring engineering graduates for physics roles.",
+  KNONE),
+ ],[R_PHYS])
+t("cat-industry","Technology Hype","Is hype in applied-physics press releases a serious problem?",
+ "Corporate and university announcements often outrun the peer-reviewed evidence.","speaker",[
+ ("problem","Serious problem","Hype misleads investors and the public and damages trust.",
+  ["Press releases contradict papers","Retractions follow overclaims","Investors misallocate"],
+  MAJ,"Evidence that hype has no effect on funding or trust.",
+  "Sumner et al. (2014, *BMJ*) exaggeration in academic press releases; Physics 18, 57 (2025)."),
+ ("normal","Normal enthusiasm","Optimism attracts funding; science self-corrects.",
+  ["Ambition drives investment","Peer review filters claims","Corrections happen"],
+  NS,"A major hype episode with no lasting damage.",
+  KNONE),
+ ],[R_PHYS])

@@ -1,0 +1,50 @@
+SKIN = dict(short="quanta", skin="quantacapades-inventory", prefix="xqa", name="Quantacapades — interests",
+ domain="theoretical physics as something you read, watch, try and visit",
+ about="The interest layer of Quantacapades. Where the stance map asks what you think is true about physics, this layer asks what you enjoy doing with it: which books and lectures, which big subjects you follow, whether you work problems yourself, and where you go to see physics done. Rate each from strong aversion to strong enthusiasm.",
+ noun="theoretical physics", things="physics activities",
+ categories=[
+ ("Reading and learning", "How you take physics in.", "Finding a book, course or source pitched at the right level.", [
+  ("Popular-science books", "How much do you enjoy popular-science books on physics, such as Stephen Hawking's A Brief History of Time or Carlo Rovelli's Seven Brief Lessons on Physics?", "Popular physics books are a long-standing genre, from Hawking's A Brief History of Time (1988) to Rovelli's Seven Brief Lessons on Physics."),
+  ("Working through textbooks", "How much do you enjoy studying physics from textbooks or lecture notes, such as The Feynman Lectures on Physics?", "The Feynman Lectures on Physics are published free to read online by Caltech; Leonard Susskind's The Theoretical Minimum series is written for self-learners."),
+  ("Online lecture courses", "How much do you enjoy watching full university lecture courses on physics online?", "Complete courses are freely available, for example MIT OpenCourseWare's quantum physics courses and Susskind's Stanford lectures."),
+  ("Reading research preprints", "How much do you enjoy reading research papers or preprints, for example on arXiv?", "Most theoretical physics appears first on arXiv (sections such as hep-th, gr-qc and quant-ph), which anyone can read."),
+ ]),
+ ("Big subjects you follow", "The parts of physics you keep coming back to.", "A striking new result or a good explainer in that area.", [
+  ("Black holes", "How much do you enjoy following black-hole physics?", "The Event Horizon Telescope published the first image of a black hole's shadow (M87*) in 2019 and of Sagittarius A* in 2022."),
+  ("Quantum foundations", "How much do you enjoy reading about what quantum mechanics means: measurement, entanglement and interpretations?", "Interpretations of quantum mechanics are a live research field and a popular-science staple; the 2022 Nobel Prize in Physics went to experiments on entanglement."),
+  ("Cosmology and the early universe", "How much do you enjoy following cosmology: the Big Bang, the cosmic microwave background, dark matter and dark energy?", "Missions such as ESA's Planck mapped the cosmic microwave background; dark matter and dark energy remain open problems."),
+  ("Particles and the Standard Model", "How much do you enjoy following particle physics and the Standard Model?", "The Higgs boson was discovered at CERN's Large Hadron Collider in 2012."),
+  ("Gravitational waves", "How much do you enjoy following gravitational-wave astronomy?", "LIGO made the first direct detection of gravitational waves in 2015, announced in 2016."),
+ ]),
+ ("Doing it yourself", "Physics with a pencil or a keyboard.", "A problem at the right difficulty, or a tool that makes it easy to start.", [
+  ("Solving problems", "How much do you enjoy working physics problems for their own sake?", "Problem-solving is the core of physics training; textbooks and sites such as Physics Stack Exchange are built around problems."),
+  ("Derivations by hand", "How much do you enjoy working through a derivation step by step on paper?", "Following and redoing derivations is how most theory courses and texts teach."),
+  ("Coding simulations", "How much do you enjoy writing small programs to simulate physical systems?", "Free tools such as Python with NumPy and the QuTiP quantum toolbox let anyone simulate simple systems."),
+  ("Trying quantum computers", "How much do you enjoy running small programs on real or simulated quantum computers?", "IBM offers cloud access to quantum processors, and open-source toolkits such as Qiskit include simulators."),
+ ]),
+ ("Talking and watching", "Physics as conversation and show.", "A host or community that explains well and argues fairly.", [
+  ("Physics videos and podcasts", "How much do you enjoy physics YouTube channels and podcasts?", "Long-running examples include PBS Space Time and Sean Carroll's Mindscape podcast."),
+  ("Public lectures", "How much do you enjoy going to or streaming public physics lectures?", "Institutions such as the Royal Institution and the Perimeter Institute run public lecture series, many streamed free."),
+  ("Online physics forums", "How much do you enjoy asking and answering physics questions online?", "Physics Stack Exchange and Physics Forums are long-standing question-and-answer communities."),
+  ("Arguing about physics with friends", "How much do you enjoy debating physics ideas, such as interpretations or the multiverse, with friends?", "Interpretation and multiverse debates are common outside the profession as well as within it."),
+ ]),
+ ("Places and events", "Seeing physics done.", "A visit nearby, or an open day announced in time.", [
+  ("Lab and observatory visits", "How much do you enjoy visiting physics labs and observatories?", "CERN runs free visits for the public, and many observatories hold public nights."),
+  ("Science museums and planetariums", "How much do you enjoy science museums and planetarium shows?", "Most large cities have a science museum or planetarium with physics and astronomy galleries."),
+  ("Science festivals", "How much do you enjoy science festivals and physics fairs?", "Science festivals are held in many cities, often with physics talks and demonstrations."),
+  ("Citizen science", "How much do you enjoy contributing to physics or astronomy projects as a volunteer?", "Zooniverse hosts volunteer astronomy and physics projects, and Einstein@Home uses volunteers' computers to search gravitational-wave and radio data."),
+ ]),
+ ("History and culture", "Physics as story and art.", "A good biography, film or history that is accurate.", [
+  ("Physicists' biographies", "How much do you enjoy biographies of physicists?", "Well-known examples include James Gleick's Genius (Feynman) and Walter Isaacson's Einstein."),
+  ("Physics in fiction and film", "How much do you enjoy films and novels built on real physics?", "Interstellar (2014) had physicist Kip Thorne as a scientific consultant and executive producer."),
+  ("History of quantum theory", "How much do you enjoy the history of how quantum theory and relativity were developed?", "The 1927 Solvay Conference, where Bohr and Einstein debated quantum mechanics, is a standard episode in physics history."),
+  ("The beauty of equations", "How much do you enjoy physics for the elegance of its mathematics?", "Many physicists, from Dirac onwards, have written about mathematical beauty as a motive in physics."),
+ ])],
+ archetypes=[
+  ("The Armchair Cosmologist", "Reads every popular book and follows black holes and the Big Bang; rarely picks up a pencil.", "Give me a good book on the early universe and a quiet evening.", {0:50,1:55,2:-20,3:30,4:25,5:35}, ["Popular-science books","Cosmology and the early universe","Black holes"], ["Derivations by hand"]),
+  ("The Problem Solver", "Learns physics by doing it: textbooks, problem sets and derivations.", "If I can't derive it, I don't understand it yet.", {0:45,1:20,2:60,3:10,4:0,5:5}, ["Solving problems","Derivations by hand","Working through textbooks"], ["Physics in fiction and film"]),
+  ("The Code Tinkerer", "Simulates things and tries cloud quantum computers.", "I'd rather run it than read about it.", {0:15,1:20,2:55,3:20,4:5,5:-10}, ["Coding simulations","Trying quantum computers"], ["Physicists' biographies"]),
+  ("The Foundations Debater", "Loves the meaning of quantum mechanics and arguing it out.", "Ask me what a wavefunction is and clear your afternoon.", {0:35,1:40,2:10,3:50,4:0,5:30}, ["Quantum foundations","Arguing about physics with friends","History of quantum theory"], ["Science festivals"]),
+  ("The Day-Tripper", "Enjoys physics as an outing: museums, open days, festivals.", "Show me the collider.", {0:5,1:25,2:-30,3:25,4:60,5:20}, ["Lab and observatory visits","Science museums and planetariums"], ["Reading research preprints"]),
+  ("The History Buff", "Comes to physics through the people and the century that made it.", "The Solvay photo is on my wall.", {0:30,1:15,2:-15,3:15,4:20,5:60}, ["Physicists' biographies","History of quantum theory","The beauty of equations"], ["Coding simulations"]),
+ ])

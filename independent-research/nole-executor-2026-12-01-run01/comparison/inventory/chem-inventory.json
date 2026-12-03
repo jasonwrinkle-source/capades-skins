@@ -1,0 +1,592 @@
+{
+  "skin": "chemcapades-inventory",
+  "name": "Chemcapades — interests",
+  "domain": "chemistry as something you cook, make, watch, read and visit",
+  "meter": "interest",
+  "about": "The interest layer of Chemcapades. The stance map asks what you think about the nature of chemistry, its models and its ethics. This layer asks what you enjoy doing with chemistry: in the kitchen, at a hobby bench, in crafts, on screen and in museums. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xchc51",
+      "name": "Kitchen chemistry",
+      "about": "Chemistry you can eat.",
+      "topics": [
+        {
+          "id": "xch5001",
+          "name": "Food science cooking",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy cooking that explains the science behind recipes?",
+          "research": {
+            "self": {
+              "reasons": "Harold McGee's On Food and Cooking and J. Kenji López-Alt's The Food Lab explain cooking through chemistry and physics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recipe that explains the why."
+            }
+          }
+        },
+        {
+          "id": "xch5002",
+          "name": "Home brewing",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy brewing beer, cider or wine at home?",
+          "research": {
+            "self": {
+              "reasons": "Home brewing has organised clubs and competitions, such as those run by the American Homebrewers Association.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recipe that explains the why."
+            }
+          }
+        },
+        {
+          "id": "xch5003",
+          "name": "Molecular gastronomy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy molecular gastronomy, such as spherification and foams?",
+          "research": {
+            "self": {
+              "reasons": "The term was coined by Nicholas Kurti and Hervé This in 1988 for the scientific study of cooking.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recipe that explains the why."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xchc52",
+      "name": "Hobby bench",
+      "about": "Experiments at home or in a club.",
+      "topics": [
+        {
+          "id": "xch5004",
+          "name": "Chemistry sets and kits",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy chemistry sets and experiment kits?",
+          "research": {
+            "self": {
+              "reasons": "Chemistry sets have been sold for home use since the early twentieth century, for example by A. C. Gilbert in the US.",
+              "statistic": "No reliable statistic found.",
+              "move": "Safe kit and a clear guide."
+            }
+          }
+        },
+        {
+          "id": "xch5005",
+          "name": "Crystal growing",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy growing crystals?",
+          "research": {
+            "self": {
+              "reasons": "Crystal growing from solutions such as alum or copper sulfate is a classic home and classroom project, and the International Year of Crystallography in 2014 ran a crystal-growing competition for schools.",
+              "statistic": "No reliable statistic found.",
+              "move": "Safe kit and a clear guide."
+            }
+          }
+        },
+        {
+          "id": "xch5006",
+          "name": "Amateur chemistry forums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy amateur chemistry communities and forums?",
+          "research": {
+            "self": {
+              "reasons": "Amateur chemists share procedures and safety advice on forums such as Sciencemadness.",
+              "statistic": "No reliable statistic found.",
+              "move": "Safe kit and a clear guide."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xchc53",
+      "name": "Making and crafts",
+      "about": "Chemistry inside a craft.",
+      "topics": [
+        {
+          "id": "xch5007",
+          "name": "Soap making",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy making soap?",
+          "research": {
+            "self": {
+              "reasons": "Cold-process soap making relies on saponification, the reaction of fats with lye.",
+              "statistic": "No reliable statistic found.",
+              "move": "A workshop that shows the reactions."
+            }
+          }
+        },
+        {
+          "id": "xch5008",
+          "name": "Glazes and ceramics",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy mixing glazes or firing ceramics?",
+          "research": {
+            "self": {
+              "reasons": "Potters formulate glazes from oxides, often with tools such as the Glazy open recipe database.",
+              "statistic": "No reliable statistic found.",
+              "move": "A workshop that shows the reactions."
+            }
+          }
+        },
+        {
+          "id": "xch5009",
+          "name": "Film photography and darkroom",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy developing film or printing in a darkroom?",
+          "research": {
+            "self": {
+              "reasons": "Film developing uses chemical developers and fixers, and community darkrooms keep the practice going.",
+              "statistic": "No reliable statistic found.",
+              "move": "A workshop that shows the reactions."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xchc54",
+      "name": "Reading and watching",
+      "about": "Chemistry as story and explanation.",
+      "topics": [
+        {
+          "id": "xch5010",
+          "name": "Chemistry videos",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy chemistry videos, such as Periodic Videos?",
+          "research": {
+            "self": {
+              "reasons": "Periodic Videos, made at the University of Nottingham with Martyn Poliakoff, has a video for every element.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        },
+        {
+          "id": "xch5011",
+          "name": "Popular chemistry books",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy popular chemistry books?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Primo Levi's The Periodic Table and Sam Kean's The Disappearing Spoon.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        },
+        {
+          "id": "xch5012",
+          "name": "Chemistry news",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following chemistry news and new discoveries?",
+          "research": {
+            "self": {
+              "reasons": "Outlets such as Chemistry World (Royal Society of Chemistry) and C&EN (American Chemical Society) report chemistry news.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xchc55",
+      "name": "Puzzles and collecting",
+      "about": "Chemistry as a game or a collection.",
+      "topics": [
+        {
+          "id": "xch5013",
+          "name": "Element collecting",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy collecting element samples?",
+          "research": {
+            "self": {
+              "reasons": "Element collectors assemble periodic-table displays, documented by sites such as Theodore Gray's periodictable.com.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to complete."
+            }
+          }
+        },
+        {
+          "id": "xch5014",
+          "name": "Mineral collecting",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy collecting minerals?",
+          "research": {
+            "self": {
+              "reasons": "Mineral collecting has clubs and shows, such as the Tucson Gem and Mineral Show.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to complete."
+            }
+          }
+        },
+        {
+          "id": "xch5015",
+          "name": "Chemistry olympiads and quizzes",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy chemistry quizzes, olympiads and problem sets?",
+          "research": {
+            "self": {
+              "reasons": "The International Chemistry Olympiad has been held for secondary-school students since 1968.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to complete."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xchc56",
+      "name": "Places and events",
+      "about": "Where chemistry is shown live.",
+      "topics": [
+        {
+          "id": "xch5016",
+          "name": "Science museums",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science museums with chemistry exhibits?",
+          "research": {
+            "self": {
+              "reasons": "Museums such as the Science History Institute in Philadelphia hold chemistry collections.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or a lecture nearby."
+            }
+          }
+        },
+        {
+          "id": "xch5017",
+          "name": "Public lectures and demonstrations",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy public chemistry lectures and demonstrations?",
+          "research": {
+            "self": {
+              "reasons": "The Royal Institution's Christmas Lectures, begun by Michael Faraday in 1825, are broadcast each year.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or a lecture nearby."
+            }
+          }
+        },
+        {
+          "id": "xch5018",
+          "name": "Lab open days",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy lab open days and tours?",
+          "research": {
+            "self": {
+              "reasons": "Universities and research labs run open days, often during national science weeks.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or a lecture nearby."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "chemcapades-inventory-1": {
+      "name": "The Kitchen Chemist",
+      "count": 18,
+      "about": "Learns chemistry through food.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Kitchen Chemist",
+        "archetype": "The Kitchen Chemist",
+        "aboutMe": "Browning is just the Maillard reaction doing its thing.",
+        "ratings": {
+          "xch5001": 94,
+          "xch5002": 86,
+          "xch5003": 62,
+          "xch5004": 12,
+          "xch5005": 2,
+          "xch5006": 13,
+          "xch5007": 13,
+          "xch5008": 24,
+          "xch5009": 14,
+          "xch5010": 35,
+          "xch5011": 25,
+          "xch5012": 36,
+          "xch5013": -14,
+          "xch5014": -3,
+          "xch5015": -50,
+          "xch5016": 23,
+          "xch5017": 13,
+          "xch5018": 24
+        },
+        "skin": "chemcapades-inventory"
+      },
+      "skin": "chemcapades-inventory",
+      "kind": "archetype"
+    },
+    "chemcapades-inventory-2": {
+      "name": "The Bench Hobbyist",
+      "count": 18,
+      "about": "Wants to mix things and watch them react.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Bench Hobbyist",
+        "archetype": "The Bench Hobbyist",
+        "aboutMe": "Safety glasses on, let's go.",
+        "ratings": {
+          "xch5001": 16,
+          "xch5002": 6,
+          "xch5003": -60,
+          "xch5004": 86,
+          "xch5005": 89,
+          "xch5006": 87,
+          "xch5007": 39,
+          "xch5008": 29,
+          "xch5009": 40,
+          "xch5010": 25,
+          "xch5011": 15,
+          "xch5012": 26,
+          "xch5013": 21,
+          "xch5014": 32,
+          "xch5015": 22,
+          "xch5016": 13,
+          "xch5017": 3,
+          "xch5018": 14
+        },
+        "skin": "chemcapades-inventory"
+      },
+      "skin": "chemcapades-inventory",
+      "kind": "archetype"
+    },
+    "chemcapades-inventory-3": {
+      "name": "The Maker",
+      "count": 18,
+      "about": "Chemistry is how the craft works.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Maker",
+        "archetype": "The Maker",
+        "aboutMe": "My glaze notebook is longer than my diary.",
+        "ratings": {
+          "xch5001": 21,
+          "xch5002": 11,
+          "xch5003": 22,
+          "xch5004": 7,
+          "xch5005": 18,
+          "xch5006": 8,
+          "xch5007": 85,
+          "xch5008": 93,
+          "xch5009": 65,
+          "xch5010": 5,
+          "xch5011": 16,
+          "xch5012": -54,
+          "xch5013": 22,
+          "xch5014": 12,
+          "xch5015": 23,
+          "xch5016": 3,
+          "xch5017": 14,
+          "xch5018": 4
+        },
+        "skin": "chemcapades-inventory"
+      },
+      "skin": "chemcapades-inventory",
+      "kind": "archetype"
+    },
+    "chemcapades-inventory-4": {
+      "name": "The Armchair Chemist",
+      "count": 18,
+      "about": "Reads and watches more than mixes.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Armchair Chemist",
+        "archetype": "The Armchair Chemist",
+        "aboutMe": "One more Periodic Video before bed.",
+        "ratings": {
+          "xch5001": 1,
+          "xch5002": 12,
+          "xch5003": 2,
+          "xch5004": -7,
+          "xch5005": -17,
+          "xch5006": -43,
+          "xch5007": -11,
+          "xch5008": 0,
+          "xch5009": -10,
+          "xch5010": 90,
+          "xch5011": 86,
+          "xch5012": 61,
+          "xch5013": 17,
+          "xch5014": 7,
+          "xch5015": 18,
+          "xch5016": 65,
+          "xch5017": 66,
+          "xch5018": 67
+        },
+        "skin": "chemcapades-inventory"
+      },
+      "skin": "chemcapades-inventory",
+      "kind": "archetype"
+    },
+    "chemcapades-inventory-5": {
+      "name": "The Collector",
+      "count": 18,
+      "about": "Wants the whole table on a shelf.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Collector",
+        "archetype": "The Collector",
+        "aboutMe": "Still missing a decent osmium sample.",
+        "ratings": {
+          "xch5001": -19,
+          "xch5002": -52,
+          "xch5003": -18,
+          "xch5004": 23,
+          "xch5005": 13,
+          "xch5006": 24,
+          "xch5007": -1,
+          "xch5008": 10,
+          "xch5009": 0,
+          "xch5010": 36,
+          "xch5011": 26,
+          "xch5012": 37,
+          "xch5013": 92,
+          "xch5014": 92,
+          "xch5015": 58,
+          "xch5016": 39,
+          "xch5017": 29,
+          "xch5018": 40
+        },
+        "skin": "chemcapades-inventory"
+      },
+      "skin": "chemcapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in chemistry."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in chemistry — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the chemistry activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in chemistry.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific chemistry activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in chemistry — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in chemistry.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific chemistry activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of chemistry activities from two or more selected profiles.",
+      "viewNavTip": "Plan chemistry activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real chemistry activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of chemistry activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}
