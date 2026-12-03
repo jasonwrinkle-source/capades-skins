@@ -458,6 +458,25 @@ single-line compact or 2-space as production had them).
   them under the cap?* (Applying it means lowering advocacy values across
   production as well as independent ratings; the retrofit's cap pass at
   db5695f covers only the independent side.)
+  - **RESOLVED by the targeted fix (owner order, Jason, 2026-12-02 ~23:04 CST
+    — "go for targeted fix", making the archetype projection meaningful).**
+    Independent side capped: the 15 remaining over-cap independent archetypes
+    (Chem 3, Theori 4, Quanta 2, Simul 6) were brought to at most 3 topics at
+    80+ by folding in the db5695f retrofit lowering verbatim (61 topic-ratings
+    changed; 791 (adv,rec) pairs checked, 0 receptivity violations; 1
+    derived-field intensity correction — qnt-critic qnt0029 rec.intensity
+    16 → −16, so the (adv,rec) intensity pair describes the same pole per
+    the merge validator's rule). Independent over-cap remaining: 0.
+    Production grandfathered: the 385 over-cap production archetypes stay as
+    authored; the cap applies to new archetypes only. Projection scores on
+    each archetype's top-3 defining positions by advocacy (separate code
+    change in FlexCapades, Part B of the targeted fix — not this branch).
+    Before/after 80+ counts: chm-green 5→1, chm-precaution 10→3,
+    chm-process 7→1, qnt-critic 4→2, qnt-lab-director 4→2, sim-centre 7→3,
+    sim-climate 5→3, sim-ml 7→3, sim-rse 8→3, sim-sceptic 6→3,
+    sim-stockpile 10→3, thr-aesthete 6→0, thr-ai-optimist 5→2,
+    thr-educator 5→3, thr-finitist 4→0. No other archetype's 80+ count
+    changed; no topics re-added; all counts still equal len(ratings).
 - **G2 — Line-widget intensity (1,796 flank entries).** *Question:
   re-derive intensity as the line value on trilinear-line topics, or keep
   the stored separate magnitude?*
