@@ -1,0 +1,592 @@
+{
+  "skin": "expericapades-inventory",
+  "name": "Expericapades — interests",
+  "domain": "experimental physics as something you visit, build, watch, read and join",
+  "meter": "interest",
+  "about": "The interest layer of Expericapades. The stance map asks what you think about evidence, open questions and the institutions of experimental physics. This layer asks what you enjoy doing with experimental physics: visiting facilities, building detectors, watching, reading, citizen science and festivals. Rate each from strong aversion to strong enthusiasm.",
+  "categories": [
+    {
+      "id": "xexc51",
+      "name": "Visiting big science",
+      "about": "Where the machines are.",
+      "topics": [
+        {
+          "id": "xex5001",
+          "name": "CERN and accelerator visits",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting CERN or other accelerator labs?",
+          "research": {
+            "self": {
+              "reasons": "CERN runs guided tours and open days at the Large Hadron Collider near Geneva.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tour or open day nearby."
+            }
+          }
+        },
+        {
+          "id": "xex5002",
+          "name": "Observatory visits",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy visiting observatories and telescopes?",
+          "research": {
+            "self": {
+              "reasons": "Public observatories such as the Royal Observatory Greenwich run tours and viewing nights, and the Very Large Telescope has a visitor centre in Chile.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tour or open day nearby."
+            }
+          }
+        },
+        {
+          "id": "xex5003",
+          "name": "Lab open days",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy lab open days and beamline tours?",
+          "research": {
+            "self": {
+              "reasons": "National labs such as Fermilab and DESY run open days and public tours of their facilities.",
+              "statistic": "No reliable statistic found.",
+              "move": "A tour or open day nearby."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xexc52",
+      "name": "Doing it yourself",
+      "about": "Build the detector first, ask later.",
+      "topics": [
+        {
+          "id": "xex5004",
+          "name": "Cloud chamber building",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy building a cloud chamber to see particle tracks?",
+          "research": {
+            "self": {
+              "reasons": "Cloud chambers make cosmic-ray and radon tracks visible, and classroom builds use dry ice and isopropyl alcohol.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit or a project with a guide."
+            }
+          }
+        },
+        {
+          "id": "xex5005",
+          "name": "Home electronics and detectors",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy building detectors or electronics at home?",
+          "research": {
+            "self": {
+              "reasons": "Amateur builders make Geiger counters and muon detectors, for example with the CosmicWatch open hardware project.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit or a project with a guide."
+            }
+          }
+        },
+        {
+          "id": "xex5006",
+          "name": "Amateur astronomy",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy amateur astronomy with a telescope?",
+          "research": {
+            "self": {
+              "reasons": "Amateur astronomers observe and image the sky; clubs and star parties run throughout the year.",
+              "statistic": "No reliable statistic found.",
+              "move": "A kit or a project with a guide."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xexc53",
+      "name": "Watching and listening",
+      "about": "Physics as story and explanation.",
+      "topics": [
+        {
+          "id": "xex5007",
+          "name": "Physics videos",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy physics videos and documentaries?",
+          "research": {
+            "self": {
+              "reasons": "Channels such as Fermilab's and the Royal Institution's publish videos explaining experiments.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        },
+        {
+          "id": "xex5008",
+          "name": "Science podcasts",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science podcasts about physics?",
+          "research": {
+            "self": {
+              "reasons": "Podcasts such as The Titanium Physicists and Daniel and Jorge Explain the Universe cover experimental physics.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        },
+        {
+          "id": "xex5009",
+          "name": "Live experiment streams",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy watching live streams from experiments?",
+          "research": {
+            "self": {
+              "reasons": "CERN and the LIGO collaboration stream events and announcements live.",
+              "statistic": "No reliable statistic found.",
+              "move": "A recommendation at the right level."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xexc54",
+      "name": "Reading",
+      "about": "Physics on the page.",
+      "topics": [
+        {
+          "id": "xex5010",
+          "name": "Popular physics books",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy popular physics books?",
+          "research": {
+            "self": {
+              "reasons": "Examples include Carlo Rovelli's Seven Brief Lessons on Physics and Sean Carroll's The Big Picture.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to read next."
+            }
+          }
+        },
+        {
+          "id": "xex5011",
+          "name": "Experiment blogs and news",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy following experiment news and blogs?",
+          "research": {
+            "self": {
+              "reasons": "Outlets such as Symmetry Magazine (Fermilab/SLAC) report experiment news.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to read next."
+            }
+          }
+        },
+        {
+          "id": "xex5012",
+          "name": "Following preprints",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy reading physics preprints on arXiv?",
+          "research": {
+            "self": {
+              "reasons": "arXiv hosts preprints in physics, including experimental results, freely readable.",
+              "statistic": "No reliable statistic found.",
+              "move": "Something to read next."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xexc55",
+      "name": "Citizen science",
+      "about": "Real data, real contribution.",
+      "topics": [
+        {
+          "id": "xex5013",
+          "name": "Galaxy classification",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy classifying galaxies as a citizen scientist?",
+          "research": {
+            "self": {
+              "reasons": "Galaxy Zoo asks volunteers to classify galaxy images from sky surveys.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project to join."
+            }
+          }
+        },
+        {
+          "id": "xex5014",
+          "name": "Gravitational-wave glitch hunting",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy hunting glitches in gravitational-wave data?",
+          "research": {
+            "self": {
+              "reasons": "Gravity Spy asks volunteers to classify glitches in LIGO detector data.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project to join."
+            }
+          }
+        },
+        {
+          "id": "xex5015",
+          "name": "Cosmic-ray phone apps",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy logging cosmic rays with a phone app?",
+          "research": {
+            "self": {
+              "reasons": "Apps such as CREDO and DECO turn phone cameras into cosmic-ray detectors.",
+              "statistic": "No reliable statistic found.",
+              "move": "A project to join."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "xexc56",
+      "name": "Places and events",
+      "about": "Physics as a day out.",
+      "topics": [
+        {
+          "id": "xex5016",
+          "name": "Science festivals",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy science festivals?",
+          "research": {
+            "self": {
+              "reasons": "Festivals such as the World Science Festival and the Edinburgh Science Festival run physics events.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or an event nearby."
+            }
+          }
+        },
+        {
+          "id": "xex5017",
+          "name": "Public lectures",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy public physics lectures?",
+          "research": {
+            "self": {
+              "reasons": "Public lecture series such as the Royal Institution's and the Perimeter Institute's run regular physics talks.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or an event nearby."
+            }
+          }
+        },
+        {
+          "id": "xex5018",
+          "name": "Museum physics galleries",
+          "type": "single",
+          "risk": false,
+          "question": "How much do you enjoy museum physics galleries?",
+          "research": {
+            "self": {
+              "reasons": "Museums such as the Deutsches Museum in Munich and the Science Museum in London hold physics galleries.",
+              "statistic": "No reliable statistic found.",
+              "move": "A visit or an event nearby."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "expericapades-inventory-1": {
+      "name": "The Big-Science Tourist",
+      "count": 18,
+      "about": "Goes where the machines are.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Big-Science Tourist",
+        "archetype": "The Big-Science Tourist",
+        "aboutMe": "I've stood over the LHC ring.",
+        "ratings": {
+          "xex5001": 90,
+          "xex5002": 92,
+          "xex5003": 62,
+          "xex5004": 12,
+          "xex5005": 2,
+          "xex5006": 13,
+          "xex5007": 18,
+          "xex5008": 29,
+          "xex5009": 19,
+          "xex5010": 25,
+          "xex5011": 15,
+          "xex5012": -59,
+          "xex5013": 1,
+          "xex5014": 12,
+          "xex5015": 2,
+          "xex5016": 48,
+          "xex5017": 38,
+          "xex5018": 49
+        },
+        "skin": "expericapades-inventory"
+      },
+      "skin": "expericapades-inventory",
+      "kind": "archetype"
+    },
+    "expericapades-inventory-2": {
+      "name": "The Home Experimenter",
+      "count": 18,
+      "about": "Builds the detector first, asks later.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Home Experimenter",
+        "archetype": "The Home Experimenter",
+        "aboutMe": "My cloud chamber works. Mostly.",
+        "ratings": {
+          "xex5001": 21,
+          "xex5002": 11,
+          "xex5003": 22,
+          "xex5004": 85,
+          "xex5005": 93,
+          "xex5006": 58,
+          "xex5007": 29,
+          "xex5008": 19,
+          "xex5009": 30,
+          "xex5010": 10,
+          "xex5011": 0,
+          "xex5012": 11,
+          "xex5013": 16,
+          "xex5014": 27,
+          "xex5015": 17,
+          "xex5016": 13,
+          "xex5017": -55,
+          "xex5018": 14
+        },
+        "skin": "expericapades-inventory"
+      },
+      "skin": "expericapades-inventory",
+      "kind": "archetype"
+    },
+    "expericapades-inventory-3": {
+      "name": "The Armchair Physicist",
+      "count": 18,
+      "about": "Watches and reads more than builds.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Armchair Physicist",
+        "archetype": "The Armchair Physicist",
+        "aboutMe": "One more documentary before bed.",
+        "ratings": {
+          "xex5001": 11,
+          "xex5002": 1,
+          "xex5003": 12,
+          "xex5004": -18,
+          "xex5005": -49,
+          "xex5006": -17,
+          "xex5007": 88,
+          "xex5008": 67,
+          "xex5009": 65,
+          "xex5010": 95,
+          "xex5011": 66,
+          "xex5012": 56,
+          "xex5013": 17,
+          "xex5014": 7,
+          "xex5015": 18,
+          "xex5016": 18,
+          "xex5017": 29,
+          "xex5018": 19
+        },
+        "skin": "expericapades-inventory"
+      },
+      "skin": "expericapades-inventory",
+      "kind": "archetype"
+    },
+    "expericapades-inventory-4": {
+      "name": "The Citizen Scientist",
+      "count": 18,
+      "about": "Real data, real contribution.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Citizen Scientist",
+        "archetype": "The Citizen Scientist",
+        "aboutMe": "I classified two thousand galaxies this month.",
+        "ratings": {
+          "xex5001": -46,
+          "xex5002": 12,
+          "xex5003": 2,
+          "xex5004": 28,
+          "xex5005": 18,
+          "xex5006": 29,
+          "xex5007": 14,
+          "xex5008": 25,
+          "xex5009": 15,
+          "xex5010": 15,
+          "xex5011": 26,
+          "xex5012": 16,
+          "xex5013": 95,
+          "xex5014": 85,
+          "xex5015": 63,
+          "xex5016": 18,
+          "xex5017": 29,
+          "xex5018": 19
+        },
+        "skin": "expericapades-inventory"
+      },
+      "skin": "expericapades-inventory",
+      "kind": "archetype"
+    },
+    "expericapades-inventory-5": {
+      "name": "The Festival-Goer",
+      "count": 18,
+      "about": "Physics as a day out.",
+      "links": [],
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Festival-Goer",
+        "archetype": "The Festival-Goer",
+        "aboutMe": "The science festival is the best weekend of the year.",
+        "ratings": {
+          "xex5001": 21,
+          "xex5002": 32,
+          "xex5003": 22,
+          "xex5004": 8,
+          "xex5005": -2,
+          "xex5006": 9,
+          "xex5007": 24,
+          "xex5008": 35,
+          "xex5009": 25,
+          "xex5010": 21,
+          "xex5011": 11,
+          "xex5012": -59,
+          "xex5013": 17,
+          "xex5014": 28,
+          "xex5015": 18,
+          "xex5016": 91,
+          "xex5017": 59,
+          "xex5018": 87
+        },
+        "skin": "expericapades-inventory"
+      },
+      "skin": "expericapades-inventory",
+      "kind": "archetype"
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": {
+      "label": "Depth",
+      "levels": [
+        "Overview",
+        "Engaged",
+        "Thorough",
+        "Rigorous",
+        "Dissertation defense"
+      ],
+      "help": "Depth 1 (Overview) is a light survey of the recorded interests. Depth 5 (Dissertation defense) is a full treatment of every shared and unshared interest in experimental physics."
+    },
+    "panel": {
+      "modeSingle": "One profile creates a portrait of an interest in experimental physics — what draws this person in, and what they would explore next. For a plan to do things together, use Scene Setter.",
+      "modeMulti": "Scribe turns your selected profiles into a discussion of the experimental-physics activities you share, the ones only one of you loves, and what each could show the other.",
+      "introSingle": "One profile selected: Scribe will write an interest portrait.",
+      "introMulti": "Multiple profiles selected: Scribe will write a discussion of your shared and complementary interests in experimental physics.",
+      "detailsPlaceholder": "The map provides your interests. Describe the occasion, or specific experimental-physics activities to emphasize or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scribe already uses the selected hypermap data.",
+      "lengthHelp": "Discussions can target a word count, paragraphs, pages, or chapters. Enter one number or a range; blank defaults to 1 page.",
+      "downloadIntro": "Generated from the selected profile data, with marked aversions respected.",
+      "summary": "A discussion of interests in experimental physics — for a real plan, use Scene Setter."
+    },
+    "prompt": {
+      "opening": "Write a warm, informed discussion of the recorded interests in experimental physics.",
+      "rules": [
+        "Describe every interest fairly; an aversion is a real rating, not a failing.",
+        "Never invent facts or statistics about the activities named."
+      ],
+      "rigor": "At maximum depth, ground each activity in what it actually involves and where people do it, without inventing figures."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Exploring together",
+      "cooldown": "Looking back",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Discussion phases",
+      "help": "Enabled phases are added to the generated prompt as a Discussion structure section, in getting-started, exploring and looking-back order."
+    }
+  },
+  "sceneSetter": {
+    "genre": "moderation",
+    "output": "moderation-plan",
+    "panel": {
+      "subtitleSuffix": "everyone’s aversions stay out of every plan.",
+      "detailsLabel": "Plan details <small>Optional</small>",
+      "detailsPlaceholder": "The map provides your interests. Describe the group, the time available, or specific experimental-physics activities to include or avoid.",
+      "detailsHelp": "Don’t re-enter your interests here. Scene Setter already uses the selected hypermap data, and the ground rules below still control the plan.",
+      "playGuideLegend": "Plan length",
+      "playGuideHelp": "Length for the AI plan prompt only: a word count, paragraphs, or pages. Enter only what you need.",
+      "negotiationLegend": "Agreement length",
+      "negotiationHelp": "Length for the standalone agreement document only. One page (or 500 words) is compact.",
+      "phasesLegend": "Plan phases",
+      "phasesHelp": "Enabled phases are added to the generated plan prompt as a Plan structure section.",
+      "outputsTitle": "Documents",
+      "outputsIntro": "Two separate outputs. Take either one on its own.",
+      "negotiationTitle": "Shared agreement",
+      "negotiationDesc": "The completed checklist as a finished, standalone document — not an AI prompt.",
+      "playGuideTitle": "Activity plan",
+      "playGuideDesc": "The AI plan prompt, with the shared agreement embedded as its binding layer.",
+      "copyNegotiationGuide": "Copy agreement",
+      "downloadNegotiationGuide": "Download agreement (.txt)",
+      "copyPlayGuide": "Copy plan prompt",
+      "downloadPlayGuide": "Download plan prompt (.txt)",
+      "aiNote": "<strong>How this differs from Scribe:</strong> this workspace turns shared interests into a practical plan, and keeps everyone’s aversions binding.",
+      "playGuideTextPlaceholder": "Your generated plan will stream here in real time…",
+      "openNegotiationTip": "Build a shared agreement and an AI-ready plan of experimental-physics activities from two or more selected profiles.",
+      "viewNavTip": "Plan experimental-physics activities to do together from shared interests.",
+      "legendRow": "<b>Scene Setter</b> — Planning real experimental-physics activities together: a shared checklist and a practical plan."
+    },
+    "groundRules": [
+      "Respect every recorded aversion; do not schedule what anyone rated below zero.",
+      "Prefer interests two or more people share; offer one-person interests as optional.",
+      "Do not invent prices, statistics or opening times; tell people to check them."
+    ],
+    "prompt": {
+      "opening": "Create a practical plan of experimental-physics activities for the selected people.",
+      "rules": [
+        "Use the shared agreement as binding; use the interest data as source material.",
+        "Never invent facts or figures."
+      ],
+      "rigor": "At full detail, give each activity a concrete first step and say what to check before going."
+    },
+    "phases": {
+      "warmup": "Getting started",
+      "main": "Doing it",
+      "cooldown": "Afterwards",
+      "cooldownStyles": [
+        "quiet recap",
+        "swapping recommendations",
+        "planning the next one"
+      ],
+      "legend": "Plan phases",
+      "help": "Enabled phases are added to the generated plan prompt as a Plan structure section."
+    }
+  }
+}
