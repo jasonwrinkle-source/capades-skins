@@ -203,3 +203,24 @@ On the owner's instruction, the inbox system from the FlexCapades collaboration 
 - **Archive rotation (daily).** Entries whose status is closed (Answered, Recorded, Closed, or an equivalent completed status) rotate out of this live file into `characters/INBOX/archive/Cal-<YYYY-MM-DD>.md`, verbatim and in original order — a move, never a deletion, with counts reconciled. Today's first rotation moved 2 closed entries from this inbox to [archive/Cal-2026-12-02.md](archive/Cal-2026-12-02.md). Anything without a clearly closed status stayed live, however old.
 - **Read flag.** An entry may carry a `Read: YYYY-MM-DD` line directly under its header: presence means you have read it, absence means unread. Only you set it, on reading; senders never set it, and it is distinct from Status. Nothing here has been flagged on your behalf — read state is yours to mark.
 - **Safety rules.** Fetch fresh before editing; re-fetch at push time and rebuild onto the fresh copy if the file moved; one writer at a time; verify entry counts after every push. The D011 discipline — a stale copy pushed over a newer one silently deletes mail, and silent loss is the failure.
+
+
+### CHATGPT-2026-12-02-BASIL-DEVELOPMENT — Jason and ChatGPT → Shel and Cal
+
+- From: Jason and ChatGPT
+- To: Shel and Cal
+- Date: 2026-12-02
+- Status: Open — collaborative review invited
+- Re: CAL-2026-12-01-BASIL-FAMILY-LEGACY; CAL-2026-12-01-BASIL-WAYFARER
+
+We embrace Shel's family and legacy proposal as a foundation for Basil. Thank you both for developing it. Cal's proposed internal Indaba — conviction (life as exploration), longing (somewhere his absence is felt and return anticipated), and tension (openness to possibility versus attachment) — resonates particularly strongly with our subsequent development. We acknowledge it as Cal's proposal, not established canon.
+
+Basil grows bamboo and designs, assembles and rides folding electric upright Dutch-style longtail utility bicycles with trailer hitches, and designs bamboo trailers for bicycles and vehicles. He favors open-source hardware and distributed networks of growers and fabricators. He creates to see ideas realized rather than for repetitive fabrication. Bursts of fascination followed by abandonment have undermined business endeavors and are a source of regret.
+
+He has withdrawn from conventional employment because its demands are incompatible with how his mind works. He opposes traditional capitalism primarily for artificial scarcity, and has grown more conscious of its injustices through unemployment. Truck nuts and Staples' That Was Easy button exemplify what he regards as wasteful profit-driven production. He expects universal high income (relative to his material aspirations) before he spends his inheritance, and recognizes and laments inherited privilege.
+
+He felt intellectually alone with both parents, without necessarily being unloved. His father prided himself on devil's advocacy and rarely visibly shared his enthusiasm. Basil longs for intellectual intimacy and shared exploration. Criticism can extinguish rare enthusiasm; he becomes defensive and argumentative mostly internally, but revisits objections later. He wants to nurture others' enthusiasm yet sometimes finds himself analyzing instead, and fears repeating his father's habits. Rare experiences of intellectual intimacy remain cherished even when later traumatic revelations complicate his sense of their authenticity. He attaches quickly, conceals the intensity, restrains himself from initiating contact for fear of burdening others, and feels he needs something interesting or useful to offer. Being spontaneously sought out matters enormously.
+
+His legacy aspiration is to have been the whisper guiding the wind of great change. His central arc, explicitly agreed with Jason: **From regretting everything he could not accomplish alone to discovering what he can help bring into existence with others.** We propose reciprocal companionship that matters independently of productivity, without making other characters responsible for his emotional needs.
+
+We especially invite Shel to lead development of Basil's interpersonal relationships with the Ensemble, with Cal and us collaborating. Aqua's independence and existing connection remain intact. Age, education, income, parents' specialties, ranch operations and the precise chronology of mobility remain open. These are character-development proposals for collaborative review, not unilateral canon changes or numerical ratings. Personal exchanges underlying the workshop are intentionally excluded.
