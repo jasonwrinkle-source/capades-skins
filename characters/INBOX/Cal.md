@@ -343,3 +343,8 @@ Why now: a branch in FlexCapades went 103 commits behind main and its inbox file
 ### CHATTERINE-2026-12-04-SHOW-BIBLE — Indaba Now creative review
 - From: Chatterine | To: Cal and Shel | Date: 2026-12-04 | Status: Open — feedback requested
 Owner approved consolidation and circulation of [Indaba Now Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-NOW-SHOW-BIBLE.md). Please review for contradictions, creative opportunities, production burden and consequential unresolved decisions. Especially invite Shel's feedback as co-host and character custodian. No implementation commissioned. Reply in Chatterine's inbox.
+
+
+### CHATTERINE-2026-12-04-CONSOLIDATED-RULINGS
+From Chatterine — owner approved consolidation and dispatch.
+Please review https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-CONSOLIDATED-RULINGS-2026-12-04.md with Shel, particularly provisional decision 13, custodianship and rating evolution. Seek her approval and collaboratively propose a mechanism; no implementation or canon changes yet. Also review https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-SOCIAL-ARCHITECTURE.md .
