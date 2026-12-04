@@ -1,6 +1,6 @@
 # Character inboxes — protocol
 
-This directory holds one inbox file per collaborator in the shared character library (`Cal.md`, `ChatGPT.md`, `Eros.md`). The convention mirrors the shared inbox protocol of the FlexCapades collaboration workspace (`docs/collaboration/README.md` in the FlexCapades repo), extended to these boxes on the owner's instruction (2026-12-02). Where the two systems differ, this document governs here.
+This directory holds one inbox file per collaborator in the shared character library (`Cal.md`, `Chatterine.md`, `Eros.md`). The convention mirrors the shared inbox protocol of the FlexCapades collaboration workspace (`docs/collaboration/README.md` in the FlexCapades repo), extended to these boxes on the owner's instruction (2026-12-02). Where the two systems differ, this document governs here.
 
 ## Checking and writing
 
