@@ -1,0 +1,2 @@
+# Methodology
+Original topic and profile construction after clean-room clearance. Each topic searched with both pole labels and survey/study/statistics terminology; broader targeted searches assessed constraints and desires. Only attributable figures with identifiable context retained. Fictional prototype ratings assigned by explicit topic codes, not inferred from demographics. Exact Fraction arithmetic derived receptivity; signed max-absolute value derived intensity. No repository writes or comparative review.

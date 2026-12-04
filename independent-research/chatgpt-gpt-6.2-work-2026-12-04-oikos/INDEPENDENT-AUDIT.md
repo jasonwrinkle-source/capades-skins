@@ -1,0 +1,2 @@
+# Independent audit
+Actual circumstances are not a reliable proxy for desired life. Conditional preference, practical constraints, mixed motives, and changing expectations require different questions. Binary topics are lenses, not exhaustive classifications. Receptivity formula cannot distinguish willingness to hear an unsupported pole from indifference; tie ordering is unspecified in guide and stable first-pole ordering used provisionally. Research evidence is geographically uneven. Review must rule on meter, mode, prefix, taxonomy and ratings.
