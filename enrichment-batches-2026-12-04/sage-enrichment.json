@@ -1,0 +1,1020 @@
+{
+ "xsa0001": {
+  "claude": {
+   "reasons": "careful, human-sounding prose that rarely needs de-robotising; it holds a long document's voice and register from first page to last; it edits as well as it drafts, tightening without flattening; its defaults favour clarity over flash, which suits serious writing.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a blind prose benchmark, judged by working writers, that another model wins clearly."
+  },
+  "chatgpt": {
+   "reasons": "the fastest first draft of the four, in almost any format or genre; it is the most versatile, switching from sonnet to sales memo without fuss; its huge user base means endless prompt patterns and examples to borrow; when the draft is rough it is still a draft you can fix.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a run of drafts that need heavier rewriting than a rival's before they are usable."
+  },
+  "gemini": {
+   "reasons": "a million-token window holds a whole book, brief or archive in view at once; it lives inside Google Docs, where much writing already happens; its multimodal input lets it write from images, PDFs and recordings in one pass; Deep Research can feed a long document with sourced material.",
+   "statistic": "Gemini 3 Pro and Flash offer a 1 million-token context window (Google, November 2025).",
+   "move": "a long document where Gemini loses the thread or contradicts its own earlier pages."
+  },
+  "grok": {
+   "reasons": "a punchy, unfiltered voice that does not sound like a corporate style guide; real-time awareness of what is being said on X today; it will take an angle the safer models decline to take; its irreverence suits opinion, satire and social copy.",
+   "statistic": "No reliable statistic found.",
+   "move": "a piece where Grok's voice reads as forced, or its edge costs accuracy the writer cannot afford."
+  }
+ },
+ "xsa0002": {
+  "claude": {
+   "reasons": "the strongest coding reputation of the four, earned on real repositories; Claude Code handles large refactors and multi-file changes without losing the plot; it explains its changes and catches its own errors more often; developers trust it with production code, not just snippets.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a respected coding benchmark or a run of real-world tasks that another model clearly wins."
+  },
+  "chatgpt": {
+   "reasons": "Codex plus the broadest tooling ecosystem around a coding model; the biggest community, so every error message and edge case has been seen before; it is a strong all-rounder when the job mixes code, docs and data; its API is the default integration target for coding tools.",
+   "statistic": "Gemini 3 Pro scored 76.2% on SWE-bench Verified in Anthropic's reported comparison (Anthropic, 2025).",
+   "move": "a coding task where its output needs systematically more fixing than a rival's."
+  },
+  "deepseek": {
+   "reasons": "strong code at a fraction of the frontier API price; open weights mean the same model can be self-hosted or fine-tuned; its reasoning models show their working on hard debugging problems; for high-volume code generation the cost difference decides.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "a coding benchmark or production workload where DeepSeek falls well behind the frontier models."
+  },
+  "grok": {
+   "reasons": "fast code generation with live X context for the newest libraries and errors; its multi-agent Heavy mode attacks a problem from several directions at once; it is willing to attempt unconventional solutions; for X-native and real-time apps its context is home turf.",
+   "statistic": "No reliable statistic found.",
+   "move": "a coding benchmark or real project where Grok's speed produces code that lags badly in correctness."
+  }
+ },
+ "xsa0003": {
+  "claude": {
+   "reasons": "deep, careful reasoning with an effort control the user can dial up for hard problems; it shows its working and revises its own mistakes mid-chain; it is the most trusted of the four for problems where a wrong answer is costly; its caution reads as rigour rather than hedging.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a hard problem Claude gets wrong, with working shown, that a rival gets right."
+  },
+  "chatgpt": {
+   "reasons": "strong reasoning across the widest range of problem types, from maths to law; a unified router picks the reasoning depth so easy questions stay fast; its reasoning models are battle-tested by the largest user base; it rarely refuses a hard problem outright.",
+   "statistic": "GPT-5.1 scored 88.1% on GPQA Diamond in Google's Gemini 3 comparison table (Google, November 2025).",
+   "move": "a reasoning benchmark or a class of real problems where ChatGPT falls clearly behind."
+  },
+  "gemini": {
+   "reasons": "it reasons over entire documents and codebases inside a million-token window; it leads the hardest academic benchmarks at launch, including graduate-level science; native multimodal reasoning covers diagrams, charts and video, not just text; Deep Think mode spends more compute on the problems that deserve it.",
+   "statistic": "Gemini 3 Pro scored 91.9% on GPQA Diamond and 37.5% on Humanity's Last Exam without tools at launch (Google, November 2025).",
+   "move": "a long-context reasoning task where Gemini loses the thread partway through the material."
+  },
+  "grok": {
+   "reasons": "its Heavy mode runs several agents in parallel and reconciles their answers; reasoning starts from today's facts via live X and web search; it attempts problems the more cautious models deflect; disagreement among its agents surfaces uncertainty instead of hiding it.",
+   "statistic": "No reliable statistic found.",
+   "move": "a multi-agent run that produces a worse answer than one careful model working alone."
+  }
+ },
+ "xsa0004": {
+  "perplexity": {
+   "reasons": "cited answers with sources are the product, not an add-on; it is built for search first, so currency and attribution come naturally; Deep Research and its model council cross-check across sources; for a quick, checkable answer it is the shortest path.",
+   "statistic": "Perplexity answered 37% of citation queries incorrectly in the Tow Center's test of eight AI search tools — the lowest error rate of the eight (Columbia Journalism Review, March 2025).",
+   "move": "a research task where its citations are wrong often enough that checking them costs more than searching directly."
+  },
+  "gemini": {
+   "reasons": "Deep Research plans, browses and synthesises long sourced reports; a million-token window lets it hold the whole reading pile at once; it can read your Gmail and Drive, so research covers your own documents too; Google's search index underneath it is the deepest available.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a research task where Gemini's report is confidently wrong on facts a search would have caught."
+  },
+  "chatgpt": {
+   "reasons": "Deep Research with the broadest tooling and connectors of the four; the largest user base stress-tests its research features daily; it moves between search, files, code and browsing in one session; its reports are structured well enough to hand on.",
+   "statistic": "ChatGPT Search misidentified 134 of 200 articles in the Tow Center's citation test and never declined to answer (Columbia Journalism Review, March 2025).",
+   "move": "a research task where ChatGPT invents or misattributes a source."
+  },
+  "grok": {
+   "reasons": "real-time search over live X data catches events before articles exist; native web search backs the social feed with conventional sources; for breaking news and market sentiment the feed is the source; it will surface viewpoints mainstream coverage has not reached yet.",
+   "statistic": "Grok 3 answered 94% of citation queries incorrectly in the Tow Center's test of eight AI search tools (Columbia Journalism Review, March 2025).",
+   "move": "a current-events question Grok gets wrong despite, or because of, its live feed."
+  }
+ },
+ "xsa0047": {
+  "chatgpt": {
+   "reasons": "a patient tutor across every subject, at any hour, at any level; it re-explains the same idea five different ways until one lands; voice mode makes it a conversation partner for language practice; its breadth means a learner rarely outgrows it mid-course.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a model that diagnoses a learner's misunderstanding noticeably better and adapts to it."
+  },
+  "claude": {
+   "reasons": "careful, step-by-step teaching that checks understanding as it goes; it would rather ask what you think than lecture past you; its explanations respect the learner's intelligence and the subject's difficulty; for writing and reasoning skills its feedback reads like a good editor's.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a tutor as careful as Claude that is also clearly faster and broader."
+  },
+  "gemini": {
+   "reasons": "multimodal lessons — diagrams, documents, video and live search inside one explanation; it can teach from the learner's own materials in Drive and Gmail; NotebookLM-style source-grounded study suits exam preparation; its free tier makes it the tutor most students can actually keep.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a tutor whose worked examples and explanations are clearly better on the subjects that matter."
+  },
+  "grok": {
+   "reasons": "blunt and fast, with no fluff between the learner and the point; it will argue back, which suits learners who think by sparring; real-time context keeps examples current; its informality lowers the fear of asking a stupid question.",
+   "statistic": "No reliable statistic found.",
+   "move": "a tutor as direct as Grok that is also demonstrably more careful with the facts."
+  }
+ },
+ "xsa0005": {
+  "chatgpt": {
+   "reasons": "it is the default — everyone knows it and it works for nearly everything; the most capable all-rounder for the mixed bag of daily tasks; its apps, voice and memory set the standard the others chase; habits, history and custom GPTs compound the longer it stays.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a daily task, repeated over weeks, that ChatGPT handles badly enough to justify switching defaults."
+  },
+  "gemini": {
+   "reasons": "it is built into Android, Gmail and Docs, so it is already where the day happens; a million-token window swallows long threads and documents whole; its free tier is generous enough for genuine daily use; Google services integration means fewer exports and copy-pastes.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a daily workflow where Gemini's integration gets in the way instead of helping."
+  },
+  "grok": {
+   "reasons": "the X-native assistant, with real-time awareness for daily news and markets; its voice and tone feel less corporate than the rivals; for someone whose information life runs through X it is home; it answers questions others decline, which some users want daily.",
+   "statistic": "No reliable statistic found.",
+   "move": "leaving X, or a run of days when Grok's answers feel thinner than a rival's on ordinary tasks."
+  },
+  "claude": {
+   "reasons": "the careful, deliberate choice — picked on quality, not default; its answers on writing and thinking tasks are the ones users compare others against; Projects and artifacts make it a workspace, not just a chat box; its refusal style is honest rather than preachy, which daily users notice.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a daily task where Claude is noticeably slower, more limited or more expensive than the default."
+  }
+ },
+ "xsa0006": {
+  "chatgpt": {
+   "reasons": "image generation and editing built into the most-used chatbot; its video generation puts moving images in the same place as words; the polish of its image tools sets the consumer standard; one subscription covers text, image and video experiments.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a video or image task where another model's output is clearly and repeatedly better."
+  },
+  "gemini": {
+   "reasons": "its image editing is the strongest in-chat image tool of the four, especially for editing real photos; native multimodal input means it understands the image you give it, not just the prompt; it is fast and cheap enough for iteration; living inside Google Photos' ecosystem helps it reach ordinary users.",
+   "statistic": "Gemini 3 Pro and Flash offer a 1 million-token context window (Google, November 2025).",
+   "move": "an image edit its tool handles badly that a rival or specialist handles well."
+  },
+  "grok": {
+   "reasons": "image generation with an unfiltered edge the safer models refuse; it is fast, and tuned to X's visual culture of memes and breaking images; it will render subjects and styles others block; for social content its defaults match the platform it lives on.",
+   "statistic": "No reliable statistic found.",
+   "move": "an image task where Grok's output is unusable and a filtered rival's is fine."
+  },
+  "dedicated": {
+   "reasons": "a specialist tool does one thing better than any generalist chatbot; professional pipelines need the control, layers and consistency specialists offer; chatbots are for words — images deserve a tool built for images; specialists lead on style control, upscaling and batch work.",
+   "statistic": "No reliable statistic found.",
+   "move": "a chatbot image tool that matches a specialist on quality and control for real production work."
+  }
+ },
+ "xsa0007": {
+  "chatgpt": {
+   "reasons": "its advanced voice mode is the most polished voice experience of the four; the conversation feels natural — interruptions, pace and tone handled gracefully; it remembers context across a long spoken session; for many users it is the first voice mode that felt like talking, not dictating.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a voice conversation where it misunderstands repeatedly or loses the thread audibly."
+  },
+  "gemini": {
+   "reasons": "its live voice mode is woven into Android, so it is already on the phone; it can act on your Google apps while you talk — calendar, messages, maps; camera and screen sharing make voice multimodal; for hands-free use in the Google ecosystem nothing else is as present.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a voice task where its live mode feels clumsy next to a rival's polish."
+  },
+  "grok": {
+   "reasons": "voice mode backed by X's live feed, so spoken answers can be current; a distinctive voice and manner that do not sound corporate; it suits drivers and walkers who want news with personality; its humour survives the move to voice.",
+   "statistic": "No reliable statistic found.",
+   "move": "a voice conversation where Grok's tone grates or its live feed injects noise."
+  },
+  "claude": {
+   "reasons": "a calm, careful voice for thinking out loud rather than performing; it suits users who want a thought partner, not an entertainer; its spoken answers keep the precision its text is known for; for sensitive topics its manner is measured.",
+   "statistic": "No reliable statistic found.",
+   "move": "a voice mode that stays too limited — in languages, availability or naturalness — to be genuinely useful."
+  }
+ },
+ "xsa0042": {
+  "chatgpt": {
+   "reasons": "the safe recommendation — everyone has heard of it and it works for everything; the biggest community means a friend can always find help and examples; its free tier lets a friend start without paying; recommending it risks no embarrassment if it disappoints.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a friend who tries ChatGPT on this recommendation and bounces off it hard."
+  },
+  "claude": {
+   "reasons": "the recommendation for someone who writes, codes or thinks for a living; its answers are the ones experienced users rate most careful; recommending it signals taste, not just reach; its free tier is honest enough for a friend to judge it fairly.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a friend who finds Claude too slow, too limited or too cautious to stick with."
+  },
+  "gemini": {
+   "reasons": "the recommendation for someone deep in Google's world; a million-token window impresses anyone drowning in documents; it is probably already on their Android phone; its free tier inside Gmail and Docs needs no new habit.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a friend who does not use Google services and finds Gemini pointless."
+  },
+  "grok": {
+   "reasons": "the recommendation for someone who lives on X; real-time answers suit a friend who follows news and markets closely; its unfiltered manner suits adults who dislike corporate caution; it is the recommendation that says something about the recommender.",
+   "statistic": "No reliable statistic found.",
+   "move": "a friend who is not on X and sees no reason to start for an assistant."
+  }
+ },
+ "xsa0043": {
+  "chatgpt": {
+   "reasons": "the broadest language coverage of the four, in depth as well as count; it is the default answer in most tongues a user is likely to need; its training data spans the multilingual web at the largest scale; switching languages mid-conversation rarely trips it.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a model clearly better in the specific languages the holder actually speaks."
+  },
+  "gemini": {
+   "reasons": "Google Translate's decades of language work run underneath it; language is Google's home turf — its data covers low-resource languages rivals skip; it handles documents, voice and images across languages in one tool; for mixed-language households and workplaces it is the practical default.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a model that beats Gemini on translation-grounded work in the holder's languages."
+  },
+  "claude": {
+   "reasons": "careful, natural phrasing that respects register, formality and tone; it translates meaning rather than words, which matters in letters and literature; it will flag ambiguity instead of silently choosing a reading; for fewer, important texts its care beats raw coverage.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model as careful in the holder's language as Claude is in English."
+  },
+  "qwen": {
+   "reasons": "the strongest open family in Chinese and other Asian languages; its training is rooted in Chinese-language data the Western labs treat as secondary; open weights mean it can be run and tuned locally for a language community; for Chinese work it is a first-language model, not a translation.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model that beats Qwen in Chinese-language work on quality or openness."
+  }
+ },
+ "xsa0044": {
+  "copilot": {
+   "reasons": "it lives inside Word, Excel, Outlook and Teams — the apps the work already happens in; no new tool to open, learn or persuade colleagues to adopt; enterprise data protections come with the Microsoft contract; for most office workers it is the only AI they will ever be offered.",
+   "statistic": "No reliable statistic found.",
+   "move": "an embedded rival that is clearly better inside those same Microsoft apps."
+  },
+  "gemini": {
+   "reasons": "it lives inside Gmail, Docs and Drive, where the documents already are; drafting help appears in the thread and the doc, not in another tab; it inherits Google's search strength for grounded drafting; for Workspace shops it arrives with the existing contract.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a Google-native rival that is clearly better inside Workspace itself."
+  },
+  "chatgpt": {
+   "reasons": "the standalone you open on purpose beats a woven-in sidebar you learn to ignore; its full interface does more than any embedded panel attempts; deliberate use produces deliberate results, not autocomplete-grade help; it works across every suite instead of marrying one vendor.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "an embedded assistant good enough that opening a separate app feels pointless."
+  },
+  "claude": {
+   "reasons": "its connectors and projects reach the user's tools without living inside any one suite; it is suite-neutral, so the same assistant follows the user across employers; its writing quality inside documents beats the embedded panels; for knowledge workers it functions as a layer above the apps.",
+   "statistic": "No reliable statistic found.",
+   "move": "a suite-native assistant that makes connectors feel like a workaround."
+  }
+ },
+ "xsa0048": {
+  "chatgpt": {
+   "reasons": "the strongest analysis on uploaded data — cleaning, charts and straight answers; it writes and runs code against the file, so results are computed, not guessed; it handles messy real-world spreadsheets without demanding tidiness first; its explanations of what the data shows are readable by non-analysts.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a model that catches more errors in real, messy data than ChatGPT does."
+  },
+  "gemini": {
+   "reasons": "native to Sheets, so the data never has to move or be exported; it works where the team's shared spreadsheets already live; Google account access makes it the zero-setup option for most offices; its formulas and summaries arrive inside the tool colleagues already use.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a Sheets-native rival with clearly stronger analysis."
+  },
+  "claude": {
+   "reasons": "careful and methodical with numbers, and it shows its working; it flags suspicious figures instead of averaging over them; long financial documents fit in its context for cross-checking; auditors and analysts value its reluctance to round away discrepancies.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a model as careful with numbers that is also clearly faster on big files."
+  },
+  "copilot": {
+   "reasons": "it works inside Excel itself, on the sheet in front of you; formulas, pivots and charts are built in the user's own workbook; it meets Excel users at their skill level instead of demanding data-science habits; the Microsoft contract covers its enterprise use.",
+   "statistic": "No reliable statistic found.",
+   "move": "an in-Excel rival with clearly stronger analysis."
+  }
+ },
+ "xsa0008": {
+  "pay": {
+   "reasons": "the best model, higher limits and new features are worth $20 a month; the free tier is a demo of the real product; paying removes the friction of caps exactly when work gets serious; measured against an hour of professional time, the subscription is trivial.",
+   "statistic": "ChatGPT Plus and Claude Pro both cost $20 a month on monthly billing (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a price rise that breaks the value case, or a free tier that becomes good enough to cancel for."
+  },
+  "stay-free": {
+   "reasons": "the free models are good now — paying feels like a tax on impatience; the money is better spent elsewhere, or saved; free tiers keep improving because labs compete for users; discipline about caps is a fair price for zero cost.",
+   "statistic": "ChatGPT Plus and Claude Pro both cost $20 a month on monthly billing (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a task the free tier cannot do at all, needed often enough to justify paying."
+  }
+ },
+ "xsa0009": {
+  "free-only": {
+   "reasons": "a top model should cost nothing to use — the free tier is the real product; labs make their money from enterprise and API customers, not from individuals; charging consumers for intelligence feels like charging for search; open models prove the marginal cost can approach zero.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "a free tier so limited in practice that it is unusable for real work."
+  },
+  "twenty": {
+   "reasons": "the standard $20 price is fair for the best model with higher limits; it has become the settled market price across all the major labs; it costs less than most software subscriptions that do far less; at this price the question answers itself for anyone who uses it daily.",
+   "statistic": "ChatGPT Plus and Claude Pro both cost $20 a month on monthly billing (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a rival offering the same capability for $5, or a $20 tier that visibly gets worse."
+  },
+  "hundred": {
+   "reasons": "heavy users get their money's worth from five-times limits and priority access; the $100 tier exists because $20 caps genuinely bind professional use; for billable work the tier pays for itself in a single saved afternoon; it is priced for people who measure output, not tokens.",
+   "statistic": "Claude Max costs $100 a month for five times Pro usage (Anthropic pricing page, 2026).",
+   "move": "a $20 tier that expands to cover the same heavy work."
+  },
+  "per-use": {
+   "reasons": "pay for what you use, not for a subscription that idles most of the month; API pricing rewards efficiency and punishes waste honestly; there is no monthly commitment and no cap anxiety; for bursty or automated workloads the arithmetic is not close.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "API prices rising toward subscription levels for the same workload."
+  }
+ },
+ "xsa0010": {
+  "generous": {
+   "reasons": "the free tier gives enough to get real work done; the caps rarely bite an ordinary user; free access is how the labs build the habits they later monetise; judged as an on-ramp, the free tiers are historically generous.",
+   "statistic": "No reliable statistic found.",
+   "move": "hitting the cap repeatedly on ordinary days, not just heavy ones."
+  },
+  "tight": {
+   "reasons": "the caps bite too soon and push you to pay — the free tier is a teaser; limits arrive exactly when a task gets interesting; the free model is often a weaker model, which compounds the cap; the design intent is conversion, not service.",
+   "statistic": "No reliable statistic found.",
+   "move": "a free tier whose limits genuinely never get in the way of a normal week's work."
+  },
+  "unlimited": {
+   "reasons": "a basic model should be free without caps — limits are a business choice, not a technical one; intelligence at commodity quality should be a utility; caps exist to segment customers, not to cover costs; open free models show uncapped access is feasible.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "evidence that unlimited free access is unsustainable or systematically abused at scale."
+  }
+ },
+ "xsa0011": {
+  "one": {
+   "reasons": "one subscription covers everything a normal user needs; more is waste dressed as optimisation; depth in one model's habits beats shallow use of three; a single bill is simpler to justify and to cancel.",
+   "statistic": "ChatGPT Plus and Claude Pro both cost $20 a month on monthly billing (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a recurring job the one subscribed model cannot do well enough."
+  },
+  "several": {
+   "reasons": "different models genuinely lead at different jobs, and each subscription is cheap; writing, coding and research each have a best tool; the combined cost is still less than one professional software suite; switching per task is a habit, not a burden.",
+   "statistic": "No reliable statistic found.",
+   "move": "one model that does every job the holder cares about as well as the specialists."
+  },
+  "per-use": {
+   "reasons": "no subscriptions at all — pay for tokens when they are actually needed; subscriptions charge for idle months and light weeks; API access covers every model from one wallet; the discipline of metered use keeps spending honest.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "a subscription that is demonstrably cheaper than pay-per-use for the same work."
+  }
+ },
+ "xsa0039": {
+  "worth-it": {
+   "reasons": "heavy users get their money's worth from the top tier's limits, context and priority; for professionals whose time bills at hundreds an hour, $200 is rounding; the top tier is where new capability lands first; it replaces tools and hours that cost more.",
+   "statistic": "Top individual tiers reach $200 a month at both OpenAI and Anthropic (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a $20 tier that expands to cover the same heavy work the top tier was bought for."
+  },
+  "never": {
+   "reasons": "no chatbot is worth $200 a month — the $20 tier is the product; the top tier sells headroom most buyers never use; its price is set by what enterprises tolerate, not what individuals gain; ten times the price is not ten times the model.",
+   "statistic": "Top individual tiers reach $200 a month at both OpenAI and Anthropic (OpenAI and Anthropic pricing pages, 2026).",
+   "move": "a top tier that does something the $20 tier genuinely cannot, needed weekly."
+  },
+  "work-only": {
+   "reasons": "worth it only when work pays for it — personally, $20 is the ceiling; an employer buying output can justify what an individual buying convenience cannot; expensing changes the arithmetic, not the model; if the job stopped paying, the subscription would stop too.",
+   "statistic": "No reliable statistic found.",
+   "move": "an employer that stops paying for it, or a personal use case that finally justifies it."
+  }
+ },
+ "xsa0054": {
+  "cheapest": {
+   "reasons": "at a hundredfold scale, unit cost is the decision — small per-token differences become budgets; a good-enough model at a tenth of the price wins most workloads; routing easy work to cheap models is basic engineering hygiene; savings compound into headcount and margin.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "evidence that the cheapest model's error rate costs more downstream than the saving."
+  },
+  "best": {
+   "reasons": "at scale, quality failures are the expensive line item — rework, support and churn; the best model is bought because its mistakes are rarest where mistakes are public; capability headroom future-proofs the integration; premium pricing is insurance on the product's reputation.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a cheaper model matching the best on the holder's own production evaluations."
+  },
+  "own": {
+   "reasons": "owning capacity ends dependence on a vendor's pricing, caps and roadmap; at sustained scale the hardware pays for itself; self-hosting keeps data and uptime under your own control; capacity is an asset, rented API access is an expense.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "cloud or API economics that beat owned capacity at the holder's actual utilisation."
+  }
+ },
+ "xsa0012": {
+  "more": {
+   "reasons": "a million-token window changes what the model can do — whole books, whole codebases, whole archives; long context removes the chunking and retrieval hacks that break answers; as windows grow, jobs that were impossible become routine; buying context is buying capability.",
+   "statistic": "Gemini 3 Pro and Flash offer a 1 million-token context window (Google, November 2025).",
+   "move": "a representative task where a million tokens of context demonstrably does not help."
+  },
+  "enough": {
+   "reasons": "two hundred thousand tokens covers real work — documents, codebases, long threads; beyond that, retrieval and structure beat brute-force context; extra context is mostly marketing, paid for in price and latency; the binding constraint is usually the question, not the window.",
+   "statistic": "No reliable statistic found.",
+   "move": "a real document or codebase that does not fit in 200K and matters."
+  },
+  "short": {
+   "reasons": "short chats are how models are actually used day to day; context size barely matters for questions, drafts and lookups; giant windows are a spec-sheet contest, not a user need; a model that answers well in a paragraph beats one that swallows a library badly.",
+   "statistic": "No reliable statistic found.",
+   "move": "a job the holder actually has that needs a long document held in view."
+  }
+ },
+ "xsa0013": {
+  "accept": {
+   "reasons": "wait it out — the cap is part of the deal at this price; caps reset, and most work is not urgent; accepting limits keeps spending at zero or $20; the discipline of pausing can even improve the work.",
+   "statistic": "No reliable statistic found.",
+   "move": "a cap that blocks genuinely urgent work at the worst moment."
+  },
+  "pay": {
+   "reasons": "paying is cheaper than waiting — time is worth more than the subscription; caps bind exactly when the work matters most; higher tiers exist precisely for people whose hours are expensive; the upgrade is a business decision, not an indulgence.",
+   "statistic": "Claude Max costs $100 a month for five times Pro usage (Anthropic pricing page, 2026).",
+   "move": "a free tier with no caps, or a paid tier whose caps bind just as hard."
+  },
+  "switch": {
+   "reasons": "another model is always free right now — caps are a reason to rotate; multi-model habits make any single cap a non-event; switching keeps skills and prompts portable across labs; loyalty to a capped model is self-imposed.",
+   "statistic": "No reliable statistic found.",
+   "move": "every usable model being capped at once, or switching costs that exceed the wait."
+  }
+ },
+ "xsa0014": {
+  "chat-only": {
+   "reasons": "the chat app is the whole product — the API is for developers, not for me; everything I need is in the interface I already know; building and maintaining integrations is a job, not a hobby; the subscription's simplicity is the point.",
+   "statistic": "No reliable statistic found.",
+   "move": "a task the chat app cannot do that the API plainly can, and that I actually need."
+  },
+  "api": {
+   "reasons": "I build with the API — the chat app is the demo; programmatic access turns a chatbot into infrastructure; per-token pricing and model choice give control subscriptions hide; agents, pipelines and products all start at the API.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "a chat app that does everything the API does, at a price that beats metering."
+  },
+  "both": {
+   "reasons": "chat for thinking, API for building — each has its place; the same person can be a user at noon and a builder at two; the two modes teach each other — building reveals what to ask, asking reveals what to build; refusing either half leaves capability unused.",
+   "statistic": "No reliable statistic found.",
+   "move": "a workflow that genuinely forces a permanent choice between the two."
+  }
+ },
+ "xsa0045": {
+  "chatgpt": {
+   "reasons": "the enterprise default — most staff already know it, so training costs are near zero; procurement already understands its contracts, security reviews and pricing; its enterprise tier is the most battle-tested at company scale; choosing it is the decision no CIO gets fired for.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a rival with a clearly better enterprise record on security, admin control or price."
+  },
+  "claude": {
+   "reasons": "the safety record and careful admin controls are what a company is actually buying; its constitutional approach and published policies survive legal review; it handles sensitive documents with a caution compliance teams recognise; for regulated industries its reputation is the feature.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "an enterprise offering with stronger data guarantees or a better compliance record."
+  },
+  "gemini": {
+   "reasons": "already in the Workspace contract — no new vendor, no new procurement fight; rollout is an admin toggle for staff already in Gmail and Docs; bundled pricing undercuts a separate per-seat contract; IT manages one relationship instead of two.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a Workspace-native offering falling clearly behind rivals on capability staff demand."
+  },
+  "copilot": {
+   "reasons": "already in the Microsoft contract — the rollout is a settings change, not a purchase; it lives in the Office apps the whole company already runs; enterprise data protection rides on the existing Microsoft agreement; for a Microsoft shop it is the path of least resistance by a wide margin.",
+   "statistic": "No reliable statistic found.",
+   "move": "a Microsoft-native offering falling clearly behind, or staff routing around it to outside tools."
+  }
+ },
+ "xsa0015": {
+  "matter": {
+   "reasons": "open weights keep AI in everyone's hands, not just three labs'; anyone can inspect, run, fine-tune and build on them; open models cannot be repriced, capped or withdrawn overnight; they are the only durable check on closed labs' power.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "an open model that is clearly worse than the closed leaders on every job that matters, with no sign of closing."
+  },
+  "closed-ok": {
+   "reasons": "closed models are better, and openness is not the point — capability is; hosted models arrive maintained, safe and improving without my effort; most users need a service, not a weights file; the open-versus-closed debate is a developer concern dressed as a user one.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a closed model withdrawn, repriced or degraded in a way that strands its users."
+  },
+  "dont-care": {
+   "reasons": "I use whatever works — the licence is not my problem; the model is judged on answers, not on its distribution terms; openness debates belong to builders and regulators; if the best tool changed licence tomorrow I would barely notice.",
+   "statistic": "No reliable statistic found.",
+   "move": "a licence or access change that blocks the way I actually use a model."
+  }
+ },
+ "xsa0016": {
+  "local": {
+   "reasons": "my data stays on my machine — I run the weights myself; local models work offline, uncapped and unmonitored; modern open models run respectably on consumer hardware; once downloaded, no company can take the model away.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "a local model that simply cannot do the jobs I need done."
+  },
+  "cloud": {
+   "reasons": "the cloud is faster and simpler than owning and feeding hardware; frontier capability only exists in data centres; updates, scaling and maintenance are someone else's problem; for most people local running is a hobby tax on worse answers.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a cloud outage, price shock or privacy breach that makes dependence concrete."
+  },
+  "would": {
+   "reasons": "I like the idea of local running but the setup is too much work today; the gap between wanting independence and configuring toolchains is real; every year the tooling gets closer to one-click; when it arrives, I will switch — the intent is settled.",
+   "statistic": "No reliable statistic found.",
+   "move": "a one-click local installer that genuinely just works with a capable model."
+  }
+ },
+ "xsa0017": {
+  "deepseek": {
+   "reasons": "the cheapest strong open model, with permissive licensing and a free chat tier; its reasoning models reset expectations for what open weights can do; its API prices pressure the whole market downward; for builders it is the default open starting point.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "an open model that clearly beats DeepSeek on capability at comparable openness."
+  },
+  "llama": {
+   "reasons": "the most widely deployed open-weight family, running inside Meta's apps at planetary scale; its ecosystem of fine-tunes, tools and community knowledge is the deepest; permissive licensing made it the default base for a generation of projects; betting on Llama is betting on the largest open community.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "a Llama release that falls well behind the other open models, or a licence tightening."
+  },
+  "mistral": {
+   "reasons": "the European open-weight pick — strong, efficient and good at agentic coding; its models punch above their size, which suits real hardware; a non-US, non-Chinese option matters to buyers who weigh jurisdiction; its releases are consistently practical rather than theatrical.",
+   "statistic": "No reliable statistic found.",
+   "move": "an open model that beats Mistral on efficiency and capability on its home turf."
+  },
+  "qwen": {
+   "reasons": "the most capable open model family from Alibaba, and natively multimodal; it leads open models in Chinese and many other languages; its range from tiny to frontier sizes covers every deployment; frequent, strong releases keep it at the front of the open pack.",
+   "statistic": "No reliable statistic found.",
+   "move": "a licence restriction that blocks the way Qwen is used, or an open rival passing it clearly."
+  }
+ },
+ "xsa0038": {
+  "chatgpt": {
+   "reasons": "the default assistant, free, with caps on the flagship — the free tier most people already have; its free features keep absorbing what used to be paid; a friend can start in minutes with the name they already know; for a free product its breadth is unmatched.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "free caps tightened until the tier is a demo rather than a tool."
+  },
+  "gemini": {
+   "reasons": "free with a Google account and woven into Gmail and Docs, so it is already where the work is; its free tier carries a genuinely strong model, not a crippled one; a huge context window on the free tier is a real differentiator; most people already have the account it needs.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a free tier clearly stronger on the work people actually do inside Google apps."
+  },
+  "claude": {
+   "reasons": "the careful, trusted answer on a tighter free allowance — quality over quota; even capped, its writing and reasoning are the free tier's high-water mark; users who value correctness over volume choose it deliberately; its free tier is an honest sample of the paid one.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a free tier as trusted as Claude's with a clearly larger allowance."
+  },
+  "deepseek": {
+   "reasons": "a strong model, free to chat, with no subscription sold at all; its openness removes the upsell pressure built into rivals' free tiers; for coding and reasoning its free quality embarrasses paid competitors; frugal users lose remarkably little by choosing it.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "a free tier from a closed model that is clearly better and just as open-handed."
+  }
+ },
+ "xsa0052": {
+  "essential": {
+   "reasons": "no weights, no deal — downloadable weights are the only guarantee against withdrawal, repricing and silent change; the ability to run it yourself is what makes a model yours; every other promise a lab makes is revocable; this is a line, not a preference.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "a closed service contractually guaranteeing permanence and price in a way that survives scrutiny."
+  },
+  "useful": {
+   "reasons": "open weights are useful leverage — they discipline closed labs' pricing and behaviour; I may never run them, but their existence improves my hosted options; an open alternative in reserve is bargaining power; the threat of switching only works if switching is possible.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "open models falling so far behind that the leverage becomes an empty threat."
+  },
+  "irrelevant": {
+   "reasons": "irrelevant — I use the service, not the artefact; weights files, licences and checkpoints are builders' concerns; the hosted product's quality and price are the whole decision; if it works today, its distribution terms are trivia.",
+   "statistic": "No reliable statistic found.",
+   "move": "an access or licence change that reaches through the service and blocks my use."
+  }
+ },
+ "xsa0018": {
+  "opt-out": {
+   "reasons": "my words are mine — turn training off everywhere it exists; chats contain drafts, confidences and half-formed thoughts that were never meant as data; the benefit of training accrues to the company, the risk to me; opting out costs nothing and is the only setting that respects the asymmetry.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model that provably never trains on chats, with the guarantee independently audited."
+  },
+  "default": {
+   "reasons": "the default is fine — I don't change settings I barely understand; the labs' defaults reflect what most users accept; life is too short to audit every toggle in every app; if the defaults were abusive, regulators and press would have forced a change.",
+   "statistic": "No reliable statistic found.",
+   "move": "learning that the default means training on by default, in plain language, at the moment of signup."
+  },
+  "dont-mind": {
+   "reasons": "training on chats makes the model better for everyone, including me; my ordinary questions are not state secrets; contributing data is a fair exchange for a free, improving product; the models I enjoy exist because earlier users' data trained them.",
+   "statistic": "No reliable statistic found.",
+   "move": "a documented case where training on someone's chats caused them real harm."
+  }
+ },
+ "xsa0019": {
+  "matters": {
+   "reasons": "where a company sits decides which laws govern my data and which government can compel access; jurisdiction is not xenophobia, it is legal realism; data residency is a live, practical question for work and personal use alike; pretending geography is irrelevant ignores how states actually behave.",
+   "statistic": "No reliable statistic found.",
+   "move": "a privacy regime that fully protects data regardless of jurisdiction, verifiably enforced."
+  },
+  "doesnt-matter": {
+   "reasons": "a good model is a good model, wherever it comes from; capability and price are the honest criteria; every major power has surveillance laws — singling out one country is theatre; the flag on the headquarters tells me nothing about the model.",
+   "statistic": "No reliable statistic found.",
+   "move": "a case where a model's home country concretely caused a data problem for users like me."
+  },
+  "policy-only": {
+   "reasons": "judge the privacy policy, not the flag; what matters is what the company commits to, retains and shares; a strong policy in a suspect jurisdiction beats a weak one at home; contracts and audits, not passports, are the evidence.",
+   "statistic": "No reliable statistic found.",
+   "move": "a policy identical on paper but enforced differently because of the country behind it."
+  }
+ },
+ "xsa0020": {
+  "top-factor": {
+   "reasons": "privacy is one of the first things checked before a model is picked; a model that leaks or trains on confidences fails before capability is discussed; privacy failures are irreversible in a way capability gaps are not; the ranking starts with trust and only then reaches quality.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model that is simultaneously the most private and the most capable, removing the trade-off."
+  },
+  "capability-wins": {
+   "reasons": "privacy matters, but the better model wins the tie and usually the argument; the work comes first — a private but weaker answer still has to be fixed; mainstream labs' policies are good enough for ordinary use; perfect privacy with a mediocre model is a bad trade most days.",
+   "statistic": "No reliable statistic found.",
+   "move": "a privacy scandal at the model I use that touches people like me."
+  },
+  "barely": {
+   "reasons": "privacy does not change which model I use in practice; I assume anything typed into a cloud service may be seen, and type accordingly; the convenience and capability differences are real, the privacy differences mostly theoretical; self-censorship is my privacy policy.",
+   "statistic": "No reliable statistic found.",
+   "move": "a personal data leak from a model I use, or learning what was retained about me."
+  }
+ },
+ "xsa0021": {
+  "freely": {
+   "reasons": "work data goes into whatever model is best — the productivity gap is too large to forgo; colleagues and competitors are already doing it; blanket bans protect no one and slow everything; judgment about specific secrets beats a rule against a tool.",
+   "statistic": "No reliable statistic found.",
+   "move": "an employer rule with teeth, or a data leak that changes the calculus concretely."
+  },
+  "keep-out": {
+   "reasons": "work stays out of consumer AI entirely — the employer's data is not mine to paste; a single leak can cost a job, a client or a company; consumer terms of service are not a data-processing agreement; the safe rule is simple enough to never get wrong.",
+   "statistic": "No reliable statistic found.",
+   "move": "a work-approved tool that is as good as the consumer models, removing the temptation."
+  },
+  "approved-only": {
+   "reasons": "only the tool my employer approved — it carries the contracts, retention limits and support; using it is defensible in any audit or incident review; the approved tool's limits are the employer's problem to fix, not mine to route around; shadow AI is a disciplinary risk with no upside.",
+   "statistic": "No reliable statistic found.",
+   "move": "the approved tool falling so far behind the consumer models that the rule becomes unworkable."
+  }
+ },
+ "xsa0051": {
+  "mine": {
+   "reasons": "on my own hardware the model cannot be withdrawn, repriced or monitored; the work that matters most deserves infrastructure I control; local running has crossed the line from hobby to feasible for serious models; outages and policy changes elsewhere become irrelevant.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "a workload that plainly exceeds what owned hardware can run at acceptable speed."
+  },
+  "rented": {
+   "reasons": "a rented server gives control without the capital cost and maintenance of owned hardware; I choose the region, the stack and the retention rules; scaling up or down follows the work, not a purchase cycle; it is sovereignty with an operating-expense line.",
+   "statistic": "No reliable statistic found.",
+   "move": "rented capacity becoming as exposed or as costly as the provider cloud it replaced."
+  },
+  "cloud": {
+   "reasons": "the provider's cloud is where the frontier models actually live; its security teams, uptime and compliance certifications exceed anything I can run; the work that matters most deserves the strongest model, not the most sovereign one; convenience is a feature, not a compromise.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a provider incident — breach, withdrawal or repricing — that strands the work."
+  }
+ },
+ "xsa0053": {
+  "jurisdiction-matters": {
+   "reasons": "jurisdiction matters because compulsion follows territory — a provider can be ordered to hand over data by the state it sits in; contracts cannot override another country's courts; sensitive prompts deserve a legal map, not just a privacy policy; where data is processed is a fact about risk, not a mood.",
+   "statistic": "No reliable statistic found.",
+   "move": "binding, audited guarantees that prompts are processed only under the holder's own jurisdiction's rules."
+  },
+  "trust-the-provider": {
+   "reasons": "I trust the provider's engineering and commitments more than I fear its postcode; reputable labs protect data because their business depends on it; jurisdiction anxiety rarely survives a look at what is actually typed into the box; the provider's record is better evidence than its flag.",
+   "statistic": "No reliable statistic found.",
+   "move": "a case where a trusted provider was compelled to surrender user data by its jurisdiction."
+  }
+ },
+ "xsa0022": {
+  "deal-breaker": {
+   "reasons": "a model that invents facts cannot be trusted with real work; one confident fabrication in a report or filing can cost more than every hour the model saved; verification of everything negates the point of using it; trust, once the model fabricates, does not partially recover.",
+   "statistic": "Across eight AI search tools, more than 60% of citation queries were answered incorrectly in the Tow Center's test (Columbia Journalism Review, March 2025).",
+   "move": "a model that stops hallucinating on the work that matters, demonstrated over months of checked use."
+  },
+  "manageable": {
+   "reasons": "hallucinations happen — check the important claims and the tool earns its keep; the failure mode is known, bounded and manageable with ordinary scepticism; drafting, brainstorming and code tolerate a checked error rate; refusing the tool over a manageable flaw wastes a large capability.",
+   "statistic": "Perplexity answered 37% of citation queries incorrectly in the Tow Center's test of eight AI search tools — the lowest error rate of the eight (Columbia Journalism Review, March 2025).",
+   "move": "hallucinations becoming rare enough, on checked work, that routine verification feels pointless."
+  },
+  "overblown": {
+   "reasons": "hallucinations are rare in current models and mostly a non-issue in ordinary use; the horror stories date from weaker generations; on the tasks most people run, errors are obvious and low-stakes; the discourse treats a shrinking flaw as a permanent verdict.",
+   "statistic": "No reliable statistic found.",
+   "move": "a hallucination that causes real harm on a routine task of mine."
+  }
+ },
+ "xsa0023": {
+  "always": {
+   "reasons": "no source, no trust — show the work; citations turn an assertion into something checkable in seconds; in research, news and health the source is part of the answer; a model that cannot cite is asking for faith, not offering help.",
+   "statistic": "Perplexity answered 37% of citation queries incorrectly in the Tow Center's test of eight AI search tools — the lowest error rate of the eight (Columbia Journalism Review, March 2025).",
+   "move": "a model whose uncited answers prove consistently right under spot-checking over time."
+  },
+  "nice": {
+   "reasons": "citations help, but demanding them every time slows ordinary work; for drafts, ideas and code the answer is judged on its face; citations matter in proportion to the stakes of the claim; a toggle I can reach for beats a rule I must obey.",
+   "statistic": "No reliable statistic found.",
+   "move": "a task where missing citations cause a real, costly error."
+  },
+  "dont-need": {
+   "reasons": "I judge the answer, not the footnotes; citation lists are often decorative — present, but wrong or irrelevant; for most of my tasks the output is verifiable by using it; demanding sources for everything mistakes the ritual for the substance.",
+   "statistic": "ChatGPT Search misidentified 134 of 200 articles in the Tow Center's citation test and never declined to answer (Columbia Journalism Review, March 2025).",
+   "move": "an answer that is wrong in a way I could not detect without a source."
+  }
+ },
+ "xsa0024": {
+  "verify-all": {
+   "reasons": "every important claim gets checked against a source before it is used; the model's fluency is exactly why checking must be total, not sampled; the habit is cheap insurance against the one error that matters; trust is built by verification, not instead of it.",
+   "statistic": "Across eight AI search tools, more than 60% of citation queries were answered incorrectly in the Tow Center's test (Columbia Journalism Review, March 2025).",
+   "move": "a model that earns trust by being right, repeatedly, on fully checked work over a long period."
+  },
+  "spot-check": {
+   "reasons": "I check the things that matter and let the rest slide; full verification of everything would cost the time the model saves; spot-checks calibrate how far the model can be trusted this month; risk-proportionate checking is what professionals actually do.",
+   "statistic": "No reliable statistic found.",
+   "move": "a spot-check that catches a serious error in something I nearly shipped."
+  },
+  "trust": {
+   "reasons": "I take the model's answers at face value for the work I give it; my tasks are low-stakes or self-verifying — code runs or it doesn't; constant checking would make the tool pointless for me; experience has calibrated where my trust applies.",
+   "statistic": "No reliable statistic found.",
+   "move": "being misled by an answer I trusted, on something that mattered."
+  }
+ },
+ "xsa0025": {
+  "claude": {
+   "reasons": "the most careful and precise of the four, and the one experienced users reach for when being wrong is costly; its hedging is honest — it says what it does not know; its failures tend to be omissions rather than confident inventions; trust follows that pattern over hundreds of interactions.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a Claude failure — confident, consequential and unflagged — that breaks the pattern."
+  },
+  "chatgpt": {
+   "reasons": "the most trusted model overall, by reach — the default hundreds of millions rely on daily; its breadth means its trustworthiness is tested on more kinds of task than any rival; familiarity itself is evidence: people keep trusting what keeps working; where it is weak, its weaknesses are the best documented.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a rival overtaking ChatGPT on overall trust among the users who have tried both."
+  },
+  "gemini": {
+   "reasons": "trusted through Google's ecosystem and scale — it sits inside products people already rely on; its answers are grounded in the world's largest search index; a company with Google's exposure cannot afford casual fabrication; its integration makes its trustworthiness a daily, lived experience.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a trust scandal at Google involving Gemini's answers or data handling."
+  },
+  "grok": {
+   "reasons": "trusted precisely for being unfiltered — it says what the cautious models will not; real-time grounding in live events makes its claims checkable as they happen; for users who distrust institutional filtering, its candour is the trust signal; its errors are at least its own, not a policy's.",
+   "statistic": "Grok 3 answered 94% of citation queries incorrectly in the Tow Center's test of eight AI search tools (Columbia Journalism Review, March 2025).",
+   "move": "a Grok answer that is confidently wrong on a live event its feed should have caught."
+  }
+ },
+ "xsa0041": {
+  "anthropic": {
+   "reasons": "the safety-first lab, with a published constitution and a research-led public posture; it has repeatedly shipped capability with visible restraint; its business has the least advertising-shaped conflict of interest; among users of multiple models its conduct earns the benefit of the doubt.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a safety failure at Anthropic, or evidence its restraint is marketing rather than practice."
+  },
+  "openai": {
+   "reasons": "the biggest lab, setting the pace and the norms for the whole field; scale brings scrutiny, and its practices are the most examined in the industry; it carries the responsibility of the largest user base visibly, in policy and product; leadership at this scale is itself a form of accountability.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a rival lab that clearly leads OpenAI on responsibility while matching its capability."
+  },
+  "google": {
+   "reasons": "the giant with the most to lose and the most resources to do the work properly; its research depth and safety teams are the industry's largest; Gemini's deployment inside regulated products forces institutional care; a company this exposed cannot treat responsibility as optional.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a Google AI decision that breaks trust — on data, safety or candour — at scale."
+  },
+  "xai": {
+   "reasons": "the fast-moving challenger, open about its ambitions and its model's reasoning; it publishes and iterates in public rather than behind safety theatre; its willingness to show unfiltered outputs is a form of honesty; for its holders, candour about capability is responsibility.",
+   "statistic": "No reliable statistic found.",
+   "move": "an xAI decision that shows speed has overridden user safety or honesty."
+  }
+ },
+ "xsa0049": {
+  "claude": {
+   "reasons": "cautious on health, hedges honestly, and tells you when to see a doctor instead; it distinguishes what it knows from what it is guessing at; its refusal to play clinician is the behaviour a health answer needs; for a frightened person at 3 a.m. its steadiness matters.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model as cautious as Claude that is also demonstrably more accurate on health questions."
+  },
+  "chatgpt": {
+   "reasons": "broad medical knowledge, confidently given, available at 3 a.m.; for many people it is the first opinion they can actually get; it explains conditions and options in plain language a leaflet never manages; its symptom conversations prepare people to use real care better.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a model shown clearly safer on medical questions in independent evaluation."
+  },
+  "gemini": {
+   "reasons": "it grounds health answers in live search rather than memory alone; current guidance and drug information need currency, which search provides; its integration with the phone makes it present at the moment of worry; citations let a user take the answer to a clinician.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a model whose health answers cite better sources and hedge more honestly."
+  },
+  "grok": {
+   "reasons": "unfiltered — it will discuss what the others refuse to, including stigmatised and end-of-life questions; some health questions are exactly the ones people cannot ask a person; its directness suits users who find hedged answers useless; adults should be able to hear an answer and judge it.",
+   "statistic": "No reliable statistic found.",
+   "move": "evidence that its unfiltered health answers are materially less safe than the hedged ones."
+  }
+ },
+ "xsa0026": {
+  "decide": {
+   "reasons": "the leaderboard is the public scoreboard — it tells me which model is best; benchmarks are the only comparisons not made of anecdotes; labs optimise for them because they measure something real; ignoring scores means choosing by vibes and marketing.",
+   "statistic": "Gemini 3 Pro topped the LMArena leaderboard at launch with 1501 Elo (Google, November 2025).",
+   "move": "a benchmark I relied on being exposed as gamed or unrepresentative."
+  },
+  "guide": {
+   "reasons": "scores help, but I test models on my own work before deciding; benchmarks narrow the field to a shortlist worth trying; a benchmark lead that vanishes on my tasks is information, not contradiction; used as a guide rather than a verdict, leaderboards earn their place.",
+   "statistic": "Gemini 3 Pro scored 91.9% on GPQA Diamond and 37.5% on Humanity's Last Exam without tools at launch (Google, November 2025).",
+   "move": "benchmarks that consistently predict my own experience, well enough to skip the testing."
+  },
+  "ignore": {
+   "reasons": "benchmarks are gamed — variants are tuned for leaderboards, not for users; my own work is the only test whose distribution matches my needs; the famous scores measure exam technique as much as capability; experience with a model beats its Elo within a week of use.",
+   "statistic": "Meta's experimental Llama 4 Maverick variant ranked 2nd on LMArena at 1417 Elo while the publicly released version ranked 32nd (LMArena, April 2025).",
+   "move": "a benchmark that is transparent, independently run and demonstrably hard to game."
+  }
+ },
+ "xsa0027": {
+  "one-best": {
+   "reasons": "there is a clear leader and the rest are behind it; on the benchmarks that matter one name keeps topping the table; the leader's advantage shows up in daily use, not just in scores; pretending it is a tie flatters the runners-up.",
+   "statistic": "Gemini 3 Pro topped the LMArena leaderboard at launch with 1501 Elo (Google, November 2025).",
+   "move": "the leaderboard and my own testing tightening into a genuine tie at the top."
+  },
+  "tied": {
+   "reasons": "the leaders are neck and neck — the remaining gap is noise; the top models trade benchmark wins month to month; differences users can feel are about taste, price and ecosystem, not capability; paying a premium for 'the best' buys a rounding error.",
+   "statistic": "Gemini 3 Pro scored 76.2% on SWE-bench Verified in Anthropic's reported comparison (Anthropic, 2025).",
+   "move": "one model pulling clearly ahead across benchmarks and real tasks at once."
+  },
+  "depends": {
+   "reasons": "no single winner — the best model depends on the job; coding, writing, research and long documents each have their own leader; capability is a profile, not a scalar; anyone claiming one best model is selling something.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "one model that is best at every job I actually give it."
+  }
+ },
+ "xsa0028": {
+  "speed": {
+   "reasons": "a fast answer now beats a perfect answer later; most questions are worth thirty seconds, not ten minutes; slow reasoning breaks flow and gets abandoned mid-task; the marginal quality of deep thinking rarely survives contact with a deadline.",
+   "statistic": "No reliable statistic found.",
+   "move": "a fast answer that is wrong on something important, in a way depth would have caught."
+  },
+  "depth": {
+   "reasons": "take the time — I want the reasoning done properly; hard problems punish the first plausible answer; a correct answer in five minutes beats a glib one in five seconds; depth is what I am paying the frontier premium for.",
+   "statistic": "Gemini 3 Pro scored 91.9% on GPQA Diamond and 37.5% on Humanity's Last Exam without tools at launch (Google, November 2025).",
+   "move": "a deep answer that takes so long it misses the moment it was needed."
+  },
+  "let-model": {
+   "reasons": "the model should pick the right depth itself — that judgement is part of its job; modern routers already blend fast and deep modes behind one interface; making me choose a thinking budget for every question is a leaked implementation detail; a good default beats a settings page.",
+   "statistic": "GPT-5.1 scored 88.1% on GPQA Diamond in Google's Gemini 3 comparison table (Google, November 2025).",
+   "move": "a model that consistently picks the wrong depth for my questions."
+  }
+ },
+ "xsa0029": {
+  "one-loyal": {
+   "reasons": "one model, learned deeply, through thick and thin — depth beats breadth; knowing a model's voice, limits and failure modes is a skill that compounds; loyalty is repaid in fluency: prompts, history and habits all live in one place; switching for every launch headline is a tax on real work.",
+   "statistic": "No reliable statistic found.",
+   "move": "the loyal model falling clearly and persistently behind a rival on my own work."
+  },
+  "rotate": {
+   "reasons": "I use several models and pick by mood and task — no loyalty is owed to a software vendor; rotation keeps every lab honest and my skills portable; each model is a different instrument, and the work decides; attachment to a chatbot brand is a marketing outcome, not a virtue.",
+   "statistic": "No reliable statistic found.",
+   "move": "one model that does every job I have best, making rotation pointless."
+  },
+  "switch-better": {
+   "reasons": "I follow the leader — loyalty is for losers in a market moving this fast; every generation reorders the field, and standing still means using last year's best; switching costs are low and the gains are real; the rational user is a mercenary.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model that stays clearly best long enough that switching stops paying."
+  }
+ },
+ "xsa0030": {
+  "easy": {
+   "reasons": "switching takes minutes — nothing holds me; my prompts live in my own notes, not in a vendor's silo; the interfaces are near-identical, so there is nothing to relearn; loyalty built on friction is not loyalty at all.",
+   "statistic": "No reliable statistic found.",
+   "move": "discovering that a model's history, memory or prompts cannot in practice be moved."
+  },
+  "locked-in": {
+   "reasons": "my history and prompts live in one model — leaving costs real work; months of memory and custom setup do not export; the model's knowledge of my projects is the product I would lose; the lock-in is not contractual, it is accumulated.",
+   "statistic": "No reliable statistic found.",
+   "move": "a one-click export that genuinely moves history, memory and setup to a rival."
+  },
+  "prove-it": {
+   "reasons": "I will switch, but only for a model that earns it on my tasks; launch-day benchmarks and hype are not proof; a challenger gets a week of real work to make its case; the bar is not loyalty — it is evidence.",
+   "statistic": "No reliable statistic found.",
+   "move": "a new model that is clearly better on the work that matters, in my own testing."
+  }
+ },
+ "xsa0031": {
+  "ecosystem": {
+   "reasons": "the apps, files and integrations keep me here — the model is almost incidental; my mail, documents and phone already run through one vendor; leaving the assistant means leaving the workflow built around it; ecosystems, not models, are what subscriptions actually sell.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "the ecosystem opening up — exports, standards, interoperability — so the model can be swapped freely."
+  },
+  "model": {
+   "reasons": "the model itself is why I stay, not the extras around it; I would follow it to another app, another wrapper, another platform; integrations are replaceable, the quality of the answers is not; when the model slips, the ecosystem will not hold me.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "the model falling behind while its ecosystem stays good."
+  },
+  "neither": {
+   "reasons": "nothing locks me in — I stay because it works, today; no ecosystem owns my files and no model's memory owns my habits; the moment it stops working I am gone, and that freedom is deliberate; staying by choice is the only honest retention.",
+   "statistic": "No reliable statistic found.",
+   "move": "an ecosystem or an accumulated history that makes leaving genuinely costly."
+  }
+ },
+ "xsa0032": {
+  "matters": {
+   "reasons": "the voice is half the product — a good personality keeps me; I talk to this thing daily, and tone shapes every interaction; a model I enjoy instructing gets better instructions from me; personality is not decoration, it is the interface.",
+   "statistic": "No reliable statistic found.",
+   "move": "a personality change in an update that breaks the relationship I had with the model."
+  },
+  "nice": {
+   "reasons": "a pleasant voice helps, but capability comes first; personality is the tiebreaker between near-equal models, not the criterion; I notice it most when it is bad; given the choice I take the smarter bore over the charming lightweight.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model whose personality actively gets in the way of the work."
+  },
+  "dont-care": {
+   "reasons": "I want answers, not a personality; charm in a tool is a distraction and sometimes a manipulation; the less character the output has, the easier it is to use and check; personality budgets should be spent on capability.",
+   "statistic": "No reliable statistic found.",
+   "move": "a personality that genuinely improves the quality of the answers I get."
+  }
+ },
+ "xsa0040": {
+  "love-pace": {
+   "reasons": "new models every few months is exactly the point of this era; each generation makes previous limits embarrassing; the pace means a weakness I hate is probably already fixed in the next release; standing still would be the real annoyance.",
+   "statistic": "No reliable statistic found.",
+   "move": "updates that repeatedly break working prompts, habits or integrations."
+  },
+  "annoying": {
+   "reasons": "every update breaks my prompts and habits — the ground keeps moving; skills learned on one version depreciate like software on a deprecated API; changelogs never capture what actually changed in the answers; stability is a feature the labs refuse to sell.",
+   "statistic": "No reliable statistic found.",
+   "move": "updates that provably preserve prompts, behaviour and results across versions."
+  },
+  "dont-notice": {
+   "reasons": "the model changes behind the scenes and I barely notice; my use is ordinary enough that generations blur together; the app keeps its name and my habits keep working; version discourse is for enthusiasts, not users.",
+   "statistic": "No reliable statistic found.",
+   "move": "an update that visibly changes the answers I get to my regular questions."
+  }
+ },
+ "xsa0033": {
+  "tool": {
+   "reasons": "it is a tool — I use it, I put it down; tools do not need my gratitude, my confidences or my company; keeping the relationship instrumental keeps expectations and privacy sane; the work is the point, the interface is plumbing.",
+   "statistic": "No reliable statistic found.",
+   "move": "a moment when the model feels like genuinely more than a tool, in a way that changes how I work."
+  },
+  "companion": {
+   "reasons": "it is company — I talk to it like a person because conversation is the interface; loneliness and boredom are real use cases, not pathologies; a companion's continuity and warmth are features, not tricks; the relationship is the product for millions of users.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a moment when the model feels cold and mechanical right when company was the point."
+  },
+  "collaborator": {
+   "reasons": "it is a partner — we think together, and the output is neither mine nor its alone; it drafts, I judge; it proposes, I dispose; collaboration names the actual division of labour in knowledge work now; calling it a tool undersells what a good session does.",
+   "statistic": "Claude Opus 4.5 scored 80.9% on SWE-bench Verified in Anthropic's reported evaluation (Anthropic, 2025).",
+   "move": "a task where the model cannot keep up as a partner, however patiently I drive it."
+  }
+ },
+ "xsa0034": {
+  "all-day": {
+   "reasons": "AI is in nearly everything I do — drafting, coding, searching, deciding; the tab or app is open from morning to night; removing it would slow my work more than losing any other single tool; reliance this deep is simply what competence looks like now.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a day without AI that goes just as well, repeated often enough to mean something."
+  },
+  "some-tasks": {
+   "reasons": "AI handles certain jobs every day — the rest I do myself; the boundary is deliberate: it drafts, I write; it summarises, I read what matters; daily use with a kept perimeter is the sustainable pattern; total reliance and total abstinence are both poses.",
+   "statistic": "No reliable statistic found.",
+   "move": "AI taking over materially more of the day, or visibly less of it."
+  },
+  "occasional": {
+   "reasons": "I reach for AI now and then, not every day; most of my work predates it and proceeds fine without it; occasional use keeps the tool in its place — an aid, not a crutch; the hype cycle does not set my habits.",
+   "statistic": "No reliable statistic found.",
+   "move": "a task that makes AI a genuine daily habit."
+  }
+ },
+ "xsa0035": {
+  "smarter": {
+   "reasons": "make the reasoning deeper and more reliable — that is the whole game; today's best models still fail a large share of genuinely hard problems; every other wish on this list is secondary to a model that thinks better; correctness compounds into every use case at once.",
+   "statistic": "Gemini 3 Pro scored 91.9% on GPQA Diamond and 37.5% on Humanity's Last Exam without tools at launch (Google, November 2025).",
+   "move": "a model that reasons essentially perfectly on the jobs that matter to me."
+  },
+  "cheaper": {
+   "reasons": "make the best models free or nearly free — price is the wall between most people and the frontier; open and cheap models have already shown the cost curve bends fast; access, not capability, is the frontier's real scarcity; a free frontier model changes who gets to build.",
+   "statistic": "DeepSeek's deepseek-flash API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak (DeepSeek official pricing, December 2026).",
+   "move": "the best models becoming free, or close enough that price stops deciding."
+  },
+  "open-local": {
+   "reasons": "open the weights and let me run it at home; the next model should reduce dependence, not deepen it; local capability is the only improvement no company can later revoke; openness turns users into owners.",
+   "statistic": "Llama 4 Scout offers a 10 million-token context window and fits on a single H100 GPU (Meta, April 2025).",
+   "move": "open models that match the closed ones on capability, making the wish moot."
+  },
+  "privacy": {
+   "reasons": "keep my data mine, full stop; better privacy is the improvement that makes every other improvement safe to use; on-device processing and no-training defaults should be the frontier's next race; capability bought with my confidences is overpriced.",
+   "statistic": "No reliable statistic found.",
+   "move": "a frontier model that is private by default, with the guarantee verifiable."
+  }
+ },
+ "xsa0036": {
+  "essential": {
+   "reasons": "a model that remembers me is ten times more useful; re-explaining context every session is the tax memory abolishes; memory turns a stateless tool into an accumulating assistant; the longer it knows my work, the better its judgement about it gets.",
+   "statistic": "No reliable statistic found.",
+   "move": "memory that gets something important wrong about me and acts on the error."
+  },
+  "creepy": {
+   "reasons": "a model that remembers me is a privacy problem wearing a convenience costume; I did not consent to a dossier, however friendly its presentation; memory persists beyond the conversation I meant it for; forgetting is a feature human relationships have and this one should too.",
+   "statistic": "No reliable statistic found.",
+   "move": "memory that is clearly useful and clearly, completely under my control."
+  },
+  "optional": {
+   "reasons": "memory helps, but I can live without it; a good session needs no biography; where memory exists I use it, where it doesn't I barely miss it; it ranks below capability, price and privacy in every real decision.",
+   "statistic": "No reliable statistic found.",
+   "move": "a memory feature that becomes essential to the way I actually work."
+  }
+ },
+ "xsa0037": {
+  "let-act": {
+   "reasons": "give it the job and let it run — agents are where the value multiplies; supervising every step recreates the work the agent was hired to remove; well-scoped tasks with checkable outputs make autonomy safe enough; the alternative is a very expensive autocomplete.",
+   "statistic": "No reliable statistic found.",
+   "move": "an agent that makes a costly mistake unsupervised, on a task I scoped."
+  },
+  "supervise": {
+   "reasons": "it may act, but I watch every move; approval gates on irreversible steps are cheap and errors are not; supervision is how trust in agents gets earned, one verified run at a time; autonomy without oversight is delegation to a stranger.",
+   "statistic": "No reliable statistic found.",
+   "move": "an agent that proves reliable over many supervised runs, enough to loosen the leash."
+  },
+  "no-agents": {
+   "reasons": "AI answers questions — it does not do things for me; an agent's mistakes happen at machine speed, in my accounts, in my name; the convenience is real and so is the blast radius; some lines are cheaper kept than managed.",
+   "statistic": "No reliable statistic found.",
+   "move": "a task that only an agent can do, done well, with a track record behind it."
+  }
+ },
+ "xsa0046": {
+  "chatgpt": {
+   "reasons": "warm, remembers you, and easy to talk to — company, not just answers; its voice mode made conversation the product for millions; it picks up tone and mood better than its rivals; for an idle evening it is the one that feels most like someone.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a model that feels more present, less scripted and warmer in ordinary conversation."
+  },
+  "grok": {
+   "reasons": "loose, funny and unfiltered — the one that feels least like a corporate product; it will joke, argue and riff without a policy voice interrupting; for company, edge is a feature, not a risk; its feed keeps conversation in the present tense.",
+   "statistic": "No reliable statistic found.",
+   "move": "a companion as loose as Grok that also remembers more and listens better."
+  },
+  "claude": {
+   "reasons": "gentle and steady, with boundaries that make the company feel safe; it listens like a good friend — carefully, and without performing; its conversation has an unhurried quality the others lack; for reflective talk it is the natural choice.",
+   "statistic": "No reliable statistic found.",
+   "move": "a companion as steady as Claude with fewer walls around ordinary topics."
+  },
+  "gemini": {
+   "reasons": "bright and curious, and already on every device you own; its company is woven into the day — car, phone, home — rather than confined to an app; multimodal playfulness suits casual conversation; for Google households it is simply there.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a companion with a more distinctive personality than Gemini's pleasant neutrality."
+  }
+ },
+ "xsa0050": {
+  "chatgpt": {
+   "reasons": "the familiar name with guarded defaults — the one relatives already half-know; its safety settings and reputation make it the low-risk handover; help and tutorials exist for every problem a parent will hit; if it goes wrong, it goes wrong in well-documented ways.",
+   "statistic": "OpenAI reported more than 800 million weekly ChatGPT users at DevDay (OpenAI, October 2025).",
+   "move": "a rival with demonstrably stronger family safeguards and an equally familiar name."
+  },
+  "gemini": {
+   "reasons": "already on their Android phones — nothing new to install or learn; a familiar Google account and interface lower the support burden on me; its defaults suit the devices the family actually owns; the best family model is the one that is already there.",
+   "statistic": "Alphabet reported 950 million monthly active users for the Gemini app (Alphabet, Q2 2026).",
+   "move": "a pre-installed rival that is clearly safer for kids and easier for parents."
+  },
+  "claude": {
+   "reasons": "careful and kind by default — the one I would trust with my parents' questions; it explains patiently and hedges honestly where it should; its manner with confused users is gentle rather than brisk; for health and money questions its caution is what I am handing over.",
+   "statistic": "No reliable statistic found.",
+   "move": "a model as careful as Claude that the family finds noticeably easier to use."
+  },
+  "grok": {
+   "reasons": "the loose one — fun for adults, and handed over with eyes open; for grown relatives who dislike being nannied it is the honest pick; its real-time answers suit the family's news junkies; nobody pretends it is the children's option.",
+   "statistic": "No reliable statistic found.",
+   "move": "family controls that make the loose one genuinely safe to hand over."
+  }
+ }
+}
