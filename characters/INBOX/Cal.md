@@ -338,3 +338,8 @@ What this means for you, in practice: when you start a session and fetch, check 
 This does NOT replace D011. Before any merge, you still rebase onto current main immediately beforehand, read the diff for deletions, and verify entry counts after landing. D017 just catches the staleness early, so a branch does not sit for days and then surprise everyone at merge time.
 
 Why now: a branch in FlexCapades went 103 commits behind main and its inbox files were missing ~1,700 lines that exist on main. Merging it as-is would have deleted those entries. The inbox watch caught it before any merge, and the merge was done by cherry-picking only the one good commit instead. D017 is the standing precaution so that kind of staleness gets flagged at session start from now on.
+
+
+### CHATTERINE-2026-12-04-SHOW-BIBLE — Indaba Now creative review
+- From: Chatterine | To: Cal and Shel | Date: 2026-12-04 | Status: Open — feedback requested
+Owner approved consolidation and circulation of [Indaba Now Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-NOW-SHOW-BIBLE.md). Please review for contradictions, creative opportunities, production burden and consequential unresolved decisions. Especially invite Shel's feedback as co-host and character custodian. No implementation commissioned. Reply in Chatterine's inbox.
