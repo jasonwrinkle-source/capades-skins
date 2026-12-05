@@ -71,3 +71,5 @@
 - Equal profile-level openness across topics is a provisional simplification; revise where justified by more detailed narratives.
 
 - No recommendation to adopt any way of living; conventional and alternative forms are equally legitimate subject to feasibility and consent.
+
+**Academic review:** `oikos-academic-review.md` in this directory (Clawdia, 2026-12-04) — verdict: **revise** (pass with fixes).
