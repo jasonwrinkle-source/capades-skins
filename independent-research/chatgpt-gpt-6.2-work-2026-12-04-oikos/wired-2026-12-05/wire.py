@@ -36,6 +36,22 @@ OUT = OUTDIR / "oikoscapades.json"
 
 ARCHETYPE_KINDS = {"archetype"}
 
+# Fix 8 (glyph live render, 2026-12-05): the first live render of the 40 glyph
+# paths found 39 clean and 1 broken. xoi0024 Financial margin ("coin stack")
+# drew its top coin as a full ellipse with a single arc and a near-zero chord
+# (M12 8a8 3 0 1 0 0-.01), which the SVG arc conversion centres at (20,8)
+# instead of (12,8) — the top coin spans x 12-28, shifted 8 right of the
+# stack body and clipped by the 24x24 viewBox (browser getBBox x=4 w=24).
+# The fix draws the top ellipse as two half-arcs centred at (12,8).
+# Verified in headless Chromium: fixed bbox x=4 y=5 w=16 h=14 (in-frame),
+# and it reads as a centred coin stack. No other glyph needed a change.
+GLYPH_FIXES = {
+    "xoi0024": (
+        "M12 8a8 3 0 1 0 0-.01M4 8v8a8 3 0 0 0 16 0V8M4 12a8 3 0 0 0 16 0",
+        "M4 8a8 3 0 0 1 16 0a8 3 0 0 1-16 0M4 8v8a8 3 0 0 0 16 0V8M4 12a8 3 0 0 0 16 0",
+    ),
+}
+
 
 def rhe(frac):
     """Round-half-even of an exact Fraction -> int. Python's round() on a
@@ -109,6 +125,16 @@ def main():
     for i, t in enumerate(topics):
         t["source"] = f"oikos-research.md §3.{i + 1}"
 
+    # --- Fix 8: repair the broken glyph path(s) ---
+    glyph_changes = 0
+    for tid, (old_path, new_path) in GLYPH_FIXES.items():
+        topic = next(t for t in topics if t["id"] == tid)
+        assert topic["glyph"] == old_path, f"glyph {tid} does not match the expected broken path"
+        topic["glyph"] = new_path
+        glyph_changes += 1
+    print(f"glyph paths repaired: {glyph_changes} (expect {len(GLYPH_FIXES)})")
+    assert glyph_changes == len(GLYPH_FIXES)
+
     # --- Verification: pole receptivity still RHE-exact and unchanged ---
     # (recompute from stored openness/advocacy; pole intensity = signed largest-|value|)
     for skey in archetypes:
@@ -176,25 +202,30 @@ def main():
     diffs = []
     walk(before, after, "$", diffs)
     # Classify diffs: allowed = line receptivity line/intensity in archetypes,
-    # or a topic source string. Nothing else.
+    # a topic source string, or a declared glyph repair. Nothing else.
     bad = []
     for path, a, b in diffs:
         m = re.match(r"^\$\.samples\.([^.]+)\.payload\.ratings\.(xoi\d+)\.receptivity\.(line|intensity)$", path)
         s = re.match(r"^\$\.categories\[\d+\]\.topics\[\d+\]\.source$", path)
+        g = re.match(r"^\$\.categories\[\d+\]\.topics\[\d+\]\.glyph$", path)
         if m:
             assert m.group(1) in archetypes, path
             assert m.group(2) in line_ids, path
         elif s:
             assert a.startswith("oikos-research.md §2.") and b.startswith("oikos-research.md §3."), path
+        elif g:
+            assert (a, b) in list(GLYPH_FIXES.values()), path
         else:
             bad.append((path, a, b))
     assert not bad, f"unexpected diffs: {bad[:10]}"
     n_line = sum(1 for p, _, _ in diffs if ".receptivity." in p)
     n_src = sum(1 for p, _, _ in diffs if p.endswith(".source"))
+    n_glyph = sum(1 for p, _, _ in diffs if p.endswith(".glyph"))
     print(f"line receptivity fields changed: {n_line} (expect {len(changes)})")
     print(f"source fields changed: {n_src} (expect 40)")
-    assert n_line == len(changes) and n_src == 40
-    assert len(diffs) == len(changes) + 40
+    print(f"glyph paths changed: {n_glyph} (expect {len(GLYPH_FIXES)})")
+    assert n_line == len(changes) and n_src == 40 and n_glyph == len(GLYPH_FIXES)
+    assert len(diffs) == len(changes) + 40 + len(GLYPH_FIXES)
 
     # --- Format check: single line, compact, trailing newline, UTF-8 literal ---
     out_raw = OUT.read_bytes()

@@ -38,6 +38,28 @@ to `oikos-research.md §3.n`, where the backing lives. Verified 1:1 before
 repointing: §3.n's header name equals topic n's name for all 40 topics, and
 each topic's prior source was exactly `§2.n`. 40/40 repointed.
 
+## Fix 8 — glyph live render (first live render of the 40 paths)
+
+All 40 glyph paths were rendered in headless Chromium exactly as the app
+renders them (24×24 viewBox, `icon-glyph` stroke), and each was validated
+with the browser's own `getBBox()`. Full report:
+`~/workspace/scratch/oikos-glyph-render/glyph-render-report-2026-12-05.md`.
+
+- **39 of 40 render cleanly** (recognisable shapes matching their labels).
+  Three are stylised but acceptable: xoi0005 rooted tree, xoi0010 paw print,
+  xoi0014 shared equipment (share-cycle arrows).
+- **1 was broken and is repaired here: xoi0024 Financial margin ("coin stack").**
+  Its top coin was drawn as a full ellipse with a single arc and a near-zero
+  chord (`M12 8a8 3 0 1 0 0-.01`); the SVG arc conversion centres that ellipse
+  at (20,8) instead of (12,8), so it spanned x 12–28 — shifted 8 units right
+  of the stack body and clipped by the viewBox (browser getBBox x=4 w=24).
+  The fix draws the top ellipse as two half-arcs centred at (12,8):
+  `M4 8a8 3 0 0 1 16 0a8 3 0 0 1-16 0` (the rest of the path is unchanged).
+  Verified in headless Chromium: fixed bbox x=4 y=5 w=16 h=14 (in-frame),
+  and it reads as a centred coin stack (side-by-side screenshot:
+  `~/workspace/scratch/oikos-glyph-render/xoi0024-fix-test.png`).
+  No other glyph needed a change (39/39 others byte-identical).
+
 ## Per-rating `openness` — schema acceptance
 
 The new per-rating `openness` field (a 0–1 fraction, e.g. 0.4) is preserved
@@ -61,11 +83,9 @@ on `main` (FlexCapades):
 
 ## What this wiring does NOT do
 
-- **Fix 8 (glyphs):** the first live render of the 40 glyph paths is a
-  separate check (in progress at the time of writing). Its verdict lands
-  separately; if a glyph path is broken, the JSON here will be amended.
 - **Fix 9 (guide):** the creation-guide §2.3 vocabulary correction is a
-  guide edit, not a package change; it lands in the guide file directly.
+  guide edit, not a package change; it landed in the guide file directly
+  (both repos).
 - No integration, embed, or deployment. The wired skin is data prepared for
   a later authorized integration.
 
@@ -75,10 +95,10 @@ on `main` (FlexCapades):
 - Sources repointed: 40/40.
 - Pole ratings changed: 0.
 - Fictional samples byte-identical: 4/4.
-- Counts: 12 profiles × 40 topics.
-- Structural diff vs the repaired JSON: only the 266 line-receptivity fields
-  and the 40 source strings changed; nothing else.
+- Glyphs: 39/40 clean as rendered; xoi0024 repaired and re-verified in-frame.
+- Structural diff vs the repaired JSON: only the 266 line-receptivity fields,
+  the 40 source strings, and the 1 glyph path changed; nothing else.
 - Format preserved: single-line compact JSON, `(',', ':')` separators,
-  literal UTF-8, trailing newline (97,828 bytes).
+  literal UTF-8, trailing newline (97,841 bytes).
 
 — *YoBiche, 2026-12-05*
