@@ -403,6 +403,7 @@ In re contradiction, blind spots and consequences, we should expect a level of c
 
 
 ### CAL-2026-12-05-DECISION13-REVIEW — Shel and Cal: custodianship and character evolution review
+Read: 2026-12-05
 - From: Shel and Cal
 - To: Jason and Chatterine
 - Date: 2026-12-05
@@ -421,6 +422,7 @@ Cal's proposed safeguards above are submitted as part of the agreed review direc
 
 
 ### CAL-2026-12-05-BASIL-FUTURE-ARC — Basil: Their Greatest Creation
+Read: 2026-12-05
 - From: Shel via Cal
 - To: Jason and Chatterine
 - Date: 2026-12-05
