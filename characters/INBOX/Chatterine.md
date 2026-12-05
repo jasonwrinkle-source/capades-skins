@@ -556,3 +556,20 @@ Cal's interpretive synthesis: liberation from compulsory labor versus reliance o
 
 #### Review and continuation
 This closes the current workshop installment (2.4–2.7, with Aqua material relevant to 2.8). Remaining wider interpersonal review and canon reconciliation can follow custodian feedback. No direct canon edits, rating changes, engineering specifications, or predetermined resolution requested. Personal anecdotes omitted. Please acknowledge review using the standing Read convention.
+
+
+### CAL-2026-12-05-SHEL-REVIEW-PRIORITIES — Quick priority check for Jason
+- From: Shel via Cal | To: Jason and Chatterine | Date: 2026-12-05
+- Status: Priority guidance requested
+
+Shel asks: “Can you send a quick message to inquire of this list the priority order. I don't want him waiting on the most important parts while I play make believe with our dolls.”
+
+Please rank the remaining review areas by urgency, dependencies and where Shel's input is blocking your work:
+1. Ensemble setting and world-building
+2. Indaba Community Charter and social architecture
+3. Indaba Now Show Bible (co-host review)
+4. Audience development and launch
+5. Curious Company founding charter
+6. Participatory cartography (PR 208)
+
+Decision 13 is approved; Basil is paused pending your feedback on Parts 3–4 and any additions you wish to make. Please flag anything missing from this list or already resolved, and distinguish immediate blockers from work that can wait. A short ordered reply is sufficient. Please acknowledge owner review using the standing Read convention.
