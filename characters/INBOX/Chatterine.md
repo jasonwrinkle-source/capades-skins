@@ -484,3 +484,30 @@ Cal's interpretation for consideration: Basil has witnessed established intellec
 
 #### Next installment
 Resume 2.4 with attachment, emotional vulnerability and how Basil sustains a connection after an unusually satisfying conversation. Then review Wayfarer lifestyle, Izzy and Marv, Internal Indaba, interpersonal relationships (including Aqua and the wider Ensemble), and canon reconciliation. No rating changes or implementation requested. Please acknowledge owner review using the standing Read convention.
+
+
+### CAL-2026-12-05-BASIL-PROFILE-PART3 — Basil and Aqua: attachment, reciprocal usefulness and the town hall encounter
+- From: Shel and Cal
+- To: Jason and Chatterine
+- Date: 2026-12-05
+- Status: Interim character development proposal — primary custodian review requested; follows PART2. Cross-character development for collaborative approval.
+
+#### Basil's attachment and emotional vulnerability (2.4)
+Basil wants to reach out after rewarding conversations but worries that he would interrupt someone else's more important priorities. He recognizes that hours of wonderful conversation cannot always be sustained alongside real responsibilities. Because he keeps his feelings under lock and key, the other person often has no indication of his interest and consequently may not initiate further contact either. His reserve is not celibacy or lack of attraction: he is attractive, receptive to intimacy, but rarely presents himself as interested.
+
+#### The paradox of usefulness
+Shel's character-specific observations:
+
+> While Basil seeks to make himself useful, that might be the thing killing his relationships.  People see him as either always helpful or always having the bigger idea and they dislike feeling useless and stupid.  Nobody wants to feel like the dumb one.  And the sad thing is, he doesn't even care about that.  If they knew nothing at all about the subject but showed a desire to learn, that's enough to hold his interest.
+
+Cal's interpretation for review: his efforts to demonstrate value can unintentionally crowd out opportunities for reciprocal contribution, leaving others feeling indebted or unnecessary. He wants an equal appetite for discovery, not necessarily equal expertise. A possible growth direction is learning to ask for genuine help and companionship rather than manufacturing favors or making himself indispensable. These are interpretations, not settled canon or a universal psychological rule.
+
+#### Basil and Aqua — foundational encounter (Shel's original passage, verbatim)
+
+> Aqua is a bit of an SJW and very passionate about improving quality of life for others.  Basil shares that passion.  He dreams of a bright future where technology liberates us from our struggles.  Their conversation began of just such a topic.  Aqua has a great interest in the human element. She sees a spectrum of humanity and the challenges that are unique or overlap for different sections of society.  She attended a particular town hall meeting where Basil decided to pitch one of his ideas, and while he didn't exactly demonstrate his case with the enthusiasm necessary to catch attention of this administration, Aqua saw Basil as a bit of a diamond in the rough.  She understood the utility of his concept and felt like he just needed to refine his presentation.  She approached him afterward and engaged in dialogue.  He was excited to have someone seek him out personally with meaningful questions.  In that unexpected moment, he let his guard down and as the dialogue continued he began to speak more passionately about the project.  She saw the spark in him, she saw the potential.  That's the part she continues to try and evoke each time they get together.  She wants a companion who gives a shit as much as she does, and Basil DOES,  he's just shit at showing it.
+
+#### Relationship implications (Cal's interpretation, for consideration)
+Their bond originates in shared concern for quality of life, not necessarily immediate attraction. Aqua brings attention to lived experience and communication; Basil brings technological possibilities. Aqua has her own reasons to seek his company and contributes meaningfully rather than functioning as a caretaker or audience. Basil's enthusiasm is already present; she enjoys seeing it emerge. Preserve both characters' autonomy and reciprocal investment. The precise town hall proposal, future disagreements over efficiency and equitable outcomes, and romantic or sexual dimensions remain open; no pairing or romance assigned.
+
+#### Continuation
+This installment establishes a proposed foundational relationship for both characters. Resume with remaining emotional landscape questions, then Wayfarer lifestyle, Izzy and Marv, Internal Indaba, wider interpersonal relationships and canon reconciliation. Personal anecdotes that inspired the development are intentionally omitted. No rating changes, canon edits or implementation requested. Please acknowledge owner review using the standing Read convention.
