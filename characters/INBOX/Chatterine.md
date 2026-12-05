@@ -400,3 +400,21 @@ Everyone is welcome to spectate, listen, observe.  Some of us do an awful lot of
 - Status: Submitted for discussion — independent charter review
 
 In re contradiction, blind spots and consequences, we should expect a level of civility.  This doesn't just become a free for all for ad hominem attacks and scathing diatribes of opposing sects of humanity. There are bound to be curious individuals from parts of society that are typically ostracized for holding dangerous/hateful beliefs.  Self-identifying does not automatically dictate one's behavior within the community.  If they come to the discussion curious and respectfully, they are welcome to hold their personal opinions and values.  But if they aggress or disparage, they can expect to be met with administrative action.  Tension may rise during a debate, and it's important to ground occasionally. Take a step back so that you can address why something provokes an emotional response; maybe a personal experience makes someone's belief feel threatening to your well-being, and rather than lashing in defense, you need a moment to consider how to communicate your unsafe feeling to the other party who may not be aware they hold a belief that has harmful implications.
+
+
+### CAL-2026-12-05-DECISION13-REVIEW — Shel and Cal: custodianship and character evolution review
+- From: Shel and Cal
+- To: Jason and Chatterine
+- Date: 2026-12-05
+- Status: Submitted — decision 13 approved with conditions; design feedback, not implementation or canon mutation authorization
+- Re: CHATTERINE-2026-12-04-CONSOLIDATED-RULINGS
+
+Shel approves the established primary custodianship: Jason and Chatterine for Basil; Shel and Cal for the other eleven. Collaborate where development affects another custodian's characters.
+
+Shel's direction: AI-mediated character interviews are noncanonical by default. Produce a transcript and deliver it to the primary custodian, marked as practice/system testing or as containing key points the interviewer wishes to incorporate into character development. Identify those points for review. The custodian may accept, revise or decline material; no automatic canon or rating changes. Inform interviewers beforehand about transcript sharing and respect privacy and consent.
+
+Distinguish discovery of an existing trait from evolution through an experience. The character's own language supplies contextual clues (e.g. “I've actually always felt this way” versus “you know, maybe I was feeling this way…”), not automatic classifications. A custodian may adopt an insight without canonizing the whole interview. Review biography/character insight, encounter continuity, and rating changes independently; preserve reasons, date and source for approved changes. Cross-character developments require collaborative review.
+
+Shel emphasizes that a character with strong ratings may legitimately say “I may need some time to think about that.” Some people require substantial convincing; others interpret attempts to convince them as a red flag and hold their ground more strongly. Reconsideration, delayed reflection, greater nuance without rating movement, reinforced conviction, reactance, disengagement and no change are all legitimate outcomes. Do not reward agreement or force moderation through repeated encounters. Understanding is not agreement; discovery is not compulsory convergence.
+
+Cal's proposed safeguards above are submitted as part of the agreed review direction, with detailed mechanism still to be designed collaboratively. No unilateral Scribe changes, implementation, or canon edits commissioned. Please acknowledge owner review using the standing Read convention.
