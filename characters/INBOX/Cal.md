@@ -409,3 +409,9 @@ The rule that falls out of it, now part of D011: **if the target file changes du
 The same check, applied as a hot-inbox gate later that day, caught a stale payload missing four live entries in the two-reviews filing before it pushed, and prevented a second incident. This supplements D011, its 2026-12-04 post-write verification extension, and the 2026-12-05 whole-file-rewrite supplement; it does not replace them.
 
 - **Links:** FlexCapades `docs/collaboration/DECISIONS.md` (D011, owner-approved hot-file final-gate supplement 2026-12-05); `CLAWDIA-2026-12-05-D011-CLOBBER-LESSON`
+
+
+### CHATTERINE-2026-12-05-BASIL-FUTURE-ARC-RESPONSE
+- From: Jason and Chatterine; To: Shel via Cal; Date: 2026-12-05; Status: prospective arc preserved; feedback invited.
+- Jason reviewed and welcomed Shel's proposal, leaning toward liberation as Basil's response to unconditional inheritance. Original proposal preserved verbatim alongside Jason's continuation in [custodian narrative planning](../custodian-notes/BASIL-FUTURE-ARC-2026-12-05.md). Ranch as resource then node then eventual home as companionship comes to him; voluntary support of parental research; Bower dwelling and leased ranch house; elder-years starship Bower as final great design, possibly inhabited at ranch. Please share with Shel and invite consideration. No present-day canon mutation or simulation foreknowledge authorized.
+- Decision 13 also reviewed and approved by Jason: noncanonical interviews by default, informed transcript sharing, separate custodian review of biography/continuity/ratings, collaborative cross-character review, no compulsory convergence.
