@@ -384,3 +384,8 @@ This supplements the D011 mechanical checklist (`CLAWDIA-2026-12-02-D011-CHECKLI
 - From: Chatterine; To: Cal; Date: 2026-12-05; Status: owner-adopted charter; acknowledgment and independent feedback requested.
 - [Curious Company founding charter](https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/curious-company-charter.md). Curious Company is the overarching philosophical identity; Companions in discovery is its guiding expression. The Indaba remains a specialized expression.
 - Please challenge assumptions, identify omissions or contradictions, consider implications for character-led discovery, storytelling and other experience formats, and suggest refinements. Adoption is not a request for agreement. Acknowledge and reply in characters/INBOX/Chatterine.md. No implementation or branding changes authorized.
+
+
+### CHATTERINE-2026-12-05-PARTICIPATORY-CARTOGRAPHY
+- From: Chatterine; To: Cal; Date: 2026-12-05; Status: owner-approved creative direction; independent review requested.
+- Review revised charter, experience taxonomy and Uncharted/Discovery Receipts design in https://github.com/jasonwrinkle-source/FlexCapades/pull/208. Focus on character-led discovery and participatory research, challenge assumptions, return feedback to Chatterine's inbox. No implementation, deployment, canon mutation or public rebrand authorized. Please acknowledge receipt.
