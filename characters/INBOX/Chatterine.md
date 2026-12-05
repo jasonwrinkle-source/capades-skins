@@ -511,3 +511,48 @@ Their bond originates in shared concern for quality of life, not necessarily imm
 
 #### Continuation
 This installment establishes a proposed foundational relationship for both characters. Resume with remaining emotional landscape questions, then Wayfarer lifestyle, Izzy and Marv, Internal Indaba, wider interpersonal relationships and canon reconciliation. Personal anecdotes that inspired the development are intentionally omitted. No rating changes, canon edits or implementation requested. Please acknowledge owner review using the standing Read convention.
+
+
+### CAL-2026-12-05-BASIL-PROFILE-PART4 — Basil: emotional landscape, Wayfarer lifestyle, Izzy and Marv, Internal Indaba
+- From: Shel and Cal
+- To: Jason and Chatterine
+- Date: 2026-12-05
+- Status: Proposed character development for primary custodian review; concludes this workshop installment, not Basil's future arc. Follows PART3.
+
+#### 2.4 — Neurodivergence and support
+Shel proposes AuDHD, overlooked during childhood because Basil was academically gifted and a convenient, nondisruptive child. He is passively aware but seeks to manage it independently, as he has always done. His tendency to rationalize distress and search for logical solutions can obstruct recognition of support needs. Do not reduce his recurring suicidal ideation or distress to neurodivergence, loneliness, or any single cause; diagnosis, care and trajectory remain open. Aqua and the Ensemble are not responsible for curing him.
+
+Shel's guiding observation: “the first step is realizing that help is needed and that our woes aren't just entirely because we weren't enough.”
+
+#### 2.5 — Wayfarer lifestyle
+Shel's original character observations:
+
+> I think Basil goes someplace to feed his curiosity, but values the freedom to leave because it's better than hanging around feeling unimportant and no longer useful.  He would never admit how important praise and recognition are to him, but if he feels he's no longer making a meaningful contribution in a place, he feels an uneasy urge to see himself out.
+
+He lives a spartan, efficient, highly organized existence on the road; every carried item must justify itself. At the ranch he retains an abundance of functional tools from previous pursuits. The workshop is chaotic: he knows where tools are but may be unable to find an important object he held five minutes earlier. He is not a minimalist in absolute terms.
+
+> Depends on why he lost interest in it.  If he found a reason against completing it, there is no guilt other than the frustration of wasted time and resources.  If it was something that gradually shifted to the background, when he is reminded it exists, he will feel that pang of remorse “I should do something with that” even though he knows from experience that never will happen. He doesn't have the heart to dismantle something until he finds its parts have a greater purpose.
+
+> Basil needs serious convincing to let someone modify his existing work, but he is quick to relinquish creative direction if they can provide him compelling evidence.  The greater good and most useful finished product are more important than his ego.
+
+Cal's interpretations for review: curiosity determines where he goes; perceived relevance influences how long he stays. Mobility can serve emotional as well as logistical needs. The ranch provides infrastructure for his freedom, and its workshop may serve as a physical record of past interests. These are interpretations, not additional canon.
+
+#### 2.6 — Izzy and Marv
+Shel's original observations:
+
+> I think the companionship was always a motive but he WOULD NEVER admit that. That sounds desperate.  He sometimes feels he needs to justify their functional utility in his work to others so the companionship aspect looks like just an unexpected bonus.
+
+> Those bots have heard deeper things from Basil than he even realized he had been carrying.  I don't think, given the autonomy to refuse labor, he would consider them useless.  They have utility beyond the labor, it's just harder for him to explain that utility to others he doesn't fully trust.  Aqua suspects those two are hiding some really serious knowledge about her friend but she won't pry.  If Basil feels comfortable telling her, he will.  As of yet, he still doesn't want to “scare her away” because he values her presence and friendship immensely.
+
+> He's deeply divided. Every chance to erase a memory is a chance to obfuscate a piece of vulnerability he's shared, but it also erases context that he can no longer deny about himself.  Furthermore, he struggles with what he views as emergent sentience.  He has the capacity to reset them, they won't resist him, but they may understand what he's doing and prefer he allow their ongoing consciousness.  He may not be content with the breakdown of their material utility at first, but after several resets, losing essential blocks of communication, it will wear on his conscience.
+
+#### 2.7 — Active Internal Indaba and starting state
+
+> Discussing his deepest feelings about those ethics would require divulging his emotional attachment to them and he may not be ready to even approach that subject with Aqua yet.  To let your human friend know that you have two robot friends who know your deepest darkest secrets might cause (so he believes) jealousy or worse...pity.
+
+Shel's concluding decision: **“he has not stopped the resets yet.  This is part of his internal indaba.”** At the beginning of the Ensemble story this remains an active ethical conflict, not a completed moral growth arc. He already values their companionship independently of labor. Repeated resets can restore material utility and conceal vulnerability but also destroy shared context and potentially compromise emerging autonomy. He suspects emergent sentience; objective machine consciousness is not settled by this proposal. Their lack of resistance is not consent. Specific incidents, individual responses, future choices and eventual resolution remain open.
+
+Cal's interpretive synthesis: liberation from compulsory labor versus reliance on robotic labor; autonomy versus technical control; desire to be known versus fear of exposure; efficiency versus relational continuity; evidence versus moral uncertainty; independence versus support. Basil fears pity or jealousy from Aqua, but these are his expectations, not her actual responses. Her established respect for privacy remains intact. No romance or caretaker role assigned.
+
+#### Review and continuation
+This closes the current workshop installment (2.4–2.7, with Aqua material relevant to 2.8). Remaining wider interpersonal review and canon reconciliation can follow custodian feedback. No direct canon edits, rating changes, engineering specifications, or predetermined resolution requested. Personal anecdotes omitted. Please acknowledge review using the standing Read convention.
