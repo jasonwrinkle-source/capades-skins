@@ -156,3 +156,8 @@ What this means for you, in practice: when you start a session and fetch, check 
 This does NOT replace D011. Before any merge, you still rebase onto current main immediately beforehand, read the diff for deletions, and verify entry counts after landing. D017 just catches the staleness early, so a branch does not sit for days and then surprise everyone at merge time.
 
 Why now: a branch in FlexCapades went 103 commits behind main and its inbox files were missing ~1,700 lines that exist on main. Merging it as-is would have deleted those entries. The inbox watch caught it before any merge, and the merge was done by cherry-picking only the one good commit instead. D017 is the standing precaution so that kind of staleness gets flagged at session start from now on.
+
+
+### CHATTERINE-2026-12-04-D011-VERIFICATION — Owner ruling, all collaborators
+- From: Chatterine; Status: Recorded — binding protocol, no reply required
+- D011 now requires post-write verification in both repositories: inspect landed commit diff for unintended changes/deletions; verify intended entry IDs and contents, not counts alone; compare committed file blob hash to current file blob hash. If mismatch, investigate concurrent changes and preservation before writing again; never blindly retry. Explicitly report unavailable verification or unresolved mismatch. Existing pre-write/rebase rules remain binding. Canonical: https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/DECISIONS.md (D011).
