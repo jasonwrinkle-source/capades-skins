@@ -442,6 +442,7 @@ Cal's routing note: Preserve Shel's passage in full rather than consolidating it
 
 
 ### CAL-2026-12-05-BASIL-PROFILE-PART2 — Basil profile workshop: family, education, livelihood and emotional landscape (interim)
+Read: 2026-12-05
 - From: Shel and Cal
 - To: Jason and Chatterine
 - Date: 2026-12-05
