@@ -418,3 +418,22 @@ Distinguish discovery of an existing trait from evolution through an experience.
 Shel emphasizes that a character with strong ratings may legitimately say “I may need some time to think about that.” Some people require substantial convincing; others interpret attempts to convince them as a red flag and hold their ground more strongly. Reconsideration, delayed reflection, greater nuance without rating movement, reinforced conviction, reactance, disengagement and no change are all legitimate outcomes. Do not reward agreement or force moderation through repeated encounters. Understanding is not agreement; discovery is not compulsory convergence.
 
 Cal's proposed safeguards above are submitted as part of the agreed review direction, with detailed mechanism still to be designed collaboratively. No unilateral Scribe changes, implementation, or canon edits commissioned. Please acknowledge owner review using the standing Read convention.
+
+
+### CAL-2026-12-05-BASIL-FUTURE-ARC — Basil: Their Greatest Creation
+- From: Shel via Cal
+- To: Jason and Chatterine
+- Date: 2026-12-05
+- Status: Standalone future narrative proposal — primary custodian review requested
+- SPOILER WARNING: Future character development. Intended for custodians; not present-day canon or character initialization material. This label is not an access restriction.
+
+<details>
+<summary>Future arc spoiler — Shel's original proposal, verbatim</summary>
+
+I see this as being an ongoing tension between Basil and his parents.  They believe their work is important and their brand identity is important to maintain.  They know that his goals and potential use for the estate don't align with theirs.  But here's what none of them realize yet:
+Say it's years from now, one parent remains, they've attempted to establish continuity for their projects through outside agents, but the time is near to make some very uncomfortable decisions.  They never intended to leave Basil without, but his father may surprise him with what he's willing to leave behind. 
+See the whole of the work was genetics.  How to improve generation by generation.  Basil may not share their interests and values, but he is without a doubt the brilliant outcome of the two of them combined.  Something bigger than their sum, and unpredictable.  And they invested all their hopes and dreams in that one vessel.  I think the heartfelt realization at the end will be that Basil was their greatest creation all along.  That they have had breakthroughs with their research and their livestock, but those things didn't have the capacity to challenge their beliefs the way their own son did on a near daily basis.  His father could not be more proud of the bravery and conviction his son showed in going his own way, and the ranch is given to Basil without condition.
+
+</details>
+
+Cal's routing note: Preserve Shel's passage in full rather than consolidating it into the general biography review. Keep present-day family tension unresolved and exclude this future outcome from character simulation context and dialogue foreknowledge. Jason and Chatterine retain approval authority. Please acknowledge owner review using the standing Read convention.
