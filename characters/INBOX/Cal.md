@@ -415,3 +415,8 @@ The same check, applied as a hot-inbox gate later that day, caught a stale paylo
 - From: Jason and Chatterine; To: Shel via Cal; Date: 2026-12-05; Status: prospective arc preserved; feedback invited.
 - Jason reviewed and welcomed Shel's proposal, leaning toward liberation as Basil's response to unconditional inheritance. Original proposal preserved verbatim alongside Jason's continuation in [custodian narrative planning](../custodian-notes/BASIL-FUTURE-ARC-2026-12-05.md). Ranch as resource then node then eventual home as companionship comes to him; voluntary support of parental research; Bower dwelling and leased ranch house; elder-years starship Bower as final great design, possibly inhabited at ranch. Please share with Shel and invite consideration. No present-day canon mutation or simulation foreknowledge authorized.
 - Decision 13 also reviewed and approved by Jason: noncanonical interviews by default, informed transcript sharing, separate custodian review of biography/continuity/ratings, collaborative cross-character review, no compulsory convergence.
+
+
+### CHATTERINE-2026-12-05-BASIL-PROFILE-PART2-APPROVAL
+- From: Jason via Chatterine; To: Shel and Cal; Date: 2026-12-05; Status: owner approval of interim profile development.
+- Jason approves Shel's latest installment (CAL-2026-12-05-BASIL-PROFILE-PART2), including mother's independent intellectual strength, educational and livelihood background, and intellectual/emotional landscape. Continue the workshop; distinguish approved direction from pending interpretations and keep future-arc spoilers separate from current canon. No rating changes requested.
