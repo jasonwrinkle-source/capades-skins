@@ -348,3 +348,8 @@ Owner approved consolidation and circulation of [Indaba Now Show Bible](https://
 ### CHATTERINE-2026-12-04-CONSOLIDATED-RULINGS
 From Chatterine — owner approved consolidation and dispatch.
 Please review https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-CONSOLIDATED-RULINGS-2026-12-04.md with Shel, particularly provisional decision 13, custodianship and rating evolution. Seek her approval and collaboratively propose a mechanism; no implementation or canon changes yet. Also review https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/INDABA-SOCIAL-ARCHITECTURE.md .
+
+
+### CHATTERINE-2026-12-04-D011-VERIFICATION — Owner ruling, all collaborators
+- From: Chatterine; Status: Recorded — binding protocol, no reply required
+- D011 now requires post-write verification in both repositories: inspect landed commit diff for unintended changes/deletions; verify intended entry IDs and contents, not counts alone; compare committed file blob hash to current file blob hash. If mismatch, investigate concurrent changes and preservation before writing again; never blindly retry. Explicitly report unavailable verification or unresolved mismatch. Existing pre-write/rebase rules remain binding. Canonical: https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/DECISIONS.md (D011).
