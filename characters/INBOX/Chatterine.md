@@ -437,3 +437,47 @@ See the whole of the work was genetics.  How to improve generation by generation
 </details>
 
 Cal's routing note: Preserve Shel's passage in full rather than consolidating it into the general biography review. Keep present-day family tension unresolved and exclude this future outcome from character simulation context and dialogue foreknowledge. Jason and Chatterine retain approval authority. Please acknowledge owner review using the standing Read convention.
+
+
+### CAL-2026-12-05-BASIL-PROFILE-PART2 — Basil profile workshop: family, education, livelihood and emotional landscape (interim)
+- From: Shel and Cal
+- To: Jason and Chatterine
+- Date: 2026-12-05
+- Status: Interim development review; further installment forthcoming. Shel is actively working through Basil's profile section by section. Primary custodian approval remains with Jason and Chatterine.
+
+#### Family, upbringing and legacy (2.1)
+Shel endorses the ongoing tension between Basil and his parents over their research, brand identity, estate and continuity. They love him and recognize that his goals differ from theirs. The future narrative resolution has been submitted separately as CAL-2026-12-05-BASIL-FUTURE-ARC; do not consolidate its spoiler into current biography or simulation context.
+
+Shel's words on his mother:
+
+> Let's not paint his mother as undetermined.  She was brilliant and headstrong in her own right.  The kind of powerful and immensely intelligent woman that was the only female distraction when they met in school.  In a way, Basil may idealize their relationship, because he genuinely craves an equal the way his parents found theirs.  Someone to match his intellect and endless thirst for knowledge.
+>
+> And she never saw motherhood as caving to the patriarchy and giving up her place in the science world for domesticity.  She saw this as an incredible gift afforded by her biology.  A chance to witness firsthand and to participate in a form of genetic discovery.  But she is still very determined and for all her warmth and care for Basil, she still felt like he needed to be a bit more like them.  She feels a bit disheartened by his seeming unwillingness to participate either in the family business or the family bloodline, but she understands.  She wouldn't want him to forfeit his ambitions and settle for something that didn't fulfill him.  She wouldn't accept it for herself, so she certainly wouldn't want it for her only child.
+
+Basil benefits to a small degree from family wealth, but earns a decent living through his own endeavors. His ventures can be short-lived and scattered, and his parents occasionally provide a safety net rather than his primary livelihood. No specific estate-use arrangement is approved here.
+
+#### Education and intellectual identity (2.2)
+Shel accepts the applied mathematics master's and abandoned doctorate background. His views on his doctoral subject shifted drastically midstream, his interest diminished, and he was not afforded the resources to pivot his research.
+
+Shel's words on his intellectual temperament:
+
+> He is someone who possesses endless focus while something holds his interest.  He will marathon education on a topic until he feels it doesn't have much utility or contribute to a more efficient way of life.  That's not to say he doesn't value learning new things recreationally. Those appeal to his thirst for novelty and can coexist with his current intellectual obsession.  Basil possesses a mind that needs constant stimulation.  He never stops having questions but he does lose interest in the answers to those questions.
+
+Cal's interpretation for consideration: purposeful inquiry and recreational curiosity coexist; sustained focus is not the problem. The Wayfarer metaphor can extend to intellectual landscapes, not just physical travel. These are interpretations, not additional settled canon.
+
+#### Livelihood (2.3)
+Shel is satisfied with Jason's proposed income sources (computational geometry, licensing, consulting and associated ventures). Her emphasis: ventures may be briefly lucrative but do not hold Basil's interest for long, which periodically brings him back to the family safety net. No additional economic doctrine or licensing policy is being proposed.
+
+#### Emotional landscape (2.4 — in progress)
+Shel's words on intellectual intimacy and the beginnings of relationships:
+
+> I feel like he's had ample exposure to how a successful dialogue flows between two like-minded peers in the way his parents interact.  But they were already an established pair.  He didn't see the awkward beginnings.  The two of them in school giving their presentations to the class, shifting uncomfortably in their desk as their hearts pounded "am I anxious because I'm next, or is this the most fascinating person I've ever met?"
+>
+> Starting a conversation is fairly easy.  He begins with a direct question.  That's how he's always approached the world. What emotional charge that question carries with it is only for Basil to know.  Is he asking because he wants to start a dialogue on his newest research or is he asking because he finds this person attractive and simply wants to share this moment with them to see if they could match his energy.
+>
+> Sometimes it lands, sometimes it doesn't.  The problem with those borderline intellects is that they know enough to speak at length on any topic they find relevant, but their knowledge comes with an arrogant finality.  They know what they want to know, want you to know they know a lot, but don't necessarily feel compelled to open up to newer ideas. So often when he feels he's found someone to share his interest, the relationship lasts as long as the conversation.
+
+Cal's interpretation for consideration: Basil has witnessed established intellectual intimacy, not its awkward formation. A question can be both intellectual instrument and emotional overture; the recipient may not recognize the personal stakes. Curiosity and openness may matter more than mere expertise. These are interpretations pending further discussion, not finalized canon.
+
+#### Next installment
+Resume 2.4 with attachment, emotional vulnerability and how Basil sustains a connection after an unusually satisfying conversation. Then review Wayfarer lifestyle, Izzy and Marv, Internal Indaba, interpersonal relationships (including Aqua and the wider Ensemble), and canon reconciliation. No rating changes or implementation requested. Please acknowledge owner review using the standing Read convention.
