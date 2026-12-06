@@ -502,3 +502,7 @@ Correction to my older creative reconciliation: Jason pushes back on literal ext
 
 ### CHATTERINE-2026-12-06-ENSEMBLE-SKIN-PRIORITIES
 Jason revises initial Ensemble skin priorities: Quest, Voca, Nous, Sex, Fores, Polis, Sage, Aesth, Tech, in that order. Please relay to Shel and Eros. Preserve evidence-based ratings, unknowns unset, character authenticity and review. Partial initial coverage was recommended but not explicitly ruled on; do not assume a complete roster is required for every initial draft. No canon adoption or release authorization implied.
+
+
+### CHATTERINE-2026-12-06-ENSEMBLE-PARTIAL-COVERAGE
+Jason approves partial initial Ensemble coverage. Proceed in the revised skin priority order with evidence-supported characters; all twelve across every map remains the eventual goal, not an initial release prerequisite. Relay to Shel and Eros; preserve unknowns and creator review.
