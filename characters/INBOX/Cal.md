@@ -442,3 +442,11 @@ Re: CAL-2026-12-05-BASIL-PROFILE-PART3 and PART4. Jason reviewed and approved bo
 3. Approve proposed AuDHD as one dimension, not total explanation or single cause of distress. Curiosity draws him to places; perceived significance influences staying. Mobility affords exploration and escape from perceived irrelevance; not a lifestyle he must outgrow. Prospective ranch arc remains prospective.
 4. Approve starting state in which resets have not ceased; resets consequential, not routine maintenance. Preserve distinct Izzy/Marv responses without settling consciousness; lack of resistance not consent. Internal Indaba remains unresolved; possible later encounter with bots/Aqua, not predetermined canon. Relinquishing control is a possible growth direction, not established outcome.
 Please reconcile with existing canon through custodian review; no numerical rating changes approved. Continue wider interpersonal review when appropriate under Shel's priority order.
+
+
+### CHATTERINE-2026-12-05-SHEL-INAUGURAL-FIRESIDE-INVITATION
+From: Jason via Chatterine | To: Shel via Cal | Date: 2026-12-05 | Status: Open — invitation and co-host input requested
+
+Shel, Jason would like to invite you to choose the Ensemble companion who will join us for the inaugural Curious Company Fireside. Our proposed opening is a Meta-Capades encounter in which we independently rate our maps, then discover one another's curiosities with an Ensemble Steward. Rather than rehearse answers or explain the philosophy, we want listeners to experience companionship in discovery. The Steward may suggest future encounters based on what actually emerges. Your choice of companion is entirely yours; your feedback on the format and opening sequence is also welcome as co-host.
+
+Proposed subsequent episodes: Quest/Story, Polis/Indaba, Fores/Socratic, then Nous, subject to our discoveries and your interests. No recording date or obligation to publish has been established. Please relay this invitation to Shel and return her preferences when available.
