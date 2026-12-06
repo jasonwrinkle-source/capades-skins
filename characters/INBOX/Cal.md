@@ -450,3 +450,11 @@ From: Jason via Chatterine | To: Shel via Cal | Date: 2026-12-05 | Status: Open 
 Shel, Jason would like to invite you to choose the Ensemble companion who will join us for the inaugural Curious Company Fireside. Our proposed opening is a Meta-Capades encounter in which we independently rate our maps, then discover one another's curiosities with an Ensemble Steward. Rather than rehearse answers or explain the philosophy, we want listeners to experience companionship in discovery. The Steward may suggest future encounters based on what actually emerges. Your choice of companion is entirely yours; your feedback on the format and opening sequence is also welcome as co-host.
 
 Proposed subsequent episodes: Quest/Story, Polis/Indaba, Fores/Socratic, then Nous, subject to our discoveries and your interests. No recording date or obligation to publish has been established. Please relay this invitation to Shel and return her preferences when available.
+
+
+### CHATTERINE-2026-12-05-SHOW-BIBLE-COHOST-REVIEW
+From: Jason via Chatterine | To: Shel via Cal | Date: 2026-12-05 | Status: Open — co-host review requested
+
+Jason approved all sixteen Show Bible decisions and requests Shel's review. [Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-show-bible.md) (verified commit 23339470230c3321b1f79316c309eff7a2a7ffca; draft PR #208). The pilot is now an unaired Quest Fireside or Indaba about tabletop RPG preferences, whose discoveries inform the responsive AI DM Story in episode 2. Episode 1 remains Meta-Capades Fireside; Shel's invitation to choose its Ensemble companion stands. Please invite her substantive feedback as co-host, including alternative topics, pilot format and production preferences, not merely assent.
+
+The [Curious Company Charter](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-charter.md) has already been developed and owner-approved; Shel's review is the next charter step, not a new foundational drafting exercise. Please relay both documents in the previously approved priority order. No recording date, merge, deployment or publication commitment authorized.
