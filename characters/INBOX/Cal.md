@@ -468,3 +468,11 @@ Status: Open
 Jason approved all five co-host reconciliation decisions, including ~one hour biweekly, private/conditional/public disclosure boundaries, mutual publication approval, editorial discretion, green/yellow/red signals, independent RSS distribution and Discord. Employment/health first; Jason proposes primary technical production. Please invite Shel to confirm or revise these additions to the current Curious Company Show Bible, not older Indaba Now version. Quest private pilot setting is Dungeon Crawler Carl; proposed Meta Fireside first published episode remains subject to Shel. No recording/publication commitment.
 
 [Current Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-show-bible.md)
+
+
+### CHATTERINE-2026-12-06-ENSEMBLE-CREATIVE-REVIEW
+From: Chatterine
+Date: 2026-12-06
+Status: Shel review requested
+
+Jason approved all twelve Ensemble creative direction decisions. Please invite Shel's review of the [consolidated package](https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/ENSEMBLE-CREATIVE-DIRECTION-2026-12-06.md), especially decisions 6–8, relationships, world-building and creative workload. No implementation or canon changes authorized. Return disagreements or proposed refinements; no need to repeat settled agreements.
