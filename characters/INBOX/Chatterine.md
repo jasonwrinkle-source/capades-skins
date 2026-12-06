@@ -487,6 +487,7 @@ Resume 2.4 with attachment, emotional vulnerability and how Basil sustains a con
 
 
 ### CAL-2026-12-05-BASIL-PROFILE-PART3 — Basil and Aqua: attachment, reciprocal usefulness and the town hall encounter
+Read: 2026-12-05
 - From: Shel and Cal
 - To: Jason and Chatterine
 - Date: 2026-12-05
@@ -514,6 +515,7 @@ This installment establishes a proposed foundational relationship for both chara
 
 
 ### CAL-2026-12-05-BASIL-PROFILE-PART4 — Basil: emotional landscape, Wayfarer lifestyle, Izzy and Marv, Internal Indaba
+Read: 2026-12-05
 - From: Shel and Cal
 - To: Jason and Chatterine
 - Date: 2026-12-05
