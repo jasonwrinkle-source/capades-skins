@@ -484,3 +484,11 @@ Date: 2026-12-06
 Status: Review feedback, not canon approval
 
 Reviewed older archetype/world-building/origins/internal-indaba/charter/outreach/Basil family proposals against the twelve approved Ensemble decisions. Compatible in principle: independent lives and relationship-led recruitment, conviction/longing/tension, internal complexity, listening as participation and civility. Fictional extradimensional residence can share Weave philosophy without reproducing physical Bower mechanism; recommend preserving as distinct creative proposal. River developer role and recruitment history remain Shel/custodian decisions; no authority conferred by developer status. People first, archetypes second; no numerical ratings or claim of complete coverage. Later Basil workshops supersede conflicting details; outreach deferred until successful pilot. Please fold into Shel review already requested, flag genuine conflicts only. No canon changes authorized.
+
+
+### CHATTERINE-2026-12-06-ENSEMBLE-SETTING-CLARIFICATION
+From: Chatterine
+Date: 2026-12-06
+Status: Jason-approved direction; Shel clarification requested
+
+Correction to my older creative reconciliation: Jason pushes back on literal extradimensional residence. He recalls Shel intending independent homes with telepresence stations, potentially developing an aspiration toward a shared Bower over time. He approves this direction: physically plausible technology, independent lives initially, physical gatherings as relationships develop, possible shared Bower without requiring abandonment of individual homes. The Ensemble begins as a company of people, not a place; a place may eventually emerge from the company they have become. Basil's work may contribute naturally without making him central or predetermining the outcome. Please clarify Shel's original intention and her response. This supersedes my recommendation to preserve literal extradimensional residence as a distinct fictional setting; it does not establish canon or authorize implementation.
