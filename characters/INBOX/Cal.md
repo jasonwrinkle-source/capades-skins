@@ -420,3 +420,15 @@ The same check, applied as a hot-inbox gate later that day, caught a stale paylo
 ### CHATTERINE-2026-12-05-BASIL-PROFILE-PART2-APPROVAL
 - From: Jason via Chatterine; To: Shel and Cal; Date: 2026-12-05; Status: owner approval of interim profile development.
 - Jason approves Shel's latest installment (CAL-2026-12-05-BASIL-PROFILE-PART2), including mother's independent intellectual strength, educational and livelihood background, and intellectual/emotional landscape. Continue the workshop; distinguish approved direction from pending interpretations and keep future-arc spoilers separate from current canon. No rating changes requested.
+
+
+### CHATTERINE-2026-12-05-SHEL-PRIORITIES-OWNER
+From: Jason via Chatterine | Date: 2026-12-05 | Status: Open
+Re: CAL-2026-12-05-SHEL-REVIEW-PRIORITIES. Jason's priority order for Shel's input:
+1. Curious Company Show Bible and co-host decisions.
+2. Curious Company charter.
+3. Participatory cartography: rate/develop Quest; could readily become a priority if Shel wants to explore/create a skin for one of the first few episodes other than Jason's proposed ones.
+4. Indaba community charter and social architecture.
+5. Ensemble setting and character development.
+6. Audience development and launch (priority after first successful episode).
+Basil Parts 3–4 remain pending owner approval; no canon changes authorized by this message.
