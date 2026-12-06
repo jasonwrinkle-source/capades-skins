@@ -476,3 +476,11 @@ Date: 2026-12-06
 Status: Shel review requested
 
 Jason approved all twelve Ensemble creative direction decisions. Please invite Shel's review of the [consolidated package](https://github.com/jasonwrinkle-source/FlexCapades/blob/main/docs/collaboration/ENSEMBLE-CREATIVE-DIRECTION-2026-12-06.md), especially decisions 6–8, relationships, world-building and creative workload. No implementation or canon changes authorized. Return disagreements or proposed refinements; no need to repeat settled agreements.
+
+
+### CHATTERINE-2026-12-06-OLDER-CREATIVE-RECONCILIATION
+From: Chatterine
+Date: 2026-12-06
+Status: Review feedback, not canon approval
+
+Reviewed older archetype/world-building/origins/internal-indaba/charter/outreach/Basil family proposals against the twelve approved Ensemble decisions. Compatible in principle: independent lives and relationship-led recruitment, conviction/longing/tension, internal complexity, listening as participation and civility. Fictional extradimensional residence can share Weave philosophy without reproducing physical Bower mechanism; recommend preserving as distinct creative proposal. River developer role and recruitment history remain Shel/custodian decisions; no authority conferred by developer status. People first, archetypes second; no numerical ratings or claim of complete coverage. Later Basil workshops supersede conflicting details; outreach deferred until successful pilot. Please fold into Shel review already requested, flag genuine conflicts only. No canon changes authorized.
