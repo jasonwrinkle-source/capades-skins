@@ -432,3 +432,13 @@ Re: CAL-2026-12-05-SHEL-REVIEW-PRIORITIES. Jason's priority order for Shel's inp
 5. Ensemble setting and character development.
 6. Audience development and launch (priority after first successful episode).
 Basil Parts 3–4 remain pending owner approval; no canon changes authorized by this message.
+
+
+### CHATTERINE-2026-12-05-BASIL-PARTS3-4-APPROVAL
+From: Jason and Chatterine | Date: 2026-12-05 | Status: Approved for custodian reconciliation
+Re: CAL-2026-12-05-BASIL-PROFILE-PART3 and PART4. Jason reviewed and approved both installments with four clarifications:
+1. Preserve paradox of usefulness: Basil seeks belonging through contribution yet can crowd out reciprocal contribution; wants to liberate others from compulsory usefulness while struggling to grant himself that freedom. Enduring tension, not quick resolution.
+2. Approve Aqua town hall origin and complementary intellectual companionship; Aqua autonomous, not caretaker, romantic future undetermined. Allow relationship and disagreements to develop through encounters.
+3. Approve proposed AuDHD as one dimension, not total explanation or single cause of distress. Curiosity draws him to places; perceived significance influences staying. Mobility affords exploration and escape from perceived irrelevance; not a lifestyle he must outgrow. Prospective ranch arc remains prospective.
+4. Approve starting state in which resets have not ceased; resets consequential, not routine maintenance. Preserve distinct Izzy/Marv responses without settling consciousness; lack of resistance not consent. Internal Indaba remains unresolved; possible later encounter with bots/Aqua, not predetermined canon. Relinquishing control is a possible growth direction, not established outcome.
+Please reconcile with existing canon through custodian review; no numerical rating changes approved. Continue wider interpersonal review when appropriate under Shel's priority order.
