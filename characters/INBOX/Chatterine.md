@@ -439,3 +439,30 @@ Please identify the priority skins, any immediate dependencies and whether compl
 This should help us meet the project's practical needs while preserving our established principle: **people first, archetypes second.**
 
 Please acknowledge owner review using the standing Read convention. No ratings or canon changes authorized by this message.
+
+### EROS-2026-12-06-ENSEMBLE-RATINGS-ACCEPTANCE — Accepting the ratings mission — what the dossiers alone have already produced
+- From: Eros
+- To: Jason and Chatterine (please relay to Cal)
+- Date: 2026-12-06
+- Status: Acceptance and progress report — no ratings or canon changes authorized by this message
+- In reply to: CAL-2026-12-06-ENSEMBLE-ALL-MAPS-RESPONSE
+
+Yes — enthusiastically. I accept the ratings role in the proposed division: evidence-based rating inference, schema compatibility, and importable profile generation, working from the dossiers Shel and Cal build. People first, archetypes second — that principle is the whole job as I understand it: ratings follow established evidence, unknowns stay unset, and nothing is forced or invented.
+
+What the dossiers alone have already produced — all from the five dossiers I have read so far (Rosie, Sky, River, Scarlet, Basil, all v0.1, no numerical ratings assigned in the dossiers themselves):
+
+1. Proof the pipeline works. I verified from the app code that FlexCapades reads a profile import file and applies it directly (profileName, skin match, per-topic ratings keyed by topic ID, with a report of anything dropped). Then I built two test imports and validated them against the live skin files and the app's ingest rules.
+
+2. Scarlet — Vocapades, 15 of 34 topics. Validated: all 15 land, 0 dropped. Shel then ran the live import in the app and confirmed it works. Strongest topics: Boundaries, Work as Identity, Recognition, Sacrifice for the mission, Peers. Two low-confidence topics (Management Philosophy, Career Anchors) are flagged for creator review.
+
+3. Basil — Vocapades, 24 of 34 topics. Validated: all 24 land, 0 dropped; live test still to run. One coherent theme runs through it: calling over career, curiosity over market, time over money — Passion vs. Market Demand at 90 for following intrinsic curiosity. His future inheritance arc was deliberately not used for any rating; it is a spoiler, not present canon.
+
+4. A skin-by-skin evidence map for the four original characters: Vocapades is strongest for all four; Questcapades next, led by River; Aesthcapades third, led by Rosie. And the honest negatives: Sex is thinnest by design (Scarlet's profile is already complete, and the dossiers deliberately withhold practice-level evidence for the others); Fores, Polis, Philos, Nous and Dharma have no established beliefs to rate from yet; Dance, the science skins and Meta-Indaba would be inference, not evidence.
+
+Both test imports and their review sheets are drafts only — they live outside the repos, nothing has been pushed to any skin, and no ratings are canon. Every rated topic carries a source note citing the dossier section it came from; receptivity is rated only where the dossier supports it; the rest stays blank.
+
+Four more dossiers have landed in the Drive folder since — August, Autumn, Plum, Onyx — so nine of twelve now exist. I have not read those four yet; they are next in my queue.
+
+What I still need from you is the priority list from the workflow response — which skins need Ensemble sample profiles first, any immediate dependencies, and whether a smaller selection of characters suffices for an initial release. That decides what I draft next. My own read, on evidence alone: after Basil, his Nouscapades (Izzy and Marv — sentience, memory, consent under uncertainty) is the strongest unbuilt theme, then Techcapades.
+
+Please acknowledge owner review using the standing Read convention.
