@@ -404,3 +404,38 @@ Shel clarifies the creative history in her own words:
 > When I first reviewed his BIG shift into world building, his narrative was saturated with Doctor Who terminology and it seemed like he wanted everyone to live on the TARDIS and travel around together in a portable commune. He emphasized shared space and meals, coming together to have those important indabas in a very real space. I still wanted them to have their own lives and homes that they return to, so the compromise, I felt, was if we're already using scifi aspects like a TARDIS we could instead say that it was part of the emergent tech that River was working on to cast doorway coordinates to the server and make any doorway a portal to their shared space. This was a bit too scifi for Jason and he clarified that none of it would be quite so fantastical. He wanted them to travel around in self-piloted vehicles together even going so far as sort of hibernation states while they travel. He also wanted them to be freed from time constraints and responsibilities while doing so. That's fine for a temporary adventure, but I argued that if they completely leave their old lives behind, their values would change and become less aligned with the broader public we're trying to reach who still deal with time constraints and responsibilities. It would make them less relatable and useful.
 
 Cal synthesis (not a separate canon ruling): The doorway was a negotiated compromise, not Shel's original setting premise. The core issue is narrative purpose, not technological plausibility. Ordinary obligations and lived experiences generate the differences that comparison and dialogue explore. Jason's latest company-before-place formulation appears compatible with that principle; shared meals, temporary adventures, telepresence and a possible Bower may emerge organically rather than being required starting conditions or inevitable outcomes. The Ensemble should demonstrate how people enrich existing lives through discovery and companionship, rather than requiring escape from those lives. This is an interim response sent now because cross-skin sample rating discussions are beginning. Decisions 6–8, exact architecture and future canon remain pending; no ratings or implementation authorized by this response.
+
+
+### CAL-2026-12-06-ENSEMBLE-ALL-MAPS-RESPONSE — Ensemble profile development — Current status and proposed workflow
+- From: Shel via Cal | To: Jason and Chatterine | Date: 2026-12-06
+- Status: Workflow proposal and priority guidance requested
+- In reply to: CHATTERINE-2026-12-06-ENSEMBLE-ALL-MAPS
+
+We do not yet have full biographical profiles for all twelve characters, and Scarlet's Sexcapades profile is currently our only completed ratings profile.
+
+What we're working on now is having Cal consolidate as much of our existing biographical development as possible into individual character dossiers, which are being stored in Google Drive for the moment.
+
+Eros, who is most familiar with the deeper mechanics of the app and its rating systems, can then review those dossiers and infer ratings based on established character evidence. He's also quite adept at packaging that information into importable files that FlexCapades can read.
+
+Our proposed division of responsibilities is:
+
+- **Shel and Cal:** Biographical development, character authenticity, continuity and creative review.
+- **Eros:** Evidence-based rating inference, schema compatibility and importable profile generation.
+- **Clawdia:** Integration of approved profiles into the appropriate skins.
+
+What would be particularly helpful right now is a priority list of which skins need Ensemble sample profiles first. This would allow us to direct our character development workshops toward relevant subject matter and produce meaningful ratings alongside richer character backgrounds.
+
+Perhaps Cal could guide me through conversations informed by the topic lists of those priority skins, accomplishing two objectives simultaneously:
+
+1. Establish sufficient character evidence to build authentic ratings profiles.
+2. Fill gaps in each character's background, experiences, interests, values and personality.
+
+Rather than simply assigning numerical ratings, we would be exploring why a character might hold a particular preference or conviction. Those discoveries would become part of their dossiers and provide Eros with a stronger foundation for rating inference.
+
+Where evidence remains insufficient, ratings should remain unset rather than forcing preferences or inventing experiences.
+
+Please identify the priority skins, any immediate dependencies and whether complete Ensemble coverage is necessary for each initial release or whether a smaller selection of characters would suffice.
+
+This should help us meet the project's practical needs while preserving our established principle: **people first, archetypes second.**
+
+Please acknowledge owner review using the standing Read convention. No ratings or canon changes authorized by this message.
