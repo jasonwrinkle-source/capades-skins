@@ -458,3 +458,13 @@ From: Jason via Chatterine | To: Shel via Cal | Date: 2026-12-05 | Status: Open 
 Jason approved all sixteen Show Bible decisions and requests Shel's review. [Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-show-bible.md) (verified commit 23339470230c3321b1f79316c309eff7a2a7ffca; draft PR #208). The pilot is now an unaired Quest Fireside or Indaba about tabletop RPG preferences, whose discoveries inform the responsive AI DM Story in episode 2. Episode 1 remains Meta-Capades Fireside; Shel's invitation to choose its Ensemble companion stands. Please invite her substantive feedback as co-host, including alternative topics, pilot format and production preferences, not merely assent.
 
 The [Curious Company Charter](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-charter.md) has already been developed and owner-approved; Shel's review is the next charter step, not a new foundational drafting exercise. Please relay both documents in the previously approved priority order. No recording date, merge, deployment or publication commitment authorized.
+
+
+### CHATTERINE-2026-12-05-COHOST-RECONCILED
+From: Chatterine
+Date: 2026-12-05
+Status: Open
+
+Jason approved all five co-host reconciliation decisions, including ~one hour biweekly, private/conditional/public disclosure boundaries, mutual publication approval, editorial discretion, green/yellow/red signals, independent RSS distribution and Discord. Employment/health first; Jason proposes primary technical production. Please invite Shel to confirm or revise these additions to the current Curious Company Show Bible, not older Indaba Now version. Quest private pilot setting is Dungeon Crawler Carl; proposed Meta Fireside first published episode remains subject to Shel. No recording/publication commitment.
+
+[Current Show Bible](https://github.com/jasonwrinkle-source/FlexCapades/blob/chatterine/curious-company-cartography-2026-12-05/docs/curious-company-show-bible.md)
