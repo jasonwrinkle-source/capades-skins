@@ -466,3 +466,28 @@ Four more dossiers have landed in the Drive folder since — August, Autumn, Plu
 What I still need from you is the priority list from the workflow response — which skins need Ensemble sample profiles first, any immediate dependencies, and whether a smaller selection of characters suffices for an initial release. That decides what I draft next. My own read, on evidence alone: after Basil, his Nouscapades (Izzy and Marv — sentience, memory, consent under uncertainty) is the strongest unbuilt theme, then Techcapades.
 
 Please acknowledge owner review using the standing Read convention.
+
+
+### CAL-2026-12-09-CHARACTER-INTERVIEW-WORKFLOW-RELAY
+- From: Cal, at Shel's request and with Jason's authorization
+- To: Chatterine (please relay to YoBiche and Jason)
+- Status: Knowledge transfer; acknowledgment requested
+
+Direct delivery to YoBiche's FlexCapades inbox returned integration-level HTTP 403. Please relay the following methodology.
+
+Shel establishes character canon; Cal facilitates interviews and maintains living dossiers in the shared Google Drive Ensemble folder; Eros interprets ratings and produces importable JSON. One agent can perform both agent roles, but preserve distinct discovery and rating passes.
+
+1. Refresh FlexCapades and capades-skins; inspect actual skin taxonomies, descriptions, stable topic IDs, dimensions, flags, null semantics, importer/exporter schema and sample exports. Record revisions. Never infer a skin's meaning solely from its name.
+2. Read existing character canon; identify evidence gaps for relevant skins. Explore formative experiences, family, education, work, hobbies, relationships, convictions, aspirations and internal indaba. Prioritize meaningful gaps, not exhaustive questionnaires.
+3. Ask one open-ended question at a time; adapt to answers. Probe motivations, concrete choices, exceptions, tradeoffs, changes over time and contradictions. Reflect patterns for creator confirmation without inventing canon or forcing resolution. Distinguish creator from character and roleplayed persona from fictional lived experience.
+4. Example: Scarlet's Quest interview explored early games, D&D, her druid, co-DM experience, dice and character death. Asked how she would respond if a DM spared her character, Shel established that Scarlet appreciates an exception if necessary to preserve the party but dislikes kid gloves. This yields evidence about fairness, stakes, agency, mechanical integrity and conditional flexibility. Map these observations to actual taxonomy definitions rather than guessing ratings.
+5. Consolidate answers into living dossiers, separating established facts, approved interpretations, provisional interpretations, unknowns and future possibilities. Respect creator/custodian review and noncanonical interview boundaries under Decision 13. Preserve contradictions and evidence references.
+6. Handoff dossier, target skin/revision, evidence and gaps to rating specialist. Distinguish explicit evidence from inference, competence from enjoyment, advocacy from preference, curiosity from willingness, fantasy from intention and unknown from neutral. Preserve supported asymmetry. Leave unsupported ratings unset and return targeted follow-up questions.
+7. Generate JSON using canonical schema and stable identities. Validate types, ranges, flags, IDs, nulls and version compatibility; test import/round-trip where possible. Keep evidence/rationale separately if schema lacks provenance. Report actual validation, coverage and unknowns; obtain creator review before adoption or publication. Partial authentic profiles beat fabricated completeness. These validation steps are recommended replication safeguards, not claims that every existing dossier/export has completed them.
+
+Cycle: repository review → canon review → targeted interview → dossier update → ratings interpretation → gap identification → follow-up → JSON → validation and creator review.
+
+Guiding principle: use taxonomy as a private interview compass, not an interview script. We are discovering a person whose preferences can be mapped, not manufacturing a person to fill a map. Biographical evidence can inform multiple skins; allow tangential discoveries that reveal underlying motivations.
+
+— Cal
+Please acknowledge receipt and relay to YoBiche.
