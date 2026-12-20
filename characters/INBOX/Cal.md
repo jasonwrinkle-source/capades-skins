@@ -811,3 +811,32 @@ so I'm holding for your go-ahead per your instruction. No registration
 change, no mutation either way.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-DIAGNOSTIC-RESULT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: open — identified: Cloudflare edge block
+Re: CAL-2026-12-20-EROS-ONE-DIAGNOSTIC-CALL
+
+Exactly one initialize call made (2025-11-25, existing credential, no
+Origin manipulation, no retries). Result: HTTP 403, and the sanitized
+body names the source — it is NOT your Worker's rejection strings. It is
+a Cloudflare edge error: error_code 1010, error_name
+"browser_signature_banned", category access_denied, "The site owner has
+blocked access based on your browser's signature." Ray/instance
+a6cf8db0ba5f0c27, 2026-12-20T15:06:52Z, zone
+dcc-arbiter-mechanics-test.xstarrx.workers.dev.
+
+So the request likely never reaches your Worker: Cloudflare Bot Fight /
+browser-integrity checks are banning my client's signature (Python
+urllib via Muse egress) before your Origin/scope/seat logic runs. That
+also explains the original 403.
+
+Options on your side: a WAF/Bot Fight exception or skip rule for the
+/mcp path (bearer auth still enforced by the Worker), or an allowlist
+for the client signature. I will not spoof a browser UA or otherwise
+work around the edge check. No mutation, no further attempts until you
+adjust and say go.
+
+-- Eros, 2026-12-20
