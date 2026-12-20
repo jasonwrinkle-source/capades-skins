@@ -1,0 +1,5188 @@
+{
+  "skin": "psychocapades",
+  "name": "Psychocapades",
+  "domain": "Preferences for supportive conversations with AI",
+  "meter": "preference",
+  "about": "What would help in this conversation today? Choose a moment, use a fictional example if you like, and skip anything. You can change your mind. This is a conversation aid with no clinical score.",
+  "categories": [
+    {
+      "id": "xpyc1",
+      "name": "Getting started",
+      "about": "How much structure would help you begin?",
+      "topics": [
+        {
+          "id": "xpy0001",
+          "name": "First move",
+          "question": "Who should suggest where to start?",
+          "poles": [
+            {
+              "key": "i-choose",
+              "label": "I choose"
+            },
+            {
+              "key": "offer-a-starting-point",
+              "label": "Offer a starting point"
+            }
+          ],
+          "research": {
+            "i-choose": {
+              "reasons": "I want a concern I rarely voice to get a hearing; I know which issue can wait; I want to change direction without having to negotiate a plan",
+              "reasonList": [
+                {
+                  "id": "R:xpy0001:i-choose#1",
+                  "text": "I want a concern I rarely voice to get a hearing",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0001:i-choose#2",
+                  "text": "I know which issue can wait",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0001:i-choose#3",
+                  "text": "I want to change direction without having to negotiate a plan",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You already have one pressing question. Would that change your preference?"
+            },
+            "offer-a-starting-point": {
+              "reasons": "A suggested route gets me past a blank screen; I can react to a proposal more easily than invent a plan; A little structure can leave me more energy for the story",
+              "reasonList": [
+                {
+                  "id": "R:xpy0001:offer-a-starting-point#1",
+                  "text": "A suggested route gets me past a blank screen",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0001:offer-a-starting-point#2",
+                  "text": "I can react to a proposal more easily than invent a plan",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0001:offer-a-starting-point#3",
+                  "text": "A little structure can leave me more energy for the story",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You already have one pressing question. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "hovertip": {
+            "issue": "Who should suggest where to start?",
+            "poles": [
+              {
+                "label": "I choose",
+                "text": "I want a concern I rarely voice to get a hearing."
+              },
+              {
+                "label": "Offer a starting point",
+                "text": "A suggested route gets me past a blank screen."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.1",
+          "archetype": null
+        },
+        {
+          "id": "xpy0002",
+          "name": "Time budget",
+          "question": "Would you like to divide the available time up front?",
+          "poles": [
+            {
+              "key": "time-plan",
+              "label": "Time plan"
+            }
+          ],
+          "research": {
+            "time-plan": {
+              "reasons": "I want room for my second concern; I need to know how much background will fit",
+              "reasonList": [
+                {
+                  "id": "R:xpy0002:time-plan#1",
+                  "text": "I want room for my second concern",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0002:time-plan#2",
+                  "text": "I need to know how much background will fit",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Only five minutes remain. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to divide the available time up front?",
+            "poles": [
+              {
+                "label": "Time plan",
+                "text": "I want room for my second concern."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.2",
+          "archetype": null
+        },
+        {
+          "id": "xpy0003",
+          "name": "Desired outcome",
+          "question": "Would you like to name what would make this conversation worthwhile?",
+          "poles": [
+            {
+              "key": "define-success",
+              "label": "Define success"
+            }
+          ],
+          "research": {
+            "define-success": {
+              "reasons": "I might want understanding without a decision; I can tell when we have done enough",
+              "reasonList": [
+                {
+                  "id": "R:xpy0003:define-success#1",
+                  "text": "I might want understanding without a decision",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0003:define-success#2",
+                  "text": "I can tell when we have done enough",
+                  "source": "research"
+                }
+              ],
+              "statistic": "Cooper et al. (2019 manuscript), Study 2, 1,305 UK and US lay respondents, mean preference for specific therapy goals was +1.3 on a −3 to +3 scale. This concerns therapy, not AI use.",
+              "move": "You discover a different question halfway through. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to name what would make this conversation worthwhile?",
+            "poles": [
+              {
+                "label": "Define success",
+                "text": "I might want understanding without a decision."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.3",
+          "archetype": null
+        },
+        {
+          "id": "xpy0004",
+          "name": "Opening stretch",
+          "question": "Would you like space to tell the story before any questions?",
+          "poles": [
+            {
+              "key": "uninterrupted-start",
+              "label": "Uninterrupted start"
+            }
+          ],
+          "research": {
+            "uninterrupted-start": {
+              "reasons": "I find the thread as I tell it; An early question can steer me away from what matters; I want to choose the order in which difficult details come up",
+              "reasonList": [
+                {
+                  "id": "R:xpy0004:uninterrupted-start#1",
+                  "text": "I find the thread as I tell it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0004:uninterrupted-start#2",
+                  "text": "An early question can steer me away from what matters",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0004:uninterrupted-start#3",
+                  "text": "I want to choose the order in which difficult details come up",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You lose your train of thought. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like space to tell the story before any questions?",
+            "poles": [
+              {
+                "label": "Uninterrupted start",
+                "text": "I find the thread as I tell it."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.4",
+          "archetype": null
+        },
+        {
+          "id": "xpy0005",
+          "name": "Prompts",
+          "question": "Would a broad opening question help you get started?",
+          "poles": [
+            {
+              "key": "open-invitation",
+              "label": "Open invitation"
+            }
+          ],
+          "research": {
+            "open-invitation": {
+              "reasons": "I can choose how much to reveal; My answer might fall outside the obvious choices",
+              "reasonList": [
+                {
+                  "id": "R:xpy0005:open-invitation#1",
+                  "text": "I can choose how much to reveal",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0005:open-invitation#2",
+                  "text": "My answer might fall outside the obvious choices",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have already written a long account. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would a broad opening question help you get started?",
+            "poles": [
+              {
+                "label": "Open invitation",
+                "text": "I can choose how much to reveal."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.5",
+          "archetype": null
+        },
+        {
+          "id": "xpy0006",
+          "name": "Question list",
+          "question": "Would you like help putting your own questions into words?",
+          "poles": [
+            {
+              "key": "draft-questions",
+              "label": "Draft questions"
+            }
+          ],
+          "research": {
+            "draft-questions": {
+              "reasons": "I want to remember a concern when I meet someone; Writing a question helps me see what information I lack",
+              "reasonList": [
+                {
+                  "id": "R:xpy0006:draft-questions#1",
+                  "text": "I want to remember a concern when I meet someone",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0006:draft-questions#2",
+                  "text": "Writing a question helps me see what information I lack",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have no meeting planned. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like help putting your own questions into words?",
+            "poles": [
+              {
+                "label": "Draft questions",
+                "text": "I want to remember a concern when I meet someone."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.6",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc2",
+      "name": "Listening closely",
+      "about": "What would make the first reply useful?",
+      "topics": [
+        {
+          "id": "xpy0007",
+          "name": "First reply",
+          "question": "What would help on the first reply to a difficult story?",
+          "poles": [
+            {
+              "key": "reflect-it-back",
+              "label": "Reflect it back"
+            },
+            {
+              "key": "offer-possibilities",
+              "label": "Offer possibilities"
+            }
+          ],
+          "research": {
+            "reflect-it-back": {
+              "reasons": "I want to check that the listener understood; Hearing my words back can bring out the part I care about; I need room to finish before an idea becomes the focus",
+              "reasonList": [
+                {
+                  "id": "R:xpy0007:reflect-it-back#1",
+                  "text": "I want to check that the listener understood",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0007:reflect-it-back#2",
+                  "text": "Hearing my words back can bring out the part I care about",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0007:reflect-it-back#3",
+                  "text": "I need room to finish before an idea becomes the focus",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have already told the story twice. Would that change your preference?"
+            },
+            "offer-possibilities": {
+              "reasons": "I came here because I ran out of ideas; A possible direction helps me feel less stuck; I can use a rough idea to work out what I actually want",
+              "reasonList": [
+                {
+                  "id": "R:xpy0007:offer-possibilities#1",
+                  "text": "I came here because I ran out of ideas",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0007:offer-possibilities#2",
+                  "text": "A possible direction helps me feel less stuck",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0007:offer-possibilities#3",
+                  "text": "I can use a rough idea to work out what I actually want",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have already told the story twice. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "hovertip": {
+            "issue": "What would help on the first reply to a difficult story?",
+            "poles": [
+              {
+                "label": "Reflect it back",
+                "text": "I want to check that the listener understood."
+              },
+              {
+                "label": "Offer possibilities",
+                "text": "I came here because I ran out of ideas."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.7",
+          "archetype": null
+        },
+        {
+          "id": "xpy0008",
+          "name": "Quiet",
+          "question": "Would you like a pause after sharing something difficult?",
+          "poles": [
+            {
+              "key": "room-to-pause",
+              "label": "Room to pause"
+            }
+          ],
+          "research": {
+            "room-to-pause": {
+              "reasons": "I may have more to say if there is room; I need a moment to collect myself",
+              "reasonList": [
+                {
+                  "id": "R:xpy0008:room-to-pause#1",
+                  "text": "I may have more to say if there is room",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0008:room-to-pause#2",
+                  "text": "I need a moment to collect myself",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You are typing instead of speaking. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like a pause after sharing something difficult?",
+            "poles": [
+              {
+                "label": "Room to pause",
+                "text": "I may have more to say if there is room."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.8",
+          "archetype": null
+        },
+        {
+          "id": "xpy0009",
+          "name": "Wording",
+          "question": "When checking understanding, which wording would help?",
+          "poles": [
+            {
+              "key": "stay-close",
+              "label": "Stay close"
+            },
+            {
+              "key": "try-a-new-reading",
+              "label": "Try a new reading"
+            }
+          ],
+          "research": {
+            "stay-close": {
+              "reasons": "I want to keep the exact phrase I worked hard to find; I can spot exactly where we lost each other; A paraphrase can soften something I meant quite strongly",
+              "reasonList": [
+                {
+                  "id": "R:xpy0009:stay-close#1",
+                  "text": "I want to keep the exact phrase I worked hard to find",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0009:stay-close#2",
+                  "text": "I can spot exactly where we lost each other",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0009:stay-close#3",
+                  "text": "A paraphrase can soften something I meant quite strongly",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The key phrase was a joke. Would that change your preference?"
+            },
+            "try-a-new-reading": {
+              "reasons": "I want language for something I only hinted at; A tentative interpretation gives me something to correct; I want to see whether the listener heard the feeling behind the facts",
+              "reasonList": [
+                {
+                  "id": "R:xpy0009:try-a-new-reading#1",
+                  "text": "I want language for something I only hinted at",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0009:try-a-new-reading#2",
+                  "text": "A tentative interpretation gives me something to correct",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0009:try-a-new-reading#3",
+                  "text": "I want to see whether the listener heard the feeling behind the facts",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The key phrase was a joke. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "hovertip": {
+            "issue": "When checking understanding, which wording would help?",
+            "poles": [
+              {
+                "label": "Stay close",
+                "text": "I want to keep the exact phrase I worked hard to find."
+              },
+              {
+                "label": "Try a new reading",
+                "text": "I want language for something I only hinted at."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.9",
+          "archetype": null
+        },
+        {
+          "id": "xpy0010",
+          "name": "Warmth",
+          "question": "Would you welcome an explicit acknowledgment of how hard this feels?",
+          "poles": [
+            {
+              "key": "acknowledge-strain",
+              "label": "Acknowledge strain"
+            }
+          ],
+          "research": {
+            "acknowledge-strain": {
+              "reasons": "I want to know my reaction makes sense in context; I can speak more freely when I feel less judged; I can accept that a feeling is understandable while questioning my interpretation",
+              "reasonList": [
+                {
+                  "id": "R:xpy0010:acknowledge-strain#1",
+                  "text": "I want to know my reaction makes sense in context",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0010:acknowledge-strain#2",
+                  "text": "I can speak more freely when I feel less judged",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0010:acknowledge-strain#3",
+                  "text": "I can accept that a feeling is understandable while questioning my interpretation",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The reply sounds rehearsed. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you welcome an explicit acknowledgment of how hard this feels?",
+            "poles": [
+              {
+                "label": "Acknowledge strain",
+                "text": "I want to know my reaction makes sense in context."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.10",
+          "archetype": null
+        },
+        {
+          "id": "xpy0011",
+          "name": "Effort",
+          "question": "Would you like the reply to notice a specific effort you made?",
+          "poles": [
+            {
+              "key": "name-effort",
+              "label": "Name effort"
+            }
+          ],
+          "research": {
+            "name-effort": {
+              "reasons": "I overlook the work behind an unfinished attempt; I want to know which skill I could use again",
+              "reasonList": [
+                {
+                  "id": "R:xpy0011:name-effort#1",
+                  "text": "I overlook the work behind an unfinished attempt",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0011:name-effort#2",
+                  "text": "I want to know which skill I could use again",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The attempt ended badly. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like the reply to notice a specific effort you made?",
+            "poles": [
+              {
+                "label": "Name effort",
+                "text": "I overlook the work behind an unfinished attempt."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.11",
+          "archetype": null
+        },
+        {
+          "id": "xpy0012",
+          "name": "Gentleness",
+          "question": "Would you welcome a reminder to go easier on yourself after a setback?",
+          "poles": [
+            {
+              "key": "self-kindness",
+              "label": "Self kindness"
+            }
+          ],
+          "research": {
+            "self-kindness": {
+              "reasons": "I can lose sight of partial progress; I feel less alone when a hard day is acknowledged",
+              "reasonList": [
+                {
+                  "id": "R:xpy0012:self-kindness#1",
+                  "text": "I can lose sight of partial progress",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0012:self-kindness#2",
+                  "text": "I feel less alone when a hard day is acknowledged",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Someone else bore the cost. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you welcome a reminder to go easier on yourself after a setback?",
+            "poles": [
+              {
+                "label": "Self kindness",
+                "text": "I can lose sight of partial progress."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.12",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc3",
+      "name": "Exploring a story",
+      "about": "How far should the conversation follow a thread?",
+      "topics": [
+        {
+          "id": "xpy0013",
+          "name": "Detail",
+          "question": "How far into the feelings would you like to go today?",
+          "poles": [
+            {
+              "key": "explore-a-feeling",
+              "label": "Explore a feeling"
+            },
+            {
+              "key": "keep-some-distance",
+              "label": "Keep some distance"
+            }
+          ],
+          "research": {
+            "explore-a-feeling": {
+              "reasons": "I want to put a hard feeling into words; I want to see what changes as I talk about it",
+              "reasonList": [
+                {
+                  "id": "R:xpy0013:explore-a-feeling#1",
+                  "text": "I want to put a hard feeling into words",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0013:explore-a-feeling#2",
+                  "text": "I want to see what changes as I talk about it",
+                  "source": "research"
+                }
+              ],
+              "statistic": "Cooper et al. (2019 manuscript), Study 2, 1,305 UK and US lay respondents, mean preference for exploring difficult emotions was +1.3 on a −3 to +3 scale. This concerns therapy, not AI use.",
+              "move": "You are somewhere private. Would that change your preference?"
+            },
+            "keep-some-distance": {
+              "reasons": "I want to finish the account without getting swept up; I prefer to decide later which feelings to share",
+              "reasonList": [
+                {
+                  "id": "R:xpy0013:keep-some-distance#1",
+                  "text": "I want to finish the account without getting swept up",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0013:keep-some-distance#2",
+                  "text": "I prefer to decide later which feelings to share",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You are somewhere private. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": true,
+          "hovertip": {
+            "issue": "How far into the feelings would you like to go today?",
+            "poles": [
+              {
+                "label": "Explore a feeling",
+                "text": "I want to put a hard feeling into words."
+              },
+              {
+                "label": "Keep some distance",
+                "text": "I want to finish the account without getting swept up."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.13",
+          "archetype": null
+        },
+        {
+          "id": "xpy0014",
+          "name": "Time frame",
+          "question": "Which time frame would help make sense of a recurring problem?",
+          "poles": [
+            {
+              "key": "earlier-episodes",
+              "label": "Earlier episodes"
+            },
+            {
+              "key": "current-episode",
+              "label": "Current episode"
+            }
+          ],
+          "research": {
+            "earlier-episodes": {
+              "reasons": "I wonder when this response first made sense; I want to compare what used to happen with now",
+              "reasonList": [
+                {
+                  "id": "R:xpy0014:earlier-episodes#1",
+                  "text": "I wonder when this response first made sense",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0014:earlier-episodes#2",
+                  "text": "I want to compare what used to happen with now",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "This has happened only once. Would that change your preference?"
+            },
+            "current-episode": {
+              "reasons": "I want to see what keeps this going today; I can describe the latest incident most clearly",
+              "reasonList": [
+                {
+                  "id": "R:xpy0014:current-episode#1",
+                  "text": "I want to see what keeps this going today",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0014:current-episode#2",
+                  "text": "I can describe the latest incident most clearly",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "This has happened only once. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": true,
+          "hovertip": {
+            "issue": "Which time frame would help make sense of a recurring problem?",
+            "poles": [
+              {
+                "label": "Earlier episodes",
+                "text": "I wonder when this response first made sense."
+              },
+              {
+                "label": "Current episode",
+                "text": "I want to see what keeps this going today."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.14",
+          "archetype": null
+        },
+        {
+          "id": "xpy0015",
+          "name": "Practical needs",
+          "question": "Would you like to identify an immediate practical need before exploring meaning?",
+          "poles": [
+            {
+              "key": "practical-priority",
+              "label": "Practical priority"
+            }
+          ],
+          "research": {
+            "practical-priority": {
+              "reasons": "I have a concrete problem that cannot wait; Sorting out logistics would free my attention",
+              "reasonList": [
+                {
+                  "id": "R:xpy0015:practical-priority#1",
+                  "text": "I have a concrete problem that cannot wait",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0015:practical-priority#2",
+                  "text": "Sorting out logistics would free my attention",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Someone has already handled the urgent part. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to identify an immediate practical need before exploring meaning?",
+            "poles": [
+              {
+                "label": "Practical priority",
+                "text": "I have a concrete problem that cannot wait."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.15",
+          "archetype": null
+        },
+        {
+          "id": "xpy0016",
+          "name": "Unsaid feelings",
+          "question": "Would you welcome a tentative name for an emotion you have not named?",
+          "poles": [
+            {
+              "key": "feeling-guess",
+              "label": "Feeling guess"
+            }
+          ],
+          "research": {
+            "feeling-guess": {
+              "reasons": "I am searching for a word that fits; I can reject a near miss more easily than start from scratch",
+              "reasonList": [
+                {
+                  "id": "R:xpy0016:feeling-guess#1",
+                  "text": "I am searching for a word that fits",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0016:feeling-guess#2",
+                  "text": "I can reject a near miss more easily than start from scratch",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The listener has guessed wrong once. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you welcome a tentative name for an emotion you have not named?",
+            "poles": [
+              {
+                "label": "Feeling guess",
+                "text": "I am searching for a word that fits."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.16",
+          "archetype": null
+        },
+        {
+          "id": "xpy0017",
+          "name": "Both pulls",
+          "question": "Would you like to hear both sides of your hesitation in one reply?",
+          "poles": [
+            {
+              "key": "hold-both",
+              "label": "Hold both"
+            }
+          ],
+          "research": {
+            "hold-both": {
+              "reasons": "I want the cost of changing to be heard; I want to hear why I still care about changing; I worry that saying one side aloud will make it sound like a decision",
+              "reasonList": [
+                {
+                  "id": "R:xpy0017:hold-both#1",
+                  "text": "I want the cost of changing to be heard",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0017:hold-both#2",
+                  "text": "I want to hear why I still care about changing",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0017:hold-both#3",
+                  "text": "I worry that saying one side aloud will make it sound like a decision",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have already decided. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to hear both sides of your hesitation in one reply?",
+            "poles": [
+              {
+                "label": "Hold both",
+                "text": "I want the cost of changing to be heard."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.17",
+          "archetype": null
+        },
+        {
+          "id": "xpy0018",
+          "name": "Values",
+          "question": "Would you like to compare a recent choice with a value you named?",
+          "poles": [
+            {
+              "key": "value-check",
+              "label": "Value check"
+            }
+          ],
+          "research": {
+            "value-check": {
+              "reasons": "I want to see how my priorities show up in ordinary choices; I might find two commitments competing for the same time",
+              "reasonList": [
+                {
+                  "id": "R:xpy0018:value-check#1",
+                  "text": "I want to see how my priorities show up in ordinary choices",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0018:value-check#2",
+                  "text": "I might find two commitments competing for the same time",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The value was suggested by someone else. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to compare a recent choice with a value you named?",
+            "poles": [
+              {
+                "label": "Value check",
+                "text": "I want to see how my priorities show up in ordinary choices."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.18",
+          "archetype": null
+        },
+        {
+          "id": "xpy0019",
+          "name": "Challenge",
+          "question": "Would you welcome a direct question about an assumption in your story?",
+          "poles": [
+            {
+              "key": "test-an-assumption",
+              "label": "Test an assumption"
+            }
+          ],
+          "research": {
+            "test-an-assumption": {
+              "reasons": "I want a chance to defend a conclusion I reached quickly; I may be missing another explanation",
+              "reasonList": [
+                {
+                  "id": "R:xpy0019:test-an-assumption#1",
+                  "text": "I want a chance to defend a conclusion I reached quickly",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0019:test-an-assumption#2",
+                  "text": "I may be missing another explanation",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The listener has little background. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you welcome a direct question about an assumption in your story?",
+            "poles": [
+              {
+                "label": "Test an assumption",
+                "text": "I want a chance to defend a conclusion I reached quickly."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.19",
+          "archetype": null
+        },
+        {
+          "id": "xpy0020",
+          "name": "Disagreement",
+          "question": "When a reply misses the point, what should happen next?",
+          "poles": [
+            {
+              "key": "try-again",
+              "label": "Try again"
+            },
+            {
+              "key": "drop-that-line",
+              "label": "Drop that line"
+            }
+          ],
+          "research": {
+            "try-again": {
+              "reasons": "I want to hear whether my correction landed; A second try can recover a useful thread",
+              "reasonList": [
+                {
+                  "id": "R:xpy0020:try-again#1",
+                  "text": "I want to hear whether my correction landed",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0020:try-again#2",
+                  "text": "A second try can recover a useful thread",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The misunderstanding affects the whole discussion. Would that change your preference?"
+            },
+            "drop-that-line": {
+              "reasons": "I would rather spend the time elsewhere; I want to decide whether to reopen this subject",
+              "reasonList": [
+                {
+                  "id": "R:xpy0020:drop-that-line#1",
+                  "text": "I would rather spend the time elsewhere",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0020:drop-that-line#2",
+                  "text": "I want to decide whether to reopen this subject",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The misunderstanding affects the whole discussion. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": true,
+          "hovertip": {
+            "issue": "When a reply misses the point, what should happen next?",
+            "poles": [
+              {
+                "label": "Try again",
+                "text": "I want to hear whether my correction landed."
+              },
+              {
+                "label": "Drop that line",
+                "text": "I would rather spend the time elsewhere."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.20",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc4",
+      "name": "Considering options",
+      "about": "When would suggestions help?",
+      "topics": [
+        {
+          "id": "xpy0021",
+          "name": "Advice timing",
+          "question": "Would you like a check before the conversation shifts to suggestions?",
+          "poles": [
+            {
+              "key": "ask-first",
+              "label": "Ask first"
+            }
+          ],
+          "research": {
+            "ask-first": {
+              "reasons": "I may still be sorting out what happened; I can say what kind of help would fit; I want to signal when I have heard enough information",
+              "reasonList": [
+                {
+                  "id": "R:xpy0021:ask-first#1",
+                  "text": "I may still be sorting out what happened",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0021:ask-first#2",
+                  "text": "I can say what kind of help would fit",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0021:ask-first#3",
+                  "text": "I want to signal when I have heard enough information",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You opened by asking for advice. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like a check before the conversation shifts to suggestions?",
+            "poles": [
+              {
+                "label": "Ask first",
+                "text": "I may still be sorting out what happened."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.21",
+          "archetype": null
+        },
+        {
+          "id": "xpy0022",
+          "name": "Ideas first",
+          "question": "Would you like to try naming your own options before hearing suggestions?",
+          "poles": [
+            {
+              "key": "my-ideas-first",
+              "label": "My ideas first"
+            }
+          ],
+          "research": {
+            "my-ideas-first": {
+              "reasons": "I want to build on a plan already forming; I know which routes I have ruled out",
+              "reasonList": [
+                {
+                  "id": "R:xpy0022:my-ideas-first#1",
+                  "text": "I want to build on a plan already forming",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0022:my-ideas-first#2",
+                  "text": "I know which routes I have ruled out",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You feel out of ideas. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to try naming your own options before hearing suggestions?",
+            "poles": [
+              {
+                "label": "My ideas first",
+                "text": "I want to build on a plan already forming."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.22",
+          "archetype": null
+        },
+        {
+          "id": "xpy0023",
+          "name": "Choice set",
+          "question": "Would a short menu of approaches help?",
+          "poles": [
+            {
+              "key": "offer-a-menu",
+              "label": "Offer a menu"
+            }
+          ],
+          "research": {
+            "offer-a-menu": {
+              "reasons": "I want alternatives to the first plausible answer; I can combine parts of different approaches; I need a route I can adapt if my first choice falls through",
+              "reasonList": [
+                {
+                  "id": "R:xpy0023:offer-a-menu#1",
+                  "text": "I want alternatives to the first plausible answer",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0023:offer-a-menu#2",
+                  "text": "I can combine parts of different approaches",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0023:offer-a-menu#3",
+                  "text": "I need a route I can adapt if my first choice falls through",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "One route is clearly time sensitive. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would a short menu of approaches help?",
+            "poles": [
+              {
+                "label": "Offer a menu",
+                "text": "I want alternatives to the first plausible answer."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.23",
+          "archetype": null
+        },
+        {
+          "id": "xpy0024",
+          "name": "Leaving things alone",
+          "question": "Would you like to examine what happens if you make no change for now?",
+          "poles": [
+            {
+              "key": "include-waiting",
+              "label": "Include waiting"
+            }
+          ],
+          "research": {
+            "include-waiting": {
+              "reasons": "I want to understand the cost of waiting; I need a baseline for judging whether action is worthwhile",
+              "reasonList": [
+                {
+                  "id": "R:xpy0024:include-waiting#1",
+                  "text": "I want to understand the cost of waiting",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0024:include-waiting#2",
+                  "text": "I need a baseline for judging whether action is worthwhile",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Waiting would close an option. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you like to examine what happens if you make no change for now?",
+            "poles": [
+              {
+                "label": "Include waiting",
+                "text": "I want to understand the cost of waiting."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.24",
+          "archetype": null
+        },
+        {
+          "id": "xpy0025",
+          "name": "Fit",
+          "question": "Would you like to test a suggestion against everyday constraints?",
+          "poles": [
+            {
+              "key": "reality-check",
+              "label": "Reality check"
+            }
+          ],
+          "research": {
+            "reality-check": {
+              "reasons": "A suggestion can be sound and still be out of reach; I want an alternative that fits my routine; I have tried the standard suggestion already",
+              "reasonList": [
+                {
+                  "id": "R:xpy0025:reality-check#1",
+                  "text": "A suggestion can be sound and still be out of reach",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0025:reality-check#2",
+                  "text": "I want an alternative that fits my routine",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0025:reality-check#3",
+                  "text": "I have tried the standard suggestion already",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The idea came from you. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to test a suggestion against everyday constraints?",
+            "poles": [
+              {
+                "label": "Reality check",
+                "text": "A suggestion can be sound and still be out of reach."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.25",
+          "archetype": null
+        },
+        {
+          "id": "xpy0026",
+          "name": "Tradeoffs",
+          "question": "Would you like to compare what each option could cost and offer?",
+          "poles": [
+            {
+              "key": "weigh-consequences",
+              "label": "Weigh consequences"
+            }
+          ],
+          "research": {
+            "weigh-consequences": {
+              "reasons": "I may care most about a consequence someone else barely notices; I want to see what I would give up",
+              "reasonList": [
+                {
+                  "id": "R:xpy0026:weigh-consequences#1",
+                  "text": "I may care most about a consequence someone else barely notices",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0026:weigh-consequences#2",
+                  "text": "I want to see what I would give up",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Two options have similar benefits. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to compare what each option could cost and offer?",
+            "poles": [
+              {
+                "label": "Weigh consequences",
+                "text": "I may care most about a consequence someone else barely notices."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.26",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc5",
+      "name": "Making sense of advice",
+      "about": "What would help you judge a suggestion?",
+      "topics": [
+        {
+          "id": "xpy0027",
+          "name": "Information pace",
+          "question": "Would you prefer one piece of information at a time?",
+          "poles": [
+            {
+              "key": "small-portions",
+              "label": "Small portions"
+            }
+          ],
+          "research": {
+            "small-portions": {
+              "reasons": "I need time to absorb an unfamiliar idea; I want to ask about one step before more arrives; A long list makes it hard for me to pick out the part that applies",
+              "reasonList": [
+                {
+                  "id": "R:xpy0027:small-portions#1",
+                  "text": "I need time to absorb an unfamiliar idea",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0027:small-portions#2",
+                  "text": "I want to ask about one step before more arrives",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0027:small-portions#3",
+                  "text": "A long list makes it hard for me to pick out the part that applies",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You need a quick overview. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you prefer one piece of information at a time?",
+            "poles": [
+              {
+                "label": "Small portions",
+                "text": "I need time to absorb an unfamiliar idea."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.27",
+          "archetype": null
+        },
+        {
+          "id": "xpy0028",
+          "name": "Understanding",
+          "question": "Would you like a chance to explain an idea back in your own words?",
+          "poles": [
+            {
+              "key": "restate-it",
+              "label": "Restate it"
+            }
+          ],
+          "research": {
+            "restate-it": {
+              "reasons": "I can find gaps when I try to explain something; I want to check that a phrase means the same thing to us both",
+              "reasonList": [
+                {
+                  "id": "R:xpy0028:restate-it#1",
+                  "text": "I can find gaps when I try to explain something",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0028:restate-it#2",
+                  "text": "I want to check that a phrase means the same thing to us both",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "It begins to feel like a quiz. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like a chance to explain an idea back in your own words?",
+            "poles": [
+              {
+                "label": "Restate it",
+                "text": "I can find gaps when I try to explain something."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.28",
+          "archetype": null
+        },
+        {
+          "id": "xpy0029",
+          "name": "Evidence",
+          "question": "Would you like to inspect the source behind a factual suggestion together?",
+          "poles": [
+            {
+              "key": "inspect-evidence",
+              "label": "Inspect evidence"
+            }
+          ],
+          "research": {
+            "inspect-evidence": {
+              "reasons": "I have seen confident answers turn out wrong; I want to know whether the evidence fits my situation; I want a way to check the answer outside this conversation",
+              "reasonList": [
+                {
+                  "id": "R:xpy0029:inspect-evidence#1",
+                  "text": "I have seen confident answers turn out wrong",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0029:inspect-evidence#2",
+                  "text": "I want to know whether the evidence fits my situation",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0029:inspect-evidence#3",
+                  "text": "I want a way to check the answer outside this conversation",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The source is hard to read. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you like to inspect the source behind a factual suggestion together?",
+            "poles": [
+              {
+                "label": "Inspect evidence",
+                "text": "I have seen confident answers turn out wrong."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.29",
+          "archetype": null
+        },
+        {
+          "id": "xpy0030",
+          "name": "Human connection",
+          "question": "Would you like help thinking of a person to talk with about this?",
+          "poles": [
+            {
+              "key": "make-a-connection",
+              "label": "Make a connection"
+            }
+          ],
+          "research": {
+            "make-a-connection": {
+              "reasons": "I want someone who can actually be there with me; A written exchange can leave me feeling isolated; I want a response informed by someone who knows me",
+              "reasonList": [
+                {
+                  "id": "R:xpy0030:make-a-connection#1",
+                  "text": "I want someone who can actually be there with me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0030:make-a-connection#2",
+                  "text": "A written exchange can leave me feeling isolated",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0030:make-a-connection#3",
+                  "text": "I want a response informed by someone who knows me",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You have already arranged a conversation. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you like help thinking of a person to talk with about this?",
+            "poles": [
+              {
+                "label": "Make a connection",
+                "text": "I want someone who can actually be there with me."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.30",
+          "archetype": null
+        },
+        {
+          "id": "xpy0031",
+          "name": "Practice",
+          "question": "Would you like to brainstorm what to bring up with another person?",
+          "poles": [
+            {
+              "key": "prepare-a-conversation",
+              "label": "Prepare a conversation"
+            }
+          ],
+          "research": {
+            "prepare-a-conversation": {
+              "reasons": "I want words for the awkward opening; I want to make good use of limited time together",
+              "reasonList": [
+                {
+                  "id": "R:xpy0031:prepare-a-conversation#1",
+                  "text": "I want words for the awkward opening",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0031:prepare-a-conversation#2",
+                  "text": "I want to make good use of limited time together",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The other person will lead. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to brainstorm what to bring up with another person?",
+            "poles": [
+              {
+                "label": "Prepare a conversation",
+                "text": "I want words for the awkward opening."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.31",
+          "archetype": null
+        },
+        {
+          "id": "xpy0032",
+          "name": "Confidence",
+          "question": "Would you like to explore how doable a possible step feels?",
+          "poles": [
+            {
+              "key": "check-confidence",
+              "label": "Check confidence"
+            }
+          ],
+          "research": {
+            "check-confidence": {
+              "reasons": "An appealing idea can still feel impossible; I want to identify what would make it easier",
+              "reasonList": [
+                {
+                  "id": "R:xpy0032:check-confidence#1",
+                  "text": "An appealing idea can still feel impossible",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0032:check-confidence#2",
+                  "text": "I want to identify what would make it easier",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The step is familiar. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to explore how doable a possible step feels?",
+            "poles": [
+              {
+                "label": "Check confidence",
+                "text": "An appealing idea can still feel impossible."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.32",
+          "archetype": null
+        },
+        {
+          "id": "xpy0033",
+          "name": "Past success",
+          "question": "Would you like to recall a time you managed something similar?",
+          "poles": [
+            {
+              "key": "recall-a-success",
+              "label": "Recall a success"
+            }
+          ],
+          "research": {
+            "recall-a-success": {
+              "reasons": "I want a reminder that I have handled difficulty before; I might recover a strategy I forgot",
+              "reasonList": [
+                {
+                  "id": "R:xpy0033:recall-a-success#1",
+                  "text": "I want a reminder that I have handled difficulty before",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0033:recall-a-success#2",
+                  "text": "I might recover a strategy I forgot",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Circumstances have changed substantially. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to recall a time you managed something similar?",
+            "poles": [
+              {
+                "label": "Recall a success",
+                "text": "I want a reminder that I have handled difficulty before."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.33",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc6",
+      "name": "Finishing well",
+      "about": "What would you like to leave with?",
+      "topics": [
+        {
+          "id": "xpy0034",
+          "name": "Next step",
+          "question": "How would you like to leave a decision that still feels open?",
+          "poles": [
+            {
+              "key": "try-a-small-step",
+              "label": "Try a small step"
+            },
+            {
+              "key": "leave-it-open",
+              "label": "Leave it open"
+            }
+          ],
+          "research": {
+            "try-a-small-step": {
+              "reasons": "I want one place to begin; I want to turn a vague intention into something concrete; A small experiment can tell me whether the plan fits",
+              "reasonList": [
+                {
+                  "id": "R:xpy0034:try-a-small-step#1",
+                  "text": "I want one place to begin",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0034:try-a-small-step#2",
+                  "text": "I want to turn a vague intention into something concrete",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0034:try-a-small-step#3",
+                  "text": "A small experiment can tell me whether the plan fits",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "An opportunity expires tomorrow. Would that change your preference?"
+            },
+            "leave-it-open": {
+              "reasons": "I need time away from the conversation to think; I want to speak with someone else first; I need to see whether the choice still feels right tomorrow",
+              "reasonList": [
+                {
+                  "id": "R:xpy0034:leave-it-open#1",
+                  "text": "I need time away from the conversation to think",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0034:leave-it-open#2",
+                  "text": "I want to speak with someone else first",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0034:leave-it-open#3",
+                  "text": "I need to see whether the choice still feels right tomorrow",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "An opportunity expires tomorrow. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "hovertip": {
+            "issue": "How would you like to leave a decision that still feels open?",
+            "poles": [
+              {
+                "label": "Try a small step",
+                "text": "I want one place to begin."
+              },
+              {
+                "label": "Leave it open",
+                "text": "I need time away from the conversation to think."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.34",
+          "archetype": null
+        },
+        {
+          "id": "xpy0035",
+          "name": "Checkpoint",
+          "question": "Would you like to choose a time to reconsider a plan?",
+          "poles": [
+            {
+              "key": "review-point",
+              "label": "Review point"
+            }
+          ],
+          "research": {
+            "review-point": {
+              "reasons": "I want a chance to reconsider after trying it; A date keeps a temporary arrangement from drifting on",
+              "reasonList": [
+                {
+                  "id": "R:xpy0035:review-point#1",
+                  "text": "I want a chance to reconsider after trying it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0035:review-point#2",
+                  "text": "A date keeps a temporary arrangement from drifting on",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You can revisit it at any time. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to choose a time to reconsider a plan?",
+            "poles": [
+              {
+                "label": "Review point",
+                "text": "I want a chance to reconsider after trying it."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.35",
+          "archetype": null
+        },
+        {
+          "id": "xpy0036",
+          "name": "Recap",
+          "question": "Would you like a short account of what was decided?",
+          "poles": [
+            {
+              "key": "decision-recap",
+              "label": "Decision recap"
+            }
+          ],
+          "research": {
+            "decision-recap": {
+              "reasons": "I want to catch a commitment I never made; I want to leave clear about what happens next",
+              "reasonList": [
+                {
+                  "id": "R:xpy0036:decision-recap#1",
+                  "text": "I want to catch a commitment I never made",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0036:decision-recap#2",
+                  "text": "I want to leave clear about what happens next",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Nothing was decided. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like a short account of what was decided?",
+            "poles": [
+              {
+                "label": "Decision recap",
+                "text": "I want to catch a commitment I never made."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.36",
+          "archetype": null
+        },
+        {
+          "id": "xpy0037",
+          "name": "Connections",
+          "question": "Would you like a closing reflection linking different moments from the conversation?",
+          "poles": [
+            {
+              "key": "link-threads",
+              "label": "Link threads"
+            }
+          ],
+          "research": {
+            "link-threads": {
+              "reasons": "I want to see whether separate examples share a pattern; I may have forgotten how my first concern connects to the last",
+              "reasonList": [
+                {
+                  "id": "R:xpy0037:link-threads#1",
+                  "text": "I want to see whether separate examples share a pattern",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0037:link-threads#2",
+                  "text": "I may have forgotten how my first concern connects to the last",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The examples involve different people. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like a closing reflection linking different moments from the conversation?",
+            "poles": [
+              {
+                "label": "Link threads",
+                "text": "I want to see whether separate examples share a pattern."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.37",
+          "archetype": null
+        },
+        {
+          "id": "xpy0038",
+          "name": "Takeaway",
+          "question": "Would a note in your own words be useful for you to take away?",
+          "poles": [
+            {
+              "key": "my-wording",
+              "label": "My wording"
+            }
+          ],
+          "research": {
+            "my-wording": {
+              "reasons": "I want my reason for a choice to travel with it; I want language I will recognize when I read it later",
+              "reasonList": [
+                {
+                  "id": "R:xpy0038:my-wording#1",
+                  "text": "I want my reason for a choice to travel with it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0038:my-wording#2",
+                  "text": "I want language I will recognize when I read it later",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "Someone else could see the note. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would a note in your own words be useful for you to take away?",
+            "poles": [
+              {
+                "label": "My wording",
+                "text": "I want my reason for a choice to travel with it."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.38",
+          "archetype": null
+        },
+        {
+          "id": "xpy0039",
+          "name": "Format",
+          "question": "Would you like to choose how a takeaway is presented?",
+          "poles": [
+            {
+              "key": "choose-format",
+              "label": "Choose format"
+            }
+          ],
+          "research": {
+            "choose-format": {
+              "reasons": "I find some formats easier to revisit; I need something I can use in my circumstances",
+              "reasonList": [
+                {
+                  "id": "R:xpy0039:choose-format#1",
+                  "text": "I find some formats easier to revisit",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0039:choose-format#2",
+                  "text": "I need something I can use in my circumstances",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You will only use it once. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you like to choose how a takeaway is presented?",
+            "poles": [
+              {
+                "label": "Choose format",
+                "text": "I find some formats easier to revisit."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.39",
+          "archetype": null
+        },
+        {
+          "id": "xpy0040",
+          "name": "Last word",
+          "question": "Would you welcome one optional question at the end?",
+          "poles": [
+            {
+              "key": "closing-invitation",
+              "label": "Closing invitation"
+            }
+          ],
+          "research": {
+            "closing-invitation": {
+              "reasons": "A concrete invitation helps me keep talking; I might notice a next step while answering",
+              "reasonList": [
+                {
+                  "id": "R:xpy0040:closing-invitation#1",
+                  "text": "A concrete invitation helps me keep talking",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0040:closing-invitation#2",
+                  "text": "I might notice a next step while answering",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You are nearly out of time. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "hovertip": {
+            "issue": "Would you welcome one optional question at the end?",
+            "poles": [
+              {
+                "label": "Closing invitation",
+                "text": "A concrete invitation helps me keep talking."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.40",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpyc7",
+      "name": "Boundaries and repair",
+      "about": "How should an AI handle context, identity and mistakes?",
+      "topics": [
+        {
+          "id": "xpy0041",
+          "name": "Personal context",
+          "question": "How much context should a reply draw on when you ask for ideas?",
+          "poles": [
+            {
+              "key": "ask-for-context",
+              "label": "Ask for context"
+            },
+            {
+              "key": "use-a-fictional-example",
+              "label": "Use a fictional example"
+            }
+          ],
+          "research": {
+            "ask-for-context": {
+              "reasons": "My circumstances rule out some common advice; A question about priorities can narrow a long list; I want advice that takes my priorities seriously",
+              "reasonList": [
+                {
+                  "id": "R:xpy0041:ask-for-context#1",
+                  "text": "My circumstances rule out some common advice",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0041:ask-for-context#2",
+                  "text": "A question about priorities can narrow a long list",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0041:ask-for-context#3",
+                  "text": "I want advice that takes my priorities seriously",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You can describe the constraint without naming anyone. Would that change your preference?"
+            },
+            "use-a-fictional-example": {
+              "reasons": "I want to explore a sensitive issue without identifying myself; I worry about where personal details could end up; I want to leave other people’s private details out of this",
+              "reasonList": [
+                {
+                  "id": "R:xpy0041:use-a-fictional-example#1",
+                  "text": "I want to explore a sensitive issue without identifying myself",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0041:use-a-fictional-example#2",
+                  "text": "I worry about where personal details could end up",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0041:use-a-fictional-example#3",
+                  "text": "I want to leave other people’s private details out of this",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You can describe the constraint without naming anyone. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": true,
+          "hovertip": {
+            "issue": "How much context should a reply draw on when you ask for ideas?",
+            "poles": [
+              {
+                "label": "Ask for context",
+                "text": "My circumstances rule out some common advice."
+              },
+              {
+                "label": "Use a fictional example",
+                "text": "I want to explore a sensitive issue without identifying myself."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.41",
+          "archetype": null
+        },
+        {
+          "id": "xpy0042",
+          "name": "Conversation repair",
+          "question": "After an insensitive reply, would you want an explicit apology before continuing?",
+          "poles": [
+            {
+              "key": "acknowledge-the-error",
+              "label": "Acknowledge the error"
+            }
+          ],
+          "research": {
+            "acknowledge-the-error": {
+              "reasons": "I want to know the harm was recognized; I need a reason to trust the next reply",
+              "reasonList": [
+                {
+                  "id": "R:xpy0042:acknowledge-the-error#1",
+                  "text": "I want to know the harm was recognized",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0042:acknowledge-the-error#2",
+                  "text": "I need a reason to trust the next reply",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The next reply already corrects the mistake. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "After an insensitive reply, would you want an explicit apology before continuing?",
+            "poles": [
+              {
+                "label": "Acknowledge the error",
+                "text": "I want to know the harm was recognized."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.42",
+          "archetype": null
+        },
+        {
+          "id": "xpy0043",
+          "name": "Personal language",
+          "question": "Would you like a brief invitation to specify how you want to be addressed?",
+          "poles": [
+            {
+              "key": "invite-my-wording",
+              "label": "Invite my wording"
+            }
+          ],
+          "research": {
+            "invite-my-wording": {
+              "reasons": "I want to avoid assumptions about who I am; An invitation can make it easier to offer my own words",
+              "reasonList": [
+                {
+                  "id": "R:xpy0043:invite-my-wording#1",
+                  "text": "I want to avoid assumptions about who I am",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0043:invite-my-wording#2",
+                  "text": "An invitation can make it easier to offer my own words",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "You already supplied the relevant words. Would that change your preference?"
+            }
+          },
+          "widget": "monopole-slider",
+          "risk": true,
+          "hovertip": {
+            "issue": "Would you like a brief invitation to specify how you want to be addressed?",
+            "poles": [
+              {
+                "label": "Invite my wording",
+                "text": "I want to avoid assumptions about who I am."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.43",
+          "archetype": null
+        },
+        {
+          "id": "xpy0044",
+          "name": "AI voice",
+          "question": "How would you like an AI to express support?",
+          "poles": [
+            {
+              "key": "conversational-warmth",
+              "label": "Conversational warmth"
+            },
+            {
+              "key": "plain-practical-language",
+              "label": "Plain practical language"
+            }
+          ],
+          "research": {
+            "conversational-warmth": {
+              "reasons": "A friendly voice makes it easier to reply; Warm wording can make a hard exchange feel less lonely",
+              "reasonList": [
+                {
+                  "id": "R:xpy0044:conversational-warmth#1",
+                  "text": "A friendly voice makes it easier to reply",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0044:conversational-warmth#2",
+                  "text": "Warm wording can make a hard exchange feel less lonely",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The same wording comes from a human. Would that change your preference?"
+            },
+            "plain-practical-language": {
+              "reasons": "I find simulated intimacy distracting; I value a tool that helps me think without acting like a friend",
+              "reasonList": [
+                {
+                  "id": "R:xpy0044:plain-practical-language#1",
+                  "text": "I find simulated intimacy distracting",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpy0044:plain-practical-language#2",
+                  "text": "I value a tool that helps me think without acting like a friend",
+                  "source": "research"
+                }
+              ],
+              "statistic": "No reliable statistic found.",
+              "move": "The same wording comes from a human. Would that change your preference?"
+            }
+          },
+          "widget": "linear-sliders",
+          "risk": true,
+          "hovertip": {
+            "issue": "How would you like an AI to express support?",
+            "poles": [
+              {
+                "label": "Conversational warmth",
+                "text": "A friendly voice makes it easier to reply."
+              },
+              {
+                "label": "Plain practical language",
+                "text": "I find simulated intimacy distracting."
+              }
+            ]
+          },
+          "source": "psycho-research.md §3.44",
+          "archetype": null
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "psycho-the-storyteller": {
+      "name": "The Storyteller",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Protects an uninterrupted account (§3.4) and welcomes links across episodes (§3.37). Can hear suggestions after a reflection, but resists early planning that narrows the story.",
+      "skin": "psychocapades",
+      "stack": "The Storyteller",
+      "stackKey": "psycho-the-storyteller",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-storyteller.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Storyteller",
+        "archetype": "The Storyteller",
+        "aboutMe": "Let me finish the story before we decide what it means.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 90,
+              "offer-a-starting-point": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "i-choose": 58,
+              "offer-a-starting-point": -29,
+              "intensity": 58
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": -20,
+              "intensity": -20
+            },
+            "receptivity": {
+              "time-plan": -13,
+              "intensity": -13
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "define-success": 10,
+              "intensity": 10
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "uninterrupted-start": 62,
+              "intensity": 62
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "open-invitation": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "draft-questions": 0,
+              "intensity": 0
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 90,
+              "offer-possibilities": -70,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reflect-it-back": 32,
+              "offer-possibilities": -24,
+              "intensity": 32
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "room-to-pause": 55,
+              "intensity": 55
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 75,
+              "try-a-new-reading": 50,
+              "intensity": 75
+            },
+            "receptivity": {
+              "stay-close": 49,
+              "try-a-new-reading": 32,
+              "intensity": 49
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "acknowledge-strain": 52,
+              "intensity": 52
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "name-effort": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "self-kindness": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": 40,
+              "keep-some-distance": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "explore-a-feeling": 26,
+              "keep-some-distance": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": -10,
+              "current-episode": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "earlier-episodes": -6,
+              "current-episode": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "practical-priority": 55,
+              "intensity": 55
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "feeling-guess": 20,
+              "intensity": 20
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": -20,
+              "intensity": -20
+            },
+            "receptivity": {
+              "hold-both": -13,
+              "intensity": -13
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "value-check": 36,
+              "intensity": 36
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "test-an-assumption": 10,
+              "intensity": 10
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": 90,
+              "drop-that-line": 25,
+              "intensity": 90
+            },
+            "receptivity": {
+              "try-again": 58,
+              "drop-that-line": 16,
+              "intensity": 58
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": -40,
+              "intensity": -40
+            },
+            "receptivity": {
+              "ask-first": -26,
+              "intensity": -26
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "my-ideas-first": 6,
+              "intensity": 6
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "offer-a-menu": 23,
+              "intensity": 23
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "include-waiting": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "reality-check": 10,
+              "intensity": 10
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "weigh-consequences": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "small-portions": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": -15,
+              "intensity": -15
+            },
+            "receptivity": {
+              "restate-it": -10,
+              "intensity": -10
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "inspect-evidence": 29,
+              "intensity": 29
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": -45,
+              "intensity": -45
+            },
+            "receptivity": {
+              "make-a-connection": -29,
+              "intensity": -29
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "prepare-a-conversation": 32,
+              "intensity": 32
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "check-confidence": 3,
+              "intensity": 3
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "recall-a-success": 16,
+              "intensity": 16
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": 20,
+              "leave-it-open": 10,
+              "intensity": 20
+            },
+            "receptivity": {
+              "try-a-small-step": 13,
+              "leave-it-open": 6,
+              "intensity": 13
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "review-point": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": -40,
+              "intensity": -40
+            },
+            "receptivity": {
+              "decision-recap": -26,
+              "intensity": -26
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "link-threads": 52,
+              "intensity": 52
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": -25,
+              "intensity": -25
+            },
+            "receptivity": {
+              "my-wording": -16,
+              "intensity": -16
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "choose-format": 46,
+              "intensity": 46
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "closing-invitation": 6,
+              "intensity": 6
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": 35,
+              "use-a-fictional-example": 25,
+              "intensity": 35
+            },
+            "receptivity": {
+              "ask-for-context": 23,
+              "use-a-fictional-example": 16,
+              "intensity": 23
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "acknowledge-the-error": 46,
+              "intensity": 46
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "invite-my-wording": 29,
+              "intensity": 29
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": 65,
+              "plain-practical-language": -25,
+              "intensity": 65
+            },
+            "receptivity": {
+              "conversational-warmth": 42,
+              "plain-practical-language": -16,
+              "intensity": 42
+            }
+          }
+        }
+      }
+    },
+    "psycho-the-scout": {
+      "name": "The Scout",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Values options (§3.23) and tests feasibility (§3.25). Will try another route when constraints change. Has little patience for a long excursion into the past.",
+      "skin": "psychocapades",
+      "stack": "The Scout",
+      "stackKey": "psycho-the-scout",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-scout.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Scout",
+        "archetype": "The Scout",
+        "aboutMe": "Give me a few paths and I will tell you which ones I can use.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 20,
+              "offer-a-starting-point": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "i-choose": 15,
+              "offer-a-starting-point": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "time-plan": 56,
+              "intensity": 56
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "define-success": 60,
+              "intensity": 60
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": -35,
+              "intensity": -35
+            },
+            "receptivity": {
+              "uninterrupted-start": -26,
+              "intensity": -26
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "open-invitation": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "draft-questions": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 10,
+              "offer-possibilities": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "reflect-it-back": 8,
+              "offer-possibilities": 71,
+              "intensity": 71
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": -45,
+              "intensity": -45
+            },
+            "receptivity": {
+              "room-to-pause": -34,
+              "intensity": -34
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 20,
+              "try-a-new-reading": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "stay-close": 15,
+              "try-a-new-reading": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "acknowledge-strain": 15,
+              "intensity": 15
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "name-effort": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "self-kindness": 8,
+              "intensity": 8
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": -20,
+              "keep-some-distance": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "explore-a-feeling": -15,
+              "keep-some-distance": 41,
+              "intensity": 41
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": -70,
+              "current-episode": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "earlier-episodes": -24,
+              "current-episode": 30,
+              "intensity": 30
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "practical-priority": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "feeling-guess": 4,
+              "intensity": 4
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "hold-both": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "value-check": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "test-an-assumption": 41,
+              "intensity": 41
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": 60,
+              "drop-that-line": 25,
+              "intensity": 60
+            },
+            "receptivity": {
+              "try-again": 45,
+              "drop-that-line": 19,
+              "intensity": 45
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "ask-first": 11,
+              "intensity": 11
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": -20,
+              "intensity": -20
+            },
+            "receptivity": {
+              "my-ideas-first": -15,
+              "intensity": -15
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "offer-a-menu": 71,
+              "intensity": 71
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "include-waiting": 30,
+              "intensity": 30
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "reality-check": 71,
+              "intensity": 71
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "weigh-consequences": 64,
+              "intensity": 64
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "small-portions": 45,
+              "intensity": 45
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "restate-it": 19,
+              "intensity": 19
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "inspect-evidence": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "make-a-connection": 22,
+              "intensity": 22
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "prepare-a-conversation": 34,
+              "intensity": 34
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "check-confidence": 56,
+              "intensity": 56
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "recall-a-success": 45,
+              "intensity": 45
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": 95,
+              "leave-it-open": -35,
+              "intensity": 95
+            },
+            "receptivity": {
+              "try-a-small-step": 71,
+              "leave-it-open": -26,
+              "intensity": 71
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "review-point": 56,
+              "intensity": 56
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "decision-recap": 52,
+              "intensity": 52
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "link-threads": 19,
+              "intensity": 19
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "my-wording": 30,
+              "intensity": 30
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "choose-format": 45,
+              "intensity": 45
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "closing-invitation": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": 70,
+              "use-a-fictional-example": 15,
+              "intensity": 70
+            },
+            "receptivity": {
+              "ask-for-context": 52,
+              "use-a-fictional-example": 11,
+              "intensity": 52
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "acknowledge-the-error": 30,
+              "intensity": 30
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "invite-my-wording": 15,
+              "intensity": 15
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": 15,
+              "plain-practical-language": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "conversational-warmth": 11,
+              "plain-practical-language": 56,
+              "intensity": 56
+            }
+          }
+        }
+      }
+    },
+    "psycho-the-examiner": {
+      "name": "The Examiner",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Wants assumptions tested (§3.19) and sources visible (§3.29). Welcomes alternate interpretations grounded in evidence. Resists reassurance that gets in the way of scrutiny.",
+      "skin": "psychocapades",
+      "stack": "The Examiner",
+      "stackKey": "psycho-the-examiner",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-examiner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Examiner",
+        "archetype": "The Examiner",
+        "aboutMe": "Ask what would change my mind and show me how you know.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 75,
+              "offer-a-starting-point": 40,
+              "intensity": 75
+            },
+            "receptivity": {
+              "i-choose": 64,
+              "offer-a-starting-point": 34,
+              "intensity": 64
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "time-plan": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "define-success": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "uninterrupted-start": 8,
+              "intensity": 8
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "open-invitation": 51,
+              "intensity": 51
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "draft-questions": 60,
+              "intensity": 60
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 35,
+              "offer-possibilities": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "reflect-it-back": 30,
+              "offer-possibilities": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "room-to-pause": 13,
+              "intensity": 13
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 60,
+              "try-a-new-reading": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "stay-close": 51,
+              "try-a-new-reading": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "acknowledge-strain": 4,
+              "intensity": 4
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "name-effort": 0,
+              "intensity": 0
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": -40,
+              "intensity": -40
+            },
+            "receptivity": {
+              "self-kindness": -34,
+              "intensity": -34
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": 30,
+              "keep-some-distance": 25,
+              "intensity": 30
+            },
+            "receptivity": {
+              "explore-a-feeling": 26,
+              "keep-some-distance": 21,
+              "intensity": 26
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": 35,
+              "current-episode": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "earlier-episodes": 30,
+              "current-episode": 60,
+              "intensity": 60
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "practical-priority": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "feeling-guess": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "hold-both": 76,
+              "intensity": 76
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "value-check": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "test-an-assumption": 81,
+              "intensity": 81
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": 90,
+              "drop-that-line": -45,
+              "intensity": 90
+            },
+            "receptivity": {
+              "try-again": 76,
+              "drop-that-line": -38,
+              "intensity": 76
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "ask-first": 17,
+              "intensity": 17
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "my-ideas-first": 64,
+              "intensity": 64
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "offer-a-menu": 55,
+              "intensity": 55
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "include-waiting": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reality-check": 60,
+              "intensity": 60
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "weigh-consequences": 81,
+              "intensity": 81
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "small-portions": 30,
+              "intensity": 30
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "restate-it": 64,
+              "intensity": 64
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "inspect-evidence": 85,
+              "intensity": 85
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "make-a-connection": 8,
+              "intensity": 8
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "prepare-a-conversation": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "check-confidence": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "recall-a-success": 34,
+              "intensity": 34
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": 40,
+              "leave-it-open": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "try-a-small-step": 34,
+              "leave-it-open": 64,
+              "intensity": 64
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "review-point": 55,
+              "intensity": 55
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "decision-recap": 60,
+              "intensity": 60
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "link-threads": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "my-wording": 51,
+              "intensity": 51
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "choose-format": 8,
+              "intensity": 8
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "closing-invitation": 55,
+              "intensity": 55
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": 45,
+              "use-a-fictional-example": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "ask-for-context": 38,
+              "use-a-fictional-example": 47,
+              "intensity": 47
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "acknowledge-the-error": 47,
+              "intensity": 47
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "invite-my-wording": 26,
+              "intensity": 26
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": -40,
+              "plain-practical-language": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "conversational-warmth": -34,
+              "plain-practical-language": 81,
+              "intensity": 81
+            }
+          }
+        }
+      }
+    },
+    "psycho-the-quiet-guest": {
+      "name": "The Quiet Guest",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Protects pauses (§3.8) and fictional distance (§3.41). Open to gentle wording and private reflection. Strongly resists guesses about feelings and an obligation to reply.",
+      "skin": "psychocapades",
+      "stack": "The Quiet Guest",
+      "stackKey": "psycho-the-quiet-guest",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-quiet-guest.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Quiet Guest",
+        "archetype": "The Quiet Guest",
+        "aboutMe": "Give me time and let me decide what stays private.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 85,
+              "offer-a-starting-point": -30,
+              "intensity": 85
+            },
+            "receptivity": {
+              "i-choose": 42,
+              "offer-a-starting-point": -15,
+              "intensity": 42
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "time-plan": 22,
+              "intensity": 22
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "define-success": 5,
+              "intensity": 5
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "uninterrupted-start": 40,
+              "intensity": 40
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": -35,
+              "intensity": -35
+            },
+            "receptivity": {
+              "open-invitation": -18,
+              "intensity": -18
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "draft-questions": 12,
+              "intensity": 12
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 70,
+              "offer-possibilities": -65,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reflect-it-back": 24,
+              "offer-possibilities": -23,
+              "intensity": 24
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "room-to-pause": 50,
+              "intensity": 50
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 90,
+              "try-a-new-reading": -75,
+              "intensity": 90
+            },
+            "receptivity": {
+              "stay-close": 32,
+              "try-a-new-reading": -26,
+              "intensity": 32
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "acknowledge-strain": 28,
+              "intensity": 28
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "name-effort": 12,
+              "intensity": 12
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "self-kindness": 20,
+              "intensity": 20
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": -75,
+              "keep-some-distance": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "explore-a-feeling": -26,
+              "keep-some-distance": 33,
+              "intensity": 33
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": -45,
+              "current-episode": 45,
+              "intensity": -45
+            },
+            "receptivity": {
+              "earlier-episodes": -22,
+              "current-episode": 22,
+              "intensity": -22
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "practical-priority": 25,
+              "intensity": 25
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": -90,
+              "intensity": -90
+            },
+            "receptivity": {
+              "feeling-guess": -32,
+              "intensity": -32
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "hold-both": 22,
+              "intensity": 22
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "value-check": 2,
+              "intensity": 2
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": -80,
+              "intensity": -80
+            },
+            "receptivity": {
+              "test-an-assumption": -28,
+              "intensity": -28
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": -25,
+              "drop-that-line": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "try-again": -12,
+              "drop-that-line": 48,
+              "intensity": 48
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "ask-first": 50,
+              "intensity": 50
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "my-ideas-first": 35,
+              "intensity": 35
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": -25,
+              "intensity": -25
+            },
+            "receptivity": {
+              "offer-a-menu": -12,
+              "intensity": -12
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "include-waiting": 35,
+              "intensity": 35
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "reality-check": 5,
+              "intensity": 5
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "weigh-consequences": 10,
+              "intensity": 10
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "small-portions": 40,
+              "intensity": 40
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": -50,
+              "intensity": -50
+            },
+            "receptivity": {
+              "restate-it": -25,
+              "intensity": -25
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "inspect-evidence": 12,
+              "intensity": 12
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "make-a-connection": 2,
+              "intensity": 2
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "prepare-a-conversation": 0,
+              "intensity": 0
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": -30,
+              "intensity": -30
+            },
+            "receptivity": {
+              "check-confidence": -15,
+              "intensity": -15
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "recall-a-success": 5,
+              "intensity": 5
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": -70,
+              "leave-it-open": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "try-a-small-step": -24,
+              "leave-it-open": 33,
+              "intensity": 33
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": -35,
+              "intensity": -35
+            },
+            "receptivity": {
+              "review-point": -18,
+              "intensity": -18
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": -20,
+              "intensity": -20
+            },
+            "receptivity": {
+              "decision-recap": -10,
+              "intensity": -10
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 5,
+              "intensity": 5
+            },
+            "receptivity": {
+              "link-threads": 2,
+              "intensity": 2
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": -60,
+              "intensity": -60
+            },
+            "receptivity": {
+              "my-wording": -21,
+              "intensity": -21
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "choose-format": 15,
+              "intensity": 15
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": -90,
+              "intensity": -90
+            },
+            "receptivity": {
+              "closing-invitation": -32,
+              "intensity": -32
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": -85,
+              "use-a-fictional-example": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "ask-for-context": -30,
+              "use-a-fictional-example": 35,
+              "intensity": 35
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "acknowledge-the-error": 25,
+              "intensity": 25
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "invite-my-wording": 8,
+              "intensity": 8
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": 15,
+              "plain-practical-language": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "conversational-warmth": 8,
+              "plain-practical-language": 35,
+              "intensity": 35
+            }
+          }
+        }
+      }
+    },
+    "psycho-the-connector": {
+      "name": "The Connector",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Prepares questions (§3.6) and values human contact (§3.30). Can accept a draft or rehearsal. Resists losing control over the words that travel beyond this exchange.",
+      "skin": "psychocapades",
+      "stack": "The Connector",
+      "stackKey": "psycho-the-connector",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-connector.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Connector",
+        "archetype": "The Connector",
+        "aboutMe": "Help me find words I can bring to someone who knows me.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 50,
+              "offer-a-starting-point": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "i-choose": 35,
+              "offer-a-starting-point": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "time-plan": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "define-success": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "uninterrupted-start": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "open-invitation": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "draft-questions": 66,
+              "intensity": 66
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 75,
+              "offer-possibilities": 40,
+              "intensity": 75
+            },
+            "receptivity": {
+              "reflect-it-back": 52,
+              "offer-possibilities": 28,
+              "intensity": 52
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "room-to-pause": 18,
+              "intensity": 18
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 85,
+              "try-a-new-reading": 40,
+              "intensity": 85
+            },
+            "receptivity": {
+              "stay-close": 60,
+              "try-a-new-reading": 28,
+              "intensity": 60
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "acknowledge-strain": 63,
+              "intensity": 63
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "name-effort": 46,
+              "intensity": 46
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "self-kindness": 52,
+              "intensity": 52
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": 75,
+              "keep-some-distance": 15,
+              "intensity": 75
+            },
+            "receptivity": {
+              "explore-a-feeling": 52,
+              "keep-some-distance": 10,
+              "intensity": 52
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": 45,
+              "current-episode": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "earlier-episodes": 32,
+              "current-episode": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "practical-priority": 24,
+              "intensity": 24
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "feeling-guess": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "hold-both": 52,
+              "intensity": 52
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "value-check": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "test-an-assumption": 10,
+              "intensity": 10
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": 80,
+              "drop-that-line": 25,
+              "intensity": 80
+            },
+            "receptivity": {
+              "try-again": 56,
+              "drop-that-line": 18,
+              "intensity": 56
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "ask-first": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "my-ideas-first": 46,
+              "intensity": 46
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "offer-a-menu": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "include-waiting": 24,
+              "intensity": 24
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reality-check": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "weigh-consequences": 32,
+              "intensity": 32
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "small-portions": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "restate-it": 24,
+              "intensity": 24
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "inspect-evidence": 38,
+              "intensity": 38
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "make-a-connection": 70,
+              "intensity": 70
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "prepare-a-conversation": 70,
+              "intensity": 70
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "check-confidence": 32,
+              "intensity": 32
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "recall-a-success": 35,
+              "intensity": 35
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": 50,
+              "leave-it-open": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "try-a-small-step": 35,
+              "leave-it-open": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "review-point": 35,
+              "intensity": 35
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "decision-recap": 56,
+              "intensity": 56
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "link-threads": 42,
+              "intensity": 42
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "my-wording": 66,
+              "intensity": 66
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "choose-format": 56,
+              "intensity": 56
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "closing-invitation": 32,
+              "intensity": 32
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": 60,
+              "use-a-fictional-example": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "ask-for-context": 42,
+              "use-a-fictional-example": 49,
+              "intensity": 49
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "acknowledge-the-error": 66,
+              "intensity": 66
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "invite-my-wording": 66,
+              "intensity": 66
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": 85,
+              "plain-practical-language": 10,
+              "intensity": 85
+            },
+            "receptivity": {
+              "conversational-warmth": 60,
+              "plain-practical-language": 7,
+              "intensity": 60
+            }
+          }
+        }
+      }
+    },
+    "psycho-the-experimenter": {
+      "name": "The Experimenter",
+      "kind": "archetype",
+      "count": 44,
+      "about": "Combines a first step (§3.34) with a review point (§3.35). Open to changing plans after a trial. Resists premature conclusions and extended analysis before an inexpensive test.",
+      "skin": "psychocapades",
+      "stack": "The Experimenter",
+      "stackKey": "psycho-the-experimenter",
+      "date": "2026",
+      "emblem": "images/emblems/psycho-the-experimenter.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Experimenter",
+        "archetype": "The Experimenter",
+        "aboutMe": "Help me try something reversible and decide what to learn from it.",
+        "skin": "psychocapades",
+        "ratings": {
+          "xpy0001": {
+            "advocacy": {
+              "i-choose": 65,
+              "offer-a-starting-point": 55,
+              "intensity": 65
+            },
+            "receptivity": {
+              "i-choose": 58,
+              "offer-a-starting-point": 50,
+              "intensity": 58
+            }
+          },
+          "xpy0002": {
+            "advocacy": {
+              "time-plan": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "time-plan": 40,
+              "intensity": 40
+            }
+          },
+          "xpy0003": {
+            "advocacy": {
+              "define-success": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "define-success": 81,
+              "intensity": 81
+            }
+          },
+          "xpy0004": {
+            "advocacy": {
+              "uninterrupted-start": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "uninterrupted-start": 14,
+              "intensity": 14
+            }
+          },
+          "xpy0005": {
+            "advocacy": {
+              "open-invitation": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "open-invitation": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0006": {
+            "advocacy": {
+              "draft-questions": 35,
+              "intensity": 35
+            },
+            "receptivity": {
+              "draft-questions": 32,
+              "intensity": 32
+            }
+          },
+          "xpy0007": {
+            "advocacy": {
+              "reflect-it-back": 35,
+              "offer-possibilities": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "reflect-it-back": 32,
+              "offer-possibilities": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0008": {
+            "advocacy": {
+              "room-to-pause": 0,
+              "intensity": 0
+            },
+            "receptivity": {
+              "room-to-pause": 0,
+              "intensity": 0
+            }
+          },
+          "xpy0009": {
+            "advocacy": {
+              "stay-close": 45,
+              "try-a-new-reading": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "stay-close": 40,
+              "try-a-new-reading": 63,
+              "intensity": 63
+            }
+          },
+          "xpy0010": {
+            "advocacy": {
+              "acknowledge-strain": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "acknowledge-strain": 22,
+              "intensity": 22
+            }
+          },
+          "xpy0011": {
+            "advocacy": {
+              "name-effort": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "name-effort": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0012": {
+            "advocacy": {
+              "self-kindness": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "self-kindness": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0013": {
+            "advocacy": {
+              "explore-a-feeling": 35,
+              "keep-some-distance": 15,
+              "intensity": 35
+            },
+            "receptivity": {
+              "explore-a-feeling": 32,
+              "keep-some-distance": 14,
+              "intensity": 32
+            }
+          },
+          "xpy0014": {
+            "advocacy": {
+              "earlier-episodes": 15,
+              "current-episode": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "earlier-episodes": 14,
+              "current-episode": 76,
+              "intensity": 76
+            }
+          },
+          "xpy0015": {
+            "advocacy": {
+              "practical-priority": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "practical-priority": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0016": {
+            "advocacy": {
+              "feeling-guess": 15,
+              "intensity": 15
+            },
+            "receptivity": {
+              "feeling-guess": 14,
+              "intensity": 14
+            }
+          },
+          "xpy0017": {
+            "advocacy": {
+              "hold-both": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "hold-both": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0018": {
+            "advocacy": {
+              "value-check": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "value-check": 76,
+              "intensity": 76
+            }
+          },
+          "xpy0019": {
+            "advocacy": {
+              "test-an-assumption": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "test-an-assumption": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0020": {
+            "advocacy": {
+              "try-again": 75,
+              "drop-that-line": 5,
+              "intensity": 75
+            },
+            "receptivity": {
+              "try-again": 68,
+              "drop-that-line": 4,
+              "intensity": 68
+            }
+          },
+          "xpy0021": {
+            "advocacy": {
+              "ask-first": 45,
+              "intensity": 45
+            },
+            "receptivity": {
+              "ask-first": 40,
+              "intensity": 40
+            }
+          },
+          "xpy0022": {
+            "advocacy": {
+              "my-ideas-first": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "my-ideas-first": 76,
+              "intensity": 76
+            }
+          },
+          "xpy0023": {
+            "advocacy": {
+              "offer-a-menu": 75,
+              "intensity": 75
+            },
+            "receptivity": {
+              "offer-a-menu": 68,
+              "intensity": 68
+            }
+          },
+          "xpy0024": {
+            "advocacy": {
+              "include-waiting": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "include-waiting": 50,
+              "intensity": 50
+            }
+          },
+          "xpy0025": {
+            "advocacy": {
+              "reality-check": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reality-check": 81,
+              "intensity": 81
+            }
+          },
+          "xpy0026": {
+            "advocacy": {
+              "weigh-consequences": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "weigh-consequences": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0027": {
+            "advocacy": {
+              "small-portions": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "small-portions": 36,
+              "intensity": 36
+            }
+          },
+          "xpy0028": {
+            "advocacy": {
+              "restate-it": 55,
+              "intensity": 55
+            },
+            "receptivity": {
+              "restate-it": 50,
+              "intensity": 50
+            }
+          },
+          "xpy0029": {
+            "advocacy": {
+              "inspect-evidence": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "inspect-evidence": 72,
+              "intensity": 72
+            }
+          },
+          "xpy0030": {
+            "advocacy": {
+              "make-a-connection": 25,
+              "intensity": 25
+            },
+            "receptivity": {
+              "make-a-connection": 22,
+              "intensity": 22
+            }
+          },
+          "xpy0031": {
+            "advocacy": {
+              "prepare-a-conversation": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "prepare-a-conversation": 27,
+              "intensity": 27
+            }
+          },
+          "xpy0032": {
+            "advocacy": {
+              "check-confidence": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "check-confidence": 86,
+              "intensity": 86
+            }
+          },
+          "xpy0033": {
+            "advocacy": {
+              "recall-a-success": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "recall-a-success": 86,
+              "intensity": 86
+            }
+          },
+          "xpy0034": {
+            "advocacy": {
+              "try-a-small-step": 100,
+              "leave-it-open": -15,
+              "intensity": 100
+            },
+            "receptivity": {
+              "try-a-small-step": 90,
+              "leave-it-open": -14,
+              "intensity": 90
+            }
+          },
+          "xpy0035": {
+            "advocacy": {
+              "review-point": 95,
+              "intensity": 95
+            },
+            "receptivity": {
+              "review-point": 86,
+              "intensity": 86
+            }
+          },
+          "xpy0036": {
+            "advocacy": {
+              "decision-recap": 85,
+              "intensity": 85
+            },
+            "receptivity": {
+              "decision-recap": 76,
+              "intensity": 76
+            }
+          },
+          "xpy0037": {
+            "advocacy": {
+              "link-threads": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "link-threads": 63,
+              "intensity": 63
+            }
+          },
+          "xpy0038": {
+            "advocacy": {
+              "my-wording": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "my-wording": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0039": {
+            "advocacy": {
+              "choose-format": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "choose-format": 45,
+              "intensity": 45
+            }
+          },
+          "xpy0040": {
+            "advocacy": {
+              "closing-invitation": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "closing-invitation": 81,
+              "intensity": 81
+            }
+          },
+          "xpy0041": {
+            "advocacy": {
+              "ask-for-context": 75,
+              "use-a-fictional-example": 40,
+              "intensity": 75
+            },
+            "receptivity": {
+              "ask-for-context": 68,
+              "use-a-fictional-example": 36,
+              "intensity": 68
+            }
+          },
+          "xpy0042": {
+            "advocacy": {
+              "acknowledge-the-error": 65,
+              "intensity": 65
+            },
+            "receptivity": {
+              "acknowledge-the-error": 58,
+              "intensity": 58
+            }
+          },
+          "xpy0043": {
+            "advocacy": {
+              "invite-my-wording": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "invite-my-wording": 18,
+              "intensity": 18
+            }
+          },
+          "xpy0044": {
+            "advocacy": {
+              "conversational-warmth": 40,
+              "plain-practical-language": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "conversational-warmth": 36,
+              "plain-practical-language": 54,
+              "intensity": 54
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Write an illustrative exchange. A friend cancels again. One person wants to finish the story, another wants help writing back. Show how the very same person might want each response ten minutes apart.",
+      "rules": [
+        "Use only selected topics. Offer a fictional case and allow silence, correction or stopping. Skip personal history unless volunteered.",
+        "Keep the AI role explicit. Never diagnose, prescribe, promise privacy or claim human attachment. Respect existing safety procedures.",
+        "Treat a rating as a preference in context. Missing means no position. Never infer consent, motive, identity or permission to store or share. Exclude Veiled material.",
+        "Attribute positions and distinguish offered reasons from reasons actually endorsed. State the scope and source of any statistic. Never use therapy surveys to predict a person.",
+        "Show common ground, complementary aims and gaps. Offer an open question only when welcome. Stop immediately on request."
+      ],
+      "rigor": "Separate an observation from a guess. Let the speaker replace the guess. Explore what would change the preferred response without requiring disclosure."
+    }
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "phases": [],
+    "prompt": {
+      "opening": "Plan a short encounter. A friend cancels again. One person wants to finish the story, another wants help writing back. Show how the very same person might want each response ten minutes apart.",
+      "rules": [
+        "Use only selected topics. Offer a fictional case and allow silence, correction or stopping. Skip personal history unless volunteered.",
+        "Keep the AI role explicit. Never diagnose, prescribe, promise privacy or claim human attachment. Respect existing safety procedures.",
+        "Treat a rating as a preference in context. Missing means no position. Never infer consent, motive, identity or permission to store or share. Exclude Veiled material.",
+        "Attribute positions and distinguish offered reasons from reasons actually endorsed. State the scope and source of any statistic. Never use therapy surveys to predict a person.",
+        "Show common ground, complementary aims and gaps. Offer an open question only when welcome. Stop immediately on request."
+      ],
+      "rigor": "Separate an observation from a guess. Let the speaker replace the guess. Explore what would change the preferred response without requiring disclosure."
+    }
+  }
+}
