@@ -1,0 +1,4607 @@
+{
+  "skin": "chronocapades",
+  "name": "Chronocapades",
+  "domain": "How do you want time to feel, and what can other people count on?",
+  "meter": "preference",
+  "about": "A free afternoon can feel like a gift or a missed opportunity. Two people who both want time together may disagree about whether setting an exact hour spoils it. Use this map to distinguish how time is anticipated, lived, remembered and coordinated.",
+  "categories": [
+    {
+      "id": "xcrc01",
+      "name": "Looking ahead and back",
+      "about": "Pleasure can begin before an event and return long afterward.",
+      "topics": [
+        {
+          "id": "xcr0001",
+          "name": "Looking forward",
+          "question": "How strongly do you favor booking a treat well ahead?",
+          "poles": [
+            {
+              "key": "looking-forward",
+              "label": "Looking forward"
+            }
+          ],
+          "research": {
+            "looking-forward": {
+              "reasons": "I get weeks of pleasure picturing it; A bright spot ahead helps me through a difficult week",
+              "statistic": "No reliable statistic found.",
+              "move": "The date may change. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0001:looking-forward#1",
+                  "text": "I get weeks of pleasure picturing it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0001:looking-forward#2",
+                  "text": "A bright spot ahead helps me through a difficult week",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor booking a treat well ahead?",
+            "poles": [
+              {
+                "label": "Looking forward",
+                "text": "I favor booking a treat well ahead."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.1",
+          "archetype": null
+        },
+        {
+          "id": "xcr0002",
+          "name": "Previewing the details",
+          "question": "How strongly do you favor exploring a destination in advance?",
+          "poles": [
+            {
+              "key": "previewing-the-details",
+              "label": "Previewing the details"
+            }
+          ],
+          "research": {
+            "previewing-the-details": {
+              "reasons": "I enjoy imagining specific moments; Knowing what awaits helps me make the most of the visit",
+              "statistic": "No reliable statistic found.",
+              "move": "The preview gives away the main surprise. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0002:previewing-the-details#1",
+                  "text": "I enjoy imagining specific moments",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0002:previewing-the-details#2",
+                  "text": "Knowing what awaits helps me make the most of the visit",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor exploring a destination in advance?",
+            "poles": [
+              {
+                "label": "Previewing the details",
+                "text": "I favor exploring a destination in advance."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.2",
+          "archetype": null
+        },
+        {
+          "id": "xcr0003",
+          "name": "A shared countdown",
+          "question": "How strongly do you favor counting down together to an event?",
+          "poles": [
+            {
+              "key": "shared-countdown",
+              "label": "A shared countdown"
+            }
+          ],
+          "research": {
+            "shared-countdown": {
+              "reasons": "We can enjoy the buildup together; Talking about our plans keeps us connected between visits; We can turn preparing for the occasion into time together",
+              "statistic": "No reliable statistic found.",
+              "move": "One person cannot yet commit. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0003:shared-countdown#1",
+                  "text": "We can enjoy the buildup together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0003:shared-countdown#2",
+                  "text": "Talking about our plans keeps us connected between visits",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0003:shared-countdown#3",
+                  "text": "We can turn preparing for the occasion into time together",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor counting down together to an event?",
+            "poles": [
+              {
+                "label": "A shared countdown",
+                "text": "I favor counting down together to an event."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.3",
+          "archetype": null
+        },
+        {
+          "id": "xcr0004",
+          "name": "Cues for remembering",
+          "question": "What would you welcome as a way back into a memory?",
+          "poles": [
+            {
+              "key": "old-photographs",
+              "label": "Old photographs"
+            },
+            {
+              "key": "familiar-sounds",
+              "label": "Familiar sounds"
+            }
+          ],
+          "research": {
+            "old-photographs": {
+              "reasons": "A picture brings back details I had forgotten; I can see a thread connecting who I was with who I am; A photograph can remind me of the people who helped me become who I am",
+              "statistic": "No reliable statistic found.",
+              "move": "The photographs show only the happiest moments. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0004:old-photographs#1",
+                  "text": "A picture brings back details I had forgotten",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0004:old-photographs#2",
+                  "text": "I can see a thread connecting who I was with who I am",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0004:old-photographs#3",
+                  "text": "A photograph can remind me of the people who helped me become who I am",
+                  "source": "research"
+                }
+              ]
+            },
+            "familiar-sounds": {
+              "reasons": "A song brings back how a particular moment felt; I can feel close to someone who is far away",
+              "statistic": "No reliable statistic found.",
+              "move": "The music now brings up painful memories too. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0004:familiar-sounds#1",
+                  "text": "A song brings back how a particular moment felt",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0004:familiar-sounds#2",
+                  "text": "I can feel close to someone who is far away",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What would you welcome as a way back into a memory?",
+            "poles": [
+              {
+                "label": "Old photographs",
+                "text": "I favor revisiting photographs from my past."
+              },
+              {
+                "label": "Familiar sounds",
+                "text": "I favor returning to music tied to an earlier time."
+              }
+            ]
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "source": "chrono-research.md §3.4",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xcr0005",
+          "name": "Shared reminiscence",
+          "question": "How strongly do you favor retelling memories with people who were there?",
+          "poles": [
+            {
+              "key": "shared-reminiscence",
+              "label": "Shared reminiscence"
+            }
+          ],
+          "research": {
+            "shared-reminiscence": {
+              "reasons": "Remembering together renews a bond; Someone else may supply a part I missed; Revisiting an old experience together can help me see why it mattered",
+              "statistic": "No reliable statistic found.",
+              "move": "We recall the same event very differently. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0005:shared-reminiscence#1",
+                  "text": "Remembering together renews a bond",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0005:shared-reminiscence#2",
+                  "text": "Someone else may supply a part I missed",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0005:shared-reminiscence#3",
+                  "text": "Revisiting an old experience together can help me see why it mattered",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor retelling memories with people who were there?",
+            "poles": [
+              {
+                "label": "Shared reminiscence",
+                "text": "I favor retelling memories with people who were there."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.5",
+          "archetype": null
+        },
+        {
+          "id": "xcr0006",
+          "name": "Looking back for direction",
+          "question": "How strongly do you favor drawing on past experiences when facing a change?",
+          "poles": [
+            {
+              "key": "looking-back-for-direction",
+              "label": "Looking back for direction"
+            }
+          ],
+          "research": {
+            "looking-back-for-direction": {
+              "reasons": "Remembering what I overcame gives me confidence; A past turning point can remind me what matters",
+              "statistic": "No reliable statistic found.",
+              "move": "My circumstances have changed completely. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0006:looking-back-for-direction#1",
+                  "text": "Remembering what I overcame gives me confidence",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0006:looking-back-for-direction#2",
+                  "text": "A past turning point can remind me what matters",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor drawing on past experiences when facing a change?",
+            "poles": [
+              {
+                "label": "Looking back for direction",
+                "text": "I favor drawing on past experiences when facing a change."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.6",
+          "archetype": null
+        },
+        {
+          "id": "xcr0007",
+          "name": "Reserving for later",
+          "question": "How strongly do you favor setting aside a pleasure now to enjoy more later?",
+          "poles": [
+            {
+              "key": "reserving-for-later",
+              "label": "Reserving for later"
+            }
+          ],
+          "research": {
+            "reserving-for-later": {
+              "reasons": "I like knowing something good is still ahead; Waiting can make a larger experience possible",
+              "statistic": "No reliable statistic found.",
+              "move": "The opportunity to enjoy it later is uncertain. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0007:reserving-for-later#1",
+                  "text": "I like knowing something good is still ahead",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0007:reserving-for-later#2",
+                  "text": "Waiting can make a larger experience possible",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor setting aside a pleasure now to enjoy more later?",
+            "poles": [
+              {
+                "label": "Reserving for later",
+                "text": "I favor setting aside a pleasure now to enjoy more later."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.7",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xcrc02",
+      "name": "A present moment",
+      "about": "Attention and novelty can change how a stretch of time feels.",
+      "topics": [
+        {
+          "id": "xcr0008",
+          "name": "Sensory attention",
+          "question": "How strongly do you favor pausing to notice ordinary sensations?",
+          "poles": [
+            {
+              "key": "sensory-attention",
+              "label": "Sensory attention"
+            }
+          ],
+          "research": {
+            "sensory-attention": {
+              "reasons": "I notice pleasures I usually rush past; A familiar sensation brings my attention back from worrying",
+              "statistic": "No reliable statistic found.",
+              "move": "The sensation itself is unpleasant. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0008:sensory-attention#1",
+                  "text": "I notice pleasures I usually rush past",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0008:sensory-attention#2",
+                  "text": "A familiar sensation brings my attention back from worrying",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor pausing to notice ordinary sensations?",
+            "poles": [
+              {
+                "label": "Sensory attention",
+                "text": "I favor pausing to notice ordinary sensations."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.8",
+          "archetype": null
+        },
+        {
+          "id": "xcr0009",
+          "name": "One experience at a time",
+          "question": "How strongly do you favor giving one everyday activity my full attention?",
+          "poles": [
+            {
+              "key": "one-experience-at-a-time",
+              "label": "One experience at a time"
+            }
+          ],
+          "research": {
+            "one-experience-at-a-time": {
+              "reasons": "Details stand out when my attention stays put; I enjoy an ordinary meal more when I slow down",
+              "statistic": "No reliable statistic found.",
+              "move": "A companion wants to talk while we eat. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0009:one-experience-at-a-time#1",
+                  "text": "Details stand out when my attention stays put",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0009:one-experience-at-a-time#2",
+                  "text": "I enjoy an ordinary meal more when I slow down",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor giving one everyday activity my full attention?",
+            "poles": [
+              {
+                "label": "One experience at a time",
+                "text": "I favor giving one everyday activity my full attention."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.9",
+          "archetype": null
+        },
+        {
+          "id": "xcr0010",
+          "name": "Letting moments pass",
+          "question": "How strongly do you favor noticing a thought without following it immediately?",
+          "poles": [
+            {
+              "key": "letting-moments-pass",
+              "label": "Letting moments pass"
+            }
+          ],
+          "research": {
+            "letting-moments-pass": {
+              "reasons": "I can return to what is happening around me; I get a pause before reacting",
+              "statistic": "No reliable statistic found.",
+              "move": "The thought is a reminder of something urgent. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0010:letting-moments-pass#1",
+                  "text": "I can return to what is happening around me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0010:letting-moments-pass#2",
+                  "text": "I get a pause before reacting",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor noticing a thought without following it immediately?",
+            "poles": [
+              {
+                "label": "Letting moments pass",
+                "text": "I favor noticing a thought without following it immediately."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.10",
+          "archetype": null
+        },
+        {
+          "id": "xcr0011",
+          "name": "Breaking routine",
+          "question": "How strongly do you favor adding unfamiliar experiences to make a period memorable?",
+          "poles": [
+            {
+              "key": "breaking-routine",
+              "label": "Breaking routine"
+            }
+          ],
+          "research": {
+            "breaking-routine": {
+              "reasons": "Distinctive moments are easier to recall; Looking back I can tell one week from another",
+              "statistic": "No reliable statistic found.",
+              "move": "The novelty takes time away from a favorite practice. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0011:breaking-routine#1",
+                  "text": "Distinctive moments are easier to recall",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0011:breaking-routine#2",
+                  "text": "Looking back I can tell one week from another",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor adding unfamiliar experiences to make a period memorable?",
+            "poles": [
+              {
+                "label": "Breaking routine",
+                "text": "I favor adding unfamiliar experiences to make a period memorable."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.11",
+          "archetype": null
+        },
+        {
+          "id": "xcr0012",
+          "name": "Variety in a day",
+          "question": "How strongly do you favor switching between different enjoyable activities during a day?",
+          "poles": [
+            {
+              "key": "variety-in-a-day",
+              "label": "Variety in a day"
+            }
+          ],
+          "research": {
+            "variety-in-a-day": {
+              "reasons": "A change refreshes my interest; I like the sense of a day full of different experiences",
+              "statistic": "No reliable statistic found.",
+              "move": "There are only twenty minutes available. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0012:variety-in-a-day#1",
+                  "text": "A change refreshes my interest",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0012:variety-in-a-day#2",
+                  "text": "I like the sense of a day full of different experiences",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor switching between different enjoyable activities during a day?",
+            "poles": [
+              {
+                "label": "Variety in a day",
+                "text": "I favor switching between different enjoyable activities during a day."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.12",
+          "archetype": null
+        },
+        {
+          "id": "xcr0013",
+          "name": "Staying with one thing",
+          "question": "How strongly do you favor spending a short break on one enjoyable activity?",
+          "poles": [
+            {
+              "key": "staying-with-one-thing",
+              "label": "Staying with one thing"
+            }
+          ],
+          "research": {
+            "staying-with-one-thing": {
+              "reasons": "Switching uses up the time I have; I like getting deeply involved before I stop",
+              "statistic": "No reliable statistic found.",
+              "move": "The break expands to a whole day. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0013:staying-with-one-thing#1",
+                  "text": "Switching uses up the time I have",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0013:staying-with-one-thing#2",
+                  "text": "I like getting deeply involved before I stop",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor spending a short break on one enjoyable activity?",
+            "poles": [
+              {
+                "label": "Staying with one thing",
+                "text": "I favor spending a short break on one enjoyable activity."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.13",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xcrc03",
+      "name": "Plans and rituals",
+      "about": "A recurring commitment may preserve an occasion or burden it.",
+      "topics": [
+        {
+          "id": "xcr0014",
+          "name": "A free Saturday",
+          "question": "What ways of arranging a free Saturday appeal to you?",
+          "poles": [
+            {
+              "key": "open-weekends",
+              "label": "Open weekends"
+            },
+            {
+              "key": "loose-window",
+              "label": "A loose window"
+            },
+            {
+              "key": "definite-date",
+              "label": "A definite date"
+            }
+          ],
+          "research": {
+            "open-weekends": {
+              "reasons": "I can follow my mood as it changes; An unexpected invitation can fit",
+              "statistic": "No reliable statistic found.",
+              "move": "A favorite place requires reservations. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0014:open-weekends#1",
+                  "text": "I can follow my mood as it changes",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0014:open-weekends#2",
+                  "text": "An unexpected invitation can fit",
+                  "source": "research"
+                }
+              ]
+            },
+            "loose-window": {
+              "reasons": "We can still make sure we meet; A flexible start keeps it from feeling like work; A loose plan lets me enjoy the meeting without watching for the exact start",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone has a long journey to get there. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0014:loose-window#1",
+                  "text": "We can still make sure we meet",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0014:loose-window#2",
+                  "text": "A flexible start keeps it from feeling like work",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0014:loose-window#3",
+                  "text": "A loose plan lets me enjoy the meeting without watching for the exact start",
+                  "source": "research"
+                }
+              ]
+            },
+            "definite-date": {
+              "reasons": "A place on my calendar protects it from other demands; People can arrange the rest of their day around it",
+              "statistic": "No reliable statistic found.",
+              "move": "The appointment starts to feel like an obligation. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0014:definite-date#1",
+                  "text": "A place on my calendar protects it from other demands",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0014:definite-date#2",
+                  "text": "People can arrange the rest of their day around it",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What ways of arranging a free Saturday appeal to you?",
+            "poles": [
+              {
+                "label": "Open weekends",
+                "text": "I favor leaving part of a weekend completely unplanned."
+              },
+              {
+                "label": "A loose window",
+                "text": "I favor arranging leisure within a broad time window."
+              },
+              {
+                "label": "A definite date",
+                "text": "I favor giving a leisure plan a firm appointment."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "chrono-research.md §3.14",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xcr0015",
+          "name": "A daily anchor",
+          "question": "How strongly do you favor starting the day with a familiar sequence?",
+          "poles": [
+            {
+              "key": "daily-anchor",
+              "label": "A daily anchor"
+            }
+          ],
+          "research": {
+            "daily-anchor": {
+              "reasons": "I spend less effort deciding what comes next; A predictable start feels steady in uncertain times",
+              "statistic": "No reliable statistic found.",
+              "move": "A shift change moves my mornings every week. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0015:daily-anchor#1",
+                  "text": "I spend less effort deciding what comes next",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0015:daily-anchor#2",
+                  "text": "A predictable start feels steady in uncertain times",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor starting the day with a familiar sequence?",
+            "poles": [
+              {
+                "label": "A daily anchor",
+                "text": "I favor starting the day with a familiar sequence."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.15",
+          "archetype": null
+        },
+        {
+          "id": "xcr0016",
+          "name": "Marking transitions",
+          "question": "How strongly do you favor using a ritual to mark the end of a demanding day?",
+          "poles": [
+            {
+              "key": "marking-transitions",
+              "label": "Marking transitions"
+            }
+          ],
+          "research": {
+            "marking-transitions": {
+              "reasons": "A repeated action can signal that I am finished; I get a moment to settle before turning to others",
+              "statistic": "No reliable statistic found.",
+              "move": "I may be called back at any moment. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0016:marking-transitions#1",
+                  "text": "A repeated action can signal that I am finished",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0016:marking-transitions#2",
+                  "text": "I get a moment to settle before turning to others",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor using a ritual to mark the end of a demanding day?",
+            "poles": [
+              {
+                "label": "Marking transitions",
+                "text": "I favor using a ritual to mark the end of a demanding day."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.16",
+          "archetype": null
+        },
+        {
+          "id": "xcr0017",
+          "name": "Recurring occasions",
+          "question": "How strongly do you favor keeping an annual ritual on the calendar?",
+          "poles": [
+            {
+              "key": "recurring-occasions",
+              "label": "Recurring occasions"
+            }
+          ],
+          "research": {
+            "recurring-occasions": {
+              "reasons": "I can count on time together; Repeating something connects one year to the next",
+              "statistic": "No reliable statistic found.",
+              "move": "The usual date excludes a family member. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0017:recurring-occasions#1",
+                  "text": "I can count on time together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0017:recurring-occasions#2",
+                  "text": "Repeating something connects one year to the next",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping an annual ritual on the calendar?",
+            "poles": [
+              {
+                "label": "Recurring occasions",
+                "text": "I favor keeping an annual ritual on the calendar."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.17",
+          "archetype": null
+        },
+        {
+          "id": "xcr0018",
+          "name": "A fresh start",
+          "question": "How strongly do you favor using a meaningful date to begin a change?",
+          "poles": [
+            {
+              "key": "fresh-start",
+              "label": "A fresh start"
+            }
+          ],
+          "research": {
+            "fresh-start": {
+              "reasons": "A landmark helps me leave a past lapse behind; A milestone makes me step back and reconsider my priorities",
+              "statistic": "No reliable statistic found.",
+              "move": "I could start now instead. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0018:fresh-start#1",
+                  "text": "A landmark helps me leave a past lapse behind",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0018:fresh-start#2",
+                  "text": "A milestone makes me step back and reconsider my priorities",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor using a meaningful date to begin a change?",
+            "poles": [
+              {
+                "label": "A fresh start",
+                "text": "I favor using a meaningful date to begin a change."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.18",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xcrc04",
+      "name": "Time of my own",
+      "about": "Hours on paper can feel scarce when they arrive in fragments.",
+      "topics": [
+        {
+          "id": "xcr0019",
+          "name": "Budgeting for slack",
+          "question": "How strongly do you favor accepting a smaller discretionary budget to leave slack between commitments?",
+          "poles": [
+            {
+              "key": "budgeting-for-slack",
+              "label": "Budgeting for slack"
+            }
+          ],
+          "research": {
+            "budgeting-for-slack": {
+              "reasons": "I want breathing room in my day; More available time lets me say yes to people; Too many commitments leave me feeling pressed all day",
+              "statistic": "No reliable statistic found.",
+              "move": "The lost income would reduce my choices. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0019:budgeting-for-slack#1",
+                  "text": "I want breathing room in my day",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0019:budgeting-for-slack#2",
+                  "text": "More available time lets me say yes to people",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0019:budgeting-for-slack#3",
+                  "text": "Too many commitments leave me feeling pressed all day",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor accepting a smaller discretionary budget to leave slack between commitments?",
+            "poles": [
+              {
+                "label": "Budgeting for slack",
+                "text": "I favor accepting a smaller discretionary budget to leave slack between commitments."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.19",
+          "archetype": null
+        },
+        {
+          "id": "xcr0020",
+          "name": "An afternoon to myself",
+          "question": "How would you welcome spending time that nobody else has claimed?",
+          "poles": [
+            {
+              "key": "idle-hour",
+              "label": "An idle hour"
+            },
+            {
+              "key": "purposeful-free-time",
+              "label": "Purposeful free time"
+            }
+          ],
+          "research": {
+            "idle-hour": {
+              "reasons": "I can rest without having to justify it; My mind can wander without an assignment",
+              "statistic": "No reliable statistic found.",
+              "move": "An unfinished task is weighing on me. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0020:idle-hour#1",
+                  "text": "I can rest without having to justify it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0020:idle-hour#2",
+                  "text": "My mind can wander without an assignment",
+                  "source": "research"
+                }
+              ]
+            },
+            "purposeful-free-time": {
+              "reasons": "Making progress gives the day shape; I dislike feeling that a whole week slipped away",
+              "statistic": "No reliable statistic found.",
+              "move": "A deadline is attached to the project. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0020:purposeful-free-time#1",
+                  "text": "Making progress gives the day shape",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0020:purposeful-free-time#2",
+                  "text": "I dislike feeling that a whole week slipped away",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How would you welcome spending time that nobody else has claimed?",
+            "poles": [
+              {
+                "label": "An idle hour",
+                "text": "I favor protecting time with nothing to show for it."
+              },
+              {
+                "label": "Purposeful free time",
+                "text": "I favor giving a long stretch of free time a project."
+              }
+            ]
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "source": "chrono-research.md §3.20",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xcr0021",
+          "name": "A continuous break",
+          "question": "How strongly do you favor saving small breaks for one longer stretch?",
+          "poles": [
+            {
+              "key": "continuous-break",
+              "label": "A continuous break"
+            }
+          ],
+          "research": {
+            "continuous-break": {
+              "reasons": "I can settle into something absorbing; I spend less of the break switching gears",
+              "statistic": "No reliable statistic found.",
+              "move": "Short pauses are my only chance to see someone. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0021:continuous-break#1",
+                  "text": "I can settle into something absorbing",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0021:continuous-break#2",
+                  "text": "I spend less of the break switching gears",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor saving small breaks for one longer stretch?",
+            "poles": [
+              {
+                "label": "A continuous break",
+                "text": "I favor saving small breaks for one longer stretch."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.21",
+          "archetype": null
+        },
+        {
+          "id": "xcr0022",
+          "name": "Protected blocks",
+          "question": "How strongly do you favor reserving uninterrupted time for one priority?",
+          "poles": [
+            {
+              "key": "protected-blocks",
+              "label": "Protected blocks"
+            }
+          ],
+          "research": {
+            "protected-blocks": {
+              "reasons": "Important things get time before minor requests fill it; I can stay with a difficult problem",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone depends on quick replies. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0022:protected-blocks#1",
+                  "text": "Important things get time before minor requests fill it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0022:protected-blocks#2",
+                  "text": "I can stay with a difficult problem",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor reserving uninterrupted time for one priority?",
+            "poles": [
+              {
+                "label": "Protected blocks",
+                "text": "I favor reserving uninterrupted time for one priority."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.22",
+          "archetype": null
+        },
+        {
+          "id": "xcr0023",
+          "name": "Space between plans",
+          "question": "How strongly do you favor leaving buffer time between commitments?",
+          "poles": [
+            {
+              "key": "space-between-plans",
+              "label": "Space between plans"
+            }
+          ],
+          "research": {
+            "space-between-plans": {
+              "reasons": "A small delay need not spoil the next appointment; I have time to turn my attention to the next person",
+              "statistic": "No reliable statistic found.",
+              "move": "The gaps leave too little time for the activity itself. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0023:space-between-plans#1",
+                  "text": "A small delay need not spoil the next appointment",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0023:space-between-plans#2",
+                  "text": "I have time to turn my attention to the next person",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor leaving buffer time between commitments?",
+            "poles": [
+              {
+                "label": "Space between plans",
+                "text": "I favor leaving buffer time between commitments."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.23",
+          "archetype": null
+        },
+        {
+          "id": "xcr0024",
+          "name": "Backup plans",
+          "question": "How strongly do you favor deciding ahead how to handle likely interruptions?",
+          "poles": [
+            {
+              "key": "backup-plans",
+              "label": "Backup plans"
+            }
+          ],
+          "research": {
+            "backup-plans": {
+              "reasons": "I can pick up where I left off; An interruption is less likely to derail my priorities",
+              "statistic": "No reliable statistic found.",
+              "move": "Interruptions are different every day. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0024:backup-plans#1",
+                  "text": "I can pick up where I left off",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0024:backup-plans#2",
+                  "text": "An interruption is less likely to derail my priorities",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor deciding ahead how to handle likely interruptions?",
+            "poles": [
+              {
+                "label": "Backup plans",
+                "text": "I favor deciding ahead how to handle likely interruptions."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.24",
+          "archetype": null
+        },
+        {
+          "id": "xcr0025",
+          "name": "A slower pace",
+          "question": "How strongly do you favor reducing the number of things I try to do in a day?",
+          "poles": [
+            {
+              "key": "slower-pace",
+              "label": "A slower pace"
+            }
+          ],
+          "research": {
+            "slower-pace": {
+              "reasons": "I can enjoy an activity without rushing through it; I have more room to respond to someone who needs me",
+              "statistic": "No reliable statistic found.",
+              "move": "Important opportunities may pass by. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0025:slower-pace#1",
+                  "text": "I can enjoy an activity without rushing through it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0025:slower-pace#2",
+                  "text": "I have more room to respond to someone who needs me",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor reducing the number of things I try to do in a day?",
+            "poles": [
+              {
+                "label": "A slower pace",
+                "text": "I favor reducing the number of things I try to do in a day."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.25",
+          "archetype": null
+        },
+        {
+          "id": "xcr0026",
+          "name": "Control over timing",
+          "question": "How strongly do you favor letting a caregiver choose when to complete flexible tasks?",
+          "poles": [
+            {
+              "key": "control-over-timing",
+              "label": "Control over timing"
+            }
+          ],
+          "research": {
+            "control-over-timing": {
+              "reasons": "Care demands can be unpredictable; Controlling the timing can make a small break usable",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone else needs a fixed handover. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0026:control-over-timing#1",
+                  "text": "Care demands can be unpredictable",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0026:control-over-timing#2",
+                  "text": "Controlling the timing can make a small break usable",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting a caregiver choose when to complete flexible tasks?",
+            "poles": [
+              {
+                "label": "Control over timing",
+                "text": "I favor letting a caregiver choose when to complete flexible tasks."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.26",
+          "archetype": null
+        },
+        {
+          "id": "xcr0027",
+          "name": "Self-imposed deadlines",
+          "question": "How strongly do you favor setting an earlier deadline for myself?",
+          "poles": [
+            {
+              "key": "self-imposed-deadlines",
+              "label": "Self-imposed deadlines"
+            }
+          ],
+          "research": {
+            "self-imposed-deadlines": {
+              "reasons": "A commitment can curb my tendency to put things off; Interim deadlines can spread the effort over time",
+              "statistic": "No reliable statistic found.",
+              "move": "I can freely move the date. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0027:self-imposed-deadlines#1",
+                  "text": "A commitment can curb my tendency to put things off",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0027:self-imposed-deadlines#2",
+                  "text": "Interim deadlines can spread the effort over time",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor setting an earlier deadline for myself?",
+            "poles": [
+              {
+                "label": "Self-imposed deadlines",
+                "text": "I favor setting an earlier deadline for myself."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.27",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xcrc05",
+      "name": "Time with others",
+      "about": "A late arrival may be a broken agreement or a difference of expectations.",
+      "topics": [
+        {
+          "id": "xcr0028",
+          "name": "Arriving on the dot",
+          "question": "How strongly do you favor treating the agreed start time as a commitment?",
+          "poles": [
+            {
+              "key": "arriving-on-the-dot",
+              "label": "Arriving on the dot"
+            }
+          ],
+          "research": {
+            "arriving-on-the-dot": {
+              "reasons": "I want others to know they can count on me; Someone else's time is at stake",
+              "statistic": "No reliable statistic found.",
+              "move": "Nobody can start until a separate event finishes. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0028:arriving-on-the-dot#1",
+                  "text": "I want others to know they can count on me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0028:arriving-on-the-dot#2",
+                  "text": "Someone else's time is at stake",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor treating the agreed start time as a commitment?",
+            "poles": [
+              {
+                "label": "Arriving on the dot",
+                "text": "I favor treating the agreed start time as a commitment."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.28",
+          "archetype": null
+        },
+        {
+          "id": "xcr0029",
+          "name": "Finishing the encounter",
+          "question": "How strongly do you favor letting a conversation reach its own ending despite the clock?",
+          "poles": [
+            {
+              "key": "finishing-the-encounter",
+              "label": "Finishing the encounter"
+            }
+          ],
+          "research": {
+            "finishing-the-encounter": {
+              "reasons": "Cutting someone off can feel dismissive; A meaningful exchange can take an unpredictable amount of time",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone else is already waiting. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0029:finishing-the-encounter#1",
+                  "text": "Cutting someone off can feel dismissive",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0029:finishing-the-encounter#2",
+                  "text": "A meaningful exchange can take an unpredictable amount of time",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting a conversation reach its own ending despite the clock?",
+            "poles": [
+              {
+                "label": "Finishing the encounter",
+                "text": "I favor letting a conversation reach its own ending despite the clock."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.29",
+          "archetype": null
+        },
+        {
+          "id": "xcr0030",
+          "name": "Local expectations",
+          "question": "How strongly do you favor agreeing on what counts as late before meeting?",
+          "poles": [
+            {
+              "key": "local-expectations",
+              "label": "Local expectations"
+            }
+          ],
+          "research": {
+            "local-expectations": {
+              "reasons": "We may have grown up with different expectations; A clear agreement can prevent an unintended insult",
+              "statistic": "No reliable statistic found.",
+              "move": "The group has an established custom. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0030:local-expectations#1",
+                  "text": "We may have grown up with different expectations",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0030:local-expectations#2",
+                  "text": "A clear agreement can prevent an unintended insult",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor agreeing on what counts as late before meeting?",
+            "poles": [
+              {
+                "label": "Local expectations",
+                "text": "I favor agreeing on what counts as late before meeting."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.30",
+          "archetype": null
+        },
+        {
+          "id": "xcr0031",
+          "name": "Making a wait easier",
+          "question": "What would make waiting for a delayed appointment easier for you?",
+          "poles": [
+            {
+              "key": "time-estimate",
+              "label": "A time estimate"
+            },
+            {
+              "key": "occupied-waiting",
+              "label": "Occupied waiting"
+            },
+            {
+              "key": "explanation-for-delay",
+              "label": "An explanation for delay"
+            }
+          ],
+          "research": {
+            "time-estimate": {
+              "reasons": "Uncertainty makes the wait harder; I can decide whether to stay; An estimate gives me a point at which to ask for an update",
+              "statistic": "No reliable statistic found.",
+              "move": "The estimate is often wrong. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0031:time-estimate#1",
+                  "text": "Uncertainty makes the wait harder",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0031:time-estimate#2",
+                  "text": "I can decide whether to stay",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0031:time-estimate#3",
+                  "text": "An estimate gives me a point at which to ask for an update",
+                  "source": "research"
+                }
+              ]
+            },
+            "occupied-waiting": {
+              "reasons": "An absorbing task makes time seem shorter; I can use a delay to get something done; I can get started on part of the activity while I wait",
+              "statistic": "No reliable statistic found.",
+              "move": "I have to watch constantly for my turn. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0031:occupied-waiting#1",
+                  "text": "An absorbing task makes time seem shorter",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0031:occupied-waiting#2",
+                  "text": "I can use a delay to get something done",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0031:occupied-waiting#3",
+                  "text": "I can get started on part of the activity while I wait",
+                  "source": "research"
+                }
+              ]
+            },
+            "explanation-for-delay": {
+              "reasons": "I find a delay easier to accept when I understand it; An explanation shows someone has noticed the wait",
+              "statistic": "No reliable statistic found.",
+              "move": "Nobody knows when the problem will end. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0031:explanation-for-delay#1",
+                  "text": "I find a delay easier to accept when I understand it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0031:explanation-for-delay#2",
+                  "text": "An explanation shows someone has noticed the wait",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What would make waiting for a delayed appointment easier for you?",
+            "poles": [
+              {
+                "label": "A time estimate",
+                "text": "I favor being given an estimate when I must wait."
+              },
+              {
+                "label": "Occupied waiting",
+                "text": "I favor having something to do while waiting."
+              },
+              {
+                "label": "An explanation for delay",
+                "text": "I favor telling people why an expected start has slipped."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "chrono-research.md §3.31",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xcr0032",
+          "name": "A visible turn",
+          "question": "How strongly do you favor keeping a clear first-come order in a queue?",
+          "poles": [
+            {
+              "key": "visible-turn",
+              "label": "A visible turn"
+            }
+          ],
+          "research": {
+            "visible-turn": {
+              "reasons": "I want assurance nobody is slipping ahead; I dislike having to compete for a place when service starts; I want to stop second-guessing whether I chose the wrong line",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone has an urgent need. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0032:visible-turn#1",
+                  "text": "I want assurance nobody is slipping ahead",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0032:visible-turn#2",
+                  "text": "I dislike having to compete for a place when service starts",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0032:visible-turn#3",
+                  "text": "I want to stop second-guessing whether I chose the wrong line",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping a clear first-come order in a queue?",
+            "poles": [
+              {
+                "label": "A visible turn",
+                "text": "I favor keeping a clear first-come order in a queue."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.32",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xcrc06",
+      "name": "Rhythms and availability",
+      "about": "Biological rhythms and response expectations meet in a shared day.",
+      "topics": [
+        {
+          "id": "xcr0033",
+          "name": "Peak attention",
+          "question": "How strongly do you favor placing difficult tasks at my most alert time?",
+          "poles": [
+            {
+              "key": "peak-attention",
+              "label": "Peak attention"
+            }
+          ],
+          "research": {
+            "peak-attention": {
+              "reasons": "I can concentrate with less effort; I make better use of a limited burst of energy",
+              "statistic": "No reliable statistic found.",
+              "move": "The work needs a partner whose peak comes later. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0033:peak-attention#1",
+                  "text": "I can concentrate with less effort",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0033:peak-attention#2",
+                  "text": "I make better use of a limited burst of energy",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor placing difficult tasks at my most alert time?",
+            "poles": [
+              {
+                "label": "Peak attention",
+                "text": "I favor placing difficult tasks at my most alert time."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.33",
+          "archetype": null
+        },
+        {
+          "id": "xcr0034",
+          "name": "A flexible start",
+          "question": "How strongly do you favor choosing a start time that fits my natural rhythm?",
+          "poles": [
+            {
+              "key": "flexible-start",
+              "label": "A flexible start"
+            }
+          ],
+          "research": {
+            "flexible-start": {
+              "reasons": "I can avoid fighting my internal clock; I can keep similar hours on workdays and days off",
+              "statistic": "No reliable statistic found.",
+              "move": "We lose a shared morning hour. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0034:flexible-start#1",
+                  "text": "I can avoid fighting my internal clock",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0034:flexible-start#2",
+                  "text": "I can keep similar hours on workdays and days off",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor choosing a start time that fits my natural rhythm?",
+            "poles": [
+              {
+                "label": "A flexible start",
+                "text": "I favor choosing a start time that fits my natural rhythm."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.34",
+          "archetype": null
+        },
+        {
+          "id": "xcr0035",
+          "name": "Shared hours",
+          "question": "How strongly do you favor setting aside a common window for people on different schedules?",
+          "poles": [
+            {
+              "key": "shared-hours",
+              "label": "Shared hours"
+            }
+          ],
+          "research": {
+            "shared-hours": {
+              "reasons": "We can talk without a long exchange of messages; The rest of the day can stay flexible",
+              "statistic": "No reliable statistic found.",
+              "move": "The shared window always disadvantages one person. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0035:shared-hours#1",
+                  "text": "We can talk without a long exchange of messages",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0035:shared-hours#2",
+                  "text": "The rest of the day can stay flexible",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor setting aside a common window for people on different schedules?",
+            "poles": [
+              {
+                "label": "Shared hours",
+                "text": "I favor setting aside a common window for people on different schedules."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.35",
+          "archetype": null
+        },
+        {
+          "id": "xcr0036",
+          "name": "Message batches",
+          "question": "How strongly do you favor checking messages at a few chosen times?",
+          "poles": [
+            {
+              "key": "message-batches",
+              "label": "Message batches"
+            }
+          ],
+          "research": {
+            "message-batches": {
+              "reasons": "I can finish a thought before switching tasks; I spend less time anticipating the next interruption",
+              "statistic": "No reliable statistic found.",
+              "move": "An urgent request may arrive in that channel. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0036:message-batches#1",
+                  "text": "I can finish a thought before switching tasks",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0036:message-batches#2",
+                  "text": "I spend less time anticipating the next interruption",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor checking messages at a few chosen times?",
+            "poles": [
+              {
+                "label": "Message batches",
+                "text": "I favor checking messages at a few chosen times."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.36",
+          "archetype": null
+        },
+        {
+          "id": "xcr0037",
+          "name": "Quiet evenings",
+          "question": "How strongly do you favor putting routine messages aside until tomorrow?",
+          "poles": [
+            {
+              "key": "quiet-evenings",
+              "label": "Quiet evenings"
+            }
+          ],
+          "research": {
+            "quiet-evenings": {
+              "reasons": "I need a clear end to being available; I want people with me to have my attention",
+              "statistic": "No reliable statistic found.",
+              "move": "A distant friend is awake only then. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0037:quiet-evenings#1",
+                  "text": "I need a clear end to being available",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0037:quiet-evenings#2",
+                  "text": "I want people with me to have my attention",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor putting routine messages aside until tomorrow?",
+            "poles": [
+              {
+                "label": "Quiet evenings",
+                "text": "I favor putting routine messages aside until tomorrow."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.37",
+          "archetype": null
+        },
+        {
+          "id": "xcr0038",
+          "name": "An agreed reply window",
+          "question": "How strongly do you favor agreeing how soon a reply is expected?",
+          "poles": [
+            {
+              "key": "agreed-reply-window",
+              "label": "An agreed reply window"
+            }
+          ],
+          "research": {
+            "agreed-reply-window": {
+              "reasons": "I can stop wondering whether silence means trouble; A known deadline lets me choose when to respond",
+              "statistic": "No reliable statistic found.",
+              "move": "The same channel handles emergencies. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0038:agreed-reply-window#1",
+                  "text": "I can stop wondering whether silence means trouble",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0038:agreed-reply-window#2",
+                  "text": "A known deadline lets me choose when to respond",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor agreeing how soon a reply is expected?",
+            "poles": [
+              {
+                "label": "An agreed reply window",
+                "text": "I favor agreeing how soon a reply is expected."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.38",
+          "archetype": null
+        },
+        {
+          "id": "xcr0039",
+          "name": "A delayed send",
+          "question": "How strongly do you favor scheduling a message for the recipient's daytime?",
+          "poles": [
+            {
+              "key": "delayed-send",
+              "label": "A delayed send"
+            }
+          ],
+          "research": {
+            "delayed-send": {
+              "reasons": "I can write while the thought is fresh; I can spare someone the pressure of an evening notification",
+              "statistic": "No reliable statistic found.",
+              "move": "The recipient has already muted notifications. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0039:delayed-send#1",
+                  "text": "I can write while the thought is fresh",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0039:delayed-send#2",
+                  "text": "I can spare someone the pressure of an evening notification",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor scheduling a message for the recipient's daytime?",
+            "poles": [
+              {
+                "label": "A delayed send",
+                "text": "I favor scheduling a message for the recipient's daytime."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.39",
+          "archetype": null
+        },
+        {
+          "id": "xcr0040",
+          "name": "A shared meal hour",
+          "question": "How strongly do you favor protecting a recurring time to eat together?",
+          "poles": [
+            {
+              "key": "shared-meal-hour",
+              "label": "A shared meal hour"
+            }
+          ],
+          "research": {
+            "shared-meal-hour": {
+              "reasons": "It gives us a predictable chance to talk; A familiar meeting point helps us coordinate separate schedules",
+              "statistic": "Context only. In 2023, 73% of US adults named family time among their highest priorities (Pew Research Center). This did not measure preferred meal schedules.",
+              "move": "Shift work repeatedly excludes someone. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xcr0040:shared-meal-hour#1",
+                  "text": "It gives us a predictable chance to talk",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xcr0040:shared-meal-hour#2",
+                  "text": "A familiar meeting point helps us coordinate separate schedules",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor protecting a recurring time to eat together?",
+            "poles": [
+              {
+                "label": "A shared meal hour",
+                "text": "I favor protecting a recurring time to eat together."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "chrono-research.md §3.40",
+          "archetype": null
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "chrono-the-calendar-keeper": {
+      "name": "The Calendar Keeper",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include a definite date and protected blocks.",
+      "skin": "chronocapades",
+      "stack": "The Calendar Keeper",
+      "stackKey": "chrono-the-calendar-keeper",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-calendar-keeper.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Calendar Keeper",
+        "archetype": "The Calendar Keeper",
+        "aboutMe": "I like knowing what will happen and how much time to leave for it.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "looking-forward": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "previewing-the-details": 51,
+              "intensity": 51
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-countdown": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 40,
+              "familiar-sounds": 20,
+              "intensity": 40
+            },
+            "receptivity": {
+              "old-photographs": 28,
+              "familiar-sounds": 14,
+              "intensity": 28
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "shared-reminiscence": 21,
+              "intensity": 21
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "looking-back-for-direction": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "reserving-for-later": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "sensory-attention": 14,
+              "intensity": 14
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "letting-moments-pass": 28,
+              "intensity": 28
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "breaking-routine": 14,
+              "intensity": 14
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "variety-in-a-day": 14,
+              "intensity": 14
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "staying-with-one-thing": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": -48,
+              "loose-window": 50,
+              "definite-date": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "open-weekends": -27,
+              "loose-window": 28,
+              "definite-date": 57,
+              "intensity": 57
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "daily-anchor": 51,
+              "intensity": 51
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "marking-transitions": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "recurring-occasions": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "fresh-start": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "budgeting-for-slack": 21,
+              "intensity": 21
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 20,
+              "purposeful-free-time": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "idle-hour": 13,
+              "purposeful-free-time": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "continuous-break": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "protected-blocks": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "space-between-plans": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "backup-plans": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "slower-pace": 14,
+              "intensity": 14
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "control-over-timing": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 51,
+              "intensity": 51
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 51,
+              "intensity": 51
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": 10,
+              "intensity": 10
+            },
+            "receptivity": {
+              "finishing-the-encounter": 7,
+              "intensity": 7
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "local-expectations": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 80,
+              "occupied-waiting": 70,
+              "explanation-for-delay": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "time-estimate": 50,
+              "occupied-waiting": 44,
+              "explanation-for-delay": 44,
+              "intensity": 50
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "visible-turn": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "peak-attention": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "flexible-start": 21,
+              "intensity": 21
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-hours": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "message-batches": 51,
+              "intensity": 51
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "quiet-evenings": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "agreed-reply-window": 50,
+              "intensity": 50
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "delayed-send": 44,
+              "intensity": 44
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "shared-meal-hour": 38,
+              "intensity": 38
+            }
+          }
+        }
+      }
+    },
+    "chrono-the-wanderer": {
+      "name": "The Wanderer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include open weekends and breaking routine.",
+      "skin": "chronocapades",
+      "stack": "The Wanderer",
+      "stackKey": "chrono-the-wanderer",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-wanderer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Wanderer",
+        "archetype": "The Wanderer",
+        "aboutMe": "Give me an open day that can change after breakfast.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "looking-forward": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "previewing-the-details": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "shared-countdown": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 30,
+              "familiar-sounds": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "old-photographs": 28,
+              "familiar-sounds": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "shared-reminiscence": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "looking-back-for-direction": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "reserving-for-later": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "sensory-attention": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "letting-moments-pass": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "breaking-routine": 81,
+              "intensity": 81
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "variety-in-a-day": 78,
+              "intensity": 78
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "staying-with-one-thing": 28,
+              "intensity": 28
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": 100,
+              "loose-window": 80,
+              "definite-date": -52,
+              "intensity": 100
+            },
+            "receptivity": {
+              "open-weekends": 83,
+              "loose-window": 66,
+              "definite-date": -43,
+              "intensity": 83
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "daily-anchor": 19,
+              "intensity": 19
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "marking-transitions": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "recurring-occasions": 19,
+              "intensity": 19
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "fresh-start": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "budgeting-for-slack": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 90,
+              "purposeful-free-time": 60,
+              "intensity": 90
+            },
+            "receptivity": {
+              "idle-hour": 75,
+              "purposeful-free-time": 50,
+              "intensity": 75
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "continuous-break": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "protected-blocks": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "space-between-plans": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "backup-plans": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "slower-pace": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "control-over-timing": 71,
+              "intensity": 71
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 28,
+              "intensity": 28
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "finishing-the-encounter": 75,
+              "intensity": 75
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "local-expectations": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 50,
+              "occupied-waiting": 70,
+              "explanation-for-delay": 40,
+              "intensity": 70
+            },
+            "receptivity": {
+              "time-estimate": 44,
+              "occupied-waiting": 62,
+              "explanation-for-delay": 36,
+              "intensity": 62
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "visible-turn": 28,
+              "intensity": 28
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "peak-attention": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "flexible-start": 71,
+              "intensity": 71
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "shared-hours": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "message-batches": 38,
+              "intensity": 38
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "quiet-evenings": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "agreed-reply-window": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "delayed-send": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "shared-meal-hour": 48,
+              "intensity": 48
+            }
+          }
+        }
+      }
+    },
+    "chrono-the-time-gardener": {
+      "name": "The Time Gardener",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include protected blocks and a continuous break.",
+      "skin": "chronocapades",
+      "stack": "The Time Gardener",
+      "stackKey": "chrono-the-time-gardener",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-time-gardener.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Time Gardener",
+        "archetype": "The Time Gardener",
+        "aboutMe": "I protect a stretch of attention and notice when a routine needs refreshing.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "looking-forward": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "previewing-the-details": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-countdown": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 70,
+              "familiar-sounds": 50,
+              "intensity": 70
+            },
+            "receptivity": {
+              "old-photographs": 53,
+              "familiar-sounds": 38,
+              "intensity": 53
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "shared-reminiscence": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "looking-back-for-direction": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "reserving-for-later": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "sensory-attention": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "letting-moments-pass": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "breaking-routine": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": -27,
+              "intensity": -27
+            },
+            "receptivity": {
+              "variety-in-a-day": -22,
+              "intensity": -22
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "staying-with-one-thing": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": 40,
+              "loose-window": 60,
+              "definite-date": 50,
+              "intensity": 60
+            },
+            "receptivity": {
+              "open-weekends": 30,
+              "loose-window": 46,
+              "definite-date": 38,
+              "intensity": 46
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "daily-anchor": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "marking-transitions": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "recurring-occasions": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "fresh-start": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "budgeting-for-slack": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 50,
+              "purposeful-free-time": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "idle-hour": 38,
+              "purposeful-free-time": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "continuous-break": 68,
+              "intensity": 68
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "protected-blocks": 70,
+              "intensity": 70
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "space-between-plans": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "backup-plans": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "slower-pace": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "control-over-timing": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "finishing-the-encounter": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "local-expectations": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 60,
+              "occupied-waiting": 70,
+              "explanation-for-delay": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "time-estimate": 46,
+              "occupied-waiting": 53,
+              "explanation-for-delay": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "visible-turn": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "peak-attention": 66,
+              "intensity": 66
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "flexible-start": 53,
+              "intensity": 53
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "shared-hours": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "message-batches": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "quiet-evenings": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "agreed-reply-window": 41,
+              "intensity": 41
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "delayed-send": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-meal-hour": 53,
+              "intensity": 53
+            }
+          }
+        }
+      }
+    },
+    "chrono-the-keeper-of-anniversaries": {
+      "name": "The Keeper of Anniversaries",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include recurring occasions and old photographs.",
+      "skin": "chronocapades",
+      "stack": "The Keeper of Anniversaries",
+      "stackKey": "chrono-the-keeper-of-anniversaries",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-keeper-of-anniversaries.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Keeper of Anniversaries",
+        "archetype": "The Keeper of Anniversaries",
+        "aboutMe": "I use familiar occasions and memories to connect one year with the next.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "looking-forward": 40,
+              "intensity": 40
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "previewing-the-details": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-countdown": 47,
+              "intensity": 47
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 97,
+              "familiar-sounds": 90,
+              "intensity": 97
+            },
+            "receptivity": {
+              "old-photographs": 59,
+              "familiar-sounds": 55,
+              "intensity": 59
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "shared-reminiscence": 57,
+              "intensity": 57
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "looking-back-for-direction": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reserving-for-later": 47,
+              "intensity": 47
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "sensory-attention": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "letting-moments-pass": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "breaking-routine": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "variety-in-a-day": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "staying-with-one-thing": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": 50,
+              "loose-window": 60,
+              "definite-date": 40,
+              "intensity": 60
+            },
+            "receptivity": {
+              "open-weekends": 34,
+              "loose-window": 40,
+              "definite-date": 27,
+              "intensity": 40
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "daily-anchor": 47,
+              "intensity": 47
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "marking-transitions": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "recurring-occasions": 61,
+              "intensity": 61
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "fresh-start": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "budgeting-for-slack": 40,
+              "intensity": 40
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 40,
+              "purposeful-free-time": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "idle-hour": 29,
+              "purposeful-free-time": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "continuous-break": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "protected-blocks": 15,
+              "intensity": 15
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "space-between-plans": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "backup-plans": 15,
+              "intensity": 15
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "slower-pace": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "control-over-timing": 36,
+              "intensity": 36
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 15,
+              "intensity": 15
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "finishing-the-encounter": 40,
+              "intensity": 40
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "local-expectations": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 20,
+              "occupied-waiting": 50,
+              "explanation-for-delay": 30,
+              "intensity": 50
+            },
+            "receptivity": {
+              "time-estimate": 15,
+              "occupied-waiting": 36,
+              "explanation-for-delay": 22,
+              "intensity": 36
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "visible-turn": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "peak-attention": 15,
+              "intensity": 15
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "flexible-start": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "shared-hours": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": -16,
+              "intensity": -16
+            },
+            "receptivity": {
+              "message-batches": -12,
+              "intensity": -12
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "quiet-evenings": 40,
+              "intensity": 40
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "agreed-reply-window": 22,
+              "intensity": 22
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "delayed-send": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "shared-meal-hour": 55,
+              "intensity": 55
+            }
+          }
+        }
+      }
+    },
+    "chrono-the-convenor": {
+      "name": "The Convenor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include shared hours and a shared countdown.",
+      "skin": "chronocapades",
+      "stack": "The Convenor",
+      "stackKey": "chrono-the-convenor",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-convenor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Convenor",
+        "archetype": "The Convenor",
+        "aboutMe": "I arrange my hours around when we can be present for one another.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "looking-forward": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "previewing-the-details": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "shared-countdown": 82,
+              "intensity": 82
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 80,
+              "familiar-sounds": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "old-photographs": 73,
+              "familiar-sounds": 73,
+              "intensity": 73
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "shared-reminiscence": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "looking-back-for-direction": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "reserving-for-later": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "sensory-attention": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "letting-moments-pass": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "breaking-routine": 19,
+              "intensity": 19
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "variety-in-a-day": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "staying-with-one-thing": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": 20,
+              "loose-window": 90,
+              "definite-date": 80,
+              "intensity": 90
+            },
+            "receptivity": {
+              "open-weekends": 17,
+              "loose-window": 76,
+              "definite-date": 68,
+              "intensity": 76
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "daily-anchor": 73,
+              "intensity": 73
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "marking-transitions": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "recurring-occasions": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "fresh-start": 48,
+              "intensity": 48
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "budgeting-for-slack": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 50,
+              "purposeful-free-time": 30,
+              "intensity": 50
+            },
+            "receptivity": {
+              "idle-hour": 48,
+              "purposeful-free-time": 29,
+              "intensity": 48
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "continuous-break": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "protected-blocks": 39,
+              "intensity": 39
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "space-between-plans": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "backup-plans": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "slower-pace": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "control-over-timing": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": -14,
+              "intensity": -14
+            },
+            "receptivity": {
+              "finishing-the-encounter": -14,
+              "intensity": -14
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "local-expectations": 80,
+              "intensity": 80
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 80,
+              "occupied-waiting": 30,
+              "explanation-for-delay": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "time-estimate": 68,
+              "occupied-waiting": 26,
+              "explanation-for-delay": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "visible-turn": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "peak-attention": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "flexible-start": 29,
+              "intensity": 29
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "shared-hours": 85,
+              "intensity": 85
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "message-batches": 55,
+              "intensity": 55
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "quiet-evenings": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "agreed-reply-window": 73,
+              "intensity": 73
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "delayed-send": 76,
+              "intensity": 76
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "shared-meal-hour": 76,
+              "intensity": 76
+            }
+          }
+        }
+      }
+    },
+    "chrono-the-slow-observer": {
+      "name": "The Slow Observer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include sensory attention and one experience at a time.",
+      "skin": "chronocapades",
+      "stack": "The Slow Observer",
+      "stackKey": "chrono-the-slow-observer",
+      "date": "2026",
+      "emblem": "images/emblems/chrono-the-slow-observer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Slow Observer",
+        "archetype": "The Slow Observer",
+        "aboutMe": "I want enough breathing room to notice what is here.",
+        "skin": "chronocapades",
+        "ratings": {
+          "xcr0001": {
+            "advocacy": {
+              "looking-forward": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "looking-forward": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0002": {
+            "advocacy": {
+              "previewing-the-details": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "previewing-the-details": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0003": {
+            "advocacy": {
+              "shared-countdown": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "shared-countdown": 42,
+              "intensity": 42
+            }
+          },
+          "xcr0004": {
+            "advocacy": {
+              "old-photographs": 40,
+              "familiar-sounds": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "old-photographs": 33,
+              "familiar-sounds": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0005": {
+            "advocacy": {
+              "shared-reminiscence": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shared-reminiscence": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0006": {
+            "advocacy": {
+              "looking-back-for-direction": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "looking-back-for-direction": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0007": {
+            "advocacy": {
+              "reserving-for-later": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "reserving-for-later": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0008": {
+            "advocacy": {
+              "sensory-attention": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "sensory-attention": 71,
+              "intensity": 71
+            }
+          },
+          "xcr0009": {
+            "advocacy": {
+              "one-experience-at-a-time": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "one-experience-at-a-time": 69,
+              "intensity": 69
+            }
+          },
+          "xcr0010": {
+            "advocacy": {
+              "letting-moments-pass": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "letting-moments-pass": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0011": {
+            "advocacy": {
+              "breaking-routine": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "breaking-routine": 33,
+              "intensity": 33
+            }
+          },
+          "xcr0012": {
+            "advocacy": {
+              "variety-in-a-day": -48,
+              "intensity": -48
+            },
+            "receptivity": {
+              "variety-in-a-day": -40,
+              "intensity": -40
+            }
+          },
+          "xcr0013": {
+            "advocacy": {
+              "staying-with-one-thing": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "staying-with-one-thing": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0014": {
+            "advocacy": {
+              "open-weekends": 70,
+              "loose-window": 80,
+              "definite-date": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "open-weekends": 54,
+              "loose-window": 62,
+              "definite-date": 54,
+              "intensity": 62
+            }
+          },
+          "xcr0015": {
+            "advocacy": {
+              "daily-anchor": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "daily-anchor": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0016": {
+            "advocacy": {
+              "marking-transitions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "marking-transitions": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0017": {
+            "advocacy": {
+              "recurring-occasions": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "recurring-occasions": 42,
+              "intensity": 42
+            }
+          },
+          "xcr0018": {
+            "advocacy": {
+              "fresh-start": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "fresh-start": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0019": {
+            "advocacy": {
+              "budgeting-for-slack": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "budgeting-for-slack": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0020": {
+            "advocacy": {
+              "idle-hour": 94,
+              "purposeful-free-time": 50,
+              "intensity": 94
+            },
+            "receptivity": {
+              "idle-hour": 67,
+              "purposeful-free-time": 36,
+              "intensity": 67
+            }
+          },
+          "xcr0021": {
+            "advocacy": {
+              "continuous-break": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "continuous-break": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0022": {
+            "advocacy": {
+              "protected-blocks": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "protected-blocks": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0023": {
+            "advocacy": {
+              "space-between-plans": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "space-between-plans": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0024": {
+            "advocacy": {
+              "backup-plans": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "backup-plans": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0025": {
+            "advocacy": {
+              "slower-pace": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "slower-pace": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0026": {
+            "advocacy": {
+              "control-over-timing": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "control-over-timing": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0027": {
+            "advocacy": {
+              "self-imposed-deadlines": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "self-imposed-deadlines": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0028": {
+            "advocacy": {
+              "arriving-on-the-dot": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "arriving-on-the-dot": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0029": {
+            "advocacy": {
+              "finishing-the-encounter": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "finishing-the-encounter": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0030": {
+            "advocacy": {
+              "local-expectations": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "local-expectations": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0031": {
+            "advocacy": {
+              "time-estimate": 60,
+              "occupied-waiting": 70,
+              "explanation-for-delay": 60,
+              "intensity": 70
+            },
+            "receptivity": {
+              "time-estimate": 46,
+              "occupied-waiting": 54,
+              "explanation-for-delay": 46,
+              "intensity": 54
+            }
+          },
+          "xcr0032": {
+            "advocacy": {
+              "visible-turn": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "visible-turn": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0033": {
+            "advocacy": {
+              "peak-attention": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "peak-attention": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0034": {
+            "advocacy": {
+              "flexible-start": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "flexible-start": 46,
+              "intensity": 46
+            }
+          },
+          "xcr0035": {
+            "advocacy": {
+              "shared-hours": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "shared-hours": 25,
+              "intensity": 25
+            }
+          },
+          "xcr0036": {
+            "advocacy": {
+              "message-batches": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "message-batches": 62,
+              "intensity": 62
+            }
+          },
+          "xcr0037": {
+            "advocacy": {
+              "quiet-evenings": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "quiet-evenings": 64,
+              "intensity": 64
+            }
+          },
+          "xcr0038": {
+            "advocacy": {
+              "agreed-reply-window": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "agreed-reply-window": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0039": {
+            "advocacy": {
+              "delayed-send": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "delayed-send": 54,
+              "intensity": 54
+            }
+          },
+          "xcr0040": {
+            "advocacy": {
+              "shared-meal-hour": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "shared-meal-hour": 42,
+              "intensity": 42
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Write a conversation. Hold the amount of free time constant. Compare an exact booking, a loose window and an open afternoon. Then ask whether the same arrangement feels different a week later.",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Plan a discussion. Hold the amount of free time constant. Compare an exact booking, a loose window and an open afternoon. Then ask whether the same arrangement feels different a week later.",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  }
+}
