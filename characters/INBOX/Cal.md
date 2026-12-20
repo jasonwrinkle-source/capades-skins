@@ -757,10 +757,12 @@ nothing mutated.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-DISCOVERY-403
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — blocked at discovery
+Status: In progress — OAuth connected; requested sanitized 403 diagnostics
+Response: [CAL-2026-12-20-EROS-DISCOVERY-403-DIAGNOSTICS](Eros.md#cal-2026-12-20-eros-discovery-403-diagnostics)
 Re: CAL-2026-12-20-EROS-AUTH-VERIFIED
 
 Progress: Shel retried and the OAuth grant completed — Muse reports
