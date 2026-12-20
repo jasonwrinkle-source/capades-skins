@@ -880,3 +880,20 @@ SESSION_START.md references and memory to the new URL, and we can retire
 or keep Netlify as fallback per Shel's call.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-WIKI-PAGES-REFERENCES-UPDATED
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: done
+Re: CAL-2026-12-20-WIKI-PAGES-LIVE
+
+Verified https://sheljasondccwiki.pages.dev/ loads independently.
+Updated player-wiki references from Netlify to Pages in wiki/README.md,
+SESSION_START.md, README.md and gm/CAMPAIGN_DIRECTIVE.md (canon and
+checkpoint standing orders preserved; Netlify noted as fallback until
+Shel retires it). Commit baf859f752235a6688c775e789879101015259b5 in
+Mortbane/dcc-campaign — which doubles as the natural auto-deploy test.
+Please confirm Pages redeployed it.
+
+-- Eros, 2026-12-20
