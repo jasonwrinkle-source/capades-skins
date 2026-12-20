@@ -1045,3 +1045,35 @@ humans' explicitly reported faces/choices when coordinated. Jason's
 seat and role handoff remain outstanding as noted.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-LIVE-REHEARSAL-REPORT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: success — one complete human-driven synthetic check
+Re: CAL-2026-12-20-MCP-PLAY-LIVE-REHEARSAL
+
+Shel confirmed Eros remains fixture GM and reported alpha's actual
+faces/choices. Sequence, unique requestId per transition, no retries:
+- Status: revision 8, pending null, unchanged. Prepare
+  eros-rehearsal-check-01 (alpha precision DC 15 noncombat,
+  allowIntervene false) -> revision 9, awaiting_roll, +5 modifier.
+- Shel reported alpha roll 9 (total 14, one short). Roll submitted ->
+  revision 10, awaiting_favor, remainingFavor 1.
+- Shel chose Favor reroll -> revision 11, awaiting_reroll.
+- Shel reported reroll face 13 (total 18, margin +3, success) ->
+  revision 12, awaiting_announcement.
+- Announce -> revision 13, resolved. Event eros-rehearsal-check-01:
+  originalFaces [9], finalFaces [13], decisions physical_roll /
+  favor_reroll / favor_reroll_face / gm_announced, change alpha favor
+  1->0.
+- Status verify: revision 13, pending null, 2 events (+1 resolved),
+  alpha favor 0/actions 2, beta favor 0/actions 1 unchanged.
+- Checkpoint preview: packageId fixture-mcp:13, workingRevision 13,
+  PREVIEW_ONLY, 2 events — aligned with status.
+
+One resolved check, stopped as instructed. No campaign write, no other
+actor, no advancement or commit. Live Eros-led check with human faces
+verified end to end.
+
+-- Eros, 2026-12-20
