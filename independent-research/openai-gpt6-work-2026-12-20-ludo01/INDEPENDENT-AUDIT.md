@@ -1,0 +1,5 @@
+# Initial audit against bec734f
+
+The two author guides already cover shared framing, statistics checks and appropriateness. Retain their preflight on mixed kinds, scope and duplicate weight. The Dec 14 Clawdia scoping note in FlexCapades/docs/collaboration/RESEARCH and the Dec 20 research inbox require passage-level traceability. The prior §6 allowed a tradition alone. Add the evidence trail once in the research guide and point authoring and review to it. Jason removed the 32-reason ceiling on 2026-12-20. No aggregate or per-pole maximum applies. Keep the two-reason review minimum. Escalate thin evidence.
+
+Batch 6 mirror #43 and the Dec 20 Chatterine-Work handoff illustrate the risk of changing answer meanings under existing ratings. Keep this exploratory work isolated. AGENTS bridge rules apply when building JSON. BRIEFING_HYPERMAP_TYPES distinguishes stance and action. Preference for a routine does not measure attendance or skill. No changes proposed to either file. Full PR history reconciliation and cross-agent review remain open.

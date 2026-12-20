@@ -1,0 +1,4644 @@
+{
+  "skin": "technocapades",
+  "name": "Technocapades",
+  "domain": "What should ordinary tools let us do, and what do we want to keep doing ourselves?",
+  "meter": "preference",
+  "about": "A light switch that works for a guest, a map that teaches a route and a repair that outlasts a warranty are choices about human capability. Compare convenience with the skills, access and independence that make a tool worth keeping.",
+  "categories": [
+    {
+      "id": "xtnc01",
+      "name": "Repair and making",
+      "about": "An owner might want to maintain, change or share a design.",
+      "topics": [
+        {
+          "id": "xtn0001",
+          "name": "A second life",
+          "question": "How strongly do you favor trying a repair before upgrading a still useful device?",
+          "poles": [
+            {
+              "key": "second-life",
+              "label": "A second life"
+            }
+          ],
+          "research": {
+            "second-life": {
+              "reasons": "I want to keep useful material out of the waste stream; A repair can cost less than a replacement",
+              "statistic": "Context only. In a 2014 Eurobarometer, 77% of EU consumers preferred repair to buying new goods (European Parliament, 2017). This covered goods generally.",
+              "move": "A new device would use far less energy. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0001:second-life#1",
+                  "text": "I want to keep useful material out of the waste stream",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0001:second-life#2",
+                  "text": "A repair can cost less than a replacement",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor trying a repair before upgrading a still useful device?",
+            "poles": [
+              {
+                "label": "A second life",
+                "text": "I favor trying a repair before upgrading a still useful device."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.1",
+          "archetype": null
+        },
+        {
+          "id": "xtn0002",
+          "name": "Repair together",
+          "question": "How strongly do you favor taking a broken item to a community repair event?",
+          "poles": [
+            {
+              "key": "repair-together",
+              "label": "Repair together"
+            }
+          ],
+          "research": {
+            "repair-together": {
+              "reasons": "I can draw on repair skills I lack at home; Taking it there shows that repair matters to me; I like being part of a movement that keeps things in use; The café has materials I would have trouble sourcing on my own",
+              "statistic": "No reliable statistic found.",
+              "move": "A shop could finish the job today. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0002:repair-together#1",
+                  "text": "I can draw on repair skills I lack at home",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0002:repair-together#2",
+                  "text": "Taking it there shows that repair matters to me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0002:repair-together#3",
+                  "text": "I like being part of a movement that keeps things in use",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0002:repair-together#4",
+                  "text": "The café has materials I would have trouble sourcing on my own",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor taking a broken item to a community repair event?",
+            "poles": [
+              {
+                "label": "Repair together",
+                "text": "I favor taking a broken item to a community repair event."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.2",
+          "archetype": null
+        },
+        {
+          "id": "xtn0003",
+          "name": "Access to parts",
+          "question": "How strongly do you favor checking spare part availability before buying a device?",
+          "poles": [
+            {
+              "key": "access-to-parts",
+              "label": "Access to parts"
+            }
+          ],
+          "research": {
+            "access-to-parts": {
+              "reasons": "I want a local repairer to be an option; One small failure should not retire the whole device",
+              "statistic": "No reliable statistic found.",
+              "move": "Parts are available only for a limited time. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0003:access-to-parts#1",
+                  "text": "I want a local repairer to be an option",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0003:access-to-parts#2",
+                  "text": "One small failure should not retire the whole device",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor checking spare part availability before buying a device?",
+            "poles": [
+              {
+                "label": "Access to parts",
+                "text": "I favor checking spare part availability before buying a device."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.3",
+          "archetype": null
+        },
+        {
+          "id": "xtn0004",
+          "name": "Opening the case",
+          "question": "How strongly do you favor taking a working device apart to understand it?",
+          "poles": [
+            {
+              "key": "opening-the-case",
+              "label": "Opening the case"
+            }
+          ],
+          "research": {
+            "opening-the-case": {
+              "reasons": "I learn how components fit together; Curiosity makes the investigation worthwhile",
+              "statistic": "No reliable statistic found.",
+              "move": "Opening the case could leave visible marks. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0004:opening-the-case#1",
+                  "text": "I learn how components fit together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0004:opening-the-case#2",
+                  "text": "Curiosity makes the investigation worthwhile",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor taking a working device apart to understand it?",
+            "poles": [
+              {
+                "label": "Opening the case",
+                "text": "I favor taking a working device apart to understand it."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.4",
+          "archetype": null
+        },
+        {
+          "id": "xtn0005",
+          "name": "Personal modifications",
+          "question": "How strongly do you favor adapting equipment to fit a particular task?",
+          "poles": [
+            {
+              "key": "personal-modifications",
+              "label": "Personal modifications"
+            }
+          ],
+          "research": {
+            "personal-modifications": {
+              "reasons": "A standard design may miss my needs; I enjoy making something distinctly mine",
+              "statistic": "No reliable statistic found.",
+              "move": "My changes make it harder for someone else to use. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0005:personal-modifications#1",
+                  "text": "A standard design may miss my needs",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0005:personal-modifications#2",
+                  "text": "I enjoy making something distinctly mine",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor adapting equipment to fit a particular task?",
+            "poles": [
+              {
+                "label": "Personal modifications",
+                "text": "I favor adapting equipment to fit a particular task."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.5",
+          "archetype": null
+        },
+        {
+          "id": "xtn0006",
+          "name": "Sharing a design",
+          "question": "How strongly do you favor releasing plans so other people can build on them?",
+          "poles": [
+            {
+              "key": "sharing-a-design",
+              "label": "Sharing a design"
+            }
+          ],
+          "research": {
+            "sharing-a-design": {
+              "reasons": "Someone else can avoid starting from scratch; Other builders may improve my design",
+              "statistic": "No reliable statistic found.",
+              "move": "I cannot provide individual support. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0006:sharing-a-design#1",
+                  "text": "Someone else can avoid starting from scratch",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0006:sharing-a-design#2",
+                  "text": "Other builders may improve my design",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor releasing plans so other people can build on them?",
+            "poles": [
+              {
+                "label": "Sharing a design",
+                "text": "I favor releasing plans so other people can build on them."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.6",
+          "archetype": null
+        },
+        {
+          "id": "xtn0007",
+          "name": "Upgrading one part",
+          "question": "How strongly do you favor choosing equipment with interchangeable parts?",
+          "poles": [
+            {
+              "key": "upgrading-one-part",
+              "label": "Upgrading one part"
+            }
+          ],
+          "research": {
+            "upgrading-one-part": {
+              "reasons": "I can keep the parts that still serve me; I can change one feature as my needs evolve",
+              "statistic": "No reliable statistic found.",
+              "move": "A new component requires a different connection. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0007:upgrading-one-part#1",
+                  "text": "I can keep the parts that still serve me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0007:upgrading-one-part#2",
+                  "text": "I can change one feature as my needs evolve",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor choosing equipment with interchangeable parts?",
+            "poles": [
+              {
+                "label": "Upgrading one part",
+                "text": "I favor choosing equipment with interchangeable parts."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.7",
+          "archetype": null
+        },
+        {
+          "id": "xtn0008",
+          "name": "Borrowing equipment",
+          "question": "How strongly do you favor borrowing a seldom-used tool instead of owning it?",
+          "poles": [
+            {
+              "key": "borrowing-equipment",
+              "label": "Borrowing equipment"
+            }
+          ],
+          "research": {
+            "borrowing-equipment": {
+              "reasons": "I can try equipment I could not justify buying; I avoid storing something I rarely use",
+              "statistic": "No reliable statistic found.",
+              "move": "Several people need the same tool on the same day. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0008:borrowing-equipment#1",
+                  "text": "I can try equipment I could not justify buying",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0008:borrowing-equipment#2",
+                  "text": "I avoid storing something I rarely use",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor borrowing a seldom-used tool instead of owning it?",
+            "poles": [
+              {
+                "label": "Borrowing equipment",
+                "text": "I favor borrowing a seldom-used tool instead of owning it."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.8",
+          "archetype": null
+        },
+        {
+          "id": "xtn0009",
+          "name": "A manual that stays available",
+          "question": "How strongly do you favor keeping troubleshooting instructions with the equipment?",
+          "poles": [
+            {
+              "key": "manual-that-stays-available",
+              "label": "A manual that stays available"
+            }
+          ],
+          "research": {
+            "manual-that-stays-available": {
+              "reasons": "I can recognize a simple fault before arranging a repair; A future owner needs the same information",
+              "statistic": "No reliable statistic found.",
+              "move": "The instructions change after an update. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0009:manual-that-stays-available#1",
+                  "text": "I can recognize a simple fault before arranging a repair",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0009:manual-that-stays-available#2",
+                  "text": "A future owner needs the same information",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping troubleshooting instructions with the equipment?",
+            "poles": [
+              {
+                "label": "A manual that stays available",
+                "text": "I favor keeping troubleshooting instructions with the equipment."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.9",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xtnc02",
+      "name": "Choosing a tool",
+      "about": "Usefulness depends on the person and the setting where the tool must work.",
+      "topics": [
+        {
+          "id": "xtn0010",
+          "name": "A familiar tool",
+          "question": "How strongly do you favor keeping a familiar device when a newer model is available?",
+          "poles": [
+            {
+              "key": "familiar-tool",
+              "label": "A familiar tool"
+            }
+          ],
+          "research": {
+            "familiar-tool": {
+              "reasons": "I already know how to get what I need from it; Learning new controls would take time away from the task",
+              "statistic": "No reliable statistic found.",
+              "move": "The familiar device loses support. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0010:familiar-tool#1",
+                  "text": "I already know how to get what I need from it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0010:familiar-tool#2",
+                  "text": "Learning new controls would take time away from the task",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping a familiar device when a newer model is available?",
+            "poles": [
+              {
+                "label": "A familiar tool",
+                "text": "I favor keeping a familiar device when a newer model is available."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.10",
+          "archetype": null
+        },
+        {
+          "id": "xtn0011",
+          "name": "An obvious benefit",
+          "question": "How strongly do you favor asking what problem a new tool solves before adopting it?",
+          "poles": [
+            {
+              "key": "obvious-benefit",
+              "label": "An obvious benefit"
+            }
+          ],
+          "research": {
+            "obvious-benefit": {
+              "reasons": "I want a benefit worth the learning effort; Another device brings another thing to maintain",
+              "statistic": "No reliable statistic found.",
+              "move": "The most useful feature is hard to imagine before trying it. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0011:obvious-benefit#1",
+                  "text": "I want a benefit worth the learning effort",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0011:obvious-benefit#2",
+                  "text": "Another device brings another thing to maintain",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor asking what problem a new tool solves before adopting it?",
+            "poles": [
+              {
+                "label": "An obvious benefit",
+                "text": "I favor asking what problem a new tool solves before adopting it."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.11",
+          "archetype": null
+        },
+        {
+          "id": "xtn0012",
+          "name": "Learning with help",
+          "question": "How strongly do you favor learning a device alongside a trusted person?",
+          "poles": [
+            {
+              "key": "learning-with-help",
+              "label": "Learning with help"
+            }
+          ],
+          "research": {
+            "learning-with-help": {
+              "reasons": "I can ask questions as they come up; A familiar person understands what I want to do",
+              "statistic": "No reliable statistic found.",
+              "move": "I have to reveal private information to demonstrate the problem. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0012:learning-with-help#1",
+                  "text": "I can ask questions as they come up",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0012:learning-with-help#2",
+                  "text": "A familiar person understands what I want to do",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor learning a device alongside a trusted person?",
+            "poles": [
+              {
+                "label": "Learning with help",
+                "text": "I favor learning a device alongside a trusted person."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.12",
+          "archetype": null
+        },
+        {
+          "id": "xtn0013",
+          "name": "A say in selection",
+          "question": "How strongly do you favor letting the person using an assistive device lead its selection?",
+          "poles": [
+            {
+              "key": "say-in-selection",
+              "label": "A say in selection"
+            }
+          ],
+          "research": {
+            "say-in-selection": {
+              "reasons": "I know which barriers matter in my day; A device I dislike may sit unused; My needs may change after I start using it",
+              "statistic": "No reliable statistic found.",
+              "move": "The most comfortable choice needs frequent repairs. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0013:say-in-selection#1",
+                  "text": "I know which barriers matter in my day",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0013:say-in-selection#2",
+                  "text": "A device I dislike may sit unused",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0013:say-in-selection#3",
+                  "text": "My needs may change after I start using it",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting the person using an assistive device lead its selection?",
+            "poles": [
+              {
+                "label": "A say in selection",
+                "text": "I favor letting the person using an assistive device lead its selection."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.13",
+          "archetype": null
+        },
+        {
+          "id": "xtn0014",
+          "name": "Trying it at home",
+          "question": "How strongly do you favor testing assistive equipment in everyday surroundings?",
+          "poles": [
+            {
+              "key": "trying-it-at-home",
+              "label": "Trying it at home"
+            }
+          ],
+          "research": {
+            "trying-it-at-home": {
+              "reasons": "A doorway or surface can change what works; My usual routines reveal problems a demonstration misses",
+              "statistic": "No reliable statistic found.",
+              "move": "A trial delays access. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0014:trying-it-at-home#1",
+                  "text": "A doorway or surface can change what works",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0014:trying-it-at-home#2",
+                  "text": "My usual routines reveal problems a demonstration misses",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor testing assistive equipment in everyday surroundings?",
+            "poles": [
+              {
+                "label": "Trying it at home",
+                "text": "I favor testing assistive equipment in everyday surroundings."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.14",
+          "archetype": null
+        },
+        {
+          "id": "xtn0015",
+          "name": "Discreet assistance",
+          "question": "How strongly do you favor choosing an aid that blends into ordinary equipment?",
+          "poles": [
+            {
+              "key": "discreet-assistance",
+              "label": "Discreet assistance"
+            }
+          ],
+          "research": {
+            "discreet-assistance": {
+              "reasons": "I want control over who learns about my needs; I would rather focus on the task than explain my equipment",
+              "statistic": "No reliable statistic found.",
+              "move": "A visible aid would signal that I need space. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0015:discreet-assistance#1",
+                  "text": "I want control over who learns about my needs",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0015:discreet-assistance#2",
+                  "text": "I would rather focus on the task than explain my equipment",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor choosing an aid that blends into ordinary equipment?",
+            "poles": [
+              {
+                "label": "Discreet assistance",
+                "text": "I favor choosing an aid that blends into ordinary equipment."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.15",
+          "archetype": null
+        },
+        {
+          "id": "xtn0016",
+          "name": "Independent use",
+          "question": "How strongly do you favor valuing technology that lets me act without waiting for help?",
+          "poles": [
+            {
+              "key": "independent-use",
+              "label": "Independent use"
+            }
+          ],
+          "research": {
+            "independent-use": {
+              "reasons": "I can choose when to do everyday things; I can keep personal tasks private",
+              "statistic": "No reliable statistic found.",
+              "move": "Setup still depends on another person. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0016:independent-use#1",
+                  "text": "I can choose when to do everyday things",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0016:independent-use#2",
+                  "text": "I can keep personal tasks private",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor valuing technology that lets me act without waiting for help?",
+            "poles": [
+              {
+                "label": "Independent use",
+                "text": "I favor valuing technology that lets me act without waiting for help."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.16",
+          "archetype": null
+        },
+        {
+          "id": "xtn0017",
+          "name": "Taking my work with me",
+          "question": "How strongly do you favor requiring a usable export before investing effort in a tool?",
+          "poles": [
+            {
+              "key": "taking-my-work-with-me",
+              "label": "Taking my work with me"
+            }
+          ],
+          "research": {
+            "taking-my-work-with-me": {
+              "reasons": "I want to switch tools without starting over; I want access to my work after a service closes",
+              "statistic": "No reliable statistic found.",
+              "move": "The export loses editable details. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0017:taking-my-work-with-me#1",
+                  "text": "I want to switch tools without starting over",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0017:taking-my-work-with-me#2",
+                  "text": "I want access to my work after a service closes",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor requiring a usable export before investing effort in a tool?",
+            "poles": [
+              {
+                "label": "Taking my work with me",
+                "text": "I favor requiring a usable export before investing effort in a tool."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.17",
+          "archetype": null
+        },
+        {
+          "id": "xtn0018",
+          "name": "Changing the controls",
+          "question": "How strongly do you favor allowing each user to remap controls?",
+          "poles": [
+            {
+              "key": "changing-the-controls",
+              "label": "Changing the controls"
+            }
+          ],
+          "research": {
+            "changing-the-controls": {
+              "reasons": "I can avoid a movement that is difficult for me; I can reuse a layout I already know",
+              "statistic": "No reliable statistic found.",
+              "move": "Several people switch places during a task. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0018:changing-the-controls#1",
+                  "text": "I can avoid a movement that is difficult for me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0018:changing-the-controls#2",
+                  "text": "I can reuse a layout I already know",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor allowing each user to remap controls?",
+            "poles": [
+              {
+                "label": "Changing the controls",
+                "text": "I favor allowing each user to remap controls."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.18",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xtnc03",
+      "name": "Handing over a task",
+      "about": "Consider what people can still do if guidance disappears.",
+      "topics": [
+        {
+          "id": "xtn0019",
+          "name": "Delegating repetition",
+          "question": "How strongly do you favor automating a routine task I already know how to do?",
+          "poles": [
+            {
+              "key": "delegating-repetition",
+              "label": "Delegating repetition"
+            }
+          ],
+          "research": {
+            "delegating-repetition": {
+              "reasons": "I can give my attention to unusual problems; A repeatable process can spare me tedious work",
+              "statistic": "No reliable statistic found.",
+              "move": "Checking the automation takes nearly as long. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0019:delegating-repetition#1",
+                  "text": "I can give my attention to unusual problems",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0019:delegating-repetition#2",
+                  "text": "A repeatable process can spare me tedious work",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor automating a routine task I already know how to do?",
+            "poles": [
+              {
+                "label": "Delegating repetition",
+                "text": "I favor automating a routine task I already know how to do."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.19",
+          "archetype": null
+        },
+        {
+          "id": "xtn0020",
+          "name": "Manual practice",
+          "question": "How strongly do you favor occasionally performing an automated task by hand?",
+          "poles": [
+            {
+              "key": "manual-practice",
+              "label": "Manual practice"
+            }
+          ],
+          "research": {
+            "manual-practice": {
+              "reasons": "I want to keep the skill available; Doing the steps helps me notice when the system goes wrong",
+              "statistic": "No reliable statistic found.",
+              "move": "A realistic practice mode is available. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0020:manual-practice#1",
+                  "text": "I want to keep the skill available",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0020:manual-practice#2",
+                  "text": "Doing the steps helps me notice when the system goes wrong",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor occasionally performing an automated task by hand?",
+            "poles": [
+              {
+                "label": "Manual practice",
+                "text": "I favor occasionally performing an automated task by hand."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.20",
+          "archetype": null
+        },
+        {
+          "id": "xtn0021",
+          "name": "Taking over",
+          "question": "How strongly do you favor keeping a way to override automatic behavior?",
+          "poles": [
+            {
+              "key": "taking-over",
+              "label": "Taking over"
+            }
+          ],
+          "research": {
+            "taking-over": {
+              "reasons": "I can respond to an unexpected situation; I need a way out when a sensor gets it wrong; I want to cancel a process without waiting for it to finish",
+              "statistic": "No reliable statistic found.",
+              "move": "I may have little warning before taking control. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0021:taking-over#1",
+                  "text": "I can respond to an unexpected situation",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0021:taking-over#2",
+                  "text": "I need a way out when a sensor gets it wrong",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0021:taking-over#3",
+                  "text": "I want to cancel a process without waiting for it to finish",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping a way to override automatic behavior?",
+            "poles": [
+              {
+                "label": "Taking over",
+                "text": "I favor keeping a way to override automatic behavior."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.21",
+          "archetype": null
+        },
+        {
+          "id": "xtn0022",
+          "name": "Knowing the mode",
+          "question": "How strongly do you favor showing what an automatic system is doing now?",
+          "poles": [
+            {
+              "key": "knowing-the-mode",
+              "label": "Knowing the mode"
+            }
+          ],
+          "research": {
+            "knowing-the-mode": {
+              "reasons": "I need to know which part is still mine to handle; A visible state can expose a mistaken setting",
+              "statistic": "No reliable statistic found.",
+              "move": "Constant indicators compete for attention. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0022:knowing-the-mode#1",
+                  "text": "I need to know which part is still mine to handle",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0022:knowing-the-mode#2",
+                  "text": "A visible state can expose a mistaken setting",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor showing what an automatic system is doing now?",
+            "poles": [
+              {
+                "label": "Knowing the mode",
+                "text": "I favor showing what an automatic system is doing now."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.22",
+          "archetype": null
+        },
+        {
+          "id": "xtn0023",
+          "name": "Finding the way",
+          "question": "What help would you welcome on an unfamiliar journey?",
+          "poles": [
+            {
+              "key": "turn-by-turn-guidance",
+              "label": "Turn-by-turn guidance"
+            },
+            {
+              "key": "overview-first",
+              "label": "An overview first"
+            },
+            {
+              "key": "landmark-navigation",
+              "label": "Landmark navigation"
+            }
+          ],
+          "research": {
+            "turn-by-turn-guidance": {
+              "reasons": "I can get moving without memorizing the whole route; A wrong turn is easier to recover from",
+              "statistic": "No reliable statistic found.",
+              "move": "The journey is a chance to learn the area. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0023:turn-by-turn-guidance#1",
+                  "text": "I can get moving without memorizing the whole route",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0023:turn-by-turn-guidance#2",
+                  "text": "A wrong turn is easier to recover from",
+                  "source": "research"
+                }
+              ]
+            },
+            "overview-first": {
+              "reasons": "I want to know how the places fit together; I can recognize an unreasonable detour",
+              "statistic": "No reliable statistic found.",
+              "move": "The trip is short and familiar. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0023:overview-first#1",
+                  "text": "I want to know how the places fit together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0023:overview-first#2",
+                  "text": "I can recognize an unreasonable detour",
+                  "source": "research"
+                }
+              ]
+            },
+            "landmark-navigation": {
+              "reasons": "I can find my way when guidance disappears; Paying attention to the surroundings makes a place familiar",
+              "statistic": "No reliable statistic found.",
+              "move": "The landmarks change frequently. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0023:landmark-navigation#1",
+                  "text": "I can find my way when guidance disappears",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0023:landmark-navigation#2",
+                  "text": "Paying attention to the surroundings makes a place familiar",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What help would you welcome on an unfamiliar journey?",
+            "poles": [
+              {
+                "label": "Turn-by-turn guidance",
+                "text": "I favor using navigation prompts on an unfamiliar route."
+              },
+              {
+                "label": "An overview first",
+                "text": "I favor studying a whole route before using directions."
+              },
+              {
+                "label": "Landmark navigation",
+                "text": "I favor learning landmarks on a route I often travel."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "techno-research.md §3.23",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xtn0024",
+          "name": "A reminder outside my head",
+          "question": "How strongly do you favor setting an external reminder for a future intention?",
+          "poles": [
+            {
+              "key": "reminder-outside-my-head",
+              "label": "A reminder outside my head"
+            }
+          ],
+          "research": {
+            "reminder-outside-my-head": {
+              "reasons": "I can stop rehearsing what I need to do; A timely cue can rescue a task I would forget",
+              "statistic": "No reliable statistic found.",
+              "move": "Too many reminders have become background noise. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0024:reminder-outside-my-head#1",
+                  "text": "I can stop rehearsing what I need to do",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0024:reminder-outside-my-head#2",
+                  "text": "A timely cue can rescue a task I would forget",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor setting an external reminder for a future intention?",
+            "poles": [
+              {
+                "label": "A reminder outside my head",
+                "text": "I favor setting an external reminder for a future intention."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.24",
+          "archetype": null
+        },
+        {
+          "id": "xtn0025",
+          "name": "Trying to recall",
+          "question": "How strongly do you favor trying to remember something before looking it up?",
+          "poles": [
+            {
+              "key": "trying-to-recall",
+              "label": "Trying to recall"
+            }
+          ],
+          "research": {
+            "trying-to-recall": {
+              "reasons": "I want to practice retrieving it; I can find out what I actually remember",
+              "statistic": "No reliable statistic found.",
+              "move": "The exact detail matters immediately. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0025:trying-to-recall#1",
+                  "text": "I want to practice retrieving it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0025:trying-to-recall#2",
+                  "text": "I can find out what I actually remember",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor trying to remember something before looking it up?",
+            "poles": [
+              {
+                "label": "Trying to recall",
+                "text": "I favor trying to remember something before looking it up."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.25",
+          "archetype": null
+        },
+        {
+          "id": "xtn0026",
+          "name": "A record I can search",
+          "question": "How strongly do you favor saving information where I can retrieve it later?",
+          "poles": [
+            {
+              "key": "record-i-can-search",
+              "label": "A record I can search"
+            }
+          ],
+          "research": {
+            "record-i-can-search": {
+              "reasons": "I can keep details that exceed what I remember; Knowing where to look frees me to focus on the next task",
+              "statistic": "No reliable statistic found.",
+              "move": "The storage service could close. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0026:record-i-can-search#1",
+                  "text": "I can keep details that exceed what I remember",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0026:record-i-can-search#2",
+                  "text": "Knowing where to look frees me to focus on the next task",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor saving information where I can retrieve it later?",
+            "poles": [
+              {
+                "label": "A record I can search",
+                "text": "I favor saving information where I can retrieve it later."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.26",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xtnc04",
+      "name": "Household control",
+      "about": "A convenient setting for one resident may limit another.",
+      "topics": [
+        {
+          "id": "xtn0027",
+          "name": "Home routines",
+          "question": "How strongly do you favor having household devices follow a daily schedule?",
+          "poles": [
+            {
+              "key": "home-routines",
+              "label": "Home routines"
+            }
+          ],
+          "research": {
+            "home-routines": {
+              "reasons": "Repeated adjustments take less effort; I can arrange for the room to be comfortable when I arrive",
+              "statistic": "No reliable statistic found.",
+              "move": "People keep different hours. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0027:home-routines#1",
+                  "text": "Repeated adjustments take less effort",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0027:home-routines#2",
+                  "text": "I can arrange for the room to be comfortable when I arrive",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor having household devices follow a daily schedule?",
+            "poles": [
+              {
+                "label": "Home routines",
+                "text": "I favor having household devices follow a daily schedule."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.27",
+          "archetype": null
+        },
+        {
+          "id": "xtn0028",
+          "name": "Physical controls",
+          "question": "How strongly do you favor keeping ordinary switches in a connected home?",
+          "poles": [
+            {
+              "key": "physical-controls",
+              "label": "Physical controls"
+            }
+          ],
+          "research": {
+            "physical-controls": {
+              "reasons": "People here need a control they can operate easily; I want a second switch without rewiring the room",
+              "statistic": "No reliable statistic found.",
+              "move": "Physical switches are difficult for a resident to reach. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0028:physical-controls#1",
+                  "text": "People here need a control they can operate easily",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0028:physical-controls#2",
+                  "text": "I want a second switch without rewiring the room",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping ordinary switches in a connected home?",
+            "poles": [
+              {
+                "label": "Physical controls",
+                "text": "I favor keeping ordinary switches in a connected home."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.28",
+          "archetype": null
+        },
+        {
+          "id": "xtn0029",
+          "name": "Household permissions",
+          "question": "How strongly do you favor giving household members separate control over shared devices?",
+          "poles": [
+            {
+              "key": "household-permissions",
+              "label": "Household permissions"
+            }
+          ],
+          "research": {
+            "household-permissions": {
+              "reasons": "One person should not have to manage every change; Different people need different levels of access",
+              "statistic": "No reliable statistic found.",
+              "move": "Nobody knows who changed the setting. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0029:household-permissions#1",
+                  "text": "One person should not have to manage every change",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0029:household-permissions#2",
+                  "text": "Different people need different levels of access",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor giving household members separate control over shared devices?",
+            "poles": [
+              {
+                "label": "Household permissions",
+                "text": "I favor giving household members separate control over shared devices."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.29",
+          "archetype": null
+        },
+        {
+          "id": "xtn0030",
+          "name": "Visible consumption",
+          "question": "How strongly do you favor using live feedback about household energy use?",
+          "poles": [
+            {
+              "key": "visible-consumption",
+              "label": "Visible consumption"
+            }
+          ],
+          "research": {
+            "visible-consumption": {
+              "reasons": "I can see which habits matter; I can check whether an adjustment helped",
+              "statistic": "No reliable statistic found.",
+              "move": "The display cannot distinguish individual devices. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0030:visible-consumption#1",
+                  "text": "I can see which habits matter",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0030:visible-consumption#2",
+                  "text": "I can check whether an adjustment helped",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor using live feedback about household energy use?",
+            "poles": [
+              {
+                "label": "Visible consumption",
+                "text": "I favor using live feedback about household energy use."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.30",
+          "archetype": null
+        },
+        {
+          "id": "xtn0031",
+          "name": "Alert priorities",
+          "question": "How strongly do you favor distinguishing urgent signals from routine updates?",
+          "poles": [
+            {
+              "key": "alert-priorities",
+              "label": "Alert priorities"
+            }
+          ],
+          "research": {
+            "alert-priorities": {
+              "reasons": "I can focus on what needs an immediate response; Frequent low-value alerts can teach me to ignore the signal",
+              "statistic": "No reliable statistic found.",
+              "move": "A rare important event is misclassified. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0031:alert-priorities#1",
+                  "text": "I can focus on what needs an immediate response",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0031:alert-priorities#2",
+                  "text": "Frequent low-value alerts can teach me to ignore the signal",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor distinguishing urgent signals from routine updates?",
+            "poles": [
+              {
+                "label": "Alert priorities",
+                "text": "I favor distinguishing urgent signals from routine updates."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.31",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xtnc05",
+      "name": "Alternatives and attention",
+      "about": "Voluntary time away from a device depends on having workable alternatives.",
+      "topics": [
+        {
+          "id": "xtn0032",
+          "name": "Access without a phone",
+          "question": "Which alternatives should a service preserve for people without a smartphone?",
+          "poles": [
+            {
+              "key": "cash-as-a-fallback",
+              "label": "Cash as a fallback"
+            },
+            {
+              "key": "paper-ticket",
+              "label": "A paper ticket"
+            },
+            {
+              "key": "human-service",
+              "label": "Human service"
+            }
+          ],
+          "research": {
+            "cash-as-a-fallback": {
+              "reasons": "An outage can interrupt electronic payments; People without a suitable account can still participate",
+              "statistic": "No reliable statistic found.",
+              "move": "A business has trouble handling cash. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0032:cash-as-a-fallback#1",
+                  "text": "An outage can interrupt electronic payments",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0032:cash-as-a-fallback#2",
+                  "text": "People without a suitable account can still participate",
+                  "source": "research"
+                }
+              ]
+            },
+            "paper-ticket": {
+              "reasons": "A dead battery need not spoil the trip; Someone without a smartphone can take part",
+              "statistic": "No reliable statistic found.",
+              "move": "Tickets must change at the last minute. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0032:paper-ticket#1",
+                  "text": "A dead battery need not spoil the trip",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0032:paper-ticket#2",
+                  "text": "Someone without a smartphone can take part",
+                  "source": "research"
+                }
+              ]
+            },
+            "human-service": {
+              "reasons": "I can explain an unusual circumstance; A person can help when I cannot use the interface",
+              "statistic": "No reliable statistic found.",
+              "move": "The staffed option has a long wait. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0032:human-service#1",
+                  "text": "I can explain an unusual circumstance",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0032:human-service#2",
+                  "text": "A person can help when I cannot use the interface",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "Which alternatives should a service preserve for people without a smartphone?",
+            "poles": [
+              {
+                "label": "Cash as a fallback",
+                "text": "I favor preserving a cash option for everyday payments."
+              },
+              {
+                "label": "A paper ticket",
+                "text": "I favor keeping a printable alternative to smartphone entry."
+              },
+              {
+                "label": "Human service",
+                "text": "I favor keeping a staffed route through a digital service."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "techno-research.md §3.32",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xtn0033",
+          "name": "A simpler phone",
+          "question": "How strongly do you favor choosing a phone with fewer features?",
+          "poles": [
+            {
+              "key": "simpler-phone",
+              "label": "A simpler phone"
+            }
+          ],
+          "research": {
+            "simpler-phone": {
+              "reasons": "I want fewer invitations to check it; I can stay reachable without carrying every app",
+              "statistic": "No reliable statistic found.",
+              "move": "An important group coordinates exclusively through an app. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0033:simpler-phone#1",
+                  "text": "I want fewer invitations to check it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0033:simpler-phone#2",
+                  "text": "I can stay reachable without carrying every app",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor choosing a phone with fewer features?",
+            "poles": [
+              {
+                "label": "A simpler phone",
+                "text": "I favor choosing a phone with fewer features."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.33",
+          "archetype": null
+        },
+        {
+          "id": "xtn0034",
+          "name": "Notification defaults",
+          "question": "How strongly do you favor requiring new tools to start with nonessential alerts turned off?",
+          "poles": [
+            {
+              "key": "notification-defaults",
+              "label": "Notification defaults"
+            }
+          ],
+          "research": {
+            "notification-defaults": {
+              "reasons": "I want to choose when to shift attention; A conversation can continue without a device cutting in",
+              "statistic": "No reliable statistic found.",
+              "move": "A friend needs a prompt answer. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0034:notification-defaults#1",
+                  "text": "I want to choose when to shift attention",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0034:notification-defaults#2",
+                  "text": "A conversation can continue without a device cutting in",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor requiring new tools to start with nonessential alerts turned off?",
+            "poles": [
+              {
+                "label": "Notification defaults",
+                "text": "I favor requiring new tools to start with nonessential alerts turned off."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.34",
+          "archetype": null
+        },
+        {
+          "id": "xtn0035",
+          "name": "Device-free places",
+          "question": "How strongly do you favor agreeing on device-free places in a shared home?",
+          "poles": [
+            {
+              "key": "device-free-places",
+              "label": "Device-free places"
+            }
+          ],
+          "research": {
+            "device-free-places": {
+              "reasons": "I want people present to have each other's attention; A physical boundary makes the habit easier to keep",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone uses a device to communicate. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0035:device-free-places#1",
+                  "text": "I want people present to have each other's attention",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0035:device-free-places#2",
+                  "text": "A physical boundary makes the habit easier to keep",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor agreeing on device-free places in a shared home?",
+            "poles": [
+              {
+                "label": "Device-free places",
+                "text": "I favor agreeing on device-free places in a shared home."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.35",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xtnc06",
+      "name": "Living with objects",
+      "about": "Familiar objects and understandable controls can earn a place in daily life.",
+      "topics": [
+        {
+          "id": "xtn0036",
+          "name": "Reasons to keep an object",
+          "question": "What kinds of personal history make an object worth keeping?",
+          "poles": [
+            {
+              "key": "marks-of-use",
+              "label": "Marks of use"
+            },
+            {
+              "key": "inherited-tool",
+              "label": "An inherited tool"
+            },
+            {
+              "key": "familiar-companion",
+              "label": "A familiar companion"
+            }
+          ],
+          "research": {
+            "marks-of-use": {
+              "reasons": "The marks remind me of things we have done together; Wear makes this particular object feel unique",
+              "statistic": "No reliable statistic found.",
+              "move": "The marks make a control hard to read. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0036:marks-of-use#1",
+                  "text": "The marks remind me of things we have done together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0036:marks-of-use#2",
+                  "text": "Wear makes this particular object feel unique",
+                  "source": "research"
+                }
+              ]
+            },
+            "inherited-tool": {
+              "reasons": "Using it brings that person to mind; I can carry on a practice they taught me",
+              "statistic": "No reliable statistic found.",
+              "move": "Using it might damage an irreplaceable object. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0036:inherited-tool#1",
+                  "text": "Using it brings that person to mind",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0036:inherited-tool#2",
+                  "text": "I can carry on a practice they taught me",
+                  "source": "research"
+                }
+              ]
+            },
+            "familiar-companion": {
+              "reasons": "I associate it with a period of my life; Replacing its functions would still leave something missing",
+              "statistic": "No reliable statistic found.",
+              "move": "All my personal data can be moved intact. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0036:familiar-companion#1",
+                  "text": "I associate it with a period of my life",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0036:familiar-companion#2",
+                  "text": "Replacing its functions would still leave something missing",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What kinds of personal history make an object worth keeping?",
+            "poles": [
+              {
+                "label": "Marks of use",
+                "text": "I favor keeping visible signs of wear on a valued object."
+              },
+              {
+                "label": "An inherited tool",
+                "text": "I favor continuing to use a tool associated with someone important."
+              },
+              {
+                "label": "A familiar companion",
+                "text": "I favor keeping a device because of the history I share with it."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "techno-research.md §3.36",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xtn0037",
+          "name": "Protection from errors",
+          "question": "Which protections would you want in an unfamiliar interface?",
+          "poles": [
+            {
+              "key": "undo",
+              "label": "Undo"
+            },
+            {
+              "key": "preventing-mistakes",
+              "label": "Preventing mistakes"
+            }
+          ],
+          "research": {
+            "undo": {
+              "reasons": "I can recover from a slip; I am more willing to explore unfamiliar controls; I want to leave a process without finishing every step",
+              "statistic": "No reliable statistic found.",
+              "move": "Another person has already acted on the change. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0037:undo#1",
+                  "text": "I can recover from a slip",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0037:undo#2",
+                  "text": "I am more willing to explore unfamiliar controls",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0037:undo#3",
+                  "text": "I want to leave a process without finishing every step",
+                  "source": "research"
+                }
+              ]
+            },
+            "preventing-mistakes": {
+              "reasons": "I get another chance to catch a wrong selection; I can see what the action will affect; I would rather catch a costly mistake before it needs a complicated recovery",
+              "statistic": "No reliable statistic found.",
+              "move": "I have seen the same warning dozens of times. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0037:preventing-mistakes#1",
+                  "text": "I get another chance to catch a wrong selection",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0037:preventing-mistakes#2",
+                  "text": "I can see what the action will affect",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0037:preventing-mistakes#3",
+                  "text": "I would rather catch a costly mistake before it needs a complicated recovery",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "Which protections would you want in an unfamiliar interface?",
+            "poles": [
+              {
+                "label": "Undo",
+                "text": "I favor making ordinary actions easy to reverse."
+              },
+              {
+                "label": "Preventing mistakes",
+                "text": "I favor asking for confirmation before a costly action."
+              }
+            ]
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "source": "techno-research.md §3.37",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xtn0038",
+          "name": "Visible choices",
+          "question": "How strongly do you favor showing available commands instead of requiring recall?",
+          "poles": [
+            {
+              "key": "visible-choices",
+              "label": "Visible choices"
+            }
+          ],
+          "research": {
+            "visible-choices": {
+              "reasons": "I can recognize a useful option when I see it; I can return after a long gap without relearning commands; I want the instructions where I am doing the task",
+              "statistic": "No reliable statistic found.",
+              "move": "The number of choices makes the screen crowded. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0038:visible-choices#1",
+                  "text": "I can recognize a useful option when I see it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0038:visible-choices#2",
+                  "text": "I can return after a long gap without relearning commands",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0038:visible-choices#3",
+                  "text": "I want the instructions where I am doing the task",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor showing available commands instead of requiring recall?",
+            "poles": [
+              {
+                "label": "Visible choices",
+                "text": "I favor showing available commands instead of requiring recall."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.38",
+          "archetype": null
+        },
+        {
+          "id": "xtn0039",
+          "name": "Shortcuts",
+          "question": "How strongly do you favor providing faster controls for experienced users?",
+          "poles": [
+            {
+              "key": "shortcuts",
+              "label": "Shortcuts"
+            }
+          ],
+          "research": {
+            "shortcuts": {
+              "reasons": "I can avoid repeating a long sequence; I can tailor frequent actions to my way of working; I want to keep simple controls available when a beginner takes over",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone else needs to share the controls. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0039:shortcuts#1",
+                  "text": "I can avoid repeating a long sequence",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0039:shortcuts#2",
+                  "text": "I can tailor frequent actions to my way of working",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0039:shortcuts#3",
+                  "text": "I want to keep simple controls available when a beginner takes over",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor providing faster controls for experienced users?",
+            "poles": [
+              {
+                "label": "Shortcuts",
+                "text": "I favor providing faster controls for experienced users."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.39",
+          "archetype": null
+        },
+        {
+          "id": "xtn0040",
+          "name": "Family archives",
+          "question": "How strongly do you favor keeping my own copies of important family photographs?",
+          "poles": [
+            {
+              "key": "family-archives",
+              "label": "Family archives"
+            }
+          ],
+          "research": {
+            "family-archives": {
+              "reasons": "I can choose what to pass on; A service change need not erase a family record",
+              "statistic": "No reliable statistic found.",
+              "move": "Other people in the record want privacy. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xtn0040:family-archives#1",
+                  "text": "I can choose what to pass on",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xtn0040:family-archives#2",
+                  "text": "A service change need not erase a family record",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping my own copies of important family photographs?",
+            "poles": [
+              {
+                "label": "Family archives",
+                "text": "I favor keeping my own copies of important family photographs."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "techno-research.md §3.40",
+          "archetype": null
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "techno-the-repairer": {
+      "name": "The Repairer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include a second life and access to parts.",
+      "skin": "technocapades",
+      "stack": "The Repairer",
+      "stackKey": "techno-the-repairer",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-repairer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Repairer",
+        "archetype": "The Repairer",
+        "aboutMe": "I want to understand the fault and get the thing working again.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "second-life": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "repair-together": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "access-to-parts": 65,
+              "intensity": 65
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "opening-the-case": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "personal-modifications": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "sharing-a-design": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "upgrading-one-part": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "borrowing-equipment": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "manual-that-stays-available": 63,
+              "intensity": 63
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "familiar-tool": 44,
+              "intensity": 44
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "obvious-benefit": 44,
+              "intensity": 44
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "learning-with-help": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "say-in-selection": 51,
+              "intensity": 51
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "trying-it-at-home": 51,
+              "intensity": 51
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "discreet-assistance": 32,
+              "intensity": 32
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "independent-use": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "changing-the-controls": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": -16,
+              "intensity": -16
+            },
+            "receptivity": {
+              "delegating-repetition": -13,
+              "intensity": -13
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "manual-practice": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-over": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "knowing-the-mode": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 30,
+              "overview-first": 80,
+              "landmark-navigation": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 22,
+              "overview-first": 58,
+              "landmark-navigation": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "trying-to-recall": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "record-i-can-search": 51,
+              "intensity": 51
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "home-routines": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "physical-controls": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "household-permissions": 44,
+              "intensity": 44
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "visible-consumption": 51,
+              "intensity": 51
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "alert-priorities": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 50,
+              "paper-ticket": 60,
+              "human-service": 40,
+              "intensity": 60
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 36,
+              "paper-ticket": 44,
+              "human-service": 29,
+              "intensity": 44
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "simpler-phone": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "notification-defaults": 44,
+              "intensity": 44
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "device-free-places": 32,
+              "intensity": 32
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 70,
+              "inherited-tool": 80,
+              "familiar-companion": 50,
+              "intensity": 80
+            },
+            "receptivity": {
+              "marks-of-use": 51,
+              "inherited-tool": 58,
+              "familiar-companion": 36,
+              "intensity": 58
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 80,
+              "preventing-mistakes": 60,
+              "intensity": 80
+            },
+            "receptivity": {
+              "undo": 58,
+              "preventing-mistakes": 44,
+              "intensity": 58
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "visible-choices": 44,
+              "intensity": 44
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "shortcuts": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "family-archives": 51,
+              "intensity": 51
+            }
+          }
+        }
+      }
+    },
+    "techno-the-maker": {
+      "name": "The Maker",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include personal modifications and sharing a design.",
+      "skin": "technocapades",
+      "stack": "The Maker",
+      "stackKey": "techno-the-maker",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-maker.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Maker",
+        "archetype": "The Maker",
+        "aboutMe": "I like to adapt my equipment and share the design.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "second-life": 39,
+              "intensity": 39
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "repair-together": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "access-to-parts": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "opening-the-case": 81,
+              "intensity": 81
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "personal-modifications": 86,
+              "intensity": 86
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "sharing-a-design": 83,
+              "intensity": 83
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "upgrading-one-part": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "borrowing-equipment": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "manual-that-stays-available": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": -21,
+              "intensity": -21
+            },
+            "receptivity": {
+              "familiar-tool": -21,
+              "intensity": -21
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "obvious-benefit": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "learning-with-help": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "say-in-selection": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "trying-it-at-home": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "discreet-assistance": 39,
+              "intensity": 39
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "independent-use": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 77,
+              "intensity": 77
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "changing-the-controls": 77,
+              "intensity": 77
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "delegating-repetition": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "manual-practice": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "taking-over": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "knowing-the-mode": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 70,
+              "overview-first": 50,
+              "landmark-navigation": 50,
+              "intensity": 70
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 64,
+              "overview-first": 46,
+              "landmark-navigation": 46,
+              "intensity": 64
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "trying-to-recall": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "record-i-can-search": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "home-routines": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "physical-controls": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "household-permissions": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "visible-consumption": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "alert-priorities": 64,
+              "intensity": 64
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 50,
+              "paper-ticket": 40,
+              "human-service": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 46,
+              "paper-ticket": 37,
+              "human-service": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "simpler-phone": 39,
+              "intensity": 39
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "notification-defaults": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "device-free-places": 49,
+              "intensity": 49
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 80,
+              "inherited-tool": 60,
+              "familiar-companion": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "marks-of-use": 74,
+              "inherited-tool": 55,
+              "familiar-companion": 64,
+              "intensity": 74
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 90,
+              "preventing-mistakes": 50,
+              "intensity": 90
+            },
+            "receptivity": {
+              "undo": 77,
+              "preventing-mistakes": 43,
+              "intensity": 77
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "visible-choices": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "shortcuts": 77,
+              "intensity": 77
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "family-archives": 55,
+              "intensity": 55
+            }
+          }
+        }
+      }
+    },
+    "techno-the-delegator": {
+      "name": "The Delegator",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include delegating repetition and a reminder outside my head.",
+      "skin": "technocapades",
+      "stack": "The Delegator",
+      "stackKey": "techno-the-delegator",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-delegator.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Delegator",
+        "archetype": "The Delegator",
+        "aboutMe": "Let the tool take routine steps off my hands so I can get on with the task.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "second-life": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "repair-together": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "access-to-parts": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "opening-the-case": 28,
+              "intensity": 28
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "personal-modifications": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "sharing-a-design": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "upgrading-one-part": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "borrowing-equipment": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "manual-that-stays-available": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "familiar-tool": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "obvious-benefit": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "learning-with-help": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "say-in-selection": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "trying-it-at-home": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "discreet-assistance": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "independent-use": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "changing-the-controls": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "delegating-repetition": 82,
+              "intensity": 82
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "manual-practice": 38,
+              "intensity": 38
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "taking-over": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "knowing-the-mode": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 80,
+              "overview-first": 50,
+              "landmark-navigation": 60,
+              "intensity": 80
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 70,
+              "overview-first": 44,
+              "landmark-navigation": 53,
+              "intensity": 70
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 80,
+              "intensity": 80
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": -34,
+              "intensity": -34
+            },
+            "receptivity": {
+              "trying-to-recall": -32,
+              "intensity": -32
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "record-i-can-search": 74,
+              "intensity": 74
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "home-routines": 77,
+              "intensity": 77
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "physical-controls": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "household-permissions": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "visible-consumption": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "alert-priorities": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 80,
+              "paper-ticket": 80,
+              "human-service": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 70,
+              "paper-ticket": 70,
+              "human-service": 62,
+              "intensity": 70
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "simpler-phone": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "notification-defaults": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "device-free-places": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 40,
+              "inherited-tool": 50,
+              "familiar-companion": 40,
+              "intensity": 50
+            },
+            "receptivity": {
+              "marks-of-use": 38,
+              "inherited-tool": 47,
+              "familiar-companion": 38,
+              "intensity": 47
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 90,
+              "preventing-mistakes": 60,
+              "intensity": 90
+            },
+            "receptivity": {
+              "undo": 74,
+              "preventing-mistakes": 49,
+              "intensity": 74
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "visible-choices": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shortcuts": 62,
+              "intensity": 62
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "family-archives": 47,
+              "intensity": 47
+            }
+          }
+        }
+      }
+    },
+    "techno-the-access-advocate": {
+      "name": "The Access Advocate",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include a say in selection and independent use.",
+      "skin": "technocapades",
+      "stack": "The Access Advocate",
+      "stackKey": "techno-the-access-advocate",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-access-advocate.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Access Advocate",
+        "archetype": "The Access Advocate",
+        "aboutMe": "I care whether the person who needs a tool can choose and operate it.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "second-life": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "repair-together": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "access-to-parts": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "opening-the-case": 15,
+              "intensity": 15
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "personal-modifications": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "sharing-a-design": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "upgrading-one-part": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "borrowing-equipment": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "manual-that-stays-available": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "familiar-tool": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "obvious-benefit": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "learning-with-help": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "say-in-selection": 61,
+              "intensity": 61
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "trying-it-at-home": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "discreet-assistance": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "independent-use": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "changing-the-controls": 57,
+              "intensity": 57
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "delegating-repetition": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "manual-practice": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-over": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "knowing-the-mode": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 80,
+              "overview-first": 60,
+              "landmark-navigation": 50,
+              "intensity": 80
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 54,
+              "overview-first": 40,
+              "landmark-navigation": 34,
+              "intensity": 54
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "trying-to-recall": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "record-i-can-search": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "home-routines": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "physical-controls": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "household-permissions": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "visible-consumption": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "alert-priorities": 47,
+              "intensity": 47
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 90,
+              "paper-ticket": 90,
+              "human-service": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 55,
+              "paper-ticket": 55,
+              "human-service": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "simpler-phone": 15,
+              "intensity": 15
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "notification-defaults": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": -27,
+              "intensity": -27
+            },
+            "receptivity": {
+              "device-free-places": -20,
+              "intensity": -20
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 30,
+              "inherited-tool": 60,
+              "familiar-companion": 30,
+              "intensity": 60
+            },
+            "receptivity": {
+              "marks-of-use": 20,
+              "inherited-tool": 40,
+              "familiar-companion": 20,
+              "intensity": 40
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 80,
+              "preventing-mistakes": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "undo": 54,
+              "preventing-mistakes": 47,
+              "intensity": 54
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "visible-choices": 55,
+              "intensity": 55
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "shortcuts": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "family-archives": 47,
+              "intensity": 47
+            }
+          }
+        }
+      }
+    },
+    "techno-the-household-steward": {
+      "name": "The Household Steward",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include physical controls and human service.",
+      "skin": "technocapades",
+      "stack": "The Household Steward",
+      "stackKey": "techno-the-household-steward",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-household-steward.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Household Steward",
+        "archetype": "The Household Steward",
+        "aboutMe": "I want anyone here to be able to use the essentials without me.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "second-life": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "repair-together": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "access-to-parts": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "opening-the-case": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "personal-modifications": 27,
+              "intensity": 27
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "sharing-a-design": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "upgrading-one-part": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "borrowing-equipment": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "manual-that-stays-available": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "familiar-tool": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "obvious-benefit": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "learning-with-help": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "say-in-selection": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "trying-it-at-home": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "discreet-assistance": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "independent-use": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "changing-the-controls": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "delegating-repetition": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "manual-practice": 50,
+              "intensity": 50
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-over": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "knowing-the-mode": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 50,
+              "overview-first": 80,
+              "landmark-navigation": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 42,
+              "overview-first": 67,
+              "landmark-navigation": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 36,
+              "intensity": 36
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "trying-to-recall": 59,
+              "intensity": 59
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "record-i-can-search": 50,
+              "intensity": 50
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "home-routines": 18,
+              "intensity": 18
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "physical-controls": 78,
+              "intensity": 78
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": -12,
+              "intensity": -12
+            },
+            "receptivity": {
+              "household-permissions": -11,
+              "intensity": -11
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "visible-consumption": 50,
+              "intensity": 50
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "alert-priorities": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 90,
+              "paper-ticket": 90,
+              "human-service": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 70,
+              "paper-ticket": 70,
+              "human-service": 73,
+              "intensity": 73
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "simpler-phone": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "notification-defaults": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "device-free-places": 70,
+              "intensity": 70
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 60,
+              "inherited-tool": 80,
+              "familiar-companion": 70,
+              "intensity": 80
+            },
+            "receptivity": {
+              "marks-of-use": 50,
+              "inherited-tool": 67,
+              "familiar-companion": 59,
+              "intensity": 67
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 80,
+              "preventing-mistakes": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "undo": 67,
+              "preventing-mistakes": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "visible-choices": 67,
+              "intensity": 67
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "shortcuts": 50,
+              "intensity": 50
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "family-archives": 70,
+              "intensity": 70
+            }
+          }
+        }
+      }
+    },
+    "techno-the-keeper-of-skills": {
+      "name": "The Keeper of Skills",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include manual practice and landmark navigation.",
+      "skin": "technocapades",
+      "stack": "The Keeper of Skills",
+      "stackKey": "techno-the-keeper-of-skills",
+      "date": "2026",
+      "emblem": "images/emblems/techno-the-keeper-of-skills.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Keeper of Skills",
+        "archetype": "The Keeper of Skills",
+        "aboutMe": "I want to remember the route even when the screen goes dark.",
+        "skin": "technocapades",
+        "ratings": {
+          "xtn0001": {
+            "advocacy": {
+              "second-life": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "second-life": 22,
+              "intensity": 22
+            }
+          },
+          "xtn0002": {
+            "advocacy": {
+              "repair-together": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "repair-together": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0003": {
+            "advocacy": {
+              "access-to-parts": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "access-to-parts": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0004": {
+            "advocacy": {
+              "opening-the-case": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "opening-the-case": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0005": {
+            "advocacy": {
+              "personal-modifications": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "personal-modifications": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0006": {
+            "advocacy": {
+              "sharing-a-design": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "sharing-a-design": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0007": {
+            "advocacy": {
+              "upgrading-one-part": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "upgrading-one-part": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0008": {
+            "advocacy": {
+              "borrowing-equipment": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "borrowing-equipment": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0009": {
+            "advocacy": {
+              "manual-that-stays-available": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "manual-that-stays-available": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0010": {
+            "advocacy": {
+              "familiar-tool": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "familiar-tool": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0011": {
+            "advocacy": {
+              "obvious-benefit": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "obvious-benefit": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0012": {
+            "advocacy": {
+              "learning-with-help": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "learning-with-help": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0013": {
+            "advocacy": {
+              "say-in-selection": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "say-in-selection": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0014": {
+            "advocacy": {
+              "trying-it-at-home": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "trying-it-at-home": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0015": {
+            "advocacy": {
+              "discreet-assistance": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "discreet-assistance": 29,
+              "intensity": 29
+            }
+          },
+          "xtn0016": {
+            "advocacy": {
+              "independent-use": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "independent-use": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0017": {
+            "advocacy": {
+              "taking-my-work-with-me": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-my-work-with-me": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0018": {
+            "advocacy": {
+              "changing-the-controls": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "changing-the-controls": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0019": {
+            "advocacy": {
+              "delegating-repetition": -38,
+              "intensity": -38
+            },
+            "receptivity": {
+              "delegating-repetition": -27,
+              "intensity": -27
+            }
+          },
+          "xtn0020": {
+            "advocacy": {
+              "manual-practice": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "manual-practice": 60,
+              "intensity": 60
+            }
+          },
+          "xtn0021": {
+            "advocacy": {
+              "taking-over": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "taking-over": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0022": {
+            "advocacy": {
+              "knowing-the-mode": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "knowing-the-mode": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0023": {
+            "advocacy": {
+              "turn-by-turn-guidance": 30,
+              "overview-first": 90,
+              "landmark-navigation": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "turn-by-turn-guidance": 18,
+              "overview-first": 54,
+              "landmark-navigation": 58,
+              "intensity": 58
+            }
+          },
+          "xtn0024": {
+            "advocacy": {
+              "reminder-outside-my-head": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "reminder-outside-my-head": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0025": {
+            "advocacy": {
+              "trying-to-recall": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "trying-to-recall": 56,
+              "intensity": 56
+            }
+          },
+          "xtn0026": {
+            "advocacy": {
+              "record-i-can-search": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "record-i-can-search": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0027": {
+            "advocacy": {
+              "home-routines": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "home-routines": 40,
+              "intensity": 40
+            }
+          },
+          "xtn0028": {
+            "advocacy": {
+              "physical-controls": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "physical-controls": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0029": {
+            "advocacy": {
+              "household-permissions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "household-permissions": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0030": {
+            "advocacy": {
+              "visible-consumption": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "visible-consumption": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0031": {
+            "advocacy": {
+              "alert-priorities": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "alert-priorities": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0032": {
+            "advocacy": {
+              "cash-as-a-fallback": 70,
+              "paper-ticket": 70,
+              "human-service": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "cash-as-a-fallback": 42,
+              "paper-ticket": 42,
+              "human-service": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0033": {
+            "advocacy": {
+              "simpler-phone": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "simpler-phone": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0034": {
+            "advocacy": {
+              "notification-defaults": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "notification-defaults": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0035": {
+            "advocacy": {
+              "device-free-places": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "device-free-places": 53,
+              "intensity": 53
+            }
+          },
+          "xtn0036": {
+            "advocacy": {
+              "marks-of-use": 90,
+              "inherited-tool": 90,
+              "familiar-companion": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "marks-of-use": 54,
+              "inherited-tool": 54,
+              "familiar-companion": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0037": {
+            "advocacy": {
+              "undo": 90,
+              "preventing-mistakes": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "undo": 54,
+              "preventing-mistakes": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0038": {
+            "advocacy": {
+              "visible-choices": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "visible-choices": 54,
+              "intensity": 54
+            }
+          },
+          "xtn0039": {
+            "advocacy": {
+              "shortcuts": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "shortcuts": 46,
+              "intensity": 46
+            }
+          },
+          "xtn0040": {
+            "advocacy": {
+              "family-archives": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "family-archives": 54,
+              "intensity": 54
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Write a conversation. Start with a household where one person controls every setting and another cannot turn on a light. Then remove the network. Who gained independence, and who took on new work?",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Plan a discussion. Start with a household where one person controls every setting and another cannot turn on a light. Then remove the network. Who gained independence, and who took on new work?",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  }
+}

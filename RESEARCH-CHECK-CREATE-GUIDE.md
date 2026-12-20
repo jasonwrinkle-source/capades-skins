@@ -57,7 +57,7 @@ Illustrative example for character voices (invented to show placement only)
 - **Hear them** — “I can follow which character is speaking when several of them are arguing.”
 - **Whole topic** — “I come to the table hoping we can be silly together without anyone feeling judged.”
 
-Keep searching while sources reveal distinct motivations. Retain up to 32 reasons across the topic, including its poles and any shared entries. There is no quota. Document evidence gaps and flag overflow for review.
+Keep searching while sources reveal distinct motivations. There is no maximum per pole or across the topic, including shared framing. Retain every distinct, supported reason. Document evidence gaps and avoid padding.
 
 - For **every** topic, for **each pole**: plain reasons (steelmanned, in the
   holders' terms) — as many as the position genuinely has: at least 2, typically
@@ -80,6 +80,23 @@ Keep searching while sources reveal distinct motivations. Retain up to 32 reason
 - Verify every statistic against its named source (number, population, year) as
   you write. Write `No reliable statistic found.` only after two distinct searches
   have failed, and record the searches tried (in §5 or §6).
+
+#### Evidence trail for §3
+
+Before drafting each pole, log at least two distinct search angles in §6.
+Record the exact queries, which pole each tested and what each turned up,
+including contrary findings and misses. Match sources to the claim. Seek
+primary or confessional texts for doctrine, peer-reviewed work for empirical
+claims and first-person or practitioner accounts for lived motives. Record
+gaps where a relevant kind of evidence is missing.
+
+Key each reason to a specific passage in §6 by topic, pole (or shared
+framing) and reason ID or stable draft key. Give author or body, year, title
+and locator. Check that the passage supports the motive and its scope.
+Mark inferred interpretations for review. Keep citations outside display copy.
+For revisions, record keep, rewrite, move, retire, new or framing and why.
+Preserve old IDs and destinations in the audit trail. Flag thin poles for
+review when the minimum would require padding.
 
 ### 1.4 §4 Archetype research (one short section per archetype)
 - Who/what the archetype is and what it stands for.
@@ -136,7 +153,7 @@ verdict without evidence.
 - [ ] Every pole has distinct, grounded reasons, written in the holders' terms (steelmanned, not
   caricatured). Flag any reason that is a straw man or a dismissal.
 - [ ] Every pole has at least 2 reasons, written in the holders' terms
-  (steelmanned, not caricatured). There is **no maximum count** — do not fail a
+  (steelmanned, not caricatured). There is **no fixed maximum** — do not fail a
   pole for having more than 4 reasons. Fail on padding instead: a claim split in
   two, filler that adds no distinct claim, or a near-duplicate of another reason
   on the same pole. Flag any reason that is a straw man or a dismissal.
@@ -265,8 +282,7 @@ the structure in §1. Write the research document for that skin.
   paragraph to 3–5 sentences. Do not write §2 as a list of definitions; say why the
   topic is on the map.
 - **§3 next (the bulk).** For each topic, for each pole: the reasons (at least 2,
-  typically 3–5, more when the position has more distinct claims — **no fixed
-  maximum**, and never padded), the statistics (real numbers with sources, or an
+  typically 3–5, more when the position has more distinct claims — **no fixed maximum**, and never padded), the statistics (real numbers with sources, or an
   explicit "No reliable statistic found."), and what would move a holder. Work topic by topic,
   pole by pole. Do not skip a pole because it is unpopular. Write each reason as
   its own standalone claim — one claim, readable alone; never bundle two claims
@@ -350,7 +366,7 @@ Keep filenames exactly as shown — no dates, no version suffixes.
 - [ ] §2 covers every topic; §3 covers every topic and every pole; §4 covers every
   archetype.
 - [ ] Every pole has at least 2 steelmanned reasons (typically 3–5; more is right
-  when the position has more distinct claims — no maximum, and no padding) and a
+  when the position has more distinct claims — no fixed maximum, and no padding) and a
   "what would move a holder" sentence.
 - [ ] Every statistic has a number and a source; no statistic is invented; poles with
   no statistic say so explicitly.

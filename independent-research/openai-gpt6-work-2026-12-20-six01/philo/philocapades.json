@@ -1,0 +1,4607 @@
+{
+  "skin": "philocapades",
+  "name": "Philocapades",
+  "domain": "What do friends owe, offer and leave free in a nonromantic friendship?",
+  "meter": "importance",
+  "about": "A collaborator can become a confidant. A friend across the country may be the first person you would call in trouble. Explore which kinds of closeness you want without turning regular attendance into a test of affection.",
+  "categories": [
+    {
+      "id": "xpic01",
+      "name": "First moves",
+      "about": "An invitation can grow from a shared interest or an unexpected difference.",
+      "topics": [
+        {
+          "id": "xpi0001",
+          "name": "Returning to the same place",
+          "question": "How strongly do you favor joining a recurring activity to meet potential friends?",
+          "poles": [
+            {
+              "key": "returning-to-the-same-place",
+              "label": "Returning to the same place"
+            }
+          ],
+          "research": {
+            "returning-to-the-same-place": {
+              "reasons": "Familiar faces make it easier to start talking; Several meetings give a connection time to grow",
+              "statistic": "No reliable statistic found.",
+              "move": "Attendance changes completely each week. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0001:returning-to-the-same-place#1",
+                  "text": "Familiar faces make it easier to start talking",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0001:returning-to-the-same-place#2",
+                  "text": "Several meetings give a connection time to grow",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor joining a recurring activity to meet potential friends?",
+            "poles": [
+              {
+                "label": "Returning to the same place",
+                "text": "I favor joining a recurring activity to meet potential friends."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.1",
+          "archetype": null
+        },
+        {
+          "id": "xpi0002",
+          "name": "The first invitation",
+          "question": "How strongly do you favor inviting an acquaintance to meet one on one?",
+          "poles": [
+            {
+              "key": "first-invitation",
+              "label": "The first invitation"
+            }
+          ],
+          "research": {
+            "first-invitation": {
+              "reasons": "Someone needs to signal interest; We can talk beyond the activity that introduced us",
+              "statistic": "No reliable statistic found.",
+              "move": "The person has twice declined without suggesting another date. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0002:first-invitation#1",
+                  "text": "Someone needs to signal interest",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0002:first-invitation#2",
+                  "text": "We can talk beyond the activity that introduced us",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor inviting an acquaintance to meet one on one?",
+            "poles": [
+              {
+                "label": "The first invitation",
+                "text": "I favor inviting an acquaintance to meet one on one."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.2",
+          "archetype": null
+        },
+        {
+          "id": "xpi0003",
+          "name": "Unstructured time",
+          "question": "How strongly do you favor leaving room to linger together after a planned activity?",
+          "poles": [
+            {
+              "key": "unstructured-time",
+              "label": "Unstructured time"
+            }
+          ],
+          "research": {
+            "unstructured-time": {
+              "reasons": "Ordinary conversation helps me get to know someone; A spontaneous moment can turn into a shared memory",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone has to arrange transport in advance. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0003:unstructured-time#1",
+                  "text": "Ordinary conversation helps me get to know someone",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0003:unstructured-time#2",
+                  "text": "A spontaneous moment can turn into a shared memory",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor leaving room to linger together after a planned activity?",
+            "poles": [
+              {
+                "label": "Unstructured time",
+                "text": "I favor leaving room to linger together after a planned activity."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.3",
+          "archetype": null
+        },
+        {
+          "id": "xpi0004",
+          "name": "A friend of a friend",
+          "question": "How strongly do you favor meeting new friends through mutual acquaintances?",
+          "poles": [
+            {
+              "key": "friend-of-a-friend",
+              "label": "A friend of a friend"
+            }
+          ],
+          "research": {
+            "friend-of-a-friend": {
+              "reasons": "A shared contact gives us an opening; Someone I trust already knows this person",
+              "statistic": "No reliable statistic found.",
+              "move": "The mutual friend expects to hear how it went. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0004:friend-of-a-friend#1",
+                  "text": "A shared contact gives us an opening",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0004:friend-of-a-friend#2",
+                  "text": "Someone I trust already knows this person",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor meeting new friends through mutual acquaintances?",
+            "poles": [
+              {
+                "label": "A friend of a friend",
+                "text": "I favor meeting new friends through mutual acquaintances."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.4",
+          "archetype": null
+        },
+        {
+          "id": "xpi0005",
+          "name": "Common ground",
+          "question": "What kinds of similarity matter when a friendship is forming?",
+          "poles": [
+            {
+              "key": "common-interests",
+              "label": "Common interests"
+            },
+            {
+              "key": "shared-convictions",
+              "label": "Shared convictions"
+            }
+          ],
+          "research": {
+            "common-interests": {
+              "reasons": "We have a ready reason to spend time together; I enjoy going into detail with someone who cares about it; I like having someone who gets excited about the same discoveries",
+              "statistic": "No reliable statistic found.",
+              "move": "The activity ends next month. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0005:common-interests#1",
+                  "text": "We have a ready reason to spend time together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0005:common-interests#2",
+                  "text": "I enjoy going into detail with someone who cares about it",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0005:common-interests#3",
+                  "text": "I like having someone who gets excited about the same discoveries",
+                  "source": "research"
+                }
+              ]
+            },
+            "shared-convictions": {
+              "reasons": "I feel understood on matters that count; Similar expectations can make difficult choices easier to discuss",
+              "statistic": "No reliable statistic found.",
+              "move": "We disagree on practice but share a principle. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0005:shared-convictions#1",
+                  "text": "I feel understood on matters that count",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0005:shared-convictions#2",
+                  "text": "Similar expectations can make difficult choices easier to discuss",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What kinds of similarity matter when a friendship is forming?",
+            "poles": [
+              {
+                "label": "Common interests",
+                "text": "I favor seeking nonromantic friends who share a favorite activity."
+              },
+              {
+                "label": "Shared convictions",
+                "text": "I favor giving shared values weight in a close friendship."
+              }
+            ]
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "source": "philo-research.md §3.5",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xpi0006",
+          "name": "Different worlds",
+          "question": "How strongly do you favor making friends across unfamiliar backgrounds?",
+          "poles": [
+            {
+              "key": "different-worlds",
+              "label": "Different worlds"
+            }
+          ],
+          "research": {
+            "different-worlds": {
+              "reasons": "A friend can expose an assumption I took for granted; I can discover ways of living outside my usual circle",
+              "statistic": "No reliable statistic found.",
+              "move": "One person is always expected to explain their background. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0006:different-worlds#1",
+                  "text": "A friend can expose an assumption I took for granted",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0006:different-worlds#2",
+                  "text": "I can discover ways of living outside my usual circle",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor making friends across unfamiliar backgrounds?",
+            "poles": [
+              {
+                "label": "Different worlds",
+                "text": "I favor making friends across unfamiliar backgrounds."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.6",
+          "archetype": null
+        },
+        {
+          "id": "xpi0007",
+          "name": "An online beginning",
+          "question": "How strongly do you favor letting an online acquaintance become a close friend without meeting in person?",
+          "poles": [
+            {
+              "key": "online-beginning",
+              "label": "An online beginning"
+            }
+          ],
+          "research": {
+            "online-beginning": {
+              "reasons": "We can find each other through a rare interest; Writing can make it easier for me to open up",
+              "statistic": "No reliable statistic found.",
+              "move": "We know little about each other's offline lives. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0007:online-beginning#1",
+                  "text": "We can find each other through a rare interest",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0007:online-beginning#2",
+                  "text": "Writing can make it easier for me to open up",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting an online acquaintance become a close friend without meeting in person?",
+            "poles": [
+              {
+                "label": "An online beginning",
+                "text": "I favor letting an online acquaintance become a close friend without meeting in person."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.7",
+          "archetype": null
+        },
+        {
+          "id": "xpi0008",
+          "name": "Different generations",
+          "question": "How strongly do you favor building a friendship across a large age difference?",
+          "poles": [
+            {
+              "key": "different-generations",
+              "label": "Different generations"
+            }
+          ],
+          "research": {
+            "different-generations": {
+              "reasons": "I can hear firsthand about a different stage of life; We can exchange skills our usual circles take for granted",
+              "statistic": "No reliable statistic found.",
+              "move": "Advice starts to crowd out companionship. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0008:different-generations#1",
+                  "text": "I can hear firsthand about a different stage of life",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0008:different-generations#2",
+                  "text": "We can exchange skills our usual circles take for granted",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor building a friendship across a large age difference?",
+            "poles": [
+              {
+                "label": "Different generations",
+                "text": "I favor building a friendship across a large age difference."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.8",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpic02",
+      "name": "Kinds of closeness",
+      "about": "Company, conversation and trust ask different things of people.",
+      "topics": [
+        {
+          "id": "xpi0009",
+          "name": "The shape of a circle",
+          "question": "What kinds of ties would you like to make room for?",
+          "poles": [
+            {
+              "key": "small-inner-circle",
+              "label": "A small inner circle"
+            },
+            {
+              "key": "broad-circle",
+              "label": "A broad circle"
+            }
+          ],
+          "research": {
+            "small-inner-circle": {
+              "reasons": "I have time to know the details of their lives; I can show up when several things go wrong at once",
+              "statistic": "Context only. In the May 2021 American Perspectives Survey, 49% of US adults reported at most three close friends (Cox, 2021, How Many Close Friends Do Americans Have?). This measures actual networks, not preferences.",
+              "move": "My closest friends move to different cities. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0009:small-inner-circle#1",
+                  "text": "I have time to know the details of their lives",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0009:small-inner-circle#2",
+                  "text": "I can show up when several things go wrong at once",
+                  "source": "research"
+                }
+              ]
+            },
+            "broad-circle": {
+              "reasons": "Different people connect me with different interests; Even a brief exchange can give me a sense of belonging",
+              "statistic": "No reliable statistic found.",
+              "move": "The upkeep cuts into time with a close friend. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0009:broad-circle#1",
+                  "text": "Different people connect me with different interests",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0009:broad-circle#2",
+                  "text": "Even a brief exchange can give me a sense of belonging",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "What kinds of ties would you like to make room for?",
+            "poles": [
+              {
+                "label": "A small inner circle",
+                "text": "I favor concentrating time on a few close friends."
+              },
+              {
+                "label": "A broad circle",
+                "text": "I favor keeping up with many casual friends."
+              }
+            ]
+          },
+          "widget": "linear-sliders",
+          "risk": false,
+          "source": "philo-research.md §3.9",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xpi0010",
+          "name": "Separate circles",
+          "question": "How strongly do you favor keeping friendships in distinct social groups?",
+          "poles": [
+            {
+              "key": "separate-circles",
+              "label": "Separate circles"
+            }
+          ],
+          "research": {
+            "separate-circles": {
+              "reasons": "I can share different parts of myself in each group; A disagreement in one circle need not spread",
+              "statistic": "No reliable statistic found.",
+              "move": "Two friends would enjoy meeting one another. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0010:separate-circles#1",
+                  "text": "I can share different parts of myself in each group",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0010:separate-circles#2",
+                  "text": "A disagreement in one circle need not spread",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping friendships in distinct social groups?",
+            "poles": [
+              {
+                "label": "Separate circles",
+                "text": "I favor keeping friendships in distinct social groups."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.10",
+          "archetype": null
+        },
+        {
+          "id": "xpi0011",
+          "name": "Sharing feelings",
+          "question": "How strongly do you favor telling a friend how an experience felt?",
+          "poles": [
+            {
+              "key": "sharing-feelings",
+              "label": "Sharing feelings"
+            }
+          ],
+          "research": {
+            "sharing-feelings": {
+              "reasons": "I want someone to know what it meant to me; Taking a small risk can invite openness in return; I can find out whether this person responds with care",
+              "statistic": "No reliable statistic found.",
+              "move": "The friend tends to retell personal stories. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0011:sharing-feelings#1",
+                  "text": "I want someone to know what it meant to me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0011:sharing-feelings#2",
+                  "text": "Taking a small risk can invite openness in return",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0011:sharing-feelings#3",
+                  "text": "I can find out whether this person responds with care",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor telling a friend how an experience felt?",
+            "poles": [
+              {
+                "label": "Sharing feelings",
+                "text": "I favor telling a friend how an experience felt."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.11",
+          "archetype": null
+        },
+        {
+          "id": "xpi0012",
+          "name": "Being heard",
+          "question": "How strongly do you favor listening before offering a solution?",
+          "poles": [
+            {
+              "key": "being-heard",
+              "label": "Being heard"
+            }
+          ],
+          "research": {
+            "being-heard": {
+              "reasons": "A friend may want to feel understood; I can find out what kind of help would fit; I want someone who has opened up to feel safe doing it again",
+              "statistic": "No reliable statistic found.",
+              "move": "They ask for an immediate recommendation. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0012:being-heard#1",
+                  "text": "A friend may want to feel understood",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0012:being-heard#2",
+                  "text": "I can find out what kind of help would fit",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0012:being-heard#3",
+                  "text": "I want someone who has opened up to feel safe doing it again",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor listening before offering a solution?",
+            "poles": [
+              {
+                "label": "Being heard",
+                "text": "I favor listening before offering a solution."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.12",
+          "archetype": null
+        },
+        {
+          "id": "xpi0013",
+          "name": "Follow-up questions",
+          "question": "How strongly do you favor asking about details a friend mentioned earlier?",
+          "poles": [
+            {
+              "key": "follow-up-questions",
+              "label": "Follow-up questions"
+            }
+          ],
+          "research": {
+            "follow-up-questions": {
+              "reasons": "Remembering shows I paid attention; A second conversation can reach something we missed",
+              "statistic": "No reliable statistic found.",
+              "move": "The subject is sensitive and they have moved on. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0013:follow-up-questions#1",
+                  "text": "Remembering shows I paid attention",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0013:follow-up-questions#2",
+                  "text": "A second conversation can reach something we missed",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor asking about details a friend mentioned earlier?",
+            "poles": [
+              {
+                "label": "Follow-up questions",
+                "text": "I favor asking about details a friend mentioned earlier."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.13",
+          "archetype": null
+        },
+        {
+          "id": "xpi0014",
+          "name": "Quiet company",
+          "question": "How strongly do you favor spending time together without needing to talk?",
+          "poles": [
+            {
+              "key": "quiet-company",
+              "label": "Quiet company"
+            }
+          ],
+          "research": {
+            "quiet-company": {
+              "reasons": "A familiar presence can be comforting; We can enjoy our own activities in the same room",
+              "statistic": "No reliable statistic found.",
+              "move": "One person has been waiting to discuss something important. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0014:quiet-company#1",
+                  "text": "A familiar presence can be comforting",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0014:quiet-company#2",
+                  "text": "We can enjoy our own activities in the same room",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor spending time together without needing to talk?",
+            "poles": [
+              {
+                "label": "Quiet company",
+                "text": "I favor spending time together without needing to talk."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.14",
+          "archetype": null
+        },
+        {
+          "id": "xpi0015",
+          "name": "A trusted sounding board",
+          "question": "How strongly do you favor thinking through a decision with a friend?",
+          "poles": [
+            {
+              "key": "trusted-sounding-board",
+              "label": "A trusted sounding board"
+            }
+          ],
+          "research": {
+            "trusted-sounding-board": {
+              "reasons": "They know the history behind my choices; Speaking aloud helps me hear my own reasoning; A friend can remind me of strengths I have discounted",
+              "statistic": "No reliable statistic found.",
+              "move": "They have a stake in the outcome. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0015:trusted-sounding-board#1",
+                  "text": "They know the history behind my choices",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0015:trusted-sounding-board#2",
+                  "text": "Speaking aloud helps me hear my own reasoning",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0015:trusted-sounding-board#3",
+                  "text": "A friend can remind me of strengths I have discounted",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor thinking through a decision with a friend?",
+            "poles": [
+              {
+                "label": "A trusted sounding board",
+                "text": "I favor thinking through a decision with a friend."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.15",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpic03",
+      "name": "Staying in touch",
+      "about": "Consider how a friendship survives ordinary weeks and long absences.",
+      "topics": [
+        {
+          "id": "xpi0016",
+          "name": "Small gestures",
+          "question": "How strongly do you favor sending a friend something that made me think of them?",
+          "poles": [
+            {
+              "key": "small-gestures",
+              "label": "Small gestures"
+            }
+          ],
+          "research": {
+            "small-gestures": {
+              "reasons": "It signals affection without needing an occasion; A small message can keep a conversation alive",
+              "statistic": "No reliable statistic found.",
+              "move": "They feel obliged to reply to every message. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0016:small-gestures#1",
+                  "text": "It signals affection without needing an occasion",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0016:small-gestures#2",
+                  "text": "A small message can keep a conversation alive",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor sending a friend something that made me think of them?",
+            "poles": [
+              {
+                "label": "Small gestures",
+                "text": "I favor sending a friend something that made me think of them."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.16",
+          "archetype": null
+        },
+        {
+          "id": "xpi0017",
+          "name": "Standing plans",
+          "question": "How strongly do you favor setting a recurring date with a friend?",
+          "poles": [
+            {
+              "key": "standing-plans",
+              "label": "Standing plans"
+            }
+          ],
+          "research": {
+            "standing-plans": {
+              "reasons": "Our time survives a busy calendar; Neither of us has to keep initiating",
+              "statistic": "No reliable statistic found.",
+              "move": "One person's schedule changes each week. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0017:standing-plans#1",
+                  "text": "Our time survives a busy calendar",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0017:standing-plans#2",
+                  "text": "Neither of us has to keep initiating",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor setting a recurring date with a friend?",
+            "poles": [
+              {
+                "label": "Standing plans",
+                "text": "I favor setting a recurring date with a friend."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.17",
+          "archetype": null
+        },
+        {
+          "id": "xpi0018",
+          "name": "Talking about the friendship",
+          "question": "How strongly do you favor discussing what we expect from each other?",
+          "poles": [
+            {
+              "key": "talking-about-the-friendship",
+              "label": "Talking about the friendship"
+            }
+          ],
+          "research": {
+            "talking-about-the-friendship": {
+              "reasons": "I can catch a misunderstanding early; I want to know if the friendship feels one-sided",
+              "statistic": "No reliable statistic found.",
+              "move": "The friendship is new and easygoing. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0018:talking-about-the-friendship#1",
+                  "text": "I can catch a misunderstanding early",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0018:talking-about-the-friendship#2",
+                  "text": "I want to know if the friendship feels one-sided",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor discussing what we expect from each other?",
+            "poles": [
+              {
+                "label": "Talking about the friendship",
+                "text": "I favor discussing what we expect from each other."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.18",
+          "archetype": null
+        },
+        {
+          "id": "xpi0019",
+          "name": "Across distance",
+          "question": "Which ways of staying close across a distance appeal to you?",
+          "poles": [
+            {
+              "key": "asynchronous-contact",
+              "label": "Asynchronous contact"
+            },
+            {
+              "key": "hearing-a-voice",
+              "label": "Hearing a voice"
+            },
+            {
+              "key": "visit",
+              "label": "A visit"
+            }
+          ],
+          "research": {
+            "asynchronous-contact": {
+              "reasons": "Different schedules matter less; I can share an ordinary moment as it happens",
+              "statistic": "No reliable statistic found.",
+              "move": "The conversation needs emotional nuance. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0019:asynchronous-contact#1",
+                  "text": "Different schedules matter less",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0019:asynchronous-contact#2",
+                  "text": "I can share an ordinary moment as it happens",
+                  "source": "research"
+                }
+              ]
+            },
+            "hearing-a-voice": {
+              "reasons": "Tone helps me understand how a friend is doing; Immediate responses can make us feel together",
+              "statistic": "No reliable statistic found.",
+              "move": "Finding a common hour is difficult. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0019:hearing-a-voice#1",
+                  "text": "Tone helps me understand how a friend is doing",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0019:hearing-a-voice#2",
+                  "text": "Immediate responses can make us feel together",
+                  "source": "research"
+                }
+              ]
+            },
+            "visit": {
+              "reasons": "Being there lets me understand their new surroundings; We can make new memories instead of only revisiting old ones",
+              "statistic": "No reliable statistic found.",
+              "move": "Only one of us can afford the journey. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0019:visit#1",
+                  "text": "Being there lets me understand their new surroundings",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0019:visit#2",
+                  "text": "We can make new memories instead of only revisiting old ones",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "Which ways of staying close across a distance appeal to you?",
+            "poles": [
+              {
+                "label": "Asynchronous contact",
+                "text": "I favor staying in touch through messages we answer in our own time."
+              },
+              {
+                "label": "Hearing a voice",
+                "text": "I favor making time for voice calls across distance."
+              },
+              {
+                "label": "A visit",
+                "text": "I favor traveling to spend time in a distant friend's everyday life."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "philo-research.md §3.19",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        },
+        {
+          "id": "xpi0020",
+          "name": "Easy returns",
+          "question": "How strongly do you favor letting a close friendship resume after long silences?",
+          "poles": [
+            {
+              "key": "easy-returns",
+              "label": "Easy returns"
+            }
+          ],
+          "research": {
+            "easy-returns": {
+              "reasons": "A shared history can survive gaps in contact; I want busy periods to carry little guilt; I want to keep a bond even when distance changes our habits",
+              "statistic": "No reliable statistic found.",
+              "move": "The silence included an important loss. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0020:easy-returns#1",
+                  "text": "A shared history can survive gaps in contact",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0020:easy-returns#2",
+                  "text": "I want busy periods to carry little guilt",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0020:easy-returns#3",
+                  "text": "I want to keep a bond even when distance changes our habits",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting a close friendship resume after long silences?",
+            "poles": [
+              {
+                "label": "Easy returns",
+                "text": "I favor letting a close friendship resume after long silences."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.20",
+          "archetype": null
+        },
+        {
+          "id": "xpi0021",
+          "name": "Reopening contact",
+          "question": "How strongly do you favor reaching out to an old friend after years apart?",
+          "poles": [
+            {
+              "key": "reopening-contact",
+              "label": "Reopening contact"
+            }
+          ],
+          "research": {
+            "reopening-contact": {
+              "reasons": "Our shared past is a starting point; A friend may appreciate the gesture more than I expect",
+              "statistic": "No reliable statistic found.",
+              "move": "Our last exchange was strained. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0021:reopening-contact#1",
+                  "text": "Our shared past is a starting point",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0021:reopening-contact#2",
+                  "text": "A friend may appreciate the gesture more than I expect",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor reaching out to an old friend after years apart?",
+            "poles": [
+              {
+                "label": "Reopening contact",
+                "text": "I favor reaching out to an old friend after years apart."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.21",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpic04",
+      "name": "Giving support",
+      "about": "Celebration, practical assistance and reliability each have their place.",
+      "topics": [
+        {
+          "id": "xpi0022",
+          "name": "Good news",
+          "question": "How strongly do you favor making a fuss over a friend's success?",
+          "poles": [
+            {
+              "key": "good-news",
+              "label": "Good news"
+            }
+          ],
+          "research": {
+            "good-news": {
+              "reasons": "An enthusiastic response can extend their joy; I want them to know their progress matters to me",
+              "statistic": "No reliable statistic found.",
+              "move": "They prefer private recognition. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0022:good-news#1",
+                  "text": "An enthusiastic response can extend their joy",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0022:good-news#2",
+                  "text": "I want them to know their progress matters to me",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor making a fuss over a friend's success?",
+            "poles": [
+              {
+                "label": "Good news",
+                "text": "I favor making a fuss over a friend's success."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.22",
+          "archetype": null
+        },
+        {
+          "id": "xpi0023",
+          "name": "Encouragement",
+          "question": "How strongly do you favor reminding friends of strengths they overlook?",
+          "poles": [
+            {
+              "key": "encouragement",
+              "label": "Encouragement"
+            }
+          ],
+          "research": {
+            "encouragement": {
+              "reasons": "I can point to evidence they have forgotten; It helps to know someone believes in you before a difficult step; I can help a friend see what their achievement might make possible next",
+              "statistic": "No reliable statistic found.",
+              "move": "They need a realistic assessment of a risk. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0023:encouragement#1",
+                  "text": "I can point to evidence they have forgotten",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0023:encouragement#2",
+                  "text": "It helps to know someone believes in you before a difficult step",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0023:encouragement#3",
+                  "text": "I can help a friend see what their achievement might make possible next",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor reminding friends of strengths they overlook?",
+            "poles": [
+              {
+                "label": "Encouragement",
+                "text": "I favor reminding friends of strengths they overlook."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.23",
+          "archetype": null
+        },
+        {
+          "id": "xpi0024",
+          "name": "Help on need",
+          "question": "How strongly do you favor helping a friend without expecting repayment?",
+          "poles": [
+            {
+              "key": "help-on-need",
+              "label": "Help on need"
+            }
+          ],
+          "research": {
+            "help-on-need": {
+              "reasons": "I respond to what my friend needs now; Keeping accounts would change how the friendship feels",
+              "statistic": "No reliable statistic found.",
+              "move": "The same favor has become a weekly expectation. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0024:help-on-need#1",
+                  "text": "I respond to what my friend needs now",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0024:help-on-need#2",
+                  "text": "Keeping accounts would change how the friendship feels",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor helping a friend without expecting repayment?",
+            "poles": [
+              {
+                "label": "Help on need",
+                "text": "I favor helping a friend without expecting repayment."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.24",
+          "archetype": null
+        },
+        {
+          "id": "xpi0025",
+          "name": "Balance over time",
+          "question": "How strongly do you favor looking for mutual effort over the life of a friendship?",
+          "poles": [
+            {
+              "key": "balance-over-time",
+              "label": "Balance over time"
+            }
+          ],
+          "research": {
+            "balance-over-time": {
+              "reasons": "Repeated one-way effort can build resentment; Taking turns shows we both want the connection",
+              "statistic": "No reliable statistic found.",
+              "move": "One friend is going through a long illness. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0025:balance-over-time#1",
+                  "text": "Repeated one-way effort can build resentment",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0025:balance-over-time#2",
+                  "text": "Taking turns shows we both want the connection",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor looking for mutual effort over the life of a friendship?",
+            "poles": [
+              {
+                "label": "Balance over time",
+                "text": "I favor looking for mutual effort over the life of a friendship."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.25",
+          "archetype": null
+        },
+        {
+          "id": "xpi0026",
+          "name": "Practical help",
+          "question": "How strongly do you favor offering to take on a concrete task for a struggling friend?",
+          "poles": [
+            {
+              "key": "practical-help",
+              "label": "Practical help"
+            }
+          ],
+          "research": {
+            "practical-help": {
+              "reasons": "A meal or ride can remove an immediate obstacle; I can show care when words fail me; Sharing the work can give a friend time to deal with something else",
+              "statistic": "No reliable statistic found.",
+              "move": "They have a particular way they want the job done. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0026:practical-help#1",
+                  "text": "A meal or ride can remove an immediate obstacle",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0026:practical-help#2",
+                  "text": "I can show care when words fail me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0026:practical-help#3",
+                  "text": "Sharing the work can give a friend time to deal with something else",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor offering to take on a concrete task for a struggling friend?",
+            "poles": [
+              {
+                "label": "Practical help",
+                "text": "I favor offering to take on a concrete task for a struggling friend."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.26",
+          "archetype": null
+        },
+        {
+          "id": "xpi0027",
+          "name": "Showing up",
+          "question": "How strongly do you favor making myself available when a friend faces a crisis?",
+          "poles": [
+            {
+              "key": "showing-up",
+              "label": "Showing up"
+            }
+          ],
+          "research": {
+            "showing-up": {
+              "reasons": "They should know they can depend on me; Company can make a frightening situation less lonely; I want them to know a difficult period will not end our friendship",
+              "statistic": "No reliable statistic found.",
+              "move": "Someone closer is already present. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0027:showing-up#1",
+                  "text": "They should know they can depend on me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0027:showing-up#2",
+                  "text": "Company can make a frightening situation less lonely",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0027:showing-up#3",
+                  "text": "I want them to know a difficult period will not end our friendship",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor making myself available when a friend faces a crisis?",
+            "poles": [
+              {
+                "label": "Showing up",
+                "text": "I favor making myself available when a friend faces a crisis."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.27",
+          "archetype": null
+        },
+        {
+          "id": "xpi0028",
+          "name": "Asking for help",
+          "question": "How strongly do you favor letting a friend know when I need support?",
+          "poles": [
+            {
+              "key": "asking-for-help",
+              "label": "Asking for help"
+            }
+          ],
+          "research": {
+            "asking-for-help": {
+              "reasons": "They may have no way to guess what I need; Trusting them with a difficulty can deepen our friendship",
+              "statistic": "No reliable statistic found.",
+              "move": "They already have a lot to deal with. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0028:asking-for-help#1",
+                  "text": "They may have no way to guess what I need",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0028:asking-for-help#2",
+                  "text": "Trusting them with a difficulty can deepen our friendship",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor letting a friend know when I need support?",
+            "poles": [
+              {
+                "label": "Asking for help",
+                "text": "I favor letting a friend know when I need support."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.28",
+          "archetype": null
+        },
+        {
+          "id": "xpi0029",
+          "name": "An open question",
+          "question": "How strongly do you favor asking a friend an open question about an experience?",
+          "poles": [
+            {
+              "key": "open-question",
+              "label": "An open question"
+            }
+          ],
+          "research": {
+            "open-question": {
+              "reasons": "I want to give them space to tell the story their way; I can discover something I would never have thought to ask directly",
+              "statistic": "No reliable statistic found.",
+              "move": "They seem exhausted by questions. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0029:open-question#1",
+                  "text": "I want to give them space to tell the story their way",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0029:open-question#2",
+                  "text": "I can discover something I would never have thought to ask directly",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor asking a friend an open question about an experience?",
+            "poles": [
+              {
+                "label": "An open question",
+                "text": "I favor asking a friend an open question about an experience."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.29",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpic05",
+      "name": "Personal limits and candor",
+      "about": "A truthful conversation can require privacy, a limit or a pause.",
+      "topics": [
+        {
+          "id": "xpi0030",
+          "name": "Keeping confidence",
+          "question": "How strongly do you favor asking before passing on a friend's personal news?",
+          "poles": [
+            {
+              "key": "keeping-confidence",
+              "label": "Keeping confidence"
+            }
+          ],
+          "research": {
+            "keeping-confidence": {
+              "reasons": "The story belongs to them; They need to trust that private conversations stay private",
+              "statistic": "No reliable statistic found.",
+              "move": "Sharing a detail could get them help they requested. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0030:keeping-confidence#1",
+                  "text": "The story belongs to them",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0030:keeping-confidence#2",
+                  "text": "They need to trust that private conversations stay private",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor asking before passing on a friend's personal news?",
+            "poles": [
+              {
+                "label": "Keeping confidence",
+                "text": "I favor asking before passing on a friend's personal news."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.30",
+          "archetype": null
+        },
+        {
+          "id": "xpi0031",
+          "name": "Separate friendships",
+          "question": "How strongly do you favor protecting room for a friend to have other close friends?",
+          "poles": [
+            {
+              "key": "separate-friendships",
+              "label": "Separate friendships"
+            }
+          ],
+          "research": {
+            "separate-friendships": {
+              "reasons": "I want them to have support beyond me; Closeness need not give me a claim on all their time",
+              "statistic": "No reliable statistic found.",
+              "move": "We have repeatedly lost plans to another friendship. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0031:separate-friendships#1",
+                  "text": "I want them to have support beyond me",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0031:separate-friendships#2",
+                  "text": "Closeness need not give me a claim on all their time",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor protecting room for a friend to have other close friends?",
+            "poles": [
+              {
+                "label": "Separate friendships",
+                "text": "I favor protecting room for a friend to have other close friends."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.31",
+          "archetype": null
+        },
+        {
+          "id": "xpi0032",
+          "name": "Declining a favor",
+          "question": "How strongly do you favor telling a friend when a request exceeds what I can give?",
+          "poles": [
+            {
+              "key": "declining-a-favor",
+              "label": "Declining a favor"
+            }
+          ],
+          "research": {
+            "declining-a-favor": {
+              "reasons": "I can protect my own capacity; A clear limit can prevent resentment later",
+              "statistic": "No reliable statistic found.",
+              "move": "I am the only person available today. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0032:declining-a-favor#1",
+                  "text": "I can protect my own capacity",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0032:declining-a-favor#2",
+                  "text": "A clear limit can prevent resentment later",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor telling a friend when a request exceeds what I can give?",
+            "poles": [
+              {
+                "label": "Declining a favor",
+                "text": "I favor telling a friend when a request exceeds what I can give."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.32",
+          "archetype": null
+        },
+        {
+          "id": "xpi0033",
+          "name": "Unwelcome honesty",
+          "question": "How strongly do you favor telling a friend privately when I think they made a mistake?",
+          "poles": [
+            {
+              "key": "unwelcome-honesty",
+              "label": "Unwelcome honesty"
+            }
+          ],
+          "research": {
+            "unwelcome-honesty": {
+              "reasons": "They may be missing something important; I want them to trust my praise when I give it",
+              "statistic": "No reliable statistic found.",
+              "move": "They have asked for comfort first. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0033:unwelcome-honesty#1",
+                  "text": "They may be missing something important",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0033:unwelcome-honesty#2",
+                  "text": "I want them to trust my praise when I give it",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor telling a friend privately when I think they made a mistake?",
+            "poles": [
+              {
+                "label": "Unwelcome honesty",
+                "text": "I favor telling a friend privately when I think they made a mistake."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.33",
+          "archetype": null
+        },
+        {
+          "id": "xpi0034",
+          "name": "Working through conflict",
+          "question": "How strongly do you favor raising a hurt directly with the friend involved?",
+          "poles": [
+            {
+              "key": "working-through-conflict",
+              "label": "Working through conflict"
+            }
+          ],
+          "research": {
+            "working-through-conflict": {
+              "reasons": "They get a chance to explain; We can agree on what needs to change",
+              "statistic": "No reliable statistic found.",
+              "move": "Earlier attempts have led to ridicule. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0034:working-through-conflict#1",
+                  "text": "They get a chance to explain",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0034:working-through-conflict#2",
+                  "text": "We can agree on what needs to change",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor raising a hurt directly with the friend involved?",
+            "poles": [
+              {
+                "label": "Working through conflict",
+                "text": "I favor raising a hurt directly with the friend involved."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.34",
+          "archetype": null
+        },
+        {
+          "id": "xpi0035",
+          "name": "A cooling pause",
+          "question": "How strongly do you favor taking time apart before responding to conflict?",
+          "poles": [
+            {
+              "key": "cooling-pause",
+              "label": "A cooling pause"
+            }
+          ],
+          "research": {
+            "cooling-pause": {
+              "reasons": "I am less likely to say something hurtful; Distance helps me work out what actually upset me",
+              "statistic": "No reliable statistic found.",
+              "move": "Silence itself is causing distress. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0035:cooling-pause#1",
+                  "text": "I am less likely to say something hurtful",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0035:cooling-pause#2",
+                  "text": "Distance helps me work out what actually upset me",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor taking time apart before responding to conflict?",
+            "poles": [
+              {
+                "label": "A cooling pause",
+                "text": "I favor taking time apart before responding to conflict."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.35",
+          "archetype": null
+        },
+        {
+          "id": "xpi0036",
+          "name": "An absent friend",
+          "question": "How strongly do you favor speaking up when someone criticizes a friend who is absent?",
+          "poles": [
+            {
+              "key": "absent-friend",
+              "label": "An absent friend"
+            }
+          ],
+          "research": {
+            "absent-friend": {
+              "reasons": "They cannot give their side of the story; I want friends to be able to trust me out of earshot",
+              "statistic": "No reliable statistic found.",
+              "move": "The speaker is describing a real harm. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0036:absent-friend#1",
+                  "text": "They cannot give their side of the story",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0036:absent-friend#2",
+                  "text": "I want friends to be able to trust me out of earshot",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor speaking up when someone criticizes a friend who is absent?",
+            "poles": [
+              {
+                "label": "An absent friend",
+                "text": "I favor speaking up when someone criticizes a friend who is absent."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.36",
+          "archetype": null
+        }
+      ]
+    },
+    {
+      "id": "xpic06",
+      "name": "Shared work and changing ties",
+      "about": "A project or a chapter of life can end without deciding everything else.",
+      "topics": [
+        {
+          "id": "xpi0037",
+          "name": "A friend at work",
+          "question": "How strongly do you favor allowing a working relationship to grow into friendship?",
+          "poles": [
+            {
+              "key": "friend-at-work",
+              "label": "A friend at work"
+            }
+          ],
+          "research": {
+            "friend-at-work": {
+              "reasons": "A colleague understands the pressures of the job; I enjoy having someone to look forward to seeing",
+              "statistic": "No reliable statistic found.",
+              "move": "One of us becomes the other's supervisor. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0037:friend-at-work#1",
+                  "text": "A colleague understands the pressures of the job",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0037:friend-at-work#2",
+                  "text": "I enjoy having someone to look forward to seeing",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor allowing a working relationship to grow into friendship?",
+            "poles": [
+              {
+                "label": "A friend at work",
+                "text": "I favor allowing a working relationship to grow into friendship."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.37",
+          "archetype": null
+        },
+        {
+          "id": "xpi0038",
+          "name": "Fair decisions",
+          "question": "How strongly do you favor keeping personal loyalty out of a joint project's decisions?",
+          "poles": [
+            {
+              "key": "fair-decisions",
+              "label": "Fair decisions"
+            }
+          ],
+          "research": {
+            "fair-decisions": {
+              "reasons": "Others need a fair chance; Visible favoritism can damage trust in the group",
+              "statistic": "No reliable statistic found.",
+              "move": "The friend is also the most qualified person. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0038:fair-decisions#1",
+                  "text": "Others need a fair chance",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0038:fair-decisions#2",
+                  "text": "Visible favoritism can damage trust in the group",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor keeping personal loyalty out of a joint project's decisions?",
+            "poles": [
+              {
+                "label": "Fair decisions",
+                "text": "I favor keeping personal loyalty out of a joint project's decisions."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.38",
+          "archetype": null
+        },
+        {
+          "id": "xpi0039",
+          "name": "Off-duty boundaries",
+          "question": "How strongly do you favor reserving some friendships at work for working hours?",
+          "poles": [
+            {
+              "key": "off-duty-boundaries",
+              "label": "Off-duty boundaries"
+            }
+          ],
+          "research": {
+            "off-duty-boundaries": {
+              "reasons": "I need a life apart from the job; A good collaboration can be enough for both of us",
+              "statistic": "No reliable statistic found.",
+              "move": "The project ends but we still enjoy meeting. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0039:off-duty-boundaries#1",
+                  "text": "I need a life apart from the job",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0039:off-duty-boundaries#2",
+                  "text": "A good collaboration can be enough for both of us",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "How strongly do you favor reserving some friendships at work for working hours?",
+            "poles": [
+              {
+                "label": "Off-duty boundaries",
+                "text": "I favor reserving some friendships at work for working hours."
+              }
+            ]
+          },
+          "widget": "monopole-slider",
+          "risk": false,
+          "source": "philo-research.md §3.39",
+          "archetype": null
+        },
+        {
+          "id": "xpi0040",
+          "name": "When the tie changes",
+          "question": "Which responses could you endorse when a friendship is no longer working?",
+          "poles": [
+            {
+              "key": "narrower-friendship",
+              "label": "A narrower friendship"
+            },
+            {
+              "key": "letting-contact-fade",
+              "label": "Letting contact fade"
+            },
+            {
+              "key": "naming-an-ending",
+              "label": "Naming an ending"
+            }
+          ],
+          "research": {
+            "narrower-friendship": {
+              "reasons": "I still enjoy part of what we do together; I can limit exposure to a recurring conflict",
+              "statistic": "No reliable statistic found.",
+              "move": "The conflict begins affecting the remaining activity. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0040:narrower-friendship#1",
+                  "text": "I still enjoy part of what we do together",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0040:narrower-friendship#2",
+                  "text": "I can limit exposure to a recurring conflict",
+                  "source": "research"
+                }
+              ]
+            },
+            "letting-contact-fade": {
+              "reasons": "Our lives may have moved apart without a single rupture; A formal ending can feel disproportionate to a casual tie",
+              "statistic": "No reliable statistic found.",
+              "move": "The other person continues making plans. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0040:letting-contact-fade#1",
+                  "text": "Our lives may have moved apart without a single rupture",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0040:letting-contact-fade#2",
+                  "text": "A formal ending can feel disproportionate to a casual tie",
+                  "source": "research"
+                }
+              ]
+            },
+            "naming-an-ending": {
+              "reasons": "I want to remove uncertainty about my intentions; I can explain a boundary that was repeatedly crossed",
+              "statistic": "No reliable statistic found.",
+              "move": "Direct contact feels unsafe. Would that change your view?",
+              "reasonList": [
+                {
+                  "id": "R:xpi0040:naming-an-ending#1",
+                  "text": "I want to remove uncertainty about my intentions",
+                  "source": "research"
+                },
+                {
+                  "id": "R:xpi0040:naming-an-ending#2",
+                  "text": "I can explain a boundary that was repeatedly crossed",
+                  "source": "research"
+                }
+              ]
+            }
+          },
+          "hovertip": {
+            "issue": "Which responses could you endorse when a friendship is no longer working?",
+            "poles": [
+              {
+                "label": "A narrower friendship",
+                "text": "I favor keeping some shared activities while withdrawing from others."
+              },
+              {
+                "label": "Letting contact fade",
+                "text": "I favor letting a friendship wind down gradually."
+              },
+              {
+                "label": "Naming an ending",
+                "text": "I favor telling a friend directly that I want to end the friendship."
+              }
+            ]
+          },
+          "widget": "triangle",
+          "risk": false,
+          "source": "philo-research.md §3.40",
+          "archetype": "multi-affinity",
+          "poleReading": "complement"
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "philo-the-introducer": {
+      "name": "The Introducer",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include the first invitation and a friend of a friend.",
+      "skin": "philocapades",
+      "stack": "The Introducer",
+      "stackKey": "philo-the-introducer",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-introducer.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Introducer",
+        "archetype": "The Introducer",
+        "aboutMe": "I am usually the one who makes the first invitation.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 68,
+              "intensity": 68
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "first-invitation": 79,
+              "intensity": 79
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "unstructured-time": 51,
+              "intensity": 51
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "friend-of-a-friend": 77,
+              "intensity": 77
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 70,
+              "shared-convictions": 30,
+              "intensity": 70
+            },
+            "receptivity": {
+              "common-interests": 60,
+              "shared-convictions": 26,
+              "intensity": 60
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "different-worlds": 74,
+              "intensity": 74
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "online-beginning": 60,
+              "intensity": 60
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "different-generations": 68,
+              "intensity": 68
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 20,
+              "broad-circle": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "small-inner-circle": 16,
+              "broad-circle": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "separate-circles": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "sharing-feelings": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "being-heard": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "follow-up-questions": 68,
+              "intensity": 68
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "quiet-company": 18,
+              "intensity": 18
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "trusted-sounding-board": 27,
+              "intensity": 27
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "small-gestures": 68,
+              "intensity": 68
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "standing-plans": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "talking-about-the-friendship": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 70,
+              "hearing-a-voice": 50,
+              "visit": 60,
+              "intensity": 70
+            },
+            "receptivity": {
+              "asynchronous-contact": 60,
+              "hearing-a-voice": 42,
+              "visit": 51,
+              "intensity": 60
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "easy-returns": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "reopening-contact": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "good-news": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "encouragement": 60,
+              "intensity": 60
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "help-on-need": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "balance-over-time": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "practical-help": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "showing-up": 27,
+              "intensity": 27
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "asking-for-help": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "open-question": 51,
+              "intensity": 51
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "keeping-confidence": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "separate-friendships": 68,
+              "intensity": 68
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "declining-a-favor": 51,
+              "intensity": 51
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "unwelcome-honesty": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "working-through-conflict": 51,
+              "intensity": 51
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "cooling-pause": 27,
+              "intensity": 27
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "absent-friend": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "friend-at-work": 60,
+              "intensity": 60
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "fair-decisions": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "off-duty-boundaries": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 40,
+              "letting-contact-fade": -30,
+              "naming-an-ending": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "narrower-friendship": 36,
+              "letting-contact-fade": -27,
+              "naming-an-ending": 36,
+              "intensity": 36
+            }
+          }
+        }
+      }
+    },
+    "philo-the-activity-partner": {
+      "name": "The Activity Partner",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include common interests and standing plans.",
+      "skin": "philocapades",
+      "stack": "The Activity Partner",
+      "stackKey": "philo-the-activity-partner",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-activity-partner.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Activity Partner",
+        "archetype": "The Activity Partner",
+        "aboutMe": "I like a standing plan and a shared interest without demanding disclosure.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "first-invitation": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "unstructured-time": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "friend-of-a-friend": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 100,
+              "shared-convictions": 60,
+              "intensity": 100
+            },
+            "receptivity": {
+              "common-interests": 68,
+              "shared-convictions": 41,
+              "intensity": 68
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "different-worlds": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "online-beginning": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "different-generations": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 40,
+              "broad-circle": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "small-inner-circle": 30,
+              "broad-circle": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "separate-circles": 24,
+              "intensity": 24
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "sharing-feelings": 16,
+              "intensity": 16
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "being-heard": 24,
+              "intensity": 24
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "follow-up-questions": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "quiet-company": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "trusted-sounding-board": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "small-gestures": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "standing-plans": 66,
+              "intensity": 66
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": -20,
+              "intensity": -20
+            },
+            "receptivity": {
+              "talking-about-the-friendship": -16,
+              "intensity": -16
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 70,
+              "hearing-a-voice": 50,
+              "visit": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "asynchronous-contact": 52,
+              "hearing-a-voice": 37,
+              "visit": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "easy-returns": 44,
+              "intensity": 44
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "reopening-contact": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "good-news": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "encouragement": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "help-on-need": 24,
+              "intensity": 24
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "balance-over-time": 44,
+              "intensity": 44
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "practical-help": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "showing-up": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "asking-for-help": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "open-question": 24,
+              "intensity": 24
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "keeping-confidence": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "separate-friendships": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "declining-a-favor": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "unwelcome-honesty": 44,
+              "intensity": 44
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "working-through-conflict": 32,
+              "intensity": 32
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "cooling-pause": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "absent-friend": 44,
+              "intensity": 44
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "friend-at-work": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "fair-decisions": 40,
+              "intensity": 40
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "off-duty-boundaries": 64,
+              "intensity": 64
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 70,
+              "letting-contact-fade": 50,
+              "naming-an-ending": 20,
+              "intensity": 70
+            },
+            "receptivity": {
+              "narrower-friendship": 52,
+              "letting-contact-fade": 37,
+              "naming-an-ending": 15,
+              "intensity": 52
+            }
+          }
+        }
+      }
+    },
+    "philo-the-easy-return": {
+      "name": "The Easy Return",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include easy returns and asynchronous contact.",
+      "skin": "philocapades",
+      "stack": "The Easy Return",
+      "stackKey": "philo-the-easy-return",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-easy-return.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Easy Return",
+        "archetype": "The Easy Return",
+        "aboutMe": "A gap in contact need not erase what we know about each other.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 37,
+              "intensity": 37
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "first-invitation": 28,
+              "intensity": 28
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "unstructured-time": 73,
+              "intensity": 73
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "friend-of-a-friend": 37,
+              "intensity": 37
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 50,
+              "shared-convictions": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "common-interests": 46,
+              "shared-convictions": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "different-worlds": 70,
+              "intensity": 70
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "online-beginning": 70,
+              "intensity": 70
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "different-generations": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 90,
+              "broad-circle": 60,
+              "intensity": 90
+            },
+            "receptivity": {
+              "small-inner-circle": 73,
+              "broad-circle": 49,
+              "intensity": 73
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "separate-circles": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "sharing-feelings": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "being-heard": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "follow-up-questions": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "quiet-company": 73,
+              "intensity": 73
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "trusted-sounding-board": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "small-gestures": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": -25,
+              "intensity": -25
+            },
+            "receptivity": {
+              "standing-plans": -23,
+              "intensity": -23
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "talking-about-the-friendship": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 97,
+              "hearing-a-voice": 50,
+              "visit": 90,
+              "intensity": 97
+            },
+            "receptivity": {
+              "asynchronous-contact": 79,
+              "hearing-a-voice": 40,
+              "visit": 73,
+              "intensity": 79
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "easy-returns": 81,
+              "intensity": 81
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "reopening-contact": 76,
+              "intensity": 76
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "good-news": 73,
+              "intensity": 73
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "encouragement": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "help-on-need": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "balance-over-time": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "practical-help": 37,
+              "intensity": 37
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "showing-up": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "asking-for-help": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "open-question": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "keeping-confidence": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "separate-friendships": 70,
+              "intensity": 70
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "declining-a-favor": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "unwelcome-honesty": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "working-through-conflict": 70,
+              "intensity": 70
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "cooling-pause": 37,
+              "intensity": 37
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "absent-friend": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "friend-at-work": 73,
+              "intensity": 73
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "fair-decisions": 61,
+              "intensity": 61
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "off-duty-boundaries": 37,
+              "intensity": 37
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 60,
+              "letting-contact-fade": 70,
+              "naming-an-ending": 50,
+              "intensity": 70
+            },
+            "receptivity": {
+              "narrower-friendship": 52,
+              "letting-contact-fade": 61,
+              "naming-an-ending": 44,
+              "intensity": 61
+            }
+          }
+        }
+      }
+    },
+    "philo-the-confidant": {
+      "name": "The Confidant",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include keeping confidence and sharing feelings.",
+      "skin": "philocapades",
+      "stack": "The Confidant",
+      "stackKey": "philo-the-confidant",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-confidant.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Confidant",
+        "archetype": "The Confidant",
+        "aboutMe": "I value a private conversation in which both of us can be honest.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 16,
+              "intensity": 16
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "first-invitation": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "unstructured-time": 23,
+              "intensity": 23
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "friend-of-a-friend": 23,
+              "intensity": 23
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 20,
+              "shared-convictions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "common-interests": 13,
+              "shared-convictions": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "different-worlds": 23,
+              "intensity": 23
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "online-beginning": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "different-generations": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 90,
+              "broad-circle": 20,
+              "intensity": 90
+            },
+            "receptivity": {
+              "small-inner-circle": 59,
+              "broad-circle": 13,
+              "intensity": 59
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "separate-circles": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "sharing-feelings": 64,
+              "intensity": 64
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "being-heard": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "follow-up-questions": 58,
+              "intensity": 58
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "quiet-company": 43,
+              "intensity": 43
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "trusted-sounding-board": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "small-gestures": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "standing-plans": 58,
+              "intensity": 58
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "talking-about-the-friendship": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 40,
+              "hearing-a-voice": 90,
+              "visit": 80,
+              "intensity": 90
+            },
+            "receptivity": {
+              "asynchronous-contact": 26,
+              "hearing-a-voice": 59,
+              "visit": 53,
+              "intensity": 59
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "easy-returns": 23,
+              "intensity": 23
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "reopening-contact": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "good-news": 43,
+              "intensity": 43
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "encouragement": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "help-on-need": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "balance-over-time": 58,
+              "intensity": 58
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "practical-help": 23,
+              "intensity": 23
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "showing-up": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "asking-for-help": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "open-question": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "keeping-confidence": 66,
+              "intensity": 66
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "separate-friendships": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "declining-a-favor": 43,
+              "intensity": 43
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "unwelcome-honesty": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "working-through-conflict": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "cooling-pause": 50,
+              "intensity": 50
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "absent-friend": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "friend-at-work": 31,
+              "intensity": 31
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "fair-decisions": 16,
+              "intensity": 16
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "off-duty-boundaries": 16,
+              "intensity": 16
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 30,
+              "letting-contact-fade": -58,
+              "naming-an-ending": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "narrower-friendship": 22,
+              "letting-contact-fade": -42,
+              "naming-an-ending": 50,
+              "intensity": 50
+            }
+          }
+        }
+      }
+    },
+    "philo-the-dependable-neighbor": {
+      "name": "The Dependable Neighbor",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include showing up and practical help.",
+      "skin": "philocapades",
+      "stack": "The Dependable Neighbor",
+      "stackKey": "philo-the-dependable-neighbor",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-dependable-neighbor.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Dependable Neighbor",
+        "archetype": "The Dependable Neighbor",
+        "aboutMe": "I can bring dinner, make the trip or celebrate something that matters to you.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 48,
+              "intensity": 48
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "first-invitation": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "unstructured-time": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "friend-of-a-friend": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 70,
+              "shared-convictions": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "common-interests": 62,
+              "shared-convictions": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "different-worlds": 48,
+              "intensity": 48
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "online-beginning": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "different-generations": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 80,
+              "broad-circle": 30,
+              "intensity": 80
+            },
+            "receptivity": {
+              "small-inner-circle": 71,
+              "broad-circle": 27,
+              "intensity": 71
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "separate-circles": 19,
+              "intensity": 19
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "sharing-feelings": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "being-heard": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "follow-up-questions": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "quiet-company": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "trusted-sounding-board": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "small-gestures": 62,
+              "intensity": 62
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "standing-plans": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "talking-about-the-friendship": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 60,
+              "hearing-a-voice": 90,
+              "visit": 70,
+              "intensity": 90
+            },
+            "receptivity": {
+              "asynchronous-contact": 50,
+              "hearing-a-voice": 75,
+              "visit": 58,
+              "intensity": 75
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "easy-returns": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "reopening-contact": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "good-news": 78,
+              "intensity": 78
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "encouragement": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "help-on-need": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "balance-over-time": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "practical-help": 81,
+              "intensity": 81
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "showing-up": 83,
+              "intensity": 83
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "asking-for-help": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "open-question": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "keeping-confidence": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "separate-friendships": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "declining-a-favor": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "unwelcome-honesty": 71,
+              "intensity": 71
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "working-through-conflict": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "cooling-pause": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "absent-friend": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "friend-at-work": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "fair-decisions": 75,
+              "intensity": 75
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "off-duty-boundaries": 28,
+              "intensity": 28
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 50,
+              "letting-contact-fade": -35,
+              "naming-an-ending": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "narrower-friendship": 44,
+              "letting-contact-fade": -31,
+              "naming-an-ending": 62,
+              "intensity": 62
+            }
+          }
+        }
+      }
+    },
+    "philo-the-boundary-keeper": {
+      "name": "The Boundary Keeper",
+      "kind": "archetype",
+      "count": 40,
+      "about": "Central commitments include declining a favor and separate friendships.",
+      "skin": "philocapades",
+      "stack": "The Boundary Keeper",
+      "stackKey": "philo-the-boundary-keeper",
+      "date": "2026",
+      "emblem": "images/emblems/philo-the-boundary-keeper.svg",
+      "payload": {
+        "app": "sexcapades",
+        "version": 16,
+        "noFlash": true,
+        "profileName": "The Boundary Keeper",
+        "archetype": "The Boundary Keeper",
+        "aboutMe": "I try to make commitments that leave us both free to say no.",
+        "skin": "philocapades",
+        "ratings": {
+          "xpi0001": {
+            "advocacy": {
+              "returning-to-the-same-place": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "returning-to-the-same-place": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0002": {
+            "advocacy": {
+              "first-invitation": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "first-invitation": 28,
+              "intensity": 28
+            }
+          },
+          "xpi0003": {
+            "advocacy": {
+              "unstructured-time": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "unstructured-time": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0004": {
+            "advocacy": {
+              "friend-of-a-friend": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "friend-of-a-friend": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0005": {
+            "advocacy": {
+              "common-interests": 60,
+              "shared-convictions": 40,
+              "intensity": 60
+            },
+            "receptivity": {
+              "common-interests": 39,
+              "shared-convictions": 26,
+              "intensity": 39
+            }
+          },
+          "xpi0006": {
+            "advocacy": {
+              "different-worlds": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "different-worlds": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0007": {
+            "advocacy": {
+              "online-beginning": 30,
+              "intensity": 30
+            },
+            "receptivity": {
+              "online-beginning": 21,
+              "intensity": 21
+            }
+          },
+          "xpi0008": {
+            "advocacy": {
+              "different-generations": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "different-generations": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0009": {
+            "advocacy": {
+              "small-inner-circle": 60,
+              "broad-circle": 40,
+              "intensity": 60
+            },
+            "receptivity": {
+              "small-inner-circle": 39,
+              "broad-circle": 26,
+              "intensity": 39
+            }
+          },
+          "xpi0010": {
+            "advocacy": {
+              "separate-circles": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "separate-circles": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0011": {
+            "advocacy": {
+              "sharing-feelings": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "sharing-feelings": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0012": {
+            "advocacy": {
+              "being-heard": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "being-heard": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0013": {
+            "advocacy": {
+              "follow-up-questions": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "follow-up-questions": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0014": {
+            "advocacy": {
+              "quiet-company": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "quiet-company": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0015": {
+            "advocacy": {
+              "trusted-sounding-board": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "trusted-sounding-board": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0016": {
+            "advocacy": {
+              "small-gestures": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "small-gestures": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0017": {
+            "advocacy": {
+              "standing-plans": 20,
+              "intensity": 20
+            },
+            "receptivity": {
+              "standing-plans": 14,
+              "intensity": 14
+            }
+          },
+          "xpi0018": {
+            "advocacy": {
+              "talking-about-the-friendship": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "talking-about-the-friendship": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0019": {
+            "advocacy": {
+              "asynchronous-contact": 90,
+              "hearing-a-voice": 40,
+              "visit": 40,
+              "intensity": 90
+            },
+            "receptivity": {
+              "asynchronous-contact": 53,
+              "hearing-a-voice": 24,
+              "visit": 24,
+              "intensity": 53
+            }
+          },
+          "xpi0020": {
+            "advocacy": {
+              "easy-returns": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "easy-returns": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0021": {
+            "advocacy": {
+              "reopening-contact": 60,
+              "intensity": 60
+            },
+            "receptivity": {
+              "reopening-contact": 39,
+              "intensity": 39
+            }
+          },
+          "xpi0022": {
+            "advocacy": {
+              "good-news": 40,
+              "intensity": 40
+            },
+            "receptivity": {
+              "good-news": 28,
+              "intensity": 28
+            }
+          },
+          "xpi0023": {
+            "advocacy": {
+              "encouragement": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "encouragement": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0024": {
+            "advocacy": {
+              "help-on-need": -12,
+              "intensity": -12
+            },
+            "receptivity": {
+              "help-on-need": -9,
+              "intensity": -9
+            }
+          },
+          "xpi0025": {
+            "advocacy": {
+              "balance-over-time": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "balance-over-time": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0026": {
+            "advocacy": {
+              "practical-help": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "practical-help": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0027": {
+            "advocacy": {
+              "showing-up": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "showing-up": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0028": {
+            "advocacy": {
+              "asking-for-help": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "asking-for-help": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0029": {
+            "advocacy": {
+              "open-question": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "open-question": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0030": {
+            "advocacy": {
+              "keeping-confidence": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "keeping-confidence": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0031": {
+            "advocacy": {
+              "separate-friendships": 97,
+              "intensity": 97
+            },
+            "receptivity": {
+              "separate-friendships": 57,
+              "intensity": 57
+            }
+          },
+          "xpi0032": {
+            "advocacy": {
+              "declining-a-favor": 100,
+              "intensity": 100
+            },
+            "receptivity": {
+              "declining-a-favor": 59,
+              "intensity": 59
+            }
+          },
+          "xpi0033": {
+            "advocacy": {
+              "unwelcome-honesty": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "unwelcome-honesty": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0034": {
+            "advocacy": {
+              "working-through-conflict": 70,
+              "intensity": 70
+            },
+            "receptivity": {
+              "working-through-conflict": 46,
+              "intensity": 46
+            }
+          },
+          "xpi0035": {
+            "advocacy": {
+              "cooling-pause": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "cooling-pause": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0036": {
+            "advocacy": {
+              "absent-friend": 80,
+              "intensity": 80
+            },
+            "receptivity": {
+              "absent-friend": 52,
+              "intensity": 52
+            }
+          },
+          "xpi0037": {
+            "advocacy": {
+              "friend-at-work": 50,
+              "intensity": 50
+            },
+            "receptivity": {
+              "friend-at-work": 36,
+              "intensity": 36
+            }
+          },
+          "xpi0038": {
+            "advocacy": {
+              "fair-decisions": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "fair-decisions": 53,
+              "intensity": 53
+            }
+          },
+          "xpi0039": {
+            "advocacy": {
+              "off-duty-boundaries": 94,
+              "intensity": 94
+            },
+            "receptivity": {
+              "off-duty-boundaries": 55,
+              "intensity": 55
+            }
+          },
+          "xpi0040": {
+            "advocacy": {
+              "narrower-friendship": 90,
+              "letting-contact-fade": 80,
+              "naming-an-ending": 90,
+              "intensity": 90
+            },
+            "receptivity": {
+              "narrower-friendship": 53,
+              "letting-contact-fade": 47,
+              "naming-an-ending": 53,
+              "intensity": 53
+            }
+          }
+        }
+      }
+    }
+  },
+  "scribe": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Write a conversation. Imagine a friend who rarely writes but comes when needed. Compare that bond with a companion you see every week and would hesitate to call in a crisis. Each relationship may be enough on its own terms.",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  },
+  "sceneSetter": {
+    "genre": "discussion",
+    "output": "discussion",
+    "explicitness": "none",
+    "panel": "discussion",
+    "prompt": {
+      "opening": "Plan a discussion. Imagine a friend who rarely writes but comes when needed. Compare that bond with a companion you see every week and would hesitate to call in a crisis. Each relationship may be enough on its own terms.",
+      "rules": [
+        "Keep to selected topics and invite participation without requiring it.",
+        "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+        "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+        "Treat possible changes of mind as questions. Never assign a motive from a score.",
+        "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+      ],
+      "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+    },
+    "phases": []
+  }
+}
