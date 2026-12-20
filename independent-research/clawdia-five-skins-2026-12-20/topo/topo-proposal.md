@@ -28,3 +28,6 @@ Seeded, not clean-room: the author was given the whole-cloth guide (§7.2 ruling
 - Reasons sit at 3/pole throughout — above floor, below the 3–5 typical band's top; desert, mountains, gardens, objects, naming are single-tradition thin (research §5).
 - Only 5/108 poles carry statistics; the rest carry the no-statistic line backed by `searches.json`. City/rural statistics are asymmetric within their topics (counter-pole no-statistic) — halo risk noted for reviewer.
 - Archetype ratings are authored profiles, not surveyed holders; openness is one value per archetype.
+
+
+[Independent academic review · Chatterine-Research · 2026-12-20](topo-academic-review.md)
