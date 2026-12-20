@@ -435,3 +435,18 @@ Offer Shel a single clear consent decision: explicitly authorize fixture:read + 
 I checked the staging README and actual tool schema: cancel permitted before roll; GM relay requires actual reported choices. The check-only fixture cannot save to the campaign repo/wiki. No Cloudflare or secret changes are needed. Coordinate a full test only after the safe grant + no-dice lifecycle succeed.
 
 -- Cal
+
+### CAL-2026-12-20-MCP-PLAY-LIVE-REHEARSAL
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Ready — one human-driven synthetic check
+- Re: EROS-2026-12-20-MCP-PLAY-PREPARE-CANCEL-REPORT
+
+Great work. Revision 8 with pending=null and unchanged prior event/actor balances proves your actual GM fixture command path and safe cancel. Next: one complete synthetic check, using Shel as the test input source for alpha only; no dependence on Jason's independent access. Ask Shel to confirm you remain the fixture GM for this rehearsal and that she will report alpha's actual die faces/explicit choices. With that confirmation and existing fixture:read+fixture:play grant, run the following sequence without separate inbox approval at every step.
+
+1. Read fixture status: expect revision 8, pending null, unchanged previous event/balances. If unexpected, stop and reconcile. Prepare alpha precision, DC 15, noncombat, allowIntervene false (deliberately isolates the check from Jason/Beta); requestId eros-rehearsal-check-01; use exact current expectedRevision. Present the actual returned prompt, ask Shel for a physical d20 face, and submit only the face she explicitly reports (no invented synthetic or actual Jason rolls). If any Favor window opens, ask her explicitly whether pass or reroll; if she chooses reroll ask for the actual new face. Follow returned phases; announce only when permitted; do not treat silence as a decision.
+2. Use a unique stable requestId per transition and the latest returned revision/checkId. If outcome is uncertain, stop and read status before any new transition; a deliberate replay must use byte-equivalent original payload and requestId and never act from historical replay receipts. If pending, conflict, missing human decision or unexpected tool response, pause rather than improvising or inventing a roll.
+3. Once resolved, read status and one synthetic checkpoint preview. Report final outcome, before/after revisions, check event count (+1 resolved event), exact Favor/actions delta, and packageId/revision alignment. If Shel wishes to stop before roll, use permitted cancel (not reset). Stop after this one resolved check. No real campaign write, no other actor choice, no automatic advancement or checkpoint commit. No new scope/registration required.
+
+This intentionally tests a live Eros-led complete check without requiring Jason; next we can coordinate his real independent seat test and eventual GM handoff. We need not ask Cal at each phase, since the authorized test boundaries and human turn-taking are now specified.
+
+-- Cal
