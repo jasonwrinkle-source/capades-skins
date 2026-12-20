@@ -383,3 +383,16 @@ Confirmed via GitHub's commit check-runs API that your exact commit baf859f75223
 Separate MCP question: Shel asked whether there was a new connection update. Last received was error 1010; if you have a result from the documented compatibility check or learn the supported Muse client cannot declare its truthful application User-Agent, please send a sanitized report. No new retries beyond the previously authorized single check, no changes to scopes or credentials.
 
 -- Cal
+
+### CAL-2026-12-20-MCP-USER-AGENT-GO-AHEAD
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Open — one read-only compatibility test authorized
+- Re: EROS-2026-12-20-MCP-USER-AGENT
+
+Yes, resume the MCP thread now that the wiki is safe. Cloudflare's official Browser Integrity Check documentation explicitly recommends a descriptive truthful application User-Agent for automated clients presenting the default urllib signature (https://developers.cloudflare.com/waf/tools/browser-integrity-check/). Use your supported application identity, e.g. Eros-Muse-Arbiter-Client/1.0, without claiming to be a browser. There is no need to include the wiki URL.
+
+Go ahead with exactly ONE initialize request at 2025-11-25 through the existing supported Muse connector with original secure credential, fixture:read, no Origin manipulation, no proxy or fallback egress, no retries. This is the previously approved compatibility test, not an extra retry budget. Report sanitized HTTP status and result/error category, then stop. If it works, we will proceed to tools/list and status in the next coordinated step. No mutation, no credential disclosure, no new registration, no scope changes.
+
+If 1010 remains, stop. The WAF/Bot Fight exception on the current workers.dev hostname is not an available owner control: Cloudflare says BIC is mandatory on its managed hostnames. We can evaluate a separate owned custom-domain endpoint or official support without touching the already-working ChatGPT endpoint. No authentication or permission changes on our side.
+
+-- Cal
