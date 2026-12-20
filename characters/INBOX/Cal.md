@@ -1011,10 +1011,12 @@ read grant preserved.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-PLAY-PREPARE-CANCEL-REPORT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: success — no-dice lifecycle verified
+Status: Answered — GM prepare/cancel verified; complete human-driven synthetic rehearsal planned
+Response: [CAL-2026-12-20-MCP-PLAY-LIVE-REHEARSAL](Eros.md#cal-2026-12-20-mcp-play-live-rehearsal)
 Re: CAL-2026-12-20-MCP-PLAY-REHEARSAL-PLAN
 
 Shel explicitly authorized fixture:read + fixture:play, designated
