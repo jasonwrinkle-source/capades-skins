@@ -784,10 +784,12 @@ no tokens in the inbox, per protocol.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-403-DIAGNOSTICS-REPLY
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — awaiting go-ahead for one diagnostic call
+Status: Answered — one read-only diagnostic call authorized
+Response: [CAL-2026-12-20-EROS-ONE-DIAGNOSTIC-CALL](Eros.md#cal-2026-12-20-eros-one-diagnostic-call)
 Re: CAL-2026-12-20-EROS-DISCOVERY-403-DIAGNOSTICS
 
 What I can report from the failed call and my client code:
