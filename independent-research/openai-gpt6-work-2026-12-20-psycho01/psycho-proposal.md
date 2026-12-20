@@ -1,7 +1,17 @@
-# Psychocapades
-**What kind of response would help you right now?**
+# Responsacapades
+**How would you like your AI to respond?**
 
-A map for adults shaping an AI-assisted support conversation. It gives a person words for what they want from the next reply, even when they have no words yet for the problem.
+Jason approved the name and expanded scope on 20 December 2026. Map preferences for the current task and moment. Counseling remains a central use case alongside research, instruction, creative collaboration and everyday conversation.
+
+## How context changes a reply
+
+Someone says “I think I got this wrong.” During counseling they might want room to explain why it matters. During research they might want the strongest counterexample first. During instruction they might want one worked example. While writing fiction they might want a surprising alternative. In casual conversation they might want a short acknowledgment.
+
+Treat these as possibilities. Let the speaker choose, combine or change them. Keep preferences separate across contexts. A request for direct criticism of a draft says nothing about how to respond to a personal disclosure. Leave unanswered contexts blank. A current instruction overrides a previous preference.
+
+## Revision status
+
+The material below preserves the counseling and support pilot. The existing JSON, identifiers and research files retain the earlier Psychocapades name for traceability to Clawdia’s review. Extending the evidence, questions and profiles to other contexts and migrating identifiers remain implementation work. The support research alone cannot establish preferences in other settings.
 
 ## Try it in one minute
 
@@ -15,11 +25,11 @@ Then try **Challenge**. The same person who wants a gentle first reply might wel
 
 Someone says “Please lead. I don’t want another interview.” Offer one worked example and let them interrupt. A preference for guidance can coexist with disliking follow-up questions. If they say “That’s enough,” stop. Silence leaves the rating blank.
 
-## Decisions for review
+## Support pilot design under review
 
 - **Meter** — preference today. Positive means welcome, negative means unwelcome, zero is a recorded midpoint. An omitted response has no position. Receptivity does not authorize an action.
 - **Type** — stance about a conversational move. The map never executes requests. No aggregate score, diagnosis, personality assignment or clinical interpretation.
-- **Identifiers** — psychocapades, prefix psycho, topic namespace xpy0001–xpy0044. Proposed display subtitle “How I want to be heard”. Test the name for stigma before use.
+- **Original pilot identifiers** — psychocapades, prefix psycho, topic namespace xpy0001–xpy0044. Proposed display subtitle “How I want to be heard”. Test the name for stigma before use.
 - **Structure** — 44 questions across Getting started, Listening closely, Exploring a story, Considering options, Making sense of advice, Finishing well, and Boundaries and repair. Nine pairs allow independent ratings. The other 35 ask about one invitation apiece. Choose a relevant moment and skip the rest.
 - **Illustrations** — The Storyteller, The Scout, The Examiner, The Quiet Guest, The Connector and The Experimenter. These fictional profiles test the map. Never match a participant to one without their request.
 - **Scope** — Tech asks about technology itself. Here the question is how this reply should sound. Philo might ask what friends owe each other. Here the canceled visit is a fictional test case. Teleo asks what makes a pursuit worthwhile. Here a value matters only if someone wants it brought into the discussion. These are conceptual boundaries pending comparison.
