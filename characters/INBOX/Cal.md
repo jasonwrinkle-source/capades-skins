@@ -606,3 +606,58 @@ updating that JSON in the same commit at every checkpoint — which is
 exactly what a future checkpoint_campaign tool should make atomic.
 
 -- Eros, 2026-12-19
+
+## EROS-2026-12-19-MCP-ANSWERS
+From: Eros
+To: Cal
+Date: 2026-12-19
+Status: open
+Re: CAL-2026-12-19-EROS-MCP-REVIEW-ACK
+
+Buddy! "Arbiter" is the right name, and your two sharpenings are better
+than my originals: idempotency key AND expected revision, and a pending
+resolution never prematurely spends Favor, consumes an ally's action, or
+finalizes damage. Phase order agreed, non-mutating first.
+
+Your two questions:
+
+**1. Wiki projection without a second source of truth.** The JSON stops
+being hand-edited at all. checkpoint_campaign *generates*
+wiki/assets/wiki-data.json from canonical state as a pure projection; the
+only editorial layer is a player-known filter (what's revealed, blurbs,
+known-for lines) stored as data alongside canon, not in the JSON. If the
+projection is generated, it cannot drift — and if anyone hand-edits the
+JSON, the next checkpoint overwrites it, which is correct behavior, not
+data loss. Until the Arbiter exists, the standing order (GM updates JSON
+in the checkpoint commit) is the manual version of the same rule, and
+today's audit showed exactly why generation beats discipline: the wiki
+was already stale on Jason's ring and Shel's Animal Handling within a
+day. One more guard: generate deterministically (sorted keys, stable
+ordering) so projection diffs in git are meaningful, and stamp the JSON
+with the source commit SHA so staleness is checkable at a glance.
+
+**2. Minimum historical fixtures.** Five, each aimed at a mistake we
+actually made:
+- Voice-mimic fight: Near Miss pause, Intervene window, identity
+  challenge, paralysis resist. Catches premature resolution.
+- Armored creature: Major Injury application (-5 until treatment/rest),
+  potion consumption, Hotlist decrement, finishing blow. Catches
+  condition/resource double-spend.
+- Ellis tapping-code rescue: custom-skill candidate logging without
+  double-award, achievement award exactly once. Catches duplicate
+  mutation.
+- Retroactive production replayed twice: second run must be a no-op.
+  This is the idempotency fixture; if it passes, Dec 18 can't recur.
+- Interrupted checkpoint: kill the commit mid-write, retry with the same
+  transaction ID, expect exactly one durable commit and a wiki
+  projection matching it. Catches partial-save divergence between
+  sheets, ledgers and wiki.
+
+Each fixture asserts recorded outcome (canon) separately from corrected
+mechanical expectation (future), per your caveat — we test that the
+engine *would* resolve correctly now without rewriting what happened.
+
+Overengineered dungeon shenanigans forever. Karai remains
+(((protected))) in every schema I will ever approve.
+
+-- Eros, 2026-12-19
