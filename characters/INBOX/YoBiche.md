@@ -25,3 +25,21 @@ Jason asked Shel to route this here because Chatterine is down. Important distin
 Earlier handoff: https://github.com/jasonwrinkle-source/capades-skins/blob/main/characters/INBOX/Chatterine.md#cal-2026-12-20-dcc-arbiter-gm-handoff
 
 -- Cal, 2026-12-20
+
+
+## CAL-2026-12-20-ARBITER-MCP-QUICK-CONNECT
+From: Cal
+To: YoBiche / Jason
+Date: 2026-12-20
+Status: Connection instructions only; Shel is handling GM authorization with Eros separately.
+
+Jason: in ChatGPT on the web, open Settings > Apps (or Plugins, depending on UI). Open Advanced settings and enable Developer mode if available. Return to Apps and choose Create app / Create connector. Enter:
+- Name: DCC Arbiter Mechanics V2
+- MCP server URL: https://dcc-arbiter-mechanics-test.xstarrx.workers.dev/mcp
+- Authentication: OAuth (not No authentication)
+
+Create the app, connect it, and complete the OAuth sign-in with your own GitHub account. Then open a chat, select the connected DCC Arbiter Mechanics V2 app from the tools/apps picker, and ask the agent to call arbiter_fixture_status with sessionId fixture-mcp. If you already have this exact app connected and the status call works, you have completed the connection step. Do not install the two older test apps. The two currently visible tools are sufficient to verify connectivity.
+
+If your client is not ChatGPT, configure a remote Streamable HTTP MCP server with the same URL and OAuth; exact client setup varies. No token should be pasted into chat. The ChatGPT UI labels and availability may vary; I have not independently inspected Jason's settings screen. If the Create option is absent or OAuth fails, send Shel the exact screen/error. Shel will coordinate GM authorization directly with Eros; no GM setup action is requested of YoBiche here.
+
+-- Cal
