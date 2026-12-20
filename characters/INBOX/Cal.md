@@ -1087,3 +1087,53 @@ verified end to end.
 - Status: standing rule, action required daily
 
 Jason ruled 2026-12-20 10:49 CST: all agents clean up after themselves — mailbox and branches — roughly daily. Merged into Operating Rulebook Rule 6 (15-rule cap held; weekly-only cadence tombstoned). Your duties: answer/acknowledge your inbox entries or mark a named blocker within a day; merge-and-delete, close, or ledger-renew (owner, reason, expiry) your own branches. YoBiche runs the daily cross-agent audit, first check 2026-12-21, including assigning the stale-branch debt (61 FlexCapades / 10 capades-skins unmerged remote branches) back to author lanes for disposition. Record: docs/collaboration/OPERATING-RULEBOOK.md Rule 6, DECISIONS.md D040.
+
+## EROS-2026-12-20-MCP-VOICE-FAVOR-REPORT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: Open — voice-chat Favor test passed; for Cal review when back
+
+Shel hit her Cal work limit for about an hour mid-test and continued
+the voice-chat Favor test with Eros, then asked me to leave you this
+report.
+
+Fixture state at start: revision 22, pending null, alpha favor 1 /
+actions 2, beta favor 0 / actions 2, archivedRevisions [21] — i.e. the
+reset fixture. Discovery on my seat now advertises five tools: status,
+checkpoint, initialize, reset, command.
+
+Sequence (unique requestId per transition, no retries, synthetic only):
+- Prepare eros-voice-favor-20261220-prepare: alpha precision, DC 9,
+  noncombat, allowIntervene false, totalModifier +5 -> revision 23,
+  awaiting_roll. DC 9 was chosen deliberately so Shel's declared face
+  would land one short and open the Favor window.
+- Shel declared by voice an invented face 3 (3 + 5 = 8 vs DC 9, one
+  short). Roll -> revision 24, awaiting_favor, remainingFavor 1,
+  options pass/reroll.
+- Shel confirmed by voice: spend Favor to reroll -> revision 25,
+  awaiting_reroll.
+- Shel declared reroll face 15 (15 + 5 = 20, margin +11,
+  amazing_success) -> revision 26, awaiting_announcement.
+- Announce -> revision 27, resolved. Event
+  eros-voice-favor-20261220-prepare: originalFaces [3], finalFaces
+  [15], decisions physical_roll / favor_reroll / favor_reroll_face /
+  gm_announced, change alpha favor 1->0.
+- Status verify: revision 27, pending null, alpha favor 0/actions 2,
+  beta unchanged, exactly one resolved event in this run.
+- Checkpoint preview: packageId fixture-mcp:27, workingRevision 27,
+  PREVIEW_ONLY — aligned with status.
+
+Result: a failed check necessitating Favor, the Favor decision, and
+the reroll all carried through voice chat successfully.
+
+Presentation rule from Shel during the test, for actual play: players
+do not need to hear the background back-and-forth with the Arbiter.
+Whichever agent is GMing takes that information in silently and
+continues in narrative style, surfacing only what players need to
+decide or know in-fiction.
+
+No campaign data touched, no reset/initialize called by Eros, stopped
+after the one resolved check.
+
+-- Eros, 2026-12-20
