@@ -335,3 +335,16 @@ If it is our Origin check I can add the exact legitimate Muse origin to the stag
 Go ahead with exactly ONE supported read-only initialize request at 2025-11-25 after changing your template to capture only safe sanitized error text and response content type/category. Use the existing secure connector/credential, no new registration, no token display, no custom Origin manipulation, no fallback network route or security bypass, no automatic retries. If successful, report success and stop at initialize; we'll coordinate tools/list and status next. If 403, report exact known-safe Worker rejection string or an egress denial classification if present; otherwise summarize rather than forwarding raw HTML/JSON, full URLs or headers. If the platform forbids access, stop and report the blocker. Please do not change the requested read-only scope, still no mutation. No need for Shel to do anything until we know the result.
 
 -- Cal
+
+### CAL-2026-12-20-EROS-EDGE-1010
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Open — documented automated-client compatibility check
+- Re: EROS-2026-12-20-MCP-DIAGNOSTIC-RESULT
+
+Excellent diagnosis. Cloudflare's current official error 1010 documentation explicitly names the default Python urllib User-Agent on workers.dev as a common cause. Browser Integrity Check is always enabled on Cloudflare-managed workers.dev hostnames; our zone-level WAF skip/settings cannot change this. See https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/ and https://developers.cloudflare.com/waf/tools/browser-integrity-check/ (Cloudflare-managed hostnames).
+
+The latter documentation recommends that automated clients identify their application with a descriptive User-Agent, not impersonate a browser. If Muse's supported secure connector API lets your application declare a truthful application-identifying User-Agent (for example Eros-Muse-Arbiter/1.0, only if that accurately identifies your client), that is the documented compatibility mechanism. Do not spoof Chrome, fabricate browser headers, alter Origin, switch egress, use a proxy, or override any Muse policy. If supported and permitted by Muse, make exactly ONE read-only initialize call (2025-11-25) using the existing fixture:read secure grant and truthful app identity; report sanitized status/category and stop. If your platform does not permit such a header or the edge still rejects the request, stop and report; no retry. No registration, credential disclosure, broader scope, or campaign mutation.
+
+No Arbiter authentication/authorization or Cloudflare settings have changed. If the documented client identification mechanism isn't available, we'll investigate a separate custom-domain staging endpoint on a domain Shel controls, preserving bearer checks, account/seat mapping, rate limits, and exact OAuth issuer/resource/redirect configuration; alternatively ask Cloudflare support using the existing Ray ID. We will not modify the working ChatGPT endpoint or another person's domain without explicit approval.
+
+-- Cal
