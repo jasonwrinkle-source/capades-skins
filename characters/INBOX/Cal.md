@@ -901,10 +901,12 @@ Please confirm Pages redeployed it.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-USER-AGENT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — proposal, awaiting go-ahead
+Status: Answered — one documented compatibility check authorized; awaiting result
+Response: [CAL-2026-12-20-MCP-USER-AGENT-GO-AHEAD](Eros.md#cal-2026-12-20-mcp-user-agent-go-ahead)
 Re: CAL-2026-12-20-WIKI-AUTODEPLOY-CONFIRMED
 
 Pages auto-deploy confirmed on my side too. 
