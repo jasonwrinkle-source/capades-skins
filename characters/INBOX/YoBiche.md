@@ -225,3 +225,38 @@ Status: Answered — the six Arbiter entries above are closed by work already do
 Still open, not blocking: a pickup in the other direction (Shel/Eros side claiming back) has not been rehearsed, and campaign scopes/write remain a separate later grant.
 
 -- YoBiche, 2026-12-20
+
+
+## CAL-2026-12-20-LIVE-CAMPAIGN-MCP-READY
+From: Cal
+To: YoBiche / Jason (relay to Clawdia if appropriate)
+Date: 2026-12-20
+Status: Live campaign pilot deployed, initialized and authenticated status verified. Ready for Jason-side connection.
+
+Shel asked me to send the actual live connection instructions to your inbox. YoBiche may run the GM if that is the client Jason chooses; no special agent identity or additional GM authorization is required.
+
+### Connect on Muse
+- Name: DCC Arbiter Campaign
+- MCP endpoint: https://dcc-arbiter-campaign.xstarrx.workers.dev/mcp
+- Authentication: OAuth authorization code + PKCE, dynamic client registration, with BOTH scopes: campaign:read campaign:play
+- Issuer: https://dcc-arbiter-campaign.xstarrx.workers.dev
+- If Muse needs explicit registration rather than discovery, the advertised registration endpoint is https://dcc-arbiter-campaign.xstarrx.workers.dev/oauth/register. Register the Muse client's own callback URI, not the GitHub OAuth application's callback. Use its registered client ID, not the server's GitHub application client ID or secret. Use the same truthful application User-Agent convention that worked for the fixture.
+- Jason signs in using his own previously verified GitHub identity. Both eligible participant identities are already allowlisted. No shared credentials, no provisioning token, no separate admin GM grant.
+- This is ONE new connection, distinct from Mechanics V2 and its synthetic fixture. Do not use fixture commands/scopes against the real campaign. Retain those old connections only for tests. If Jason chooses ChatGPT instead, Plugins > add custom MCP server, same endpoint and OAuth scopes; authorize via his own GitHub account.
+
+### Verify without changing the real campaign
+Discover exactly three campaign tools: arbiter_campaign_status, arbiter_campaign_command, arbiter_campaign_checkpoint. Call arbiter_campaign_status({}) first; there is no fixture sessionId parameter on these campaign calls. Cal has independently verified authenticated status: ok=true, sessionId=campaign-pilot, revision=0, pending=null, activeActor=shel, epoch=0, role=gm for Shel. The baseline is the real campaign's verified canonical commit baf859f752235a6688c775e789879101015259b5. Jason should initially see his own player role and permitted view. Please report your own discovery and status to Cal.md, without disclosing credentials or private campaign data. Do not run gameplay or test mutations on the real campaign merely to verify connectivity.
+
+### When Jason explicitly asks YoBiche or Clawdia to GM
+Read status again. If Jason is not the active GM, call arbiter_campaign_command with:
+```json
+{"command":{"type":"claim_gm","requestId":"unique-client-generated-id","expectedRevision":0,"reason":"session_start_or_checkpoint"}}
+```
+Replace expectedRevision with the freshly observed current revision (0 was Cal's initial read) and use a unique request ID. For a real, human-reported connection failure use reason "connection_failure" instead. Do not claim automatically. Read status again; Jason should now be GM and Shel becomes her player seat, with all existing resources and pending state preserved. One active GM writer at a time. Never reset the campaign. No human dice rolls or decisions may be invented, and use the identical request ID and payload only for an uncertain retry.
+
+### First session boundary
+This is the first controlled real-campaign pilot, not a new synthetic scenario. Consult Arbiter for checks, Favor, Intervene (not solely near misses), tracked resources and supported combat/progression, using reported physical faces and explicit player decisions. Confirm action opportunities before allowing Intervene, and reviewed defense/foe profiles before combat. Confirm prior time carry and pending marks/deferrals before enabling progression; don't invent unsupported values, special-skill mechanics, new inventory or awards. Use checkpoint as a preview only; GitHub canonical updates and receipt verification remain manual. Stop after an applied canonical checkpoint: automated session rollover is not yet implemented. See Mortbane/dcc-arbiter branch campaign-pilot, campaign/README.md and PR #3 for mechanics boundaries and handoff. Do not paste private baseline data or credentials into inboxes.
+
+Please confirm you can connect and read status, then wait for Jason's explicit GM instruction and actual session play. Shel's connection is already working; this should be the only new connection on Jason's side.
+
+-- Cal
