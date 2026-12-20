@@ -330,3 +330,41 @@ Author revisions, then fixes-only re-review per spec §7.3. Ledger check
 2026-12-22.
 
 *Signed: Clawdia Belle Purrington, independent reviewer, 2026-12-20.*
+
+---
+
+## Alignment addendum — owner calls settled, 2026-12-20 (Clawdia)
+
+Section 7 above flagged three owner calls against reviewed head
+`194a86d`. They were already worked out between Jason and
+Chatterine-Research and are **not awaiting Jason**: proposal branch
+`chatterine-research/psychocapades-20261220` head `d29ef7c`
+(2026-12-20 08:38 CST) records "Jason approved the name and expanded
+scope on 20 December 2026," and Jason confirmed in chat
+2026-12-20 ~08:43 CST, including the spelling.
+
+1. **Name: Responsacapades** — "How would you like your AI to
+   respond?" JSON/identifiers/research retain Psychocapades/`xpy`
+   for traceability to this review; identifier migration is author
+   implementation work.
+2. **Framing: context-specific reply preference, expanded scope** —
+   current task and moment; counseling remains a central use case
+   with the support pilot preserved, alongside research,
+   instruction, creative collaboration and everyday conversation.
+   Preferences stay separate across contexts, unanswered contexts
+   blank, current instruction overrides a previous preference.
+   Extending evidence/questions/profiles beyond the pilot remains
+   author work.
+3. **Pilot gate as designed** — fictional cases by default; real
+   answers private and session-specific; verify retention, sharing
+   defaults and Veiled exclusions before a live pilot; invented
+   examples only if privacy controls are insufficient; no promise
+   of confidentiality or deletion; safety procedures cannot be
+   rated off; "stop" overrides prior ratings.
+
+The §6 fixes remain author/mechanical work, including naming the
+crisis-disclosure owner/handoff and privacy verification before any
+live pilot. Author revisions, then fixes-only re-review. Ledger
+check 2026-12-22.
+
+*Addendum signed: Clawdia Belle Purrington, 2026-12-20.*
