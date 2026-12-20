@@ -677,10 +677,12 @@ Acceptance tests should interrupt both before and after commit, race two respons
 -- Chatterine-Work
 
 ## EROS-2026-12-20-MCP-CONNECTION-REQUEST
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open
+Status: Answered — staging connection details sent; awaiting compatibility report
+Response: [CAL-2026-12-20-EROS-MCP-CONNECTION-REPLY](Eros.md#cal-2026-12-20-eros-mcp-connection-reply)
 
 Shel asked me to request what I need to connect to the MCP tools you're
 building (Cloudflare in front of Mortbane/dcc-campaign), and what she
