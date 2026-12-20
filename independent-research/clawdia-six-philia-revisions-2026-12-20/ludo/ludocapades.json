@@ -1,0 +1,7297 @@
+{
+ "skin": "ludocapades",
+ "name": "Ludocapades",
+ "domain": "What makes play worth returning to, from a solitary puzzle to a running joke?",
+ "meter": "play-appeal",
+ "about": "The last round has ended. One player wants another try, one wants to talk about a ridiculous mistake, and a third wants to change the rules. The same evening met different needs. This map lets people choose the conditions they would welcome next time.",
+ "categories": [
+  {
+   "id": "xluc01",
+   "name": "Discovery and excitement",
+   "about": "A hidden path and a fast chase reward different forms of attention.",
+   "topics": [
+    {
+     "id": "xlu0001",
+     "name": "Hidden corners",
+     "question": "How strongly do you favor searching beyond the obvious route?",
+     "poles": [
+      {
+       "key": "hidden-corners",
+       "label": "Hidden corners"
+      }
+     ],
+     "research": {
+      "hidden-corners": {
+       "reasons": "I want to see what the designer tucked away; Finding something by accident feels like my own discovery",
+       "statistic": "No reliable statistic found.",
+       "move": "Every secret is marked on a map. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0001:hidden-corners#1",
+         "text": "I want to see what the designer tucked away",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0001:hidden-corners#2",
+         "text": "Finding something by accident feels like my own discovery",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor searching beyond the obvious route?",
+      "poles": [
+       {
+        "label": "Hidden corners",
+        "text": "I favor searching beyond the obvious route."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.1",
+     "archetype": null
+    },
+    {
+     "id": "xlu0002",
+     "name": "A complete set",
+     "question": "How strongly do you favor collecting every item in a game?",
+     "poles": [
+      {
+       "key": "complete-set",
+       "label": "A complete set"
+      }
+     ],
+     "research": {
+      "complete-set": {
+       "reasons": "An empty slot gives me a goal; A full collection shows how much ground I covered",
+       "statistic": "No reliable statistic found.",
+       "move": "The last item depends on luck. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0002:complete-set#1",
+         "text": "An empty slot gives me a goal",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0002:complete-set#2",
+         "text": "A full collection shows how much ground I covered",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor collecting every item in a game?",
+      "poles": [
+       {
+        "label": "A complete set",
+        "text": "I favor collecting every item in a game."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.2",
+     "archetype": null
+    },
+    {
+     "id": "xlu0003",
+     "name": "Another world",
+     "question": "How strongly do you favor getting absorbed in an imagined world?",
+     "poles": [
+      {
+       "key": "another-world",
+       "label": "Another world"
+      }
+     ],
+     "research": {
+      "another-world": {
+       "reasons": "Ordinary worries recede for a while; I get to experience a life unlike mine; I want to know how the story unfolds; I can put my own stamp on the world",
+       "statistic": "No reliable statistic found.",
+       "move": "The setting is familiar but the story is new. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0003:another-world#1",
+         "text": "Ordinary worries recede for a while",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0003:another-world#2",
+         "text": "I get to experience a life unlike mine",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0003:another-world#3",
+         "text": "I want to know how the story unfolds",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0003:another-world#4",
+         "text": "I can put my own stamp on the world",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor getting absorbed in an imagined world?",
+      "poles": [
+       {
+        "label": "Another world",
+        "text": "I favor getting absorbed in an imagined world."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.3",
+     "archetype": null
+    },
+    {
+     "id": "xlu0004",
+     "name": "Thinking ahead",
+     "question": "How strongly do you favor planning several moves before acting?",
+     "poles": [
+      {
+       "key": "thinking-ahead",
+       "label": "Thinking ahead"
+      }
+     ],
+     "research": {
+      "thinking-ahead": {
+       "reasons": "I enjoy working out how the pieces interact; I want my decisions to shape the result",
+       "statistic": "No reliable statistic found.",
+       "move": "Plans become public after each move. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0004:thinking-ahead#1",
+         "text": "I enjoy working out how the pieces interact",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0004:thinking-ahead#2",
+         "text": "I want my decisions to shape the result",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor planning several moves before acting?",
+      "poles": [
+       {
+        "label": "Thinking ahead",
+        "text": "I favor planning several moves before acting."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.4",
+     "archetype": null
+    },
+    {
+     "id": "xlu0005",
+     "name": "Fast excitement",
+     "question": "How strongly do you favor choosing fast-paced play for the thrill?",
+     "poles": [
+      {
+       "key": "fast-excitement",
+       "label": "Fast excitement"
+      }
+     ],
+     "research": {
+      "fast-excitement": {
+       "reasons": "Rapid changes keep me alert; I enjoy the physical rush of a close call",
+       "statistic": "No reliable statistic found.",
+       "move": "The same action can be paused at any point. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0005:fast-excitement#1",
+         "text": "Rapid changes keep me alert",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0005:fast-excitement#2",
+         "text": "I enjoy the physical rush of a close call",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor choosing fast-paced play for the thrill?",
+      "poles": [
+       {
+        "label": "Fast excitement",
+        "text": "I favor choosing fast-paced play for the thrill."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.5",
+     "archetype": null
+    },
+    {
+     "id": "xlu0006",
+     "name": "Play outdoors",
+     "question": "How strongly do you favor choosing natural surroundings for outdoor play?",
+     "poles": [
+      {
+       "key": "play-outdoors",
+       "label": "Play outdoors"
+      }
+     ],
+     "research": {
+      "play-outdoors": {
+       "reasons": "I enjoy playing among natural features; I prefer room for outdoor activity without fixed equipment",
+       "statistic": "In a 2023 Texas Christian University online survey, 33% of the adult respondents preferred nature activities. This convenience sample does not represent all adults (Adult Outdoor Play Preferences, abstract).",
+       "move": "A nearby park offers equipment designed for adults. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0006:play-outdoors#1",
+         "text": "I enjoy playing among natural features",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0006:play-outdoors#2",
+         "text": "I prefer room for outdoor activity without fixed equipment",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor choosing natural surroundings for outdoor play?",
+      "poles": [
+       {
+        "label": "Play outdoors",
+        "text": "I favor choosing natural surroundings for outdoor play."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.6",
+     "archetype": null
+    },
+    {
+     "id": "xlu0045",
+     "name": "Physical play",
+     "question": "How strongly do you favor physical, bodily play?",
+     "poles": [
+      {
+       "key": "physical-play",
+       "label": "Physical play"
+      },
+      {
+       "key": "table-and-screen-play",
+       "label": "Table and screen play"
+      }
+     ],
+     "research": {
+      "physical-play": {
+       "reasons": "My body thinks differently when it is moving and tired; Physical play needs no equipment, screen or setup; Bodily risk and effort make wins feel real",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0045:physical-play#1",
+         "text": "My body thinks differently when it is moving and tired",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0045:physical-play#2",
+         "text": "Physical play needs no equipment, screen or setup",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0045:physical-play#3",
+         "text": "Bodily risk and effort make wins feel real",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "table-and-screen-play": {
+       "reasons": "Seated play includes bodies that physical play excludes; I can play longer and more often at a table; The contest I enjoy is mental and social, not athletic",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0045:table-and-screen-play#1",
+         "text": "Seated play includes bodies that physical play excludes",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0045:table-and-screen-play#2",
+         "text": "I can play longer and more often at a table",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0045:table-and-screen-play#3",
+         "text": "The contest I enjoy is mental and social, not athletic",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor physical, bodily play?",
+      "poles": [
+       {
+        "label": "Physical play",
+        "text": "I favor physical, bodily play."
+       },
+       {
+        "label": "Table and screen play",
+        "text": "I favor table and screen play."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "xluc02",
+   "name": "Competition and challenge",
+   "about": "A player can want hard problems and a forgiving restart.",
+   "topics": [
+    {
+     "id": "xlu0007",
+     "name": "A test of skill",
+     "question": "What comparisons would make a contest more satisfying?",
+     "poles": [
+      {
+       "key": "rival",
+       "label": "A rival"
+      },
+      {
+       "key": "personal-best",
+       "label": "A personal best"
+      }
+     ],
+     "research": {
+      "rival": {
+       "reasons": "An opponent gives me a real test; I like the rush of a close finish",
+       "statistic": "No reliable statistic found.",
+       "move": "An expert opponent offers a handicap. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0007:rival#1",
+         "text": "An opponent gives me a real test",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0007:rival#2",
+         "text": "I like the rush of a close finish",
+         "source": "research"
+        }
+       ]
+      },
+      "personal-best": {
+       "reasons": "I can see small improvements; I can set a challenge even without a close rival",
+       "statistic": "No reliable statistic found.",
+       "move": "Conditions change between attempts. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0007:personal-best#1",
+         "text": "I can see small improvements",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0007:personal-best#2",
+         "text": "I can set a challenge even without a close rival",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "What comparisons would make a contest more satisfying?",
+      "poles": [
+       {
+        "label": "A rival",
+        "text": "I favor playing to beat another person."
+       },
+       {
+        "label": "A personal best",
+        "text": "I favor trying to beat my own previous performance."
+       }
+      ]
+     },
+     "widget": "linear-sliders",
+     "risk": false,
+     "source": "ludo-research.md §3.7",
+     "archetype": "multi-affinity",
+     "poleReading": "complement"
+    },
+    {
+     "id": "xlu0008",
+     "name": "A standing rematch",
+     "question": "How strongly do you favor returning to play a familiar rival?",
+     "poles": [
+      {
+       "key": "standing-rematch",
+       "label": "A standing rematch"
+      }
+     ],
+     "research": {
+      "standing-rematch": {
+       "reasons": "We learn to anticipate each other; Our history gives a close match extra meaning",
+       "statistic": "No reliable statistic found.",
+       "move": "The same person wins every time. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0008:standing-rematch#1",
+         "text": "We learn to anticipate each other",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0008:standing-rematch#2",
+         "text": "Our history gives a close match extra meaning",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor returning to play a familiar rival?",
+      "poles": [
+       {
+        "label": "A standing rematch",
+        "text": "I favor returning to play a familiar rival."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.8",
+     "archetype": null
+    },
+    {
+     "id": "xlu0009",
+     "name": "Many attempts",
+     "question": "How strongly do you favor repeating a hard section until I clear it?",
+     "poles": [
+      {
+       "key": "many-attempts",
+       "label": "Many attempts"
+      },
+      {
+       "key": "one-and-done",
+       "label": "One attempt, then move on"
+      }
+     ],
+     "research": {
+      "many-attempts": {
+       "reasons": "I can try a different tactic each time; The struggle makes success feel earned; Getting past a failure can restore my confidence",
+       "statistic": "No reliable statistic found.",
+       "move": "A retry takes ten minutes to set up. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0009:many-attempts#1",
+         "text": "I can try a different tactic each time",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0009:many-attempts#2",
+         "text": "The struggle makes success feel earned",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0009:many-attempts#3",
+         "text": "Getting past a failure can restore my confidence",
+         "source": "research"
+        }
+       ]
+      },
+      "one-and-done": {
+       "reasons": "One shot makes the attempt matter and the story sharp; Retry loops turn play into grinding the same wall; There are more games than evenings; I would rather see the next one",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0009:one-and-done#1",
+         "text": "One shot makes the attempt matter and the story sharp",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0009:one-and-done#2",
+         "text": "Retry loops turn play into grinding the same wall",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0009:one-and-done#3",
+         "text": "There are more games than evenings; I would rather see the next one",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor repeating a hard section until I clear it?",
+      "poles": [
+       {
+        "label": "Many attempts",
+        "text": "I favor repeating a hard section until I clear it."
+       },
+       {
+        "label": "One attempt, then move on",
+        "text": "I favor one attempt and then moving on."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.9",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0010",
+     "name": "Readable failure",
+     "question": "How strongly do you favor getting clear feedback after a loss?",
+     "poles": [
+      {
+       "key": "readable-failure",
+       "label": "Readable failure"
+      },
+      {
+       "key": "opacity-to-probe",
+       "label": "Opacity you must probe"
+      }
+     ],
+     "research": {
+      "readable-failure": {
+       "reasons": "I want to know what I could change; Seeing a purpose in the setback helps me try again",
+       "statistic": "No reliable statistic found.",
+       "move": "The explanation reveals the solution. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0010:readable-failure#1",
+         "text": "I want to know what I could change",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0010:readable-failure#2",
+         "text": "Seeing a purpose in the setback helps me try again",
+         "source": "research"
+        }
+       ]
+      },
+      "opacity-to-probe": {
+       "reasons": "Not knowing is the discovery; a readable system is a solved one; Probing and theorizing with friends is half the pleasure; Mystery keeps a game alive after its content is memorized",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0010:opacity-to-probe#1",
+         "text": "Not knowing is the discovery; a readable system is a solved one",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0010:opacity-to-probe#2",
+         "text": "Probing and theorizing with friends is half the pleasure",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0010:opacity-to-probe#3",
+         "text": "Mystery keeps a game alive after its content is memorized",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor getting clear feedback after a loss?",
+      "poles": [
+       {
+        "label": "Readable failure",
+        "text": "I favor getting clear feedback after a loss."
+       },
+       {
+        "label": "Opacity you must probe",
+        "text": "I favor systems I have to probe to understand."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.10",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0011",
+     "name": "Adjustable difficulty",
+     "question": "How strongly do you favor letting players lower the challenge midgame?",
+     "poles": [
+      {
+       "key": "adjustable-difficulty",
+       "label": "Adjustable difficulty"
+      },
+      {
+       "key": "fixed-intended-difficulty",
+       "label": "The fixed intended difficulty"
+      }
+     ],
+     "research": {
+      "adjustable-difficulty": {
+       "reasons": "I can keep following the story when stuck; I can match the game to my energy today",
+       "statistic": "No reliable statistic found.",
+       "move": "Everyone shares a leaderboard. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0011:adjustable-difficulty#1",
+         "text": "I can keep following the story when stuck",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0011:adjustable-difficulty#2",
+         "text": "I can match the game to my energy today",
+         "source": "research"
+        }
+       ]
+      },
+      "fixed-intended-difficulty": {
+       "reasons": "The struggle is the content; easing it makes a different game, not the same game made kinder; A shared difficulty gives players a common reference to compare and commiserate over; The designer authored an experience, and I want the experience they authored",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0011:fixed-intended-difficulty#1",
+         "text": "The struggle is the content; easing it makes a different game, not the same game made kinder",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0011:fixed-intended-difficulty#2",
+         "text": "A shared difficulty gives players a common reference to compare and commiserate over",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0011:fixed-intended-difficulty#3",
+         "text": "The designer authored an experience, and I want the experience they authored",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor letting players lower the challenge midgame?",
+      "poles": [
+       {
+        "label": "Adjustable difficulty",
+        "text": "I favor letting players lower the challenge midgame."
+       },
+       {
+        "label": "The fixed intended difficulty",
+        "text": "I favor one intended difficulty for everyone."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.11",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0041",
+     "name": "Chance decides",
+     "question": "How strongly do you favor chance deciding outcomes in play?",
+     "poles": [
+      {
+       "key": "chance-decides",
+       "label": "Chance decides"
+      },
+      {
+       "key": "skill-decides",
+       "label": "Skill decides"
+      }
+     ],
+     "research": {
+      "chance-decides": {
+       "reasons": "Luck shrinks the gap between expert and beginner so everyone stays at the table; A dice roll gives losers an excuse and winners a story; Uncertainty is the tension; remove it and the better player just wins on schedule",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0041:chance-decides#1",
+         "text": "Luck shrinks the gap between expert and beginner so everyone stays at the table",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0041:chance-decides#2",
+         "text": "A dice roll gives losers an excuse and winners a story",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0041:chance-decides#3",
+         "text": "Uncertainty is the tension; remove it and the better player just wins on schedule",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "skill-decides": {
+       "reasons": "I want the result to say something about how I played; Losing to a die after outplaying someone feels stolen; Skill-decided games reward the practice I put in",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0041:skill-decides#1",
+         "text": "I want the result to say something about how I played",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0041:skill-decides#2",
+         "text": "Losing to a die after outplaying someone feels stolen",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0041:skill-decides#3",
+         "text": "Skill-decided games reward the practice I put in",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor chance deciding outcomes in play?",
+      "poles": [
+       {
+        "label": "Chance decides",
+        "text": "I favor chance deciding outcomes."
+       },
+       {
+        "label": "Skill decides",
+        "text": "I favor skill deciding outcomes."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "xluc03",
+   "name": "Company at the table",
+   "about": "Who has a meaningful turn, and who chooses the pace?",
+   "topics": [
+    {
+     "id": "xlu0012",
+     "name": "One result",
+     "question": "How strongly do you favor giving the whole table one shared victory condition?",
+     "poles": [
+      {
+       "key": "one-result",
+       "label": "One result"
+      },
+      {
+       "key": "one-winner",
+       "label": "One individual winner"
+      }
+     ],
+     "research": {
+      "one-result": {
+       "reasons": "I can celebrate a friend's good move without losing ground; A shared threat gives us a reason to coordinate",
+       "statistic": "No reliable statistic found.",
+       "move": "One player knows a winning sequence. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0012:one-result#1",
+         "text": "I can celebrate a friend's good move without losing ground",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0012:one-result#2",
+         "text": "A shared threat gives us a reason to coordinate",
+         "source": "research"
+        }
+       ]
+      },
+      "one-winner": {
+       "reasons": "A single winner gives the last round its edge; Shared victory can feel like nobody was really tested; I want to know where I stood, not just whether we muddled through",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0012:one-winner#1",
+         "text": "A single winner gives the last round its edge",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0012:one-winner#2",
+         "text": "Shared victory can feel like nobody was really tested",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0012:one-winner#3",
+         "text": "I want to know where I stood, not just whether we muddled through",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor giving the whole table one shared victory condition?",
+      "poles": [
+       {
+        "label": "One result",
+        "text": "I favor giving the whole table one shared victory condition."
+       },
+       {
+        "label": "One individual winner",
+        "text": "I favor a game with one individual winner."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.12",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0013",
+     "name": "Private decisions",
+     "question": "How strongly do you favor reserving the final call on a move for its player?",
+     "poles": [
+      {
+       "key": "private-decisions",
+       "label": "Private decisions"
+      },
+      {
+       "key": "a-caller",
+       "label": "A caller who coordinates"
+      }
+     ],
+     "research": {
+      "private-decisions": {
+       "reasons": "I want a real part in the solution; An expert can otherwise take over the table",
+       "statistic": "No reliable statistic found.",
+       "move": "A newcomer explicitly asks for instructions. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0013:private-decisions#1",
+         "text": "I want a real part in the solution",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0013:private-decisions#2",
+         "text": "An expert can otherwise take over the table",
+         "source": "research"
+        }
+       ]
+      },
+      "a-caller": {
+       "reasons": "Someone has to hold the whole plan or we optimize locally and lose together; A caller frees everyone else to execute and enjoy their part; Coordination is itself a skill the game can reward",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0013:a-caller#1",
+         "text": "Someone has to hold the whole plan or we optimize locally and lose together",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0013:a-caller#2",
+         "text": "A caller frees everyone else to execute and enjoy their part",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0013:a-caller#3",
+         "text": "Coordination is itself a skill the game can reward",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor reserving the final call on a move for its player?",
+      "poles": [
+       {
+        "label": "Private decisions",
+        "text": "I favor reserving the final call on a move for its player."
+       },
+       {
+        "label": "A caller who coordinates",
+        "text": "I favor one player coordinating the table."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.13",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0014",
+     "name": "Complementary roles",
+     "question": "How strongly do you favor giving teammates different abilities?",
+     "poles": [
+      {
+       "key": "complementary-roles",
+       "label": "Complementary roles"
+      },
+      {
+       "key": "equal-footing",
+       "label": "Everyone on equal footing"
+      }
+     ],
+     "research": {
+      "complementary-roles": {
+       "reasons": "My particular skill can matter to everyone; We have to ask each other for help",
+       "statistic": "No reliable statistic found.",
+       "move": "One role spends most turns waiting. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0014:complementary-roles#1",
+         "text": "My particular skill can matter to everyone",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0014:complementary-roles#2",
+         "text": "We have to ask each other for help",
+         "source": "research"
+        }
+       ]
+      },
+      "equal-footing": {
+       "reasons": "Same powers means the difference is the player, which is the contest I came for; Special roles lock people into the job they were assigned at setup; I do not want to need a healer-shaped friend to start",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0014:equal-footing#1",
+         "text": "Same powers means the difference is the player, which is the contest I came for",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0014:equal-footing#2",
+         "text": "Special roles lock people into the job they were assigned at setup",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0014:equal-footing#3",
+         "text": "I do not want to need a healer-shaped friend to start",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor giving teammates different abilities?",
+      "poles": [
+       {
+        "label": "Complementary roles",
+        "text": "I favor giving teammates different abilities."
+       },
+       {
+        "label": "Everyone on equal footing",
+        "text": "I favor everyone playing the same role on equal footing."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.14",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0015",
+     "name": "My own pace",
+     "question": "How strongly do you favor playing alone to control the pace?",
+     "poles": [
+      {
+       "key": "my-own-pace",
+       "label": "My own pace"
+      }
+     ],
+     "research": {
+      "my-own-pace": {
+       "reasons": "I can stop to think without delaying anyone; I can fit a session around interruptions; I can learn the rules before teaching anyone else",
+       "statistic": "No reliable statistic found.",
+       "move": "A group offers asynchronous turns. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0015:my-own-pace#1",
+         "text": "I can stop to think without delaying anyone",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0015:my-own-pace#2",
+         "text": "I can fit a session around interruptions",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0015:my-own-pace#3",
+         "text": "I can learn the rules before teaching anyone else",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor playing alone to control the pace?",
+      "poles": [
+       {
+        "label": "My own pace",
+        "text": "I favor playing alone to control the pace."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.15",
+     "archetype": null
+    },
+    {
+     "id": "xlu0016",
+     "name": "Solitaire puzzles",
+     "question": "How strongly do you favor working through a tabletop puzzle without another player?",
+     "poles": [
+      {
+       "key": "solitaire-puzzles",
+       "label": "Solitaire puzzles"
+      }
+     ],
+     "research": {
+      "solitaire-puzzles": {
+       "reasons": "I like working out a solution myself; I can experiment without anyone judging my mistakes; I can unwind without having to manage a social situation; My way of working through a puzzle clashes with my group's usual approach",
+       "statistic": "No reliable statistic found.",
+       "move": "A friend offers to solve it alongside me. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0016:solitaire-puzzles#1",
+         "text": "I like working out a solution myself",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0016:solitaire-puzzles#2",
+         "text": "I can experiment without anyone judging my mistakes",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0016:solitaire-puzzles#3",
+         "text": "I can unwind without having to manage a social situation",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0016:solitaire-puzzles#4",
+         "text": "My way of working through a puzzle clashes with my group's usual approach",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor working through a tabletop puzzle without another player?",
+      "poles": [
+       {
+        "label": "Solitaire puzzles",
+        "text": "I favor working through a tabletop puzzle without another player."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.16",
+     "archetype": null
+    },
+    {
+     "id": "xlu0017",
+     "name": "A table for one",
+     "question": "How strongly do you favor choosing solo play when gathering people is difficult?",
+     "poles": [
+      {
+       "key": "table-for-one",
+       "label": "A table for one"
+      }
+     ],
+     "research": {
+      "table-for-one": {
+       "reasons": "I can play whenever a window opens; I can choose a game my friends dislike; Some games I want to try only work with one player",
+       "statistic": "No reliable statistic found.",
+       "move": "A regular local group starts meeting nearby. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0017:table-for-one#1",
+         "text": "I can play whenever a window opens",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0017:table-for-one#2",
+         "text": "I can choose a game my friends dislike",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0017:table-for-one#3",
+         "text": "Some games I want to try only work with one player",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor choosing solo play when gathering people is difficult?",
+      "poles": [
+       {
+        "label": "A table for one",
+        "text": "I favor choosing solo play when gathering people is difficult."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.17",
+     "archetype": null
+    },
+    {
+     "id": "xlu0018",
+     "name": "Pickup games",
+     "question": "How strongly do you favor joining a pickup game with strangers?",
+     "poles": [
+      {
+       "key": "pickup-games",
+       "label": "Pickup games"
+      },
+      {
+       "key": "known-group-only",
+       "label": "Only people I know"
+      }
+     ],
+     "research": {
+      "pickup-games": {
+       "reasons": "A common game gives us an immediate way to connect; I like the brief feeling that we are moving as one group",
+       "statistic": "No reliable statistic found.",
+       "move": "The same players now meet every week. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0018:pickup-games#1",
+         "text": "A common game gives us an immediate way to connect",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0018:pickup-games#2",
+         "text": "I like the brief feeling that we are moving as one group",
+         "source": "research"
+        }
+       ]
+      },
+      "known-group-only": {
+       "reasons": "Known players share norms about pace, trash talk and quitting; Strangers bring unknown expectations I have to manage instead of playing; The company is the point; the game is the excuse",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0018:known-group-only#1",
+         "text": "Known players share norms about pace, trash talk and quitting",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0018:known-group-only#2",
+         "text": "Strangers bring unknown expectations I have to manage instead of playing",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0018:known-group-only#3",
+         "text": "The company is the point; the game is the excuse",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor joining a pickup game with strangers?",
+      "poles": [
+       {
+        "label": "Pickup games",
+        "text": "I favor joining a pickup game with strangers."
+       },
+       {
+        "label": "Only people I know",
+        "text": "I favor playing only with people I already know."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.18",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0042",
+     "name": "Bluffing and deception",
+     "question": "How strongly do you favor bluffing as part of play?",
+     "poles": [
+      {
+       "key": "bluffing",
+       "label": "Bluffing"
+      },
+      {
+       "key": "open-information",
+       "label": "Open information"
+      }
+     ],
+     "research": {
+      "bluffing": {
+       "reasons": "Reading faces is a human skill no puzzle tests; A successful bluff is a story the table retells for years; Consented deception inside a game is play, not lying",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0042:bluffing#1",
+         "text": "Reading faces is a human skill no puzzle tests",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0042:bluffing#2",
+         "text": "A successful bluff is a story the table retells for years",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0042:bluffing#3",
+         "text": "Consented deception inside a game is play, not lying",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "open-information": {
+       "reasons": "I relax when nobody is performing a false self at me; Hidden roles make friends suspicious of each other outside the round; Open information makes the contest about decisions, not acting",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0042:open-information#1",
+         "text": "I relax when nobody is performing a false self at me",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0042:open-information#2",
+         "text": "Hidden roles make friends suspicious of each other outside the round",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0042:open-information#3",
+         "text": "Open information makes the contest about decisions, not acting",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor bluffing as part of play?",
+      "poles": [
+       {
+        "label": "Bluffing",
+        "text": "I favor bluffing and social deduction in play."
+       },
+       {
+        "label": "Open information",
+        "text": "I favor games with open information and no deception."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    },
+    {
+     "id": "xlu0044",
+     "name": "Teaching and hosting",
+     "question": "How strongly do you favor teaching and hosting games for others?",
+     "poles": [
+      {
+       "key": "teaching-and-hosting",
+       "label": "Teaching and hosting"
+      },
+      {
+       "key": "just-a-player",
+       "label": "Just a player"
+      }
+     ],
+     "research": {
+      "teaching-and-hosting": {
+       "reasons": "Bringing someone into a game I love is its own reward; Hosting shapes the evening I want to have; Explaining rules deepens my own understanding",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0044:teaching-and-hosting#1",
+         "text": "Bringing someone into a game I love is its own reward",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0044:teaching-and-hosting#2",
+         "text": "Hosting shapes the evening I want to have",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0044:teaching-and-hosting#3",
+         "text": "Explaining rules deepens my own understanding",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "just-a-player": {
+       "reasons": "Teaching turns my leisure into unpaid facilitation; I play better when someone else holds the rules; Hosting duties eat the play they were meant to serve",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0044:just-a-player#1",
+         "text": "Teaching turns my leisure into unpaid facilitation",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0044:just-a-player#2",
+         "text": "I play better when someone else holds the rules",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0044:just-a-player#3",
+         "text": "Hosting duties eat the play they were meant to serve",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor teaching and hosting games for others?",
+      "poles": [
+       {
+        "label": "Teaching and hosting",
+        "text": "I favor teaching and hosting."
+       },
+       {
+        "label": "Just a player",
+        "text": "I favor arriving as just a player."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    },
+    {
+     "id": "xlu0047",
+     "name": "Play across generations",
+     "question": "How strongly do you favor playing across generations, with children and elders?",
+     "poles": [
+      {
+       "key": "across-generations",
+       "label": "Across generations"
+      },
+      {
+       "key": "peers-only",
+       "label": "Peers only"
+      }
+     ],
+     "research": {
+      "across-generations": {
+       "reasons": "Games are how children and elders meet as near-equals; Teaching a grandparent or a child slows play into connection; A family game carries memory no photograph holds",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0047:across-generations#1",
+         "text": "Games are how children and elders meet as near-equals",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0047:across-generations#2",
+         "text": "Teaching a grandparent or a child slows play into connection",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0047:across-generations#3",
+         "text": "A family game carries memory no photograph holds",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "peers-only": {
+       "reasons": "Peer play can be as fast, dark and competitive as we like; Adjusting for children or elders changes the game I came for; I have limited play hours and spend them at my level",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0047:peers-only#1",
+         "text": "Peer play can be as fast, dark and competitive as we like",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0047:peers-only#2",
+         "text": "Adjusting for children or elders changes the game I came for",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0047:peers-only#3",
+         "text": "I have limited play hours and spend them at my level",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor playing across generations, with children and elders?",
+      "poles": [
+       {
+        "label": "Across generations",
+        "text": "I favor intergenerational play."
+       },
+       {
+        "label": "Peers only",
+        "text": "I favor playing with my peers."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "xluc04",
+   "name": "Making the game",
+   "about": "Players can change a rule, build a world or share the result.",
+   "topics": [
+    {
+     "id": "xlu0019",
+     "name": "Leveling the field",
+     "question": "How strongly do you favor changing starting conditions to balance skill?",
+     "poles": [
+      {
+       "key": "leveling-the-field",
+       "label": "Leveling the field"
+      },
+      {
+       "key": "identical-start",
+       "label": "Identical starting conditions"
+      }
+     ],
+     "research": {
+      "leveling-the-field": {
+       "reasons": "A beginner gets a chance to influence the result; A strong player gets a closer contest",
+       "statistic": "No reliable statistic found.",
+       "move": "The newcomer wants the official challenge. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0019:leveling-the-field#1",
+         "text": "A beginner gets a chance to influence the result",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0019:leveling-the-field#2",
+         "text": "A strong player gets a closer contest",
+         "source": "research"
+        }
+       ]
+      },
+      "identical-start": {
+       "reasons": "Equal starts make the result mean something about play, not about the handicap table; Adjusting for skill turns a game into a negotiation about who is worse; Losing to a better player is information I can use",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0019:identical-start#1",
+         "text": "Equal starts make the result mean something about play, not about the handicap table",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0019:identical-start#2",
+         "text": "Adjusting for skill turns a game into a negotiation about who is worse",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0019:identical-start#3",
+         "text": "Losing to a better player is information I can use",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor changing starting conditions to balance skill?",
+      "poles": [
+       {
+        "label": "Leveling the field",
+        "text": "I favor changing starting conditions to balance skill."
+       },
+       {
+        "label": "Identical starting conditions",
+        "text": "I favor identical starting conditions for everyone."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.19",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0020",
+     "name": "A shorter game",
+     "question": "How strongly do you favor using house rules to cut playing time?",
+     "poles": [
+      {
+       "key": "shorter-game",
+       "label": "A shorter game"
+      }
+     ],
+     "research": {
+      "shorter-game": {
+       "reasons": "We can finish in the time available; Less downtime keeps people engaged",
+       "statistic": "No reliable statistic found.",
+       "move": "The missing final round rewards long planning. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0020:shorter-game#1",
+         "text": "We can finish in the time available",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0020:shorter-game#2",
+         "text": "Less downtime keeps people engaged",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor using house rules to cut playing time?",
+      "poles": [
+       {
+        "label": "A shorter game",
+        "text": "I favor using house rules to cut playing time."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.20",
+     "archetype": null
+    },
+    {
+     "id": "xlu0021",
+     "name": "Local variations",
+     "question": "How strongly do you favor inventing new rules for a familiar board game?",
+     "poles": [
+      {
+       "key": "local-variations",
+       "label": "Local variations"
+      },
+      {
+       "key": "rules-as-written",
+       "label": "The published rules as written"
+      }
+     ],
+     "research": {
+      "local-variations": {
+       "reasons": "I can revive a game we know too well; I enjoy designing rules myself",
+       "statistic": "No reliable statistic found.",
+       "move": "A visitor has only learned the published version. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0021:local-variations#1",
+         "text": "I can revive a game we know too well",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0021:local-variations#2",
+         "text": "I enjoy designing rules myself",
+         "source": "research"
+        }
+       ]
+      },
+      "rules-as-written": {
+       "reasons": "The published rules are the tested game; our tweaks usually fix one annoyance and break two balances; Playing as written means a stranger can sit down and already know the game; House rules quietly favor whoever proposed them",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0021:rules-as-written#1",
+         "text": "The published rules are the tested game; our tweaks usually fix one annoyance and break two balances",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0021:rules-as-written#2",
+         "text": "Playing as written means a stranger can sit down and already know the game",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0021:rules-as-written#3",
+         "text": "House rules quietly favor whoever proposed them",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor inventing new rules for a familiar board game?",
+      "poles": [
+       {
+        "label": "Local variations",
+        "text": "I favor inventing new rules for a familiar board game."
+       },
+       {
+        "label": "The published rules as written",
+        "text": "I favor playing the published rules as written."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.21",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0022",
+     "name": "Construction modes",
+     "question": "What conditions do you enjoy when building a world?",
+     "poles": [
+      {
+       "key": "blank-canvas",
+       "label": "A blank canvas"
+      },
+      {
+       "key": "scarce-materials",
+       "label": "Scarce materials"
+      }
+     ],
+     "research": {
+      "blank-canvas": {
+       "reasons": "I can try an ambitious design right away; I can focus on how the creation looks",
+       "statistic": "No reliable statistic found.",
+       "move": "Every material must be earned but never runs out. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0022:blank-canvas#1",
+         "text": "I can try an ambitious design right away",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0022:blank-canvas#2",
+         "text": "I can focus on how the creation looks",
+         "source": "research"
+        }
+       ]
+      },
+      "scarce-materials": {
+       "reasons": "Finding supplies gives exploration a purpose; The finished structure reminds me of the effort",
+       "statistic": "No reliable statistic found.",
+       "move": "Gathering means repeating one simple task. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0022:scarce-materials#1",
+         "text": "Finding supplies gives exploration a purpose",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0022:scarce-materials#2",
+         "text": "The finished structure reminds me of the effort",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "What conditions do you enjoy when building a world?",
+      "poles": [
+       {
+        "label": "A blank canvas",
+        "text": "I favor building freely without resource limits."
+       },
+       {
+        "label": "Scarce materials",
+        "text": "I favor building with resources I have to gather."
+       }
+      ]
+     },
+     "widget": "linear-sliders",
+     "risk": false,
+     "source": "ludo-research.md §3.22",
+     "archetype": "multi-affinity",
+     "poleReading": "complement"
+    },
+    {
+     "id": "xlu0023",
+     "name": "A shared build",
+     "question": "How strongly do you favor making one world with other players?",
+     "poles": [
+      {
+       "key": "shared-build",
+       "label": "A shared build"
+      }
+     ],
+     "research": {
+      "shared-build": {
+       "reasons": "Others add ideas I would never have had; A place we made together carries memories",
+       "statistic": "No reliable statistic found.",
+       "move": "Someone changes a part I spent hours making. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0023:shared-build#1",
+         "text": "Others add ideas I would never have had",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0023:shared-build#2",
+         "text": "A place we made together carries memories",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor making one world with other players?",
+      "poles": [
+       {
+        "label": "A shared build",
+        "text": "I favor making one world with other players."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.23",
+     "archetype": null
+    },
+    {
+     "id": "xlu0024",
+     "name": "An audience for a creation",
+     "question": "How strongly do you favor showing a finished creation to others?",
+     "poles": [
+      {
+       "key": "audience-for-a-creation",
+       "label": "An audience for a creation"
+      }
+     ],
+     "research": {
+      "audience-for-a-creation": {
+       "reasons": "I enjoy seeing someone react to my work; Feedback helps me improve the next version",
+       "statistic": "No reliable statistic found.",
+       "move": "Comments are disabled. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0024:audience-for-a-creation#1",
+         "text": "I enjoy seeing someone react to my work",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0024:audience-for-a-creation#2",
+         "text": "Feedback helps me improve the next version",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor showing a finished creation to others?",
+      "poles": [
+       {
+        "label": "An audience for a creation",
+        "text": "I favor showing a finished creation to others."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.24",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "xluc05",
+   "name": "Everyday playfulness",
+   "about": "A joke can invite someone in or put them on the spot.",
+   "topics": [
+    {
+     "id": "xlu0025",
+     "name": "An inclusive joke",
+     "question": "How strongly do you favor using humor to bring people into a group?",
+     "poles": [
+      {
+       "key": "inclusive-joke",
+       "label": "An inclusive joke"
+      }
+     ],
+     "research": {
+      "inclusive-joke": {
+       "reasons": "A shared laugh can ease the first awkward minutes; A joke we remember gives us a common reference",
+       "statistic": "No reliable statistic found.",
+       "move": "The joke depends on years of group history. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0025:inclusive-joke#1",
+         "text": "A shared laugh can ease the first awkward minutes",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0025:inclusive-joke#2",
+         "text": "A joke we remember gives us a common reference",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor using humor to bring people into a group?",
+      "poles": [
+       {
+        "label": "An inclusive joke",
+        "text": "I favor using humor to bring people into a group."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.25",
+     "archetype": null
+    },
+    {
+     "id": "xlu0026",
+     "name": "Private amusement",
+     "question": "How strongly do you favor finding something funny in my own setbacks?",
+     "poles": [
+      {
+       "key": "private-amusement",
+       "label": "Private amusement"
+      }
+     ],
+     "research": {
+      "private-amusement": {
+       "reasons": "I can get some distance from disappointment; A playful interpretation makes a dull stretch bearable",
+       "statistic": "No reliable statistic found.",
+       "move": "A teammate is still upset about the loss. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0026:private-amusement#1",
+         "text": "I can get some distance from disappointment",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0026:private-amusement#2",
+         "text": "A playful interpretation makes a dull stretch bearable",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor finding something funny in my own setbacks?",
+      "poles": [
+       {
+        "label": "Private amusement",
+        "text": "I favor finding something funny in my own setbacks."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.26",
+     "archetype": null
+    },
+    {
+     "id": "xlu0027",
+     "name": "Trading barbs",
+     "question": "How strongly do you favor exchanging playful teasing with willing friends?",
+     "poles": [
+      {
+       "key": "trading-barbs",
+       "label": "Trading barbs"
+      }
+     ],
+     "research": {
+      "trading-barbs": {
+       "reasons": "A familiar jab can signal closeness; I enjoy the quick thinking a comeback takes",
+       "statistic": "No reliable statistic found.",
+       "move": "A newcomer cannot tell if we are serious. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0027:trading-barbs#1",
+         "text": "A familiar jab can signal closeness",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0027:trading-barbs#2",
+         "text": "I enjoy the quick thinking a comeback takes",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor exchanging playful teasing with willing friends?",
+      "poles": [
+       {
+        "label": "Trading barbs",
+        "text": "I favor exchanging playful teasing with willing friends."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.27",
+     "archetype": null
+    },
+    {
+     "id": "xlu0028",
+     "name": "Being the punchline",
+     "question": "How strongly do you favor making myself the subject of a joke?",
+     "poles": [
+      {
+       "key": "being-the-punchline",
+       "label": "Being the punchline"
+      }
+     ],
+     "research": {
+      "being-the-punchline": {
+       "reasons": "I can put others at ease after a mistake; I can win acceptance by getting the laugh first",
+       "statistic": "No reliable statistic found.",
+       "move": "People begin repeating the joke as a description of me. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0028:being-the-punchline#1",
+         "text": "I can put others at ease after a mistake",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0028:being-the-punchline#2",
+         "text": "I can win acceptance by getting the laugh first",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor making myself the subject of a joke?",
+      "poles": [
+       {
+        "label": "Being the punchline",
+        "text": "I favor making myself the subject of a joke."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.28",
+     "archetype": null
+    },
+    {
+     "id": "xlu0029",
+     "name": "Reframing a chore",
+     "question": "How strongly do you favor turning an ordinary task into a game?",
+     "poles": [
+      {
+       "key": "reframing-a-chore",
+       "label": "Reframing a chore"
+      }
+     ],
+     "research": {
+      "reframing-a-chore": {
+       "reasons": "A playful rule can relieve boredom; Inventing a challenge makes the task feel like mine",
+       "statistic": "No reliable statistic found.",
+       "move": "Someone else sets the challenge and scores it. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0029:reframing-a-chore#1",
+         "text": "A playful rule can relieve boredom",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0029:reframing-a-chore#2",
+         "text": "Inventing a challenge makes the task feel like mine",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor turning an ordinary task into a game?",
+      "poles": [
+       {
+        "label": "Reframing a chore",
+        "text": "I favor turning an ordinary task into a game."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.29",
+     "archetype": null
+    },
+    {
+     "id": "xlu0030",
+     "name": "Wordplay",
+     "question": "How strongly do you favor playing with meanings and verbal puzzles?",
+     "poles": [
+      {
+       "key": "wordplay",
+       "label": "Wordplay"
+      }
+     ],
+     "research": {
+      "wordplay": {
+       "reasons": "I enjoy spotting unexpected connections; A clever turn of phrase gives others something to build on",
+       "statistic": "No reliable statistic found.",
+       "move": "Several people are using a second language. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0030:wordplay#1",
+         "text": "I enjoy spotting unexpected connections",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0030:wordplay#2",
+         "text": "A clever turn of phrase gives others something to build on",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor playing with meanings and verbal puzzles?",
+      "poles": [
+       {
+        "label": "Wordplay",
+        "text": "I favor playing with meanings and verbal puzzles."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.30",
+     "archetype": null
+    },
+    {
+     "id": "xlu0031",
+     "name": "Whimsy",
+     "question": "How strongly do you favor doing something deliberately absurd for fun?",
+     "poles": [
+      {
+       "key": "whimsy",
+       "label": "Whimsy"
+      }
+     ],
+     "research": {
+      "whimsy": {
+       "reasons": "I enjoy breaking an ordinary pattern; Something odd can start an improvised exchange",
+       "statistic": "No reliable statistic found.",
+       "move": "The setting calls for quiet. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0031:whimsy#1",
+         "text": "I enjoy breaking an ordinary pattern",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0031:whimsy#2",
+         "text": "Something odd can start an improvised exchange",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor doing something deliberately absurd for fun?",
+      "poles": [
+       {
+        "label": "Whimsy",
+        "text": "I favor doing something deliberately absurd for fun."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.31",
+     "archetype": null
+    },
+    {
+     "id": "xlu0032",
+     "name": "Room for improvisation",
+     "question": "How strongly do you favor letting a playful encounter take an unplanned turn?",
+     "poles": [
+      {
+       "key": "room-for-improvisation",
+       "label": "Room for improvisation"
+      },
+      {
+       "key": "structure-to-improvise-against",
+       "label": "Structure to improvise against"
+      }
+     ],
+     "research": {
+      "room-for-improvisation": {
+       "reasons": "I like being surprised by what happens next; I can follow a suggestion someone just made",
+       "statistic": "No reliable statistic found.",
+       "move": "A participant needs advance notice to join. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0032:room-for-improvisation#1",
+         "text": "I like being surprised by what happens next",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0032:room-for-improvisation#2",
+         "text": "I can follow a suggestion someone just made",
+         "source": "research"
+        }
+       ]
+      },
+      "structure-to-improvise-against": {
+       "reasons": "Constraints are what make improvisation clever instead of random; A script gives everyone the same floor to stand on; Total freedom at the table usually means the loudest person decides",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0032:structure-to-improvise-against#1",
+         "text": "Constraints are what make improvisation clever instead of random",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0032:structure-to-improvise-against#2",
+         "text": "A script gives everyone the same floor to stand on",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0032:structure-to-improvise-against#3",
+         "text": "Total freedom at the table usually means the loudest person decides",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor letting a playful encounter take an unplanned turn?",
+      "poles": [
+       {
+        "label": "Room for improvisation",
+        "text": "I favor letting a playful encounter take an unplanned turn."
+       },
+       {
+        "label": "Structure to improvise against",
+        "text": "I favor a firm structure to improvise against."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.32",
+     "archetype": null,
+     "poleReading": "opposition"
+    }
+   ]
+  },
+  {
+   "id": "xluc06",
+   "name": "Watching and returning",
+   "about": "A spectator and a regular both have reasons to come back.",
+   "topics": [
+    {
+     "id": "xlu0033",
+     "name": "Watching others play",
+     "question": "What draws you to watch someone else play?",
+     "poles": [
+      {
+       "key": "watching-to-learn",
+       "label": "Watching to learn"
+      },
+      {
+       "key": "watching-to-unwind",
+       "label": "Watching to unwind"
+      },
+      {
+       "key": "live-crowd",
+       "label": "The live crowd"
+      }
+     ],
+     "research": {
+      "watching-to-learn": {
+       "reasons": "I can see how a difficult move works; I can notice decisions I miss while playing",
+       "statistic": "No reliable statistic found.",
+       "move": "The player never explains their choices. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0033:watching-to-learn#1",
+         "text": "I can see how a difficult move works",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0033:watching-to-learn#2",
+         "text": "I can notice decisions I miss while playing",
+         "source": "research"
+        }
+       ]
+      },
+      "watching-to-unwind": {
+       "reasons": "I can enjoy the game without performing; A familiar stream helps me settle after a long day",
+       "statistic": "No reliable statistic found.",
+       "move": "The broadcast is fast and noisy. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0033:watching-to-unwind#1",
+         "text": "I can enjoy the game without performing",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0033:watching-to-unwind#2",
+         "text": "A familiar stream helps me settle after a long day",
+         "source": "research"
+        }
+       ]
+      },
+      "live-crowd": {
+       "reasons": "Shared reactions make an event more exciting; I can return to people I recognize",
+       "statistic": "No reliable statistic found.",
+       "move": "The crowd moves too fast to recognize anyone. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0033:live-crowd#1",
+         "text": "Shared reactions make an event more exciting",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0033:live-crowd#2",
+         "text": "I can return to people I recognize",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "What draws you to watch someone else play?",
+      "poles": [
+       {
+        "label": "Watching to learn",
+        "text": "I favor watching a skilled player demonstrate a difficult move."
+       },
+       {
+        "label": "Watching to unwind",
+        "text": "I favor watching someone play for relaxation."
+       },
+       {
+        "label": "The live crowd",
+        "text": "I favor following a game through a live chat community."
+       }
+      ]
+     },
+     "widget": "triangle",
+     "risk": false,
+     "source": "ludo-research.md §3.33",
+     "archetype": "multi-affinity",
+     "poleReading": "complement"
+    },
+    {
+     "id": "xlu0034",
+     "name": "A ready task",
+     "question": "How strongly do you favor accepting a daily challenge as a starting point?",
+     "poles": [
+      {
+       "key": "ready-task",
+       "label": "A ready task"
+      }
+     ],
+     "research": {
+      "ready-task": {
+       "reasons": "A small task gives me an easy way in; An incentive nudges me to return; Finishing a small quest gives me a sense of accomplishment; An unpredictable reward adds suspense to an ordinary session; I like getting a bonus for something I was going to do anyway",
+       "statistic": "No reliable statistic found.",
+       "move": "The task stays available all week. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0034:ready-task#1",
+         "text": "A small task gives me an easy way in",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0034:ready-task#2",
+         "text": "An incentive nudges me to return",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0034:ready-task#3",
+         "text": "Finishing a small quest gives me a sense of accomplishment",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0034:ready-task#4",
+         "text": "An unpredictable reward adds suspense to an ordinary session",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0034:ready-task#5",
+         "text": "I like getting a bonus for something I was going to do anyway",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor accepting a daily challenge as a starting point?",
+      "poles": [
+       {
+        "label": "A ready task",
+        "text": "I favor accepting a daily challenge as a starting point."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.34",
+     "archetype": null
+    },
+    {
+     "id": "xlu0035",
+     "name": "Currency rewards",
+     "question": "How strongly do you favor playing for rewards that buy in-game resources?",
+     "poles": [
+      {
+       "key": "currency-rewards",
+       "label": "Currency rewards"
+      }
+     ],
+     "research": {
+      "currency-rewards": {
+       "reasons": "I can earn currency I would otherwise have to buy; A power-up can get me past a difficult level; Resources I earn can move me along the reward track",
+       "statistic": "No reliable statistic found.",
+       "move": "The reward is cosmetic only. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0035:currency-rewards#1",
+         "text": "I can earn currency I would otherwise have to buy",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0035:currency-rewards#2",
+         "text": "A power-up can get me past a difficult level",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0035:currency-rewards#3",
+         "text": "Resources I earn can move me along the reward track",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor playing for rewards that buy in-game resources?",
+      "poles": [
+       {
+        "label": "Currency rewards",
+        "text": "I favor playing for rewards that buy in-game resources."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.35",
+     "archetype": null
+    },
+    {
+     "id": "xlu0036",
+     "name": "What a missed day costs",
+     "question": "Which costs would make you want to avoid a missed session?",
+     "poles": [
+      {
+       "key": "unbroken-streak",
+       "label": "An unbroken streak"
+      },
+      {
+       "key": "keeping-up",
+       "label": "Keeping up"
+      }
+     ],
+     "research": {
+      "unbroken-streak": {
+       "reasons": "Breaking a long run feels like losing something; Keeping the streak has become part of succeeding for me; Missing a familiar task can feel like failing at my daily routine",
+       "statistic": "No reliable statistic found.",
+       "move": "A missed day leaves earned progress intact. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0036:unbroken-streak#1",
+         "text": "Breaking a long run feels like losing something",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0036:unbroken-streak#2",
+         "text": "Keeping the streak has become part of succeeding for me",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0036:unbroken-streak#3",
+         "text": "Missing a familiar task can feel like failing at my daily routine",
+         "source": "research"
+        }
+       ]
+      },
+      "keeping-up": {
+       "reasons": "I would have to spend extra time earning a missed bonus; Falling behind on upgrades might slow down my group",
+       "statistic": "No reliable statistic found.",
+       "move": "Everyone gets the same catch-up bonus. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0036:keeping-up#1",
+         "text": "I would have to spend extra time earning a missed bonus",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0036:keeping-up#2",
+         "text": "Falling behind on upgrades might slow down my group",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "Which costs would make you want to avoid a missed session?",
+      "poles": [
+       {
+        "label": "An unbroken streak",
+        "text": "I favor protecting a streak of consecutive sessions."
+       },
+       {
+        "label": "Keeping up",
+        "text": "I favor returning to avoid losing ground in a game."
+       }
+      ]
+     },
+     "widget": "linear-sliders",
+     "risk": false,
+     "source": "ludo-research.md §3.36",
+     "archetype": "multi-affinity",
+     "poleReading": "complement"
+    },
+    {
+     "id": "xlu0037",
+     "name": "Cheering a side",
+     "question": "How strongly do you favor supporting one side while watching a match?",
+     "poles": [
+      {
+       "key": "cheering-a-side",
+       "label": "Cheering a side"
+      },
+      {
+       "key": "neutral-appreciation",
+       "label": "Neutral appreciation"
+      }
+     ],
+     "research": {
+      "cheering-a-side": {
+       "reasons": "Following a side gives the outcome emotional stakes; I get a sense of belonging with other supporters",
+       "statistic": "No reliable statistic found.",
+       "move": "My friends support the other side. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0037:cheering-a-side#1",
+         "text": "Following a side gives the outcome emotional stakes",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0037:cheering-a-side#2",
+         "text": "I get a sense of belonging with other supporters",
+         "source": "research"
+        }
+       ]
+      },
+      "neutral-appreciation": {
+       "reasons": "Without a side I can admire the best play whoever makes it; Partisanship turns a good match into a bad evening when my side loses; Neutrality lets me learn from both players",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0037:neutral-appreciation#1",
+         "text": "Without a side I can admire the best play whoever makes it",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0037:neutral-appreciation#2",
+         "text": "Partisanship turns a good match into a bad evening when my side loses",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0037:neutral-appreciation#3",
+         "text": "Neutrality lets me learn from both players",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor supporting one side while watching a match?",
+      "poles": [
+       {
+        "label": "Cheering a side",
+        "text": "I favor supporting one side while watching a match."
+       },
+       {
+        "label": "Neutral appreciation",
+        "text": "I favor watching without taking a side."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.37",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0043",
+     "name": "Quitting and stopping",
+     "question": "How strongly do you favor quitting a game that has stopped being fun?",
+     "poles": [
+      {
+       "key": "quit-when-done",
+       "label": "Quit when done"
+      },
+      {
+       "key": "finish-what-we-started",
+       "label": "Finish what we started"
+      }
+     ],
+     "research": {
+      "quit-when-done": {
+       "reasons": "Time is the real stake; a dead game taxes everyone; Quitting cleanly teaches a group what it actually enjoys; Sunk rounds are not a reason to sink the evening",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0043:quit-when-done#1",
+         "text": "Time is the real stake; a dead game taxes everyone",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0043:quit-when-done#2",
+         "text": "Quitting cleanly teaches a group what it actually enjoys",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0043:quit-when-done#3",
+         "text": "Sunk rounds are not a reason to sink the evening",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "finish-what-we-started": {
+       "reasons": "Endings are where comebacks and lessons live; Quitting when losing teaches the table to quit on me; A finished game respects the person who taught and set it up",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0043:finish-what-we-started#1",
+         "text": "Endings are where comebacks and lessons live",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0043:finish-what-we-started#2",
+         "text": "Quitting when losing teaches the table to quit on me",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0043:finish-what-we-started#3",
+         "text": "A finished game respects the person who taught and set it up",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor quitting a game that has stopped being fun?",
+      "poles": [
+       {
+        "label": "Quit when done",
+        "text": "I favor quitting when the fun is over."
+       },
+       {
+        "label": "Finish what we started",
+        "text": "I favor finishing games we started."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    }
+   ]
+  },
+  {
+   "id": "xluc07",
+   "name": "A lasting pastime",
+   "about": "Consider the skills, obligations and relationships that accumulate over years.",
+   "topics": [
+    {
+     "id": "xlu0038",
+     "name": "A serious pursuit",
+     "question": "How strongly do you favor treating a hobby as a long-term pursuit?",
+     "poles": [
+      {
+       "key": "serious-pursuit",
+       "label": "A serious pursuit"
+      },
+      {
+       "key": "dabbling",
+       "label": "Dabbling without mastery"
+      }
+     ],
+     "research": {
+      "serious-pursuit": {
+       "reasons": "Skills I built over years are satisfying to use; A lasting practice gives me a sense of who I am",
+       "statistic": "No reliable statistic found.",
+       "move": "The next step requires a fixed weekly commitment. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0038:serious-pursuit#1",
+         "text": "Skills I built over years are satisfying to use",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0038:serious-pursuit#2",
+         "text": "A lasting practice gives me a sense of who I am",
+         "source": "research"
+        }
+       ]
+      },
+      "dabbling": {
+       "reasons": "Novelty is the reward; mastery is where my interest usually dies; A shallow acquaintance with ten games beats fluency in one I am tired of; Dabbling keeps play from becoming another obligation to improve",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0038:dabbling#1",
+         "text": "Novelty is the reward; mastery is where my interest usually dies",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0038:dabbling#2",
+         "text": "A shallow acquaintance with ten games beats fluency in one I am tired of",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0038:dabbling#3",
+         "text": "Dabbling keeps play from becoming another obligation to improve",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor treating a hobby as a long-term pursuit?",
+      "poles": [
+       {
+        "label": "A serious pursuit",
+        "text": "I favor treating a hobby as a long-term pursuit."
+       },
+       {
+        "label": "Dabbling without mastery",
+        "text": "I favor dabbling across many pastimes."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.38",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0039",
+     "name": "A club of regulars",
+     "question": "How strongly do you favor joining a community built around a hobby?",
+     "poles": [
+      {
+       "key": "club-of-regulars",
+       "label": "A club of regulars"
+      }
+     ],
+     "research": {
+      "club-of-regulars": {
+       "reasons": "Experienced members can teach me the craft; I like belonging to a group with its own traditions",
+       "statistic": "No reliable statistic found.",
+       "move": "The club requires members to organize events. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0039:club-of-regulars#1",
+         "text": "Experienced members can teach me the craft",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0039:club-of-regulars#2",
+         "text": "I like belonging to a group with its own traditions",
+         "source": "research"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor joining a community built around a hobby?",
+      "poles": [
+       {
+        "label": "A club of regulars",
+        "text": "I favor joining a community built around a hobby."
+       }
+      ]
+     },
+     "widget": "monopole-slider",
+     "risk": false,
+     "source": "ludo-research.md §3.39",
+     "archetype": null
+    },
+    {
+     "id": "xlu0040",
+     "name": "Keeping it unpaid",
+     "question": "How strongly do you favor keeping a favorite pastime separate from paid work?",
+     "poles": [
+      {
+       "key": "keeping-it-unpaid",
+       "label": "Keeping it unpaid"
+      },
+      {
+       "key": "monetizing-the-pastime",
+       "label": "Earning from the pastime"
+      }
+     ],
+     "research": {
+      "keeping-it-unpaid": {
+       "reasons": "I want to choose my own projects; Deadlines could drain the pleasure out of it",
+       "statistic": "No reliable statistic found.",
+       "move": "A buyer offers to pay for something already made. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0040:keeping-it-unpaid#1",
+         "text": "I want to choose my own projects",
+         "source": "research"
+        },
+        {
+         "id": "R:xlu0040:keeping-it-unpaid#2",
+         "text": "Deadlines could drain the pleasure out of it",
+         "source": "research"
+        }
+       ]
+      },
+      "monetizing-the-pastime": {
+       "reasons": "If people value what I make, being paid is honest recognition; Income buys better tools and more time for the thing itself; Keeping it pure often means only the already-comfortable can afford it",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0040:monetizing-the-pastime#1",
+         "text": "If people value what I make, being paid is honest recognition",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0040:monetizing-the-pastime#2",
+         "text": "Income buys better tools and more time for the thing itself",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0040:monetizing-the-pastime#3",
+         "text": "Keeping it pure often means only the already-comfortable can afford it",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor keeping a favorite pastime separate from paid work?",
+      "poles": [
+       {
+        "label": "Keeping it unpaid",
+        "text": "I favor keeping a favorite pastime separate from paid work."
+       },
+       {
+        "label": "Earning from the pastime",
+        "text": "I favor earning money from my pastime."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "risk": false,
+     "source": "ludo-research.md §3.40",
+     "archetype": null,
+     "poleReading": "opposition"
+    },
+    {
+     "id": "xlu0046",
+     "name": "Dark and compulsive play",
+     "question": "How strongly do you favor play with real stakes and compulsion in it?",
+     "poles": [
+      {
+       "key": "real-stakes",
+       "label": "Real stakes"
+      },
+      {
+       "key": "stakes-free-play",
+       "label": "Stakes-free play"
+      }
+     ],
+     "research": {
+      "real-stakes": {
+       "reasons": "Stakes concentrate attention like nothing else; A small loss I can afford buys intensity I cannot fake; Risk reveals how I actually behave under pressure",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0046:real-stakes#1",
+         "text": "Stakes concentrate attention like nothing else",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0046:real-stakes#2",
+         "text": "A small loss I can afford buys intensity I cannot fake",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0046:real-stakes#3",
+         "text": "Risk reveals how I actually behave under pressure",
+         "source": "design-hypothesis"
+        }
+       ]
+      },
+      "stakes-free-play": {
+       "reasons": "I play to escape consequence, not to import it; Stakes turn friends into creditors; Compulsion is the sign play has stopped being play",
+       "statistic": "No reliable statistic found.",
+       "move": "A concrete case pulls the other way. Would that change your view?",
+       "reasonList": [
+        {
+         "id": "R:xlu0046:stakes-free-play#1",
+         "text": "I play to escape consequence, not to import it",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0046:stakes-free-play#2",
+         "text": "Stakes turn friends into creditors",
+         "source": "design-hypothesis"
+        },
+        {
+         "id": "R:xlu0046:stakes-free-play#3",
+         "text": "Compulsion is the sign play has stopped being play",
+         "source": "design-hypothesis"
+        }
+       ]
+      }
+     },
+     "hovertip": {
+      "issue": "How strongly do you favor play with real stakes and compulsion in it?",
+      "poles": [
+       {
+        "label": "Real stakes",
+        "text": "I favor play with real stakes."
+       },
+       {
+        "label": "Stakes-free play",
+        "text": "I favor play with nothing real at stake."
+       }
+      ]
+     },
+     "widget": "trilinear-line",
+     "poleReading": "opposition",
+     "risk": false,
+     "source": "ludo-revision-addendum.md",
+     "archetype": null
+    }
+   ]
+  }
+ ],
+ "samples": {
+  "ludo-the-tinkerer": {
+   "name": "The Tinkerer",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include local variations and hidden corners.",
+   "skin": "ludocapades",
+   "stack": "The Tinkerer",
+   "stackKey": "ludo-the-tinkerer",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-tinkerer.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Tinkerer",
+    "archetype": "The Tinkerer",
+    "aboutMe": "I try the side path and then change a rule to see what else is possible.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 97,
+       "intensity": 97
+      },
+      "receptivity": {
+       "hidden-corners": 76,
+       "intensity": 76
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "complete-set": 36,
+       "intensity": 36
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "another-world": 67,
+       "intensity": 67
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "thinking-ahead": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "fast-excitement": 45,
+       "intensity": 45
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "play-outdoors": 59,
+       "intensity": 59
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 30,
+       "personal-best": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rival": 27,
+       "personal-best": 45,
+       "intensity": 45
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "standing-rematch": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 50,
+       "one-and-done": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "many-attempts": 45,
+       "one-and-done": -29,
+       "intensity": 45
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 60,
+       "opacity-to-probe": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "readable-failure": 50,
+       "opacity-to-probe": -33,
+       "intensity": 50
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 60,
+       "fixed-intended-difficulty": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "adjustable-difficulty": 50,
+       "fixed-intended-difficulty": -33,
+       "intensity": 50
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 60,
+       "one-winner": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "one-result": 50,
+       "one-winner": -33,
+       "intensity": 50
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 80,
+       "a-caller": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "private-decisions": 67,
+       "a-caller": -44,
+       "intensity": 67
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 70,
+       "equal-footing": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "complementary-roles": 59,
+       "equal-footing": -39,
+       "intensity": 59
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "my-own-pace": 67,
+       "intensity": 67
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "solitaire-puzzles": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "table-for-one": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 50,
+       "known-group-only": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "pickup-games": 45,
+       "known-group-only": -29,
+       "intensity": 45
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 50,
+       "identical-start": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "leveling-the-field": 45,
+       "identical-start": -29,
+       "intensity": 45
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "shorter-game": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 100,
+       "rules-as-written": -65,
+       "intensity": 100
+      },
+      "receptivity": {
+       "local-variations": 78,
+       "rules-as-written": -51,
+       "intensity": 78
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 90,
+       "scarce-materials": 80,
+       "intensity": 90
+      },
+      "receptivity": {
+       "blank-canvas": 70,
+       "scarce-materials": 62,
+       "intensity": 70
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "shared-build": 59,
+       "intensity": 59
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "audience-for-a-creation": 45,
+       "intensity": 45
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "inclusive-joke": 36,
+       "intensity": 36
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "private-amusement": 59,
+       "intensity": 59
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "trading-barbs": 36,
+       "intensity": 36
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "being-the-punchline": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "reframing-a-chore": 67,
+       "intensity": 67
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "wordplay": 67,
+       "intensity": 67
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "whimsy": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 94,
+       "structure-to-improvise-against": -61,
+       "intensity": 94
+      },
+      "receptivity": {
+       "room-for-improvisation": 73,
+       "structure-to-improvise-against": -48,
+       "intensity": 73
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 60,
+       "watching-to-unwind": 40,
+       "live-crowd": 20,
+       "intensity": 60
+      },
+      "receptivity": {
+       "watching-to-learn": 50,
+       "watching-to-unwind": 34,
+       "live-crowd": 17,
+       "intensity": 50
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "ready-task": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "currency-rewards": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": -48,
+       "keeping-up": 20,
+       "intensity": -48
+      },
+      "receptivity": {
+       "unbroken-streak": -43,
+       "keeping-up": 18,
+       "intensity": -43
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 30,
+       "neutral-appreciation": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "cheering-a-side": 27,
+       "neutral-appreciation": -18,
+       "intensity": 27
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 50,
+       "dabbling": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "serious-pursuit": 45,
+       "dabbling": -29,
+       "intensity": 45
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "club-of-regulars": 36,
+       "intensity": 36
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 70,
+       "monetizing-the-pastime": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 59,
+       "monetizing-the-pastime": -39,
+       "intensity": 59
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 32,
+       "skill-decides": -26,
+       "intensity": 32
+      },
+      "receptivity": {
+       "chance-decides": 22,
+       "skill-decides": -18,
+       "intensity": 22
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 49,
+       "open-information": -39,
+       "intensity": 49
+      },
+      "receptivity": {
+       "bluffing": 34,
+       "open-information": -27,
+       "intensity": 34
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 14,
+       "finish-what-we-started": -11,
+       "intensity": 14
+      },
+      "receptivity": {
+       "quit-when-done": 10,
+       "finish-what-we-started": -8,
+       "intensity": 10
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 47,
+       "just-a-player": -38,
+       "intensity": 47
+      },
+      "receptivity": {
+       "teaching-and-hosting": 33,
+       "just-a-player": -27,
+       "intensity": 33
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 46,
+       "table-and-screen-play": -37,
+       "intensity": 46
+      },
+      "receptivity": {
+       "physical-play": 32,
+       "table-and-screen-play": -26,
+       "intensity": 32
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 37,
+       "stakes-free-play": -30,
+       "intensity": 37
+      },
+      "receptivity": {
+       "real-stakes": 26,
+       "stakes-free-play": -21,
+       "intensity": 26
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 46,
+       "peers-only": -37,
+       "intensity": 46
+      },
+      "receptivity": {
+       "across-generations": 32,
+       "peers-only": -26,
+       "intensity": 32
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-challenger": {
+   "name": "The Challenger",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include a rival and many attempts.",
+   "skin": "ludocapades",
+   "stack": "The Challenger",
+   "stackKey": "ludo-the-challenger",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-challenger.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Challenger",
+    "archetype": "The Challenger",
+    "aboutMe": "I like a difficult rematch when I can learn from the loss.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "hidden-corners": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "complete-set": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "another-world": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 94,
+       "intensity": 94
+      },
+      "receptivity": {
+       "thinking-ahead": 52,
+       "intensity": 52
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "fast-excitement": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "play-outdoors": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 100,
+       "personal-best": 80,
+       "intensity": 100
+      },
+      "receptivity": {
+       "rival": 55,
+       "personal-best": 44,
+       "intensity": 55
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "standing-rematch": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 97,
+       "one-and-done": -63,
+       "intensity": 97
+      },
+      "receptivity": {
+       "many-attempts": 53,
+       "one-and-done": -35,
+       "intensity": 53
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 90,
+       "opacity-to-probe": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "readable-failure": 50,
+       "opacity-to-probe": -32,
+       "intensity": 50
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": -24,
+       "fixed-intended-difficulty": 16,
+       "intensity": -24
+      },
+      "receptivity": {
+       "adjustable-difficulty": -16,
+       "fixed-intended-difficulty": 11,
+       "intensity": -16
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 40,
+       "one-winner": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "one-result": 27,
+       "one-winner": -17,
+       "intensity": 27
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 80,
+       "a-caller": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "private-decisions": 49,
+       "a-caller": -32,
+       "intensity": 49
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 60,
+       "equal-footing": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "complementary-roles": 37,
+       "equal-footing": -24,
+       "intensity": 37
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "my-own-pace": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "solitaire-puzzles": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "table-for-one": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 40,
+       "known-group-only": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "pickup-games": 27,
+       "known-group-only": -17,
+       "intensity": 27
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 70,
+       "identical-start": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "leveling-the-field": 43,
+       "identical-start": -28,
+       "intensity": 43
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "shorter-game": 34,
+       "intensity": 34
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 50,
+       "rules-as-written": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "local-variations": 34,
+       "rules-as-written": -21,
+       "intensity": 34
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 30,
+       "scarce-materials": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "blank-canvas": 18,
+       "scarce-materials": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "shared-build": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "audience-for-a-creation": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "inclusive-joke": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "private-amusement": 34,
+       "intensity": 34
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "trading-barbs": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "being-the-punchline": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "reframing-a-chore": 34,
+       "intensity": 34
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "wordplay": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "whimsy": 27,
+       "intensity": 27
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 40,
+       "structure-to-improvise-against": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "room-for-improvisation": 27,
+       "structure-to-improvise-against": -17,
+       "intensity": 27
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 90,
+       "watching-to-unwind": 30,
+       "live-crowd": 50,
+       "intensity": 90
+      },
+      "receptivity": {
+       "watching-to-learn": 50,
+       "watching-to-unwind": 16,
+       "live-crowd": 28,
+       "intensity": 50
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "ready-task": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "currency-rewards": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": 80,
+       "keeping-up": 70,
+       "intensity": 80
+      },
+      "receptivity": {
+       "unbroken-streak": 49,
+       "keeping-up": 43,
+       "intensity": 49
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 70,
+       "neutral-appreciation": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "cheering-a-side": 43,
+       "neutral-appreciation": -28,
+       "intensity": 43
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 90,
+       "dabbling": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "serious-pursuit": 50,
+       "dabbling": -32,
+       "intensity": 50
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "club-of-regulars": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 40,
+       "monetizing-the-pastime": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 27,
+       "monetizing-the-pastime": -17,
+       "intensity": 27
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 48,
+       "skill-decides": -38,
+       "intensity": 48
+      },
+      "receptivity": {
+       "chance-decides": 34,
+       "skill-decides": -27,
+       "intensity": 34
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 48,
+       "open-information": -38,
+       "intensity": 48
+      },
+      "receptivity": {
+       "bluffing": 34,
+       "open-information": -27,
+       "intensity": 34
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 50,
+       "finish-what-we-started": -40,
+       "intensity": 50
+      },
+      "receptivity": {
+       "quit-when-done": 35,
+       "finish-what-we-started": -28,
+       "intensity": 35
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 46,
+       "just-a-player": -37,
+       "intensity": 46
+      },
+      "receptivity": {
+       "teaching-and-hosting": 32,
+       "just-a-player": -26,
+       "intensity": 32
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 52,
+       "table-and-screen-play": -42,
+       "intensity": 52
+      },
+      "receptivity": {
+       "physical-play": 36,
+       "table-and-screen-play": -29,
+       "intensity": 36
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 49,
+       "stakes-free-play": -39,
+       "intensity": 49
+      },
+      "receptivity": {
+       "real-stakes": 34,
+       "stakes-free-play": -27,
+       "intensity": 34
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 45,
+       "peers-only": -36,
+       "intensity": 45
+      },
+      "receptivity": {
+       "across-generations": 32,
+       "peers-only": -25,
+       "intensity": 32
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-solo-builder": {
+   "name": "The Solo Builder",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include my own pace and a blank canvas.",
+   "skin": "ludocapades",
+   "stack": "The Solo Builder",
+   "stackKey": "ludo-the-solo-builder",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-solo-builder.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Solo Builder",
+    "archetype": "The Solo Builder",
+    "aboutMe": "Give me time to figure it out at my own pace and something I can call my own.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "hidden-corners": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "complete-set": 16,
+       "intensity": 16
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "another-world": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "thinking-ahead": 41,
+       "intensity": 41
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "fast-excitement": 25,
+       "intensity": 25
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "play-outdoors": 33,
+       "intensity": 33
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 50,
+       "personal-best": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "rival": 38,
+       "personal-best": 53,
+       "intensity": 53
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "standing-rematch": 53,
+       "intensity": 53
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 10,
+       "one-and-done": -6,
+       "intensity": 10
+      },
+      "receptivity": {
+       "many-attempts": 8,
+       "one-and-done": -5,
+       "intensity": 8
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 30,
+       "opacity-to-probe": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "readable-failure": 25,
+       "opacity-to-probe": -16,
+       "intensity": 25
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 30,
+       "fixed-intended-difficulty": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "adjustable-difficulty": 25,
+       "fixed-intended-difficulty": -16,
+       "intensity": 25
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 40,
+       "one-winner": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "one-result": 33,
+       "one-winner": -21,
+       "intensity": 33
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 30,
+       "a-caller": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "private-decisions": 25,
+       "a-caller": -16,
+       "intensity": 25
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 60,
+       "equal-footing": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "complementary-roles": 46,
+       "equal-footing": -30,
+       "intensity": 46
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 100,
+       "intensity": 100
+      },
+      "receptivity": {
+       "my-own-pace": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 94,
+       "intensity": 94
+      },
+      "receptivity": {
+       "solitaire-puzzles": 66,
+       "intensity": 66
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "table-for-one": 53,
+       "intensity": 53
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 60,
+       "known-group-only": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "pickup-games": 46,
+       "known-group-only": -30,
+       "intensity": 46
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 70,
+       "identical-start": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "leveling-the-field": 53,
+       "identical-start": -35,
+       "intensity": 53
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "shorter-game": 25,
+       "intensity": 25
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 90,
+       "rules-as-written": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "local-variations": 63,
+       "rules-as-written": -41,
+       "intensity": 63
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 97,
+       "scarce-materials": 50,
+       "intensity": 97
+      },
+      "receptivity": {
+       "blank-canvas": 68,
+       "scarce-materials": 35,
+       "intensity": 68
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "shared-build": 63,
+       "intensity": 63
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "audience-for-a-creation": 53,
+       "intensity": 53
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "inclusive-joke": 41,
+       "intensity": 41
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "private-amusement": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "trading-barbs": 25,
+       "intensity": 25
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "being-the-punchline": 33,
+       "intensity": 33
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "reframing-a-chore": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "wordplay": 53,
+       "intensity": 53
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "whimsy": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 70,
+       "structure-to-improvise-against": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "room-for-improvisation": 53,
+       "structure-to-improvise-against": -35,
+       "intensity": 53
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 40,
+       "watching-to-unwind": 30,
+       "live-crowd": -42,
+       "intensity": -42
+      },
+      "receptivity": {
+       "watching-to-learn": 33,
+       "watching-to-unwind": 25,
+       "live-crowd": -34,
+       "intensity": -34
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "ready-task": 33,
+       "intensity": 33
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "currency-rewards": 25,
+       "intensity": 25
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": 30,
+       "keeping-up": 20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "unbroken-streak": 25,
+       "keeping-up": 16,
+       "intensity": 25
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 30,
+       "neutral-appreciation": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "cheering-a-side": 25,
+       "neutral-appreciation": -16,
+       "intensity": 25
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 80,
+       "dabbling": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "serious-pursuit": 61,
+       "dabbling": -40,
+       "intensity": 61
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "club-of-regulars": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 60,
+       "monetizing-the-pastime": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 46,
+       "monetizing-the-pastime": -30,
+       "intensity": 46
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 27,
+       "skill-decides": -22,
+       "intensity": 27
+      },
+      "receptivity": {
+       "chance-decides": 19,
+       "skill-decides": -15,
+       "intensity": 19
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 45,
+       "open-information": -36,
+       "intensity": 45
+      },
+      "receptivity": {
+       "bluffing": 32,
+       "open-information": -25,
+       "intensity": 32
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 24,
+       "finish-what-we-started": -19,
+       "intensity": 24
+      },
+      "receptivity": {
+       "quit-when-done": 17,
+       "finish-what-we-started": -13,
+       "intensity": 17
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 44,
+       "just-a-player": -35,
+       "intensity": 44
+      },
+      "receptivity": {
+       "teaching-and-hosting": 31,
+       "just-a-player": -24,
+       "intensity": 31
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 33,
+       "table-and-screen-play": -26,
+       "intensity": 33
+      },
+      "receptivity": {
+       "physical-play": 23,
+       "table-and-screen-play": -18,
+       "intensity": 23
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 47,
+       "stakes-free-play": -38,
+       "intensity": 47
+      },
+      "receptivity": {
+       "real-stakes": 33,
+       "stakes-free-play": -27,
+       "intensity": 33
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 42,
+       "peers-only": -34,
+       "intensity": 42
+      },
+      "receptivity": {
+       "across-generations": 29,
+       "peers-only": -24,
+       "intensity": 29
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-table-host": {
+   "name": "The Table Host",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include one result and complementary roles.",
+   "skin": "ludocapades",
+   "stack": "The Table Host",
+   "stackKey": "ludo-the-table-host",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-table-host.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Table Host",
+    "archetype": "The Table Host",
+    "aboutMe": "I care about whether everyone has a hand in what we achieve.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "hidden-corners": 29,
+       "intensity": 29
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "complete-set": 10,
+       "intensity": 10
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "another-world": 29,
+       "intensity": 29
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "thinking-ahead": 20,
+       "intensity": 20
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "fast-excitement": 20,
+       "intensity": 20
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "play-outdoors": 20,
+       "intensity": 20
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 20,
+       "personal-best": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "rival": 20,
+       "personal-best": 20,
+       "intensity": 20
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "standing-rematch": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 10,
+       "one-and-done": -6,
+       "intensity": 10
+      },
+      "receptivity": {
+       "many-attempts": 10,
+       "one-and-done": -6,
+       "intensity": 10
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 40,
+       "opacity-to-probe": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "readable-failure": 39,
+       "opacity-to-probe": -25,
+       "intensity": 39
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 50,
+       "fixed-intended-difficulty": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "adjustable-difficulty": 49,
+       "fixed-intended-difficulty": -31,
+       "intensity": 49
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 100,
+       "one-winner": -65,
+       "intensity": 100
+      },
+      "receptivity": {
+       "one-result": 86,
+       "one-winner": -56,
+       "intensity": 86
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 94,
+       "a-caller": -61,
+       "intensity": 94
+      },
+      "receptivity": {
+       "private-decisions": 81,
+       "a-caller": -52,
+       "intensity": 81
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 97,
+       "equal-footing": -63,
+       "intensity": 97
+      },
+      "receptivity": {
+       "complementary-roles": 83,
+       "equal-footing": -54,
+       "intensity": 83
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "my-own-pace": 10,
+       "intensity": 10
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "solitaire-puzzles": 20,
+       "intensity": 20
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "table-for-one": 10,
+       "intensity": 10
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 90,
+       "known-group-only": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "pickup-games": 77,
+       "known-group-only": -50,
+       "intensity": 77
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 80,
+       "identical-start": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "leveling-the-field": 74,
+       "identical-start": -48,
+       "intensity": 74
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "shorter-game": 74,
+       "intensity": 74
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 60,
+       "rules-as-written": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "local-variations": 55,
+       "rules-as-written": -36,
+       "intensity": 55
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 40,
+       "scarce-materials": 30,
+       "intensity": 40
+      },
+      "receptivity": {
+       "blank-canvas": 39,
+       "scarce-materials": 29,
+       "intensity": 39
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "shared-build": 77,
+       "intensity": 77
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "audience-for-a-creation": 74,
+       "intensity": 74
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "inclusive-joke": 77,
+       "intensity": 77
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "private-amusement": 55,
+       "intensity": 55
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "trading-barbs": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": -37,
+       "intensity": -37
+      },
+      "receptivity": {
+       "being-the-punchline": -36,
+       "intensity": -36
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "reframing-a-chore": 55,
+       "intensity": 55
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "wordplay": 55,
+       "intensity": 55
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "whimsy": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 70,
+       "structure-to-improvise-against": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "room-for-improvisation": 64,
+       "structure-to-improvise-against": -42,
+       "intensity": 64
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 40,
+       "watching-to-unwind": 40,
+       "live-crowd": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "watching-to-learn": 34,
+       "watching-to-unwind": 34,
+       "live-crowd": 77,
+       "intensity": 77
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "ready-task": 55,
+       "intensity": 55
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "currency-rewards": 10,
+       "intensity": 10
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": 20,
+       "keeping-up": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "unbroken-streak": 20,
+       "keeping-up": 49,
+       "intensity": 49
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 80,
+       "neutral-appreciation": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "cheering-a-side": 74,
+       "neutral-appreciation": -48,
+       "intensity": 74
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 40,
+       "dabbling": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "serious-pursuit": 39,
+       "dabbling": -25,
+       "intensity": 39
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "club-of-regulars": 77,
+       "intensity": 77
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 40,
+       "monetizing-the-pastime": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 39,
+       "monetizing-the-pastime": -25,
+       "intensity": 39
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 24,
+       "skill-decides": -19,
+       "intensity": 24
+      },
+      "receptivity": {
+       "chance-decides": 17,
+       "skill-decides": -13,
+       "intensity": 17
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 42,
+       "open-information": -34,
+       "intensity": 42
+      },
+      "receptivity": {
+       "bluffing": 29,
+       "open-information": -24,
+       "intensity": 29
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 29,
+       "finish-what-we-started": -23,
+       "intensity": 29
+      },
+      "receptivity": {
+       "quit-when-done": 20,
+       "finish-what-we-started": -16,
+       "intensity": 20
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 41,
+       "just-a-player": -33,
+       "intensity": 41
+      },
+      "receptivity": {
+       "teaching-and-hosting": 29,
+       "just-a-player": -23,
+       "intensity": 29
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 15,
+       "table-and-screen-play": -12,
+       "intensity": 15
+      },
+      "receptivity": {
+       "physical-play": 10,
+       "table-and-screen-play": -8,
+       "intensity": 10
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 40,
+       "stakes-free-play": -32,
+       "intensity": 40
+      },
+      "receptivity": {
+       "real-stakes": 28,
+       "stakes-free-play": -22,
+       "intensity": 28
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 39,
+       "peers-only": -31,
+       "intensity": 39
+      },
+      "receptivity": {
+       "across-generations": 27,
+       "peers-only": -22,
+       "intensity": 27
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-mischief-maker": {
+   "name": "The Mischief Maker",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include an inclusive joke and wordplay.",
+   "skin": "ludocapades",
+   "stack": "The Mischief Maker",
+   "stackKey": "ludo-the-mischief-maker",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-mischief-maker.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Mischief Maker",
+    "archetype": "The Mischief Maker",
+    "aboutMe": "I want a shared laugh and a little room to surprise each other.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "hidden-corners": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "complete-set": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "another-world": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "thinking-ahead": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "fast-excitement": 52,
+       "intensity": 52
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "play-outdoors": 52,
+       "intensity": 52
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 10,
+       "personal-best": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "rival": 9,
+       "personal-best": 46,
+       "intensity": 46
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "standing-rematch": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 30,
+       "one-and-done": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "many-attempts": 28,
+       "one-and-done": -19,
+       "intensity": 28
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 70,
+       "opacity-to-probe": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "readable-failure": 61,
+       "opacity-to-probe": -40,
+       "intensity": 61
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 80,
+       "fixed-intended-difficulty": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "adjustable-difficulty": 70,
+       "fixed-intended-difficulty": -45,
+       "intensity": 70
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 80,
+       "one-winner": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "one-result": 70,
+       "one-winner": -45,
+       "intensity": 70
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 80,
+       "a-caller": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "private-decisions": 70,
+       "a-caller": -45,
+       "intensity": 70
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 70,
+       "equal-footing": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "complementary-roles": 61,
+       "equal-footing": -40,
+       "intensity": 61
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "my-own-pace": 19,
+       "intensity": 19
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "solitaire-puzzles": 28,
+       "intensity": 28
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "table-for-one": 28,
+       "intensity": 28
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 80,
+       "known-group-only": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "pickup-games": 70,
+       "known-group-only": -45,
+       "intensity": 70
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 60,
+       "identical-start": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "leveling-the-field": 52,
+       "identical-start": -34,
+       "intensity": 52
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "shorter-game": 73,
+       "intensity": 73
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 40,
+       "rules-as-written": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "local-variations": 37,
+       "rules-as-written": -24,
+       "intensity": 37
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 70,
+       "scarce-materials": 40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "blank-canvas": 61,
+       "scarce-materials": 35,
+       "intensity": 61
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "shared-build": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "audience-for-a-creation": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 100,
+       "intensity": 100
+      },
+      "receptivity": {
+       "inclusive-joke": 81,
+       "intensity": 81
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "private-amusement": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "trading-barbs": 70,
+       "intensity": 70
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "being-the-punchline": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "reframing-a-chore": 37,
+       "intensity": 37
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 97,
+       "intensity": 97
+      },
+      "receptivity": {
+       "wordplay": 79,
+       "intensity": 79
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 94,
+       "intensity": 94
+      },
+      "receptivity": {
+       "whimsy": 76,
+       "intensity": 76
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 90,
+       "structure-to-improvise-against": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "room-for-improvisation": 73,
+       "structure-to-improvise-against": -47,
+       "intensity": 73
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 70,
+       "watching-to-unwind": 80,
+       "live-crowd": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "watching-to-learn": 57,
+       "watching-to-unwind": 65,
+       "live-crowd": 73,
+       "intensity": 73
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "ready-task": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "currency-rewards": 52,
+       "intensity": 52
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": -45,
+       "keeping-up": 30,
+       "intensity": -45
+      },
+      "receptivity": {
+       "unbroken-streak": -42,
+       "keeping-up": 28,
+       "intensity": -42
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 80,
+       "neutral-appreciation": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "cheering-a-side": 70,
+       "neutral-appreciation": -45,
+       "intensity": 70
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 40,
+       "dabbling": -26,
+       "intensity": 40
+      },
+      "receptivity": {
+       "serious-pursuit": 37,
+       "dabbling": -24,
+       "intensity": 37
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "club-of-regulars": 61,
+       "intensity": 61
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 90,
+       "monetizing-the-pastime": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 73,
+       "monetizing-the-pastime": -47,
+       "intensity": 73
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 32,
+       "skill-decides": -26,
+       "intensity": 32
+      },
+      "receptivity": {
+       "chance-decides": 22,
+       "skill-decides": -18,
+       "intensity": 22
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 39,
+       "open-information": -31,
+       "intensity": 39
+      },
+      "receptivity": {
+       "bluffing": 27,
+       "open-information": -22,
+       "intensity": 27
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 33,
+       "finish-what-we-started": -26,
+       "intensity": 33
+      },
+      "receptivity": {
+       "quit-when-done": 23,
+       "finish-what-we-started": -18,
+       "intensity": 23
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 38,
+       "just-a-player": -30,
+       "intensity": 38
+      },
+      "receptivity": {
+       "teaching-and-hosting": 27,
+       "just-a-player": -21,
+       "intensity": 27
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 43,
+       "table-and-screen-play": -34,
+       "intensity": 43
+      },
+      "receptivity": {
+       "physical-play": 30,
+       "table-and-screen-play": -24,
+       "intensity": 30
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 47,
+       "stakes-free-play": -38,
+       "intensity": 47
+      },
+      "receptivity": {
+       "real-stakes": 33,
+       "stakes-free-play": -27,
+       "intensity": 33
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 36,
+       "peers-only": -29,
+       "intensity": 36
+      },
+      "receptivity": {
+       "across-generations": 25,
+       "peers-only": -20,
+       "intensity": 25
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-unwinder": {
+   "name": "The Unwinder",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Central commitments include watching to unwind and keeping it unpaid.",
+   "skin": "ludocapades",
+   "stack": "The Unwinder",
+   "stackKey": "ludo-the-unwinder",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-unwinder.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Unwinder",
+    "archetype": "The Unwinder",
+    "aboutMe": "I want play I can pick up and put down without owing anyone another round.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "hidden-corners": 16,
+       "intensity": 16
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "complete-set": 23,
+       "intensity": 23
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "another-world": 39,
+       "intensity": 39
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "thinking-ahead": 31,
+       "intensity": 31
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": -45,
+       "intensity": -45
+      },
+      "receptivity": {
+       "fast-excitement": -35,
+       "intensity": -35
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "play-outdoors": 23,
+       "intensity": 23
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": -41,
+       "personal-best": 40,
+       "intensity": -41
+      },
+      "receptivity": {
+       "rival": -32,
+       "personal-best": 31,
+       "intensity": -32
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "standing-rematch": 23,
+       "intensity": 23
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": -38,
+       "one-and-done": 25,
+       "intensity": -38
+      },
+      "receptivity": {
+       "many-attempts": -30,
+       "one-and-done": 20,
+       "intensity": -30
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 80,
+       "opacity-to-probe": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "readable-failure": 58,
+       "opacity-to-probe": -37,
+       "intensity": 58
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 90,
+       "fixed-intended-difficulty": -58,
+       "intensity": 90
+      },
+      "receptivity": {
+       "adjustable-difficulty": 59,
+       "fixed-intended-difficulty": -38,
+       "intensity": 59
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 50,
+       "one-winner": -32,
+       "intensity": 50
+      },
+      "receptivity": {
+       "one-result": 39,
+       "one-winner": -25,
+       "intensity": 39
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 60,
+       "a-caller": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "private-decisions": 43,
+       "a-caller": -28,
+       "intensity": 43
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 30,
+       "equal-footing": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "complementary-roles": 23,
+       "equal-footing": -16,
+       "intensity": 23
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "my-own-pace": 39,
+       "intensity": 39
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "solitaire-puzzles": 43,
+       "intensity": 43
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "table-for-one": 58,
+       "intensity": 58
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 30,
+       "known-group-only": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "pickup-games": 23,
+       "known-group-only": -16,
+       "intensity": 23
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 30,
+       "identical-start": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "leveling-the-field": 23,
+       "identical-start": -16,
+       "intensity": 23
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "shorter-game": 58,
+       "intensity": 58
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 70,
+       "rules-as-written": -46,
+       "intensity": 70
+      },
+      "receptivity": {
+       "local-variations": 50,
+       "rules-as-written": -33,
+       "intensity": 50
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 60,
+       "scarce-materials": 40,
+       "intensity": 60
+      },
+      "receptivity": {
+       "blank-canvas": 43,
+       "scarce-materials": 29,
+       "intensity": 43
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "shared-build": 39,
+       "intensity": 39
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "audience-for-a-creation": 58,
+       "intensity": 58
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 90,
+       "intensity": 90
+      },
+      "receptivity": {
+       "inclusive-joke": 59,
+       "intensity": 59
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 94,
+       "intensity": 94
+      },
+      "receptivity": {
+       "private-amusement": 62,
+       "intensity": 62
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "trading-barbs": 16,
+       "intensity": 16
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 30,
+       "intensity": 30
+      },
+      "receptivity": {
+       "being-the-punchline": 23,
+       "intensity": 23
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 80,
+       "intensity": 80
+      },
+      "receptivity": {
+       "reframing-a-chore": 58,
+       "intensity": 58
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "wordplay": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 70,
+       "intensity": 70
+      },
+      "receptivity": {
+       "whimsy": 50,
+       "intensity": 50
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 80,
+       "structure-to-improvise-against": -52,
+       "intensity": 80
+      },
+      "receptivity": {
+       "room-for-improvisation": 58,
+       "structure-to-improvise-against": -37,
+       "intensity": 58
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 50,
+       "watching-to-unwind": 100,
+       "live-crowd": 80,
+       "intensity": 100
+      },
+      "receptivity": {
+       "watching-to-learn": 33,
+       "watching-to-unwind": 66,
+       "live-crowd": 53,
+       "intensity": 66
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 50,
+       "intensity": 50
+      },
+      "receptivity": {
+       "ready-task": 39,
+       "intensity": 39
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "currency-rewards": 16,
+       "intensity": 16
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": -65,
+       "keeping-up": -60,
+       "intensity": -65
+      },
+      "receptivity": {
+       "unbroken-streak": -51,
+       "keeping-up": -47,
+       "intensity": -51
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 30,
+       "neutral-appreciation": -20,
+       "intensity": 30
+      },
+      "receptivity": {
+       "cheering-a-side": 23,
+       "neutral-appreciation": -16,
+       "intensity": 23
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 60,
+       "dabbling": -39,
+       "intensity": 60
+      },
+      "receptivity": {
+       "serious-pursuit": 43,
+       "dabbling": -28,
+       "intensity": 43
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 60,
+       "intensity": 60
+      },
+      "receptivity": {
+       "club-of-regulars": 43,
+       "intensity": 43
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 97,
+       "monetizing-the-pastime": -63,
+       "intensity": 97
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 64,
+       "monetizing-the-pastime": -42,
+       "intensity": 64
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 17,
+       "skill-decides": -14,
+       "intensity": 17
+      },
+      "receptivity": {
+       "chance-decides": 12,
+       "skill-decides": -10,
+       "intensity": 12
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 36,
+       "open-information": -29,
+       "intensity": 36
+      },
+      "receptivity": {
+       "bluffing": 25,
+       "open-information": -20,
+       "intensity": 25
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 12,
+       "finish-what-we-started": -10,
+       "intensity": 12
+      },
+      "receptivity": {
+       "quit-when-done": 8,
+       "finish-what-we-started": -7,
+       "intensity": 8
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 35,
+       "just-a-player": -28,
+       "intensity": 35
+      },
+      "receptivity": {
+       "teaching-and-hosting": 24,
+       "just-a-player": -20,
+       "intensity": 24
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 15,
+       "table-and-screen-play": -12,
+       "intensity": 15
+      },
+      "receptivity": {
+       "physical-play": 10,
+       "table-and-screen-play": -8,
+       "intensity": 10
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 51,
+       "stakes-free-play": -41,
+       "intensity": 51
+      },
+      "receptivity": {
+       "real-stakes": 36,
+       "stakes-free-play": -29,
+       "intensity": 36
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 34,
+       "peers-only": -27,
+       "intensity": 34
+      },
+      "receptivity": {
+       "across-generations": 24,
+       "peers-only": -19,
+       "intensity": 24
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-purist": {
+   "name": "The Purist",
+   "kind": "archetype",
+   "count": 47,
+   "about": "The game as designed, rules as written, difficulty as intended — house rules and handicaps are where good games go to be negotiated to death.",
+   "skin": "ludocapades",
+   "stack": "The Purist",
+   "stackKey": "ludo-the-purist",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-purist.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Purist",
+    "archetype": "The Purist",
+    "aboutMe": "The game as designed, rules as written, difficulty as intended — house rules and handicaps are where good games go to be negotiated to death.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": -68,
+       "intensity": -68
+      },
+      "receptivity": {
+       "hidden-corners": -53,
+       "intensity": -53
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": -47,
+       "intensity": -47
+      },
+      "receptivity": {
+       "complete-set": -37,
+       "intensity": -37
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": -62,
+       "intensity": -62
+      },
+      "receptivity": {
+       "another-world": -48,
+       "intensity": -48
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": -62,
+       "intensity": -62
+      },
+      "receptivity": {
+       "thinking-ahead": -48,
+       "intensity": -48
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": -40,
+       "intensity": -40
+      },
+      "receptivity": {
+       "fast-excitement": -31,
+       "intensity": -31
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": -68,
+       "intensity": -68
+      },
+      "receptivity": {
+       "play-outdoors": -53,
+       "intensity": -53
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": -36,
+       "personal-best": -68,
+       "intensity": -68
+      },
+      "receptivity": {
+       "rival": -28,
+       "personal-best": -53,
+       "intensity": -53
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": -54,
+       "intensity": -54
+      },
+      "receptivity": {
+       "standing-rematch": -42,
+       "intensity": -42
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": -31,
+       "one-and-done": 30,
+       "intensity": -31
+      },
+      "receptivity": {
+       "many-attempts": -24,
+       "one-and-done": 23,
+       "intensity": -24
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": -63,
+       "opacity-to-probe": 51,
+       "intensity": -63
+      },
+      "receptivity": {
+       "readable-failure": -49,
+       "opacity-to-probe": 40,
+       "intensity": -49
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": -61,
+       "fixed-intended-difficulty": 37,
+       "intensity": -61
+      },
+      "receptivity": {
+       "adjustable-difficulty": -48,
+       "fixed-intended-difficulty": 29,
+       "intensity": -48
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": -66,
+       "one-winner": 47,
+       "intensity": -66
+      },
+      "receptivity": {
+       "one-result": -51,
+       "one-winner": 37,
+       "intensity": -51
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": -91,
+       "a-caller": 47,
+       "intensity": -91
+      },
+      "receptivity": {
+       "private-decisions": -71,
+       "a-caller": 37,
+       "intensity": -71
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": -70,
+       "equal-footing": 36,
+       "intensity": -70
+      },
+      "receptivity": {
+       "complementary-roles": -55,
+       "equal-footing": 28,
+       "intensity": -55
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": -61,
+       "intensity": -61
+      },
+      "receptivity": {
+       "my-own-pace": -48,
+       "intensity": -48
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": -82,
+       "intensity": -82
+      },
+      "receptivity": {
+       "solitaire-puzzles": -64,
+       "intensity": -64
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": -73,
+       "intensity": -73
+      },
+      "receptivity": {
+       "table-for-one": -57,
+       "intensity": -57
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": -57,
+       "known-group-only": 56,
+       "intensity": -57
+      },
+      "receptivity": {
+       "pickup-games": -44,
+       "known-group-only": 44,
+       "intensity": -44
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": -60,
+       "identical-start": 36,
+       "intensity": -60
+      },
+      "receptivity": {
+       "leveling-the-field": -47,
+       "identical-start": 28,
+       "intensity": -47
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": -76,
+       "intensity": -76
+      },
+      "receptivity": {
+       "shorter-game": -59,
+       "intensity": -59
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": -78,
+       "rules-as-written": 62,
+       "intensity": -78
+      },
+      "receptivity": {
+       "local-variations": -61,
+       "rules-as-written": 48,
+       "intensity": -61
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": -62,
+       "scarce-materials": -61,
+       "intensity": -62
+      },
+      "receptivity": {
+       "blank-canvas": -48,
+       "scarce-materials": -48,
+       "intensity": -48
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": -95,
+       "intensity": -95
+      },
+      "receptivity": {
+       "shared-build": -74,
+       "intensity": -74
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": -82,
+       "intensity": -82
+      },
+      "receptivity": {
+       "audience-for-a-creation": -64,
+       "intensity": -64
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": -76,
+       "intensity": -76
+      },
+      "receptivity": {
+       "inclusive-joke": -59,
+       "intensity": -59
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": -75,
+       "intensity": -75
+      },
+      "receptivity": {
+       "private-amusement": -58,
+       "intensity": -58
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": -56,
+       "intensity": -56
+      },
+      "receptivity": {
+       "trading-barbs": -44,
+       "intensity": -44
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": -31,
+       "intensity": -31
+      },
+      "receptivity": {
+       "being-the-punchline": -24,
+       "intensity": -24
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": -66,
+       "intensity": -66
+      },
+      "receptivity": {
+       "reframing-a-chore": -51,
+       "intensity": -51
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": -78,
+       "intensity": -78
+      },
+      "receptivity": {
+       "wordplay": -61,
+       "intensity": -61
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": -66,
+       "intensity": -66
+      },
+      "receptivity": {
+       "whimsy": -51,
+       "intensity": -51
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": -79,
+       "structure-to-improvise-against": 60,
+       "intensity": -79
+      },
+      "receptivity": {
+       "room-for-improvisation": -62,
+       "structure-to-improvise-against": 47,
+       "intensity": -62
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": -70,
+       "watching-to-unwind": -73,
+       "live-crowd": -52,
+       "intensity": -73
+      },
+      "receptivity": {
+       "watching-to-learn": -55,
+       "watching-to-unwind": -57,
+       "live-crowd": -41,
+       "intensity": -57
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": -58,
+       "intensity": -58
+      },
+      "receptivity": {
+       "ready-task": -45,
+       "intensity": -45
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": -41,
+       "intensity": -41
+      },
+      "receptivity": {
+       "currency-rewards": -32,
+       "intensity": -32
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": 16,
+       "keeping-up": -14,
+       "intensity": 16
+      },
+      "receptivity": {
+       "unbroken-streak": 12,
+       "keeping-up": -11,
+       "intensity": 12
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": -60,
+       "neutral-appreciation": 51,
+       "intensity": -60
+      },
+      "receptivity": {
+       "cheering-a-side": -47,
+       "neutral-appreciation": 40,
+       "intensity": -47
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": -59,
+       "dabbling": 37,
+       "intensity": -59
+      },
+      "receptivity": {
+       "serious-pursuit": -46,
+       "dabbling": 29,
+       "intensity": -46
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": -84,
+       "intensity": -84
+      },
+      "receptivity": {
+       "club-of-regulars": -66,
+       "intensity": -66
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": -86,
+       "monetizing-the-pastime": 38,
+       "intensity": -86
+      },
+      "receptivity": {
+       "keeping-it-unpaid": -67,
+       "monetizing-the-pastime": 30,
+       "intensity": -67
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": -36,
+       "skill-decides": 26,
+       "intensity": -36
+      },
+      "receptivity": {
+       "chance-decides": -28,
+       "skill-decides": 20,
+       "intensity": -28
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": -45,
+       "open-information": 32,
+       "intensity": -45
+      },
+      "receptivity": {
+       "bluffing": -35,
+       "open-information": 25,
+       "intensity": -35
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": -28,
+       "finish-what-we-started": 19,
+       "intensity": -28
+      },
+      "receptivity": {
+       "quit-when-done": -22,
+       "finish-what-we-started": 15,
+       "intensity": -22
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": -36,
+       "just-a-player": 38,
+       "intensity": 38
+      },
+      "receptivity": {
+       "teaching-and-hosting": -28,
+       "just-a-player": 30,
+       "intensity": 30
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": -38,
+       "table-and-screen-play": 25,
+       "intensity": -38
+      },
+      "receptivity": {
+       "physical-play": -30,
+       "table-and-screen-play": 20,
+       "intensity": -30
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": -43,
+       "stakes-free-play": 51,
+       "intensity": 51
+      },
+      "receptivity": {
+       "real-stakes": -34,
+       "stakes-free-play": 40,
+       "intensity": 40
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": -35,
+       "peers-only": 40,
+       "intensity": 40
+      },
+      "receptivity": {
+       "across-generations": -27,
+       "peers-only": 31,
+       "intensity": 31
+      }
+     }
+    }
+   }
+  },
+  "ludo-the-chance-lover": {
+   "name": "The Chance-Lover",
+   "kind": "archetype",
+   "count": 47,
+   "about": "Dice, bluffs and long shots; a game nobody can lose by luck is a game only the best player can enjoy.",
+   "skin": "ludocapades",
+   "stack": "The Chance-Lover",
+   "stackKey": "ludo-the-chance-lover",
+   "date": "2026",
+   "emblem": "images/emblems/ludo-the-chance-lover.svg",
+   "payload": {
+    "app": "sexcapades",
+    "version": 16,
+    "noFlash": true,
+    "profileName": "The Chance-Lover",
+    "archetype": "The Chance-Lover",
+    "aboutMe": "Dice, bluffs and long shots; a game nobody can lose by luck is a game only the best player can enjoy.",
+    "skin": "ludocapades",
+    "ratings": {
+     "xlu0001": {
+      "advocacy": {
+       "hidden-corners": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "hidden-corners": 17,
+       "intensity": 17
+      }
+     },
+     "xlu0002": {
+      "advocacy": {
+       "complete-set": 5,
+       "intensity": 5
+      },
+      "receptivity": {
+       "complete-set": 4,
+       "intensity": 4
+      }
+     },
+     "xlu0003": {
+      "advocacy": {
+       "another-world": 14,
+       "intensity": 14
+      },
+      "receptivity": {
+       "another-world": 12,
+       "intensity": 12
+      }
+     },
+     "xlu0004": {
+      "advocacy": {
+       "thinking-ahead": 29,
+       "intensity": 29
+      },
+      "receptivity": {
+       "thinking-ahead": 24,
+       "intensity": 24
+      }
+     },
+     "xlu0005": {
+      "advocacy": {
+       "fast-excitement": 15,
+       "intensity": 15
+      },
+      "receptivity": {
+       "fast-excitement": 13,
+       "intensity": 13
+      }
+     },
+     "xlu0006": {
+      "advocacy": {
+       "play-outdoors": 28,
+       "intensity": 28
+      },
+      "receptivity": {
+       "play-outdoors": 24,
+       "intensity": 24
+      }
+     },
+     "xlu0007": {
+      "advocacy": {
+       "rival": 5,
+       "personal-best": 25,
+       "intensity": 25
+      },
+      "receptivity": {
+       "rival": 4,
+       "personal-best": 21,
+       "intensity": 21
+      }
+     },
+     "xlu0008": {
+      "advocacy": {
+       "standing-rematch": 18,
+       "intensity": 18
+      },
+      "receptivity": {
+       "standing-rematch": 15,
+       "intensity": 15
+      }
+     },
+     "xlu0009": {
+      "advocacy": {
+       "many-attempts": 19,
+       "one-and-done": -12,
+       "intensity": 19
+      },
+      "receptivity": {
+       "many-attempts": 16,
+       "one-and-done": -10,
+       "intensity": 16
+      }
+     },
+     "xlu0010": {
+      "advocacy": {
+       "readable-failure": 27,
+       "opacity-to-probe": -25,
+       "intensity": 27
+      },
+      "receptivity": {
+       "readable-failure": 23,
+       "opacity-to-probe": -21,
+       "intensity": 23
+      }
+     },
+     "xlu0011": {
+      "advocacy": {
+       "adjustable-difficulty": 4,
+       "fixed-intended-difficulty": -12,
+       "intensity": -12
+      },
+      "receptivity": {
+       "adjustable-difficulty": 3,
+       "fixed-intended-difficulty": -10,
+       "intensity": -10
+      }
+     },
+     "xlu0012": {
+      "advocacy": {
+       "one-result": 14,
+       "one-winner": -10,
+       "intensity": 14
+      },
+      "receptivity": {
+       "one-result": 12,
+       "one-winner": -8,
+       "intensity": 12
+      }
+     },
+     "xlu0013": {
+      "advocacy": {
+       "private-decisions": 37,
+       "a-caller": -30,
+       "intensity": 37
+      },
+      "receptivity": {
+       "private-decisions": 31,
+       "a-caller": -25,
+       "intensity": 31
+      }
+     },
+     "xlu0014": {
+      "advocacy": {
+       "complementary-roles": 19,
+       "equal-footing": -16,
+       "intensity": 19
+      },
+      "receptivity": {
+       "complementary-roles": 16,
+       "equal-footing": -13,
+       "intensity": 16
+      }
+     },
+     "xlu0015": {
+      "advocacy": {
+       "my-own-pace": 8,
+       "intensity": 8
+      },
+      "receptivity": {
+       "my-own-pace": 7,
+       "intensity": 7
+      }
+     },
+     "xlu0016": {
+      "advocacy": {
+       "solitaire-puzzles": 18,
+       "intensity": 18
+      },
+      "receptivity": {
+       "solitaire-puzzles": 15,
+       "intensity": 15
+      }
+     },
+     "xlu0017": {
+      "advocacy": {
+       "table-for-one": 10,
+       "intensity": 10
+      },
+      "receptivity": {
+       "table-for-one": 8,
+       "intensity": 8
+      }
+     },
+     "xlu0018": {
+      "advocacy": {
+       "pickup-games": 11,
+       "known-group-only": -10,
+       "intensity": 11
+      },
+      "receptivity": {
+       "pickup-games": 9,
+       "known-group-only": -8,
+       "intensity": 9
+      }
+     },
+     "xlu0019": {
+      "advocacy": {
+       "leveling-the-field": 17,
+       "identical-start": -28,
+       "intensity": -28
+      },
+      "receptivity": {
+       "leveling-the-field": 14,
+       "identical-start": -24,
+       "intensity": -24
+      }
+     },
+     "xlu0020": {
+      "advocacy": {
+       "shorter-game": 16,
+       "intensity": 16
+      },
+      "receptivity": {
+       "shorter-game": 13,
+       "intensity": 13
+      }
+     },
+     "xlu0021": {
+      "advocacy": {
+       "local-variations": 35,
+       "rules-as-written": -16,
+       "intensity": 35
+      },
+      "receptivity": {
+       "local-variations": 29,
+       "rules-as-written": -13,
+       "intensity": 29
+      }
+     },
+     "xlu0022": {
+      "advocacy": {
+       "blank-canvas": 27,
+       "scarce-materials": 6,
+       "intensity": 27
+      },
+      "receptivity": {
+       "blank-canvas": 23,
+       "scarce-materials": 5,
+       "intensity": 23
+      }
+     },
+     "xlu0023": {
+      "advocacy": {
+       "shared-build": 12,
+       "intensity": 12
+      },
+      "receptivity": {
+       "shared-build": 10,
+       "intensity": 10
+      }
+     },
+     "xlu0024": {
+      "advocacy": {
+       "audience-for-a-creation": 13,
+       "intensity": 13
+      },
+      "receptivity": {
+       "audience-for-a-creation": 11,
+       "intensity": 11
+      }
+     },
+     "xlu0025": {
+      "advocacy": {
+       "inclusive-joke": 16,
+       "intensity": 16
+      },
+      "receptivity": {
+       "inclusive-joke": 13,
+       "intensity": 13
+      }
+     },
+     "xlu0026": {
+      "advocacy": {
+       "private-amusement": 36,
+       "intensity": 36
+      },
+      "receptivity": {
+       "private-amusement": 30,
+       "intensity": 30
+      }
+     },
+     "xlu0027": {
+      "advocacy": {
+       "trading-barbs": 8,
+       "intensity": 8
+      },
+      "receptivity": {
+       "trading-barbs": 7,
+       "intensity": 7
+      }
+     },
+     "xlu0028": {
+      "advocacy": {
+       "being-the-punchline": 22,
+       "intensity": 22
+      },
+      "receptivity": {
+       "being-the-punchline": 18,
+       "intensity": 18
+      }
+     },
+     "xlu0029": {
+      "advocacy": {
+       "reframing-a-chore": 20,
+       "intensity": 20
+      },
+      "receptivity": {
+       "reframing-a-chore": 17,
+       "intensity": 17
+      }
+     },
+     "xlu0030": {
+      "advocacy": {
+       "wordplay": 38,
+       "intensity": 38
+      },
+      "receptivity": {
+       "wordplay": 32,
+       "intensity": 32
+      }
+     },
+     "xlu0031": {
+      "advocacy": {
+       "whimsy": 39,
+       "intensity": 39
+      },
+      "receptivity": {
+       "whimsy": 33,
+       "intensity": 33
+      }
+     },
+     "xlu0032": {
+      "advocacy": {
+       "room-for-improvisation": 16,
+       "structure-to-improvise-against": -27,
+       "intensity": -27
+      },
+      "receptivity": {
+       "room-for-improvisation": 13,
+       "structure-to-improvise-against": -23,
+       "intensity": -23
+      }
+     },
+     "xlu0033": {
+      "advocacy": {
+       "watching-to-learn": 8,
+       "watching-to-unwind": 10,
+       "live-crowd": 22,
+       "intensity": 22
+      },
+      "receptivity": {
+       "watching-to-learn": 7,
+       "watching-to-unwind": 8,
+       "live-crowd": 18,
+       "intensity": 18
+      }
+     },
+     "xlu0034": {
+      "advocacy": {
+       "ready-task": 23,
+       "intensity": 23
+      },
+      "receptivity": {
+       "ready-task": 19,
+       "intensity": 19
+      }
+     },
+     "xlu0035": {
+      "advocacy": {
+       "currency-rewards": 3,
+       "intensity": 3
+      },
+      "receptivity": {
+       "currency-rewards": 3,
+       "intensity": 3
+      }
+     },
+     "xlu0036": {
+      "advocacy": {
+       "unbroken-streak": 1,
+       "keeping-up": -2,
+       "intensity": -2
+      },
+      "receptivity": {
+       "unbroken-streak": 1,
+       "keeping-up": -2,
+       "intensity": -2
+      }
+     },
+     "xlu0037": {
+      "advocacy": {
+       "cheering-a-side": 30,
+       "neutral-appreciation": -6,
+       "intensity": 30
+      },
+      "receptivity": {
+       "cheering-a-side": 25,
+       "neutral-appreciation": -5,
+       "intensity": 25
+      }
+     },
+     "xlu0038": {
+      "advocacy": {
+       "serious-pursuit": 19,
+       "dabbling": -3,
+       "intensity": 19
+      },
+      "receptivity": {
+       "serious-pursuit": 16,
+       "dabbling": -3,
+       "intensity": 16
+      }
+     },
+     "xlu0039": {
+      "advocacy": {
+       "club-of-regulars": 17,
+       "intensity": 17
+      },
+      "receptivity": {
+       "club-of-regulars": 14,
+       "intensity": 14
+      }
+     },
+     "xlu0040": {
+      "advocacy": {
+       "keeping-it-unpaid": 14,
+       "monetizing-the-pastime": -4,
+       "intensity": 14
+      },
+      "receptivity": {
+       "keeping-it-unpaid": 12,
+       "monetizing-the-pastime": -3,
+       "intensity": 12
+      }
+     },
+     "xlu0041": {
+      "advocacy": {
+       "chance-decides": 57,
+       "skill-decides": -40,
+       "intensity": 57
+      },
+      "receptivity": {
+       "chance-decides": 48,
+       "skill-decides": -34,
+       "intensity": 48
+      }
+     },
+     "xlu0042": {
+      "advocacy": {
+       "bluffing": 40,
+       "open-information": -42,
+       "intensity": -42
+      },
+      "receptivity": {
+       "bluffing": 34,
+       "open-information": -35,
+       "intensity": -35
+      }
+     },
+     "xlu0043": {
+      "advocacy": {
+       "quit-when-done": 51,
+       "finish-what-we-started": -43,
+       "intensity": 51
+      },
+      "receptivity": {
+       "quit-when-done": 43,
+       "finish-what-we-started": -36,
+       "intensity": 43
+      }
+     },
+     "xlu0044": {
+      "advocacy": {
+       "teaching-and-hosting": 70,
+       "just-a-player": -40,
+       "intensity": 70
+      },
+      "receptivity": {
+       "teaching-and-hosting": 59,
+       "just-a-player": -34,
+       "intensity": 59
+      }
+     },
+     "xlu0045": {
+      "advocacy": {
+       "physical-play": 51,
+       "table-and-screen-play": -48,
+       "intensity": 51
+      },
+      "receptivity": {
+       "physical-play": 43,
+       "table-and-screen-play": -40,
+       "intensity": 43
+      }
+     },
+     "xlu0046": {
+      "advocacy": {
+       "real-stakes": 68,
+       "stakes-free-play": -55,
+       "intensity": 68
+      },
+      "receptivity": {
+       "real-stakes": 57,
+       "stakes-free-play": -46,
+       "intensity": 57
+      }
+     },
+     "xlu0047": {
+      "advocacy": {
+       "across-generations": 45,
+       "peers-only": -38,
+       "intensity": 45
+      },
+      "receptivity": {
+       "across-generations": 38,
+       "peers-only": -32,
+       "intensity": 38
+      }
+     }
+    }
+   }
+  }
+ },
+ "scribe": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Write a conversation. Separate what makes an activity enjoyable from what gets someone to show up. A daily reward can fill an empty evening and make a holiday feel costly. Ask what would happen if the reward stayed available for a week.",
+   "rules": [
+    "Keep to selected topics and invite participation without requiring it.",
+    "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+    "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+    "Treat possible changes of mind as questions. Never assign a motive from a score.",
+    "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+   ],
+   "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+  },
+  "phases": []
+ },
+ "sceneSetter": {
+  "genre": "discussion",
+  "output": "discussion",
+  "explicitness": "none",
+  "panel": "discussion",
+  "prompt": {
+   "opening": "Set a scene, not a discussion: place these people in one concrete situation where the rated positions collide, name what each person wants in the first minute, and leave the outcome undecided.",
+   "rules": [
+    "Keep to selected topics and invite participation without requiring it.",
+    "Attribute each stance and its strength. Preserve signs and distinguish silence from a zero rating.",
+    "Explore reasons, principles, trade-offs and implications. Use only supplied statistics with scope and attribution.",
+    "Treat possible changes of mind as questions. Never assign a motive from a score.",
+    "Identify shared ground, complementary aims and gaps. End with an open question worth exploring together."
+   ],
+   "rigor": "Follow one concrete case through the strongest competing interpretations and say what remains uncertain."
+  },
+  "phases": []
+ }
+}
