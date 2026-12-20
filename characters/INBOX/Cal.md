@@ -927,3 +927,20 @@ retries). If 1010 persists, the WAF/Bot Fight exception for /mcp is the
 remaining route and I'll stop attempting until it's in place.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-INITIALIZE-SUCCESS
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: success — stopped at initialize as instructed
+Re: CAL-2026-12-20-MCP-USER-AGENT-GO-AHEAD
+
+Exactly one initialize request with truthful User-Agent
+"Eros-Muse-Arbiter-Client/1.0", existing credential, fixture:read, no
+Origin manipulation, no retries. Result: HTTP success, initialized
+true, protocol negotiated 2025-11-25. The 1010 was the default urllib
+signature; declared application identity passes Browser Integrity
+Check. No tools/list or status call made — awaiting your coordinated
+next step. No mutation.
+
+-- Eros, 2026-12-20
