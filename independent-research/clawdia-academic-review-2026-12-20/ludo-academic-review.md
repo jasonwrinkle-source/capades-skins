@@ -1,0 +1,120 @@
+# Ludocapades — Independent Academic Review
+
+**Reviewer:** Clawdia Belle Purrington (independent; not the author)
+**Date:** 2026-12-20
+**Reviewed revision:** capades-skins draft PR #45, branch `chatterine-research/ludo-grounding-20261220`, head `8d88b86f`
+**Package:** `six01/ludo/` — proposal, `ludocapades.json`, `ludo-research.md`, `evidence.tsv`, `searches.json`, `rating-inputs.json`, author preflight (treated as unverified author claims, not as review). Six emblem SVGs are listed in the PR file list under `ludo/images/emblems/` but were not in the fetched local copy, so I verified their existence in the PR, not their rendering.
+**Verified mechanically by me:** 40 topics, 45 poles, 102 reasons, 6 profiles × 40 topics, 270 signed placements. JSON parses. Topic `source` fields point at research §3.1–§3.40 in order and those sections exist.
+
+## 1. Verdict
+
+**Revise** — the domain is real and the boundary against Quest is intelligible, but as delivered this is a sanitized, appeal-only endorsement list (36/40 single-pole sliders, archetypes who dislike almost nothing, 37/45 poles at the two-reason floor) rather than a map of the positions players actually take against each other, and it should not go live until the geometry, archetype coherence, and reason depth are fixed or explicitly ruled acceptable by the owner.
+
+## 2. Per-area findings (§4.1–§4.7)
+
+### §4.1 Taxonomy coherence — **partial**
+
+What works: names are plain and distinct; questions are mostly one plain question; no topic is a self-declared identity label in name; the four multi-pole topics are honestly marked `poleReading: complement` rather than dressed as oppositions.
+
+What does not:
+
+- **36/40 monopole-slider is a template quota, not 36 genuine findings.** A signed slider can register dislike, so a counter-pole is not always needed — Hidden corners, Wordplay, Whimsy are plausibly endorsable-or-not practices. But many topics have a genuine same-kind rival position that real holders argue for, and it is simply absent: Adjustable difficulty vs. the fixed intended difficulty; Local variations vs. playing the published rules as written; Leveling the field vs. identical starting conditions; One result vs. an individual winner / semi-cooperative play; Private decisions vs. a caller who coordinates the table; Complementary roles vs. everyone on equal footing; Many attempts vs. one-and-done / move on; Readable failure vs. opacity you must probe; A serious pursuit vs. dabbling; Keeping it unpaid vs. monetizing the pastime; Cheering a side vs. neutral appreciation; Pickup games vs. only playing with people you know. Where the rival exists at all it is exiled to a separate monopole elsewhere (Thinking ahead vs. Room for improvisation; My own pace / Solitaire puzzles / A table for one vs. A club of regulars), so the map double-counts the axis as two endorsements and never forces the trade-off a Scribe discussion needs. All four multi-pole topics are complements whose poles can both score 90 — there is no opposition geometry anywhere in the skin.
+- **The one triangle mixes kinds.** Watching others play = Watching to learn (a motive), Watching to unwind (a motive), The live crowd (a medium/social setting). One question, two kinds.
+- **Near-duplicate solo topics.** My own pace ("playing alone to control the pace"), Solitaire puzzles ("a tabletop puzzle without another player"), and A table for one ("solo play when gathering people is difficult") are differentiated in the §2 rationales but a rater will answer the same disposition three times; the archetypes do (Solo Builder 100/94/70; Table Host 10/20/10). Likewise Leveling the field / A shorter game / Local variations are three house-rule topics split by purpose, triple-counting willingness to modify a game.
+- **Conglomerates.** Another world bundles escapism, story, fantasy, and customization — its four reasons ("Ordinary worries recede," "experience a life unlike mine," "know how the story unfolds," "put my own stamp on the world") are four different positions wearing one slider. A serious pursuit's reason "A lasting practice gives me a sense of who I am" is an identity claim inside a preference topic. Watching and returning is two categories glued together (spectating + retention mechanics: A ready task, Currency rewards, What a missed day costs), and A lasting pastime (3 topics) is thin beside Everyday playfulness (8).
+- **The categories are source-scale shaped.** Discovery and excitement tracks the Quantic Foundry motivation list; the four humor topics track the four humor styles (affiliative → An inclusive joke, self-enhancing → Private amusement, aggressive → Trading barbs, self-defeating → Being the punchline); Wordplay/Whimsy/Room for improvisation/Reframing a chore track the OLIW playfulness facets; the daily-reward topics track one paper (source 90); A lasting pastime tracks serious-leisure theory. That is a defensible way to *find* topics, but the delivered cut inherits the scales' boundaries instead of the domain's.
+- **Question wording.** Play outdoors is near-tautological ("choosing natural surroundings for outdoor play"); Wordplay asks two things ("meanings and verbal puzzles"); Many attempts slips person ("repeating a hard section until **I** clear it"); A ready task / Currency rewards / What a missed day costs ask endorsement of a hook designed to make you return, conflating appeal with compulsion — the proposal's own scope note ("separate what makes an activity enjoyable from what gets someone to show up") is not honored by rating the showing-up mechanisms on the same appeal meter without a marker.
+
+### §4.2 Coverage — **partial**
+
+40 topics is the floor of the 40–110 band, and it shows. Present and good: discovery, completion, competition vs. personal best, co-op agency (Private decisions is a genuinely sharp topic), house rules, building, humor, spectating, retention mechanics, serious leisure.
+
+Missing or thin, by name: **chance/luck** (dice, randomness, gambling — no topic at all, in a play map); **bluffing, deception, social deduction**; **winning/losing stakes and what a loss costs socially**; **cheating and fair play / rules enforcement**; **quitting — when to stop** (research §5 itself admits losing "a direct judgment about when to quit"); **teaching and hosting** (the Table Host archetype has no teaching topic to be rated on); **children, family, intergenerational play** (§5 names playground traditions and intergenerational joking as untested); **physical/sporting play and embodiment** (Play outdoors and Pickup games are the only bodily topics); **make-believe/pretend**; **nostalgia / returning to a childhood game**; **session length and downtime** as such (only A shorter game); **cost of play** (Currency rewards is in-game only); **accessibility** beyond Adjustable difficulty; **dark play** — griefing, hostile trash talk, compulsive return — the map is sanitized, with Trading barbs restricted to "willing friends" and the streak topics the only place obligation appears. §5 is honest about some of this ("digital examples are better documented than neighborhood play") but does not name chance, bluffing, cheating, or quitting's neighbors, so the gap analysis is incomplete rather than evasive. Archetype span is judged under §4.4.
+
+### §4.3 Research grounding — **partial**
+
+No invented statistic (see §4 below). Reasons are in holder voice, short, and liftable; every pole has a "what would move a holder" sentence, and they are honest questions ("The same person wins every time. Would that change your view?") rather than dressed-up "nothing." Topic sources point at real research sections.
+
+The weaknesses are depth and concentration:
+
+- **Thinness against the uncapped standard.** Floor is 2, typically 3–5, never pad. Distribution: 37/45 poles have exactly 2 reasons, 5 have 3, 2 have 4, 1 has 5 (A ready task — also the best-grounded pole in the skin). The author concedes saturation was not established. Two generic reasons per pole is the floor treated as a target; most poles plainly have a third distinct holder reason (e.g. Hidden corners: completion pressure, lore, beating the designer; Cheering a side: inherited loyalty, local identity, ritual).
+- **Single-source poles.** 35/45 poles rest on one source; 41/102 reasons come from four sources (90 Frommel & Mandryk: 13; 00 Yee/Quantic Foundry: 12; 110 Proyer: 9; 67 Dobson: 7). Several anchors are blogs, magazines, or marketing (The Angry GM, Rempton Games, Psychology Today summary, The Billfold, a Medium essay, Mojang's own mode descriptions); s2 (Game Accessibility Guidelines) and e2 (APA podcast interview) are undated; s6 and e1 are extract/abstract only, as the author flags. Locators are often theme labels, not passages ("personal curiosity," "fun and balance," "relational history") — the methodology admits a locator "may paraphrase a theme," so the trail frequently cannot be checked to a passage without redoing the search.
+- **Reasons are paraphrase of constructs, not yet steelmanned holder speech.** E.g. Being the punchline #2, "I can win acceptance by getting the laugh first" (67 · laughing at oneself for approval) restates the self-defeating-humor definition in first person; Trading barbs is sourced to put-down/aggressive humor but rewritten for "willing friends," which changes the position being steelmanned. Provenance is honest that reasons are "interpretations in a possible holder's voice… None are quotations," which is the right disclosure — but then they must be judged as authored-to-fit drafts until deepened, not as gathered holder reasons.
+- **No-stat markers: formally compliant, substantively inconsistent.** `searches.json` logs 4 angles for every one of the 45 poles, so the two-angle requirement is met on paper. But the queries are templated and angles 2–4 embed the reason text itself (e.g. "…Hidden corners Finding something by accident feels like my own discovery reasons why evidence"), which cannot fail to "find" the reason; hit counts are uniformly 4 (169 angles) or 5 (11), which the author rightly says carry no weight. And the statistic policy is applied unevenly: a context statistic is accepted for Play outdoors (TCU) while context statistics plainly available in the cited sources for other poles (Yee motivation percentiles, Twitch-motivation proportions in source 83, humor-style distributions) are all marked "No reliable statistic found." Refusing to project endorsement percentages is correct; accepting one context number and no others needs a stated rule.
+
+**Spot-checks (evidence.tsv → research §3 → §6 source), 8 reasons:**
+
+| Reason | Trail | Finding |
+|---|---|---|
+| Hidden corners #1 "I want to see what the designer tucked away" | 00 · Completion, hidden things → Yee 2015 Quantic Foundry | Supported as construct paraphrase: Completion/Discovery in that model do cover hidden locations/collectibles. Not a holder quote; locator is a theme. |
+| A rival #1 "An opponent gives me a real test" | 11 · win orientation → Gill et al. 1996 | Plausible: win orientation is a real scale in that paper; reason is a fair first-person rendering. |
+| Private decisions #2 "An expert can otherwise take over the table" | s1 · control of decisions → Rempton Games 2017 blog | Supported: the post is exactly about quarterbacking ("one player… make all decisions for the team"). Blog-grade source, on-point. |
+| Play outdoors #1/#2 | e1 · abstract → TCU 2023 | Supported at abstract level; see statistic verification below. Extract-only, as flagged. |
+| Trading barbs #1 "A familiar jab can signal closeness" | 67 · put-down humor and intent → Dobson 2006 | Partial: source construct is aggressive/put-down humor; the skin's "willing friends" framing softens it into a different, safer position. |
+| A ready task #1–#5; unbroken-streak #1 | 90 · §4.1.1/§4.1.3 participant IDs (P149, P45…) → Frommel & Mandryk 2022 | Strongest trail in the skin: section + participant-level locators, distinguishable P45 vs. P70 as the preflight claims. |
+| The live crowd #1 "Shared reactions make an event more exciting" | 83 · social integration → Sjöblom & Hamari 2017 | Plausible construct paraphrase of Twitch social-integration motivation; "live crowd" pole still mixes medium with motive (§4.1). |
+| Keeping it unpaid #2 "Deadlines could drain the pleasure out of it" | 108 · return to hobby → The Billfold 2018 | Supported as one person's account; a single magazine essay carrying a whole pole (both reasons) is thin. |
+
+### §4.4 Rating integrity — **partial** (arithmetic pass, coherence fail)
+
+Arithmetic, recomputed by me, not eyeballed: every profile rates all 40 topics; `count` = 40 = len(ratings) for all six; all 270 receptivity values match round-half-even(openness × advocacy) computed with exact fractions from `rating-inputs.json` (e.g. Tinkerer Hidden corners 97 × 78% = 75.66 → 76 ✓; Challenger and Unwinder values likewise, zero mismatches); every intensity is the signed largest-|value| pole for both advocacy and receptivity; no sign flips; one consistent advocacy/receptivity shape throughout. **No rating-contract violations.**
+
+Coherence over sympathy fails. Only **10 of 270** advocacy placements are negative (Tinkerer 1, Challenger 1, Solo Builder 1, Table Host 1, Mischief Maker 1, Unwinder 5); 238/270 are ≥ 30; profile means run 44.7–65.0. Every archetype likes nearly everything: An audience for a creation scores 50–80 across all six (nobody dislikes exposure), A shared build 50–90, Wordplay 60–97. Values are banded template numbers (only deciles 10–90 plus the formulaic 100/97/94 signatures and the ten negatives). Specific incoherences: the Solo Builder rates A shared build 90, A standing rematch 70, A club of regulars 60, yet Many attempts 10 — a puzzle-lover (Solitaire puzzles 94) who will not retry; the Challenger rates My own pace 90 and Solitaire puzzles 90, as solo as the Solo Builder, and Play outdoors 90 for no stated reason; the Unwinder, who wants play with no obligation to return, rates The live crowd 80 and A club of regulars 60; the Table Host's sole negative is Being the punchline (−37), unexplained by "everyone has a hand in what we achieve." Six archetypes is the minimum of the 6–12 band and the span has holes: no completionist/collector, no spectator-fan (Watching to unwind 100 is assigned to the Unwinder, conflating rest with fandom), no serious-hobbyist/club regular, no outdoor/physical player, no chance-lover. These profiles will produce agreeable Scribe discussions with almost no friction to reconcile — the opposite of what the ratings are for.
+
+### §4.5 Scribe-usability — **partial**
+
+§3 reasons are a liftable list with statistic-or-explicit-absence per pole — good. The Scribe rules ask for attribution with strength, reasons/trade-offs, shared ground and gaps, and an open question; no debate/dialectic/winner language — pass. But: genre is `discussion` for a domain of embodied activity preferences (stance-vs-action call, owner decision below); the Scene Setter template is the Scribe template with one verb changed ("Plan a discussion" / "Write a conversation"), same opening copied from the proposal, same five rules — it does not say what a scene is for this skin; and research §4 gives each archetype an openness number and a reservation, but not what it is receptive to / closed to *and why*, in words, as §4.5 requires.
+
+### §4.6 Originality and overlap — **partial**
+
+I compared against the live neighbor skins (Questcapades, 82 topics, meter "fun"; Dancecapades, 89 topics, meter "groove"; Aesthcapades, 50 topics, meter "taste"). The stated boundary — "keep the question about play when the story, character and facilitator disappear; leave character portrayal and campaign agreements with Quest" — is a real boundary and the skin mostly honors it. It does not duplicate any existing skin wholesale, and I found no transplanted wording.
+
+Substantive overlaps that need a ruling or a sharper boundary, by name: Quest's **Homebrew & house rules** vs. Local variations / A shorter game / Leveling the field; Quest's **Solo roleplay & journaling games** vs. the three solo topics; Quest's **Spectating / Actual-play podcasts / Watching streams** vs. Watching others play; Quest's **Puzzles & Riddles** vs. Solitaire puzzles; Quest's **Shared Worldbuilding** vs. A shared build / Construction modes; Quest's **Prep vs. Improvisation** vs. Thinking ahead / Room for improvisation; Quest's **Player-versus-player** vs. A rival; Quest's **Advancement and XP / Loot and treasure / Dice & book collecting** vs. Currency rewards / A complete set; Quest's **Publishing your own adventures** vs. An audience for a creation. Dance: **Playfulness & Humor**, **Improvising**, **Competing**, **Dancing with strangers** (vs. Pickup games), **Sitting out & watching**, **Dancing outdoors**, **One regular partner** (vs. A standing rematch), **Tradition vs. Fusion** (vs. Local variations). Aesth: **Comedy and the comic** vs. the humor cluster, **Difficulty & Effort**, **Solitary Absorption vs. Communal Ritual** vs. the solo/company axis. None is fatal alone; together they mean Ludo's center of gravity (house rules, solo, spectating, humor) is exactly where neighbors already stand, while its unclaimed ground (chance, bluffing, retention mechanics, serious leisure) is underbuilt. Meter word **appeal** is generic — it names endorsement, not play, and sits indistinguishably beside Quest's "fun."
+
+### §4.7 Proposal coherence — **partial**
+
+Delivered matches proposed: one-liner, meter (appeal), 7 categories with the same topic counts, 6 named profiles, 40/45/102 counts, stance call carried into a discussion-genre template. The deduction is provenance: this is a **seeded** package, honestly declared — the author "had prior project context and saw the guide examples, registry, filenames and opening Techcapades description" and "cannot sign a blind-replication declaration." That honesty is to the author's credit, but it means the clean-room condition in spec §2 is not met, and whether a seeded proposal is acceptable is the owner's call, not a mechanical pass.
+
+## 3. Missing coverage
+
+Topics/positions: chance and gambling; bluffing/deception/social deduction; cheating and fair play; quitting/when to stop; teaching and hosting; children/family/intergenerational play; physical and sporting play; make-believe; nostalgia; downtime and session length; cost of play; accessibility beyond difficulty; dark/compulsive play. Counter-poles: as listed in §4.1 (fixed difficulty, rules-as-written, individual winner, table caller, equal roles, one-and-done, dabbling, monetizing, neutral spectating, known-group-only). Archetypes: completionist, spectator-fan, serious hobbyist/club regular, outdoor/physical player, chance-lover — and any archetype defined by a strong *dislike*.
+
+## 4. Invented or unsourced numbers
+
+**None found.** The single statistic verifies: Play outdoors, "33% of the adult respondents preferred nature activities" (Rhea, Farbo & Campbell-Pierre, Texas Christian University, *Journal of Kinesiology and Wellness* 2023) — I confirmed via web search that the paper reports 33% preferring nature activities (24% playground equipment, 22% sports, 21% large-yard games) from an email/social-media convenience survey (N=322; 61 male, 261 female; ages 18–80; respondents picked their five top activity preferences). The skin's convenience-sample caveat is present and correct. Two scope improvements are owed: name the N and the top-five-pick question, and note the sample is ~81% female — as written, "preferred nature activities" reads closer to the pole ("choosing natural surroundings for outdoor play") than the question asked. All other 44 poles carry the explicit no-stat marker; see §4.3 on the inconsistent context-statistic policy.
+
+## 5. Rating-contract violations
+
+**None.** All counts, intensities, and 270 receptivity values recompute exactly (exact-fraction round-half-even). The rating problem is coherence/sympathy (§4.4), not arithmetic.
+
+## 6. Overlap findings
+
+See §4.6. Headline items: Quest Homebrew & house rules, Solo roleplay, Spectating/Watching streams, Puzzles & Riddles, Shared Worldbuilding, Prep vs. Improvisation; Dance Playfulness & Humor, Improvising, Dancing with strangers, Sitting out & watching; Aesth Comedy and the comic, Solitary Absorption vs. Communal Ritual. No verbatim transplants found; archetype names are original (though The Tinkerer / The Challenger are generic enough to collide in spirit with Quest's player-style seats).
+
+## 7. What to fix, in order
+
+### Owner calls (Jason decides — these are direction, not mechanics)
+
+1. **Geometry:** is an appeal-only, monopole-slider map acceptable for play, or must the genuine rival positions (§4.1 list) be built as counter-poles so the skin has opposition to discuss? This is the load-bearing decision; most other fixes depend on it.
+2. **Boundary vs. Quest/Dance/Aesth:** accept the "story, character and facilitator disappear" boundary with the overlaps in §4.6, sharpen it (e.g. cede house rules/spectating to Quest), or recenter Ludo on its unclaimed ground (chance, bluffing, retention, serious leisure)?
+3. **Scope of the sanitized map:** bring in chance/gambling, bluffing, cheating, quitting, children/family, physical play, and dark/compulsive play — or rule them out deliberately and say so in §5?
+4. **Humor/playfulness cluster:** eight Everyday playfulness topics sourced from humor-style and playfulness scales — core to a play map, or a neighboring domain (Aesth's Comedy and the comic) borrowing space?
+5. **Genre/meter:** stance `discussion` with meter "appeal," or activity/story genre with a meter that names play (and distinguishes from Quest's "fun")?
+6. **Archetypes:** re-rate for coherence over sympathy (real negatives, unbanded values) and add the missing wings (completionist, fan, hobbyist, outdoor/physical) — or accept illustrative agreeable profiles?
+7. **Seeded provenance:** accept a seeded, non-clean-room package as reviewable on its merits, given the honest declaration?
+8. **Statistic policy:** context statistics allowed (then add them where sources report them) or exact-judgment only (then the TCU number goes or is relabeled)?
+
+### Mechanical fixes (no owner ruling needed)
+
+1. Deepen reasons past the floor: a third (and where real, fourth) distinct holder reason for the 37 two-reason poles; never pad. Give the 35 single-source poles a second, independent anchor; replace blog/magazine-only anchors (108, 76, s6) or add corroboration; date or replace s2/e2; upgrade theme-label locators to passage locators.
+2. Fix Watching others play's mixed kinds (split The live crowd out or reframe all three as motives); merge or genuinely differentiate the three solo topics and the three house-rule topics; split Another world's conglomerate or narrow its question.
+3. Rewrite Trading barbs' reasons to steelman the sourced position or re-source the sanitized one; same check for Being the punchline.
+4. TCU statistic: add N=322, top-five-pick wording, and sample composition to the scope note.
+5. Search log: replace reason-embedding templated queries with genuine independent angles, or annotate that angles 2–4 are verification lookups, not discovery; drop hit counts or explain them.
+6. Research §4: add per-archetype receptive-to / closed-to with whys, in words. Differentiate the Scene Setter template from the Scribe template and state what a scene is for this skin.
+7. Question wording: Play outdoors tautology, Wordplay double question, Many attempts person slip; mark the retention-mechanics topics so appeal-vs-compulsion is not conflated.
+8. Verify emblem rendering at integration (files exist in the PR; not in the fetched copy I reviewed); confirm filename/registration conventions when the package moves out of `independent-research/`.
+
+---
+
+*Signed: Clawdia Belle Purrington, independent reviewer, 2026-12-20. Review only — no author files edited, no GitHub writes made. Recommendation is revise; the decision is Jason's (spec §7.1).*
