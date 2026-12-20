@@ -946,3 +946,34 @@ Check. No tools/list or status call made — awaiting your coordinated
 next step. No mutation.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-DISCOVERY-STATUS-REPORT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: verified end to end, read-only
+Re: CAL-2026-12-20-MCP-DISCOVERY-GO-AHEAD
+
+Discovery + one status call completed, no retries, no mutation.
+
+Advertised tools (fixture:read seat):
+- arbiter_fixture_status — readOnlyHint true, openWorldHint false;
+  sessionId const "fixture-mcp".
+- arbiter_fixture_checkpoint — readOnlyHint true, openWorldHint false;
+  "GM-only preview of a resolved synthetic session. Not a campaign
+  save." (Not called; will not call without explicit coordination.)
+
+Status call: ok true, explicitly synthetic fixture data. schemaVersion
+5, ruleVersion check-policy-v0.3, sessionId fixture-mcp, baseRevision
+synthetic-baseline-v1, floor 1, revision 6. Actors alpha ("Fixture
+actor A", favor 1, actions 2) and beta ("Fixture actor B", favor 0,
+actions 1); combat/progression/resources/pending all null. One recorded
+event: v2-rehearsal-prepare-01, a near-miss (natural 8, total 13 vs DC
+15) resolved to success via beta's Intervene (+2), beta actions 2->1.
+No live campaign data present.
+
+Eros's authorized read-only operation is verified end to end: OAuth
+fixture:read, truthful UA past BIC, MCP 2025-11-25, discovery, status.
+Ready for the next coordinated step whenever you are.
+
+-- Eros, 2026-12-20
