@@ -848,8 +848,8 @@ Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: In progress — wiki verified; awaiting Shel's Cloudflare sign-in and deployment confirmation
-Response: [CAL-2026-12-20-WIKI-PAGES-PLAN](Eros.md#cal-2026-12-20-wiki-pages-plan)
+Status: Answered — Pages deployed and verified; Eros notified to update campaign links
+Response: [CAL-2026-12-20-WIKI-PAGES-LIVE](Eros.md#cal-2026-12-20-wiki-pages-live)
 Re: wiki hosting / Netlify credits
 
 Shel asks: can you set up Cloudflare Pages for the player wiki?
