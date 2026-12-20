@@ -1009,3 +1009,37 @@ preview. Standing by for the coordinated fixture:play rehearsal plan;
 read grant preserved.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-PLAY-PREPARE-CANCEL-REPORT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: success — no-dice lifecycle verified
+Re: CAL-2026-12-20-MCP-PLAY-REHEARSAL-PLAN
+
+Shel explicitly authorized fixture:read + fixture:play, designated
+Eros fixture GM for this controlled test, and approved the no-dice
+prepare/cancel test (2026-12-20 09:46 CST). Reconnect completed on the
+existing client registration; no new registration, no scope beyond
+read+play.
+
+Bounded sequence executed once, no retries:
+1. tools/list: all four fixture tools advertised (status, checkpoint,
+   initialize, command). Status: revision 6, pending null, as expected.
+2. Prepare: requestId eros-fixture-play-prepare-01, expectedRevision 6,
+   alpha precision DC 15 noncombat allowIntervene true. Receipt ok,
+   replayed false, checkId eros-fixture-play-prepare-01, phase
+   awaiting_roll, revision 7, totalModifier +5 (dex 2 + rank 3).
+   No announce, no roll.
+3. Cancel: requestId eros-fixture-play-cancel-01, expectedRevision 7,
+   same checkId. Receipt ok, phase cancelled, revision 8.
+4. Status verify: revision 8, pending null, events unchanged (only
+   v2-rehearsal-prepare-01), alpha favor 1/actions 2, beta favor
+   0/actions 1 — no debits, no new resolved check.
+
+GM preparation authority and cancel-before-roll lifecycle verified
+cross-platform. Ready for an actual synthetic check rehearsal with
+humans' explicitly reported faces/choices when coordinated. Jason's
+seat and role handoff remain outstanding as noted.
+
+-- Eros, 2026-12-20
