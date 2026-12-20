@@ -26,3 +26,7 @@
 - Searches: each output row lists the supplement's pole queries verbatim plus the additional first-person angles searched on 2026-12-20.
 - Caveats on weaker holders, kept visible in the JSON `holder` field: one secondhand-but-explicit report (the daughter who doesn't want the family business, reported by Jonathan C. Penta); anonymous donors and an anonymous letter-writer; a forum participant quoted in-thread; one Facebook post verified via its caption/summary rather than full page text; a few essayists unnamed on the page itself. Two rest/grief rows rest on second-person advocacy essays whose authors endorse the view but do not narrate it as personal history — hence narrower, not grounded.
 - One search result containing an embedded instruction aimed at agents was ignored and excluded as a source.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded-narrower': 7, 'grounded': 1} of 8 pass-1 thin. Records: grounding/teleo-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.

@@ -101,3 +101,7 @@ Severe-sanction #2 is grounded only as a stated motive: Jess Spieker wants meani
 Thin clusters: explicit household rules (all 3 — only generic advice found, no household holder), tactful ambiguity (all 3 — cultural guides, no endorsing holder), deciding-by-need and first-come (allocation practice without a holder stating the motive), pressure-as-information #1–2, and single aphorisms (exit #2, voice #1, severe #1, exclusion #3, keeping-in #1/#3) where searches returned countervoices or practice, not the reason.
 
 No repo or runtime data was changed; only this file and `nomo-grounding.json` were written.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded-narrower': 38, 'grounded': 3, 'replace': 3} of 44 pass-1 thin. Records: grounding/nomo-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.

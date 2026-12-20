@@ -94,3 +94,7 @@ no reliable statistic for these poles.
 Full per-reason verdicts, narrower texts, sources, ≤25-word locators, holders
 and searches are in `tech-grounding.json` (all 63, supplement order).
 No repo files were written.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded-narrower': 23, 'grounded': 7, 'replace': 3, 'retire': 1} of 34 pass-1 thin. Records: grounding/tech-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.

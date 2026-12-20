@@ -25,3 +25,7 @@ Thin IDs: R:xpi0002:waiting-to-be-invited#3, R:xpi0041:no-touch-friendship#2, R:
 
 ## Method
 Per pole: supplement searches (in each row's `searches`) plus my own holder-voice queries (first in each row), favoring named first-person essays, advice letters, and quoted holders over generic advice/SEO; argument-essays are labeled as such in `holder`. No statistics claimed; none verified for any pole. Anonymous/deleted-thread material was not promoted.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded-narrower': 28, 'still-thin': 1, 'replace': 7} of 36 pass-1 thin. Records: grounding/philia-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.

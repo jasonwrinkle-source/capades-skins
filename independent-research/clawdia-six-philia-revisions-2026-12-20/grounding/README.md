@@ -21,3 +21,24 @@ skin JSON source + evidence.tsv carry holder URL/locator. Thin reasons keep
 DESIGN-HYPOTHESIS label. Per-skin JSON/MD in this folder name every thin row,
 searches, same-holder reuse and weak-voice flags. No prevalence/statistic
 claimed. YoBiche validates; Jason acceptance after. Not live.
+
+## Pass 2 — 2026-12-20 (Jason: do better than 144 thin)
+
+Deeper synonyms/harms/holder-community searches, opened sources only.
+144 thin re-researched: 15 grounded, 111 grounded-narrower, 16 replaced
+(same-pole holder reason), 1 retired (Tech letting-it-finish#1, pole
+keeps 2), 1 still thin (Philia R:xpi0018:not-discussing-it#3 — sources
+argue opposite direction; kept DESIGN-HYPOTHESIS).
+
+| Skin | Before grounded/thin | After grounded/thin |
+|---|---:|---:|
+| Ludo | 79/2 | 81/0 |
+| Teleo | 58/8 | 66/0 |
+| Nomo | 37/44 | 81/0 |
+| Chrono | 58/20 | 78/0 |
+| Philia | 39/36 | 74/1 |
+| Tech module | 29/34 | 62/0 (1 retired) |
+| Total | 300/144 | 442/1 of 443 |
+
+Validator PASS structure/arithmetic (emblem warnings unchanged).
+YoBiche + Chatterine-Research revalidate; not live.

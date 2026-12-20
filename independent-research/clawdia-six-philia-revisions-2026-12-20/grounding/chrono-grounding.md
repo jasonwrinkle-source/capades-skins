@@ -75,3 +75,7 @@ not wording problems. No statistic was verified for any pole; none is claimed.
 - deadlines-from-outside#1/#3 holders generalize ("we tend to…") alongside their own practice;
   wording narrowed to the practice.
 - No repo writes made.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded': 3, 'grounded-narrower': 14, 'replace': 3} of 20 pass-1 thin. Records: grounding/chrono-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.

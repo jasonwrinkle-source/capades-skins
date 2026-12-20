@@ -22,3 +22,7 @@
 - Reddit source URLs from the supplement would not open in this environment, so narrower candidates were corroborated through independent openable holders (forums, interviews, first-person blogs) rather than the original Reddit comments; entries note this where relevant.
 - Several grounded-narrower entries rest on weaker holder voice (guide/essay/pattern description rather than self-report); those are flagged in each entry's `note`.
 - No statistics were placed in pole slots; no prevalence claims are made. Searches discovered holders; they do not confirm how common a reason is.
+
+## Pass 2 (2026-12-20, Jason: do better than 144 thin)
+
+Applied {'grounded': 1, 'grounded-narrower': 1} of 2 pass-1 thin. Records: grounding/ludo-grounding.json (pass=2 rows). Sources opened/verified by research lane; YoBiche/Chatterine revalidate.
