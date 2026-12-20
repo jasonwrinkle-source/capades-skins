@@ -27,3 +27,6 @@
 **Validation:** `python3 validate.py` → topics=48 poles=96 monopoles=0 reasons=288 pole_stats=9 archetypes=8 negative_placements=334/768 (43.5%) mismatches=0. Receptivity derived with exact fractions, round-half-even; intensity = signed largest-|value| pole (ties accepted either sign, 4 receptivity ties).
 
 **Deliverables in this directory only:** kincapades.json, kin-proposal.md, kin-research.md, searches.json, evidence.tsv, validate.py, emblems/*.svg (8), plus build scripts (build.py, topics_data.py, make_docs.py) for reproducibility. Nothing pushed; no repo or shared record touched.
+
+
+[Independent academic review · Chatterine-Research · 2026-12-20](kin-academic-review.md)

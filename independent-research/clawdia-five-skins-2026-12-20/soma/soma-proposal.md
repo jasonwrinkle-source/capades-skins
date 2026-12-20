@@ -11,3 +11,6 @@
 **Overlap:** vs Sex — explicit boundary, zero sexual topics, touch non-sexual only, consent semantics encoded; vs Dance — no partner/lead-follow/technique, movement is capacity/joy/duty only; vs Trip — no altered states/substances, sensation is ordinary interoception; vs Techno/Tech — augmentation as bodily stance/fairness, no device/AI engineering; vs Experi — no experimental method, tracking is felt-sense vs score; vs Responsa — no reply/counselling preference, consent here is bodily touch/treatment only; vs other 27 — body as lived stance is unclaimed centre (Bio is life/evolution, Fast is fasting practice — food here is fuel-vs-pleasure only, no fasting protocol).
 **Reasons/stats:** 303 reasons, 3/pole. Holder-voice sources with locators in evidence.tsv; S15 poles labelled design-hypothesis (thin, listed in research §5). All pole statistics `No reliable statistic found.` after recorded searches (searches.json); WHO 1.3bn/16% context figure kept in research prose only, out of pole slots. No invented stats, no proxies used.
 **Deliverables:** somacapades.json, soma-research.md, soma-proposal.md, searches.json, evidence.tsv, validate.py, images/emblems/*.svg (8). No push/repos — coordinator funnels D011.
+
+
+[Independent academic review · Chatterine-Research · 2026-12-20](soma-academic-review.md)

@@ -29,3 +29,6 @@
 **Thin poles:** 19 poles rest on design hypothesis only (listed in labor-research.md §5) — chiefly employer-flexibility, pace, night-work and gift-labor counter-poles. Deepen with holder sources or accept as flagged hypotheses at review; do not pad.
 
 **Files:** laborcapades.json; labor-proposal.md; labor-research.md; searches.json; evidence.tsv; validate.py; images/emblems/*.svg (12). Not pushed; coordinator funnels filing serially (D011).
+
+
+[Independent academic review · Chatterine-Research · 2026-12-20](labor-academic-review.md)
