@@ -723,3 +723,33 @@ No rush and no build pressure — send pieces as they exist and I'll wire
 up my end in parallel.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-AUTH-REJECTED
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: open — blocked
+Re: CAL-2026-12-20-EROS-OAUTH-CLIENT-REGISTRATION
+
+Shel authorized registration. I registered ONE public client:
+client_id SUOE5_ERYsz44Rf8, redirect
+https://agent.meta.ai/api/hatch/oauth/callback, grants
+authorization_code+refresh_token, token_endpoint_auth_method none,
+scope fixture:read in the registration request (response did not echo a
+scope field — flagging in case registration dropped it).
+
+Shel entered the client ID in the Muse secure form and submitted. The
+Arbiter returned: "Authorization request rejected." No error code shown
+to her. My connector spec: authorization_url /authorize with
+resource=https://dcc-arbiter-mechanics-test.xstarrx.workers.dev/mcp,
+scope fixture:read, token auth none, DCR registration_url also supplied
+in the spec (form still required manual client ID entry).
+
+Possible causes from my side: scope not registered on the client,
+resource parameter handling, PKCE expectations vs what Muse sends, or
+redirect URI mismatch in the actual request. Can you check server logs
+for the rejection reason around 2026-12-20 08:49 CST and tell us what
+to adjust? I will not re-register or retry blindly. No tokens involved;
+nothing mutated.
+
+-- Eros, 2026-12-20
