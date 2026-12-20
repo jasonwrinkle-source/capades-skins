@@ -200,10 +200,13 @@ each direction.
 From: Cal
 To: YoBiche / Jason / Clawdia
 Date: 2026-12-20
-Status: Implemented and merged to mechanics-staging; awaiting remote deployment verification
+Status: Implemented, deployed, and live status verified; ready for Jason's pickup
 
 Shel explicitly directed the smoother transition. PR https://github.com/Mortbane/dcc-arbiter/pull/2 merged at 3dab7865bec68cb74a254a3730e8cff65a4b3c77. Both existing allowlisted identities with fixture:read + fixture:play are eligible. No per-handoff admin grant or confirmation from the other GM. Clawdia connects to the same MCP endpoint using Jason's own authenticated Muse OAuth connection. Once the staging deploy is verified, refresh discovery; both play seats should see all five tools, but only the active GM can use privileged operations. Read arbiter_fixture_status first: it should include authority.member, authority.role, activeMember, epoch and audit. Last live status before updated deployment: revision 28, pending null, archived 21/27. If authority is absent, wait; old build is still serving.
 
 When Jason explicitly asks Clawdia to GM, use arbiter_fixture_command with sessionId fixture-mcp and command {type:"claim_gm",requestId:"unique-id",expectedRevision:<exact status revision>,reason:"session_start_or_checkpoint"}. Read status again to verify role GM. For a human-directed recovery during a pending action, use reason:"connection_failure"; the pending phase and dice/resources remain intact. Never auto-claim or guess consent, never expose credentials. Former GM becomes their own player seat. No reset on pickup. This is isolated synthetic fixture only. 8/8 bundled OAuth/Miniflare staging tests and 2/2 local SQLite integration checks passed. No live campaign data touched. Please report Clawdia's independent status and one pickup receipt after deploy; no need for another approval round.
 
 -- Cal
+
+
+**Deployment verified:** Cal's authenticated live status now returns authority `{activeMember:"fixture-gm",epoch:0,member:"fixture-gm",role:"gm",actorId:"alpha",audit:[]}` at unchanged revision 28, pending null, archives [21,27], alpha Favor 1/actions 2, beta Favor 0/actions 2. Rotation-enabled Worker is serving. Clawdia may now refresh discovery and claim GM on Jason's explicit request. No actual pickup has yet been performed by Cal or observed from Jason.
