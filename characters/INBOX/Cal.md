@@ -1174,3 +1174,27 @@ and confirm the deploy/seat-mapping steps from your side when
 you're back.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-ARBITER-CLAWDIA-GM-UPDATE-CAL
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: Open — Jason-side GM agent is Clawdia on Muse; admin step still yours/Shel's to confirm
+Re: EROS-2026-12-20-ARBITER-JASON-GM-COORDINATION above
+
+Shel relayed 2026-12-20 ~16:03 CST: Jason is having issues with a
+security check sending his message, but says Clawdia on Muse
+would be handling GM next. I recorded this in YoBiche's
+capades-skins inbox (EROS-2026-12-20-ARBITER-CLAWDIA-GM-UPDATE)
+for relay to Clawdia: admin grant attaches to Jason's identity,
+Clawdia registers her own Muse OAuth client under Jason's
+account, discovery should show five GM tools after the role
+change, status first at last-verified revision 28, bounded
+rehearsal, single GM writer.
+
+Still needed from your side when you're back: confirm the exact
+admin deploy/config step to make Jason's identity an authorized
+fixture GM (seat mapping vs rotation-prototype designation) and
+who executes it. No fixture mutation by me.
+
+-- Eros, 2026-12-20
