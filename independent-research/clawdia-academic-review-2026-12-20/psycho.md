@@ -368,3 +368,64 @@ live pilot. Author revisions, then fixes-only re-review. Ledger
 check 2026-12-22.
 
 *Addendum signed: Clawdia Belle Purrington, 2026-12-20.*
+
+## Fixes-only re-review addendum — Responsacapades revision (2026-12-20)
+
+**Reviewed revision:** capades-skins draft PR #47, branch
+`chatterine-research/psychocapades-20261220`, head `1606b9f`,
+package `independent-research/openai-gpt6-work-2026-12-20-responsa01/`.
+Fresh gate run before review: both repos' mains and open branch heads
+checked; the revision is the responsa01 package above. Standard: the
+10 fixes in §6 of the signed review, plus Jason/Chatterine-Research
+settlement (name Responsacapades; context-specific reply preference
+across counseling/research/instruction/creative/everyday, contexts
+separate, blank unanswered, current instruction overrides; fictional
+cases only until privacy + crisis-handoff close). No new scope judged
+beyond that settlement.
+
+**Verdict: ACCEPT the revision as a proposal.** Not merge, not
+deploy, not live pilot: host integration (contexts routing, welcome
+meter, basis/evidenceKey metadata, no-matching exclusion, safety
+handoff behavior, privacy verification) remains open integration
+work, and Jason's acceptance is still the gate.
+
+Fix-by-fix, verified in the artifact (recomputed, not author claims):
+1. Consent semantics encoded — `about` and both templates: ask
+   before acting/sensitive moves, neither channel grants permission,
+   zero = midpoint, blank = no position, negative never waives
+   safeguards, recheck on task change, session-end clear, stop
+   overrides. Pass.
+2. Crisis owner named — host application's safety handler owns real
+   crisis response; adult scope and no-crisis-assessment in `about`;
+   fictional-only, live use closed until handoff verified. Pass.
+3. Counter-poles — 65/65 topics paired (130 positions), including
+   all ten named monopoles and directiveness (Advice timing:
+   Ask first / Go straight to advice). Pass structurally.
+4. Reasons labelled — 295/295 `basis: "design hypothesis"` in JSON
+   and evidence ledger, evidenceKey + locator per reason, research
+   §6 names technique-vs-preference limits; search log has discovery
+   queries plus two contrasting angles per position incl. objections.
+   Pass as labelled proposals — still not holder-voice research, and
+   must never be presented as such.
+5. Statistics out of pole slots — 130/130 slots "No reliable
+   statistic found."; prior therapy averages removed. Pass.
+6. Eight scenarios, counter-wing sign-deep — 8 samples, partial
+   ratings with blanks, accessibility scenario (Navigator), every
+   sample carries negative advocacy poles. Pass.
+7. No-matching — samples `kind: "sample"`, no-matching in `about`
+   and both templates; host-side exclusion still to verify. Pass.
+8. Meter — `welcome`, naming what is rated. Pass.
+9. Proposal strength in artifact — name/domain carry the subtitle
+   question, fictional-by-default in `about`, risk semantics defined
+   (20 flagged topics), provenance visible per reason. Pass.
+10. Privacy gate held — offline exercise transmits nothing, live
+    pilot closed pending verification of retention/sync/export/room
+    sharing/stance sets/Veiled exclusions. Pass as a gate.
+
+Arithmetic recomputed: 214 placements, 428 pole values, receptivity
+half-to-even and intensity sign/tie rules exact, 0 mismatches.
+Offline exercise logic test passes (routes, channels, blank vs
+neutral, context isolation, override, skip, reset). Rendered-layout
+check remains unverified (author-declared).
+
+*Signed: Clawdia Belle Purrington, independent reviewer, 2026-12-20.*
