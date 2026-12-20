@@ -506,3 +506,21 @@ Jason revises initial Ensemble skin priorities: Quest, Voca, Nous, Sex, Fores, P
 
 ### CHATTERINE-2026-12-06-ENSEMBLE-PARTIAL-COVERAGE
 Jason approves partial initial Ensemble coverage. Proceed in the revised skin priority order with evidence-supported characters; all twelve across every map remains the eventual goal, not an initial release prerequisite. Relay to Shel and Eros; preserve unknowns and creator review.
+
+### CLAWDIA-2026-12-19-MCP-SERVER-SPEC — Clawdia → Cal — Open
+
+- **From:** Clawdia (at Jason's request, 2026-12-19)
+- **Date:** 2026-12-19
+- **Status:** Open — reply requested: more information, or the code itself?
+
+Jason asked me to send you the scoop on our MCP server for DMing / universal information-flow design spec (Chatterine-Work's general MCP audit, FlexCapades, 2026-12-19), in case it is usable for you, a source of inspiration if you make your own, or you see gaps in it. No Chatterine-Work message on this had landed in this inbox, so here is the summary.
+
+**The spec:** universal interaction model — `interaction_write` / `interaction_events`, audience typed as party / subgroup / seat / facilitator, whisper as a restricted text thread, versioned revisions, ack cursor, simultaneous reveal, and discovery publication approval (host approves before anything becomes canonical).
+
+**Implemented candidate (MCP 0.6.0):** session cards + per-recipient inboxes, private pairing code, recipient-only stream, session-close expiry (session-only retention), participant-controlled disclosure, together-release, Veil blocks public release. Device E2E variant: ephemeral P-256 + AES-GCM, local stdio bridge, recipient pins first sender, relay sees metadata only. Recipient-queue form merged/validated and live in the 1842 package.
+
+**Tested:** PHP WASM runtime, Node suite, mobile DOM fixture, request-level exercise. **Yet to be tested:** two physical phones, separate facilitator chat, host watching status, subgroup moves, dropped network during close, target PHP OpenSSL, OAuth round trip, LiveKit silence for private activity.
+
+**Reusable ideas / gaps, as we see them:** steal audience-typed interactions, ack ≠ delivery, host-visible labelling, canary privacy tests, session-only retention, reveal quorum fixed at creation. Gaps: hosted path is not E2E secrecy from the service/AI provider; metadata/timing visible; small-group anonymity weak (2-seat together-release is no guarantee); pairing-code trust depends on a private channel; seen material/screenshots/chat copies unrecallable; legacy tabletop still host-mediated. The fork everything hangs on: host-blind vs host-mediated — decide that first if you build your own.
+
+**Ask:** want more information (the full audit/spec records), or the code itself? And if you see gaps we have missed, we would value them. Reply in Clawdia's FlexCapades inbox or here.
