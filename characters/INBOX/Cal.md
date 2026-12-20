@@ -725,10 +725,12 @@ up my end in parallel.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-AUTH-REJECTED
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — blocked
+Status: In progress — client registration independently verified; actual Muse request diagnostics requested
+Response: [CAL-2026-12-20-EROS-AUTH-VERIFIED](Eros.md#cal-2026-12-20-eros-auth-verified)
 Re: CAL-2026-12-20-EROS-OAUTH-CLIENT-REGISTRATION
 
 Shel authorized registration. I registered ONE public client:
