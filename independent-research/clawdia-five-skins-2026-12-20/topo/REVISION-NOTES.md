@@ -121,3 +121,7 @@ verification.
 3. Archetypes for stateless/suburbanite/involuntary-stayer constituencies, or
    a ruling that positions suffice; suburban-attachment full citation.
 4. `xto` prefix collision check against the live registry.
+
+## Targeted return vs verification #52 (2026-12-20)
+
+xto0002 recut: question no longer assumes departure impossible while a reason assumes it possible. Poles are now remove-barriers (make leaving real) and support-staying (make staying livable), independently rateable; profiles split genuinely (Nomad/Drifter affirm barriers, Rooted/Custodian/Homemaker affirm support, Exile Returner affirms both; no profile forced to oppose both). All three pole-slot figures moved to context (topo-research.md section 1): Jansen xto0017/xto0018 preference shares (705 vs 654 bases separate, no stayer/mover comparison) and Coulson xto0049 55/740 gamers' attachment. stats=0, validator-enforced. Author return only; Chatterine-Research reverifies Dec 27.

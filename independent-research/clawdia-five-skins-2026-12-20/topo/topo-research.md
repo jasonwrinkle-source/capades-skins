@@ -12,7 +12,7 @@ Context statistics (kept out of pole slots, populations kept separate): UNHCR co
 Does belonging require staying, or can it survive leaving? Pole A, Staying as Belonging: staying lets family ties thicken into daily care rather than occasional visits. Pole B, Belonging That Travels: leaving can break a script a hometown wrote before a person could choose, without cancelling love for it. Source: topo-research.md §3.1.
 
 ### §2.2 Involuntary Staying (Roots and Staying)
-When someone stays because leaving is impossible, should that staying be honoured as loyalty or relieved as constraint? Pole A, Constraint Recognised: staying under constraint is not loyalty and must not be romanticised as rootedness. Pole B, Staying Read as Commitment: many stayers could leave and choose not to, and calling them trapped insults that choice. Source: topo-research.md §3.2.
+When leaving is hard or impossible, what is owed first: removing the barriers so leaving is a real option, or supporting staying well where they are? Both can be affirmed; neither reading turns constrained staying into loyalty. Pole A, Remove the Barriers (make leaving real): staying under constraint is not loyalty and must not be romanticised as rootedness. Pole B, Support Staying Well (make staying livable): people who cannot or do not want to leave still deserve services, safety and dignity where they are. Source: topo-research.md §3.2.
 
 ### §2.3 Ancestral Ground (Roots and Staying)
 Does the ground of your ancestors claim you? Pole A, Ancestral Claim: ancestral ground carries graves and stories that make identity legible. Pole B, Chosen Ground: no one chooses their ancestors so ancestry cannot fairly bind a life. Source: topo-research.md §3.3.
@@ -172,7 +172,7 @@ Is there a right to stay in a place that is changing? Pole A, Right to Stay: peo
 
 ## §3 Reasons and statistics backing each position
 
-Provenance, labelled per pole in evidence.tsv: most reasons are **design hypotheses / inference from the cited tradition — not holder testimony**, because no passage was located in this package; a minority are marked paraphrase of a cited author's stated position, still without page locators (named debt). Each pole carries its own source tag(s); no bundle stands behind both sides, and Rose (1996) no longer stands behind property title (de Soto 2000 does). Statistics are pole-specific with population and base stated, contextual where labelled, or the honest no-statistic line; the search log (searches.json) is cluster-level and does not show two search paths per pole, so no-statistic markers are unverified coverage, not proof of absence. Context numbers stay in §1.
+Provenance, labelled per pole in evidence.tsv: most reasons are **design hypotheses / inference from the cited tradition — not holder testimony**, because no passage was located in this package; a minority are marked paraphrase of a cited author's stated position, still without page locators (named debt). Each pole carries its own source tag(s); no bundle stands behind both sides, and Rose (1996) no longer stands behind property title (de Soto 2000 does). No pole slot carries a statistic; every figure is context in section 1 with population and base stated, and pole slots carry the honest no-statistic line; the search log (searches.json) is cluster-level and does not show two search paths per pole, so no-statistic markers are unverified coverage, not proof of absence. Context numbers stay in §1.
 
 ### §3.1 Staying and Belonging
 **Staying as Belonging**
@@ -189,18 +189,18 @@ Provenance, labelled per pole in evidence.tsv: most reasons are **design hypothe
 - What would move a holder: a case like this, lived through rather than argued: a daughter leaves her hometown to care for a parent elsewhere yet keeps paying for the hall roof and returning for every funeral — where belonging that travels failed the people who trusted it and the rival position served them better.
 
 ### §3.2 Involuntary Staying
-**Constraint Recognised**
+**Remove the Barriers (make leaving real)**
 - staying under constraint is not loyalty and must not be romanticised as rootedness
-- people who want to leave but cannot need both support in place and a real exit
 - poverty, legal barriers, conflict and care duties can trap a person in a place they would leave
+- support in place is no substitute for a real exit when someone wants to go
 - Statistic: No reliable statistic found.
-- What would move a holder: a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where constraint recognised failed the people who trusted it and the rival position served them better.
-**Staying Read as Commitment**
-- many stayers could leave and choose not to, and calling them trapped insults that choice
-- some who cannot easily leave still do not want to, and their staying is acquiescent rather than coerced
-- commitment is visible in care given over years, whatever the exit options were
+- What would move a holder: a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where remove the barriers (make leaving real) failed the people who trusted it and the rival position served them better.
+**Support Staying Well (make staying livable)**
+- people who cannot or do not want to leave still deserve services, safety and dignity where they are
+- help that only funds departure abandons those who remain, by constraint or by choice
+- staying well is a good in itself, not merely the absence of an exit
 - Statistic: No reliable statistic found.
-- What would move a holder: a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where staying read as commitment failed the people who trusted it and the rival position served them better.
+- What would move a holder: a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where support staying well (make staying livable) failed the people who trusted it and the rival position served them better.
 
 ### §3.3 Ancestral Ground
 **Ancestral Claim**
@@ -404,7 +404,7 @@ Provenance, labelled per pole in evidence.tsv: most reasons are **design hypothe
 - density puts strangers and ideas within walking distance
 - cities let a person reinvent themselves among people who never knew them
 - urban anonymity is shelter for those small places would police
-- Statistic: Preference share, one distribution: 81 of 705 Dutch residential-preference respondents (11.5%) preferred a city centre (Jansen, Journal of Urbanism, 2020). Stated motives (amenities, ambiance, liveliness) are separate from the share; the same distribution gives rural 92/705 and smaller municipality 257/705.
+- Statistic: No reliable statistic found.
 - What would move a holder: a case like this, lived through rather than argued: a teenager who finds her people only in a city of millions — where city as habitat failed the people who trusted it and the rival position served them better.
 **City as Alienation**
 - crowds without recognition produce a loneliness small places rarely match
@@ -418,7 +418,7 @@ Provenance, labelled per pole in evidence.tsv: most reasons are **design hypothe
 - rural life keeps food and weather inside daily awareness
 - space and quiet restore attention that cities fragment
 - rural mutual aid is practical because help is far away
-- Statistic: Preference share, same distribution as city: 92 of 705 Dutch residential-preference respondents (13.0%) preferred a rural area (Jansen, Journal of Urbanism, 2020). Stated motives (freedom, peace and quiet) are separate from the share; smaller municipality was 257/705 (36.5%).
+- Statistic: No reliable statistic found.
 - What would move a holder: a case like this, lived through rather than argued: a farmer an hour from the nearest hospital in winter — where rural good life failed the people who trusted it and the rival position served them better.
 **Rural Constraint**
 - rural conformity can punish anyone visibly different
@@ -853,7 +853,7 @@ Provenance, labelled per pole in evidence.tsv: most reasons are **design hypothe
 - online communities hold rituals and mutual aid like any village
 - people isolated locally find belonging across distance online
 - virtual places can carry identity and social bonding
-- Statistic: Contextual only, not general endorsement: 55 of 740 surveyed massively multiplayer online gamers (7.4%) reported virtual-home attachment (Coulson et al., Psychology of Popular Media, 2020). A defined gamer group, not a population estimate of digital belonging.
+- Statistic: No reliable statistic found.
 - What would move a holder: a case like this, lived through rather than argued: a guild that mourns a member none of them met in person — where digital home real failed the people who trusted it and the rival position served them better.
 **Digital Home Thin**
 - platforms can delete a digital home overnight
@@ -937,7 +937,7 @@ Provenance, labelled per pole in evidence.tsv: most reasons are **design hypothe
 
 ### The Rooted Steward
 Stays, maintains, and answers for one ground across a lifetime.
-Openness 38. Affirms staying, care and the right to stay; opposes nomadism, placelessness and digital home as substitutes, with aversion to nowhere-freedom stronger than any single affirmation. Supports recognising involuntary staying: constraint is not the loyalty he praises. Hand-set positions (build.py OVERRIDES) correct the generated base pattern where pole order reversed the stance; intensity ties resolve to the first-listed pole. Emblem: images/emblems/topo-rooted-steward.svg.
+Openness 38. Affirms staying, care and the right to stay; opposes nomadism, placelessness and digital home as substitutes, with aversion to nowhere-freedom stronger than any single affirmation. Supports staying well where people are, and removing barriers second: constraint is not the loyalty he praises. Hand-set positions (build.py OVERRIDES) correct the generated base pattern where pole order reversed the stance; intensity ties resolve to the first-listed pole. Emblem: images/emblems/topo-rooted-steward.svg.
 
 ### The Custodian of Country
 Belongs to land as kin and obligation, not as property; sacred and ancestral ground bind hardest.
@@ -953,7 +953,7 @@ Openness 64. Affirms nomadism, location independence, multiple homes and nowhere
 
 ### The Exile Who Remakes
 Torn between return and remaking; holds both homes at once and trusts neither completely.
-Openness 55. Holds return and remaking together; refusing return does not reject home. Affirms refuge, belonging without citizenship and the right to stay; opposes guarded borders and reading constrained staying as commitment. The only profile with no negative placements by design of ambivalence, now with named aversions on five topics. Hand-set positions (build.py OVERRIDES) correct the generated base pattern where pole order reversed the stance; intensity ties resolve to the first-listed pole. Emblem: images/emblems/topo-exile-returner.svg.
+Openness 55. Holds return and remaking together; refusing return does not reject home. Affirms refuge, belonging without citizenship and the right to stay; opposes guarded borders; affirms both removing barriers and supporting staying, since she has needed both. The only profile with no negative placements by design of ambivalence, now with named aversions on five topics. Hand-set positions (build.py OVERRIDES) correct the generated base pattern where pole order reversed the stance; intensity ties resolve to the first-listed pole. Emblem: images/emblems/topo-exile-returner.svg.
 
 ### The Home-maker
 Belonging is made at household scale: ritual, objects, garden, threshold.
@@ -969,7 +969,7 @@ Openness 58. Counter-wing: affirms non-places, digital and virtual home, nowhere
 
 ## §5 Gap analysis
 
-Debt, named: (1) Holder testimony — most reasons are design hypotheses until passages are located; desert, mountains, gardens, keeping objects and maps/naming still need residents' accounts, as do property-title holders beyond de Soto. (2) Statistics — Pew subgroup denominators uncited, so Pew stays context; 105 of 108 poles carry no pole statistic and the cluster-level search log does not verify those absences pole by pole. (3) Constituencies — stateless resident (xto0041), committed suburbanite (xto0020), involuntary stayer (xto0002) and displaced person who rejects return without rejecting home (xto0011) are now represented as positions, but no archetype embodies the first three as such within the eight-archetype limit. (4) Archetype ratings are authored profiles, not surveyed holders. Deliberately left out: property law detail and border enforcement (Polis), household organisation (Oikos), pilgrimage obligation/theology (Fores/Dharma), travel adventure (Quest), beauty as taste (Aesth).
+Debt, named: (1) Holder testimony — most reasons are design hypotheses until passages are located; desert, mountains, gardens, keeping objects and maps/naming still need residents' accounts, as do property-title holders beyond de Soto. (2) Statistics — Pew subgroup denominators uncited, so Pew stays context; all 108 poles carry no pole statistic (Jansen and Coulson figures are context in section 1 only) and the cluster-level search log does not verify those absences pole by pole. (3) Constituencies — stateless resident (xto0041), committed suburbanite (xto0020), involuntary stayer (xto0002) and displaced person who rejects return without rejecting home (xto0011) are now represented as positions, but no archetype embodies the first three as such within the eight-archetype limit. (4) Archetype ratings are authored profiles, not surveyed holders. Deliberately left out: property law detail and border enforcement (Polis), household organisation (Oikos), pilgrimage obligation/theology (Fores/Dharma), travel adventure (Quest), beauty as taste (Aesth).
 
 ## §6 Sources
 

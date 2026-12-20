@@ -113,3 +113,7 @@ consent to touch, treatment or modification; current instruction overrides.
 4. Live in-app skip behaviour unverified.
 5. Uniform 3 reasons/pole; repeated single-source bundles per pole remain
    (depth check still warranted at re-review).
+
+## Targeted return vs verification #52 (2026-12-20)
+
+xso0046 remain-unaugmented reason #3 (hassle / wearing a device to avoid stares) downgraded alone to design-hypothesis in reasonList and evidence.tsv (S15); reasons #1-#2 remain holder-voice via S20. No speaker for #3 located yet — named debt, not faked. Validator asserts the split. Author return only; Chatterine-Research reverifies Dec 27.

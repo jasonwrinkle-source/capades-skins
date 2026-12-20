@@ -123,3 +123,7 @@ laborcapades.json order).
 5. Statistic slots all empty by quarantine; any returning figure must be a
    disclosed proxy or verified pole-specific statistic.
 6. Acceptance is Jason's; return to Chatterine-Research for verification.
+
+## Targeted return vs verification #52 (2026-12-20)
+
+xla0032 recut from Who Does the Housework (Oikos xoi0018 duplicate) to Funding Replacement Care: who funds replacement care and lost earnings — public-replacement-fund / employer-household-pays / family-absorbs-cost. xla0033 Paid Domestic Work preserved unchanged. Hypothesis debt now 27/109 poles (81/327 reasons), named in labor-research.md section 5; 9 poles no negative advocacy. Author return only; Chatterine-Research reverifies Dec 27.

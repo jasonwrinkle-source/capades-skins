@@ -7,9 +7,9 @@ T=[
 ("Roots and Staying","Staying and Belonging","Does belonging require staying, or can it survive leaving?",
  ("staying-as-belonging","Staying as Belonging",["staying lets family ties thicken into daily care rather than occasional visits","a hometown known over decades holds a continuity of self no new place can quickly replace","remaining where one grew up is itself named as a good by many who stay, not merely a default"]),
  ("belonging-that-travels","Belonging That Travels",["leaving can break a script a hometown wrote before a person could choose, without cancelling love for it","belonging can be carried in story, kinship and return visits rather than only in residence","a person who leaves to care for a relative elsewhere can keep local commitments alive from a distance"]),"Pew2008;Warnick2016","linear-sliders"),
-("Roots and Staying","Involuntary Staying","When someone stays because leaving is impossible, should that staying be honoured as loyalty or relieved as constraint?",
- ("involuntary-staying-recognised","Constraint Recognised",["staying under constraint is not loyalty and must not be romanticised as rootedness","people who want to leave but cannot need both support in place and a real exit","poverty, legal barriers, conflict and care duties can trap a person in a place they would leave"]),
- ("staying-read-as-commitment","Staying Read as Commitment",["many stayers could leave and choose not to, and calling them trapped insults that choice","some who cannot easily leave still do not want to, and their staying is acquiescent rather than coerced","commitment is visible in care given over years, whatever the exit options were"]),"Thalheimer2025;Pew2008","linear-sliders"),
+("Roots and Staying","Involuntary Staying","When leaving is hard or impossible, what is owed first: removing the barriers so leaving is a real option, or supporting staying well where they are? Both can be affirmed; neither reading turns constrained staying into loyalty.",
+ ("remove-barriers","Remove the Barriers (make leaving real)",["staying under constraint is not loyalty and must not be romanticised as rootedness","poverty, legal barriers, conflict and care duties can trap a person in a place they would leave","support in place is no substitute for a real exit when someone wants to go"]),
+ ("support-staying","Support Staying Well (make staying livable)",["people who cannot or do not want to leave still deserve services, safety and dignity where they are","help that only funds departure abandons those who remain, by constraint or by choice","staying well is a good in itself, not merely the absence of an exit"]),"Thalheimer2025;Carling2002","linear-sliders"),
 ("Roots and Staying","Ancestral Ground","Does the ground of your ancestors claim you?",
  ("ancestral-claim","Ancestral Claim",["ancestral ground carries graves and stories that make identity legible","descendants owe care to places their people sustained","returning honours a debt that migration did not cancel"]),
  ("chosen-ground","Chosen Ground",["no one chooses their ancestors so ancestry cannot fairly bind a life","chosen places reflect who you became rather than who begat you","ancestral claims can freeze living people inside dead people's maps"]),"Rose1996;Brah1996","linear-sliders"),
@@ -296,13 +296,11 @@ CASES={
 "The Right to Stay":"longtimers priced out of the neighbourhood they kept alive through neglect",
 }
 
-STATS={
- # Pew 2008 figures withheld from pole slots: stayer/mover subgroups, different items,
- # subgroup denominators not in package -- see research section 1 (context, separated).
- ("xto0017","city-as-habitat"):"Preference share, one distribution: 81 of 705 Dutch residential-preference respondents (11.5%) preferred a city centre (Jansen, Journal of Urbanism, 2020). Stated motives (amenities, ambiance, liveliness) are separate from the share; the same distribution gives rural 92/705 and smaller municipality 257/705.",
- ("xto0018","rural-good-life"):"Preference share, same distribution as city: 92 of 705 Dutch residential-preference respondents (13.0%) preferred a rural area (Jansen, Journal of Urbanism, 2020). Stated motives (freedom, peace and quiet) are separate from the share; smaller municipality was 257/705 (36.5%).",
- ("xto0049","digital-home-real"):"Contextual only, not general endorsement: 55 of 740 surveyed massively multiplayer online gamers (7.4%) reported virtual-home attachment (Coulson et al., Psychology of Popular Media, 2020). A defined gamer group, not a population estimate of digital belonging.",
-}
+STATS={}
+# All figures context-only (research section 1): Jansen preference shares do
+# not measure best habitat / better life (bases 705 vs 654 kept separate, no
+# stayer/mover comparison), and Coulson 55/740 is gamers' attachment, not a
+# population estimate. No pole slot carries a figure.
 # archetypes: name, about, (A-base,B-base), openness, category modifiers dict cat->(da,db)
 ARCH=[
  ("topo-rooted-steward","The Rooted Steward","Stays, maintains, and answers for one ground across a lifetime.",(82,-62),38,{}),
@@ -321,41 +319,41 @@ ARCH=[
 OVERRIDES={
 "topo-rooted-steward":{"xto0009":(-74,80),"xto0010":(-70,76),"xto0015":(-66,78),
  "xto0033":(-72,64),"xto0037":(-68,82),"xto0038":(-60,72),"xto0048":(-82,78),
- "xto0049":(-76,70),"xto0050":(-88,66),"xto0053":(-80,68),"xto0002":(84,-58),
+ "xto0049":(-76,70),"xto0050":(-88,66),"xto0053":(-80,68),"xto0002":(58,84),
  "xto0051":(-62,80)},
 "topo-custodian":{"xto0009":(-70,84),"xto0010":(-78,80),"xto0015":(-72,82),
  "xto0028":(-90,58),"xto0033":(-84,76),"xto0037":(-88,90),"xto0038":(-80,84),
  "xto0048":(-86,80),"xto0049":(-82,74),"xto0050":(-92,70),"xto0053":(-84,72),
- "xto0002":(88,-64),"xto0041":(86,-60)},
+ "xto0002":(52,88),"xto0041":(86,-60)},
 "topo-cosmopolitan":{"xto0012":(84,-58),"xto0013":(90,-64),"xto0030":(78,-52),
  "xto0038":(72,-58),"xto0040":(95,-70),"xto0041":(88,-62),"xto0049":(74,-56),
- "xto0051":(88,-64),"xto0052":(76,-54),"xto0002":(86,-60),"xto0034":(-92,74),
+ "xto0051":(88,-64),"xto0052":(76,-54),"xto0002":(86,44),"xto0034":(-92,74),
  "xto0054":(62,48),"xto0036":(-30,55)},
 "topo-nomad":{"xto0009":(94,-72),"xto0010":(90,-68),"xto0012":(76,-60),
  "xto0015":(84,-64),"xto0038":(80,-62),"xto0040":(78,-66),"xto0041":(82,-58),
  "xto0048":(84,-64),"xto0049":(80,-60),"xto0050":(92,-74),"xto0051":(86,-68),
- "xto0053":(72,-58),"xto0002":(90,-62),"xto0003":(-90,62),"xto0054":(-55,-70)},
+ "xto0053":(72,-58),"xto0002":(90,-30),"xto0003":(-90,62),"xto0054":(-55,-70)},
 "topo-exile-returner":{"xto0011":(70,78),"xto0013":(90,-45),"xto0034":(-70,80),
- "xto0035":(65,40),"xto0041":(85,55),"xto0054":(88,-40),"xto0002":(90,-35),
+ "xto0035":(65,40),"xto0041":(85,55),"xto0054":(88,-40),"xto0002":(78,82),
  "xto0051":(82,58)},
 "topo-homemaker":{"xto0009":(-72,80),"xto0010":(-66,74),"xto0015":(-70,78),
  "xto0037":(-64,80),"xto0038":(-58,70),"xto0048":(-80,76),"xto0049":(-68,64),
- "xto0050":(-84,72),"xto0053":(-74,66),"xto0029":(55,40),"xto0002":(80,-52),
+ "xto0050":(-84,72),"xto0053":(-74,66),"xto0029":(55,40),"xto0002":(40,80),
  "xto0020":(88,-60)},
 "topo-rewilder":{"xto0010":(-74,70),"xto0017":(-84,76),"xto0020":(-88,78),
  "xto0025":(-62,84),"xto0033":(-80,74),"xto0037":(-76,82),"xto0038":(-82,78),
  "xto0048":(-90,84),"xto0049":(-86,78),"xto0050":(-78,70),"xto0053":(-88,80),
- "xto0002":(76,-54)},
+ "xto0002":(64,58)},
 "topo-drifter":{"xto0010":(88,-70),"xto0017":(82,-66),"xto0038":(78,-60),
  "xto0040":(20,-60),"xto0041":(80,-64),"xto0048":(94,-84),"xto0049":(90,-78),
- "xto0050":(96,-86),"xto0051":(58,-72),"xto0053":(92,-80),"xto0002":(88,-66)},
+ "xto0050":(96,-86),"xto0051":(58,-72),"xto0053":(92,-80),"xto0002":(88,-42)},
 }
 NOTES={
-"topo-rooted-steward":"Affirms staying, care and the right to stay; opposes nomadism, placelessness and digital home as substitutes, with aversion to nowhere-freedom stronger than any single affirmation. Supports recognising involuntary staying: constraint is not the loyalty he praises.",
+"topo-rooted-steward":"Affirms staying, care and the right to stay; opposes nomadism, placelessness and digital home as substitutes, with aversion to nowhere-freedom stronger than any single affirmation. Supports staying well where people are, and removing barriers second: constraint is not the loyalty he praises.",
 "topo-custodian":"Affirms custodianship, ancestral and sacred ground and belonging without papers; opposes ownership-as-title, second homes, tourism and placelessness. Property title is her strongest aversion, not a mild preference.",
 "topo-cosmopolitan":"Affirms world-belonging, multiple belonging, refuge, open thresholds and belonging without citizenship; guarded borders are her strongest aversion. She can hold a right to stay and a right to change a place together (both positive on xto0054) and welcomes several homes without making cosmopolitanism compulsory for others.",
 "topo-nomad":"Affirms nomadism, location independence, multiple homes and nowhere-freedom; ancestral claim is his strongest aversion. He rejects both a right to stay and its freezing opposite as framings that assume staying is the question.",
-"topo-exile-returner":"Holds return and remaking together; refusing return does not reject home. Affirms refuge, belonging without citizenship and the right to stay; opposes guarded borders and reading constrained staying as commitment. The only profile with no negative placements by design of ambivalence, now with named aversions on five topics.",
+"topo-exile-returner":"Holds return and remaking together; refusing return does not reject home. Affirms refuge, belonging without citizenship and the right to stay; opposes guarded borders; affirms both removing barriers and supporting staying, since she has needed both. The only profile with no negative placements by design of ambivalence, now with named aversions on five topics.",
 "topo-homemaker":"Affirms dwelling-scale belonging, the committed suburbanite position on xto0020, and both rented and owned home; opposes placelessness, non-places and virtual substitutes. Household organisation itself is Oikos territory and is not rated here.",
 "topo-rewilder":"Affirms wilderness left alone, restoration, stay-and-adapt and contemplative land; opposes city, suburb, second homes, tourism and digital substitutes, with non-place relief his strongest aversion.",
 "topo-drifter":"Counter-wing: affirms non-places, digital and virtual home, nowhere-freedom and city anonymity; rooted poles are his aversions and often stronger than his affirmations. Several shallow homes suit him; a single deep belonging does not.",
@@ -454,7 +452,7 @@ for i,(cat,t) in enumerate(topics,1):
     lines.append(f"{t['question']} Pole A, {t['poles'][0]['label']}: {t['research'][t['poles'][0]['key']]['reasonList'][0]['text']}. Pole B, {t['poles'][1]['label']}: {t['research'][t['poles'][1]['key']]['reasonList'][0]['text']}. Source: topo-research.md §3.{i}.")
     lines.append("")
 lines+=["## §3 Reasons and statistics backing each position","",
- "Provenance, labelled per pole in evidence.tsv: most reasons are **design hypotheses / inference from the cited tradition — not holder testimony**, because no passage was located in this package; a minority are marked paraphrase of a cited author's stated position, still without page locators (named debt). Each pole carries its own source tag(s); no bundle stands behind both sides, and Rose (1996) no longer stands behind property title (de Soto 2000 does). Statistics are pole-specific with population and base stated, contextual where labelled, or the honest no-statistic line; the search log (searches.json) is cluster-level and does not show two search paths per pole, so no-statistic markers are unverified coverage, not proof of absence. Context numbers stay in §1.",""]
+ "Provenance, labelled per pole in evidence.tsv: most reasons are **design hypotheses / inference from the cited tradition — not holder testimony**, because no passage was located in this package; a minority are marked paraphrase of a cited author's stated position, still without page locators (named debt). Each pole carries its own source tag(s); no bundle stands behind both sides, and Rose (1996) no longer stands behind property title (de Soto 2000 does). No pole slot carries a statistic; every figure is context in section 1 with population and base stated, and pole slots carry the honest no-statistic line; the search log (searches.json) is cluster-level and does not show two search paths per pole, so no-statistic markers are unverified coverage, not proof of absence. Context numbers stay in §1.",""]
 for i,(cat,t) in enumerate(topics,1):
     lines.append(f"### §3.{i} {t['name']}")
     for p in t["poles"]:
@@ -469,7 +467,7 @@ for aid,aname,about,base,openness,mods in ARCH:
     lines.append(f"### {aname}"); lines.append(about)
     lines.append(f"Openness {openness}. {NOTES[aid]} Hand-set positions (build.py OVERRIDES) correct the generated base pattern where pole order reversed the stance; intensity ties resolve to the first-listed pole. Emblem: images/emblems/{aid}.svg."); lines.append("")
 lines+=["## §5 Gap analysis","",
- "Debt, named: (1) Holder testimony — most reasons are design hypotheses until passages are located; desert, mountains, gardens, keeping objects and maps/naming still need residents' accounts, as do property-title holders beyond de Soto. (2) Statistics — Pew subgroup denominators uncited, so Pew stays context; 105 of 108 poles carry no pole statistic and the cluster-level search log does not verify those absences pole by pole. (3) Constituencies — stateless resident (xto0041), committed suburbanite (xto0020), involuntary stayer (xto0002) and displaced person who rejects return without rejecting home (xto0011) are now represented as positions, but no archetype embodies the first three as such within the eight-archetype limit. (4) Archetype ratings are authored profiles, not surveyed holders. Deliberately left out: property law detail and border enforcement (Polis), household organisation (Oikos), pilgrimage obligation/theology (Fores/Dharma), travel adventure (Quest), beauty as taste (Aesth).","",
+ "Debt, named: (1) Holder testimony — most reasons are design hypotheses until passages are located; desert, mountains, gardens, keeping objects and maps/naming still need residents' accounts, as do property-title holders beyond de Soto. (2) Statistics — Pew subgroup denominators uncited, so Pew stays context; all 108 poles carry no pole statistic (Jansen and Coulson figures are context in section 1 only) and the cluster-level search log does not verify those absences pole by pole. (3) Constituencies — stateless resident (xto0041), committed suburbanite (xto0020), involuntary stayer (xto0002) and displaced person who rejects return without rejecting home (xto0011) are now represented as positions, but no archetype embodies the first three as such within the eight-archetype limit. (4) Archetype ratings are authored profiles, not surveyed holders. Deliberately left out: property law detail and border enforcement (Polis), household organisation (Oikos), pilgrimage obligation/theology (Fores/Dharma), travel adventure (Quest), beauty as taste (Aesth).","",
  "## §6 Sources","",
  "- Pew Research Center (2008), *Who Moves? Who Stays Put? Where's Home?* — full survey n=2,260 US adults; stayer subgroup 74% family ties / 69% remain where grew up, mover subgroup 44% job/business on a different item; subgroup denominators not in package, context only (§1). https://www.pewresearch.org/social-trends/2008/12/17/who-moves-who-stays-put-wheres-home/",
  "- Thalheimer et al. (2025), Prioritizing involuntary immobility in climate policy and disaster planning, *Nature Communications* 16:2581 — aspirations/capabilities, trapped populations, acquiescent immobility. Carling (2002) on involuntary non-migration, as cited there.",

@@ -22,7 +22,7 @@ for t in topics:
             if x["id"]!=f"R:{t['id']}:{p['key']}#{j+1}": errs.append(x["id"])
             if x["source"] not in ("holder-voice-source","source-informed-inference","design-hypothesis"): errs.append(x["id"]+" grounding label")
             if re.search(r"\b(most|many|nearly|widely|majority|minority)\b|%",x["text"]): errs.append(x["id"]+" prevalence cue in reason")
-        if r["statistic"]!="No reliable statistic found.": stats+=1
+        if r["statistic"]!="No reliable statistic found.": stats+=1; errs.append(t["id"]+" populated pole statistic (context figures stay out of pole slots)")
 if len(set(moves))!=len(moves): errs.append("move lines not distinct")
 if len(set(glyphs))!=len(glyphs): errs.append("topic glyphs not distinct")
 # safeguards in full in about + both templates; no superseded Philo name
@@ -55,9 +55,10 @@ for sid,s in skin["samples"].items():
         r=ratings[t["id"]]; adv=r["advocacy"]; rec=r["receptivity"]
         vals=[adv[p["key"]] for p in t["poles"]]
         if all(v>0 for v in vals): bothpos+=1
-        if abs(adv["intensity"])!=max(abs(v) for v in vals) or adv["intensity"] not in vals: errs.append(sid+t["id"]+" adv intensity")
+        # Tie rule: greatest absolute value, exact tie -> first-listed pole (signed).
+        if adv["intensity"]!=(vals[0] if abs(vals[0])>=abs(vals[1]) else vals[1]): errs.append(sid+t["id"]+" adv intensity tie rule")
         rvals=[rec[p["key"]] for p in t["poles"]]
-        if abs(rec["intensity"])!=max(abs(v) for v in rvals) or rec["intensity"] not in rvals: errs.append(sid+t["id"]+" rec intensity")
+        if rec["intensity"]!=(rvals[0] if abs(rvals[0])>=abs(rvals[1]) else rvals[1]): errs.append(sid+t["id"]+" rec intensity tie rule")
         ok=False
         for op in range(0,101):
             if all(rhe(Fraction(op,100)*adv[p["key"]])==rec[p["key"]] for p in t["poles"]): ok=True;break

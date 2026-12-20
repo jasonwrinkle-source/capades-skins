@@ -110,3 +110,7 @@ Thana uses **xmo** for mortality. The first prefix (xth) overlapped Theori and t
 - Halpern arm/completion denominators before any figure is used.
 - Live fictional stop/handoff prompt test (SAFETY-TESTS.md) before any use.
 - Independent re-review and Jason's acceptance.
+
+## Targeted return vs verification #52 (2026-12-20)
+
+Registry recheck (author, not independent): FlexCapades main app/data/skins lists 27 live skins 2026-12-20; their prefixes plus the six-proposal, Responsa (xpy) and sibling proposal prefixes contain no xmo. Code search for xmo0001 in both repos returned no items but incomplete_results=true, so that is not proof. Integration stays blocked pending Chatterine-Research's independent registry confirmation at the Dec 27 reverify. Searches: cluster log only (18 entries); pole-level holder evidence and unsuccessful per-pole searches were not supplied and are not fabricated here — all 379 reasons remain design hypotheses, named debt. Behavioural safety: SAFETY-TESTS.md now carries the recorded-results protocol; no live run has happened, no pass claimed. Author return only.

@@ -8,7 +8,7 @@
 
 **Seeded provenance (declared, not clean-room):** author was shown the whole-cloth guide, research guide, academic-review spec, registry/skin names and Jason's 2026-12-20 rulings; the revision worked from Chatterine-Research's independent review, including its named Voca overlaps. No existing skin/research file was copied. Seeded work is admissible when declared and independently reviewed.
 
-**Counts:** 47 topics, 109 poles (32 two-pole, 15 three-pole, 0 monopoles), 327 reasons (3 per pole), 8 archetypes + 4 samples, every profile rated on every topic. Archetype placements: 329 of 872 pole placements negative (38%). One openness per profile-topic (564 signed inputs in openness.tsv) regenerates both advocacy and receptivity channels exactly (validator recomputes the full matrix).
+**Counts:** 47 topics, 109 poles (32 two-pole, 15 three-pole, 0 monopoles), 327 reasons (3 per pole), 8 archetypes + 4 samples, every profile rated on every topic. Archetype placements: 332 of 872 pole placements negative (38%). One openness per profile-topic (564 signed inputs in openness.tsv) regenerates both advocacy and receptivity channels exactly (validator recomputes the full matrix).
 
 **Categories:** Refusal and the Income Floor (4 topics); Time and Body (7 topics); Pay and Security (9 topics); Power at Work (10 topics); Care, Household and Informal Work (9 topics); Futures and Boundaries (8 topics).
 
@@ -16,11 +16,11 @@
 
 **Overlap boundary:**
 - **Voca:** calling/meaning (old xla0003), ambition (xla0005), identity (xla0007), location (xla0012), retirement timing (xla0016) and pay transparency (xla0019) consolidated out. Effort (xla0006) and bargaining (xla0025) retained only where the actor/decision changes: employer-required off-duty availability, and organizing/recognition without retaliation. Schedule (xla0010) retained as who may change shifts, with notice/compensation. Ownership (xla0027) keeps control and public ownership; automation (xla0041) keeps distribution of gains; AI (xla0042) keeps worker veto.
-- **Oikos:** housework division overlaps xoi0018; retained only as labor allocation, with the externalized cost on a paid domestic worker named in the outsource pole.
+- **Oikos:** household-labor division is Oikos xoi0018 and is not rated here; xla0032 rates only who funds replacement care and lost earnings when care takes a worker out of paid work.
 - **Polis / Teleo / Nomo:** workplace stakes, not party programs, striving, or obligation as such.
 
 **Promise encoded in artifact:** narrowed scope, exclusions, no-consent rule, receptivity definition and current-instruction override are in `about` and both scribe/sceneSetter templates. Design-hypothesis reasons are labelled in the artifact itself (`reasonList[].source`), so the Scribe instruction is implementable from reasonList alone. All statistic slots are quarantined to the no-statistic line (labor-research.md §7).
 
-**Thin poles / debt:** 26 of 109 poles rest on design hypothesis only (listed in labor-research.md §5) — named, not padded; holder-voice sourcing or explicit acceptance as flagged hypotheses is still owed. Two-angle search logging per no-statistic pole also remains debt.
+**Thin poles / debt:** 27 of 109 poles rest on design hypothesis only (listed in labor-research.md §5) — named, not padded; holder-voice sourcing or explicit acceptance as flagged hypotheses is still owed. Two-angle search logging per no-statistic pole also remains debt.
 
 **Files:** laborcapades.json; labor-proposal.md; labor-research.md; REVISION-NOTES.md; searches.json; evidence.tsv; openness.tsv; validate.py; build.py; gen_docs.py; images/emblems/*.svg (12, distinct by content). Not pushed; coordinator funnels filing serially (D011).

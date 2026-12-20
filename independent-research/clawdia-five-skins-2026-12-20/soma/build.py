@@ -240,8 +240,11 @@ def main():
         widget="triangle" if len(poles)==3 else "trilinear-line"
         research={}
         for k,l,reasons,move,src in poles:
+            # Per-reason downgrade: xso0046 remain-unaugmented #3 (hassle /
+            # wearing a device to avoid stares) is not established by S20;
+            # it alone is a design hypothesis, #1-#2 stay holder-voice.
             research[k]={"reasons":"; ".join(reasons)+".","statistic":"No reliable statistic found.","move":move,"sourceId":src,"evidenceKind":KIND[src],
-            "reasonList":[{"id":f"R:{tid}:{k}#{n}","text":r,"source":"research"} for n,r in enumerate(reasons,1)]}
+            "reasonList":[{"id":f"R:{tid}:{k}#{n}","text":r,"source":"design-hypothesis" if (tid,k,n)==("xso0046","remain-unaugmented",3) else "research"} for n,r in enumerate(reasons,1)]}
         topic={"id":tid,"name":name,"question":q,
         "poles":[{"key":k,"label":l} for k,l,_,_,_ in poles],
         "hovertip":{"issue":q,"poles":[{"label":l.split(" (")[0],"text":l} for k,l,_,_,_ in poles]},
@@ -286,6 +289,9 @@ def main():
         for i,(cat,sub,name,q,poles) in enumerate(T,1):
             for k,l,reasons,move,src in poles:
                 for n,r in enumerate(reasons,1):
+                    if (f"xso{i:04d}",k,n)==("xso0046","remain-unaugmented",3):
+                        w.writerow([f"xso{i:04d}",k,f"R:xso{i:04d}:{k}#{n}",r,"S15",SOURCES["S15"][0],
+                          "downgraded alone 2026-12-20: hassle/stares claim not established by S20; no speaker located yet","design-hypothesis"]); continue
                     s=SOURCES[src]; kind=KIND[src]
                     w.writerow([f"xso{i:04d}",k,f"R:xso{i:04d}:{k}#{n}",r,src,s[0],s[1]+" — "+s[2],kind])
     searches=[

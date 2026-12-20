@@ -82,7 +82,7 @@ Laborcapades, narrowed per Chatterine-Research's review, maps **material labor r
 
 **Unpaid Care Counts** (xla0031, labor-research.md §3.31). Is unpaid care and housework work that society must count and support? Material decision mapped — poles: Care Is Work (count it, support it): Unpaid care is labor deserving income, pension credit and rest.; Care Is Love, Not Labor (keep it unpriced): Pricing care corrupts the gift at its heart.; Public Care Services (socialize the load): Childcare, eldercare and meals as public infrastructure.
 
-**Who Does the Housework** (xla0032, labor-research.md §3.32). How should domestic labor be divided in a household? Material decision mapped — poles: Equal Sharing (half and half): Partners split housework and mental load equally.; Specialization by Choice (divide by preference): Each does what they prefer or do best, by agreement.; Outsource It (pay someone else): Hire cleaning and care so household time is free.
+**Funding Replacement Care** (xla0032, labor-research.md §3.32). When care takes a worker out of paid work, who funds replacement care and the lost earnings? Material decision mapped — poles: Public Replacement Fund (socialize the cost): Public funds pay for replacement care and replace lost earnings while a worker cares.; Employer or Household Pays (the beneficiary pays): The employer who keeps the worker, or the household that benefits, funds replacement care and lost earnings.; Family Absorbs the Cost (care is a family duty): Families absorb replacement care and lost earnings themselves, without public or employer funding.
 
 **Paid Domestic Work** (xla0033, labor-research.md §3.33). What rights should people paid to clean and care in homes have? Material decision mapped — poles: Full Labor Rights (domestic work is work): Same minimum wage, rest, safety and social protection as any job.; Household Private Arrangement (not a factory): Informal, flexible arrangements suit homes and workers alike.
 
@@ -812,33 +812,33 @@ Is unpaid care and housework work that society must count and support?
 - Statistic: No reliable statistic found.
 - What would move a holder: Public care services too rationed or rigid for families to actually use.
 
-### §3.32 Who Does the Housework (xla0032)
+### §3.32 Funding Replacement Care (xla0032)
 
-How should domestic labor be divided in a household?
+When care takes a worker out of paid work, who funds replacement care and the lost earnings?
 
-**Equal Sharing (half and half)**
-- unequal housework is the domestic face of unequal unpaid care [holder-voice-source]
-- the mental load of planning is work even when hands are still [holder-voice-source]
-- equality at home is where equality anywhere is learned [holder-voice-source]
+**Public Replacement Fund (socialize the cost)**
+- unpaid care is work the whole economy stands on, so its cost should not fall on one household [holder-voice-source]
+- public care services free carers, mostly women, to earn and rest [holder-voice-source]
+- what is not funded is treated as free and endless, and the carer pays in lost earnings [holder-voice-source]
 - Source: International Labour Organization, *Care work and care jobs for the future of decent work (2018)*, https://www.ilo.org/wcmsp5/groups/public/---dgreports/---dcomm/---publ/documents/publication/wcms_633166.pdf — locator: executive summary: 76.2% of unpaid care by women, 4h25 vs 1h23 daily
 - Statistic: No reliable statistic found.
-- What would move a holder: Minute-counting equality that poisons a household both partners were content in.
+- What would move a holder: A replacement fund so rationed or slow that carers still lose the job it was meant to protect.
 
-**Specialization by Choice (divide by preference)** **DESIGN HYPOTHESIS — not researched holder voice; thin pole.**
-- couples may honestly prefer different tasks and hours [design-hypothesis]
-- counting minutes poisons a partnership with scorekeeping [design-hypothesis]
-- paid work, health and talent differ; rigid halves ignore that [design-hypothesis]
+**Employer or Household Pays (the beneficiary pays)** **DESIGN HYPOTHESIS — not researched holder voice; thin pole.**
+- the party that benefits from a carer's return should carry the cost of the absence [design-hypothesis]
+- paid leave tied to the job keeps the worker attached to earnings and pension [design-hypothesis]
+- a household that can pay for care should not send the bill to strangers [design-hypothesis]
 - Source: none — design hypothesis (see §5).
 - Statistic: No reliable statistic found.
-- What would move a holder: 'Choice' that always lands the same partner with the unpaid load and lost earnings.
+- What would move a holder: Employer funding that quietly screens out workers likely to care.
 
-**Outsource It (pay someone else)**
-- buying time back can save a marriage and two careers [holder-voice-source]
-- outsourcing is only clean if the paid worker gets full labor rights and a living wage [holder-voice-source]
-- neither partner's leisure should be built on the other partner's — or a paid worker's — drudgery [holder-voice-source]
-- Source: Guy Ryder, ILO, *Who cares for the carers? (2016)*, https://www.ilo.org/resource/article/who-cares-carers — locator: domestic workers earn <half average wages; 90% no social protection; Convention 189
+**Family Absorbs the Cost (care is a family duty)** **DESIGN HYPOTHESIS — not researched holder voice; thin pole.**
+- care given from love is not a service to be invoiced to the state [design-hypothesis]
+- families, not funds, should decide how care is given and paid for [design-hypothesis]
+- public replacement schemes bureaucratize intimacy and invite gaming [design-hypothesis]
+- Source: none — design hypothesis (see §5).
 - Statistic: No reliable statistic found.
-- What would move a holder: Outsourced housework done by a worker without rights, rest or a living wage.
+- What would move a holder: A carer destitute in old age after decades of absorbed lost earnings.
 
 ### §3.33 Paid Domestic Work (xla0033)
 
@@ -1218,9 +1218,9 @@ Samples (concrete profiles, not archetypes): Care Recipient (sample) — Directs
 
 ## §5 Gap analysis — holder-voice debt, named not padded
 
-Design-hypothesis poles: 26 of 109 poles (78 of 327 reasons): xla0008 Overtime / Overtime as Opportunity (premium earnings); xla0009 Travel Time and Cost / Employer Bears Travel (paid time, paid cost); xla0009 Travel Time and Cost / Worker Bears the Commute (getting there is yours); xla0010 Pace and Breaks / Humane Pace (sustainable effort, real breaks); xla0011 Night and Shift Work / Compensated Choice (premium for nights); xla0011 Night and Shift Work / Health-First Limits (restrict unsocial hours); xla0015 Benefits and the Job / Cash Wages Only (pay me, I'll decide); xla0017 Unpaid Wages / Claim, Don't Stop (enforce through process); xla0018 Tips and Service Charges / House Pooling and Tip Credit (share across the team); xla0019 Layoffs / Swift Restructuring (cut fast, rebuild); xla0020 Pension and Old Age / Self-Directed Saving (my account, my choices); xla0023 Ownership of the Firm / Public Ownership (essential work, public hands); xla0026 Algorithmic Discipline / Platform Discretion (ratings are the market speaking); xla0027 Dependent Subcontractors / Independent Business Risk (contractors price their risk); xla0028 Voice and Grievance / Chain of Command (orderly channels); xla0030 Safety at Work / Compensated Risk (danger pay for danger work); xla0031 Unpaid Care Counts / Care Is Love, Not Labor (keep it unpriced); xla0032 Who Does the Housework / Specialization by Choice (divide by preference); xla0033 Paid Domestic Work / Household Private Arrangement (not a factory); xla0034 Care Recipient and Paid Carer / Agency Mediates (a third party holds the bargain); xla0042 Training and Skill / Employer-Paid Training (firms invest in their people); xla0042 Training and Skill / Worker Invests in Self (your career, your capital); xla0043 Migration and Labor / Protect Local Workers (jobs for those here); xla0043 Migration and Labor / Portable Status, No Tied Visas (leave a bad employer); xla0046 Passion and Pay / Love as Part of Compensation (meaning offsets pay); xla0047 Exit Restrictions / Free Exit (no noncompetes for ordinary workers).
+Design-hypothesis poles: 27 of 109 poles (81 of 327 reasons): xla0008 Overtime / Overtime as Opportunity (premium earnings); xla0009 Travel Time and Cost / Employer Bears Travel (paid time, paid cost); xla0009 Travel Time and Cost / Worker Bears the Commute (getting there is yours); xla0010 Pace and Breaks / Humane Pace (sustainable effort, real breaks); xla0011 Night and Shift Work / Compensated Choice (premium for nights); xla0011 Night and Shift Work / Health-First Limits (restrict unsocial hours); xla0015 Benefits and the Job / Cash Wages Only (pay me, I'll decide); xla0017 Unpaid Wages / Claim, Don't Stop (enforce through process); xla0018 Tips and Service Charges / House Pooling and Tip Credit (share across the team); xla0019 Layoffs / Swift Restructuring (cut fast, rebuild); xla0020 Pension and Old Age / Self-Directed Saving (my account, my choices); xla0023 Ownership of the Firm / Public Ownership (essential work, public hands); xla0026 Algorithmic Discipline / Platform Discretion (ratings are the market speaking); xla0027 Dependent Subcontractors / Independent Business Risk (contractors price their risk); xla0028 Voice and Grievance / Chain of Command (orderly channels); xla0030 Safety at Work / Compensated Risk (danger pay for danger work); xla0031 Unpaid Care Counts / Care Is Love, Not Labor (keep it unpriced); xla0032 Funding Replacement Care / Employer or Household Pays (the beneficiary pays); xla0032 Funding Replacement Care / Family Absorbs the Cost (care is a family duty); xla0033 Paid Domestic Work / Household Private Arrangement (not a factory); xla0034 Care Recipient and Paid Carer / Agency Mediates (a third party holds the bargain); xla0042 Training and Skill / Employer-Paid Training (firms invest in their people); xla0042 Training and Skill / Worker Invests in Self (your career, your capital); xla0043 Migration and Labor / Protect Local Workers (jobs for those here); xla0043 Migration and Labor / Portable Status, No Tied Visas (leave a bad employer); xla0046 Passion and Pay / Love as Part of Compensation (meaning offsets pay); xla0047 Exit Restrictions / Free Exit (no noncompetes for ordinary workers).
 
-Each such pole needs direct holder statements (actual agreements, worker/employer testimony) before acceptance, or must be accepted explicitly as a flagged hypothesis. The revision re-sourced four previously inverted/thin poles (work-as-restitution to an incarcerated author's own case; availability, noncompete-protection and human-appeal poles to named holder-side sources) and sourced the new material topics where a holder source was found; the rest of the debt stands. Positions with no archetype: a public-sector/state-as-employer archetype and a migrant-worker archetype remain absent. The street-vendor sample is one vendor, not a stand-in for all informal workers. Ten poles have no negative advocacy in any of the twelve profiles (validator lists them); opposition there is carried by reasons, not by a profile. Deliberately left out: Voca's calling/meaning/ambition/identity/location/retirement-timing/pay-transparency choices; household life as such (Oikos — only labor allocation and its externalized cost on a paid worker are mapped); party labor programs (Polis); sexual labor (Sex skin territory).
+Each such pole needs direct holder statements (actual agreements, worker/employer testimony) before acceptance, or must be accepted explicitly as a flagged hypothesis. The revision re-sourced four previously inverted/thin poles (work-as-restitution to an incarcerated author's own case; availability, noncompete-protection and human-appeal poles to named holder-side sources) and sourced the new material topics where a holder source was found; the rest of the debt stands. Positions with no archetype: a public-sector/state-as-employer archetype and a migrant-worker archetype remain absent. The street-vendor sample is one vendor, not a stand-in for all informal workers. Nine poles have no negative advocacy in any of the twelve profiles (validator lists them); opposition there is carried by reasons, not by a profile. Deliberately left out: Voca's calling/meaning/ambition/identity/location/retirement-timing/pay-transparency choices; household life as such (Oikos — only funding replacement care and lost earnings is mapped); party labor programs (Polis); sexual labor (Sex skin territory).
 
 ## §6 Sources
 

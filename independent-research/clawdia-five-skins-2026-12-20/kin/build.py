@@ -81,8 +81,10 @@ HOLDER_POLES={"chosen-is-family","fictive-is-real","solo-is-complete","dna-revea
 "sandwich-unsustainable","limits-are-care","no-contact-right","repair-restores","forgive-family","forgiveness-earned",
 "explicit-boundaries","opt-out","side-with-kin","partner-first","siblings-close","siblings-drift","never-lend","equal-inheritance"}
 
-# One retained pole statistic, exact filter, weighted percentage.
-STATS={(9,0):"57% of U.S. adults ages 18-49 without children who said they were not too or not at all likely to have children (n=770 in that group; Pew Research Center survey 29 Apr-19 May 2024) cited just not wanting children as a major reason. Weighted percentage; no exact respondent count is implied."}
+# No pole statistics: the Pew 2024 childfree figure is context only
+# (kin-research.md section 5) -- lack of desire does not measure childlessness
+# positively valued, so it does not belong in the xki0010 pole slot.
+STATS={}
 
 # Move lines: sensitive poles get non-pressuring lines; others vary by form.
 MOVE_SPECIAL={
@@ -181,9 +183,11 @@ for aid,aname,pairs,openness,about in ARCH:
     for i,t in enumerate(T):
         a,b=pairs[i]
         op=max(5,min(95,openness+((i*7)%21)-10))
+        # Tie rule (one rule, both rows): intensity is the greatest absolute
+        # value; an exact tie takes the FIRST-listed pole, signed as stored.
         adv={t[3][0]:a,t[4][0]:b}; adv["intensity"]=a if abs(a)>=abs(b) else b
         rec={k:rhe(Fraction(op,100)*v) for k,v in adv.items() if k!="intensity"}
-        rec["intensity"]=sorted(rec.values(),key=lambda x:abs(x))[-1]
+        rec["intensity"]=rec[t[3][0]] if abs(rec[t[3][0]])>=abs(rec[t[4][0]]) else rec[t[4][0]]
         ratings[f"xki{i+1:04d}"]={"advocacy":adv,"receptivity":rec}
     samples[aid]={"name":aname,"kind":"archetype","count":len(ratings),"about":about,"skin":"kincapades","stack":aname,"stackKey":aid,"date":"2026","emblem":f"emblems/{aid}.svg",
       "payload":{"app":"sexcapades","version":16,"noFlash":True,"profileName":aname,"archetype":aname,"aboutMe":about,"skin":"kincapades","ratings":ratings}}

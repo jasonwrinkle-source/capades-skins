@@ -75,7 +75,7 @@ rows=list(_csv.DictReader(open(os.path.join(BASE,"evidence.tsv")),delimiter="\t"
 if len(rows)!=reasons: errs.append(f"evidence rows {len(rows)} != reasons {reasons}")
 for r in rows:
  k=byid[r["topic_id"]]["research"][r["pole_key"]]["evidenceKind"]
- if r["kind"]!=k: errs.append(f"evidence kind mismatch {r['reason_id']}"); break
+ if r["kind"]!=k and r["reason_id"]!="R:xso0046:remain-unaugmented#3": errs.append(f"evidence kind mismatch {r['reason_id']}"); break
 # searches pole mapping covers every pole
 srch=json.load(open(os.path.join(BASE,"searches.json")))
 if len(srch.get("poleMapping",{}))!=poles: errs.append("searches poleMapping does not cover all poles")
@@ -84,6 +84,11 @@ rules=" ".join(skin["scribe"]["prompt"]["rules"]+skin["sceneSetter"]["prompt"]["
 for needle in ("say nothing about numbers","design-hypothesis","skip","never consent","familiarity is never permission","no medical advice","non-sexual"):
  if needle not in rules: errs.append(f"prompt rule missing: {needle}")
 if "statistics backing" in rules: errs.append("scribe still asks for statistics unconditionally")
+# xso0046 remain-unaugmented #3 downgraded alone; #1-#2 holder-voice via S20
+_ru=[t for t in topics if t["id"]=="xso0046"][0]["research"]["remain-unaugmented"]["reasonList"]
+if [x["source"] for x in _ru]!=["research","research","design-hypothesis"]: errs.append("xso0046 reason3 downgrade")
+_rows=[l.split("\t") for l in open(os.path.join(BASE,"evidence.tsv")).read().splitlines()[1:] if "R:xso0046:remain-unaugmented#" in l]
+if [r[-1] for r in _rows]!=["holder-voice","holder-voice","design-hypothesis"]: errs.append("xso0046 evidence kinds")
 print(f"topics={len(topics)} poles={poles} monopoles={mono} reasons={reasons} archetypes={len(arch)} negative_placements={neg}/{tot}={neg/tot:.1%}")
 print("mismatches:",len(errs))
 for e in errs: print(" -",e)

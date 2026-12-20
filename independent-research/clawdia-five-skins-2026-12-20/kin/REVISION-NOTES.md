@@ -38,3 +38,7 @@ Author revision, seeded provenance declared (guides, registry context, commissio
 ## Validation (recompute)
 `python3 build.py && python3 make_docs.py && python3 validate.py` →
 topics=48 poles=96 monopoles=0 reasons=288 pole_stats=1 archetypes=8 negative_placements=277/768 (36.1%) both_positive_profile_topics=99 privacy_advocates=kin-chosen-builder,kin-solo,kin-boundary-keeper,kin-childfree-aunt emblems_distinct=8 grounding={holder-voice-source: 165, source-informed-inference: 99, design-hypothesis: 24} mismatches=0
+
+## Targeted return vs verification #52 (2026-12-20)
+
+One tie rule both rows: intensity = greatest absolute value, exact tie takes the first-listed pole signed as stored (build.py; signed test in validate.py). The three named receptivity ties now resolve first-listed: Hearth Keeper xki0017 -10, Childfree Aunt xki0005 -7, Communal Raiser xki0018 -40. xki0010 Pew 2024 figure moved out of the pole slot to kin-research.md section 5 context (lack of desire is not childlessness positively valued); pole_stats=0, validator-enforced. Author return only; Chatterine-Research reverifies Dec 27.

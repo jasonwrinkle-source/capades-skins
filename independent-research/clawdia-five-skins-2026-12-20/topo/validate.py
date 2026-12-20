@@ -23,7 +23,7 @@ for t in topics:
         if r["reasons"]!="; ".join(x["text"] for x in r["reasonList"])+".": errs.append(t["id"]+" reasons mismatch")
         for n,x in enumerate(r["reasonList"],1):
             if x["id"]!=f"R:{t['id']}:{p['key']}#{n}": errs.append(x["id"])
-        if r["statistic"]!="No reliable statistic found.": stats+=1
+        if r["statistic"]!="No reliable statistic found.": stats+=1; errs.append(t["id"]+" populated pole statistic (figures are context only)")
 arch=[s for s in skin["samples"].values() if s["kind"]=="archetype"]
 neg=tot=ties=0; neg_int={}
 for s in skin["samples"].values():

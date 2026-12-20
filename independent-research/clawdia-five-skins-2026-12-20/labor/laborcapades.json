@@ -2813,103 +2813,103 @@
       },
       {
        "id": "xla0032",
-       "name": "Who Does the Housework",
-       "question": "How should domestic labor be divided in a household?",
+       "name": "Funding Replacement Care",
+       "question": "When care takes a worker out of paid work, who funds replacement care and the lost earnings?",
        "poles": [
         {
-         "key": "equal-sharing",
-         "label": "Equal Sharing (half and half)"
+         "key": "public-replacement-fund",
+         "label": "Public Replacement Fund (socialize the cost)"
         },
         {
-         "key": "specialization-by-choice",
-         "label": "Specialization by Choice (divide by preference)"
+         "key": "employer-household-pays",
+         "label": "Employer or Household Pays (the beneficiary pays)"
         },
         {
-         "key": "outsource-it",
-         "label": "Outsource It (pay someone else)"
+         "key": "family-absorbs-cost",
+         "label": "Family Absorbs the Cost (care is a family duty)"
         }
        ],
        "hovertip": {
-        "issue": "How should domestic labor be divided in a household?",
+        "issue": "When care takes a worker out of paid work, who funds replacement care and the lost earnings?",
         "poles": [
          {
-          "label": "Equal Sharing",
-          "text": "Partners split housework and mental load equally."
+          "label": "Public Replacement Fund",
+          "text": "Public funds pay for replacement care and replace lost earnings while a worker cares."
          },
          {
-          "label": "Specialization by Choice",
-          "text": "Each does what they prefer or do best, by agreement."
+          "label": "Employer or Household Pays",
+          "text": "The employer who keeps the worker, or the household that benefits, funds replacement care and lost earnings."
          },
          {
-          "label": "Outsource It",
-          "text": "Hire cleaning and care so household time is free."
+          "label": "Family Absorbs the Cost",
+          "text": "Families absorb replacement care and lost earnings themselves, without public or employer funding."
          }
         ]
        },
        "research": {
-        "equal-sharing": {
-         "reasons": "unequal housework is the domestic face of unequal unpaid care; the mental load of planning is work even when hands are still; equality at home is where equality anywhere is learned.",
+        "public-replacement-fund": {
+         "reasons": "unpaid care is work the whole economy stands on, so its cost should not fall on one household; public care services free carers, mostly women, to earn and rest; what is not funded is treated as free and endless, and the carer pays in lost earnings.",
          "statistic": "No reliable statistic found.",
-         "move": "Minute-counting equality that poisons a household both partners were content in.",
+         "move": "A replacement fund so rationed or slow that carers still lose the job it was meant to protect.",
          "reasonList": [
           {
-           "id": "R:xla0032:equal-sharing#1",
-           "text": "unequal housework is the domestic face of unequal unpaid care",
+           "id": "R:xla0032:public-replacement-fund#1",
+           "text": "unpaid care is work the whole economy stands on, so its cost should not fall on one household",
            "source": "holder-voice-source"
           },
           {
-           "id": "R:xla0032:equal-sharing#2",
-           "text": "the mental load of planning is work even when hands are still",
+           "id": "R:xla0032:public-replacement-fund#2",
+           "text": "public care services free carers, mostly women, to earn and rest",
            "source": "holder-voice-source"
           },
           {
-           "id": "R:xla0032:equal-sharing#3",
-           "text": "equality at home is where equality anywhere is learned",
+           "id": "R:xla0032:public-replacement-fund#3",
+           "text": "what is not funded is treated as free and endless, and the carer pays in lost earnings",
            "source": "holder-voice-source"
           }
          ]
         },
-        "specialization-by-choice": {
-         "reasons": "couples may honestly prefer different tasks and hours; counting minutes poisons a partnership with scorekeeping; paid work, health and talent differ; rigid halves ignore that.",
+        "employer-household-pays": {
+         "reasons": "the party that benefits from a carer's return should carry the cost of the absence; paid leave tied to the job keeps the worker attached to earnings and pension; a household that can pay for care should not send the bill to strangers.",
          "statistic": "No reliable statistic found.",
-         "move": "'Choice' that always lands the same partner with the unpaid load and lost earnings.",
+         "move": "Employer funding that quietly screens out workers likely to care.",
          "reasonList": [
           {
-           "id": "R:xla0032:specialization-by-choice#1",
-           "text": "couples may honestly prefer different tasks and hours",
+           "id": "R:xla0032:employer-household-pays#1",
+           "text": "the party that benefits from a carer's return should carry the cost of the absence",
            "source": "design-hypothesis"
           },
           {
-           "id": "R:xla0032:specialization-by-choice#2",
-           "text": "counting minutes poisons a partnership with scorekeeping",
+           "id": "R:xla0032:employer-household-pays#2",
+           "text": "paid leave tied to the job keeps the worker attached to earnings and pension",
            "source": "design-hypothesis"
           },
           {
-           "id": "R:xla0032:specialization-by-choice#3",
-           "text": "paid work, health and talent differ; rigid halves ignore that",
+           "id": "R:xla0032:employer-household-pays#3",
+           "text": "a household that can pay for care should not send the bill to strangers",
            "source": "design-hypothesis"
           }
          ]
         },
-        "outsource-it": {
-         "reasons": "buying time back can save a marriage and two careers; outsourcing is only clean if the paid worker gets full labor rights and a living wage; neither partner's leisure should be built on the other partner's — or a paid worker's — drudgery.",
+        "family-absorbs-cost": {
+         "reasons": "care given from love is not a service to be invoiced to the state; families, not funds, should decide how care is given and paid for; public replacement schemes bureaucratize intimacy and invite gaming.",
          "statistic": "No reliable statistic found.",
-         "move": "Outsourced housework done by a worker without rights, rest or a living wage.",
+         "move": "A carer destitute in old age after decades of absorbed lost earnings.",
          "reasonList": [
           {
-           "id": "R:xla0032:outsource-it#1",
-           "text": "buying time back can save a marriage and two careers",
-           "source": "holder-voice-source"
+           "id": "R:xla0032:family-absorbs-cost#1",
+           "text": "care given from love is not a service to be invoiced to the state",
+           "source": "design-hypothesis"
           },
           {
-           "id": "R:xla0032:outsource-it#2",
-           "text": "outsourcing is only clean if the paid worker gets full labor rights and a living wage",
-           "source": "holder-voice-source"
+           "id": "R:xla0032:family-absorbs-cost#2",
+           "text": "families, not funds, should decide how care is given and paid for",
+           "source": "design-hypothesis"
           },
           {
-           "id": "R:xla0032:outsource-it#3",
-           "text": "neither partner's leisure should be built on the other partner's — or a paid worker's — drudgery",
-           "source": "holder-voice-source"
+           "id": "R:xla0032:family-absorbs-cost#3",
+           "text": "public replacement schemes bureaucratize intimacy and invite gaming",
+           "source": "design-hypothesis"
           }
          ]
         }
@@ -4700,16 +4700,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 72,
-       "specialization-by-choice": 37,
-       "outsource-it": -82,
-       "intensity": -82
+       "public-replacement-fund": 63,
+       "employer-household-pays": -85,
+       "family-absorbs-cost": 39,
+       "intensity": -85
       },
       "receptivity": {
-       "equal-sharing": 43,
-       "specialization-by-choice": 22,
-       "outsource-it": -49,
-       "intensity": -49
+       "public-replacement-fund": 38,
+       "employer-household-pays": -51,
+       "family-absorbs-cost": 23,
+       "intensity": -51
       }
      },
      "xla0033": {
@@ -5316,16 +5316,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 36,
-       "specialization-by-choice": 8,
-       "outsource-it": 45,
-       "intensity": 45
+       "public-replacement-fund": 2,
+       "employer-household-pays": 37,
+       "family-absorbs-cost": 86,
+       "intensity": 86
       },
       "receptivity": {
-       "equal-sharing": 13,
-       "specialization-by-choice": 3,
-       "outsource-it": 16,
-       "intensity": 16
+       "public-replacement-fund": 1,
+       "employer-household-pays": 13,
+       "family-absorbs-cost": 31,
+       "intensity": 31
       }
      },
      "xla0033": {
@@ -5932,16 +5932,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 51,
-       "specialization-by-choice": 94,
-       "outsource-it": -73,
-       "intensity": 94
+       "public-replacement-fund": 73,
+       "employer-household-pays": -82,
+       "family-absorbs-cost": -87,
+       "intensity": -87
       },
       "receptivity": {
-       "equal-sharing": 32,
-       "specialization-by-choice": 59,
-       "outsource-it": -46,
-       "intensity": 59
+       "public-replacement-fund": 46,
+       "employer-household-pays": -52,
+       "family-absorbs-cost": -55,
+       "intensity": -55
       }
      },
      "xla0033": {
@@ -6548,16 +6548,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 95,
-       "specialization-by-choice": 36,
-       "outsource-it": -50,
-       "intensity": 95
+       "public-replacement-fund": 67,
+       "employer-household-pays": -37,
+       "family-absorbs-cost": 17,
+       "intensity": 67
       },
       "receptivity": {
-       "equal-sharing": 54,
-       "specialization-by-choice": 21,
-       "outsource-it": -28,
-       "intensity": 54
+       "public-replacement-fund": 38,
+       "employer-household-pays": -21,
+       "family-absorbs-cost": 10,
+       "intensity": 38
       }
      },
      "xla0033": {
@@ -7164,16 +7164,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 0,
-       "specialization-by-choice": 95,
-       "outsource-it": 57,
-       "intensity": 95
+       "public-replacement-fund": -17,
+       "employer-household-pays": -70,
+       "family-absorbs-cost": 17,
+       "intensity": -70
       },
       "receptivity": {
-       "equal-sharing": 0,
-       "specialization-by-choice": 59,
-       "outsource-it": 35,
-       "intensity": 59
+       "public-replacement-fund": -11,
+       "employer-household-pays": -43,
+       "family-absorbs-cost": 11,
+       "intensity": -43
       }
      },
      "xla0033": {
@@ -7780,16 +7780,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 74,
-       "specialization-by-choice": 72,
-       "outsource-it": -40,
-       "intensity": 74
+       "public-replacement-fund": 34,
+       "employer-household-pays": -74,
+       "family-absorbs-cost": 56,
+       "intensity": -74
       },
       "receptivity": {
-       "equal-sharing": 42,
-       "specialization-by-choice": 41,
-       "outsource-it": -23,
-       "intensity": 42
+       "public-replacement-fund": 19,
+       "employer-household-pays": -42,
+       "family-absorbs-cost": 32,
+       "intensity": -42
       }
      },
      "xla0033": {
@@ -8396,16 +8396,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": -44,
-       "specialization-by-choice": 46,
-       "outsource-it": 84,
-       "intensity": 84
+       "public-replacement-fund": -58,
+       "employer-household-pays": 95,
+       "family-absorbs-cost": 67,
+       "intensity": 95
       },
       "receptivity": {
-       "equal-sharing": -16,
-       "specialization-by-choice": 17,
-       "outsource-it": 30,
-       "intensity": 30
+       "public-replacement-fund": -21,
+       "employer-household-pays": 34,
+       "family-absorbs-cost": 24,
+       "intensity": 34
       }
      },
      "xla0033": {
@@ -9012,16 +9012,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 68,
-       "specialization-by-choice": 55,
-       "outsource-it": -47,
-       "intensity": 68
+       "public-replacement-fund": 76,
+       "employer-household-pays": -24,
+       "family-absorbs-cost": 10,
+       "intensity": 76
       },
       "receptivity": {
-       "equal-sharing": 44,
-       "specialization-by-choice": 35,
-       "outsource-it": -30,
-       "intensity": 44
+       "public-replacement-fund": 49,
+       "employer-household-pays": -15,
+       "family-absorbs-cost": 6,
+       "intensity": 49
       }
      },
      "xla0033": {
@@ -9628,16 +9628,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 70,
-       "specialization-by-choice": 71,
-       "outsource-it": -32,
-       "intensity": 71
+       "public-replacement-fund": 36,
+       "employer-household-pays": -42,
+       "family-absorbs-cost": 14,
+       "intensity": -42
       },
       "receptivity": {
-       "equal-sharing": 43,
-       "specialization-by-choice": 43,
-       "outsource-it": -20,
-       "intensity": 43
+       "public-replacement-fund": 22,
+       "employer-household-pays": -26,
+       "family-absorbs-cost": 9,
+       "intensity": -26
       }
      },
      "xla0033": {
@@ -10244,16 +10244,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 95,
-       "specialization-by-choice": 38,
-       "outsource-it": -38,
-       "intensity": 95
+       "public-replacement-fund": 68,
+       "employer-household-pays": -48,
+       "family-absorbs-cost": 37,
+       "intensity": 68
       },
       "receptivity": {
-       "equal-sharing": 56,
-       "specialization-by-choice": 22,
-       "outsource-it": -22,
-       "intensity": 56
+       "public-replacement-fund": 40,
+       "employer-household-pays": -28,
+       "family-absorbs-cost": 22,
+       "intensity": 40
       }
      },
      "xla0033": {
@@ -10860,16 +10860,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 32,
-       "specialization-by-choice": 40,
-       "outsource-it": 40,
-       "intensity": 40
+       "public-replacement-fund": 36,
+       "employer-household-pays": 30,
+       "family-absorbs-cost": 85,
+       "intensity": 85
       },
       "receptivity": {
-       "equal-sharing": 22,
-       "specialization-by-choice": 28,
-       "outsource-it": 28,
-       "intensity": 28
+       "public-replacement-fund": 25,
+       "employer-household-pays": 21,
+       "family-absorbs-cost": 60,
+       "intensity": 60
       }
      },
      "xla0033": {
@@ -11476,16 +11476,16 @@
      },
      "xla0032": {
       "advocacy": {
-       "equal-sharing": 33,
-       "specialization-by-choice": 85,
-       "outsource-it": 48,
-       "intensity": 85
+       "public-replacement-fund": -51,
+       "employer-household-pays": -64,
+       "family-absorbs-cost": 56,
+       "intensity": -64
       },
       "receptivity": {
-       "equal-sharing": 19,
-       "specialization-by-choice": 48,
-       "outsource-it": 27,
-       "intensity": 48
+       "public-replacement-fund": -29,
+       "employer-household-pays": -36,
+       "family-absorbs-cost": 32,
+       "intensity": -36
       }
      },
      "xla0033": {
