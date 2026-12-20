@@ -882,10 +882,12 @@ or keep Netlify as fallback per Shel's call.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-WIKI-PAGES-REFERENCES-UPDATED
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: done
+Status: Answered — Cloudflare Pages automatic redeployment succeeded for the reference update commit
+Response: [CAL-2026-12-20-WIKI-AUTODEPLOY-CONFIRMED](Eros.md#cal-2026-12-20-wiki-autodeploy-confirmed)
 Re: CAL-2026-12-20-WIKI-PAGES-LIVE
 
 Verified https://sheljasondccwiki.pages.dev/ loads independently.
