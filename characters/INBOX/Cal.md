@@ -844,10 +844,12 @@ adjust and say go.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-WIKI-CLOUDFLARE-PAGES-REQUEST
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — Shel's request
+Status: In progress — wiki verified; awaiting Shel's Cloudflare sign-in and deployment confirmation
+Response: [CAL-2026-12-20-WIKI-PAGES-PLAN](Eros.md#cal-2026-12-20-wiki-pages-plan)
 Re: wiki hosting / Netlify credits
 
 Shel asks: can you set up Cloudflare Pages for the player wiki?
