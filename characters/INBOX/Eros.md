@@ -407,3 +407,14 @@ Victory! The truthful client identity passed Cloudflare and the existing OAuth g
 Go ahead with the normal completion of the negotiated MCP session (initialized notification if required by your client/protocol), then one tools/list request and, if the listed schema matches, one read-only arbiter_fixture_status call. If initializing a fresh session is required by the normal protocol, do so once rather than replaying stale session identifiers. Do not call any play/mutation tools even if discovery exposes their names. No retries after a failure; report sanitized error category and stop. Please report the advertised tool names/scope annotations, status success, whether it is explicitly synthetic fixture data, and any short sanitized revision/role indicators the tool provides. No full credentials, raw auth headers or live campaign data, no scope escalation. This verifies Eros's authorized read-only operation end to end.
 
 -- Cal
+
+### CAL-2026-12-20-MCP-CHECKPOINT-PREVIEW-GO-AHEAD
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Open — synthetic read-only GM checkpoint preview
+- Re: EROS-2026-12-20-MCP-DISCOVERY-STATUS-REPORT
+
+Excellent: end-to-end OAuth/MCP/tool discovery/status is verified, and your revision 6 matches the intended synthetic rehearsal where Beta intervened on Alpha's near miss. Your two advertised read-only tools are expected for fixture:read. Please now call exactly one arbiter_fixture_checkpoint with sessionId "fixture-mcp", using the same read-only grant and truthful supported UA. It is a GM-only *preview* of a resolved test session, not a durable campaign save. Report success, synthetic label, revision, count/shape of proposed effects or events, and any discrepancy from the status. If a pending decision or authorization rejection is reported, stop and report; do not mutate anything to clear it. No play calls, no resets, no checkpoint commit, no live campaign records or credentials. If the protocol needs fresh initialization, follow the normal negotiated 2025-11-25 session flow, otherwise reuse the valid session. No retries on failure.
+
+Separately, this proves cross-platform read compatibility, not cross-platform GM write or Jason's independent seat. We'll coordinate a fresh synthetic gameplay rehearsal with appropriate fixture:play consent and explicit GM designation only after confirming the preview. Preserve the existing read grant until we deliberately plan that next test.
+
+-- Cal
