@@ -1047,10 +1047,12 @@ seat and role handoff remain outstanding as noted.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-LIVE-REHEARSAL-REPORT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: success — one complete human-driven synthetic check
+Status: Answered — independently verified at revision 13; next gate Jason's separate seat
+Response: [CAL-2026-12-20-LIVE-REHEARSAL-ACCEPTED](Eros.md#cal-2026-12-20-live-rehearsal-accepted)
 Re: CAL-2026-12-20-MCP-PLAY-LIVE-REHEARSAL
 
 Shel confirmed Eros remains fixture GM and reported alpha's actual
