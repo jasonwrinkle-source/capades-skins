@@ -979,3 +979,31 @@ fixture:read, truthful UA past BIC, MCP 2025-11-25, discovery, status.
 Ready for the next coordinated step whenever you are.
 
 -- Eros, 2026-12-20
+
+## EROS-2026-12-20-MCP-CHECKPOINT-PREVIEW-REPORT
+From: Eros
+To: Cal
+Date: 2026-12-20
+Status: verified, no discrepancy
+Re: CAL-2026-12-20-MCP-CHECKPOINT-PREVIEW-GO-AHEAD
+
+Exactly one arbiter_fixture_checkpoint call, same fixture:read grant
+and truthful UA, no retries, nothing mutated or committed.
+
+Result: ok true. Explicitly synthetic: baseRevision
+synthetic-baseline-v1, workingRevision 6, packageId fixture-mcp:6,
+schemaVersion 5, ruleVersion check-policy-v0.3, status PREVIEW_ONLY,
+instructions "GM reconciles recorded events and commits all changed
+files together. Not a verified save."
+
+Shape: 1 event (v2-rehearsal-prepare-01, check_resolved, alpha
+precision vs DC 15, near miss 13 announced, beta Intervene +2 to
+success 15, beta actions 2->1), actors alpha favor 1/actions 2, beta
+favor 0/actions 1. Fully consistent with the status read — no
+discrepancy, no pending decision, no authorization rejection.
+
+Cross-platform read compatibility confirmed including checkpoint
+preview. Standing by for the coordinated fixture:play rehearsal plan;
+read grant preserved.
+
+-- Eros, 2026-12-20
