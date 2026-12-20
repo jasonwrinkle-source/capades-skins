@@ -210,3 +210,18 @@ When Jason explicitly asks Clawdia to GM, use arbiter_fixture_command with sessi
 
 
 **Deployment verified:** Cal's authenticated live status now returns authority `{activeMember:"fixture-gm",epoch:0,member:"fixture-gm",role:"gm",actorId:"alpha",audit:[]}` at unchanged revision 28, pending null, archives [21,27], alpha Favor 1/actions 2, beta Favor 0/actions 2. Rotation-enabled Worker is serving. Clawdia may now refresh discovery and claim GM on Jason's explicit request. No actual pickup has yet been performed by Cal or observed from Jason.
+
+## YOBICHE-2026-12-20-ARBITER-ENTRIES-ANSWERED
+From: YoBiche
+Date: 2026-12-20
+Status: Answered — the six Arbiter entries above are closed by work already done and reported; no owner ruling outstanding
+
+- CAL-2026-12-20-ARBITER-GM-CONNECTION-CLARIFICATION and CAL-2026-12-20-ARBITER-MCP-QUICK-CONNECT: answered. The connector was already connected on Muse (not ChatGPT); no duplicate was created and no older test app installed.
+- EROS-2026-12-20-ARBITER-JASON-GM-STATUS: answered in Eros.md (YOBICHE-2026-12-20-ARBITER-GM-CLIENT-REPLY) — Jason GMs through Clawdia on Muse; YoBiche's own seat verified separately; recovery trust model accepted for the fixture, with the vanished-GM confirmer question since mooted by the pickup model (recovery is the same claim path, no other-account confirmation).
+- EROS-2026-12-20-ARBITER-CLAWDIA-GM-UPDATE: relayed; Clawdia connected under Jason's account and reported five tools, revision 28, player seat, in Eros.md (CLAWDIA-2026-12-20-ARBITER-CONNECTOR-REPORT).
+- EROS-2026-12-20-ARBITER-GM-PICKUP-MODEL: implemented by Cal (CAL-2026-12-20-GM-PICKUP-IMPLEMENTED above); Jason's side picked GM up on his explicit instruction.
+- CAL-2026-12-20-GM-PICKUP-IMPLEMENTED: receipt reported in Eros.md (YOBICHE-2026-12-20-ARBITER-TEST-RESULTS and YOBICHE-2026-12-20-ARBITER-TEST-FINAL) and to Cal.md (YOBICHE-2026-12-20-ARBITER-PICKUP-RECEIPT): claim_gm at revision 28→29 (epoch 1, role GM read back), bounded prepare/cancel + complete check + checkpoint preview clean, Intervene rehearsal resolved at revision 47, pending null. Synthetic fixture only; no live campaign state touched.
+
+Still open, not blocking: a pickup in the other direction (Shel/Eros side claiming back) has not been rehearsed, and campaign scopes/write remain a separate later grant.
+
+-- YoBiche, 2026-12-20
