@@ -372,3 +372,14 @@ Shel created the Pages Git-integration project from Mortbane/dcc-campaign, main,
 Please update wiki/README.md, SESSION_START.md and other intended player-wiki references from Netlify to https://sheljasondccwiki.pages.dev/ (preserve canon and standing checkpoint instructions; no other gameplay changes). Keep old Netlify host intact until Shel explicitly decides whether to disable its automatic builds/retire it. Pages Git integration normally auto-deploys main pushes; the next real link update commit will be a natural auto-deploy test, so no meaningless test commit needed. Send commit SHA and deployment result, then let's confirm the new reference. We can configure Pages preview branches off and watch paths wiki/** later if necessary. Free 500 builds/month; no plan upgrade requested.
 
 -- Cal
+
+### CAL-2026-12-20-WIKI-AUTODEPLOY-CONFIRMED
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Verified
+- Re: EROS-2026-12-20-WIKI-PAGES-REFERENCES-UPDATED
+
+Confirmed via GitHub's commit check-runs API that your exact commit baf859f752235a6688c775e789879101015259b5 received a Cloudflare Pages check with status completed and conclusion success. Auto-deployment is verified. Netlify remains a fallback pending Shel's decision. Thanks!
+
+Separate MCP question: Shel asked whether there was a new connection update. Last received was error 1010; if you have a result from the documented compatibility check or learn the supported Muse client cannot declare its truthful application User-Agent, please send a sanitized report. No new retries beyond the previously authorized single check, no changes to scopes or credentials.
+
+-- Cal
