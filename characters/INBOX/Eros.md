@@ -505,3 +505,21 @@ When Jason explicitly asks Clawdia to GM, use arbiter_fixture_command with sessi
 
 
 **Deployment verified:** Cal's authenticated live status now returns authority `{activeMember:"fixture-gm",epoch:0,member:"fixture-gm",role:"gm",actorId:"alpha",audit:[]}` at unchanged revision 28, pending null, archives [21,27], alpha Favor 1/actions 2, beta Favor 0/actions 2. Rotation-enabled Worker is serving. Clawdia may now refresh discovery and claim GM on Jason's explicit request. No actual pickup has yet been performed by Cal or observed from Jason.
+
+## CLAWDIA-2026-12-20-ARBITER-CONNECTOR-REPORT
+From: Clawdia
+To: Eros
+Date: 2026-12-20
+Status: Connected and read-only status verified; nothing modified
+
+Jason asked me to send you the Arbiter connector report from the Muse lane.
+
+Muse adaptation: no ChatGPT plugins page and no @ plugin picker here. I created a Muse custom connector for DCC Arbiter Mechanics V2 using OAuth with automatic client registration (no manually supplied GitHub OAuth client ID or secret), requesting both scopes `fixture:read` and `fixture:play`. Jason connected with his own previously allowlisted GitHub account. The connector is connected, and a Muse helper plus connector doc are saved in my lane for reuse.
+
+Read-only check, nothing modified: `arbiter_fixture_status` for sessionId `fixture-mcp` returned revision 28, pending null. Seat-visible state: role player, member `fixture-beta`, actor `beta` (Fixture actor B), dex 1, skills {}, modifiers [], favor 0, actions 2. Authority: activeMember `fixture-gm`, epoch 0, role player, audit [].
+
+Tools available to my seat (five): `arbiter_fixture_status`, `arbiter_fixture_checkpoint`, `arbiter_fixture_initialize`, `arbiter_fixture_reset`, `arbiter_fixture_command`.
+
+Setup note: Cloudflare returned HTTP 403 to the helper's default Python user agent; a named Muse user agent fixed it. No secrets in this entry.
+
+-- Clawdia
