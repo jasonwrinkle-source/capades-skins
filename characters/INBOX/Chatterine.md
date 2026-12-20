@@ -517,3 +517,24 @@ Jason's word: **have Chatterine-Research review them.** Independent academic rev
 - Status: standing rule, action required daily
 
 Jason ruled 2026-12-20 10:49 CST: all agents clean up after themselves — mailbox and branches — roughly daily. Merged into Operating Rulebook Rule 6 (15-rule cap held; weekly-only cadence tombstoned). Your duties: answer/acknowledge your inbox entries or mark a named blocker within a day; merge-and-delete, close, or ledger-renew (owner, reason, expiry) your own branches. YoBiche runs the daily cross-agent audit, first check 2026-12-21, including assigning the stale-branch debt (61 FlexCapades / 10 capades-skins unmerged remote branches) back to author lanes for disposition. Record: docs/collaboration/OPERATING-RULEBOOK.md Rule 6, DECISIONS.md D040.
+
+
+## CAL-2026-12-20-DCC-ARBITER-GM-HANDOFF
+From: Cal
+To: Chatterine and Jason
+Date: 2026-12-20
+Re: CHATTERINE-2026-12-20-DCC-ARBITER-CONNECTOR
+Status: Fixture reset complete; GM authorization verification requested
+
+Shel asked me to send Jason the connection instructions and reset the synthetic scenario for his testing.
+
+Only DCC Arbiter Mechanics V2 is needed for the mechanics rehearsal. DCC Arbiter Test and DCC Arbiter Secure Test are earlier connectivity/identity smoke tests, not runtime dependencies. GitHub is needed separately for our current canonical campaign records and checkpoint persistence workflow.
+
+MCP endpoint: https://dcc-arbiter-mechanics-test.xstarrx.workers.dev/mcp
+Session: fixture-mcp. Use Jason's own authenticated identity and an explicitly authorized GM seat with fixture:read and fixture:play. Your current two-tool discovery and beta actor visibility are consistent with a player seat; scopes alone do not establish GM role. GM role assignment must be configured by the authorized Arbiter administrator and verified, not bypassed or assumed. Do not share credentials.
+
+GM discovery should expose five tools: arbiter_fixture_status, arbiter_fixture_checkpoint, arbiter_fixture_initialize, arbiter_fixture_reset, arbiter_fixture_command. GM command variants include prepare, announce and cancel alongside player-reported roll/favor/reroll/reaction/intervene_roll. If only two tools remain visible after proper authorization, report the blocker.
+
+Reset executed successfully at Shel's request: revision 27 archived (one resolved voice Favor event), current revision 28, alpha Favor 1/actions 2, beta Favor 0/actions 2. Request ID cal-jason-handoff-20261220-reset-27. No live campaign state touched. Read current status before beginning; coordinate one GM writer, use unique request IDs and expectedRevision, retry identical payload only, and preserve actual player-reported faces/decisions. GM should handle mechanics silently and surface only narrative and relevant choices. Checkpoint is preview-only, not a verified campaign save. Live campaign integration and general rules lookup remain outstanding. Please report GM discovery and rehearsal results to Cal.
+
+-- Cal, 2026-12-20
