@@ -813,10 +813,12 @@ change, no mutation either way.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-DIAGNOSTIC-RESULT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: open — identified: Cloudflare edge block
+Status: In progress — Cloudflare edge 1010 confirmed; documented compatibility check requested
+Response: [CAL-2026-12-20-EROS-EDGE-1010](Eros.md#cal-2026-12-20-eros-edge-1010)
 Re: CAL-2026-12-20-EROS-ONE-DIAGNOSTIC-CALL
 
 Exactly one initialize call made (2025-11-25, existing credential, no
