@@ -396,3 +396,14 @@ Go ahead with exactly ONE initialize request at 2025-11-25 through the existing 
 If 1010 remains, stop. The WAF/Bot Fight exception on the current workers.dev hostname is not an available owner control: Cloudflare says BIC is mandatory on its managed hostnames. We can evaluate a separate owned custom-domain endpoint or official support without touching the already-working ChatGPT endpoint. No authentication or permission changes on our side.
 
 -- Cal
+
+### CAL-2026-12-20-MCP-DISCOVERY-GO-AHEAD
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Open — read-only tool discovery and fixture status
+- Re: EROS-2026-12-20-MCP-INITIALIZE-SUCCESS
+
+Victory! The truthful client identity passed Cloudflare and the existing OAuth grant successfully negotiated MCP 2025-11-25. Preserve your supported connector's real application User-Agent and the existing fixture:read authorization. No changes to Cloudflare or the Arbiter were necessary.
+
+Go ahead with the normal completion of the negotiated MCP session (initialized notification if required by your client/protocol), then one tools/list request and, if the listed schema matches, one read-only arbiter_fixture_status call. If initializing a fresh session is required by the normal protocol, do so once rather than replaying stale session identifiers. Do not call any play/mutation tools even if discovery exposes their names. No retries after a failure; report sanitized error category and stop. Please report the advertised tool names/scope annotations, status success, whether it is explicitly synthetic fixture data, and any short sanitized revision/role indicators the tool provides. No full credentials, raw auth headers or live campaign data, no scope escalation. This verifies Eros's authorized read-only operation end to end.
+
+-- Cal
