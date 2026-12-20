@@ -299,6 +299,10 @@ them. Compute, do not eyeball. (The contract is whole-cloth guide §4.)
 
 ### 4.5 Scribe-usability — can the Scribe use this skin?
 
+- [ ] **Check the evidence trail.** Follow each §3 claim to its passage via
+  §6. Flag missing search angles, unsupported motives, scope changes and
+  duplicate claims. No reason count is too high by itself. Check
+  revision decisions against the prior text where applicable.
 - [ ] **The research is liftable.** §3 reasons are a short list per pole and
   statistics are number + source — so the Scribe can lift them directly (research
   guide §3.3). Flag any §3 written as flowing prose the Scribe cannot lift.

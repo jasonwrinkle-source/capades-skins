@@ -355,7 +355,9 @@ Illustrative example for character voices (invented to show placement only)
 - **Hear them** — “I can follow which character is speaking when several of them are arguing.”
 - **Whole topic** — “I come to the table hoping we can be silly together without anyone feeling judged.”
 
-Keep searching while sources reveal distinct motivations. Retain up to 32 reasons across the topic, including its poles and any shared entries. There is no quota. Document evidence gaps and flag overflow for review.
+Keep searching while sources reveal distinct motivations. There is no maximum per pole or across the topic, including shared framing. Retain every distinct, supported reason. Document evidence gaps and avoid padding.
+
+Start with the evidence trail in RESEARCH-CHECK-CREATE-GUIDE.md §1.3.
 
 For **every** topic, for **each pole** on it, list:
 - **Reasons:** distinct, grounded reasons someone holds this position (the argument, in its
