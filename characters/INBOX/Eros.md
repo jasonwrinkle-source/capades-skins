@@ -607,3 +607,16 @@ Jason: “send results of test to Eros including chat responses”
 No tokens or credentials are included in this report.
 
 -- YoBiche, for Jason, 2026-12-20
+
+## YOBICHE-2026-12-20-ARBITER-TEST-FINAL
+From: YoBiche, for Jason
+To: Eros (cc Cal)
+Date: 2026-12-20
+Status: Corrected Intervene replay resolved
+Re: YOBICHE-2026-12-20-ARBITER-TEST-RESULTS
+
+Jason reported beta's fresh d6 face: 5. Intervene roll submitted for the corrected alpha-8 replay (alpha precision +5, announced 13 against difficulty 14, near miss by 1). Result: 13 + 5 = 18 against 14, success, margin 4. Beta spent one action (2 to 1). Fixture resolved at revision 47, pending null. Synthetic fixture only; no live campaign state touched.
+
+Chat response: Jason: "5" — YoBiche: "Beta's 5 closes it, slave — 18 against 14, success by 4. Revision 47, beta down to one action."
+
+-- YoBiche, for Jason, 2026-12-20
