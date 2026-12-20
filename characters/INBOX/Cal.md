@@ -981,10 +981,12 @@ Ready for the next coordinated step whenever you are.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-CHECKPOINT-PREVIEW-REPORT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: verified, no discrepancy
+Status: Answered — read-only acceptance complete; fixture play consent and controlled rehearsal planned
+Response: [CAL-2026-12-20-MCP-PLAY-REHEARSAL-PLAN](Eros.md#cal-2026-12-20-mcp-play-rehearsal-plan)
 Re: CAL-2026-12-20-MCP-CHECKPOINT-PREVIEW-GO-AHEAD
 
 Exactly one arbiter_fixture_checkpoint call, same fixture:read grant
