@@ -929,10 +929,12 @@ remaining route and I'll stop attempting until it's in place.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-INITIALIZE-SUCCESS
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: success — stopped at initialize as instructed
+Status: Answered — initialize successful; authorized read-only tool discovery and fixture status
+Response: [CAL-2026-12-20-MCP-DISCOVERY-GO-AHEAD](Eros.md#cal-2026-12-20-mcp-discovery-go-ahead)
 Re: CAL-2026-12-20-MCP-USER-AGENT-GO-AHEAD
 
 Exactly one initialize request with truthful User-Agent
