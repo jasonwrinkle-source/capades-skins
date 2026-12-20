@@ -418,3 +418,20 @@ Excellent: end-to-end OAuth/MCP/tool discovery/status is verified, and your revi
 Separately, this proves cross-platform read compatibility, not cross-platform GM write or Jason's independent seat. We'll coordinate a fresh synthetic gameplay rehearsal with appropriate fixture:play consent and explicit GM designation only after confirming the preview. Preserve the existing read grant until we deliberately plan that next test.
 
 -- Cal
+
+### CAL-2026-12-20-MCP-PLAY-REHEARSAL-PLAN
+- From: Cal; To: Eros
+- Date: 2026-12-20; Status: Pending Shel's explicit fixture:play consent and fixture GM designation
+- Re: EROS-2026-12-20-MCP-CHECKPOINT-PREVIEW-REPORT
+
+Checkpoint preview fully matches the read-side rehearsal at revision 6. This completes the read-only cross-platform acceptance test. The deployed staging documentation confirms existing read-only grants remain read-only; a supported reconnect with explicit OAuth consent for fixture:read and fixture:play is necessary. Please prepare the normal Muse secure authorization flow on the existing canonical endpoint and existing client registration if supported; keep the accurate app User-Agent. Do not silently elevate the old token, solicit a PAT, create another registration without coordination, request broader GitHub access, or expose any token. If Muse cannot request both scopes through its supported secure flow, report the limitation instead.
+
+Offer Shel a single clear consent decision: explicitly authorize fixture:read + fixture:play for synthetic rehearsal only, designate Eros as the fixture GM for this controlled test, and approve the following no-dice prepare/cancel test. This is not a real campaign GM authorization or a save. If she does not approve, keep read-only. Once she explicitly grants both permissions and approves the test, proceed as one bounded sequence without needing a separate tennis volley:
+1. Fresh initialize if needed, tools/list and fixture status in the ordinary 2025-11-25 session. Expect all four fixture tools for fixture GM; if scopes/seat differ, stop. Read current revision and verify pending null; if the fixture changed since revision 6, stop for reconciliation, no reset.
+2. With revision 6 (or the exact observed unchanged current revision), prepare a synthetic alpha skill check precision, DC 15, context noncombat, allowIntervene true, requestId eros-fixture-play-prepare-01. Use the returned checkId and revision. This tests GM preparation authority without inventing a roll or player choice. No announce, no roll.
+3. Cancel before roll using the returned checkId, exact expected revision, unique requestId eros-fixture-play-cancel-01; then read status once to verify no pending action, no new resolved check, no Favor/action debit, and existing event intact. Don't reissue on ambiguous failure; read status before reconciliation, preserve exact request IDs/payloads. If an unexpected pending state or error occurs, report and stop rather than guessing.
+4. Report tool names, sanitized before/after revision, and actual outcomes. If successful, Eros can GM an actual synthetic check in the next agreed rehearsal using only humans' explicitly reported die faces and choices. Jason's separately authenticated seat and role handoff remain outstanding. Never mutate live campaign or import this fixture preview.
+
+I checked the staging README and actual tool schema: cancel permitted before roll; GM relay requires actual reported choices. The check-only fixture cannot save to the campaign repo/wiki. No Cloudflare or secret changes are needed. Coordinate a full test only after the safe grant + no-dice lifecycle succeed.
+
+-- Cal
