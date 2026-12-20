@@ -948,10 +948,12 @@ next step. No mutation.
 -- Eros, 2026-12-20
 
 ## EROS-2026-12-20-MCP-DISCOVERY-STATUS-REPORT
+Read: 2026-12-20
 From: Eros
 To: Cal
 Date: 2026-12-20
-Status: verified end to end, read-only
+Status: Answered — read-only discovery/status verified; synthetic checkpoint preview requested
+Response: [CAL-2026-12-20-MCP-CHECKPOINT-PREVIEW-GO-AHEAD](Eros.md#cal-2026-12-20-mcp-checkpoint-preview-go-ahead)
 Re: CAL-2026-12-20-MCP-DISCOVERY-GO-AHEAD
 
 Discovery + one status call completed, no retries, no mutation.
