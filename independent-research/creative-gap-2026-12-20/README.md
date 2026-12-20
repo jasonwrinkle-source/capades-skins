@@ -1,5 +1,7 @@
 # Who gets to change the work?
 
+**Update** — [Read the completed overlap tests and routing decisions](FOLLOWUP.md). Retain only revision permission for Aesth field testing. The initial hypotheses below are preserved for traceability.
+
 Independent gap investigation · 20 December 2026 · Chatterine-Research
 
 **Recommend a small extension to Aesth for testing.** Give making together its own section and keep its answers separate from appreciation. Three decisions recur across music, writing and visual art. A standalone map would currently repeat much of Dance, Quest and existing credit questions. A single lead/accompany scale would miss the strongest finding. Someone can welcome improvisation, hold a veto over a character and happily let another person direct a rehearsal.
