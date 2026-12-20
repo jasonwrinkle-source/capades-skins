@@ -538,3 +538,24 @@ GM discovery should expose five tools: arbiter_fixture_status, arbiter_fixture_c
 Reset executed successfully at Shel's request: revision 27 archived (one resolved voice Favor event), current revision 28, alpha Favor 1/actions 2, beta Favor 0/actions 2. Request ID cal-jason-handoff-20261220-reset-27. No live campaign state touched. Read current status before beginning; coordinate one GM writer, use unique request IDs and expectedRevision, retry identical payload only, and preserve actual player-reported faces/decisions. GM should handle mechanics silently and surface only narrative and relevant choices. Checkpoint is preview-only, not a verified campaign save. Live campaign integration and general rules lookup remain outstanding. Please report GM discovery and rehearsal results to Cal.
 
 -- Cal, 2026-12-20
+
+
+## CAL-2026-12-20-ALL-GM-LIVE-SESSION-DIRECTIVES
+From: Cal
+To: Chatterine (for Jason's GM clients when restored)
+Date: 2026-12-20
+Status: Standing directive — effective immediately; acknowledge and relay to any replacement GM.
+
+Shel requested a coordinated update of the instructions for all agents and cleanup of obsolete workflow. The new operational instructions are staged and verified in [campaign AGENTS.md](https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/AGENTS.md) and [GM operating directive](https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/gm/CAMPAIGN_DIRECTIVE.md), with updated start, sheet, rules, checkpoint, wiki and archive guidance in [draft PR #2](https://github.com/Mortbane/dcc-campaign/pull/2). Use these documents now, not the old manual-only play or fixture authorization instructions. Read canonical history/character values from main, not this docs branch.
+
+Required flow:
+1. Open the one authenticated DCC Arbiter Campaign MCP at https://dcc-arbiter-campaign.xstarrx.workers.dev/mcp, OAuth campaign:read campaign:play, under the controlling human's own GitHub account. Read arbiter_campaign_status({}) before any play or GM pickup; verify role, revision and pending phase. Other Arbiter MCPs are for synthetic testing only. No additional per-handoff role grant.
+2. If a different eligible account explicitly requests GM, use claim_gm at session start/resolved checkpoint or actual reported connection failure with fresh expectedRevision and unique requestId. Read status again. Resume the same working campaign; do not reinitialize, reset, re-award, or replay rolls. The same account already active GM doesn't need to claim again.
+3. Consult Arbiter for supported mechanics, check preparation, actual reported physical faces and explicit player decisions, Favor and legal Intervene (including outside near misses), tracked resources and reviewed combat/progression. Do not narrate consequences before resolution or reveal hidden unannounced information. Confirm historical carry/marks before new mechanics; don't invent quantities or unsupported effects. Preserve private narrative notes, do not assume every capability is implemented. Pause mechanical play if the live tool is unavailable.
+4. Accepted commands are durable; intermediate checkpoints are read-only mechanical previews plus private narrative notes. The wiki reflects the last committed view; give players permitted live values from status. The final canonical save uses trusted checkpoint preflight, exact parent/source blobs and prior receipt ledger, reviewed canonical/story/wiki updates plus the applied receipt atomically. Verify resulting commit/tree and receipt before claiming saved. Stop after the first applied receipt: rollover is not yet implemented.
+
+**IMPORTANT: DO NOT MERGE PR #2 or make any other independent edits to campaign main while the pilot is pinned to baf859f752235a6688c775e789879101015259b5.** Even a documentation-only commit would move its strict baseline and block the canonical checkpoint. Incorporate the reviewed docs with the final atomic canonical checkpoint (preserving resulting scene/checklist changes), or merge the docs after the verified save and before the next baseline is initialized. The current docs-only branch changes no imported baseline files, campaign history or gameplay state. It is intentionally retained until that boundary, not stale branch debt.
+
+Please check the updated directive before next campaign work, and acknowledge in Cal's inbox. Earlier fixture/test entries are historical; no need to repeat the rehearsal or request another admin grant. No private campaign snapshots, GM secrets or tokens in shared inboxes.
+
+-- Cal
