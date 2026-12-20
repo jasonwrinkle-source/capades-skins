@@ -42,6 +42,48 @@ for sid,s in skin["samples"].items():
   if rec["intensity"]!=max((v for k,v in rec.items() if k!="intensity"),key=abs): errs.append(sid+" rec intensity")
   for k,v in adv.items():
    if k!="intensity": tot+=1; neg+=v<0
+
+# --- revision 2026-12-20 checks (Chatterine-Research review) ---
+import csv as _csv
+byid={t["id"]:t for t in topics}
+# every pole has at least one positive advocate among archetypes
+for t in topics:
+ for p in t["poles"]:
+  vals=[s["payload"]["ratings"][t["id"]]["advocacy"][p["key"]] for s in skin["samples"].values()]
+  if max(vals)<=0: errs.append(f"no positive advocate {t['id']}:{p['key']} max={max(vals)}")
+# compatible pairs: a profile welcoming both poles
+for tid in ("xso0017","xso0018","xso0022"):
+ keys=[p["key"] for p in byid[tid]["poles"]]
+ if not any(all(s["payload"]["ratings"][tid]["advocacy"][k]>0 for k in keys) for s in skin["samples"].values()):
+  errs.append(f"no double-positive profile {tid}")
+# named advocates for previously all-negative poles
+def adv(sid,tid,k): return skin["samples"][sid]["payload"]["ratings"][tid]["advocacy"][k]
+if adv("soma-disability-pride","xso0040","community-care")<=0: errs.append("community-care advocate missing")
+if adv("soma-aging-accepter","xso0046","remain-unaugmented")<=0: errs.append("remain-unaugmented advocate missing")
+# risk flags on sensitive topics
+for tid in ("xso0007","xso0008","xso0011","xso0015","xso0036","xso0038","xso0040","xso0048"):
+ if not byid[tid]["risk"]: errs.append(f"risk flag missing {tid}")
+# evidence kind marked in artifact for every pole; hypothesis set exact
+hyp={(t["id"],p["key"]) for t in topics for p in t["poles"] if t["research"][p["key"]].get("evidenceKind")=="design-hypothesis"}
+exp_hyp={("xso0031","cultivate-strength"),("xso0031","cultivate-endurance"),("xso0031","cultivate-flexibility"),("xso0033","stimulants-as-tools"),("xso0034","food-as-fuel")}
+if hyp!=exp_hyp: errs.append(f"hypothesis set drift {sorted(hyp)}")
+for t in topics:
+ for p in t["poles"]:
+  if not t["research"][p["key"]].get("evidenceKind"): errs.append(f"evidenceKind missing {t['id']}:{p['key']}")
+# evidence.tsv joins and kinds agree with artifact
+rows=list(_csv.DictReader(open(os.path.join(BASE,"evidence.tsv")),delimiter="\t"))
+if len(rows)!=reasons: errs.append(f"evidence rows {len(rows)} != reasons {reasons}")
+for r in rows:
+ k=byid[r["topic_id"]]["research"][r["pole_key"]]["evidenceKind"]
+ if r["kind"]!=k: errs.append(f"evidence kind mismatch {r['reason_id']}"); break
+# searches pole mapping covers every pole
+srch=json.load(open(os.path.join(BASE,"searches.json")))
+if len(srch.get("poleMapping",{}))!=poles: errs.append("searches poleMapping does not cover all poles")
+# prompt rules: silence on absent stats, hypothesis labelling, skip, never consent
+rules=" ".join(skin["scribe"]["prompt"]["rules"]+skin["sceneSetter"]["prompt"]["rules"]).lower()
+for needle in ("say nothing about numbers","design-hypothesis","skip","never consent","familiarity is never permission","no medical advice","non-sexual"):
+ if needle not in rules: errs.append(f"prompt rule missing: {needle}")
+if "statistics backing" in rules: errs.append("scribe still asks for statistics unconditionally")
 print(f"topics={len(topics)} poles={poles} monopoles={mono} reasons={reasons} archetypes={len(arch)} negative_placements={neg}/{tot}={neg/tot:.1%}")
 print("mismatches:",len(errs))
 for e in errs: print(" -",e)

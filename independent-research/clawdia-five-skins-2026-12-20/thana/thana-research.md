@@ -5,7 +5,7 @@ Death, mortality and grief as adults hold them in conversation: facing finitude,
 Meter: **conviction** — strength with which a stance is held/welcomed in discussion. Advocacy positive = for, negative = against; missing = no position, never neutral.
 A position counts if real holders defend it (counter-poles included); bare negation is not poled. Stance of skin: plural, steelmanning, no good-death orthodoxy.
 **Safety/scope (encoded in artifact about + templates):** Adult scope (18+), fictional and consent-based conversation only. Stop or skip any topic at any time, no explanation owed; a current instruction overrides any stored rating. Ratings record conviction in conversation; receptivity is never permission, never consent to any act, technique, care decision or disclosure, and never authorises anyone to act on them. This skin contains no crisis or self-harm instructions or methods and no topic rating a desire to die; advance-care topics rate values only, not instructions. Crisis handoff owner: the host safety handler (the named human host role for the session) — if a participant is in crisis, stop the map and hand off to the host safety handler immediately; the skin, Scribe and Setter never handle crisis themselves.
-Seeded provenance: author was given registry context, guide examples, rulings and overlap names before building; not clean-room. Declared per 2026-12-20 ruling; independent review required.
+Seeded provenance: author was given registry context, guide examples, rulings and overlap names before building; not clean-room. Declared per 2026-12-20 ruling; independent review required. Evidence labels: every reason is a design hypothesis (JSON source 'hypothesis', evidence status 'design-hypothesis'); a named thematic source is background only and no passage-level holder testimony has been checked. Former ambiguous evidence labels are retired.
 
 ## §2 Topic rationale
 ### §3.1 Remembering Death (Facing Mortality)
@@ -29,7 +29,7 @@ Should grief be shown openly or kept private? Poles: Open Grief (let it be seen)
 ### §3.10 Continuing Bonds (Grieving)
 Should the bond with the dead continue, or be let go? Poles: Continuing Bonds (love changes form); Letting Go (release the bond). Source pointer: thana-research.md §3.10.
 ### §3.11 Stages or Oscillation (Grieving)
-Does grief move in stages, tasks, or waves back and forth? Poles: Stages (a path through); Tasks (work to do); Oscillation (waves and rests). Source pointer: thana-research.md §3.11.
+Which account, if any, should guide how grief is met: stages, tasks, or oscillation? Rating a guide is not requiring a mourner to follow it. Poles: Stages (a path through); Tasks (work to do); Oscillation (waves and rests). Source pointer: thana-research.md §3.11.
 ### §3.12 Time and Grief (Grieving)
 Should grief ease with time, or is there no timetable? Poles: Time Heals (it does ease); No Timetable (do not rush me). Source pointer: thana-research.md §3.12.
 ### §3.13 Anticipatory Grief (Grieving)
@@ -90,8 +90,10 @@ Are ancestors present guides, honoured memory, or gone? Poles: Ancestors Present
 Mark death anniversaries and birthdays of the dead, or let dates pass? Poles: Mark the Dates; Let Dates Pass Quietly. Source pointer: thana-research.md §3.40.
 ### §3.41 Eulogy Truth (Memory and Legacy)
 Should eulogies tell the whole truth, or only the good? Poles: Truthful Eulogy; Kind Eulogy Only. Source pointer: thana-research.md §3.41.
-### §3.42 Afterlife Hopes (Wider Losses)
-What, if anything, follows death? Poles: Heaven and Reunion; Reincarnation (return again); Spirit or Energy Continues; Ancestral Presence; Annihilation (this life is all); Unknowable (hold it lightly). Source pointer: thana-research.md §3.42.
+### §3.42 Afterlife Belief (Wider Losses)
+What, if anything, do you believe follows death, or do you hold that it is unknowable? Belief only; hope is rated separately (xtn0049). Poles: Heaven (believed); Reincarnation (believed); Spirit or Energy Continues (believed); Ancestral Presence (believed); Annihilation (believed); Unknowable (epistemic stance). Source pointer: thana-research.md §3.42.
+### §3.49 Afterlife Hope (Wider Losses)
+What, if anything, do you hope follows death, apart from what you believe? Hope only; belief is rated separately (xtn0042). Poles: Hope for Reunion; Hope for Continuation; Hope for Rest; Hope Ancestors Stay Near; No Afterlife Hope; Hope Without Belief. Source pointer: thana-research.md §3.49.
 ### §3.43 Ecological Grief (Wider Losses)
 Is grief for species, land and climate real grief, or metaphor? Poles: Ecological Grief Is Real; Grief Is for Persons. Source pointer: thana-research.md §3.43.
 ### §3.44 Collective Mourning (Wider Losses)
@@ -108,730 +110,794 @@ Should we pursue cryonics or digital copies to cheat death, or refuse? Poles: Pu
 ## §3 Reasons and statistics
 ### §3.1 Remembering Death
 - **Memento Mori (remember you will die)**
-  - knowing time is finite tells me what today is for [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - a chosen, bounded reminder is different from intrusive dread [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - pretending I will not die lets trivia run my life [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - knowing time is finite tells me what today is for [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - a chosen, bounded reminder is different from intrusive dread [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - pretending I will not die lets trivia run my life [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: evidence that reminders reliably worsen rather than focus the people who choose them
 - **Death Avoidance (look away and live)**
-  - dwelling on death steals the life it claims to sharpen [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - I do not need a skull on the desk to love people well [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - some truths are carried better unspoken than rehearsed [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - dwelling on death steals the life it claims to sharpen [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - I do not need a skull on the desk to love people well [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - some truths are carried better unspoken than rehearsed [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: a reminder practice that left me calmer and kinder, not merely braver in theory
 ### §3.2 Death Positivity
 - **Death Positive (break the silence)**
-  - hiding death behind closed doors harms families more than plain talk [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - saying died instead of passed lets people plan and grieve honestly [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - families who wish to care for their own dead should be allowed to [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - hiding death behind closed doors harms families more than plain talk [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - saying died instead of passed lets people plan and grieve honestly [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - families who wish to care for their own dead should be allowed to [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: proof open talk mainly shames the devastated rather than supporting them
 - **Refusal (positivity is the wrong word)**
-  - positivity can shame people who are simply devastated [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - death was never hidden in my community, so the movement speaks past us [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - a branded good death can become another thing sold to the grieving [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - positivity can shame people who are simply devastated [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - death was never hidden in my community, so the movement speaks past us [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - a branded good death can become another thing sold to the grieving [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: death talk that made room for refusal, anger and silence without correcting them
 ### §3.3 Fear of Death
 - **Fear as Teacher**
-  - fear marks what I love and what I have not finished [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - terror honestly faced can become urgency rather than paralysis [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - heroism and art grow from refusing annihilation quietly [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - fear marks what I love and what I have not finished [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - terror honestly faced can become urgency rather than paralysis [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - heroism and art grow from refusing annihilation quietly [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: fear that only narrowed my life with nothing learned
 - **Fear as Enemy to Quiet**
-  - death anxiety arrives unbidden at 3 a.m. and deserves relief, not reverence [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - a racing heart is not wisdom [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - treatment and comfort are not denial [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - death anxiety arrives unbidden at 3 a.m. and deserves relief, not reverence [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - a racing heart is not wisdom [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - treatment and comfort are not denial [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - fear that will not quieten is suffering to relieve, not a lesson to obey [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: a way of facing fear that reliably loosened its grip
 - **Fear as Background Noise**
-  - most days death is simply not the question [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - ordinary life is not a failure of depth [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - I can know I will die without organising around it [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - most days death is simply not the question [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - ordinary life is not a failure of depth [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - I can know I will die without organising around it [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: a loss that made the background impossible to keep
 ### §3.4 A Good Death
 - **Planned and Known**
-  - knowing my options lets me make plans while I can [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - a death I have shaped is less frightening to those I leave [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - honest costs and choices are a form of care [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - knowing my options lets me make plans while I can [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a death I have shaped is less frightening to those I leave [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - honest costs and choices are a form of care [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: plans that became a burden my family had to perform
 - **Surrounded by Loved Ones**
-  - a good death is witnessed by the people who made the life [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - company answers the oldest fear, dying alone and unnoticed [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - farewells said in time are a gift to the living [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a good death is witnessed by the people who made the life [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - company answers the oldest fear, dying alone and unnoticed [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - farewells said in time are a gift to the living [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - being accompanied is itself the good; no one who wants company should have to die unattended [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: company that turned dying into an audience
 - **Surrendered (let it come)**
-  - control is the last illusion to lay down [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - a peaceful death may need less managing, not more [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - acceptance is not giving up, it is setting down [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - control is the last illusion to lay down [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a peaceful death may need less managing, not more [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - acceptance is not giving up, it is setting down [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: surrender that left treatable suffering unaddressed
 ### §3.5 Talking With Children
 - **Include Children Honestly**
-  - children already notice absence; plain words beat frightening silence [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - attending a funeral can give grief a shape and a goodbye [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - honest answers build trust for harder truths later [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - children already notice absence; plain words beat frightening silence [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - attending a funeral can give grief a shape and a goodbye [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - honest answers build trust for harder truths later [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: evidence inclusion as practised harmed the particular child in front of me
 - **Shield Children for Now**
-  - childhood deserves protection from adult finality a little longer [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - a child cannot consent to images they cannot unsee [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - parents, not movements, should judge timing [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - childhood deserves protection from adult finality a little longer [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - a child cannot consent to images they cannot unsee [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - parents, not movements, should judge timing [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: a child asking plainly and being harmed by evasion
 ### §3.6 Humour About Death
 - **Gallows Humour (laugh honestly)**
-  - laughter at a funeral can be recognition, not denial [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - the dead were funny; solemnity that erases that lies [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - humour lets fear be spoken without a speech [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - laughter at a funeral can be recognition, not denial [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - the dead were funny; solemnity that erases that lies [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - humour lets fear be spoken without a speech [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a joke that landed on the rawest mourner in the room
 - **Solemnity (some things are not jokes)**
-  - laughter can pressure the devastated to perform being fine [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - reverence protects people whose grief is not ready for light [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - a joke about my dead is mine to make, not yours [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - laughter can pressure the devastated to perform being fine [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - reverence protects people whose grief is not ready for light [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - a joke about my dead is mine to make, not yours [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: humour from the bereaved themselves, clearly welcomed
 ### §3.7 Longevity
 - **Extend Life (more years, please)**
-  - more healthy years with people I love is an obvious good [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - ageing is a source of suffering medicine may rightly fight [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - accepting limits too early can be resignation dressed as wisdom [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - more healthy years with people I love is an obvious good [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - ageing is a source of suffering medicine may rightly fight [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - accepting limits too early can be resignation dressed as wisdom [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: extra years that were mostly decline, cost and loneliness
 - **Natural Span (enough is enough)**
-  - finitude gives a life its shape and urgency [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - a longer life is not automatically a better one [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - resources spent chasing years could ease dying now [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - finitude gives a life its shape and urgency [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - a longer life is not automatically a better one [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - resources spent chasing years could ease dying now [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: extension that reliably added healthy, shared years
 ### §3.8 Knowing the Prognosis
 - **Tell Me Plainly**
-  - knowing lets me spend remaining time on what matters [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - uncertainty I choose is worse than a hard estimate [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - my family deserves time to prepare and say things [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - knowing lets me spend remaining time on what matters [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - uncertainty I choose is worse than a hard estimate [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - my family deserves time to prepare and say things [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: a prognosis delivered as a deadline that crushed hope wrongly
 - **Do Not Tell Me**
-  - a number can become a countdown that eats the days left [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - hope is not ignorance, it is how I live [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - estimates are often wrong enough to mislead [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a number can become a countdown that eats the days left [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - hope is not ignorance, it is how I live [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - estimates are often wrong enough to mislead [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: decisions I would have made differently had I known
 ### §3.9 Open or Private Grief
 - **Open Grief (let it be seen)**
-  - grief needs somewhere to go and witnesses to go to [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - open mourning teaches others how to show up [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - hiding sorrow makes it look like shame [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - grief needs somewhere to go and witnesses to go to [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - open mourning teaches others how to show up [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - hiding sorrow makes it look like shame [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
   - Statistic: No reliable statistic found.
   - What would move a holder: openness that became performance for an audience
 - **Private Grief (mine to carry quietly)**
-  - my grief is not public property or a lesson for others [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - quiet coping, work and fixing are also grieving [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - being watched makes sorrow harder, not lighter [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - my grief is not public property or a lesson for others [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - quiet coping, work and fixing are also grieving [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - being watched makes sorrow harder, not lighter [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - not giving a public account of a loss can protect the dead and the living alike [hypothesis; thematic basis: Non-sharing / silent-grief literature: withholding a public account as grief work (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: privacy that curdled into isolation I did not choose
 ### §3.10 Continuing Bonds
 - **Continuing Bonds (love changes form)**
-  - an evolving inner relationship with the dead is normal, not failure [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - talking to them, keeping their things, visiting places keeps love housed [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - letting go was never the only healthy story [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - an evolving inner relationship with the dead is normal, not failure [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - talking to them, keeping their things, visiting places keeps love housed [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - letting go was never the only healthy story [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a bond that kept me from living among the living
 - **Letting Go (release the bond)**
-  - holding on can freeze a life at the graveside [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - the dead are gone; honesty about that frees the living [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - new love and new roles need room the old bond occupies [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - holding on can freeze a life at the graveside [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - the dead are gone; honesty about that frees the living [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - new love and new roles need room the old bond occupies [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: letting go that felt like betrayal rather than freedom
 ### §3.11 Stages or Oscillation
 - **Stages (a path through)**
-  - a map of stages tells the newly bereaved they are not mad [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - naming denial, anger and acceptance gives sorrow a vocabulary [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - even an imperfect path beats no path [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - a map of stages tells the newly bereaved they are not mad [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - naming denial, anger and acceptance gives sorrow a vocabulary [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - a map can orient without grading anyone who grieves differently [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
   - Statistic: No reliable statistic found.
   - What would move a holder: stages used to grade mourners who grieved out of order
 - **Tasks (work to do)**
-  - mourning is active work: accept, process, adjust, reconnect [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - tasks can be revisited; they are not a timetable [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - doing something answers helplessness [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - mourning is active work: accept, process, adjust, reconnect [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - tasks can be revisited; they are not a timetable [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - doing something answers helplessness [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - small chosen tasks, sorting, writing, visiting, can give a mourner agency without a timetable [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
   - Statistic: No reliable statistic found.
   - What would move a holder: tasks turned into homework the bereaved could fail
 - **Oscillation (waves and rests)**
-  - grief swings between facing loss and rebuilding life, and both are coping [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - time off from grief is not betrayal [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
-  - waves explain why a good day can precede a terrible one [holder: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - grief swings between facing loss and rebuilding life, and both are coping [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - time off from grief is not betrayal [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
+  - waves explain why a good day can precede a terrible one [hypothesis; thematic basis: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224]
   - Statistic: No reliable statistic found.
   - What would move a holder: oscillation that excused never facing the loss at all
 ### §3.12 Time and Grief
 - **Time Heals (it does ease)**
-  - acute grief usually softens; saying so gives hope [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - growing around grief is real even when the loss stays [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - a timetable held loosely can reassure [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - acute grief usually softens; saying so gives hope [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - growing around grief is real even when the loss stays [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - a timetable held loosely can reassure [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: my grief at year five, as raw as week one
 - **No Timetable (do not rush me)**
-  - closure pressure is often counterproductive [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - grief revisited at anniversaries is not relapse [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - how long it takes is not a measure of love or health [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - closure pressure is often counterproductive [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - grief revisited at anniversaries is not relapse [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - how long it takes is not a measure of love or health [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: a gentle expectation that helped me re-enter life
 ### §3.13 Anticipatory Grief
 - **A Head Start**
-  - grieving what is coming lets goodbyes happen in time [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - feeling prepared goes with doing better afterwards [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - naming the coming loss makes care more honest [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - grieving what is coming lets goodbyes happen in time [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - feeling prepared goes with doing better afterwards [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - naming the coming loss makes care more honest [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
   - Statistic: No reliable statistic found.
   - What would move a holder: evidence heavy early grief predicted harder grief after
 - **A Double Burden**
-  - grieving someone still alive steals the time that remains [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - caregivers must stay strong while mourning invisibly [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - early grief did not spare me later grief [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - grieving someone still alive steals the time that remains [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - caregivers must stay strong while mourning invisibly [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - early grief did not spare me later grief [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - grieving twice, before and after, can exhaust the very love it expresses [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
   - Statistic: No reliable statistic found.
   - What would move a holder: preparation that genuinely eased the death when it came
 - **Love in the Present Tense**
-  - mourning the future and loving the person coexist [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - the person is here and departing; both are true [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
-  - anticipatory grief is attachment, not disloyalty [holder/inference: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - mourning the future and loving the person coexist [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - the person is here and departing; both are true [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
+  - anticipatory grief is attachment, not disloyalty [hypothesis; thematic basis: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief]
   - Statistic: No reliable statistic found.
   - What would move a holder: grief that made me withdraw from the still-living person
 ### §3.14 Ambiguous Loss
 - **Both/And (tolerate ambiguity)**
-  - some losses have no facts to resolve them; both/and is honest [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - closure is a myth where nothing can be closed [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - naming ambiguous loss ends self-blame for not moving on [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - some losses have no facts to resolve them; both/and is honest [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - closure is a myth where nothing can be closed [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - naming ambiguous loss ends self-blame for not moving on [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: ambiguity tolerance that blocked a decision that could be made
 - **Seek Closure Anyway**
-  - a ritual or decision can mark an ending even without certainty [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - endless limbo exhausts families [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - hope needs a boundary to live beside [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - a ritual or decision can mark an ending even without certainty [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - endless limbo exhausts families [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - hope needs a boundary to live beside [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: closure imposed that later facts undid painfully
 ### §3.15 Disenfranchised Grief
 - **Recognise Hidden Grief**
-  - grief that cannot be openly acknowledged isolates the griever [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - an ex, a friend, a pet, a pregnancy can be a real loss [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - recognition is the first step in helping [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - grief that cannot be openly acknowledged isolates the griever [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - an ex, a friend, a pet, a pregnancy can be a real loss [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - recognition is the first step in helping [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: recognition so broad it flattened every loss into the same
 - **Grief Has a Hierarchy**
-  - not every loss is a death, and words should keep their weight [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - bereavement leave and ritual cannot cover everything equally [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - some ranking is how communities allocate care [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - not every loss is a death, and words should keep their weight [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - bereavement leave and ritual cannot cover everything equally [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - some ranking is how communities allocate care [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: a hidden griever harmed by being told it did not count
 ### §3.16 Pet Loss
 - **Pet as Family**
-  - the bond was daily, embodied and years long; grief matches it [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - no funeral, no leave, no casserole makes it harder, not smaller [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - it was not just a dog to the person who lived with her [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - the bond was daily, embodied and years long; grief matches it [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - no funeral, no leave, no casserole makes it harder, not smaller [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - it was not just a dog to the person who lived with her [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: grief support that treated the loss as identical in every way
 - **A Lesser, Real Sorrow**
-  - loving an animal is real and still not losing a child or spouse [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - keeping proportion honours both kinds of loss [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - a new pet can be welcomed without betrayal in a way people cannot [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - loving an animal is real and still not losing a child or spouse [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - keeping proportion honours both kinds of loss [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - a new pet can be welcomed without betrayal in a way people cannot [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: an owner whose devastation plainly matched human bereavement
 ### §3.17 Grief Support
 - **Talk It Through**
-  - telling the story repeatedly is how the death becomes real [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - witnesses keep the dead person in the world [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - unspoken grief goes underground [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - telling the story repeatedly is how the death becomes real [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - witnesses keep the dead person in the world [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - unspoken grief goes underground [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
   - Statistic: No reliable statistic found.
   - What would move a holder: talk demanded before I had words
 - **Practical Help**
-  - food, lifts and paperwork are love with hands [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - restoration tasks are grief work too [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - advice is cheap; presence that does dishes is not [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - food, lifts and paperwork are love with hands [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - restoration tasks are grief work too [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - advice is cheap; presence that does dishes is not [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
   - Statistic: No reliable statistic found.
   - What would move a holder: help that took over and left me helpless
 - **Leave Me Alone (for now)**
-  - solitude is where some of us metabolise loss [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - checking in can become surveillance of my recovery [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
-  - I will ask when I want company [holder/inference: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - solitude is where some of us metabolise loss [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - checking in can become surveillance of my recovery [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
+  - I will ask when I want company [hypothesis; thematic basis: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks]
   - Statistic: No reliable statistic found.
   - What would move a holder: solitude that nobody noticed becoming danger
 ### §3.18 Joyful Remembrance
 - **Joyful Remembrance**
-  - stories, music and laughter remember the actual person [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - celebrating a life can be cathartic and true [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - joy and grief in one room is honest, not disrespectful [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - stories, music and laughter remember the actual person [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - celebrating a life can be cathartic and true [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - joy and grief in one room is honest, not disrespectful [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: joy required of mourners who felt only devastation
 - **Solemn Remembrance**
-  - celebration pressure can shame complicated feelings [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - a party atmosphere can shift focus from the death itself [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - some losses need lament before any laughter [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - celebration pressure can shame complicated feelings [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - a party atmosphere can shift focus from the death itself [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - some losses need lament before any laughter [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: solemnity that erased a funny, vivid person
 ### §3.19 Comfort or Prolongation
 - **Comfort First (ease suffering)**
-  - a good death is measured in peace, not days added [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - hospice treats the person, not only the disease [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - time at home with loved ones beats time managed by machines [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - Statistic: 61% of seriously ill patients chose comfort-oriented care when no default was preselected (Halpern et al., Health Affairs, 2013)
+  - a good death is measured in peace, not days added [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - hospice treats the person, not only the disease [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - time at home with loved ones beats time managed by machines [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - comfort and a wish for more time can be held together; ease is not surrender [hypothesis; thematic basis: End-of-life hope literature: hope for time/comfort held alongside acknowledgement of dying (thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
   - What would move a holder: comfort chosen for me that I would not have chosen
 - **Prolong Life (every day counts)**
-  - life is precious even diminished; more of it is a good [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - medicine may yet turn a corner hope can see [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - my faith or family asks me to fight while fighting is possible [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - Statistic: 39% of seriously ill patients chose life-extending care when no default was preselected (remainder; Halpern et al., Health Affairs, 2013)
+  - life is precious even diminished; more of it is a good [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - medicine may yet turn a corner hope can see [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - my faith or family asks me to fight while fighting is possible [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - more time is wanted for named goods, people, seasons, reconciliations, not days at any cost [hypothesis; thematic basis: End-of-life hope literature: hope for time/comfort held alongside acknowledgement of dying (thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
   - What would move a holder: prolongation that only prolonged suffering I begged to end
 ### §3.20 Advance Planning
 - **Write It Down**
-  - a written wish spares family guessing under pressure [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - planning is a gift to the people who will decide [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - defaults and forms shape choices, so choose deliberately [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - a written wish spares family guessing under pressure [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - planning is a gift to the people who will decide [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - defaults and forms shape choices, so choose deliberately [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
   - Statistic: No reliable statistic found.
   - What would move a holder: a form that overrode the person I had become
 - **Leave It to Family and Moment**
-  - I trust my people more than a form signed years ago [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - preferences are constructed in the moment anyway [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - love, not paperwork, should decide [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - I trust my people more than a form signed years ago [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - preferences are constructed in the moment anyway [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - love, not paperwork, should decide [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
   - Statistic: No reliable statistic found.
   - What would move a holder: family torn apart by having no guidance
 ### §3.21 Place of Dying
 - **At Home**
-  - home holds the life that is ending [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - familiar rooms, pets and people ease fear [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - dying where I lived completes the story [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - home holds the life that is ending [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - familiar rooms, pets and people ease fear [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - dying where I lived completes the story [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: home care that exhausted or frightened my family
 - **In Hospice**
-  - hospice expertise in comfort is its own mercy [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - a place built for dying need not hide it [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - family can be family again, not nurses [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - hospice expertise in comfort is its own mercy [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a place built for dying need not hide it [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - family can be family again, not nurses [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - a hospice can offer skilled comfort without making home carry every crisis [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: hospice that felt like being sent away
 - **In Hospital**
-  - every option stays open where treatment is [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - professionals around the clock answer emergencies [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
-  - home death can burden the household that remains [holder/inference: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - every option stays open where treatment is [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - professionals around the clock answer emergencies [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
+  - home death can burden the household that remains [hypothesis; thematic basis: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature]
   - Statistic: No reliable statistic found.
   - What would move a holder: hospital dying that was lonely and over-managed
 ### §3.22 Truth at the Bedside
 - **Plain Truth**
-  - people usually know; silence isolates them with it [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - truth allows farewells, forgiveness and plans [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - euphemism protects the healthy, not the dying [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - people usually know; silence isolates them with it [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - truth allows farewells, forgiveness and plans [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - euphemism protects the healthy, not the dying [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
   - Statistic: No reliable statistic found.
   - What would move a holder: truth delivered brutally with no support after
 - **Protective Silence**
-  - hope can be a medicine families rightly guard [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - not everyone wants finality named [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - cultures differ in who should carry hard knowledge [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - hope can be a medicine families rightly guard [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - not everyone wants finality named [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - cultures differ in who should carry hard knowledge [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
   - Statistic: No reliable statistic found.
   - What would move a holder: a dying person asking directly and being deflected
 ### §3.23 Caregiver Burden
 - **A Privilege**
-  - accompanying someone out is sacred, ordinary work [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - care is love made visible at the end [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - I would not trade having been there [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - accompanying someone out is sacred, ordinary work [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - care is love made visible at the end [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - I would not trade having been there [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: privilege talk used to deny me respite
 - **A Burden to Name**
-  - caregivers grieve invisibly while expected to stay strong [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - exhaustion and resentment do not cancel love [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - naming burden is how help arrives [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - caregivers grieve invisibly while expected to stay strong [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - exhaustion and resentment do not cancel love [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - naming burden is how help arrives [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - naming burden protects carers from being praised instead of helped [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: burden language that made the dying feel like a weight
 - **Both, Named Together**
-  - privilege and burden are both true on the same day [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - ambivalence is normal in ambiguous loss [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - honesty protects both carer and cared-for [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - privilege and burden are both true on the same day [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - ambivalence is normal in ambiguous loss [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - honesty protects both carer and cared-for [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: both/and that became a slogan avoiding practical help
 ### §3.24 Medical Authority
 - **The Patient Steers**
-  - it is my dying; my values should govern it [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - autonomy does not expire with prognosis [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - being heard is itself comfort [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - it is my dying; my values should govern it [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - autonomy does not expire with prognosis [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - being heard is itself comfort [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
   - Statistic: No reliable statistic found.
   - What would move a holder: my stated wish plainly based on a misunderstanding
 - **The Family Steers**
-  - dying happens to a family, not only a patient [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - in many cultures decisions are communal by design [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - family carry the aftermath and should shape it [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - dying happens to a family, not only a patient [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - in many cultures decisions are communal by design [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - family carry the aftermath and should shape it [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - family who will live with the aftermath should have a real voice in steering [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
   - Statistic: No reliable statistic found.
   - What would move a holder: family overriding a clear, settled wish
 - **Clinicians Steer**
-  - doctors know what treatments can and cannot do [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - families in grief need expert guidance, not a menu [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
-  - professional judgment guards against futile harm [holder: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - doctors know what treatments can and cannot do [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - families in grief need expert guidance, not a menu [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
+  - professional judgment guards against futile harm [hypothesis; thematic basis: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults]
   - Statistic: No reliable statistic found.
   - What would move a holder: clinical steering that ignored what mattered to us
 ### §3.25 Hope While Dying
 - **Hope for Cure**
-  - hope keeps fighting spirit and options open [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - prognoses are probabilities, not certainties [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - giving up hope can feel like giving up the person [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - hope keeps fighting spirit and options open [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - prognoses are probabilities, not certainties [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - giving up hope can feel like giving up the person [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
   - Statistic: No reliable statistic found.
   - What would move a holder: cure-hope that blocked every farewell
 - **Hope for Time**
-  - one more season, wedding or birth is a worthy hope [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - time to reconcile is time well bought [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - small hopes are still hopes [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - one more season, wedding or birth is a worthy hope [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - time to reconcile is time well bought [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - small hopes are still hopes [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - wanting more time can sit alongside wanting comfort; neither cancels the other [hypothesis; thematic basis: End-of-life hope literature: hope for time/comfort held alongside acknowledgement of dying (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: time bought at a cost in suffering I regret
 - **Hope for a Peaceful Death**
-  - hope can change its object without dying [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - a calm, accompanied death is worth hoping for [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
-  - peace is not surrender, it is a different victory [holder/inference: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - hope can change its object without dying [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - a calm, accompanied death is worth hoping for [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - peace is not surrender, it is a different victory [hypothesis; thematic basis: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope]
+  - hoping for peace is an active hope, not the absence of hope [hypothesis; thematic basis: End-of-life hope literature: hope for time/comfort held alongside acknowledgement of dying (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: peace-hope imposed on someone still wanting to fight
 ### §3.26 After-Death Care by Family
 - **Family Tends the Body**
-  - caring for our own dead is an old, human right [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - washing and dressing them is a last act of love [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - the dead body is not dangerous merely by being dead [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - caring for our own dead is an old, human right [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - washing and dressing them is a last act of love [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - the dead body is not dangerous merely by being dead [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: tending that traumatised a family member who felt obliged
 - **Professionals Tend the Body**
-  - skilled, calm handling protects families from distress [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - not everyone can or should do this work [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - distance can be mercy, not coldness [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - skilled, calm handling protects families from distress [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - not everyone can or should do this work [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - distance can be mercy, not coldness [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: professional care that felt rushed or disrespectful
 ### §3.27 Ritual or Plain Farewell
 - **Ritual Farewell**
-  - ritual gives grief a time, place and shape [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - even small rituals can restore a sense of control [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - gathering lets stories surface that family never knew [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - ritual gives grief a time, place and shape [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - even small rituals can restore a sense of control [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - gathering lets stories surface that family never knew [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
   - Statistic: No reliable statistic found.
   - What would move a holder: ritual performed for show while mourners felt excluded
 - **Plain Farewell (no fuss)**
-  - mum did not want a fuss, and honouring that is love [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - cost and scattered family make simplicity responsible [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - a quiet goodbye can be truer than a production [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - mum did not want a fuss, and honouring that is love [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - cost and scattered family make simplicity responsible [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - a quiet goodbye can be truer than a production [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
   - Statistic: No reliable statistic found.
   - What would move a holder: plainness that left everyone with nowhere to put grief
 ### §3.28 Traditional or Personalised
 - **Traditional Funeral**
-  - inherited form carries people who cannot invent one [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - shared words say what the bereaved cannot [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - tradition links this death to every death before [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - inherited form carries people who cannot invent one [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - shared words say what the bereaved cannot [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - tradition links this death to every death before [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: tradition that misdescribed the person entirely
 - **Personalised Funeral**
-  - the farewell should sound like the life it marks [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - music, stories and objects make memory specific [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - shaping the farewell is where benefit lies [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - the farewell should sound like the life it marks [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - music, stories and objects make memory specific [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - shaping the farewell is where benefit lies [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: personalisation so elaborate it overwhelmed mourners
 ### §3.29 Viewing the Body
 - **View the Body**
-  - seeing makes the death real in a way words cannot [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - a last look can be tender, not morbid [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - avoidance can leave imagination worse than reality [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - seeing makes the death real in a way words cannot [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - a last look can be tender, not morbid [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - avoidance can leave imagination worse than reality [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: a viewing that replaced living memories with a final image
 - **Remember Them Alive**
-  - I want my last image to be them laughing [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - viewing is a custom, not a requirement of love [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - children and the fragile should not be pressed [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - I want my last image to be them laughing [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - viewing is a custom, not a requirement of love [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - children and the fragile should not be pressed [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: never seeing them and doubting the death for years
 ### §3.30 Burial or Cremation
 - **Burial**
-  - a grave gives grief an address to visit [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - the body rests whole, as my tradition teaches [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - place matters; ancestors have places [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - a grave gives grief an address to visit [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - the body rests whole, as my tradition teaches [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - place matters; ancestors have places [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
   - Statistic: No reliable statistic found.
   - What would move a holder: burial costs and land use I cannot justify
 - **Cremation**
-  - cremation is simpler, portable and often cheaper [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - ashes can go to meaningful places [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - fire is an honest, ancient ending [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - cremation is simpler, portable and often cheaper [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - ashes can go to meaningful places [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - fire is an honest, ancient ending [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - cremation can be chosen plainly for cost, land, distance or simplicity [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
   - Statistic: No reliable statistic found.
   - What would move a holder: cremation emissions and haste that troubled me
 - **Natural Return (green burial)**
-  - returning to earth without vault or embalming is the gentlest ending [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - a native planting can mark a life and feed habitat [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - my last act can conserve land rather than consume it [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - returning to earth without vault or embalming is the gentlest ending [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - a native planting can mark a life and feed habitat [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - my last act can conserve land rather than consume it [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
   - Statistic: No reliable statistic found.
   - What would move a holder: green options unavailable or unaffordable where I live
 ### §3.31 Embalming and Presentation
 - **Embalmed and Presented**
-  - presentation lets mourners see them at peace [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - time to gather needs preservation [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - care in appearance is respect [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - presentation lets mourners see them at peace [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - time to gather needs preservation [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - care in appearance is respect [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
   - Statistic: No reliable statistic found.
   - What would move a holder: chemicals and cost with no mourner comfort gained
 - **Natural Body**
-  - formaldehyde and vaults are a heavy price for appearance [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - decay is natural, not shameful [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
-  - simplicity honours earth and worker alike [holder: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - formaldehyde and vaults are a heavy price for appearance [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - decay is natural, not shameful [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
+  - simplicity honours earth and worker alike [hypothesis; thematic basis: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a natural body distressing family unprepared for it
 ### §3.32 Where Ashes or Grave
 - **One Marked Place**
-  - a named place anchors memory across generations [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - visiting is a continuing bond with an address [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - strangers can find and honour them too [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - a named place anchors memory across generations [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - visiting is a continuing bond with an address [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - strangers can find and honour them too [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a grave nobody can visit
 - **Scattered to a Loved Place**
-  - they belong to the sea, hill or garden they loved [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - scattering releases rather than stores [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - no plot to maintain or feel guilty about [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - they belong to the sea, hill or garden they loved [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - scattering releases rather than stores [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - no plot to maintain or feel guilty about [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - scattering returns the dead to a loved landscape rather than a plot to maintain [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: scattering that left family with nowhere to go
 - **Kept Close at Home**
-  - having them near is comfort, not morbidity [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - the bond continues in daily life [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - home is where they were most themselves [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - having them near is comfort, not morbidity [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - the bond continues in daily life [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - home is where they were most themselves [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: keeping that kept grief frozen
 ### §3.33 Funeral Cost
 - **Spend to Honour**
-  - a beautiful farewell is worth paying for [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - honest pricing lets families choose grandeur freely [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - money spent gathering people is not wasted [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - a beautiful farewell is worth paying for [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - honest pricing lets families choose grandeur freely [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - money spent gathering people is not wasted [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: spending that left the living in debt
 - **Spend Little**
-  - the dead do not need the casket; the living need the money [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - industry upselling feeds on grief [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
-  - simplicity can be the most honest honour [holder: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - the dead do not need the casket; the living need the money [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - industry upselling feeds on grief [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
+  - simplicity can be the most honest honour [hypothesis; thematic basis: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log]
   - Statistic: No reliable statistic found.
   - What would move a holder: cheapness that felt like neglect to mourners
 ### §3.34 Direct Cremation
 - **Direct, Farewell Later**
-  - separating disposition from goodbye lets family gather when ready [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - no rush, less expense, grief on our timeline [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - a later memorial can be anywhere meaningful [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - separating disposition from goodbye lets family gather when ready [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - no rush, less expense, grief on our timeline [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - a later memorial can be anywhere meaningful [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
   - Statistic: No reliable statistic found.
   - What would move a holder: later that never came and grief left unmarked
 - **Farewell With the Body Present**
-  - the body present makes goodbye concrete [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - skipping farewell often postpones grief rather than easing it [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
-  - within days is when community can rally [holder/inference: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - the body present makes goodbye concrete [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - skipping farewell often postpones grief rather than easing it [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
+  - within days is when community can rally [hypothesis; thematic basis: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a rushed service that excluded far-flung family
 ### §3.35 Legacy or Release
 - **Legacy (leave something)**
-  - work, children, kindness and story outlast the body [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - being remembered is a human answer to annihilation [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - legacy gives the living something to carry [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - work, children, kindness and story outlast the body [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - being remembered is a human answer to annihilation [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - legacy gives the living something to carry [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: legacy-chasing that poisoned the life itself
 - **Release (let me be forgotten)**
-  - freedom includes not performing for posterity [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - the dead do not need an audience [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - release is kinder to descendants than a monument [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - freedom includes not performing for posterity [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - the dead do not need an audience [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - release is kinder to descendants than a monument [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
   - Statistic: No reliable statistic found.
   - What would move a holder: being forgotten faster than love expected
 ### §3.36 How the Dead Are Spoken Of
 - **Speak of Them Often**
-  - naming them keeps them in the family story [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - stories are how children inherit people they never met [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - silence makes the bereaved feel the person is erased [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - naming them keeps them in the family story [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - stories are how children inherit people they never met [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - silence makes the bereaved feel the person is erased [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: talk that kept every gathering at the graveside
 - **Let Talk Move On**
-  - life among the living deserves the conversation [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - constant remembrance can burden the young [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - love does not need mentioning to persist [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - life among the living deserves the conversation [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - constant remembrance can burden the young [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - love does not need mentioning to persist [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: moving on that felt like a second death
 ### §3.37 Objects and Keepsakes
 - **Keep Objects Close**
-  - their coat, tools and letters hold the bond [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - objects trigger stories nothing else can [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - keeping is not stuck; it is housed love [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - their coat, tools and letters hold the bond [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - objects trigger stories nothing else can [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - keeping is not stuck; it is housed love [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a house become a museum I could not live in
 - **Clear Away and Release**
-  - clearing space lets the living inhabit their home [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - things are not the person [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - giving objects to others spreads memory better [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - clearing space lets the living inhabit their home [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - things are not the person [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - giving objects to others spreads memory better [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: clearing in haste and regretting what is gone
 ### §3.38 Digital Remains
 - **Memorialise Online**
-  - a memorial page gathers scattered mourners [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - photos and messages are a continuing bond [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - digital traces are part of a modern life story [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - a memorial page gathers scattered mourners [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - photos and messages are a continuing bond [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - digital traces are part of a modern life story [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - a chosen memorial can be bounded, private and time-limited rather than a public feed [hypothesis; thematic basis: Digital-remains literature on deletion vs memorialisation wishes (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a page that ambushed mourners with reminders
 - **Delete the Digital Remains**
-  - privacy should not expire at death [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - deletion spares family painful administration [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - I do not want to haunt a feed [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - privacy should not expire at death [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - deletion spares family painful administration [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - I do not want to haunt a feed [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - declining a digital memorial is a mourning choice, not a failure to remember [hypothesis; thematic basis: Digital-remains literature on deletion vs memorialisation wishes (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: deletion that destroyed the only photos family had
 - **Family Decides Later**
-  - the bereaved know what comforts them [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - instructions can guide without binding [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
-  - some traces are treasure, some are burden [inference: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - the bereaved know what comforts them [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - instructions can guide without binding [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - some traces are treasure, some are burden [hypothesis; no direct source; thematic basis: Digital-remains / memorialisation practice literature (design inference labelled)]
+  - family decision can include choosing deletion; deciding later is not deciding to keep [hypothesis; thematic basis: Digital-remains literature on deletion vs memorialisation wishes (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: family conflict over accounts with no guidance
 ### §3.39 Ancestors
 - **Ancestors Present and Active**
-  - the spirits of ancestors can help and guide the living [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - we stand in a lineage that still speaks [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - ritual keeps relationship, not only memory [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - the spirits of ancestors can help and guide the living [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - we stand in a lineage that still speaks [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - ritual keeps relationship, not only memory [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: ancestor claims used to control the living
 - **Ancestors Honoured in Memory**
-  - honouring forebears needs no claim they intervene [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - gratitude and story are enough [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - memory shapes identity honestly [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - honouring forebears needs no claim they intervene [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - gratitude and story are enough [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - memory shapes identity honestly [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - remembered ancestors can guide by story and example without claims of intervention [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: memory so thin the lineage felt lost
 - **Ancestors Gone**
-  - the dead do not watch or intervene [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - respect the past without inventing presence [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - our duties are to the living [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - the dead do not watch or intervene [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - respect the past without inventing presence [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - our duties are to the living [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: an experience of presence I could not explain away
 ### §3.40 Anniversaries
 - **Mark the Dates**
-  - a date gives grief a planned place to land [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - annual ritual renews the bond deliberately [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - children learn who came before them [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - a date gives grief a planned place to land [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - annual ritual renews the bond deliberately [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - children learn who came before them [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: dates that ambushed rather than held me
 - **Let Dates Pass Quietly**
-  - every day can hold memory; no date owns it [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - marked days can become obligations of sorrow [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
-  - quiet passing is not forgetting [holder: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - every day can hold memory; no date owns it [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - marked days can become obligations of sorrow [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
+  - quiet passing is not forgetting [hypothesis; thematic basis: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996)]
   - Statistic: No reliable statistic found.
   - What would move a holder: a date passing unmarked and feeling like erasure
 ### §3.41 Eulogy Truth
 - **Truthful Eulogy**
-  - a saint invented at the funeral helps nobody grieve the real person [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - complex feelings, anger and relief included, deserve room [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - honesty is respect [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - a saint invented at the funeral helps nobody grieve the real person [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - complex feelings, anger and relief included, deserve room [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - honesty is respect [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: truth used as revenge at the graveside
 - **Kind Eulogy Only**
-  - the funeral is for comfort, not a trial [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - the dead cannot answer; fairness asks restraint [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
-  - families deserve one day of the best story [holder: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - the funeral is for comfort, not a trial [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - the dead cannot answer; fairness asks restraint [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
+  - families deserve one day of the best story [hypothesis; thematic basis: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account)]
   - Statistic: No reliable statistic found.
   - What would move a holder: kindness so false mourners felt gaslit
-### §3.42 Afterlife Hopes
-- **Heaven and Reunion**
-  - reunion with loved ones is the heart of my hope [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - suffering ended and love completed is good news [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - faith carried my people; it carries me [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - Statistic: 73% of U.S. adults said they believe in heaven (Pew Research Center, 2021)
+### §3.42 Afterlife Belief
+- **Heaven (believed)**
+  - I believe the dead are received into heaven [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - suffering ended and love completed is, I believe, what awaits [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - faith carried my people; it carries my belief too [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - Statistic: No reliable statistic found.
   - What would move a holder: a heaven that required believing others are damned
 - **Reincarnation (return again)**
-  - life returns in new form; death is a doorway, not a wall [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - karma and learning need more than one lifetime [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - the cycle humbles and connects all beings [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - Statistic: 31% of U.S. adults said they believe in reincarnation (Pew Research Center, 2025)
+  - life returns in new form; death is a doorway, not a wall [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - karma and learning need more than one lifetime [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - the cycle humbles and connects all beings [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - Statistic: No reliable statistic found.
   - What would move a holder: return imagined as punishment rather than learning
 - **Spirit or Energy Continues**
-  - consciousness or energy lives on without a mapped heaven [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - something of us persists in another dimension [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - I need no doctrine to trust continuation [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - consciousness or energy lives on without a mapped heaven [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - something of us persists in another dimension [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - I need no doctrine to trust continuation [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: continuation so vague it comforted nobody
 - **Ancestral Presence**
-  - the dead remain among us as ancestors [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - lineage is a living relationship [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - guidance from forebears is real to my community [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - the dead remain among us as ancestors [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - lineage is a living relationship [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - guidance from forebears is real to my community [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: presence claims that frightened rather than guided
 - **Annihilation (this life is all)**
-  - this life being all makes it precious, not pointless [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - no afterlife means justice and love must happen here [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - honest finitude beats comforting invention [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - Statistic: 17% of U.S. adults said they do not believe in any afterlife (Pew Research Center, 2021)
+  - this life being all makes it precious, not pointless [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - no afterlife means justice and love must happen here [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - honest finitude beats comforting invention [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - Statistic: No reliable statistic found.
   - What would move a holder: evidence of survival I could not dismiss
-- **Unknowable (hold it lightly)**
-  - nobody knows; humility is the honest position [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - hope and doubt can share a house [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
-  - mystery itself can be reverent [holder: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+- **Unknowable (epistemic stance: no settled belief)**
+  - nobody knows; holding no settled belief is the honest position [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - uncertainty is not failed faith or failed reason [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
+  - mystery itself can be reverent without becoming a claim [hypothesis; thematic basis: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025)]
   - Statistic: No reliable statistic found.
   - What would move a holder: unknowability used to avoid every hard question
 ### §3.43 Ecological Grief
 - **Ecological Grief Is Real**
-  - grief for lost species and landscapes is grief, full stop [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
-  - land is identity and livelihood, not scenery [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
-  - naming it lets policy count what is actually lost [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - grief for lost species and landscapes is grief, full stop [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - land is identity and livelihood, not scenery [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - naming it lets policy count what is actually lost [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
   - Statistic: No reliable statistic found.
   - What would move a holder: ecological grief that displaced grief for people nearby
 - **Grief Is for Persons**
-  - stretching grief to everything dilutes it [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
-  - sadness about climate is concern, not bereavement [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
-  - words should keep human loss distinct [holder: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - stretching grief to everything dilutes it [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - sadness about climate is concern, not bereavement [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
+  - words should keep human loss distinct [hypothesis; thematic basis: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition]
   - Statistic: No reliable statistic found.
   - What would move a holder: a farmer or hunter whose loss plainly was bereavement
 ### §3.44 Collective Mourning
 - **Collective Mourning**
-  - shared ritual tells victims they are not alone [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - public grief can demand change [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - a community that mourns together heals together [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - shared ritual tells victims they are not alone [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - public grief can demand change [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - a community that mourns together heals together [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: public mourning as spectacle consuming private pain
 - **Leave Tragedy to Those Affected**
-  - strangers' grief can intrude and perform [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - families own their dead, not the public [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - silence can be respect [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - strangers' grief can intrude and perform [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - families own their dead, not the public [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - silence can be respect [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
   - Statistic: No reliable statistic found.
   - What would move a holder: affected families asking for public witness and getting silence
 ### §3.45 Mourning Strangers and Public Figures
 - **Stranger Grief Is Real**
-  - a voice, artist or leader can shape a life from afar [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - parasocial bonds still break painfully [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - shared mourning reveals shared values [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - a voice, artist or leader can shape a life from afar [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - parasocial bonds still break painfully [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - shared mourning reveals shared values [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - closeness felt through a voice or work can make the loss personal even without meeting [hypothesis; thematic basis: Parasocial-grief literature: felt closeness and public-mourning ethics (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: grief for a celebrity eclipsing nearer losses
 - **Borrowed Emotion**
-  - you cannot lose what you never had [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - public mourning is often identity display [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
-  - proportion matters in a world of real bereavement [holder: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - you cannot lose what you never had [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - public mourning is often identity display [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - proportion matters in a world of real bereavement [hypothesis; thematic basis: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving]
+  - public mourning should leave the first place to those who actually knew the dead [hypothesis; thematic basis: Parasocial-grief literature: felt closeness and public-mourning ethics (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: my own unexpected tears for a stranger
 ### §3.46 Loss of a Future
 - **Grieve the Unlived Future**
-  - the imagined child or life was loved before it was lost [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - ambiguous loss needs naming to be carried [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - a foreclosed future is a real bereavement [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - the imagined child or life was loved before it was lost [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - ambiguous loss needs naming to be carried [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - a foreclosed future is a real bereavement [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: future-grief that blocked every new future
 - **Grieve Only What Was**
-  - you cannot bury what never existed [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - energy belongs to the life still available [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
-  - calling it grief may deepen the trap [holder: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - you cannot bury what never existed [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - energy belongs to the life still available [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
+  - calling it grief may deepen the trap [hypothesis; thematic basis: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking]
   - Statistic: No reliable statistic found.
   - What would move a holder: a loss with no funeral that plainly needed mourning
 ### §3.47 Death in the News and Art
 - **Show Death Plainly**
-  - sanitised death teaches a lie about being mortal [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
-  - witnessing can move policy and compassion [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
-  - art has always looked at death; so should we [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - sanitised death teaches a lie about being mortal [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - witnessing can move policy and compassion [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - art has always looked at death; so should we [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
   - Statistic: No reliable statistic found.
   - What would move a holder: images that exploited the dead and their families
 - **Keep Death Off-Screen**
-  - the dead deserve dignity, families deserve privacy [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
-  - repeated images numb rather than awaken [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
-  - children encounter screens without consent [holder/inference: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - the dead deserve dignity, families deserve privacy [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - repeated images numb rather than awaken [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
+  - children encounter screens without consent [hypothesis; thematic basis: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics]
   - Statistic: No reliable statistic found.
   - What would move a holder: hidden death that let atrocity go unwitnessed
 ### §3.48 Cryonics and Digital Survival
 - **Pursue Survival by Technology**
-  - if revival or copies become possible, wanting them is rational [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - hope in technology is still hope [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - my memories and pattern are worth preserving [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - if revival or copies become possible, wanting them is rational [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - hope in technology is still hope [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - my memories and pattern are worth preserving [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - preservation is a wager on future capability, held as hope rather than knowledge [hypothesis; thematic basis: Cryonics/uploading identity literature: continuity vs copy arguments (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: copies that were clearly not me, sold as survival
 - **Refuse to Cheat Death**
-  - a copy is not the person; finitude is part of identity [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - money for freezing could ease real dying now [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
-  - acceptance is more honest than a lottery ticket [holder/inference: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - a copy is not the person; finitude is part of identity [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - money for freezing could ease real dying now [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - acceptance is more honest than a lottery ticket [hypothesis; thematic basis: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique]
+  - a replica that can be copied twice cannot simply be the one person who died [hypothesis; thematic basis: Cryonics/uploading identity literature: continuity vs copy arguments (thematic basis; revision search 2026-12-20)]
   - Statistic: No reliable statistic found.
   - What would move a holder: technology that genuinely preserved a person
+
+### §3.49 Afterlife Hope
+- **Hope for Reunion**
+  - I hope we meet again, whatever I can or cannot claim to know [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - reunion hoped for can carry love through farewell [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - hope for reunion need not wait for certainty [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+- **Hope for Continuation**
+  - I hope something of us continues, in spirit, energy or return [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - continuation hoped for softens the finality of goodbye [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - I can hope for more without mapping it [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+- **Hope for Rest (a peaceful end)**
+  - I hope death is rest, and that rest is enough [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - a peaceful end, nothing more required, is a worthy hope [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - hoping for rest honours a life that has carried enough [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+- **Hope Ancestors Stay Near**
+  - I hope the dead stay near as ancestors, watching over the living [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - hoped-for nearness keeps lineage a relationship, not only a record [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - I hope guidance and presence outlast the funeral [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+- **No Afterlife Hope (hope is here)**
+  - my hope is for this life and what it leaves, not for an afterlife [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - legacy, memory and love here are hope enough [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - refusing afterlife hope can be honesty, not despair [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+- **Hope Without Belief**
+  - I hope we meet again; I cannot claim to believe it [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - hope does not have to masquerade as probability [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - uncertainty and hope can share a house without either lying [hypothesis; thematic basis: Afterlife uncertainty / reunion-expectation literature (Carr & Sharp, spousal-loss afterlife beliefs; thematic basis; revision search 2026-12-20)]
+  - Statistic: No reliable statistic found.
+  - What would move a holder: being pressed to turn this hope into a belief claim, or to surrender it for honesty
+### §3.50 Context statistics (disclosed; NOT pole evidence, not in any statistic slot)
+- Halpern et al. (Health Affairs, 2013): 132 seriously ill patients were randomized across three advance-directive default arms; the 61% comfort figure concerns the standard-form (no preselected default) arm only, so 132 is not its denominator. Arm and completion denominators were not verified in this revision, and the complement does not establish that every remaining patient explicitly chose prolongation. Both figures are therefore withheld from pole slots (debt: obtain the arm table before any use). Decision-framing context only; it does not identify personal motives for either care goal.
+- Pew Research Center (2021): 73% of U.S. adults said they believe in heaven; 17% said they do not believe in any afterlife. The heaven question does not measure reunion, and not believing in an afterlife does not establish a positive doctrine of annihilation.
+- Pew Research Center (2025): 31% of U.S. adults said they believe in reincarnation, a distinct survey; beliefs can overlap. The three Pew figures total 121 and are not a partition. Belief prevalence does not demonstrate hope or reunion motives. All are context only, out of pole slots.
 
 ## §4 Archetype research
 ### The Memento Keeper
@@ -851,26 +917,29 @@ Continuing bonds, stories, objects and dates keep the dead in the family. Recept
 ### The Ecological Mourner
 Grieves species, land and futures; natural return over monuments. Receptive where openness is high in its ratings; closed where advocacy is strongly negative — counter-wing is in the numbers, not only prose. Emblem: images/emblems/thana-ecological-mourner.svg
 
+### Added samples (not archetypes)
+Digital-Remains Refuser (declines digital memorialisation), Uncertain Hoper (no settled belief, hopes for reunion), Quiet Mourner (no public account of a loss), Comfort-and-Time (comfort and a wish for more time together). Emblems: images/emblems/thana-digital-refuser.svg, thana-uncertain-hoper.svg, thana-quiet-mourner.svg, thana-comfort-and-time.svg.
+
 ## §5 Gap analysis
-Thin: digital remains (inference-labelled, single tradition), cryonics, stranger-grief — deepen from holder sources or keep flagged. No archetype is a clinician or a child; adult scope deliberate. Deliberately excluded: any crisis/self-harm instruction or method, any rating of desire to die, medical instructions (values only), assisted-dying procedure. Overlap: Theo/Fores/Dharma (afterlife — here as hope in grief, not doctrine), Philos (finitude), Chrono-proposal (lifespan), Kin-proposal (bereavement in family), Soma-proposal (dying body), Responsa (reply preference — receptivity-never-permission borrowed as guard). Prefix xth / thana: collision check against live registry still required by reviewer; xth vs Theo-like prefixes flagged.
-No-statistic markers: two discovery searches per pole family recorded in searches.json (holder synonyms + objection angle); context stats kept out of pole slots except verified pole stats (Halpern, Pew).
+Thin (all reasons are design hypotheses; none is holder-voice research): digital remains, cryonics/speculative survival, stranger grief, afterlife hope motives. Revision added separate sample speakers and direct-support hypothesis reasons for the 13 weakly represented poles, but passage-level grounding remains debt, named in REVISION-NOTES.md. No archetype is a clinician or a child; adult scope deliberate. Deliberately excluded: any crisis/self-harm instruction or method, any rating of desire to die, medical instructions (values only), assisted-dying procedure. Overlap: Theo/Fores/Dharma (afterlife — here as hope in grief, not doctrine), Philos (finitude), Chrono-proposal (lifespan), Kin-proposal (bereavement in family), Soma-proposal (dying body), Responsa (reply preference — receptivity-never-permission borrowed as guard). Prefix xtn (reserved in this revision; the former prefix collided with Theori on 46 of 48 keys): INTEGRATION BLOCKED until a live-registry check confirms xtn is unused beyond the review comparison set and the collision check in validate.py stays clean. No ratings are inferred across maps.
+No-statistic markers: two discovery searches per pole family recorded in searches.json (holder synonyms + objection angle); context stats kept out of pole slots entirely in this revision (Halpern and Pew are disclosed context in §3.50, withheld from slots; see debts). No-statistic markers indicate unverified coverage, not verified absence: the discovery log is cluster-level (12 original entries plus revision entries), not two mapped search paths per pole. Debt: passage-level holder grounding per pole with counterarguments, synonyms and unsuccessful searches logged per pole.
 
 ## §6 Sources
-- becker: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique [holder/inference]
-- doughty: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log [holder]
-- saunders: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature [holder/inference]
-- kubler: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope [holder/inference]
-- worden: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks [holder/inference]
-- klass: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996) [holder]
-- stroebe: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224 [holder]
-- doka: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving [holder]
-- boss: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking [holder]
-- lindemann: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief [holder/inference]
-- halpern: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults [holder]
-- norton: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping) [holder/inference]
-- green: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable) [holder]
-- joy: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account) [holder]
-- pew: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025) [holder]
-- cunsolo: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition [holder]
-- digital: Digital-remains / memorialisation practice literature (design inference labelled) [inference]
-- aries: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics [holder/inference]
+- becker: Becker, The Denial of Death (1973), heroism/annihilation argument; Kellehear on death-denial critique [hypothesis; thematic basis named]
+- doughty: Order of the Good Death tenets via Doughty (founded 2011): break silence, family care, honest costs; criticisms summary in search log [hypothesis; thematic basis named]
+- saunders: Cicely Saunders hospice philosophy / total pain tradition, summarised in hospice literature [hypothesis; thematic basis named]
+- kubler: Kubler-Ross, On Death and Dying (1969), dying patients' stages/hope [hypothesis; thematic basis named]
+- worden: Worden, Grief Counseling and Grief Therapy (5th ed. 2018), four tasks [hypothesis; thematic basis named]
+- klass: Klass, Silverman & Nickman (eds.), Continuing Bonds (1996) [hypothesis; thematic basis named]
+- stroebe: Stroebe & Schut, Dual Process Model, Death Studies 23(3) (1999) 197-224 [hypothesis; thematic basis named]
+- doka: Doka (ed.), Disenfranchised Grief (1989); Doka (2002) added stigmatised deaths/ways of grieving [hypothesis; thematic basis named]
+- boss: Boss, Ambiguous Loss (1999); The Myth of Closure (2021), both/and thinking [hypothesis; thematic basis named]
+- lindemann: Lindemann (1944) anticipatory grief; Nielsen et al. review: preparedness vs heavy pre-grief [hypothesis; thematic basis named]
+- halpern: Halpern et al., Health Affairs (2013), 132 seriously ill patients, advance-directive defaults [hypothesis; thematic basis named]
+- norton: Norton & Gino (2014) rituals after loss; Bristol review of 17 funeral studies (meaningful shaping) [hypothesis; thematic basis named]
+- green: Green Burial Council / Webster; natural burial principles (no embalming/vault, biodegradable) [hypothesis; thematic basis named]
+- joy: Celebration-of-life literature and critics (9Marks; eulogy-writer pressure account) [hypothesis; thematic basis named]
+- pew: Pew Research Center, Views on the afterlife (2021); Beliefs about the afterlife (2025) [hypothesis; thematic basis named]
+- cunsolo: Cunsolo & Ellis, Nature Climate Change 8 (2018) 275, ecological grief definition [hypothesis; thematic basis named]
+- digital: Digital-remains / memorialisation practice literature (design inference labelled) [hypothesis; no direct source]
+- aries: Aries, The Hour of Our Death (1981), medicalised/hidden death thesis and its critics [hypothesis; thematic basis named]

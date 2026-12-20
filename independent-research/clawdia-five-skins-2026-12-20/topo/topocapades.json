@@ -3,7 +3,7 @@
  "skin": "topocapades",
  "domain": "place, belonging and landscape — where a life is lived, what ground claims it, and what leaving costs",
  "meter": "belonging",
- "about": "Topocapades maps place and belonging: rootedness and rootlessness, staying and leaving, exile and return, city, rural and wild ground, home-making, borders, sacred and climate-changed place, and placeless or digital home. Scope encoded: this is about a person's relation to place, not household management (Oikos), not territory as governance (Polis), not journey as adventure (Quest), not time (Chrono), and not landscape beauty as taste (Aesth). A belonging rating records how strongly a position binds the rater; it authorizes nothing about any real place or person, never overrides a current instruction, and is never consent to displacement, entry, or exclusion. Seeded provenance declared in topo-proposal.md; not a clean-room claim.",
+ "about": "Topocapades maps place and belonging: attachment to ground, staying chosen and staying under constraint, the entitlement to stay, exile and return, city, rural and wild ground, dwelling, felt membership, sacred and climate-changed place, and placeless or digital home. Three stay questions are kept separate: attachment (xto0001), behaviour under constraint (xto0002) and entitlement (xto0054). Scope: relation to place only — not household management or lifestyle distribution (Oikos), not territory as governance or border enforcement (Polis; borders here are felt membership), not journey as adventure or pilgrimage as obligation (Quest/Fores; pilgrimage here is attachment to sacred ground), not time (Chrono), and not landscape beauty as taste (Aesth; beauty here is a protection argument). Meter: belonging — how strongly a position on place binds the rater; negative is aversion, missing is no position, receptivity is derived from openness. A rating authorizes nothing about any real place or person, never overrides a current instruction, and is never consent to displacement, entry, exclusion or eviction. Seeded provenance declared in topo-proposal.md; reasons are labelled design hypotheses except where evidence.tsv marks a cited author's stated position.",
  "categories": [
   {
    "id": "cat-roots-and-staying",
@@ -15,36 +15,36 @@
      "topics": [
       {
        "id": "xto0001",
-       "name": "Staying Put",
-       "question": "Is staying in one place a good in itself or a failure to leave?",
+       "name": "Staying and Belonging",
+       "question": "Does belonging require staying, or can it survive leaving?",
        "poles": [
         {
          "key": "staying-as-belonging",
-         "label": "Staying (Belonging)"
+         "label": "Staying as Belonging"
         },
         {
-         "key": "leaving-as-growth",
-         "label": "Leaving (Growth)"
+         "key": "belonging-that-travels",
+         "label": "Belonging That Travels"
         }
        ],
        "hovertip": {
-        "issue": "Is staying in one place a good in itself or a failure to leave?",
+        "issue": "Does belonging require staying, or can it survive leaving?",
         "poles": [
          {
-          "label": "Staying (Belonging)",
+          "label": "Staying as Belonging",
           "text": "Staying lets family ties thicken into daily care rather than occasional visits."
          },
          {
-          "label": "Leaving (Growth)",
-          "text": "Leaving breaks the script a hometown wrote for you before you could choose."
+          "label": "Belonging That Travels",
+          "text": "Leaving can break a script a hometown wrote before a person could choose, without cancelling love for it."
          }
         ]
        },
        "research": {
         "staying-as-belonging": {
-         "reasons": "staying lets family ties thicken into daily care rather than occasional visits; a hometown known over decades holds a continuity of self no new place can quickly replace; stayers build the institutions that movers later enjoy.",
-         "statistic": "74% of hometown stayers cited family ties as a major reason for staying (Pew Research Center, 2008; US adults who never left hometown, n=2,260 survey).",
-         "move": "a lived case where staying visibly failed the people who trusted it while the rival position served them better.",
+         "reasons": "staying lets family ties thicken into daily care rather than occasional visits; a hometown known over decades holds a continuity of self no new place can quickly replace; remaining where one grew up is itself named as a good by many who stay, not merely a default.",
+         "statistic": "No reliable statistic found.",
+         "move": "a case like this, lived through rather than argued: a daughter leaves her hometown to care for a parent elsewhere yet keeps paying for the hall roof and returning for every funeral — where staying as belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0001:staying-as-belonging#1",
@@ -58,29 +58,29 @@
           },
           {
            "id": "R:xto0001:staying-as-belonging#3",
-           "text": "stayers build the institutions that movers later enjoy",
+           "text": "remaining where one grew up is itself named as a good by many who stay, not merely a default",
            "source": "research"
           }
          ]
         },
-        "leaving-as-growth": {
-         "reasons": "leaving breaks the script a hometown wrote for you before you could choose; opportunity often lives elsewhere and loyalty to place should not tax a life; a person who never leaves cannot tell attachment from fear of the unfamiliar.",
-         "statistic": "44% of movers cited job or business opportunities as a major reason for choosing their current community (Pew Research Center, 2008; US movers in n=2,260 survey).",
-         "move": "a lived case where leaving visibly failed the people who trusted it while the rival position served them better.",
+        "belonging-that-travels": {
+         "reasons": "leaving can break a script a hometown wrote before a person could choose, without cancelling love for it; belonging can be carried in story, kinship and return visits rather than only in residence; a person who leaves to care for a relative elsewhere can keep local commitments alive from a distance.",
+         "statistic": "No reliable statistic found.",
+         "move": "a case like this, lived through rather than argued: a daughter leaves her hometown to care for a parent elsewhere yet keeps paying for the hall roof and returning for every funeral — where belonging that travels failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
-           "id": "R:xto0001:leaving-as-growth#1",
-           "text": "leaving breaks the script a hometown wrote for you before you could choose",
+           "id": "R:xto0001:belonging-that-travels#1",
+           "text": "leaving can break a script a hometown wrote before a person could choose, without cancelling love for it",
            "source": "research"
           },
           {
-           "id": "R:xto0001:leaving-as-growth#2",
-           "text": "opportunity often lives elsewhere and loyalty to place should not tax a life",
+           "id": "R:xto0001:belonging-that-travels#2",
+           "text": "belonging can be carried in story, kinship and return visits rather than only in residence",
            "source": "research"
           },
           {
-           "id": "R:xto0001:leaving-as-growth#3",
-           "text": "a person who never leaves cannot tell attachment from fear of the unfamiliar",
+           "id": "R:xto0001:belonging-that-travels#3",
+           "text": "a person who leaves to care for a relative elsewhere can keep local commitments alive from a distance",
            "source": "research"
           }
          ]
@@ -95,72 +95,72 @@
       },
       {
        "id": "xto0002",
-       "name": "Rootedness",
-       "question": "Should a life be rooted in one ground or kept portable?",
+       "name": "Involuntary Staying",
+       "question": "When someone stays because leaving is impossible, should that staying be honoured as loyalty or relieved as constraint?",
        "poles": [
         {
-         "key": "rooted-life",
-         "label": "Rooted Life"
+         "key": "involuntary-staying-recognised",
+         "label": "Constraint Recognised"
         },
         {
-         "key": "portable-life",
-         "label": "Portable Life"
+         "key": "staying-read-as-commitment",
+         "label": "Staying Read as Commitment"
         }
        ],
        "hovertip": {
-        "issue": "Should a life be rooted in one ground or kept portable?",
+        "issue": "When someone stays because leaving is impossible, should that staying be honoured as loyalty or relieved as constraint?",
         "poles": [
          {
-          "label": "Rooted Life",
-          "text": "Roots give obligations that outlast mood and make care concrete."
+          "label": "Constraint Recognised",
+          "text": "Staying under constraint is not loyalty and must not be romanticised as rootedness."
          },
          {
-          "label": "Portable Life",
-          "text": "Portability is freedom from a single place holding your future hostage."
+          "label": "Staying Read as Commitment",
+          "text": "Many stayers could leave and choose not to, and calling them trapped insults that choice."
          }
         ]
        },
        "research": {
-        "rooted-life": {
-         "reasons": "roots give obligations that outlast mood and make care concrete; knowing one ground deeply teaches seasons and histories a visitor misses; rootedness makes a person answerable to neighbours who remember.",
+        "involuntary-staying-recognised": {
+         "reasons": "staying under constraint is not loyalty and must not be romanticised as rootedness; people who want to leave but cannot need both support in place and a real exit; poverty, legal barriers, conflict and care duties can trap a person in a place they would leave.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where rooted life visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where constraint recognised failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
-           "id": "R:xto0002:rooted-life#1",
-           "text": "roots give obligations that outlast mood and make care concrete",
+           "id": "R:xto0002:involuntary-staying-recognised#1",
+           "text": "staying under constraint is not loyalty and must not be romanticised as rootedness",
            "source": "research"
           },
           {
-           "id": "R:xto0002:rooted-life#2",
-           "text": "knowing one ground deeply teaches seasons and histories a visitor misses",
+           "id": "R:xto0002:involuntary-staying-recognised#2",
+           "text": "people who want to leave but cannot need both support in place and a real exit",
            "source": "research"
           },
           {
-           "id": "R:xto0002:rooted-life#3",
-           "text": "rootedness makes a person answerable to neighbours who remember",
+           "id": "R:xto0002:involuntary-staying-recognised#3",
+           "text": "poverty, legal barriers, conflict and care duties can trap a person in a place they would leave",
            "source": "research"
           }
          ]
         },
-        "portable-life": {
-         "reasons": "portability is freedom from a single place holding your future hostage; skills and friendships can travel even when soil cannot; roots can become a cage dressed as virtue.",
+        "staying-read-as-commitment": {
+         "reasons": "many stayers could leave and choose not to, and calling them trapped insults that choice; some who cannot easily leave still do not want to, and their staying is acquiescent rather than coerced; commitment is visible in care given over years, whatever the exit options were.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where portable life visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a floodplain family that wants to move, cannot sell, and is praised by visitors for its rootedness — where staying read as commitment failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
-           "id": "R:xto0002:portable-life#1",
-           "text": "portability is freedom from a single place holding your future hostage",
+           "id": "R:xto0002:staying-read-as-commitment#1",
+           "text": "many stayers could leave and choose not to, and calling them trapped insults that choice",
            "source": "research"
           },
           {
-           "id": "R:xto0002:portable-life#2",
-           "text": "skills and friendships can travel even when soil cannot",
+           "id": "R:xto0002:staying-read-as-commitment#2",
+           "text": "some who cannot easily leave still do not want to, and their staying is acquiescent rather than coerced",
            "source": "research"
           },
           {
-           "id": "R:xto0002:portable-life#3",
-           "text": "roots can become a cage dressed as virtue",
+           "id": "R:xto0002:staying-read-as-commitment#3",
+           "text": "commitment is visible in care given over years, whatever the exit options were",
            "source": "research"
           }
          ]
@@ -168,7 +168,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.2",
        "archetype": null
@@ -204,7 +204,7 @@
         "ancestral-claim": {
          "reasons": "ancestral ground carries graves and stories that make identity legible; descendants owe care to places their people sustained; returning honours a debt that migration did not cancel.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where ancestral claim visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a grandchild who inherits a house in a village whose language she does not speak — where ancestral claim failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0003:ancestral-claim#1",
@@ -226,7 +226,7 @@
         "chosen-ground": {
          "reasons": "no one chooses their ancestors so ancestry cannot fairly bind a life; chosen places reflect who you became rather than who begat you; ancestral claims can freeze living people inside dead people's maps.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where chosen ground visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a grandchild who inherits a house in a village whose language she does not speak — where chosen ground failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0003:chosen-ground#1",
@@ -284,7 +284,7 @@
         "deep-local": {
          "reasons": "only long residence reveals how a place behaves in flood and drought; local knowledge notices change early because it remembers the baseline; knowing names and histories prevents clumsy interventions.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where deep local knowledge visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a new flood engineer whose model misses the ditch every farmer could have named — where deep local knowledge failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0004:deep-local#1",
@@ -306,7 +306,7 @@
         "wide-comparative": {
          "reasons": "comparison stops local custom masquerading as necessity; wide knowledge imports solutions a single place would never invent; depth can become parochial blindness to better ways elsewhere.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where wide comparative knowledge visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a new flood engineer whose model misses the ditch every farmer could have named — where wide comparative knowledge failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0004:wide-comparative#1",
@@ -364,7 +364,7 @@
         "neighbours-as-kin": {
          "reasons": "neighbours who know each other notice absence and offer help before crisis; shared streets become safer when faces are familiar; neighbourliness turns housing into a community.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where neighbours as kin visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a street where neighbours notice a curtain unopened for two days — where neighbours as kin failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0005:neighbours-as-kin#1",
@@ -386,7 +386,7 @@
         "neighbours-as-strangers": {
          "reasons": "anonymity protects privacy from local surveillance and gossip; polite distance lets unlike people coexist without forced intimacy; city freedom means owing strangers courtesy rather than biography.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where neighbours as strangers visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a street where neighbours notice a curtain unopened for two days — where neighbours as strangers failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0005:neighbours-as-strangers#1",
@@ -444,7 +444,7 @@
         "place-as-identity": {
          "reasons": "place identity gives a story larger than individual preference; saying where you are from locates you in a web of memory; shared place identity motivates sacrifice for a common home.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where place as identity visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an emigrant who still answers where-are-you-from with a town left thirty years ago — where place as identity failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0006:place-as-identity#1",
@@ -466,7 +466,7 @@
         "identity-beyond-place": {
          "reasons": "identity built on birthplace confuses accident with achievement; people contain more than any one place can name; place identity hardens into suspicion of outsiders.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where identity beyond place visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an emigrant who still answers where-are-you-from with a town left thirty years ago — where identity beyond place failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0006:identity-beyond-place#1",
@@ -524,7 +524,7 @@
         "stewardship-duty": {
          "reasons": "attachment without upkeep is consumption of other people's care; stewards pass on ground in better condition than they found it; maintenance is how belonging becomes visible.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where stewardship duty visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a beloved common kept mown by two retirees while hundreds picnic on it — where stewardship duty failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0007:stewardship-duty#1",
@@ -546,7 +546,7 @@
         "place-without-duty": {
          "reasons": "a place can be loved without accepting unpaid obligations to it; duty talk lets owners extract labour from the attached; leaving a place alone can be its own form of respect.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where place without duty visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a beloved common kept mown by two retirees while hundreds picnic on it — where place without duty failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0007:place-without-duty#1",
@@ -604,7 +604,7 @@
         "small-place-virtue": {
          "reasons": "small places make consequences visible to those who cause them; scale small enough for reputation disciplines power; small places let ordinary people shape their surroundings.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where small-place virtue visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a town of nine hundred where the mayor is also the landlord — where small-place virtue failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0008:small-place-virtue#1",
@@ -626,7 +626,7 @@
         "large-place-freedom": {
          "reasons": "large places offer niches where minorities can find their people; bigness funds hospitals and universities small places cannot; smallness can mean one family or church controls everything.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where large-place freedom visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a town of nine hundred where the mayor is also the landlord — where large-place freedom failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0008:large-place-freedom#1",
@@ -651,6 +651,86 @@
        "risk": false,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.8",
+       "archetype": null
+      },
+      {
+       "id": "xto0054",
+       "name": "The Right to Stay",
+       "question": "Is there a right to stay in a place that is changing?",
+       "poles": [
+        {
+         "key": "right-to-stay",
+         "label": "Right to Stay"
+        },
+        {
+         "key": "no-right-to-freeze",
+         "label": "No Right to Freeze a Place"
+        }
+       ],
+       "hovertip": {
+        "issue": "Is there a right to stay in a place that is changing?",
+        "poles": [
+         {
+          "label": "Right to Stay",
+          "text": "People who sustained a place through hard years deserve its good years."
+         },
+         {
+          "label": "No Right to Freeze a Place",
+          "text": "A right to stay can become a veto on homes for the next generation."
+         }
+        ]
+       },
+       "research": {
+        "right-to-stay": {
+         "reasons": "people who sustained a place through hard years deserve its good years; staying is how communities survive improvement; displacement breaks care networks no compensation replaces.",
+         "statistic": "No reliable statistic found.",
+         "move": "a case like this, lived through rather than argued: longtimers priced out of the neighbourhood they kept alive through neglect — where right to stay failed the people who trusted it and the rival position served them better.",
+         "reasonList": [
+          {
+           "id": "R:xto0054:right-to-stay#1",
+           "text": "people who sustained a place through hard years deserve its good years",
+           "source": "research"
+          },
+          {
+           "id": "R:xto0054:right-to-stay#2",
+           "text": "staying is how communities survive improvement",
+           "source": "research"
+          },
+          {
+           "id": "R:xto0054:right-to-stay#3",
+           "text": "displacement breaks care networks no compensation replaces",
+           "source": "research"
+          }
+         ]
+        },
+        "no-right-to-freeze": {
+         "reasons": "a right to stay can become a veto on homes for the next generation; places belong also to people not yet arrived; staying put is not automatically more virtuous than moving.",
+         "statistic": "No reliable statistic found.",
+         "move": "a case like this, lived through rather than argued: longtimers priced out of the neighbourhood they kept alive through neglect — where no right to freeze a place failed the people who trusted it and the rival position served them better.",
+         "reasonList": [
+          {
+           "id": "R:xto0054:no-right-to-freeze#1",
+           "text": "a right to stay can become a veto on homes for the next generation",
+           "source": "research"
+          },
+          {
+           "id": "R:xto0054:no-right-to-freeze#2",
+           "text": "places belong also to people not yet arrived",
+           "source": "research"
+          },
+          {
+           "id": "R:xto0054:no-right-to-freeze#3",
+           "text": "staying put is not automatically more virtuous than moving",
+           "source": "research"
+          }
+         ]
+        }
+       },
+       "glyph": "M4 20 L12 4 L20 20 M8 14h8",
+       "glyphLabel": "place marker over ground",
+       "risk": true,
+       "widget": "linear-sliders",
+       "source": "topo-research.md §3.54",
        "archetype": null
       }
      ]
@@ -696,7 +776,7 @@
         "nomadic-freedom": {
          "reasons": "moving on refuses the idea that one address owns a life; nomadism follows seasons and work instead of fighting them; a light footprint leaves places unburdened by permanent claim.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where nomadic freedom visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a seasonal worker who has slept in eleven towns and is known in none — where nomadic freedom failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0009:nomadic-freedom#1",
@@ -718,7 +798,7 @@
         "settled-depth": {
          "reasons": "depth of friendship needs repeated unplanned encounter over years; nomads consume places without staying for their hard seasons; constant arrival means never being known well enough to be corrected.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where settled depth visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a seasonal worker who has slept in eleven towns and is known in none — where settled depth failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0009:settled-depth#1",
@@ -776,7 +856,7 @@
         "location-independence": {
          "reasons": "location independence lets income and residence be chosen separately; cheaper or sunnier places can buy time that a home city taxes away; remote work proves the office was a habit rather than a necessity.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where location independence visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a remote worker earning a capital salary in a village whose rents double — where location independence failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0010:location-independence#1",
@@ -798,7 +878,7 @@
         "presence-where-you-live": {
          "reasons": "earning elsewhere while living cheaply extracts value from host places; screen work bleeds into every hour when no place marks the day's end; nomad communities dissolve before trust can compound.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where presence where you live visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a remote worker earning a capital salary in a village whose rents double — where presence where you live failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0010:presence-where-you-live#1",
@@ -856,7 +936,7 @@
         "return-orientation": {
          "reasons": "keeping return alive refuses the expeller the final word; homeland memory preserves language and custom for children; return can restore what exile interrupted.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where return orientation visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a refugee who refuses repatriation yet sends money home and teaches her children the language — where return orientation failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0011:return-orientation#1",
@@ -876,9 +956,9 @@
          ]
         },
         "remaking-elsewhere": {
-         "reasons": "remaking home where you are gives children a present rather than a waiting room; the homeland remembered may no longer exist to return to; ambivalence toward home is honest when home also harmed you.",
+         "reasons": "remaking home where you are gives children a present rather than a waiting room; the homeland remembered may no longer exist to return to; ambivalence toward home is honest when home also harmed you; refusing return need not reject home: anchoring in the host place can coexist with attachment to the place fled.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where remaking elsewhere visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a refugee who refuses repatriation yet sends money home and teaches her children the language — where remaking elsewhere failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0011:remaking-elsewhere#1",
@@ -894,13 +974,18 @@
            "id": "R:xto0011:remaking-elsewhere#3",
            "text": "ambivalence toward home is honest when home also harmed you",
            "source": "research"
+          },
+          {
+           "id": "R:xto0011:remaking-elsewhere#4",
+           "text": "refusing return need not reject home: anchoring in the host place can coexist with attachment to the place fled",
+           "source": "research"
           }
          ]
         }
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.11",
        "archetype": null
@@ -936,7 +1021,7 @@
         "diaspora-belonging": {
          "reasons": "shared story and ritual can hold a people across continents; diaspora networks send money and care along lines no map shows; scattering can preserve a culture in many soils at once.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where diaspora belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a scattered family keeping one feast day across four time zones — where diaspora belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0012:diaspora-belonging#1",
@@ -958,7 +1043,7 @@
         "grounded-peoplehood": {
          "reasons": "without shared ground a people becomes a mailing list; children need streets where their language is ordinary; diaspora nostalgia can outvote the people who stayed.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where grounded peoplehood visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a scattered family keeping one feast day across four time zones — where grounded peoplehood failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0012:grounded-peoplehood#1",
@@ -1016,7 +1101,7 @@
         "refuge-as-duty": {
          "reasons": "refuge recognises that anyone's home can become uninhabitable; safety first lets displaced people remake home rather than merely survive; a place that shelters strangers proves its belonging is not tribal.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where refuge as duty visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a town asked to house three hundred people fleeing a war in a month — where refuge as duty failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0013:refuge-as-duty#1",
@@ -1038,7 +1123,7 @@
         "refuge-as-burden-limit": {
          "reasons": "hosts also have obligations to their own poorest residents; unplanned arrival can strain housing that locals waited years for; limits honestly stated protect refuge from backlash.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where refuge within limits visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a town asked to house three hundred people fleeing a war in a month — where refuge within limits failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0013:refuge-as-burden-limit#1",
@@ -1060,7 +1145,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.13",
        "archetype": null
@@ -1096,7 +1181,7 @@
         "homesickness-as-signal": {
          "reasons": "homesickness reports a real bond rather than a defect of adjustment; longing keeps the lost place present in moral imagination; the ache can guide return or repair.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where homesickness as signal visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a student who weeps at a smell from home in a foreign supermarket — where homesickness as signal failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0014:homesickness-as-signal#1",
@@ -1118,7 +1203,7 @@
         "homesickness-as-trap": {
          "reasons": "nostalgia edits the past until no present place can compete; homesickness can refuse every new attachment as betrayal; the home longed for often never existed as remembered.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where homesickness as trap visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a student who weeps at a smell from home in a foreign supermarket — where homesickness as trap failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0014:homesickness-as-trap#1",
@@ -1176,7 +1261,7 @@
         "work-mobility": {
          "reasons": "moving for work can rescue a family from a dying local economy; careers compound where the relevant people cluster; refusing every move privileges those already secure.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where work mobility visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a nurse offered triple pay two thousand miles from her children — where work mobility failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0015:work-mobility#1",
@@ -1198,7 +1283,7 @@
         "work-rooted": {
          "reasons": "employers capture the gains while families pay the uprooting costs; local work keeps skills and taxes circulating at home; a job that demands repeated relocation treats place ties as waste.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where work rooted in place visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a nurse offered triple pay two thousand miles from her children — where work rooted in place failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0015:work-rooted#1",
@@ -1256,7 +1341,7 @@
         "return-as-homecoming": {
          "reasons": "returnees bring skills and savings back to places that raised them; coming back to raise children near kin closes a circle; return proves leaving need not be permanent loss.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where return as homecoming visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a returnee who finds his childhood street rebuilt and his accent mocked — where return as homecoming failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0016:return-as-homecoming#1",
@@ -1278,7 +1363,7 @@
         "return-as-retreat": {
          "reasons": "the place returned to has changed and so has the returner; return can be surrender to family pressure dressed as choice; staying away lets a new life finish forming.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where return as retreat visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a returnee who finds his childhood street rebuilt and his accent mocked — where return as retreat failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0016:return-as-retreat#1",
@@ -1347,8 +1432,8 @@
        "research": {
         "city-as-habitat": {
          "reasons": "density puts strangers and ideas within walking distance; cities let a person reinvent themselves among people who never knew them; urban anonymity is shelter for those small places would police.",
-         "statistic": "11% of respondents preferred a city centre, citing amenities, ambiance, liveliness and activities (Jansen, Journal of Urbanism, 2020; Dutch residential-preference respondents).",
-         "move": "a lived case where city as habitat visibly failed the people who trusted it while the rival position served them better.",
+         "statistic": "Preference share, one distribution: 81 of 705 Dutch residential-preference respondents (11.5%) preferred a city centre (Jansen, Journal of Urbanism, 2020). Stated motives (amenities, ambiance, liveliness) are separate from the share; the same distribution gives rural 92/705 and smaller municipality 257/705.",
+         "move": "a case like this, lived through rather than argued: a teenager who finds her people only in a city of millions — where city as habitat failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0017:city-as-habitat#1",
@@ -1370,7 +1455,7 @@
         "city-as-alienation": {
          "reasons": "crowds without recognition produce a loneliness small places rarely match; city housing markets turn belonging into a bidding war; noise and pace tax bodies that need quiet to recover.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where city as alienation visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a teenager who finds her people only in a city of millions — where city as alienation failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0017:city-as-alienation#1",
@@ -1427,8 +1512,8 @@
        "research": {
         "rural-good-life": {
          "reasons": "rural life keeps food and weather inside daily awareness; space and quiet restore attention that cities fragment; rural mutual aid is practical because help is far away.",
-         "statistic": "13% of respondents preferred a rural area, mentioning freedom and peace and quiet (Jansen, Journal of Urbanism, 2020; Dutch residential-preference respondents).",
-         "move": "a lived case where rural good life visibly failed the people who trusted it while the rival position served them better.",
+         "statistic": "Preference share, same distribution as city: 92 of 705 Dutch residential-preference respondents (13.0%) preferred a rural area (Jansen, Journal of Urbanism, 2020). Stated motives (freedom, peace and quiet) are separate from the share; smaller municipality was 257/705 (36.5%).",
+         "move": "a case like this, lived through rather than argued: a farmer an hour from the nearest hospital in winter — where rural good life failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0018:rural-good-life#1",
@@ -1450,7 +1535,7 @@
         "rural-constraint": {
          "reasons": "rural conformity can punish anyone visibly different; distance from hospitals and jobs is a real cost not a charm; the rural idyll hides hard labour and thin services.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where rural constraint visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a farmer an hour from the nearest hospital in winter — where rural constraint failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0018:rural-constraint#1",
@@ -1508,7 +1593,7 @@
         "wilderness-left-alone": {
          "reasons": "wild places have value that human use does not need to justify; leaving land alone lets other species author their own lives; wilderness humbles the claim that every acre must serve us.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where wilderness left alone visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a valley emptied of its herders and then declared pristine — where wilderness left alone failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0019:wilderness-left-alone#1",
@@ -1530,7 +1615,7 @@
         "wilderness-inhabited": {
          "reasons": "people have lived in so-called wilderness for millennia; inhabited wild land gets defenders who know it intimately; empty wilderness is often a colonial fiction after removal.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where wilderness inhabited visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a valley emptied of its herders and then declared pristine — where wilderness inhabited failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0019:wilderness-inhabited#1",
@@ -1586,9 +1671,9 @@
        },
        "research": {
         "suburb-as-compromise": {
-         "reasons": "suburbs trade a commute for space and a garden many families want; a house of one's own is a real good not a false consciousness; suburban streets can grow genuine neighbourliness over time.",
+         "reasons": "suburbs trade a commute for space and a garden many families want; a house of one's own is a real good not a false consciousness; suburban streets can grow genuine neighbourliness over time; attachment can be to a familiar type of place — predictable streets and greenery — and be no less real for being portable between suburbs.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where suburb as compromise visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a family that chose the cul-de-sac deliberately and defends it fiercely — where suburb as compromise failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0020:suburb-as-compromise#1",
@@ -1604,13 +1689,18 @@
            "id": "R:xto0020:suburb-as-compromise#3",
            "text": "suburban streets can grow genuine neighbourliness over time",
            "source": "research"
+          },
+          {
+           "id": "R:xto0020:suburb-as-compromise#4",
+           "text": "attachment can be to a familiar type of place — predictable streets and greenery — and be no less real for being portable between suburbs",
+           "source": "research"
           }
          ]
         },
         "suburb-as-failure": {
          "reasons": "car dependence makes suburban belonging expensive and brittle; suburbs privatise life behind fences and garage doors; sprawl eats the farmland and wild edges people moved to enjoy.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where suburb as failure visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a family that chose the cul-de-sac deliberately and defends it fiercely — where suburb as failure failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0020:suburb-as-failure#1",
@@ -1668,7 +1758,7 @@
         "water-belonging": {
          "reasons": "tides and rivers teach a rhythm larger than human schedules; water places feed people and carry their trade; shorelines are edges where a place stays open to elsewhere.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where water belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a fishing village whose harbour wall now floods yearly — where water belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0021:water-belonging#1",
@@ -1690,7 +1780,7 @@
         "inland-security": {
          "reasons": "coastal belonging now carries flood and erosion risk; waterfront beauty is priced until locals are displaced by it; inland ground offers steadier footing for building a life.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where inland security visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a fishing village whose harbour wall now floods yearly — where inland security failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0021:inland-security#1",
@@ -1748,7 +1838,7 @@
         "height-as-call": {
          "reasons": "mountains give a horizon that reorganises ambition; thin air and steep ground demand a humility plains do not; high places preserve languages and customs valleys lose.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where height as call visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a high village whose young people must descend to work — where height as call failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0022:height-as-call#1",
@@ -1770,7 +1860,7 @@
         "height-as-exclusion": {
          "reasons": "mountain romance ignores the labour of those who haul and herd; altitude excludes old and disabled bodies from belonging; sacred peaks become playgrounds for visitors with money.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where height as exclusion visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a high village whose young people must descend to work — where height as exclusion failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0022:height-as-exclusion#1",
@@ -1828,7 +1918,7 @@
         "desert-as-home": {
          "reasons": "desert peoples read water and season with precision outsiders miss; aridity teaches restraint that wet places never learn; empty is a visitor's word for land they cannot read.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where desert as home visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a desert settlement reading wells outsiders call empty land — where desert as home failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0023:desert-as-home#1",
@@ -1850,7 +1940,7 @@
         "desert-as-hostile": {
          "reasons": "romanticising aridity hides the danger of heat and thirst; settling dry land at scale drains aquifers others depend on; some ground honestly refuses dense human life.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where desert as hostile visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a desert settlement reading wells outsiders call empty land — where desert as hostile failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0023:desert-as-hostile#1",
@@ -1880,7 +1970,7 @@
       {
        "id": "xto0024",
        "name": "Landscape Beauty",
-       "question": "Should beauty decide which places are protected?",
+       "question": "Does loving how a landscape looks oblige its protection, or does attachment rest on use and ecology rather than taste?",
        "poles": [
         {
          "key": "beauty-protects",
@@ -1892,7 +1982,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should beauty decide which places are protected?",
+        "issue": "Does loving how a landscape looks oblige its protection, or does attachment rest on use and ecology rather than taste?",
         "poles": [
          {
           "label": "Beauty Protects",
@@ -1908,7 +1998,7 @@
         "beauty-protects": {
          "reasons": "beauty recruits defenders that utility arguments cannot; a loved landscape is monitored by the people who gaze at it; beauty is evidence of ecological relationships working.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where beauty protects visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an ugly wetland that holds back the flood a scenic valley cannot — where beauty protects failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0024:beauty-protects#1",
@@ -1930,7 +2020,7 @@
         "beauty-misleads": {
          "reasons": "pretty places get saved while ugly wetlands do the flood work; beauty standards import one culture's taste over local use; scenic protection can freeze working landscapes into postcards.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where beauty misleads visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an ugly wetland that holds back the flood a scenic valley cannot — where beauty misleads failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0024:beauty-misleads#1",
@@ -1988,7 +2078,7 @@
         "land-for-work": {
          "reasons": "worked land feeds people and earns its keep in every generation; farmers and fishers know ground through use rather than gaze; a working landscape keeps skills alive that scenery cannot.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where land for work visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a farm turned into a view, its barns kept as ornaments — where land for work failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0025:land-for-work#1",
@@ -2010,7 +2100,7 @@
         "land-for-contemplation": {
          "reasons": "land left unworked restores people and species alike; contemplation notices value that yield tables erase; not every acre must justify itself in produce.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where land for contemplation visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a farm turned into a view, its barns kept as ornaments — where land for contemplation failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0025:land-for-contemplation#1",
@@ -2080,7 +2170,7 @@
         "home-made": {
          "reasons": "arranging objects and rituals turns anonymous rooms into a self visible in space; home-making is agency available even in rented or temporary shelter; repeated small acts sediment into belonging.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where home made visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a refugee arranging three objects in a shelter bunk to make it hers — where home made failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0026:home-made#1",
@@ -2102,7 +2192,7 @@
         "home-found": {
          "reasons": "some places receive a person before any ritual is performed; home-making talk can blame the displaced for not trying harder; a hotel room's neutrality can be rest rather than failure.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where home found visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a refugee arranging three objects in a shelter bunk to make it hers — where home found failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0026:home-found#1",
@@ -2160,7 +2250,7 @@
         "home-as-refuge": {
          "reasons": "home shelters daydreaming and recovery from public performance; a door that closes is the material basis of privacy; refuge lets a person be unobserved and therefore honest.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where home as refuge visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a woman for whom the closed door is the danger, not the shelter — where home as refuge failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0027:home-as-refuge#1",
@@ -2182,7 +2272,7 @@
         "home-as-oppression": {
          "reasons": "home has confined women to unpaid tending while men ranged; for some people home is where harm happens behind the closed door; refuge talk hides who does the work of maintaining refuge.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where home as oppression visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a woman for whom the closed door is the danger, not the shelter — where home as oppression failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0027:home-as-oppression#1",
@@ -2240,7 +2330,7 @@
         "ownership-belonging": {
          "reasons": "owning protects a household from eviction at a landlord's whim; owners invest in place because they will reap the improvement; a deed is a legible claim when institutions ask who belongs.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where ownership belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a renter of thirty years evicted from the only home her children know — where ownership belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0028:ownership-belonging#1",
@@ -2262,7 +2352,7 @@
         "belonging-without-owning": {
          "reasons": "renters and custodians belong without holding title; ownership turns belonging into an asset others must buy back; land held as commodity can be sold out from under its community.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where belonging without owning visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a renter of thirty years evicted from the only home her children know — where belonging without owning failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0028:belonging-without-owning#1",
@@ -2320,7 +2410,7 @@
         "rented-home": {
          "reasons": "home is made by life lived there rather than by title held; renting keeps a household mobile for work and care; long tenancies root people as deeply as ownership.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where rented home visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a tenant who will not plant a tree she may never sit under — where rented home failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0029:rented-home#1",
@@ -2342,7 +2432,7 @@
         "tenure-insecurity": {
          "reasons": "insecure tenure stops people planting trees they may never sit under; landlord power makes rented belonging conditional; eviction risk is a standing threat to every ritual of home.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where tenure insecurity visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a tenant who will not plant a tree she may never sit under — where tenure insecurity failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0029:tenure-insecurity#1",
@@ -2364,15 +2454,15 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.29",
        "archetype": null
       },
       {
        "id": "xto0030",
-       "name": "Household Threshold",
-       "question": "Who may cross the threshold of a home?",
+       "name": "Threshold and Hospitality",
+       "question": "Does belonging open a home to guests, or guard who may cross its threshold?",
        "poles": [
         {
          "key": "open-threshold",
@@ -2384,7 +2474,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Who may cross the threshold of a home?",
+        "issue": "Does belonging open a home to guests, or guard who may cross its threshold?",
         "poles": [
          {
           "label": "Open Threshold",
@@ -2400,7 +2490,7 @@
         "open-threshold": {
          "reasons": "hospitality turns a house into a place where strangers become guests; open doors build the trust that closed streets lack; feeding whoever arrives is an old measure of a good home.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where open threshold visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a house that feeds whoever knocks, and the daughter who pays for it — where open threshold failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0030:open-threshold#1",
@@ -2422,7 +2512,7 @@
         "guarded-threshold": {
          "reasons": "a threshold that admits everyone protects no one inside; women and children have paid for homes that could not refuse entry; choosing guests is part of what makes a home one's own.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where guarded threshold visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a house that feeds whoever knocks, and the daughter who pays for it — where guarded threshold failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0030:guarded-threshold#1",
@@ -2480,7 +2570,7 @@
         "garden-rooting": {
          "reasons": "gardens bind a person to soil through seasons of attention; growing food makes dependence on place tangible and grateful; a garden is belonging you can eat.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where garden rooting visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an allotment holder who knows every neighbour by their rows — where garden rooting failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0031:garden-rooting#1",
@@ -2502,7 +2592,7 @@
         "garden-burden": {
          "reasons": "gardens demand labour that renters and the ill cannot give; garden virtue can become moralising about other people's yards; lawns and plots have policed respectability more than fed anyone.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where garden burden visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: an allotment holder who knows every neighbour by their rows — where garden burden failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0031:garden-burden#1",
@@ -2560,7 +2650,7 @@
         "kept-objects": {
          "reasons": "objects carry memory that unaided minds drop; a home displaying a life tells children where they came from; keeping is how the dead remain present in daily rooms.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where kept objects visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a house cleared after a death, one box kept, the rest let go — where kept objects failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0032:kept-objects#1",
@@ -2582,7 +2672,7 @@
         "travelling-light": {
          "reasons": "objects become anchors that tax every move; minimal possessions free attention for people over things; keeping everything turns home into a warehouse of grief.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where travelling light visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a house cleared after a death, one box kept, the rest let go — where travelling light failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0032:travelling-light#1",
@@ -2640,7 +2730,7 @@
         "second-home-joy": {
          "reasons": "a second place can hold a family's summers across generations; seasonal residents spend money that keeps village shops alive; loving two places is not loving either falsely.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where second-home joy visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a village of dark windows in winter and full lanes in August — where second-home joy failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0033:second-home-joy#1",
@@ -2662,7 +2752,7 @@
         "second-home-theft": {
          "reasons": "empty second homes price out the people who work in a place; seasonal belonging takes the view without the winter obligations; villages hollow when houses become assets rather than homes.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where second-home theft visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a village of dark windows in winter and full lanes in August — where second-home theft failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0033:second-home-theft#1",
@@ -2694,17 +2784,17 @@
    ]
   },
   {
-   "id": "cat-borders-and-others",
-   "name": "Borders and Others",
+   "id": "cat-membership-and-others",
+   "name": "Membership and Others",
    "subcategories": [
     {
-     "id": "sub-borders-and-others",
-     "name": "Borders and Others",
+     "id": "sub-membership-and-others",
+     "name": "Membership and Others",
      "topics": [
       {
        "id": "xto0034",
        "name": "Borders",
-       "question": "Should borders guard belonging or dissolve?",
+       "question": "Does a guarded border make belonging feel secure, or does felt membership survive open movement?",
        "poles": [
         {
          "key": "guarded-borders",
@@ -2716,11 +2806,11 @@
         }
        ],
        "hovertip": {
-        "issue": "Should borders guard belonging or dissolve?",
+        "issue": "Does a guarded border make belonging feel secure, or does felt membership survive open movement?",
         "poles": [
          {
           "label": "Guarded Borders",
-          "text": "A community that cannot decide membership cannot keep a character."
+          "text": "A community that cannot decide membership cannot keep a character its members recognise as home."
          },
          {
           "label": "Open Borders",
@@ -2730,13 +2820,13 @@
        },
        "research": {
         "guarded-borders": {
-         "reasons": "a community that cannot decide membership cannot keep a character; borders protect welfare systems built by members' contributions; cultural continuity is a legitimate good for people already home.",
+         "reasons": "a community that cannot decide membership cannot keep a character its members recognise as home; borders protect welfare systems built by members' contributions; cultural continuity is a legitimate good for people already home.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where guarded borders visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a border town where cousins live on opposite sides of a fence — where guarded borders failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0034:guarded-borders#1",
-           "text": "a community that cannot decide membership cannot keep a character",
+           "text": "a community that cannot decide membership cannot keep a character its members recognise as home",
            "source": "research"
           },
           {
@@ -2754,7 +2844,7 @@
         "open-borders": {
          "reasons": "birthplace is luck and luck should not ration life chances; freedom to move is treated as basic inside countries and denied between them; exclusion imposes coercion on outsiders who never consented.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where open borders visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a border town where cousins live on opposite sides of a fence — where open borders failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0034:open-borders#1",
@@ -2776,7 +2866,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "topo-research.md §3.34",
        "archetype": null
@@ -2812,7 +2902,7 @@
         "homeland-trust": {
          "reasons": "homeland names the ground a people's story happened on; defending homeland has motivated sacrifice no contract can buy; a shared homeland lets strangers cooperate as kin.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where homeland trust visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a homeland celebration on ground another people was removed from — where homeland trust failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0035:homeland-trust#1",
@@ -2834,7 +2924,7 @@
         "homeland-myth": {
          "reasons": "homeland myths erase the people who were there before; sacred soil talk turns neighbours into trespassers; homeland can demand loyalty long after it stops deserving it.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where homeland myth visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a homeland celebration on ground another people was removed from — where homeland myth failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0035:homeland-myth#1",
@@ -2856,7 +2946,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.35",
        "archetype": null
@@ -2892,7 +2982,7 @@
         "newcomer-adaptation": {
          "reasons": "joining a place means learning its language and unwritten rules; adaptation is respect for the people who kept the place alive; shared norms are what make trust between strangers possible.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where newcomer adaptation visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a newcomer family whose shop changes the smell of the street — where newcomer adaptation failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0036:newcomer-adaptation#1",
@@ -2914,7 +3004,7 @@
         "place-must-change": {
          "reasons": "places have always been remade by arrivals; demanding sameness freezes a culture at the moment of your comfort; newcomers bring foods and skills the place lacked.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where place must change for newcomers visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a newcomer family whose shop changes the smell of the street — where place must change for newcomers failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0036:place-must-change#1",
@@ -2972,7 +3062,7 @@
         "improvement-worth-it": {
          "reasons": "investment repairs housing that neglect was destroying; new residents also need homes and are not villains for arriving; rising value can fund services a poor district was denied.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where improvement worth it visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a street improved until its old residents can only visit it — where improvement worth it failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0037:improvement-worth-it#1",
@@ -2994,7 +3084,7 @@
         "displacement-injustice": {
          "reasons": "improvement owned by investors is endured by the displaced; longtimers lose centrality in streets they sustained through neglect; a neighbourhood should not choose between neglect and displacement.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where displacement injustice visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a street improved until its old residents can only visit it — where displacement injustice failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0037:displacement-injustice#1",
@@ -3016,7 +3106,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.37",
        "archetype": null
@@ -3052,7 +3142,7 @@
         "tourism-honours": {
          "reasons": "visitors' money can preserve sites locals cannot fund alone; travel teaches that other ways of dwelling are real; a guest who learns local custom practices a small belonging.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where tourism honours visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a sacred site queued for photographs during prayers — where tourism honours failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0038:tourism-honours#1",
@@ -3074,7 +3164,7 @@
         "tourism-consumes": {
          "reasons": "tourism turns living places into backdrops for consumption; short stays take photographs and leave rents behind; sacred and working places alike get staged for the visitor's gaze.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where tourism consumes visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a sacred site queued for photographs during prayers — where tourism consumes failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0038:tourism-consumes#1",
@@ -3132,7 +3222,7 @@
         "custodianship": {
          "reasons": "people belong to Country rather than Country belonging to people; custodianship carries obligations of care across generations; kinship with land notices what property law cannot price.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where custodianship visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: Country held as kin, offered a mortgage it never asked for — where custodianship failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0039:custodianship#1",
@@ -3154,7 +3244,7 @@
         "property-title": {
          "reasons": "clear title lets land be mortgaged and improved without dispute; property rights protect small holders against the powerful too; custodianship claims still need legible rules for outsiders.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where property title visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: Country held as kin, offered a mortgage it never asked for — where property title failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0039:property-title#1",
@@ -3176,7 +3266,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.39",
        "archetype": null
@@ -3212,7 +3302,7 @@
         "world-belonging": {
          "reasons": "moral concern should not stop at the border of birth; cosmopolitans multiply loyalties rather than cancelling them; belonging everywhere is the honest condition of a connected life.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where world belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a aid worker at home in airports and a stranger at her own table — where world belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0040:world-belonging#1",
@@ -3234,7 +3324,7 @@
         "belonging-needs-ground": {
          "reasons": "citizen of the world can mean citizen of nowhere in particular; abstract humanity rarely shows up to help move house; thick attachments are where care is actually practised.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where belonging needs ground visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a aid worker at home in airports and a stranger at her own table — where belonging needs ground failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0040:belonging-needs-ground#1",
@@ -3263,72 +3353,72 @@
       },
       {
        "id": "xto0041",
-       "name": "Localism",
-       "question": "Should decisions be made as locally as possible?",
+       "name": "Stateless Residence",
+       "question": "Can a person belong to a place that no state recognises them in?",
        "poles": [
         {
-         "key": "local-decisions",
-         "label": "Local Decisions"
+         "key": "belonging-without-citizenship",
+         "label": "Belonging Without Citizenship"
         },
         {
-         "key": "larger-scale-decisions",
-         "label": "Larger-Scale Decisions"
+         "key": "citizenship-as-belonging",
+         "label": "Citizenship as Belonging"
         }
        ],
        "hovertip": {
-        "issue": "Should decisions be made as locally as possible?",
+        "issue": "Can a person belong to a place that no state recognises them in?",
         "poles": [
          {
-          "label": "Local Decisions",
-          "text": "Local decisions are made by people who live with the consequences."
+          "label": "Belonging Without Citizenship",
+          "text": "A person born and resident for generations belongs there whether or not papers say so."
          },
          {
-          "label": "Larger-Scale Decisions",
-          "text": "Localism can veto housing and wind farms a region needs."
+          "label": "Citizenship as Belonging",
+          "text": "Without legal recognition belonging stays precarious and revocable."
          }
         ]
        },
        "research": {
-        "local-decisions": {
-         "reasons": "local decisions are made by people who live with the consequences; small jurisdictions can experiment and be copied when they work; local knowledge beats distant models of a place.",
+        "belonging-without-citizenship": {
+         "reasons": "a person born and resident for generations belongs there whether or not papers say so; stateless residents are displaced in place: home is real, recognition is withheld; residence, language and participation make belonging before any state certifies it.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where local decisions visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a man born in a town that will not issue him papers — where belonging without citizenship failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
-           "id": "R:xto0041:local-decisions#1",
-           "text": "local decisions are made by people who live with the consequences",
+           "id": "R:xto0041:belonging-without-citizenship#1",
+           "text": "a person born and resident for generations belongs there whether or not papers say so",
            "source": "research"
           },
           {
-           "id": "R:xto0041:local-decisions#2",
-           "text": "small jurisdictions can experiment and be copied when they work",
+           "id": "R:xto0041:belonging-without-citizenship#2",
+           "text": "stateless residents are displaced in place: home is real, recognition is withheld",
            "source": "research"
           },
           {
-           "id": "R:xto0041:local-decisions#3",
-           "text": "local knowledge beats distant models of a place",
+           "id": "R:xto0041:belonging-without-citizenship#3",
+           "text": "residence, language and participation make belonging before any state certifies it",
            "source": "research"
           }
          ]
         },
-        "larger-scale-decisions": {
-         "reasons": "localism can veto housing and wind farms a region needs; problems like climate and rivers ignore parish boundaries; local majorities have oppressed local minorities.",
+        "citizenship-as-belonging": {
+         "reasons": "without legal recognition belonging stays precarious and revocable; citizenship is the secure form of the right to remain and to be heard; the remedy for statelessness is a recognised right to belong, not praise of limbo.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where larger-scale decisions visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a man born in a town that will not issue him papers — where citizenship as belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
-           "id": "R:xto0041:larger-scale-decisions#1",
-           "text": "localism can veto housing and wind farms a region needs",
+           "id": "R:xto0041:citizenship-as-belonging#1",
+           "text": "without legal recognition belonging stays precarious and revocable",
            "source": "research"
           },
           {
-           "id": "R:xto0041:larger-scale-decisions#2",
-           "text": "problems like climate and rivers ignore parish boundaries",
+           "id": "R:xto0041:citizenship-as-belonging#2",
+           "text": "citizenship is the secure form of the right to remain and to be heard",
            "source": "research"
           },
           {
-           "id": "R:xto0041:larger-scale-decisions#3",
-           "text": "local majorities have oppressed local minorities",
+           "id": "R:xto0041:citizenship-as-belonging#3",
+           "text": "the remedy for statelessness is a recognised right to belong, not praise of limbo",
            "source": "research"
           }
          ]
@@ -3336,7 +3426,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.41",
        "archetype": null
@@ -3384,7 +3474,7 @@
         "sacred-in-itself": {
          "reasons": "sacred ground is not replaceable by an equivalent parcel elsewhere; pilgrims across millennia testify that place itself carries charge; sacredness protects land that cost-benefit analysis would sell.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where sacred in itself visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a spring treated as holy by people who agree on nothing else — where sacred in itself failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0042:sacred-in-itself#1",
@@ -3406,7 +3496,7 @@
         "sacred-by-use": {
          "reasons": "sacredness accumulates through ritual and story rather than geology; calling land sacred can block every other claim without argument; people make places holy by returning to them.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where sacred by use visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a spring treated as holy by people who agree on nothing else — where sacred by use failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0042:sacred-by-use#1",
@@ -3436,7 +3526,7 @@
       {
        "id": "xto0043",
        "name": "Pilgrimage",
-       "question": "Is travelling to a sacred place better than staying to pray?",
+       "question": "Does sacred belonging need a journey to particular ground, or can it be kept at home?",
        "poles": [
         {
          "key": "pilgrimage-journey",
@@ -3448,7 +3538,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Is travelling to a sacred place better than staying to pray?",
+        "issue": "Does sacred belonging need a journey to particular ground, or can it be kept at home?",
         "poles": [
          {
           "label": "Pilgrimage Journey",
@@ -3464,7 +3554,7 @@
         "pilgrimage-journey": {
          "reasons": "the road to a shrine changes the traveller before arrival; pilgrimage joins a person to centuries of earlier walkers; leaving home to seek the sacred admits home is not enough.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where pilgrimage journey visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a pilgrim who walks six weeks to pray where her grandmother prayed — where pilgrimage journey failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0043:pilgrimage-journey#1",
@@ -3486,7 +3576,7 @@
         "sacred-at-home": {
          "reasons": "the sacred available only far away privileges those who can travel; daily ritual at home sustains what pilgrimage only visits; shrines become tourist economies that crowd out prayer.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where sacred at home visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a pilgrim who walks six weeks to pray where her grandmother prayed — where sacred at home failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0043:sacred-at-home#1",
@@ -3544,7 +3634,7 @@
         "dead-anchor": {
          "reasons": "graves make a place a conversation across generations; burying kin nearby keeps memory inside daily geography; cemeteries teach newcomers whose ground they walk.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where dead anchor visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: ashes scattered at sea by children who keep no grave to visit — where dead anchor failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0044:dead-anchor#1",
@@ -3566,7 +3656,7 @@
         "dead-released": {
          "reasons": "scattering ashes frees the dead from real estate; anchoring to graves can trap descendants in places that harmed them; memory travels in story better than in plots.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where dead released visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: ashes scattered at sea by children who keep no grave to visit — where dead released failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0044:dead-released#1",
@@ -3624,7 +3714,7 @@
         "stay-and-adapt": {
          "reasons": "staying defends a home that adaptation can still save; local knowledge is exactly what adaptation needs; leaving abandons the poorest who cannot follow.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where stay and adapt visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a coastal town voting on whether to defend or abandon its shore — where stay and adapt failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0045:stay-and-adapt#1",
@@ -3646,7 +3736,7 @@
         "planned-retreat": {
          "reasons": "retreating early is cheaper and kinder than disaster evacuation; some ground will not be saved and honesty is a form of care; moving together can carry a community to new ground intact.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where planned retreat visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a coastal town voting on whether to defend or abandon its shore — where planned retreat failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0045:planned-retreat#1",
@@ -3668,7 +3758,7 @@
        },
        "glyph": "M4 20 L12 4 L20 20 M8 14h8",
        "glyphLabel": "place marker over ground",
-       "risk": false,
+       "risk": true,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.45",
        "archetype": null
@@ -3704,7 +3794,7 @@
         "grief-as-guide": {
          "reasons": "solastalgia names a real distress of homesickness while still home; grief for altered ground motivates defence of what remains; the pain reports that attachment was real.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where grief as guide visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a miner watching his valley regraded while still living in it — where grief as guide failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0046:grief-as-guide#1",
@@ -3726,7 +3816,7 @@
         "grief-as-burden": {
          "reasons": "mourning a vanished landscape can refuse every adaptation; places have always changed and grief can freeze them in amber; distress deserves care without vetoing necessary change.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where grief as burden visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a miner watching his valley regraded while still living in it — where grief as burden failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0046:grief-as-burden#1",
@@ -3784,7 +3874,7 @@
         "restore-to-before": {
          "reasons": "restoration repays a debt to species and people displaced; a remembered baseline guides repair better than improvisation; restored places prove loss is not always final.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where restore to before visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a drained marsh reflooded to a baseline no living person remembers — where restore to before failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0047:restore-to-before#1",
@@ -3806,7 +3896,7 @@
         "novel-place": {
          "reasons": "the climate that made the old place may be gone; novel ecosystems can be valuable without resembling the past; restoration to a chosen year is nostalgia with a budget.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where novel place visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a drained marsh reflooded to a baseline no living person remembers — where novel place failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0047:novel-place#1",
@@ -3876,7 +3966,7 @@
         "nonplace-relief": {
          "reasons": "anonymous transit spaces let a person rest from identity; predictable places lower the cost of being a stranger; non-places are honest about being for passing through.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where non-place relief visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a traveller who sleeps best in identical airport hotels — where non-place relief failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0048:nonplace-relief#1",
@@ -3898,7 +3988,7 @@
         "nonplace-loss": {
          "reasons": "interchangeable places erase the distinctiveness that orients a life; placelessness disconnects people from any genuine sense of place; generic design serves capital's mobility rather than residents.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where non-place loss visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a traveller who sleeps best in identical airport hotels — where non-place loss failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0048:nonplace-loss#1",
@@ -3955,8 +4045,8 @@
        "research": {
         "digital-home-real": {
          "reasons": "online communities hold rituals and mutual aid like any village; people isolated locally find belonging across distance online; virtual places can carry identity and social bonding.",
-         "statistic": "7% of surveyed massively multiplayer online gamers (55 of 740) identified a virtual home with belonging equal to physical homes (Coulson et al., Psychology of Popular Media, 2020).",
-         "move": "a lived case where digital home real visibly failed the people who trusted it while the rival position served them better.",
+         "statistic": "Contextual only, not general endorsement: 55 of 740 surveyed massively multiplayer online gamers (7.4%) reported virtual-home attachment (Coulson et al., Psychology of Popular Media, 2020). A defined gamer group, not a population estimate of digital belonging.",
+         "move": "a case like this, lived through rather than argued: a guild that mourns a member none of them met in person — where digital home real failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0049:digital-home-real#1",
@@ -3978,7 +4068,7 @@
         "digital-home-thin": {
          "reasons": "platforms can delete a digital home overnight; bodies and weather are absent from screen belonging; online ties rarely bring soup when you are ill.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where digital home thin visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a guild that mourns a member none of them met in person — where digital home thin failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0049:digital-home-thin#1",
@@ -4036,7 +4126,7 @@
         "nowhere-freedom": {
          "reasons": "having no hometown frees a person from inherited feuds; placeless people can judge every place without tribal loyalty; identity assembled by choice beats identity assigned by soil.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where nowhere freedom visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a person from nowhere introducing herself without apology — where nowhere freedom failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0050:nowhere-freedom#1",
@@ -4058,7 +4148,7 @@
         "nowhere-loss": {
          "reasons": "from nowhere can mean no one would notice your absence; choice-assembled identity still needs somewhere to be practised; rootlessness is often privilege rebranded as philosophy.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where nowhere loss visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a person from nowhere introducing herself without apology — where nowhere loss failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0050:nowhere-loss#1",
@@ -4114,9 +4204,9 @@
        },
        "research": {
         "multiple-belonging": {
-         "reasons": "migrants and seasonal workers live real lives in two places; belonging is not a finite substance spent by dividing; each home holds a different part of a life honestly.",
+         "reasons": "migrants and seasonal workers live real lives in two places; belonging is not a finite substance spent by dividing; each home holds a different part of a life honestly; welcoming several homes need not mean adopting a cosmopolitan identity; it can be plain biography.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where multiple belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a seasonal worker with a real life, and real obligations, in two towns — where multiple belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0051:multiple-belonging#1",
@@ -4132,13 +4222,18 @@
            "id": "R:xto0051:multiple-belonging#3",
            "text": "each home holds a different part of a life honestly",
            "source": "research"
+          },
+          {
+           "id": "R:xto0051:multiple-belonging#4",
+           "text": "welcoming several homes need not mean adopting a cosmopolitan identity; it can be plain biography",
+           "source": "research"
           }
          ]
         },
         "single-belonging": {
          "reasons": "divided belonging can mean being a guest in both places; commitment deepens where exit is not always open; multiple homes are usually bought with money others lack.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where single belonging visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a seasonal worker with a real life, and real obligations, in two towns — where single belonging failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0051:single-belonging#1",
@@ -4196,7 +4291,7 @@
         "local-names": {
          "reasons": "local and Indigenous names carry knowledge maps erased; naming by inhabitants is a claim of belonging; restored names repair a small piece of dispossession.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where local names visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a restored Indigenous name on a sign above the colonial one — where local names failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0052:local-names#1",
@@ -4218,7 +4313,7 @@
         "common-names": {
          "reasons": "shared standard names let strangers navigate and summon help; renaming can become symbolic politics without material change; names belong to everyone who must use them.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where common names visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a restored Indigenous name on a sign above the colonial one — where common names failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0052:common-names#1",
@@ -4276,7 +4371,7 @@
         "virtual-loved": {
          "reasons": "gamers form place attachment to virtual worlds they inhabit; a designed landscape can hold memory and friendship; virtual ground can be a refuge when physical ground is hostile.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where virtual loved visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a game world shut down, its towns mourned like real ones — where virtual loved failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0053:virtual-loved#1",
@@ -4298,7 +4393,7 @@
         "virtual-substitute": {
          "reasons": "virtual attachment is engineered to keep users paying; loving rendered land can displace care for living land; a server shutdown reveals who really owned the place.",
          "statistic": "No reliable statistic found.",
-         "move": "a lived case where virtual substitute visibly failed the people who trusted it while the rival position served them better.",
+         "move": "a case like this, lived through rather than argued: a game world shut down, its towns mourned like real ones — where virtual substitute failed the people who trusted it and the rival position served them better.",
          "reasonList": [
           {
            "id": "R:xto0053:virtual-substitute#1",
@@ -4323,86 +4418,6 @@
        "risk": false,
        "widget": "linear-sliders",
        "source": "topo-research.md §3.53",
-       "archetype": null
-      },
-      {
-       "id": "xto0054",
-       "name": "The Right to Stay",
-       "question": "Is there a right to stay in a place that is changing?",
-       "poles": [
-        {
-         "key": "right-to-stay",
-         "label": "Right to Stay"
-        },
-        {
-         "key": "no-right-to-freeze",
-         "label": "No Right to Freeze a Place"
-        }
-       ],
-       "hovertip": {
-        "issue": "Is there a right to stay in a place that is changing?",
-        "poles": [
-         {
-          "label": "Right to Stay",
-          "text": "People who sustained a place through hard years deserve its good years."
-         },
-         {
-          "label": "No Right to Freeze a Place",
-          "text": "A right to stay can become a veto on homes for the next generation."
-         }
-        ]
-       },
-       "research": {
-        "right-to-stay": {
-         "reasons": "people who sustained a place through hard years deserve its good years; staying is how communities survive improvement; displacement breaks care networks no compensation replaces.",
-         "statistic": "No reliable statistic found.",
-         "move": "a lived case where right to stay visibly failed the people who trusted it while the rival position served them better.",
-         "reasonList": [
-          {
-           "id": "R:xto0054:right-to-stay#1",
-           "text": "people who sustained a place through hard years deserve its good years",
-           "source": "research"
-          },
-          {
-           "id": "R:xto0054:right-to-stay#2",
-           "text": "staying is how communities survive improvement",
-           "source": "research"
-          },
-          {
-           "id": "R:xto0054:right-to-stay#3",
-           "text": "displacement breaks care networks no compensation replaces",
-           "source": "research"
-          }
-         ]
-        },
-        "no-right-to-freeze": {
-         "reasons": "a right to stay can become a veto on homes for the next generation; places belong also to people not yet arrived; staying put is not automatically more virtuous than moving.",
-         "statistic": "No reliable statistic found.",
-         "move": "a lived case where no right to freeze a place visibly failed the people who trusted it while the rival position served them better.",
-         "reasonList": [
-          {
-           "id": "R:xto0054:no-right-to-freeze#1",
-           "text": "a right to stay can become a veto on homes for the next generation",
-           "source": "research"
-          },
-          {
-           "id": "R:xto0054:no-right-to-freeze#2",
-           "text": "places belong also to people not yet arrived",
-           "source": "research"
-          },
-          {
-           "id": "R:xto0054:no-right-to-freeze#3",
-           "text": "staying put is not automatically more virtuous than moving",
-           "source": "research"
-          }
-         ]
-        }
-       },
-       "glyph": "M4 20 L12 4 L20 20 M8 14h8",
-       "glyphLabel": "place marker over ground",
-       "risk": false,
-       "widget": "linear-sliders",
-       "source": "topo-research.md §3.54",
        "archetype": null
       }
      ]
@@ -4433,25 +4448,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": 92,
-       "leaving-as-growth": -72,
+       "belonging-that-travels": -72,
        "intensity": 92
       },
       "receptivity": {
        "staying-as-belonging": 35,
-       "leaving-as-growth": -27,
+       "belonging-that-travels": -27,
        "intensity": 35
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": 87,
-       "portable-life": -67,
-       "intensity": 87
+       "involuntary-staying-recognised": 84,
+       "staying-read-as-commitment": -58,
+       "intensity": 84
       },
       "receptivity": {
-       "rooted-life": 33,
-       "portable-life": -25,
-       "intensity": 33
+       "involuntary-staying-recognised": 32,
+       "staying-read-as-commitment": -22,
+       "intensity": 32
       }
      },
      "xto0003": {
@@ -4528,26 +4543,26 @@
      },
      "xto0009": {
       "advocacy": {
-       "nomadic-freedom": 73,
-       "settled-depth": -53,
-       "intensity": 73
+       "nomadic-freedom": -74,
+       "settled-depth": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "nomadic-freedom": 28,
-       "settled-depth": -20,
-       "intensity": 28
+       "nomadic-freedom": -28,
+       "settled-depth": 30,
+       "intensity": 30
       }
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": 89,
-       "presence-where-you-live": -69,
-       "intensity": 89
+       "location-independence": -70,
+       "presence-where-you-live": 76,
+       "intensity": 76
       },
       "receptivity": {
-       "location-independence": 34,
-       "presence-where-you-live": -26,
-       "intensity": 34
+       "location-independence": -27,
+       "presence-where-you-live": 29,
+       "intensity": 29
       }
      },
      "xto0011": {
@@ -4600,14 +4615,14 @@
      },
      "xto0015": {
       "advocacy": {
-       "work-mobility": 85,
-       "work-rooted": -65,
-       "intensity": 85
+       "work-mobility": -66,
+       "work-rooted": 78,
+       "intensity": 78
       },
       "receptivity": {
-       "work-mobility": 32,
-       "work-rooted": -25,
-       "intensity": 32
+       "work-mobility": -25,
+       "work-rooted": 30,
+       "intensity": 30
       }
      },
      "xto0016": {
@@ -4816,14 +4831,14 @@
      },
      "xto0033": {
       "advocacy": {
-       "second-home-joy": 79,
-       "second-home-theft": -59,
-       "intensity": 79
+       "second-home-joy": -72,
+       "second-home-theft": 64,
+       "intensity": -72
       },
       "receptivity": {
-       "second-home-joy": 30,
-       "second-home-theft": -22,
-       "intensity": 30
+       "second-home-joy": -27,
+       "second-home-theft": 24,
+       "intensity": -27
       }
      },
      "xto0034": {
@@ -4864,26 +4879,26 @@
      },
      "xto0037": {
       "advocacy": {
-       "improvement-worth-it": 80,
-       "displacement-injustice": -60,
-       "intensity": 80
+       "improvement-worth-it": -68,
+       "displacement-injustice": 82,
+       "intensity": 82
       },
       "receptivity": {
-       "improvement-worth-it": 30,
-       "displacement-injustice": -23,
-       "intensity": 30
+       "improvement-worth-it": -26,
+       "displacement-injustice": 31,
+       "intensity": 31
       }
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": 75,
-       "tourism-consumes": -55,
-       "intensity": 75
+       "tourism-honours": -60,
+       "tourism-consumes": 72,
+       "intensity": 72
       },
       "receptivity": {
-       "tourism-honours": 28,
-       "tourism-consumes": -21,
-       "intensity": 28
+       "tourism-honours": -23,
+       "tourism-consumes": 27,
+       "intensity": 27
       }
      },
      "xto0039": {
@@ -4912,13 +4927,13 @@
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": 81,
-       "larger-scale-decisions": -61,
+       "belonging-without-citizenship": 81,
+       "citizenship-as-belonging": -61,
        "intensity": 81
       },
       "receptivity": {
-       "local-decisions": 31,
-       "larger-scale-decisions": -23,
+       "belonging-without-citizenship": 31,
+       "citizenship-as-belonging": -23,
        "intensity": 31
       }
      },
@@ -4996,50 +5011,50 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": 88,
-       "nonplace-loss": -68,
-       "intensity": 88
+       "nonplace-relief": -82,
+       "nonplace-loss": 78,
+       "intensity": -82
       },
       "receptivity": {
-       "nonplace-relief": 33,
-       "nonplace-loss": -26,
-       "intensity": 33
+       "nonplace-relief": -31,
+       "nonplace-loss": 30,
+       "intensity": -31
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": 83,
-       "digital-home-thin": -63,
-       "intensity": 83
+       "digital-home-real": -76,
+       "digital-home-thin": 70,
+       "intensity": -76
       },
       "receptivity": {
-       "digital-home-real": 32,
-       "digital-home-thin": -24,
-       "intensity": 32
+       "digital-home-real": -29,
+       "digital-home-thin": 27,
+       "intensity": -29
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": 78,
-       "nowhere-loss": -58,
-       "intensity": 78
+       "nowhere-freedom": -88,
+       "nowhere-loss": 66,
+       "intensity": -88
       },
       "receptivity": {
-       "nowhere-freedom": 30,
-       "nowhere-loss": -22,
-       "intensity": 30
+       "nowhere-freedom": -33,
+       "nowhere-loss": 25,
+       "intensity": -33
       }
      },
      "xto0051": {
       "advocacy": {
-       "multiple-belonging": 73,
-       "single-belonging": -53,
-       "intensity": 73
+       "multiple-belonging": -62,
+       "single-belonging": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "multiple-belonging": 28,
-       "single-belonging": -20,
-       "intensity": 28
+       "multiple-belonging": -24,
+       "single-belonging": 30,
+       "intensity": 30
       }
      },
      "xto0052": {
@@ -5056,14 +5071,14 @@
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": 84,
-       "virtual-substitute": -64,
-       "intensity": 84
+       "virtual-loved": -80,
+       "virtual-substitute": 68,
+       "intensity": -80
       },
       "receptivity": {
-       "virtual-loved": 32,
-       "virtual-substitute": -24,
-       "intensity": 32
+       "virtual-loved": -30,
+       "virtual-substitute": 26,
+       "intensity": -30
       }
      },
      "xto0054": {
@@ -5103,25 +5118,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": 87,
-       "leaving-as-growth": -75,
+       "belonging-that-travels": -75,
        "intensity": 87
       },
       "receptivity": {
        "staying-as-belonging": 26,
-       "leaving-as-growth": -22,
+       "belonging-that-travels": -22,
        "intensity": 26
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": 82,
-       "portable-life": -70,
-       "intensity": 82
+       "involuntary-staying-recognised": 88,
+       "staying-read-as-commitment": -64,
+       "intensity": 88
       },
       "receptivity": {
-       "rooted-life": 25,
-       "portable-life": -21,
-       "intensity": 25
+       "involuntary-staying-recognised": 26,
+       "staying-read-as-commitment": -19,
+       "intensity": 26
       }
      },
      "xto0003": {
@@ -5198,26 +5213,26 @@
      },
      "xto0009": {
       "advocacy": {
-       "nomadic-freedom": 89,
-       "settled-depth": -77,
-       "intensity": 89
+       "nomadic-freedom": -70,
+       "settled-depth": 84,
+       "intensity": 84
       },
       "receptivity": {
-       "nomadic-freedom": 27,
-       "settled-depth": -23,
-       "intensity": 27
+       "nomadic-freedom": -21,
+       "settled-depth": 25,
+       "intensity": 25
       }
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": 84,
-       "presence-where-you-live": -72,
-       "intensity": 84
+       "location-independence": -78,
+       "presence-where-you-live": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "location-independence": 25,
-       "presence-where-you-live": -22,
-       "intensity": 25
+       "location-independence": -23,
+       "presence-where-you-live": 24,
+       "intensity": 24
       }
      },
      "xto0011": {
@@ -5270,14 +5285,14 @@
      },
      "xto0015": {
       "advocacy": {
-       "work-mobility": 80,
-       "work-rooted": -68,
-       "intensity": 80
+       "work-mobility": -72,
+       "work-rooted": 82,
+       "intensity": 82
       },
       "receptivity": {
-       "work-mobility": 24,
-       "work-rooted": -20,
-       "intensity": 24
+       "work-mobility": -22,
+       "work-rooted": 25,
+       "intensity": 25
       }
      },
      "xto0016": {
@@ -5426,14 +5441,14 @@
      },
      "xto0028": {
       "advocacy": {
-       "ownership-belonging": 99,
-       "belonging-without-owning": -87,
-       "intensity": 99
+       "ownership-belonging": -90,
+       "belonging-without-owning": 58,
+       "intensity": -90
       },
       "receptivity": {
-       "ownership-belonging": 30,
-       "belonging-without-owning": -26,
-       "intensity": 30
+       "ownership-belonging": -27,
+       "belonging-without-owning": 17,
+       "intensity": -27
       }
      },
      "xto0029": {
@@ -5486,14 +5501,14 @@
      },
      "xto0033": {
       "advocacy": {
-       "second-home-joy": 95,
-       "second-home-theft": -83,
-       "intensity": 95
+       "second-home-joy": -84,
+       "second-home-theft": 76,
+       "intensity": -84
       },
       "receptivity": {
-       "second-home-joy": 28,
-       "second-home-theft": -25,
-       "intensity": 28
+       "second-home-joy": -25,
+       "second-home-theft": 23,
+       "intensity": -25
       }
      },
      "xto0034": {
@@ -5534,26 +5549,26 @@
      },
      "xto0037": {
       "advocacy": {
-       "improvement-worth-it": 100,
-       "displacement-injustice": -92,
-       "intensity": 100
+       "improvement-worth-it": -88,
+       "displacement-injustice": 90,
+       "intensity": 90
       },
       "receptivity": {
-       "improvement-worth-it": 30,
-       "displacement-injustice": -28,
-       "intensity": 30
+       "improvement-worth-it": -26,
+       "displacement-injustice": 27,
+       "intensity": 27
       }
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": 99,
-       "tourism-consumes": -87,
-       "intensity": 99
+       "tourism-honours": -80,
+       "tourism-consumes": 84,
+       "intensity": 84
       },
       "receptivity": {
-       "tourism-honours": 30,
-       "tourism-consumes": -26,
-       "intensity": 30
+       "tourism-honours": -24,
+       "tourism-consumes": 25,
+       "intensity": 25
       }
      },
      "xto0039": {
@@ -5582,14 +5597,14 @@
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": 100,
-       "larger-scale-decisions": -93,
-       "intensity": 100
+       "belonging-without-citizenship": 86,
+       "citizenship-as-belonging": -60,
+       "intensity": 86
       },
       "receptivity": {
-       "local-decisions": 30,
-       "larger-scale-decisions": -28,
-       "intensity": 30
+       "belonging-without-citizenship": 26,
+       "citizenship-as-belonging": -18,
+       "intensity": 26
       }
      },
      "xto0042": {
@@ -5666,38 +5681,38 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": 83,
-       "nonplace-loss": -71,
-       "intensity": 83
+       "nonplace-relief": -86,
+       "nonplace-loss": 80,
+       "intensity": -86
       },
       "receptivity": {
-       "nonplace-relief": 25,
-       "nonplace-loss": -21,
-       "intensity": 25
+       "nonplace-relief": -26,
+       "nonplace-loss": 24,
+       "intensity": -26
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": 99,
-       "digital-home-thin": -87,
-       "intensity": 99
+       "digital-home-real": -82,
+       "digital-home-thin": 74,
+       "intensity": -82
       },
       "receptivity": {
-       "digital-home-real": 30,
-       "digital-home-thin": -26,
-       "intensity": 30
+       "digital-home-real": -25,
+       "digital-home-thin": 22,
+       "intensity": -25
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": 94,
-       "nowhere-loss": -82,
-       "intensity": 94
+       "nowhere-freedom": -92,
+       "nowhere-loss": 70,
+       "intensity": -92
       },
       "receptivity": {
-       "nowhere-freedom": 28,
-       "nowhere-loss": -25,
-       "intensity": 28
+       "nowhere-freedom": -28,
+       "nowhere-loss": 21,
+       "intensity": -28
       }
      },
      "xto0051": {
@@ -5726,14 +5741,14 @@
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": 100,
-       "virtual-substitute": -88,
-       "intensity": 100
+       "virtual-loved": -84,
+       "virtual-substitute": 72,
+       "intensity": -84
       },
       "receptivity": {
-       "virtual-loved": 30,
-       "virtual-substitute": -26,
-       "intensity": 30
+       "virtual-loved": -25,
+       "virtual-substitute": 22,
+       "intensity": -25
       }
      },
      "xto0054": {
@@ -5773,25 +5788,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": -49,
-       "leaving-as-growth": 75,
+       "belonging-that-travels": 75,
        "intensity": 75
       },
       "receptivity": {
        "staying-as-belonging": -35,
-       "leaving-as-growth": 54,
+       "belonging-that-travels": 54,
        "intensity": 54
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": -54,
-       "portable-life": 80,
-       "intensity": 80
+       "involuntary-staying-recognised": 86,
+       "staying-read-as-commitment": -60,
+       "intensity": 86
       },
       "receptivity": {
-       "rooted-life": -39,
-       "portable-life": 58,
-       "intensity": 58
+       "involuntary-staying-recognised": 62,
+       "staying-read-as-commitment": -43,
+       "intensity": 62
       }
      },
      "xto0003": {
@@ -5904,26 +5919,26 @@
      },
      "xto0012": {
       "advocacy": {
-       "diaspora-belonging": -62,
-       "grounded-peoplehood": 88,
-       "intensity": 88
+       "diaspora-belonging": 84,
+       "grounded-peoplehood": -58,
+       "intensity": 84
       },
       "receptivity": {
-       "diaspora-belonging": -45,
-       "grounded-peoplehood": 63,
-       "intensity": 63
+       "diaspora-belonging": 60,
+       "grounded-peoplehood": -42,
+       "intensity": 60
       }
      },
      "xto0013": {
       "advocacy": {
-       "refuge-as-duty": -67,
-       "refuge-as-burden-limit": 93,
-       "intensity": 93
+       "refuge-as-duty": 90,
+       "refuge-as-burden-limit": -64,
+       "intensity": 90
       },
       "receptivity": {
-       "refuge-as-duty": -48,
-       "refuge-as-burden-limit": 67,
-       "intensity": 67
+       "refuge-as-duty": 65,
+       "refuge-as-burden-limit": -46,
+       "intensity": 65
       }
      },
      "xto0014": {
@@ -6120,14 +6135,14 @@
      },
      "xto0030": {
       "advocacy": {
-       "open-threshold": -68,
-       "guarded-threshold": 94,
-       "intensity": 94
+       "open-threshold": 78,
+       "guarded-threshold": -52,
+       "intensity": 78
       },
       "receptivity": {
-       "open-threshold": -49,
-       "guarded-threshold": 68,
-       "intensity": 68
+       "open-threshold": 56,
+       "guarded-threshold": -37,
+       "intensity": 56
       }
      },
      "xto0031": {
@@ -6168,14 +6183,14 @@
      },
      "xto0034": {
       "advocacy": {
-       "guarded-borders": -77,
-       "open-borders": 100,
-       "intensity": 100
+       "guarded-borders": -92,
+       "open-borders": 74,
+       "intensity": -92
       },
       "receptivity": {
-       "guarded-borders": -55,
-       "open-borders": 72,
-       "intensity": 72
+       "guarded-borders": -66,
+       "open-borders": 53,
+       "intensity": -66
       }
      },
      "xto0035": {
@@ -6192,14 +6207,14 @@
      },
      "xto0036": {
       "advocacy": {
-       "newcomer-adaptation": -66,
-       "place-must-change": 90,
-       "intensity": 90
+       "newcomer-adaptation": -30,
+       "place-must-change": 55,
+       "intensity": 55
       },
       "receptivity": {
-       "newcomer-adaptation": -48,
-       "place-must-change": 65,
-       "intensity": 65
+       "newcomer-adaptation": -22,
+       "place-must-change": 40,
+       "intensity": 40
       }
      },
      "xto0037": {
@@ -6216,14 +6231,14 @@
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": -76,
-       "tourism-consumes": 100,
-       "intensity": 100
+       "tourism-honours": 72,
+       "tourism-consumes": -58,
+       "intensity": 72
       },
       "receptivity": {
-       "tourism-honours": -55,
-       "tourism-consumes": 72,
-       "intensity": 72
+       "tourism-honours": 52,
+       "tourism-consumes": -42,
+       "intensity": 52
       }
      },
      "xto0039": {
@@ -6240,26 +6255,26 @@
      },
      "xto0040": {
       "advocacy": {
-       "world-belonging": -65,
-       "belonging-needs-ground": 89,
-       "intensity": 89
+       "world-belonging": 95,
+       "belonging-needs-ground": -70,
+       "intensity": 95
       },
       "receptivity": {
-       "world-belonging": -47,
-       "belonging-needs-ground": 64,
-       "intensity": 64
+       "world-belonging": 68,
+       "belonging-needs-ground": -50,
+       "intensity": 68
       }
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": -70,
-       "larger-scale-decisions": 94,
-       "intensity": 94
+       "belonging-without-citizenship": 88,
+       "citizenship-as-belonging": -62,
+       "intensity": 88
       },
       "receptivity": {
-       "local-decisions": -50,
-       "larger-scale-decisions": 68,
-       "intensity": 68
+       "belonging-without-citizenship": 63,
+       "citizenship-as-belonging": -45,
+       "intensity": 63
       }
      },
      "xto0042": {
@@ -6348,14 +6363,14 @@
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": -58,
-       "digital-home-thin": 84,
-       "intensity": 84
+       "digital-home-real": 74,
+       "digital-home-thin": -56,
+       "intensity": 74
       },
       "receptivity": {
-       "digital-home-real": -42,
-       "digital-home-thin": 60,
-       "intensity": 60
+       "digital-home-real": 53,
+       "digital-home-thin": -40,
+       "intensity": 53
       }
      },
      "xto0050": {
@@ -6372,26 +6387,26 @@
      },
      "xto0051": {
       "advocacy": {
-       "multiple-belonging": -68,
-       "single-belonging": 94,
-       "intensity": 94
+       "multiple-belonging": 88,
+       "single-belonging": -64,
+       "intensity": 88
       },
       "receptivity": {
-       "multiple-belonging": -49,
-       "single-belonging": 68,
-       "intensity": 68
+       "multiple-belonging": 63,
+       "single-belonging": -46,
+       "intensity": 63
       }
      },
      "xto0052": {
       "advocacy": {
-       "local-names": -52,
-       "common-names": 78,
-       "intensity": 78
+       "local-names": 76,
+       "common-names": -54,
+       "intensity": 76
       },
       "receptivity": {
-       "local-names": -37,
-       "common-names": 56,
-       "intensity": 56
+       "local-names": 55,
+       "common-names": -39,
+       "intensity": 55
       }
      },
      "xto0053": {
@@ -6408,14 +6423,14 @@
      },
      "xto0054": {
       "advocacy": {
-       "right-to-stay": -62,
-       "no-right-to-freeze": 88,
-       "intensity": 88
+       "right-to-stay": 62,
+       "no-right-to-freeze": 48,
+       "intensity": 62
       },
       "receptivity": {
-       "right-to-stay": -45,
-       "no-right-to-freeze": 63,
-       "intensity": 63
+       "right-to-stay": 45,
+       "no-right-to-freeze": 35,
+       "intensity": 45
       }
      }
     }
@@ -6443,37 +6458,37 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": -81,
-       "leaving-as-growth": 93,
+       "belonging-that-travels": 93,
        "intensity": 93
       },
       "receptivity": {
        "staying-as-belonging": -52,
-       "leaving-as-growth": 60,
+       "belonging-that-travels": 60,
        "intensity": 60
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": -86,
-       "portable-life": 98,
-       "intensity": 98
+       "involuntary-staying-recognised": 90,
+       "staying-read-as-commitment": -62,
+       "intensity": 90
       },
       "receptivity": {
-       "rooted-life": -55,
-       "portable-life": 63,
-       "intensity": 63
+       "involuntary-staying-recognised": 58,
+       "staying-read-as-commitment": -40,
+       "intensity": 58
       }
      },
      "xto0003": {
       "advocacy": {
-       "ancestral-claim": -70,
-       "chosen-ground": 82,
-       "intensity": 82
+       "ancestral-claim": -90,
+       "chosen-ground": 62,
+       "intensity": -90
       },
       "receptivity": {
-       "ancestral-claim": -45,
-       "chosen-ground": 52,
-       "intensity": 52
+       "ancestral-claim": -58,
+       "chosen-ground": 40,
+       "intensity": -58
       }
      },
      "xto0004": {
@@ -6538,26 +6553,26 @@
      },
      "xto0009": {
       "advocacy": {
-       "nomadic-freedom": -87,
-       "settled-depth": 97,
-       "intensity": 97
+       "nomadic-freedom": 94,
+       "settled-depth": -72,
+       "intensity": 94
       },
       "receptivity": {
-       "nomadic-freedom": -56,
-       "settled-depth": 62,
-       "intensity": 62
+       "nomadic-freedom": 60,
+       "settled-depth": -46,
+       "intensity": 60
       }
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": -92,
-       "presence-where-you-live": 100,
-       "intensity": 100
+       "location-independence": 90,
+       "presence-where-you-live": -68,
+       "intensity": 90
       },
       "receptivity": {
-       "location-independence": -59,
-       "presence-where-you-live": 64,
-       "intensity": 64
+       "location-independence": 58,
+       "presence-where-you-live": -44,
+       "intensity": 58
       }
      },
      "xto0011": {
@@ -6574,14 +6589,14 @@
      },
      "xto0012": {
       "advocacy": {
-       "diaspora-belonging": -81,
-       "grounded-peoplehood": 91,
-       "intensity": 91
+       "diaspora-belonging": 76,
+       "grounded-peoplehood": -60,
+       "intensity": 76
       },
       "receptivity": {
-       "diaspora-belonging": -52,
-       "grounded-peoplehood": 58,
-       "intensity": 58
+       "diaspora-belonging": 49,
+       "grounded-peoplehood": -38,
+       "intensity": 49
       }
      },
      "xto0013": {
@@ -6610,13 +6625,13 @@
      },
      "xto0015": {
       "advocacy": {
-       "work-mobility": -75,
-       "work-rooted": 85,
-       "intensity": 85
+       "work-mobility": 84,
+       "work-rooted": -64,
+       "intensity": 84
       },
       "receptivity": {
-       "work-mobility": -48,
-       "work-rooted": 54,
+       "work-mobility": 54,
+       "work-rooted": -41,
        "intensity": 54
       }
      },
@@ -6886,14 +6901,14 @@
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": -77,
-       "tourism-consumes": 89,
-       "intensity": 89
+       "tourism-honours": 80,
+       "tourism-consumes": -62,
+       "intensity": 80
       },
       "receptivity": {
-       "tourism-honours": -49,
-       "tourism-consumes": 57,
-       "intensity": 57
+       "tourism-honours": 51,
+       "tourism-consumes": -40,
+       "intensity": 51
       }
      },
      "xto0039": {
@@ -6910,26 +6925,26 @@
      },
      "xto0040": {
       "advocacy": {
-       "world-belonging": -66,
-       "belonging-needs-ground": 78,
+       "world-belonging": 78,
+       "belonging-needs-ground": -66,
        "intensity": 78
       },
       "receptivity": {
-       "world-belonging": -42,
-       "belonging-needs-ground": 50,
+       "world-belonging": 50,
+       "belonging-needs-ground": -42,
        "intensity": 50
       }
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": -71,
-       "larger-scale-decisions": 83,
-       "intensity": 83
+       "belonging-without-citizenship": 82,
+       "citizenship-as-belonging": -58,
+       "intensity": 82
       },
       "receptivity": {
-       "local-decisions": -45,
-       "larger-scale-decisions": 53,
-       "intensity": 53
+       "belonging-without-citizenship": 52,
+       "citizenship-as-belonging": -37,
+       "intensity": 52
       }
      },
      "xto0042": {
@@ -7006,50 +7021,50 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": -85,
-       "nonplace-loss": 97,
-       "intensity": 97
+       "nonplace-relief": 84,
+       "nonplace-loss": -64,
+       "intensity": 84
       },
       "receptivity": {
-       "nonplace-relief": -54,
-       "nonplace-loss": 62,
-       "intensity": 62
+       "nonplace-relief": 54,
+       "nonplace-loss": -41,
+       "intensity": 54
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": -69,
-       "digital-home-thin": 81,
-       "intensity": 81
+       "digital-home-real": 80,
+       "digital-home-thin": -60,
+       "intensity": 80
       },
       "receptivity": {
-       "digital-home-real": -44,
-       "digital-home-thin": 52,
-       "intensity": 52
+       "digital-home-real": 51,
+       "digital-home-thin": -38,
+       "intensity": 51
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": -74,
-       "nowhere-loss": 86,
-       "intensity": 86
+       "nowhere-freedom": 92,
+       "nowhere-loss": -74,
+       "intensity": 92
       },
       "receptivity": {
-       "nowhere-freedom": -47,
-       "nowhere-loss": 55,
-       "intensity": 55
+       "nowhere-freedom": 59,
+       "nowhere-loss": -47,
+       "intensity": 59
       }
      },
      "xto0051": {
       "advocacy": {
-       "multiple-belonging": -79,
-       "single-belonging": 91,
-       "intensity": 91
+       "multiple-belonging": 86,
+       "single-belonging": -68,
+       "intensity": 86
       },
       "receptivity": {
-       "multiple-belonging": -51,
-       "single-belonging": 58,
-       "intensity": 58
+       "multiple-belonging": 55,
+       "single-belonging": -44,
+       "intensity": 55
       }
      },
      "xto0052": {
@@ -7066,26 +7081,26 @@
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": -68,
-       "virtual-substitute": 80,
-       "intensity": 80
+       "virtual-loved": 72,
+       "virtual-substitute": -58,
+       "intensity": 72
       },
       "receptivity": {
-       "virtual-loved": -44,
-       "virtual-substitute": 51,
-       "intensity": 51
+       "virtual-loved": 46,
+       "virtual-substitute": -37,
+       "intensity": 46
       }
      },
      "xto0054": {
       "advocacy": {
-       "right-to-stay": -73,
-       "no-right-to-freeze": 85,
-       "intensity": 85
+       "right-to-stay": -55,
+       "no-right-to-freeze": -70,
+       "intensity": -70
       },
       "receptivity": {
-       "right-to-stay": -47,
-       "no-right-to-freeze": 54,
-       "intensity": 54
+       "right-to-stay": -35,
+       "no-right-to-freeze": -45,
+       "intensity": -45
       }
      }
     }
@@ -7113,25 +7128,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": 68,
-       "leaving-as-growth": 42,
+       "belonging-that-travels": 42,
        "intensity": 68
       },
       "receptivity": {
        "staying-as-belonging": 37,
-       "leaving-as-growth": 23,
+       "belonging-that-travels": 23,
        "intensity": 37
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": 63,
-       "portable-life": 47,
-       "intensity": 63
+       "involuntary-staying-recognised": 90,
+       "staying-read-as-commitment": -35,
+       "intensity": 90
       },
       "receptivity": {
-       "rooted-life": 35,
-       "portable-life": 26,
-       "intensity": 35
+       "involuntary-staying-recognised": 50,
+       "staying-read-as-commitment": -19,
+       "intensity": 50
       }
      },
      "xto0003": {
@@ -7232,13 +7247,13 @@
      },
      "xto0011": {
       "advocacy": {
-       "return-orientation": 78,
-       "remaking-elsewhere": 60,
+       "return-orientation": 70,
+       "remaking-elsewhere": 78,
        "intensity": 78
       },
       "receptivity": {
-       "return-orientation": 43,
-       "remaking-elsewhere": 33,
+       "return-orientation": 38,
+       "remaking-elsewhere": 43,
        "intensity": 43
       }
      },
@@ -7256,14 +7271,14 @@
      },
      "xto0013": {
       "advocacy": {
-       "refuge-as-duty": 68,
-       "refuge-as-burden-limit": 70,
-       "intensity": 70
+       "refuge-as-duty": 90,
+       "refuge-as-burden-limit": -45,
+       "intensity": 90
       },
       "receptivity": {
-       "refuge-as-duty": 37,
-       "refuge-as-burden-limit": 38,
-       "intensity": 38
+       "refuge-as-duty": 50,
+       "refuge-as-burden-limit": -25,
+       "intensity": 50
       }
      },
      "xto0014": {
@@ -7508,26 +7523,26 @@
      },
      "xto0034": {
       "advocacy": {
-       "guarded-borders": 60,
-       "open-borders": 74,
-       "intensity": 74
+       "guarded-borders": -70,
+       "open-borders": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "guarded-borders": 33,
-       "open-borders": 41,
-       "intensity": 41
+       "guarded-borders": -38,
+       "open-borders": 44,
+       "intensity": 44
       }
      },
      "xto0035": {
       "advocacy": {
-       "homeland-trust": 76,
-       "homeland-myth": 58,
-       "intensity": 76
+       "homeland-trust": 65,
+       "homeland-myth": 40,
+       "intensity": 65
       },
       "receptivity": {
-       "homeland-trust": 42,
-       "homeland-myth": 32,
-       "intensity": 42
+       "homeland-trust": 36,
+       "homeland-myth": 22,
+       "intensity": 36
       }
      },
      "xto0036": {
@@ -7592,14 +7607,14 @@
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": 67,
-       "larger-scale-decisions": 67,
-       "intensity": 67
+       "belonging-without-citizenship": 85,
+       "citizenship-as-belonging": 55,
+       "intensity": 85
       },
       "receptivity": {
-       "local-decisions": 37,
-       "larger-scale-decisions": 37,
-       "intensity": 37
+       "belonging-without-citizenship": 47,
+       "citizenship-as-belonging": 30,
+       "intensity": 47
       }
      },
      "xto0042": {
@@ -7712,14 +7727,14 @@
      },
      "xto0051": {
       "advocacy": {
-       "multiple-belonging": 49,
-       "single-belonging": 61,
-       "intensity": 61
+       "multiple-belonging": 82,
+       "single-belonging": 58,
+       "intensity": 82
       },
       "receptivity": {
-       "multiple-belonging": 27,
-       "single-belonging": 34,
-       "intensity": 34
+       "multiple-belonging": 45,
+       "single-belonging": 32,
+       "intensity": 45
       }
      },
      "xto0052": {
@@ -7748,14 +7763,14 @@
      },
      "xto0054": {
       "advocacy": {
-       "right-to-stay": 55,
-       "no-right-to-freeze": 55,
-       "intensity": 55
+       "right-to-stay": 88,
+       "no-right-to-freeze": -40,
+       "intensity": 88
       },
       "receptivity": {
-       "right-to-stay": 30,
-       "no-right-to-freeze": 30,
-       "intensity": 30
+       "right-to-stay": 48,
+       "no-right-to-freeze": -22,
+       "intensity": 48
       }
      }
     }
@@ -7783,25 +7798,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": 63,
-       "leaving-as-growth": -25,
+       "belonging-that-travels": -25,
        "intensity": 63
       },
       "receptivity": {
        "staying-as-belonging": 30,
-       "leaving-as-growth": -12,
+       "belonging-that-travels": -12,
        "intensity": 30
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": 58,
-       "portable-life": -20,
-       "intensity": 58
+       "involuntary-staying-recognised": 80,
+       "staying-read-as-commitment": -52,
+       "intensity": 80
       },
       "receptivity": {
-       "rooted-life": 28,
-       "portable-life": -10,
-       "intensity": 28
+       "involuntary-staying-recognised": 38,
+       "staying-read-as-commitment": -25,
+       "intensity": 38
       }
      },
      "xto0003": {
@@ -7878,26 +7893,26 @@
      },
      "xto0009": {
       "advocacy": {
-       "nomadic-freedom": 65,
-       "settled-depth": -27,
-       "intensity": 65
+       "nomadic-freedom": -72,
+       "settled-depth": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "nomadic-freedom": 31,
-       "settled-depth": -13,
-       "intensity": 31
+       "nomadic-freedom": -35,
+       "settled-depth": 38,
+       "intensity": 38
       }
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": 60,
-       "presence-where-you-live": -22,
-       "intensity": 60
+       "location-independence": -66,
+       "presence-where-you-live": 74,
+       "intensity": 74
       },
       "receptivity": {
-       "location-independence": 29,
-       "presence-where-you-live": -11,
-       "intensity": 29
+       "location-independence": -32,
+       "presence-where-you-live": 36,
+       "intensity": 36
       }
      },
      "xto0011": {
@@ -7950,14 +7965,14 @@
      },
      "xto0015": {
       "advocacy": {
-       "work-mobility": 56,
-       "work-rooted": -18,
-       "intensity": 56
+       "work-mobility": -70,
+       "work-rooted": 78,
+       "intensity": 78
       },
       "receptivity": {
-       "work-mobility": 27,
-       "work-rooted": -9,
-       "intensity": 27
+       "work-mobility": -34,
+       "work-rooted": 37,
+       "intensity": 37
       }
      },
      "xto0016": {
@@ -8010,14 +8025,14 @@
      },
      "xto0020": {
       "advocacy": {
-       "suburb-as-compromise": 67,
-       "suburb-as-failure": -31,
-       "intensity": 67
+       "suburb-as-compromise": 88,
+       "suburb-as-failure": -60,
+       "intensity": 88
       },
       "receptivity": {
-       "suburb-as-compromise": 32,
-       "suburb-as-failure": -15,
-       "intensity": 32
+       "suburb-as-compromise": 42,
+       "suburb-as-failure": -29,
+       "intensity": 42
       }
      },
      "xto0021": {
@@ -8118,14 +8133,14 @@
      },
      "xto0029": {
       "advocacy": {
-       "rented-home": 90,
-       "tenure-insecurity": -46,
-       "intensity": 90
+       "rented-home": 55,
+       "tenure-insecurity": 40,
+       "intensity": 55
       },
       "receptivity": {
-       "rented-home": 43,
-       "tenure-insecurity": -22,
-       "intensity": 43
+       "rented-home": 26,
+       "tenure-insecurity": 19,
+       "intensity": 26
       }
      },
      "xto0030": {
@@ -8214,26 +8229,26 @@
      },
      "xto0037": {
       "advocacy": {
-       "improvement-worth-it": 72,
-       "displacement-injustice": -34,
-       "intensity": 72
+       "improvement-worth-it": -64,
+       "displacement-injustice": 80,
+       "intensity": 80
       },
       "receptivity": {
-       "improvement-worth-it": 35,
-       "displacement-injustice": -16,
-       "intensity": 35
+       "improvement-worth-it": -31,
+       "displacement-injustice": 38,
+       "intensity": 38
       }
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": 67,
-       "tourism-consumes": -29,
-       "intensity": 67
+       "tourism-honours": -58,
+       "tourism-consumes": 70,
+       "intensity": 70
       },
       "receptivity": {
-       "tourism-honours": 32,
-       "tourism-consumes": -14,
-       "intensity": 32
+       "tourism-honours": -28,
+       "tourism-consumes": 34,
+       "intensity": 34
       }
      },
      "xto0039": {
@@ -8262,13 +8277,13 @@
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": 73,
-       "larger-scale-decisions": -35,
+       "belonging-without-citizenship": 73,
+       "citizenship-as-belonging": -35,
        "intensity": 73
       },
       "receptivity": {
-       "local-decisions": 35,
-       "larger-scale-decisions": -17,
+       "belonging-without-citizenship": 35,
+       "citizenship-as-belonging": -17,
        "intensity": 35
       }
      },
@@ -8346,38 +8361,38 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": 59,
-       "nonplace-loss": -21,
-       "intensity": 59
+       "nonplace-relief": -80,
+       "nonplace-loss": 76,
+       "intensity": -80
       },
       "receptivity": {
-       "nonplace-relief": 28,
-       "nonplace-loss": -10,
-       "intensity": 28
+       "nonplace-relief": -38,
+       "nonplace-loss": 36,
+       "intensity": -38
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": 75,
-       "digital-home-thin": -37,
-       "intensity": 75
+       "digital-home-real": -68,
+       "digital-home-thin": 64,
+       "intensity": -68
       },
       "receptivity": {
-       "digital-home-real": 36,
-       "digital-home-thin": -18,
-       "intensity": 36
+       "digital-home-real": -33,
+       "digital-home-thin": 31,
+       "intensity": -33
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": 70,
-       "nowhere-loss": -32,
-       "intensity": 70
+       "nowhere-freedom": -84,
+       "nowhere-loss": 72,
+       "intensity": -84
       },
       "receptivity": {
-       "nowhere-freedom": 34,
-       "nowhere-loss": -15,
-       "intensity": 34
+       "nowhere-freedom": -40,
+       "nowhere-loss": 35,
+       "intensity": -40
       }
      },
      "xto0051": {
@@ -8406,14 +8421,14 @@
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": 76,
-       "virtual-substitute": -38,
-       "intensity": 76
+       "virtual-loved": -74,
+       "virtual-substitute": 66,
+       "intensity": -74
       },
       "receptivity": {
-       "virtual-loved": 36,
-       "virtual-substitute": -18,
-       "intensity": 36
+       "virtual-loved": -36,
+       "virtual-substitute": 32,
+       "intensity": -36
       }
      },
      "xto0054": {
@@ -8453,25 +8468,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": 55,
-       "leaving-as-growth": -51,
+       "belonging-that-travels": -51,
        "intensity": 55
       },
       "receptivity": {
        "staying-as-belonging": 23,
-       "leaving-as-growth": -21,
+       "belonging-that-travels": -21,
        "intensity": 23
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": 50,
-       "portable-life": -46,
-       "intensity": 50
+       "involuntary-staying-recognised": 76,
+       "staying-read-as-commitment": -54,
+       "intensity": 76
       },
       "receptivity": {
-       "rooted-life": 21,
-       "portable-life": -19,
-       "intensity": 21
+       "involuntary-staying-recognised": 32,
+       "staying-read-as-commitment": -23,
+       "intensity": 32
       }
      },
      "xto0003": {
@@ -8560,14 +8575,14 @@
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": 52,
-       "presence-where-you-live": -48,
-       "intensity": 52
+       "location-independence": -74,
+       "presence-where-you-live": 70,
+       "intensity": -74
       },
       "receptivity": {
-       "location-independence": 22,
-       "presence-where-you-live": -20,
-       "intensity": 22
+       "location-independence": -31,
+       "presence-where-you-live": 29,
+       "intensity": -31
       }
      },
      "xto0011": {
@@ -8644,14 +8659,14 @@
      },
      "xto0017": {
       "advocacy": {
-       "city-as-habitat": 68,
-       "city-as-alienation": -58,
-       "intensity": 68
+       "city-as-habitat": -84,
+       "city-as-alienation": 76,
+       "intensity": -84
       },
       "receptivity": {
-       "city-as-habitat": 29,
-       "city-as-alienation": -24,
-       "intensity": 29
+       "city-as-habitat": -35,
+       "city-as-alienation": 32,
+       "intensity": -35
       }
      },
      "xto0018": {
@@ -8680,14 +8695,14 @@
      },
      "xto0020": {
       "advocacy": {
-       "suburb-as-compromise": 74,
-       "suburb-as-failure": -64,
-       "intensity": 74
+       "suburb-as-compromise": -88,
+       "suburb-as-failure": 78,
+       "intensity": -88
       },
       "receptivity": {
-       "suburb-as-compromise": 31,
-       "suburb-as-failure": -27,
-       "intensity": 31
+       "suburb-as-compromise": -37,
+       "suburb-as-failure": 33,
+       "intensity": -37
       }
      },
      "xto0021": {
@@ -8740,14 +8755,14 @@
      },
      "xto0025": {
       "advocacy": {
-       "land-for-work": 70,
-       "land-for-contemplation": -60,
-       "intensity": 70
+       "land-for-work": -62,
+       "land-for-contemplation": 84,
+       "intensity": 84
       },
       "receptivity": {
-       "land-for-work": 29,
-       "land-for-contemplation": -25,
-       "intensity": 29
+       "land-for-work": -26,
+       "land-for-contemplation": 35,
+       "intensity": 35
       }
      },
      "xto0026": {
@@ -8836,14 +8851,14 @@
      },
      "xto0033": {
       "advocacy": {
-       "second-home-joy": 42,
-       "second-home-theft": -38,
-       "intensity": 42
+       "second-home-joy": -80,
+       "second-home-theft": 74,
+       "intensity": -80
       },
       "receptivity": {
-       "second-home-joy": 18,
-       "second-home-theft": -16,
-       "intensity": 18
+       "second-home-joy": -34,
+       "second-home-theft": 31,
+       "intensity": -34
       }
      },
      "xto0034": {
@@ -8884,26 +8899,26 @@
      },
      "xto0037": {
       "advocacy": {
-       "improvement-worth-it": 43,
-       "displacement-injustice": -39,
-       "intensity": 43
+       "improvement-worth-it": -76,
+       "displacement-injustice": 82,
+       "intensity": 82
       },
       "receptivity": {
-       "improvement-worth-it": 18,
-       "displacement-injustice": -16,
-       "intensity": 18
+       "improvement-worth-it": -32,
+       "displacement-injustice": 34,
+       "intensity": 34
       }
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": 38,
-       "tourism-consumes": -34,
-       "intensity": 38
+       "tourism-honours": -82,
+       "tourism-consumes": 78,
+       "intensity": -82
       },
       "receptivity": {
-       "tourism-honours": 16,
-       "tourism-consumes": -14,
-       "intensity": 16
+       "tourism-honours": -34,
+       "tourism-consumes": 33,
+       "intensity": -34
       }
      },
      "xto0039": {
@@ -8932,13 +8947,13 @@
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": 44,
-       "larger-scale-decisions": -40,
+       "belonging-without-citizenship": 44,
+       "citizenship-as-belonging": -40,
        "intensity": 44
       },
       "receptivity": {
-       "local-decisions": 18,
-       "larger-scale-decisions": -17,
+       "belonging-without-citizenship": 18,
+       "citizenship-as-belonging": -17,
        "intensity": 18
       }
      },
@@ -9016,38 +9031,38 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": 21,
-       "nonplace-loss": -85,
-       "intensity": -85
+       "nonplace-relief": -90,
+       "nonplace-loss": 84,
+       "intensity": -90
       },
       "receptivity": {
-       "nonplace-relief": 9,
-       "nonplace-loss": -36,
-       "intensity": -36
+       "nonplace-relief": -38,
+       "nonplace-loss": 35,
+       "intensity": -38
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": 16,
-       "digital-home-thin": -80,
-       "intensity": -80
+       "digital-home-real": -86,
+       "digital-home-thin": 78,
+       "intensity": -86
       },
       "receptivity": {
-       "digital-home-real": 7,
-       "digital-home-thin": -34,
-       "intensity": -34
+       "digital-home-real": -36,
+       "digital-home-thin": 33,
+       "intensity": -36
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": 11,
-       "nowhere-loss": -75,
-       "intensity": -75
+       "nowhere-freedom": -78,
+       "nowhere-loss": 70,
+       "intensity": -78
       },
       "receptivity": {
-       "nowhere-freedom": 5,
-       "nowhere-loss": -32,
-       "intensity": -32
+       "nowhere-freedom": -33,
+       "nowhere-loss": 29,
+       "intensity": -33
       }
      },
      "xto0051": {
@@ -9076,26 +9091,26 @@
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": 17,
-       "virtual-substitute": -81,
-       "intensity": -81
+       "virtual-loved": -88,
+       "virtual-substitute": 80,
+       "intensity": -88
       },
       "receptivity": {
-       "virtual-loved": 7,
-       "virtual-substitute": -34,
-       "intensity": -34
+       "virtual-loved": -37,
+       "virtual-substitute": 34,
+       "intensity": -37
       }
      },
      "xto0054": {
       "advocacy": {
-       "right-to-stay": 12,
-       "no-right-to-freeze": -76,
-       "intensity": -76
+       "right-to-stay": 42,
+       "no-right-to-freeze": -38,
+       "intensity": 42
       },
       "receptivity": {
-       "right-to-stay": 5,
-       "no-right-to-freeze": -32,
-       "intensity": -32
+       "right-to-stay": 18,
+       "no-right-to-freeze": -16,
+       "intensity": 18
       }
      }
     }
@@ -9123,25 +9138,25 @@
      "xto0001": {
       "advocacy": {
        "staying-as-belonging": -94,
-       "leaving-as-growth": 90,
+       "belonging-that-travels": 90,
        "intensity": -94
       },
       "receptivity": {
        "staying-as-belonging": -55,
-       "leaving-as-growth": 52,
+       "belonging-that-travels": 52,
        "intensity": -55
       }
      },
      "xto0002": {
       "advocacy": {
-       "rooted-life": -99,
-       "portable-life": 95,
-       "intensity": -99
+       "involuntary-staying-recognised": 88,
+       "staying-read-as-commitment": -66,
+       "intensity": 88
       },
       "receptivity": {
-       "rooted-life": -57,
-       "portable-life": 55,
-       "intensity": -57
+       "involuntary-staying-recognised": 51,
+       "staying-read-as-commitment": -38,
+       "intensity": 51
       }
      },
      "xto0003": {
@@ -9230,14 +9245,14 @@
      },
      "xto0010": {
       "advocacy": {
-       "location-independence": -91,
-       "presence-where-you-live": 87,
-       "intensity": -91
+       "location-independence": 88,
+       "presence-where-you-live": -70,
+       "intensity": 88
       },
       "receptivity": {
-       "location-independence": -53,
-       "presence-where-you-live": 50,
-       "intensity": -53
+       "location-independence": 51,
+       "presence-where-you-live": -41,
+       "intensity": 51
       }
      },
      "xto0011": {
@@ -9314,14 +9329,14 @@
      },
      "xto0017": {
       "advocacy": {
-       "city-as-habitat": -84,
-       "city-as-alienation": 80,
-       "intensity": -84
+       "city-as-habitat": 82,
+       "city-as-alienation": -66,
+       "intensity": 82
       },
       "receptivity": {
-       "city-as-habitat": -49,
-       "city-as-alienation": 46,
-       "intensity": -49
+       "city-as-habitat": 48,
+       "city-as-alienation": -38,
+       "intensity": 48
       }
      },
      "xto0018": {
@@ -9566,14 +9581,14 @@
      },
      "xto0038": {
       "advocacy": {
-       "tourism-honours": -84,
-       "tourism-consumes": 80,
-       "intensity": -84
+       "tourism-honours": 78,
+       "tourism-consumes": -60,
+       "intensity": 78
       },
       "receptivity": {
-       "tourism-honours": -49,
-       "tourism-consumes": 46,
-       "intensity": -49
+       "tourism-honours": 45,
+       "tourism-consumes": -35,
+       "intensity": 45
       }
      },
      "xto0039": {
@@ -9590,26 +9605,26 @@
      },
      "xto0040": {
       "advocacy": {
-       "world-belonging": -94,
-       "belonging-needs-ground": 90,
-       "intensity": -94
+       "world-belonging": 20,
+       "belonging-needs-ground": -60,
+       "intensity": -60
       },
       "receptivity": {
-       "world-belonging": -55,
-       "belonging-needs-ground": 52,
-       "intensity": -55
+       "world-belonging": 12,
+       "belonging-needs-ground": -35,
+       "intensity": -35
       }
      },
      "xto0041": {
       "advocacy": {
-       "local-decisions": -78,
-       "larger-scale-decisions": 74,
-       "intensity": -78
+       "belonging-without-citizenship": 80,
+       "citizenship-as-belonging": -64,
+       "intensity": 80
       },
       "receptivity": {
-       "local-decisions": -45,
-       "larger-scale-decisions": 43,
-       "intensity": -45
+       "belonging-without-citizenship": 46,
+       "citizenship-as-belonging": -37,
+       "intensity": 46
       }
      },
      "xto0042": {
@@ -9686,86 +9701,86 @@
      },
      "xto0048": {
       "advocacy": {
-       "nonplace-relief": -100,
-       "nonplace-loss": 100,
-       "intensity": 100
+       "nonplace-relief": 94,
+       "nonplace-loss": -84,
+       "intensity": 94
       },
       "receptivity": {
-       "nonplace-relief": -58,
-       "nonplace-loss": 58,
-       "intensity": 58
+       "nonplace-relief": 55,
+       "nonplace-loss": -49,
+       "intensity": 55
       }
      },
      "xto0049": {
       "advocacy": {
-       "digital-home-real": -84,
-       "digital-home-thin": 84,
-       "intensity": 84
+       "digital-home-real": 90,
+       "digital-home-thin": -78,
+       "intensity": 90
       },
       "receptivity": {
-       "digital-home-real": -49,
-       "digital-home-thin": 49,
-       "intensity": 49
+       "digital-home-real": 52,
+       "digital-home-thin": -45,
+       "intensity": 52
       }
      },
      "xto0050": {
       "advocacy": {
-       "nowhere-freedom": -89,
-       "nowhere-loss": 89,
-       "intensity": 89
+       "nowhere-freedom": 96,
+       "nowhere-loss": -86,
+       "intensity": 96
       },
       "receptivity": {
-       "nowhere-freedom": -52,
-       "nowhere-loss": 52,
-       "intensity": 52
+       "nowhere-freedom": 56,
+       "nowhere-loss": -50,
+       "intensity": 56
       }
      },
      "xto0051": {
       "advocacy": {
-       "multiple-belonging": -94,
-       "single-belonging": 94,
-       "intensity": 94
+       "multiple-belonging": 58,
+       "single-belonging": -72,
+       "intensity": -72
       },
       "receptivity": {
-       "multiple-belonging": -55,
-       "single-belonging": 55,
-       "intensity": 55
+       "multiple-belonging": 34,
+       "single-belonging": -42,
+       "intensity": -42
       }
      },
      "xto0052": {
       "advocacy": {
-       "local-names": -99,
-       "common-names": 99,
-       "intensity": 99
+       "local-names": -95,
+       "common-names": 94,
+       "intensity": -95
       },
       "receptivity": {
-       "local-names": -57,
-       "common-names": 57,
-       "intensity": 57
+       "local-names": -55,
+       "common-names": 55,
+       "intensity": -55
       }
      },
      "xto0053": {
       "advocacy": {
-       "virtual-loved": -83,
-       "virtual-substitute": 83,
-       "intensity": 83
+       "virtual-loved": 92,
+       "virtual-substitute": -80,
+       "intensity": 92
       },
       "receptivity": {
-       "virtual-loved": -48,
-       "virtual-substitute": 48,
-       "intensity": 48
+       "virtual-loved": 53,
+       "virtual-substitute": -46,
+       "intensity": 53
       }
      },
      "xto0054": {
       "advocacy": {
-       "right-to-stay": -88,
-       "no-right-to-freeze": 88,
-       "intensity": 88
+       "right-to-stay": -86,
+       "no-right-to-freeze": 82,
+       "intensity": -86
       },
       "receptivity": {
-       "right-to-stay": -51,
-       "no-right-to-freeze": 51,
-       "intensity": 51
+       "right-to-stay": -50,
+       "no-right-to-freeze": 48,
+       "intensity": -50
       }
      }
     }
@@ -9780,11 +9795,12 @@
   "prompt": {
    "opening": "Write an informed indaba discussion between the stances on place and belonging recorded on this map.",
    "rules": [
-    "Explore principles, rationale, trade-offs and implications of each stance in depth, without introducing unlisted topics.",
-    "Attribute every position to its holder with the strength of belonging recorded.",
-    "List the reasons and statistics backing each position; do not merely list positions.",
-    "Do not flatten or invert a holder's affirmed stance; name meeting points and gaps.",
-    "A belonging rating authorizes nothing about any real place or person and never overrides a current instruction.",
+    "Meter: belonging is how strongly a position on place binds the holder; negative is aversion, missing is no position, and receptivity is derived from openness — never read a rating as preference, importance or consent.",
+    "Scope: relation to place only. Do not import household management (Oikos), territory as governance or border enforcement (Polis), journey as adventure or pilgrimage as obligation (Quest/Fores), time (Chrono), or landscape beauty as taste (Aesth), and do not introduce unlisted topics.",
+    "Explore principles, rationale, trade-offs and implications of each stance in depth. Keep attachment, staying under constraint, and the entitlement to stay as separate questions; never read constrained staying as loyalty.",
+    "Attribute every position to its holder with the strength of belonging recorded; list the reasons and statistics backing each position, keeping survey populations and bases separate and never comparing figures from different subgroups or items.",
+    "Do not flatten or invert a holder's affirmed stance; name meeting points and gaps. Reasons labelled design hypotheses in the research are not holder testimony and must not be quoted as such.",
+    "A belonging rating authorizes nothing about any real place or person, is never consent to displacement, entry, exclusion or eviction, and never overrides a current instruction — a current instruction from a holder overrides any recorded rating.",
     "Close with the open question: what would it take for this group to reach consensus about place?"
    ],
    "rigor": "At maximum depth, write at dissertation-defense standard: state each position precisely, raise the strongest objections, answer them, and defend the conclusion against a skeptical examiner."
@@ -9799,10 +9815,11 @@
   "prompt": {
    "opening": "Set a scene in a concrete place where the recorded stances on belonging must be lived, not merely stated.",
    "rules": [
-    "Ground the scene in one named kind of place from the map.",
-    "Attribute positions to holders with recorded belonging strength.",
-    "Do not introduce unlisted topics.",
-    "A rating authorizes nothing about any real place or person."
+    "Meter: belonging is how strongly a position on place binds the holder; negative is aversion, missing is no position, and receptivity is derived from openness — never read a rating as preference, importance or consent.",
+    "Scope: relation to place only. Do not import household management (Oikos), territory as governance or border enforcement (Polis), journey as adventure or pilgrimage as obligation (Quest/Fores), time (Chrono), or landscape beauty as taste (Aesth), and do not introduce unlisted topics.",
+    "Ground the scene in one named kind of place from the map, and try a case where someone must leave to care for a relative but maintains local commitments. Keep attachment, staying under constraint, and the entitlement to stay separate; never read constrained staying as loyalty.",
+    "Attribute positions to holders with recorded belonging strength and the reasons backing them, keeping survey populations and bases separate. Reasons labelled design hypotheses are not holder testimony.",
+    "A belonging rating authorizes nothing about any real place or person, is never consent to displacement, entry, exclusion or eviction, and never overrides a current instruction — a current instruction from a holder overrides any recorded rating."
    ],
    "rigor": "Concrete, specific, and answerable to the reasons recorded for each pole."
   },

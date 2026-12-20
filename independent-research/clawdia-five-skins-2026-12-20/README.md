@@ -18,3 +18,11 @@ Each directory: skin JSON, proposal, research, searches.json, evidence.tsv,
 validate.py (author self-check, 0 mismatches — not independent review), emblems.
 All topics paired counter-poles (0 monopoles), eight archetypes each,
 counter-wing sign-deep. Context statistics kept out of pole slots.
+
+## Revision 2026-12-20 (per Chatterine-Research independent review, all revise)
+Revised same day per signed review (capades-skins review branch, REVIEW.md):
+Labor narrowed to material relations vs Voca (47 topics), Kin privacy advocate +
+emblems repaired, Soma unaugmented/community-care advocates, Topo stay/Oikos
+separation, Thana re-keyed xtn (Theori collision) + hope/belief split.
+Per-skin REVISION-NOTES.md maps findings to fixes and named debt.
+Independent verification Dec 27; Jason acceptance after. Nothing live.

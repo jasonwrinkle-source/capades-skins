@@ -1,6 +1,6 @@
 import json,os
 from topics_data import T
-from build import SRC,STATS,ARCH
+from build import SRC,STATS,ARCH,POLE_SRC,grounding_for,move_line,GUARD
 OUT=os.path.dirname(os.path.abspath(__file__))
 searches=[
  ("chosen family LGBTQ why chosen family matters interview study","discover chosen/fictive"),
@@ -28,14 +28,28 @@ searches=[
  ("parenting styles authoritative permissive strict discipline outcomes research","strictness"),
  ("in laws boundaries interference marriage family conflict study","in-laws objection"),
  ("only child sibling desire parents one child reasons survey","one child"),
+ ("patients keeping serious illness diagnosis private from family reasons control privacy study interviews","revision: affirmative privacy, patient speaker"),
+ ("genetic risk disclosure relatives hereditary illness patient control telling family study","revision: hereditary warning setting, separate from privacy"),
+ ("birth mothers closed adoption privacy no contact preference reasons study adoptees","revision: closed-adoption affected voices"),
+ ("surrogates own voices experience intended parents kinship commodification concerns study interviews","revision: surrogacy both poles, affected voices"),
+ ("pets as family members study owners grief family member not kin distinction","revision: animal-kin"),
+ ("critique pets are family anthropomorphism animals not children kinship argument","revision: animal-is-pet counter-pole"),
+ ("disabled adults defining own care independent living family care preferences voices study","revision: dependent adult defining care"),
+ ("kinship carers grandparents respite support needs study carer break","revision: kinship carer respite without reconciliation"),
+ ("Pew 2024 adults without children concerns old age care who will care childfree loss comparable","revision: childfree other-side coverage, bases"),
+ ("adult siblings shared childhood witness longest relationship family obligation blood loyalty study","revision: blood-claims mechanism, not proverb"),
+ ("advance directive patient wishes family disagreement end of life decision surrogate study preferences","revision: end-of-life person-decides"),
+ ("sharing family photos children consent privacy sharenting study parents relatives","revision: family story consent"),
+ ("donor conception parents not telling child reasons privacy fear study disclosure decision","revision: parents-decide holder reasons"),
+ ("family privacy secrets keeping secret protect family member reasons study disclosure","revision: privacy held vs enforced secrecy"),
 ]
-json.dump({"note":"Queries actually run 2026-12-20 via web search, phrased to discover holders' own vocabulary and objection angles, not embedding finished reason text. No-statistic markers: thematic search above plus its paired counter-pole search returned no pole-specific verified number; context numbers kept out of pole slots except the 9 pole-specific statistics in evidence.tsv.",
+json.dump({"note":"Queries actually run 2026-12-20 via web search (original commission plus revision queries marked revision:), phrased to discover holders' own vocabulary and objection angles, not embedding finished reason text. No-statistic markers: thematic search plus its paired counter-pole search returned no pole-specific verified number in the correct direction and base; context/prevalence numbers are recorded in kin-research.md section 5 and evidence locator notes, kept out of pole slots. One pole statistic retained (childfree-positive, exact filter). Unsuccessful/counter searches are the counter-pole queries above; poles still labelled source-informed-inference or design-hypothesis in evidence.tsv are the named debt, not padded.",
 "searches":[{"query":q,"angle":a,"engine":"browser.search"} for q,a in searches]},open(os.path.join(OUT,"searches.json"),"w"),indent=1)
 
 # research md
 L=[]
 L.append("# Kincapades — research\n")
-L.append("## §1 Domain framing\n\nKin is family, kinship and care ties: who counts as kin (blood, chosen, fictive, step, solo), what kin owe each other across a life, and where those claims end (estrangement, boundaries, grief). Meter **claim**: how strongly a rater affirms that a kin tie claims them — advocacy for a position on what kin owe, not liking, contact frequency, or permission. A position counts when real holders defend it (including no-contact, childfree and solo positions); bare negation does not. Stance of the skin: kinship is made and unmade by birth, choice, care and rupture alike; no wing is the respectable centre. Scope/exclusions and consent/privacy guard are encoded in kincapades.json `about` and both prompt templates: a rating never authorizes contact, disclosure, caregiving, money or presence; a current instruction overrides a stored rating; no crisis/medical/legal/safeguarding instructions. Seeded provenance declared: guides, registry context and commissioning rulings were seen before building; no existing skin was copied; this is not a clean-room claim. Reasons sourced from holder-voice material are mapped passage-level in evidence.tsv; reasons marked design-hypothesis there are inference, labelled, and the affected topics are flagged thin in §5.\n")
+L.append("## §1 Domain framing\n\nKin is family, kinship and care ties: who counts as kin (blood, chosen, fictive, step, solo), what kin owe each other across a life, and where those claims end (estrangement, boundaries, privacy, obligations after a death). Meter **claim**: how strongly a rater affirms a position on what a kin tie may claim and where that claim ends - advocacy, not liking, contact frequency, or permission. Affirming privacy, a childfree life or no contact is affirming a limit on the claim, not refusing to rate; Parenthood as Expectation (defending a choice for others) is separated from Childfree Life for Oneself (wanting it for yourself), and One/Many Children rate family size for oneself. A position counts when real holders defend it (including no-contact, childfree, solo and privacy positions); bare negation does not. Overlap boundaries: Philiacapades rates the friend tie, Kin the kin claim made on it; Oikos rates household management and who provides care as logistics, Kin rates the obligation and whether it continues across homes; Discourse keeps public repair, Kin xki0034 rates whether kin status survives separation; Nomo rates conditions of forgiveness in general, Kin xki0035 forgiveness within kin; Thana rates the experience of continuing bonds, Kin xki0044 rates obligations after a death. "+GUARD+" Seeded provenance declared: guides, registry context and commissioning rulings were seen before building; no existing skin was copied; this is not a clean-room claim. Reasons are labelled per pole in evidence.tsv as holder-voice-source, source-informed-inference or design-hypothesis; inference is never presented as researched holder voice.\n")
 L.append("## §2 Topic rationale\n")
 cat=None
 for i,t in enumerate(T):
@@ -48,16 +62,22 @@ for i,t in enumerate(T):
         L.append(f"\n**{pole[1]}**\n")
         for r in pole[2]: L.append(f"- {r}\n")
         L.append(f"- Statistic: {STATS.get((i,pi),'No reliable statistic found.')}\n")
-        L.append(f"- What would move a holder: evidence that the rival way of handling {t[1].lower()} protects people they love without the cost they fear.\n")
-        s=SRC[t[5]]; L.append(f"- Grounding: {s[0]} — {s[2]} {s[1]}\n")
+        L.append(f"- What would move a holder: {move_line(i,t[1],pole[0],pole[1])}\n")
+        g,src,url,note=grounding_for(t,pole); L.append(f"- Grounding ({g}): {src} - {note} {url}\n")
 L.append("\n## §4 Archetype research\n")
-for aid,aname,scores,op,bonus,about in ARCH:
-    negs=sum(1 for a in scores if a<0)
-    L.append(f"\n### {aname}\n\n{about} Emblem: images/emblems/{aid}.svg (delivered in emblems/{aid}.svg). Why: its ratings follow the §3 reasons of the poles it affirms and reject the rival poles in sign ({negs} of 48 pole-A placements negative; counter-wing embodied, not emphasis-only). Receptive to: positions whose reasons protect people it loves (see its positive placements). Closed to: claims that override consent, continuity or care as it understands them (see its strongly negative placements). Openness base {op} before per-topic variation; receptivity is derived, never rated.\n")
+for aid,aname,pairs,op,about in ARCH:
+    negs=sum(1 for a,b in pairs for v in (a,b) if v<0); both=sum(1 for a,b in pairs if a>0 and b>0)
+    L.append(f"\n### {aname}\n\n{about} Emblem: emblems/{aid}.svg (distinct glyph per archetype). Why: paired ratings are rated pole by pole, not derived from the first pole; {both} topics are both-positive where motives coexist, and {negs} of 96 placements are negative (counter-wing embodied, not emphasis-only). Receptive to: positions whose reasons protect people it loves (see its positive placements). Closed to: claims that override consent, continuity or care as it understands them (see its strongly negative placements). Openness base {op} before per-topic variation; receptivity is derived, never rated.\n")
 thin=[t[1] for t in T if t[5]=="hypothesis"]
-L.append(f"\n## §5 Gap analysis\n\nThin / design-hypothesis topics (no holder source found in the searches logged; reasons are labelled inference in evidence.tsv and must be deepened or cut at review): {', '.join(thin)}. All other poles carry 3 reasons from the mapped source; that uniformity is a floor-plus-one, flagged honestly — several poles (chosen family, estrangement, childfree, caregiving) have richer literatures and should deepen to 4-5 at revision rather than pad elsewhere. Statistics: only 9 pole slots carry a verified pole-specific number; the rest carry the no-statistic marker after the thematic plus counter-pole searches in searches.json — context numbers (e.g. caregiver counts) were kept out of pole slots. Deliberately left out: romantic partnership as such, friendship as such, household management, fertility medicine detail, family law, and any crisis/safeguarding instruction — boundary reasons in the proposal. Positions with no archetype: the purely pronatalist large-family traditionalist is split between Hearth Keeper and Sandwich Caregiver; a professional-care advocate is present only as pole, not archetype.\n")
+from collections import Counter
+ground=Counter(grounding_for(t,pole)[0] for t in T for pole in (t[3],t[4]) for _ in pole[2])
+inference_poles=[pole[0] for t in T for pole in (t[3],t[4]) if grounding_for(t,pole)[0]=="source-informed-inference"]
+L.append(f"\n## §5 Gap analysis and named debt\n\nGrounding after revision, by reason: {dict(ground)} of 288. Design-hypothesis topics remaining (no holder source located; reasons are labelled inference and must be deepened or cut, not padded): {', '.join(thin)}. Source-informed-inference poles ({len(inference_poles)} poles, pole-specific passage not located): {', '.join(inference_poles)}. These are debt, named per pole in evidence.tsv; the uniform three reasons per pole is a floor-plus-one and richer poles should deepen to 4-5 only with direct holder evidence. Statistics: one pole slot retains a verified pole-specific statistic (childfree-positive, Pew 2024, exact filter and weighted percentage, other side covered from the older Pew group on a different base with no pooled percentage). Removed from pole slots as context/prevalence in the wrong direction or base, recorded here only: solo-living reasons (AIFS 2008, nonexclusive 83/82/82, sum 247 - cannot establish absence of kin claims); children-important 26% (Pew 2023, remainder do not affirm optional); multigenerational prevalence 18%/59.7m (CPS prevalence, not preference); currently-estranged 38% (YouGov, can be imposed, not endorsement of a right); gathering-feels-obligatory 75% (LifeStance, need not be kin or an opt-out); equal-inheritance intent 71% (instrument/base not established) and unequal bequests over a third of parents with wills (NBER, different base, unequal is not necessarily equity-motivated); lending conflict 46.6% (subgroup with a family/friend transaction, conflict is not a never-lend preference). Prevalence cues were also removed from reason text. Deliberately left out: romantic partnership as such, friendship as such, household management, fertility medicine detail, family law, and any crisis/safeguarding instruction. Missing-person coverage is embodied inside the eight archetypes rather than added as a ninth: Solo Kin keeps an illness private while arranging care, Sandwich Caregiver is a kinship carer wanting respite without reconciliation, Chosen-Family Builder is a dependent adult defining care on their own terms.\n")
 L.append("\n## §6 Sources\n")
 seen=set()
+for k,(g,src,url,note) in POLE_SRC.items():
+    if src in seen: continue
+    seen.add(src); L.append(f"- {src}. {url} - {note} [{g}]\n")
 for k,s in SRC.items():
     if s[0] in seen: continue
     seen.add(s[0]); L.append(f"- {s[0]}. {s[1]} — {s[2]}\n")

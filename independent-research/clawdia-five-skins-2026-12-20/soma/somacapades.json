@@ -3,7 +3,7 @@
  "skin": "somacapades",
  "domain": "body and embodiment (vanilla, non-sexual)",
  "meter": "inhabitation",
- "about": "VANILLA NON-SEXUAL SCOPE: Somacapades maps inhabiting a body \u2014 sensing, appearance, limits, rest, care, aging and augmentation. It contains NO sexual topics; touch appears only as non-sexual everyday touch (hug, handshake, medical examination) and a rating is NEVER consent to be touched, treated, or modified \u2014 current instruction always overrides a stored rating. It gives NO medical advice or instructions; medical topics map attitudes toward authority and autonomy only. Meter 'inhabitation' names what is rated: how strongly a stance on living in this body is held.",
+ "about": "Poles are rated independently: compatible stances (disability pride and wanting relief; pain acceptance and pain elimination) can both be held strongly, and no pole rating is consent. VANILLA NON-SEXUAL SCOPE: Somacapades maps inhabiting a body \u2014 sensing, appearance, limits, rest, care, aging and augmentation. It contains NO sexual topics; touch appears only as non-sexual everyday touch (hug, handshake, medical examination) and a rating is NEVER consent to be touched, treated, or modified \u2014 current instruction always overrides a stored rating. It gives NO medical advice or instructions; medical topics map attitudes toward authority and autonomy only. Meter 'inhabitation' names what is rated: how strongly a stance on living in this body is held.",
  "categories": [
   {
    "id": "cat-sensing-from-inside",
@@ -16,7 +16,7 @@
       {
        "id": "xso0001",
        "name": "Listening Inward",
-       "question": "Should you attend closely to internal signals like heartbeat, hunger and breath, or let the body run in the background?",
+       "question": "How strongly do you attend closely to internal signals like heartbeat, hunger and breath, rather than letting the body run in the background? Each pole is rated independently.",
        "poles": [
         {
          "key": "attend-inward",
@@ -28,7 +28,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should you attend closely to internal signals like heartbeat, hunger and breath, or let the body run in the background?",
+        "issue": "How strongly do you attend closely to internal signals like heartbeat, hunger and breath, rather than letting the body run in the background? Each pole is rated independently.",
         "poles": [
          {
           "label": "Attend Inward",
@@ -45,6 +45,8 @@
          "reasons": "internal signals warn me before exhaustion or illness forces a stop; noticing hunger, thirst and tension early lets me respond while choices are still small; my feelings become clearer when I can name the bodily sensation under them.",
          "statistic": "No reliable statistic found.",
          "move": "evidence that inward attention reliably worsened anxiety without improving decisions",
+         "sourceId": "S17",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0001:attend-inward#1",
@@ -67,6 +69,8 @@
          "reasons": "constant body-checking turns normal sensations into alarms; I think and work best when my body is not the centre of attention; many internal signals are noisy and do not deserve interpretation.",
          "statistic": "No reliable statistic found.",
          "move": "a practice that made signals clearer without making them louder",
+         "sourceId": "S4",
+         "evidenceKind": "secondary-mechanism",
          "reasonList": [
           {
            "id": "R:xso0001:background-body#1",
@@ -125,6 +129,8 @@
          "reasons": "my body often registers danger or wrongness before I can articulate it; lived bodily experience is data, not superstition; ignoring repeated bodily warnings has cost me before.",
          "statistic": "No reliable statistic found.",
          "move": "showing my gut was tracking bias or fatigue in that kind of case",
+         "sourceId": "S10",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0002:trust-gut#1",
@@ -147,6 +153,8 @@
          "reasons": "anxiety, hunger and poor sleep can masquerade as intuition; a feeling is a prompt to investigate, not a verdict; other people deserve reasons they can examine, not my sensation alone.",
          "statistic": "No reliable statistic found.",
          "move": "a track record where the signal proved accurate under checking",
+         "sourceId": "S10",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0002:check-the-signal#1",
@@ -211,6 +219,8 @@
          "reasons": "strong sensation makes me feel awake and present; novel textures and temperatures break numb routine; I learn what I like by testing my senses at their edges.",
          "statistic": "No reliable statistic found.",
          "move": "harm or overload that outlasted the pleasure",
+         "sourceId": "S10",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0003:seek-intensity#1",
@@ -233,6 +243,8 @@
          "reasons": "quiet senses leave room to think and rest; intense input quickly becomes pain or exhaustion for me; subtle sensation rewards attention more than shock does.",
          "statistic": "No reliable statistic found.",
          "move": "a vivid experience that stayed welcome rather than overwhelming",
+         "sourceId": "S14",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0003:prefer-muted#1",
@@ -291,6 +303,8 @@
          "reasons": "I cannot control every room, so coping skills protect my freedom; gradual exposure can widen what I can enjoy; asking everyone else to change has limits.",
          "statistic": "No reliable statistic found.",
          "move": "proof adaptation was masking harm rather than building capacity",
+         "sourceId": "S14",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0004:adapt-the-person#1",
@@ -313,6 +327,8 @@
          "reasons": "lighting, noise and crowding are design choices, not laws of nature; access should not require enduring pain to participate; quieter defaults help many people, not only the sensitive.",
          "statistic": "No reliable statistic found.",
          "move": "a design change that excluded others more than it included me",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0004:change-the-environment#1",
@@ -377,6 +393,8 @@
          "reasons": "grief and fear show up in my chest and gut before words arrive; naming sensation helps emotion move instead of circling; talk alone can leave the bodily alarm untouched.",
          "statistic": "No reliable statistic found.",
          "move": "evidence body-first work added nothing beyond good talk in my case",
+         "sourceId": "S10",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0005:feel-through-body#1",
@@ -399,6 +417,8 @@
          "reasons": "changing my interpretation changes what I feel; bodily metaphors can harden into false literal claims about stored trauma; clear thought protects me from being ruled by every surge.",
          "statistic": "No reliable statistic found.",
          "move": "a case where insight was complete and the body still would not settle",
+         "sourceId": "S10",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0005:think-through-mind#1",
@@ -457,6 +477,8 @@
          "reasons": "slow breathing is a lever I always carry; pausing to breathe interrupts a spiral before I speak; breath gives attention one steady bodily anchor.",
          "statistic": "No reliable statistic found.",
          "move": "breath focus that reliably heightened panic for me",
+         "sourceId": "S4",
+         "evidenceKind": "secondary-mechanism",
          "reasonList": [
           {
            "id": "R:xso0006:use-the-breath#1",
@@ -479,6 +501,8 @@
          "reasons": "monitoring my breath makes breathing feel unnatural; regulation tricks can become avoidance of the real problem; my body breathes well without management.",
          "statistic": "No reliable statistic found.",
          "move": "a simple practice that helped without self-consciousness",
+         "sourceId": "S4",
+         "evidenceKind": "secondary-mechanism",
          "reasonList": [
           {
            "id": "R:xso0006:leave-breath-alone#1",
@@ -514,7 +538,7 @@
       {
        "id": "xso0007",
        "name": "Everyday Touch",
-       "question": "In ordinary non-sexual life \u2014 hugs, handshakes, a hand on a shoulder \u2014 do you welcome frequent touch or prefer distance? A rating here is never consent to be touched.",
+       "question": "In ordinary non-sexual life \u2014 hugs, handshakes, a hand on a shoulder \u2014 do you welcome frequent touch or prefer distance? This rates preference only, not how touch should be asked about (next topic). A rating here is never consent to be touched.",
        "poles": [
         {
          "key": "welcome-touch",
@@ -526,7 +550,7 @@
         }
        ],
        "hovertip": {
-        "issue": "In ordinary non-sexual life \u2014 hugs, handshakes, a hand on a shoulder \u2014 do you welcome frequent touch or prefer distance? A rating here is never consent to be touched.",
+        "issue": "In ordinary non-sexual life \u2014 hugs, handshakes, a hand on a shoulder \u2014 do you welcome frequent touch or prefer distance? This rates preference only, not how touch should be asked about (next topic). A rating here is never consent to be touched.",
         "poles": [
          {
           "label": "Welcome Touch",
@@ -543,6 +567,8 @@
          "reasons": "a hug says care faster than words can; regular friendly touch keeps me from feeling isolated; physical closeness is how I check that a bond is real.",
          "statistic": "No reliable statistic found.",
          "move": "touch that repeatedly arrived unwanted or with strings attached",
+         "sourceId": "S11",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0007:welcome-touch#1",
@@ -565,6 +591,8 @@
          "reasons": "unexpected touch startles or overloads me even from people I like; a wave can carry the same warmth without contact; my body is mine, and greeting customs do not override that.",
          "statistic": "No reliable statistic found.",
          "move": "touch offered predictably, briefly, and easy to decline",
+         "sourceId": "S11",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0007:prefer-distance#1",
@@ -586,7 +614,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.7",
        "archetype": null
@@ -594,7 +622,7 @@
       {
        "id": "xso0008",
        "name": "Asking Before Touch",
-       "question": "Should non-sexual touch like hugs be asked about each time, or read from familiarity and cues?",
+       "question": "Separate from whether touch is welcome at all: should non-sexual touch like hugs be asked about each time, or read from cues within an established welcome? Familiarity is never permission, and a rating is never consent.",
        "poles": [
         {
          "key": "ask-each-time",
@@ -602,11 +630,11 @@
         },
         {
          "key": "read-the-cues",
-         "label": "Read the Cues (familiarity guides)"
+         "label": "Read the Cues (within an established, revocable welcome)"
         }
        ],
        "hovertip": {
-        "issue": "Should non-sexual touch like hugs be asked about each time, or read from familiarity and cues?",
+        "issue": "Separate from whether touch is welcome at all: should non-sexual touch like hugs be asked about each time, or read from cues within an established welcome? Familiarity is never permission, and a rating is never consent.",
         "poles": [
          {
           "label": "Ask Each Time",
@@ -614,7 +642,7 @@
          },
          {
           "label": "Read the Cues",
-          "text": "Read the Cues (familiarity guides)"
+          "text": "Read the Cues (within an established, revocable welcome)"
          }
         ]
        },
@@ -623,6 +651,8 @@
          "reasons": "asking makes a no ordinary and costless; the same person may want a hug today and not tomorrow; consent to one hug is not standing permission.",
          "statistic": "No reliable statistic found.",
          "move": "a close relationship where asking felt like distrust despite care",
+         "sourceId": "S11",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0008:ask-each-time#1",
@@ -642,13 +672,15 @@
          ]
         },
         "read-the-cues": {
-         "reasons": "long familiarity is its own language of welcome; asking about every hug can make warmth feel bureaucratic; attentive people can see flinching and stop.",
+         "reasons": "within a welcome already established and still revocable, cues can carry it without a formal ask each time; asking about every hug can make warmth feel bureaucratic; attentive people can see flinching and stop.",
          "statistic": "No reliable statistic found.",
          "move": "learning I had misread cues and touched someone unwilling",
+         "sourceId": "S11",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0008:read-the-cues#1",
-           "text": "long familiarity is its own language of welcome",
+           "text": "within a welcome already established and still revocable, cues can carry it without a formal ask each time",
            "source": "research"
           },
           {
@@ -666,7 +698,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.8",
        "archetype": null
@@ -715,6 +747,8 @@
          "reasons": "all bodies deserve respect and visibility as they are; celebration answers years of shame with defiance; seeing bodies like mine treated as beautiful changes what I believe is possible.",
          "statistic": "No reliable statistic found.",
          "move": "celebration becoming another standard I failed to feel",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0009:body-positivity#1",
@@ -737,6 +771,8 @@
          "reasons": "I do not need to find my body beautiful for it to be valuable; respect and care do not require loving the mirror; neutrality frees attention for living rather than evaluating.",
          "statistic": "No reliable statistic found.",
          "move": "neutrality sliding into neglect of care I actually need",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0009:body-neutrality#1",
@@ -795,6 +831,8 @@
          "reasons": "what my body carries me through matters more than its outline; function gives gratitude a concrete object; appearance standards are set by industries that profit from shame.",
          "statistic": "No reliable statistic found.",
          "move": "function talk that shamed bodies which cannot do what others can",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0010:value-function#1",
@@ -817,6 +855,8 @@
          "reasons": "how I present myself is part of identity and play; wanting to look good is not automatically self-hatred; pretending looks do not matter leaves beauty norms unchallenged.",
          "statistic": "No reliable statistic found.",
          "move": "appearance care consuming money, time and self-worth",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0010:appearance-matters#1",
@@ -875,6 +915,8 @@
          "reasons": "avoiding the topic can delay help someone wants; honest talk beats euphemism when risks are real; I would rather hear a concern plainly than be managed silently.",
          "statistic": "No reliable statistic found.",
          "move": "evidence the discussion harmed care more than it helped",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0011:discuss-weight#1",
@@ -897,6 +939,8 @@
          "reasons": "weight talk often becomes shame, and shame drives people from care; health behaviours matter whatever the scale says; my body size is not public property for comment.",
          "statistic": "No reliable statistic found.",
          "move": "a clinician showing a specific, wanted benefit of raising it",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0011:weight-neutral-care#1",
@@ -918,7 +962,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.11",
        "archetype": null
@@ -955,6 +999,8 @@
          "reasons": "a quick check prevents avoidable embarrassment; mirrors help me learn how clothes and posture actually look; avoidance can make the mirror more frightening, not less.",
          "statistic": "No reliable statistic found.",
          "move": "checking that escalated into compulsive scrutiny",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0016:mirror-as-tool#1",
@@ -977,6 +1023,8 @@
          "reasons": "I feel better when I inhabit my body rather than inspect it; mirror verdicts change with mood and lighting, not truth; less checking means less comparison.",
          "statistic": "No reliable statistic found.",
          "move": "a practical need the mirror met without distress",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0016:minimise-mirrors#1",
@@ -1041,6 +1089,8 @@
          "reasons": "changing my appearance lets the outside match the inside; play with looks is creativity, not vanity; a tattoo can mark survival, belonging or joy.",
          "statistic": "No reliable statistic found.",
          "move": "a change I made for approval and regretted as not mine",
+         "sourceId": "S21",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0012:adornment-as-expression#1",
@@ -1063,6 +1113,8 @@
          "reasons": "beauty industries manufacture flaws to sell fixes; money and pain spent chasing a norm rarely end the chase; an unadorned body needs no apology.",
          "statistic": "No reliable statistic found.",
          "move": "an adornment that felt freely chosen rather than compelled",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0012:resist-appearance-pressure#1",
@@ -1121,6 +1173,8 @@
          "reasons": "tight, scratchy or restrictive clothes tax the whole day; I move, work and rest better when nothing pinches; dress codes often police bodies more than they serve occasions.",
          "statistic": "No reliable statistic found.",
          "move": "an occasion where presentation genuinely opened a door I wanted",
+         "sourceId": "S22",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0013:comfort-first#1",
@@ -1143,6 +1197,8 @@
          "reasons": "dressing well is respect for hosts and for myself; clothes can give confidence and mark celebration; some discomfort is a fair price for how I want to appear.",
          "statistic": "No reliable statistic found.",
          "move": "presentation demands that excluded disabled or poor bodies",
+         "sourceId": "S22",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0013:presentation-first#1",
@@ -1207,6 +1263,8 @@
          "reasons": "invisibility teaches people like me that we do not belong; representation widens what the next person imagines; pride needs witnesses to become culture.",
          "statistic": "No reliable statistic found.",
          "move": "representation that tokenised or exposed me without control",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0014:want-representation#1",
@@ -1229,6 +1287,8 @@
          "reasons": "my body is not content for other people's education; being stared at is a cost, not a compliment; dignity can mean being left unremarked.",
          "statistic": "No reliable statistic found.",
          "move": "privacy that became hiding imposed by shame",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0014:prefer-privacy#1",
@@ -1287,6 +1347,8 @@
          "reasons": "photos keep people and seasons I would otherwise lose; seeing myself kindly in images repairs old shame; my future self will want evidence I was here.",
          "statistic": "No reliable statistic found.",
          "move": "images used beyond what I agreed to",
+         "sourceId": "S23",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0015:welcome-photos#1",
@@ -1309,6 +1371,8 @@
          "reasons": "a lens makes me perform instead of inhabit the moment; images freeze a body that felt fine until judged; I owe nobody a visual record of myself.",
          "statistic": "No reliable statistic found.",
          "move": "a photograph that gave back a memory I treasured",
+         "sourceId": "S23",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0015:avoid-camera#1",
@@ -1330,7 +1394,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.15",
        "archetype": null
@@ -1350,7 +1414,7 @@
       {
        "id": "xso0017",
        "name": "Social or Medical Model",
-       "question": "Is disability mainly made by barriers and attitudes, or by impairment in the body itself?",
+       "question": "How strongly is disability made by barriers and attitudes, and how strongly by impairment in the body itself? The two can both be held strongly; rate each pole independently.",
        "poles": [
         {
          "key": "social-model",
@@ -1362,7 +1426,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Is disability mainly made by barriers and attitudes, or by impairment in the body itself?",
+        "issue": "How strongly is disability made by barriers and attitudes, and how strongly by impairment in the body itself? The two can both be held strongly; rate each pole independently.",
         "poles": [
          {
           "label": "Social Model",
@@ -1379,6 +1443,8 @@
          "reasons": "stairs disable a wheelchair user more than legs do; changing environments changes who can participate; disabled people should control decisions about their lives.",
          "statistic": "No reliable statistic found.",
          "move": "a barrier-free setting where impairment still plainly limited me",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0017:social-model#1",
@@ -1401,6 +1467,8 @@
          "reasons": "pain and limitation remain even in a perfectly accessible world; diagnosis and treatment can relieve real suffering; naming impairment honestly is not the same as stigma.",
          "statistic": "No reliable statistic found.",
          "move": "treatment talk that erased identity, pride or access needs",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0017:medical-model#1",
@@ -1430,7 +1498,7 @@
       {
        "id": "xso0018",
        "name": "Disability Pride or Cure-Seeking",
-       "question": "Should disability be embraced as identity and pride, or treated as a condition to cure wherever possible?",
+       "question": "How strongly do you embrace disability as identity and pride, and how strongly do you want cure or relief where possible? Pride and relief-seeking can coexist in one person; rate each pole independently.",
        "poles": [
         {
          "key": "disability-pride",
@@ -1442,7 +1510,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should disability be embraced as identity and pride, or treated as a condition to cure wherever possible?",
+        "issue": "How strongly do you embrace disability as identity and pride, and how strongly do you want cure or relief where possible? Pride and relief-seeking can coexist in one person; rate each pole independently.",
         "poles": [
          {
           "label": "Disability Pride",
@@ -1459,6 +1527,8 @@
          "reasons": "pride answers a lifetime of being treated as a problem; disability community and culture are real goods; I am not a failed version of a non-disabled person.",
          "statistic": "No reliable statistic found.",
          "move": "a cure for suffering I never chose, offered without erasing me",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0018:disability-pride#1",
@@ -1481,6 +1551,8 @@
          "reasons": "wanting less pain or more function is not self-hatred; research toward cures is hope for people who suffer; pride should not forbid wanting change.",
          "statistic": "No reliable statistic found.",
          "move": "cure rhetoric used to deny access or worth now",
+         "sourceId": "S18",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0018:seek-cure#1",
@@ -1539,6 +1611,8 @@
          "reasons": "a mobility aid returns places and energy that pain took; using an aid part-time is legitimate, not faking; the tool is not giving up; it is going further.",
          "statistic": "No reliable statistic found.",
          "move": "an aid that fit badly or stigmatised more than it helped",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0019:aids-as-freedom#1",
@@ -1561,6 +1635,8 @@
          "reasons": "I fear dependence and losing strength I still have; aids can invite staring and lowered expectations; holding out preserves a sense of myself I value.",
          "statistic": "No reliable statistic found.",
          "move": "an aid trial that plainly expanded my life",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0019:resist-aids#1",
@@ -1619,6 +1695,8 @@
          "reasons": "doing things myself protects privacy and dignity; dependence on others' schedules is a real cost; capability grows by attempting, not by being helped.",
          "statistic": "No reliable statistic found.",
          "move": "help that plainly increased my freedom rather than reducing it",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0025:independence-first#1",
@@ -1641,6 +1719,8 @@
          "reasons": "everyone depends on others; disabled people are just honest about it; asking for help is a skill, not a failure; mutual support builds community, not debt.",
          "statistic": "No reliable statistic found.",
          "move": "support that came with control or condescension",
+         "sourceId": "S2",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0025:interdependence#1",
@@ -1705,6 +1785,8 @@
          "reasons": "energy spent today is borrowed from tomorrow; stopping before empty prevents the worst crashes; planning around limits lets me keep promises that matter.",
          "statistic": "No reliable statistic found.",
          "move": "pacing so rigid it shrank my life more than illness did",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0020:pace-and-budget#1",
@@ -1727,6 +1809,8 @@
          "reasons": "a good day wasted on caution is still a day lost; sometimes the event is worth the crash afterwards; limits predicted by fear can be smaller than real limits.",
          "statistic": "No reliable statistic found.",
          "move": "crashes that cost more than the seized day gave",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0020:push-through#1",
@@ -1785,6 +1869,8 @@
          "reasons": "the person living in the body knows its weather first; disbelief delays care and adds humiliation to illness; looking well is compatible with being very unwell.",
          "statistic": "No reliable statistic found.",
          "move": "a case where belief without checking caused real harm",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0021:believe-by-default#1",
@@ -1807,6 +1893,8 @@
          "reasons": "resources and accommodations need fair, checkable criteria; symptoms have many causes and some are treatable if investigated; belief without inquiry can miss a dangerous diagnosis.",
          "statistic": "No reliable statistic found.",
          "move": "proof demands that became impossible or degrading",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0021:require-evidence#1",
@@ -1865,6 +1953,8 @@
          "reasons": "a name ends years of being told it is nothing; diagnosis unlocks treatment, community and accommodations; explaining myself becomes easier with a shared word.",
          "statistic": "No reliable statistic found.",
          "move": "a label that was wrong or closed down inquiry",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0024:label-helps#1",
@@ -1887,6 +1977,8 @@
          "reasons": "labels can become the whole story others see; medical categories change and can be mistaken; I am a person first, not a condition with legs.",
          "statistic": "No reliable statistic found.",
          "move": "a label that plainly brought relief and resources",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0024:label-traps#1",
@@ -1945,6 +2037,8 @@
          "reasons": "my ambitions and humour survive bad days; planning for my best self keeps hope concrete; illness is something I have, not who I am.",
          "statistic": "No reliable statistic found.",
          "move": "capability talk that made rest feel like betrayal",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0026:anchor-capable#1",
@@ -1967,6 +2061,8 @@
          "reasons": "honest limits prevent the boom-and-bust cycle; grieving the old capacity makes room for a workable life; people who only know my good days do not know me.",
          "statistic": "No reliable statistic found.",
          "move": "limits talk that foreclosed recovery or joy",
+         "sourceId": "S3",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0026:anchor-limits#1",
@@ -2002,7 +2098,7 @@
       {
        "id": "xso0022",
        "name": "Pain Acceptance or Pain Elimination",
-       "question": "Should chronic pain be accepted and lived around, or fought until eliminated?",
+       "question": "How strongly do you accept chronic pain and live around it, and how strongly do you keep fighting to eliminate it? Acceptance and relief-seeking can coexist; rate each pole independently.",
        "poles": [
         {
          "key": "accept-and-live",
@@ -2014,7 +2110,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should chronic pain be accepted and lived around, or fought until eliminated?",
+        "issue": "How strongly do you accept chronic pain and live around it, and how strongly do you keep fighting to eliminate it? Acceptance and relief-seeking can coexist; rate each pole independently.",
         "poles": [
          {
           "label": "Accept and Live",
@@ -2031,6 +2127,8 @@
          "reasons": "waiting for zero pain can postpone life indefinitely; acceptance is not surrender; it is redefining normal; struggling against every sensation amplifies suffering.",
          "statistic": "No reliable statistic found.",
          "move": "a treatment that removed pain without unacceptable cost",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0022:accept-and-live#1",
@@ -2053,6 +2151,8 @@
          "reasons": "acceptance talk can become giving up on people; new treatments appear for those who keep asking; my pain is a problem to solve, not an identity to keep.",
          "statistic": "No reliable statistic found.",
          "move": "searching that consumed the life it meant to restore",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0022:eliminate-pain#1",
@@ -2111,6 +2211,8 @@
          "reasons": "pain often marks injury, overload or a limit worth respecting; listening early prevents small problems becoming large; my pain history taught me patterns I trust.",
          "statistic": "No reliable statistic found.",
          "move": "pain that persisted long after tissues healed and misled me",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0023:heed-pain#1",
@@ -2133,6 +2235,8 @@
          "reasons": "chronic pain systems can fire without new damage; fear of pain shrinks movement and strength; some worthwhile effort hurts and is still safe.",
          "statistic": "No reliable statistic found.",
          "move": "overriding that caused genuine injury",
+         "sourceId": "S9",
+         "evidenceKind": "patient-voices",
          "reasonList": [
           {
            "id": "R:xso0023:override-pain#1",
@@ -2203,6 +2307,8 @@
          "reasons": "worth is not produced by output; rest claimed without guilt refuses grind culture; my body is not a machine to be serviced for productivity.",
          "statistic": "No reliable statistic found.",
          "move": "rest that became avoidance of a life I wanted",
+         "sourceId": "S8",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0027:rest-as-right#1",
@@ -2225,6 +2331,8 @@
          "reasons": "rest after effort tastes sweeter and feels clean; structure protects rest from dissolving into drift; contributing first is part of my self-respect.",
          "statistic": "No reliable statistic found.",
          "move": "earning rules that left me exhausted and resentful",
+         "sourceId": "S8",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0027:rest-as-reward#1",
@@ -2283,6 +2391,8 @@
          "reasons": "a short nap returns patience and clarity; doing nothing lets the mind wander to what matters; dreaming and drifting are part of a human day.",
          "statistic": "No reliable statistic found.",
          "move": "naps that reliably wrecked my night sleep",
+         "sourceId": "S8",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0028:nap-freely#1",
@@ -2305,6 +2415,8 @@
          "reasons": "naps leave me groggy and behind; momentum carries mood better than collapse does; idle hours invite rumination I do not need.",
          "statistic": "No reliable statistic found.",
          "move": "a nap practice that restored without grogginess",
+         "sourceId": "S8",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0028:stay-in-motion#1",
@@ -2369,6 +2481,8 @@
          "reasons": "everything I value works worse when I am sleep-deprived; regular sleep is the cheapest health practice I have; saying no at night is saying yes to tomorrow.",
          "statistic": "No reliable statistic found.",
          "move": "rigid sleep rules that isolated me from people I love",
+         "sourceId": "S12",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0029:protect-sleep#1",
@@ -2391,6 +2505,8 @@
          "reasons": "some of the best hours of life are late ones; perfect sleep routines can become another anxiety; I would rather be tired from living than rested from missing.",
          "statistic": "No reliable statistic found.",
          "move": "sleep loss that plainly damaged health or safety",
+         "sourceId": "S12",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0029:trade-sleep#1",
@@ -2455,6 +2571,8 @@
          "reasons": "I keep doing what I enjoy and quit what I dread; playful movement fits a body that hates gyms; pleasure is information about sustainability.",
          "statistic": "No reliable statistic found.",
          "move": "joy-only movement that left strength or health needs unmet",
+         "sourceId": "S24",
+         "evidenceKind": "holder-organisation",
          "reasonList": [
           {
            "id": "R:xso0030:movement-as-joy#1",
@@ -2477,6 +2595,8 @@
          "reasons": "waiting to feel like it means it never happens; discipline builds a body I can rely on; effort I dislike still pays me back.",
          "statistic": "No reliable statistic found.",
          "move": "duty that became punishment or injury",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0030:movement-as-duty#1",
@@ -2543,6 +2663,8 @@
          "reasons": "strength keeps daily life and independence within reach; muscle protects joints and bones as I age; feeling strong changes how I meet the world.",
          "statistic": "No reliable statistic found.",
          "move": "strength training that injured or obsessed me",
+         "sourceId": "S15",
+         "evidenceKind": "design-hypothesis",
          "reasonList": [
           {
            "id": "R:xso0031:cultivate-strength#1",
@@ -2565,6 +2687,8 @@
          "reasons": "stamina lets me walk, travel and work without fading; a steady heart and lungs underpin everything else; long slow effort clears my head.",
          "statistic": "No reliable statistic found.",
          "move": "endurance work that crowded out strength I needed",
+         "sourceId": "S15",
+         "evidenceKind": "design-hypothesis",
          "reasonList": [
           {
            "id": "R:xso0031:cultivate-endurance#1",
@@ -2587,6 +2711,8 @@
          "reasons": "range of motion is freedom in ordinary gestures; supple joints age more gracefully than stiff ones; mobility work teaches me where my body actually is.",
          "statistic": "No reliable statistic found.",
          "move": "flexibility pursued past safe limits",
+         "sourceId": "S15",
+         "evidenceKind": "design-hypothesis",
          "reasonList": [
           {
            "id": "R:xso0031:cultivate-flexibility#1",
@@ -2645,6 +2771,8 @@
          "reasons": "a life built around walking needs no gym membership; chores and errands move the body in varied ways; sustainable beats optimal for most people.",
          "statistic": "No reliable statistic found.",
          "move": "evidence my ordinary motion left real capacities declining",
+         "sourceId": "S28",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0032:ordinary-motion-enough#1",
@@ -2667,6 +2795,8 @@
          "reasons": "modern life does not load the body enough by accident; progressive training gives measurable, motivating gains; deliberate practice protects against frailty.",
          "statistic": "No reliable statistic found.",
          "move": "training that became compulsive or joyless",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0032:train-deliberately#1",
@@ -2731,6 +2861,8 @@
          "reasons": "coffee is pleasure, ritual and focus in one cup; a tool used knowingly is not a vice; many cultures built sociability around stimulants.",
          "statistic": "No reliable statistic found.",
          "move": "dependence or anxiety that outweighed the lift",
+         "sourceId": "S15",
+         "evidenceKind": "design-hypothesis",
          "reasonList": [
           {
            "id": "R:xso0033:stimulants-as-tools#1",
@@ -2753,6 +2885,8 @@
          "reasons": "borrowed alertness is repaid in sleep and nerves; I want to know my real energy, not the caffeinated version; dependence creeps up disguised as preference.",
          "statistic": "No reliable statistic found.",
          "move": "a pattern of use with no downside I could detect",
+         "sourceId": "S25",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0033:avoid-stimulants#1",
@@ -2811,6 +2945,8 @@
          "reasons": "what I eat plainly changes energy, mood and health; planning food prevents crashes and cravings; my body deserves deliberate nourishment.",
          "statistic": "No reliable statistic found.",
          "move": "fuel rules that killed pleasure and social ease",
+         "sourceId": "S15",
+         "evidenceKind": "design-hypothesis",
          "reasonList": [
           {
            "id": "R:xso0034:food-as-fuel#1",
@@ -2833,6 +2969,8 @@
          "reasons": "shared delicious food is one of life's central goods; appetite and culture carry wisdom spreadsheets miss; guilt at the table harms more than dessert does.",
          "statistic": "No reliable statistic found.",
          "move": "pleasure eating that plainly damaged my health",
+         "sourceId": "S1",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0034:food-as-pleasure#1",
@@ -2903,6 +3041,8 @@
          "reasons": "training and evidence see patterns I cannot from inside one body; my sensations can mislead, especially when I am frightened; deferring to expertise is how I get the benefit of science.",
          "statistic": "No reliable statistic found.",
          "move": "advice that dismissed my report and proved wrong",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0035:trust-medical-authority#1",
@@ -2925,6 +3065,8 @@
          "reasons": "I am the only continuous witness to my symptoms; being believed is the beginning of good care; the final authority over my body must be me.",
          "statistic": "No reliable statistic found.",
          "move": "a case where my reading was wrong and expertise saved me",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0035:patient-knows-body#1",
@@ -2983,6 +3125,8 @@
          "reasons": "consent without information is not consent; routine for the professional is not routine for my body; asking builds trust that makes care work.",
          "statistic": "No reliable statistic found.",
          "move": "emergencies where asking would have cost life or function",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0036:explicit-consent-always#1",
@@ -3005,6 +3149,8 @@
          "reasons": "signing up for care implies ordinary examinations; asking about every step burdens care and frightens patients; professional norms already guard the boundary.",
          "statistic": "No reliable statistic found.",
          "move": "routine touch that crossed a line I had not agreed to",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0036:implied-consent-routine#1",
@@ -3026,7 +3172,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.36",
        "archetype": null
@@ -3063,6 +3209,8 @@
          "reasons": "my research has caught errors and opened options; a good clinician welcomes informed questions; nobody cares about my outcome more than I do.",
          "statistic": "No reliable statistic found.",
          "move": "self-research that spiralled into fear or delay",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0037:research-and-challenge#1",
@@ -3085,6 +3233,8 @@
          "reasons": "continuity means someone knows my whole story; internet research without training misleads as often as it helps; trust lets me rest instead of managing my own case.",
          "statistic": "No reliable statistic found.",
          "move": "a trusted clinician who stopped listening",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0037:one-trusted-clinician#1",
@@ -3149,6 +3299,8 @@
          "reasons": "a right to decide includes decisions others think unwise; forced treatment is a violation even when well-meant; values, not only survival, define a good outcome.",
          "statistic": "No reliable statistic found.",
          "move": "refusal based on plain misinformation I would want corrected",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0038:refusal-is-absolute#1",
@@ -3171,6 +3323,8 @@
          "reasons": "fear and depression can speak in the voice of choice; a pause and second conversation can save a life; families and clinicians have a stake worth hearing.",
          "statistic": "No reliable statistic found.",
          "move": "safeguards that became coercion in practice",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0038:refusal-needs-safeguards#1",
@@ -3192,7 +3346,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.38",
        "archetype": null
@@ -3229,6 +3383,8 @@
          "reasons": "early detection changes outcomes for serious disease; knowing my numbers lets me act while change is easy; peace of mind is a real benefit.",
          "statistic": "No reliable statistic found.",
          "move": "screening cascades of false alarms and procedures",
+         "sourceId": "S7",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0039:screen-regularly#1",
@@ -3251,6 +3407,8 @@
          "reasons": "testing the well finds noise that demands more testing; anxiety and cost are harms too; I would rather respond to symptoms than hunt for them.",
          "statistic": "No reliable statistic found.",
          "move": "a silent condition screening would have caught in time",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0039:avoid-medicalising#1",
@@ -3309,6 +3467,8 @@
          "reasons": "pooled data improves care for people like me; coaching from my numbers keeps me honest; privacy tools can protect identity while sharing signal.",
          "statistic": "No reliable statistic found.",
          "move": "data used against me by insurers or employers",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0041:share-body-data#1",
@@ -3331,6 +3491,8 @@
          "reasons": "heart, sleep and cycle data reveal more than I intend; once shared, bodily data cannot be unshared; measurement changes behaviour even when nobody watches.",
          "statistic": "No reliable statistic found.",
          "move": "a sharing arrangement with real benefit and real control",
+         "sourceId": "S12",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0041:keep-body-private#1",
@@ -3360,107 +3522,113 @@
      ]
     },
     {
-     "id": "sub-care-of-others",
-     "name": "Care of Others",
+     "id": "sub-receiving-care",
+     "name": "Receiving Care",
      "topics": [
       {
        "id": "xso0040",
-       "name": "Caregiving Bodies",
-       "question": "Should caring for others' bodies \u2014 lifting, washing, feeding \u2014 be family duty, paid professional work, or shared community labour?",
+       "name": "Receiving Hands-On Care",
+       "question": "When your body needs hands-on help \u2014 washing, lifting, dressing \u2014 whose hands feel right to receive it from? This rates the bodily experience of receiving care, not who should provide or pay for it (Oikos/Kin territory), and a rating is never consent to be touched or cared for.",
        "poles": [
         {
          "key": "family-duty",
-         "label": "Family Duty (kin care for kin)"
+         "label": "Known Hands (familiar people)"
         },
         {
          "key": "professional-care",
-         "label": "Professional Care (trained and paid)"
+         "label": "Professional Hands (trained, bounded)"
         },
         {
          "key": "community-care",
-         "label": "Community Care (shared labour)"
+         "label": "Many Hands (community / cooperative care)"
         }
        ],
        "hovertip": {
-        "issue": "Should caring for others' bodies \u2014 lifting, washing, feeding \u2014 be family duty, paid professional work, or shared community labour?",
+        "issue": "When your body needs hands-on help \u2014 washing, lifting, dressing \u2014 whose hands feel right to receive it from? This rates the bodily experience of receiving care, not who should provide or pay for it (Oikos/Kin territory), and a rating is never consent to be touched or cared for.",
         "poles": [
          {
-          "label": "Family Duty",
-          "text": "Family Duty (kin care for kin)"
+          "label": "Known Hands",
+          "text": "Known Hands (familiar people)"
          },
          {
-          "label": "Professional Care",
-          "text": "Professional Care (trained and paid)"
+          "label": "Professional Hands",
+          "text": "Professional Hands (trained, bounded)"
          },
          {
-          "label": "Community Care",
-          "text": "Community Care (shared labour)"
+          "label": "Many Hands",
+          "text": "Many Hands (community / cooperative care)"
          }
         ]
        },
        "research": {
         "family-duty": {
-         "reasons": "intimate care belongs with people who love the person; family knows preferences no rota can capture; caring for parents and children is part of a life.",
+         "reasons": "being washed or lifted by someone who knows my body and preferences feels safer; familiar hands need less explaining at my most vulnerable; care from people who love me does not feel like a transaction.",
          "statistic": "No reliable statistic found.",
-         "move": "family care that destroyed the carer's health or livelihood",
+         "move": "familiar care that cost the carer their health, or cost me privacy I wanted",
+         "sourceId": "S27",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0040:family-duty#1",
-           "text": "intimate care belongs with people who love the person",
+           "text": "being washed or lifted by someone who knows my body and preferences feels safer",
            "source": "research"
           },
           {
            "id": "R:xso0040:family-duty#2",
-           "text": "family knows preferences no rota can capture",
+           "text": "familiar hands need less explaining at my most vulnerable",
            "source": "research"
           },
           {
            "id": "R:xso0040:family-duty#3",
-           "text": "caring for parents and children is part of a life",
+           "text": "care from people who love me does not feel like a transaction",
            "source": "research"
           }
          ]
         },
         "professional-care": {
-         "reasons": "trained carers lift safely and notice problems early; paying for care protects family relationships from exhaustion; care work deserves wages and standards.",
+         "reasons": "trained hands lift safely and notice problems early; a professional boundary spares family relationships the strain of intimate tasks; being cared for by someone paid and accountable can feel cleaner than owing kin.",
          "statistic": "No reliable statistic found.",
-         "move": "professional care that was cold, rushed or unsafe",
+         "move": "professional care that was cold, rushed, or a stranger every time",
+         "sourceId": "S27",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0040:professional-care#1",
-           "text": "trained carers lift safely and notice problems early",
+           "text": "trained hands lift safely and notice problems early",
            "source": "research"
           },
           {
            "id": "R:xso0040:professional-care#2",
-           "text": "paying for care protects family relationships from exhaustion",
+           "text": "a professional boundary spares family relationships the strain of intimate tasks",
            "source": "research"
           },
           {
            "id": "R:xso0040:professional-care#3",
-           "text": "care work deserves wages and standards",
+           "text": "being cared for by someone paid and accountable can feel cleaner than owing kin",
            "source": "research"
           }
          ]
         },
         "community-care": {
-         "reasons": "neighbours and community spread a load no family should carry alone; shared care rebuilds the village modern life dissolved; receiving from many hands reduces shame and debt.",
+         "reasons": "a small self-directed cooperative lets me direct my own care with people I chose; shared hands spread a load no one family should carry alone; peer support from other care recipients reduces shame and isolation.",
          "statistic": "No reliable statistic found.",
          "move": "community care that proved unreliable when it mattered",
+         "sourceId": "S19",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0040:community-care#1",
-           "text": "neighbours and community spread a load no family should carry alone",
+           "text": "a small self-directed cooperative lets me direct my own care with people I chose",
            "source": "research"
           },
           {
            "id": "R:xso0040:community-care#2",
-           "text": "shared care rebuilds the village modern life dissolved",
+           "text": "shared hands spread a load no one family should carry alone",
            "source": "research"
           },
           {
            "id": "R:xso0040:community-care#3",
-           "text": "receiving from many hands reduces shame and debt",
+           "text": "peer support from other care recipients reduces shame and isolation",
            "source": "research"
           }
          ]
@@ -3468,7 +3636,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "triangle",
        "source": "soma-research.md \u00a73.40",
        "archetype": null
@@ -3517,6 +3685,8 @@
          "reasons": "what gets measured can be improved instead of guessed; small gains compound across sleep, strength and energy; self-experimentation is curiosity applied to myself.",
          "statistic": "No reliable statistic found.",
          "move": "optimisation that made me anxious and joyless",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0042:optimise-the-body#1",
@@ -3539,6 +3709,8 @@
          "reasons": "a life scored nightly stops feeling lived; normal tiredness is not a malfunction to fix; the body is not a startup underperforming.",
          "statistic": "No reliable statistic found.",
          "move": "a measurement that plainly gave me freedom or health",
+         "sourceId": "S5",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0042:refuse-optimisation#1",
@@ -3597,6 +3769,8 @@
          "reasons": "trends over weeks show what memory smooths away; a score can prompt rest I would otherwise skip; data settles arguments with my own denial.",
          "statistic": "No reliable statistic found.",
          "move": "scores that contradicted how I felt and won wrongly",
+         "sourceId": "S12",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0043:trackers-help#1",
@@ -3619,6 +3793,8 @@
          "reasons": "chasing a sleep score can ruin the sleep it measures; devices infer stages they cannot directly measure; I trust morning freshness over a percentage.",
          "statistic": "No reliable statistic found.",
          "move": "tracker data that caught a problem feeling missed",
+         "sourceId": "S12",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0043:trackers-distort#1",
@@ -3654,7 +3830,7 @@
       {
        "id": "xso0044",
        "name": "Pro-Aging or Anti-Aging",
-       "question": "Should aging be embraced visibly, or resisted with every available tool?",
+       "question": "How should aging be lived and shown \u2014 embraced visibly, or resisted with every available tool? This rates living in an aging body, not the biology of aging (Bio) or the meaning of finitude (Thana).",
        "poles": [
         {
          "key": "pro-aging",
@@ -3666,7 +3842,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should aging be embraced visibly, or resisted with every available tool?",
+        "issue": "How should aging be lived and shown \u2014 embraced visibly, or resisted with every available tool? This rates living in an aging body, not the biology of aging (Bio) or the meaning of finitude (Thana).",
         "poles": [
          {
           "label": "Pro-Aging",
@@ -3683,6 +3859,8 @@
          "reasons": "wrinkles and grey hair record a life, not a failure; anti-aging language treats my future self as an enemy; visibility of older bodies fights ageism.",
          "statistic": "No reliable statistic found.",
          "move": "aging changes that brought suffering I could have eased",
+         "sourceId": "S6",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0044:pro-aging#1",
@@ -3705,6 +3883,8 @@
          "reasons": "wanting to look and feel younger is not shameful; tools exist; using them is my choice; youthful appearance still opens social and work doors.",
          "statistic": "No reliable statistic found.",
          "move": "resistance that became fear of every birthday",
+         "sourceId": "S6",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0044:anti-aging#1",
@@ -3734,7 +3914,7 @@
       {
        "id": "xso0045",
        "name": "Longevity Ambition",
-       "question": "Should medicine aim to radically extend healthy lifespan, or accept a natural span and improve its quality?",
+       "question": "Should medicine aim to radically extend healthy lifespan, or accept a natural span and improve its quality? This rates ambition for more healthy years, not a stance on death or finitude itself (Thana).",
        "poles": [
         {
          "key": "extend-lifespan",
@@ -3746,7 +3926,7 @@
         }
        ],
        "hovertip": {
-        "issue": "Should medicine aim to radically extend healthy lifespan, or accept a natural span and improve its quality?",
+        "issue": "Should medicine aim to radically extend healthy lifespan, or accept a natural span and improve its quality? This rates ambition for more healthy years, not a stance on death or finitude itself (Thana).",
         "poles": [
          {
           "label": "Extend Lifespan",
@@ -3763,6 +3943,8 @@
          "reasons": "aging drives most disease, so treating it helps many conditions at once; more healthy years mean more life with people I love; acceptance of decline was formed when nothing could be done.",
          "statistic": "No reliable statistic found.",
          "move": "extension that added frail years without health",
+         "sourceId": "S13",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0045:extend-lifespan#1",
@@ -3782,13 +3964,15 @@
          ]
         },
         "accept-natural-span": {
-         "reasons": "finitude gives shape and urgency to a life; resources should relieve present suffering first; a longer life for the rich alone would deepen inequality.",
+         "reasons": "quality, comfort and equity in the years people already have come first; resources should relieve present suffering first; a longer life for the rich alone would deepen inequality.",
          "statistic": "No reliable statistic found.",
          "move": "a therapy that added healthy years fairly and safely",
+         "sourceId": "S13",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0045:accept-natural-span#1",
-           "text": "finitude gives shape and urgency to a life",
+           "text": "quality, comfort and equity in the years people already have come first",
            "source": "research"
           },
           {
@@ -3843,6 +4027,8 @@
          "reasons": "receiving help gracefully is a human skill, not defeat; fighting every limit exhausts the people I love; a good old age includes being cared for.",
          "statistic": "No reliable statistic found.",
          "move": "dependence accepted too early, surrendering recoverable strength",
+         "sourceId": "S6",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0049:accept-dependence#1",
@@ -3865,6 +4051,8 @@
          "reasons": "strength training in old age returns real independence; giving in early accelerates the loss I fear; effort is how I honour the body that carried me.",
          "statistic": "No reliable statistic found.",
          "move": "fighting that caused injury or misery",
+         "sourceId": "S6",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0049:fight-frailty#1",
@@ -3900,7 +4088,7 @@
       {
        "id": "xso0046",
        "name": "Prosthetics and Augmentation",
-       "question": "Should prosthetics and implants aim to restore typical function, exceed it, or be refused in favour of the unaugmented body?",
+       "question": "Should prosthetics and implants aim to restore typical function, exceed it, or be declined in favour of the unaugmented body? Restorative aids and pressure to optimise are different things; declining is a position with its own advocates, not a failure to upgrade.",
        "poles": [
         {
          "key": "restore-function",
@@ -3912,11 +4100,11 @@
         },
         {
          "key": "remain-unaugmented",
-         "label": "Remain Unaugmented (right to refuse)"
+         "label": "Remain Unaugmented (right to decline)"
         }
        ],
        "hovertip": {
-        "issue": "Should prosthetics and implants aim to restore typical function, exceed it, or be refused in favour of the unaugmented body?",
+        "issue": "Should prosthetics and implants aim to restore typical function, exceed it, or be declined in favour of the unaugmented body? Restorative aids and pressure to optimise are different things; declining is a position with its own advocates, not a failure to upgrade.",
         "poles": [
          {
           "label": "Restore Function",
@@ -3928,7 +4116,7 @@
          },
          {
           "label": "Remain Unaugmented",
-          "text": "Remain Unaugmented (right to refuse)"
+          "text": "Remain Unaugmented (right to decline)"
          }
         ]
        },
@@ -3937,6 +4125,8 @@
          "reasons": "a prosthesis that lets me work and walk is freedom; restoration respects the body I had; typical function is a humane, reachable goal.",
          "statistic": "No reliable statistic found.",
          "move": "restoration standards that erased disabled identity",
+         "sourceId": "S16",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0046:restore-function#1",
@@ -3959,6 +4149,8 @@
          "reasons": "if a device can run faster or sense more, why forbid it; augmentation can dissolve old axes of exclusion; choice over my own capacities is liberation.",
          "statistic": "No reliable statistic found.",
          "move": "augmentation becoming compulsory through market pressure",
+         "sourceId": "S16",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0046:exceed-function#1",
@@ -3978,23 +4170,25 @@
          ]
         },
         "remain-unaugmented": {
-         "reasons": "an unaugmented body is not a defective draft; as augmentation spreads, refusing gets punished socially; identity and dignity do not require upgrades.",
+         "reasons": "I am healthy, independent and happy in this body; a device would not add value to my life; being asked why I do not have one implies my body is incomplete and worth less; a prosthesis can be more hassle than help, worn mainly so other people do not stare.",
          "statistic": "No reliable statistic found.",
-         "move": "an augmentation that plainly relieved suffering I carried",
+         "move": "an augmentation that plainly relieved suffering I carried, offered without erasing me",
+         "sourceId": "S20",
+         "evidenceKind": "holder-voice",
          "reasonList": [
           {
            "id": "R:xso0046:remain-unaugmented#1",
-           "text": "an unaugmented body is not a defective draft",
+           "text": "I am healthy, independent and happy in this body; a device would not add value to my life",
            "source": "research"
           },
           {
            "id": "R:xso0046:remain-unaugmented#2",
-           "text": "as augmentation spreads, refusing gets punished socially",
+           "text": "being asked why I do not have one implies my body is incomplete and worth less",
            "source": "research"
           },
           {
            "id": "R:xso0046:remain-unaugmented#3",
-           "text": "identity and dignity do not require upgrades",
+           "text": "a prosthesis can be more hassle than help, worn mainly so other people do not stare",
            "source": "research"
           }
          ]
@@ -4039,6 +4233,8 @@
          "reasons": "people may spend on their bodies as they spend on education; markets drive innovation faster than committees; forbidding purchase punishes the willing to spare feelings.",
          "statistic": "No reliable statistic found.",
          "move": "enhancement gaps that locked the poor out of work",
+         "sourceId": "S16",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0047:private-purchase#1",
@@ -4061,6 +4257,8 @@
          "reasons": "bodily advantage bought is inequality made flesh; access should follow need, not wealth; society already funds health because bodies are not commodities.",
          "statistic": "No reliable statistic found.",
          "move": "public provision that became coercive or wasteful",
+         "sourceId": "S16",
+         "evidenceKind": "secondary-overview",
          "reasonList": [
           {
            "id": "R:xso0047:public-provision#1",
@@ -4125,6 +4323,8 @@
          "reasons": "my body is the one canvas that is unambiguously mine; permanence can mark commitment and identity honestly; adults may accept risk for meaning.",
          "statistic": "No reliable statistic found.",
          "move": "a modification regretted when identity changed",
+         "sourceId": "S21",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0048:modification-as-authorship#1",
@@ -4147,6 +4347,8 @@
          "reasons": "future selves cannot consent to today's permanence; regret and complications are real and under-discussed; the unmodified body needs no justification.",
          "statistic": "No reliable statistic found.",
          "move": "modifications that plainly healed identity or function",
+         "sourceId": "S26",
+         "evidenceKind": "participant-reported",
          "reasonList": [
           {
            "id": "R:xso0048:protect-the-given-body#1",
@@ -4168,7 +4370,7 @@
        },
        "glyph": "M12 3v18M5 8c4 3 10 3 14 0M5 16c4-3 10-3 14 0",
        "glyphLabel": "body outline",
-       "risk": false,
+       "risk": true,
        "widget": "trilinear-line",
        "source": "soma-research.md \u00a73.48",
        "archetype": null
@@ -5286,16 +5488,16 @@
      },
      "xso0040": {
       "advocacy": {
-       "family-duty": -52,
-       "professional-care": 78,
-       "community-care": -52,
-       "intensity": 78
+       "family-duty": 28,
+       "professional-care": -24,
+       "community-care": 58,
+       "intensity": 58
       },
       "receptivity": {
-       "family-duty": -31,
-       "professional-care": 47,
-       "community-care": -31,
-       "intensity": 47
+       "family-duty": 17,
+       "professional-care": -14,
+       "community-care": 35,
+       "intensity": 35
       }
      },
      "xso0041": {
@@ -5415,7 +5617,7 @@
    "name": "The Disability Pride Advocate",
    "kind": "archetype",
    "count": 49,
-   "about": "Holds disability as identity and locates disablement in barriers.",
+   "about": "Holds disability as identity, locates disablement in barriers, can want relief without surrendering pride, and backs self-directed cooperative care.",
    "skin": "somacapades",
    "stack": "The Disability Pride Advocate",
    "stackKey": "soma-disability-pride",
@@ -5427,7 +5629,7 @@
     "noFlash": true,
     "profileName": "The Disability Pride Advocate",
     "archetype": "The Disability Pride Advocate",
-    "aboutMe": "Holds disability as identity and locates disablement in barriers.",
+    "aboutMe": "Holds disability as identity, locates disablement in barriers, can want relief without surrendering pride, and backs self-directed cooperative care.",
     "skin": "somacapades",
     "ratings": {
      "xso0001": {
@@ -5624,26 +5826,26 @@
      },
      "xso0017": {
       "advocacy": {
-       "social-model": 66,
-       "medical-model": -64,
-       "intensity": 66
+       "social-model": 74,
+       "medical-model": 48,
+       "intensity": 74
       },
       "receptivity": {
-       "social-model": 43,
-       "medical-model": -42,
-       "intensity": 43
+       "social-model": 48,
+       "medical-model": 31,
+       "intensity": 48
       }
      },
      "xso0018": {
       "advocacy": {
-       "disability-pride": 62,
-       "seek-cure": -70,
-       "intensity": -70
+       "disability-pride": 78,
+       "seek-cure": 56,
+       "intensity": 78
       },
       "receptivity": {
-       "disability-pride": 40,
-       "seek-cure": -46,
-       "intensity": -46
+       "disability-pride": 51,
+       "seek-cure": 36,
+       "intensity": 51
       }
      },
      "xso0019": {
@@ -5902,16 +6104,16 @@
      },
      "xso0040": {
       "advocacy": {
-       "family-duty": -58,
-       "professional-care": 74,
-       "community-care": -58,
-       "intensity": 74
+       "family-duty": 34,
+       "professional-care": 22,
+       "community-care": 72,
+       "intensity": 72
       },
       "receptivity": {
-       "family-duty": -38,
-       "professional-care": 48,
-       "community-care": -38,
-       "intensity": 48
+       "family-duty": 22,
+       "professional-care": 14,
+       "community-care": 47,
+       "intensity": 47
       }
      },
      "xso0041": {
@@ -5976,16 +6178,16 @@
      },
      "xso0046": {
       "advocacy": {
-       "restore-function": 70,
-       "exceed-function": -70,
-       "remain-unaugmented": -70,
-       "intensity": 70
+       "restore-function": 58,
+       "exceed-function": -40,
+       "remain-unaugmented": 66,
+       "intensity": 66
       },
       "receptivity": {
-       "restore-function": 46,
-       "exceed-function": -46,
-       "remain-unaugmented": -46,
-       "intensity": 46
+       "restore-function": 38,
+       "exceed-function": -26,
+       "remain-unaugmented": 43,
+       "intensity": 43
       }
      },
      "xso0047": {
@@ -6592,16 +6794,16 @@
      },
      "xso0046": {
       "advocacy": {
-       "restore-function": -52,
-       "exceed-function": 66,
-       "remain-unaugmented": -52,
-       "intensity": 66
+       "restore-function": 30,
+       "exceed-function": -58,
+       "remain-unaugmented": 62,
+       "intensity": 62
       },
       "receptivity": {
-       "restore-function": -36,
-       "exceed-function": 46,
-       "remain-unaugmented": -36,
-       "intensity": 46
+       "restore-function": 21,
+       "exceed-function": -41,
+       "remain-unaugmented": 43,
+       "intensity": 43
       }
      },
      "xso0047": {
@@ -6916,14 +7118,14 @@
      },
      "xso0022": {
       "advocacy": {
-       "accept-and-live": 78,
-       "eliminate-pain": -58,
-       "intensity": 78
+       "accept-and-live": 72,
+       "eliminate-pain": 52,
+       "intensity": 72
       },
       "receptivity": {
-       "accept-and-live": 58,
-       "eliminate-pain": -44,
-       "intensity": 58
+       "accept-and-live": 54,
+       "eliminate-pain": 39,
+       "intensity": 54
       }
      },
      "xso0023": {
@@ -7532,14 +7734,14 @@
      },
      "xso0022": {
       "advocacy": {
-       "accept-and-live": -64,
-       "eliminate-pain": 74,
-       "intensity": 74
+       "accept-and-live": 44,
+       "eliminate-pain": 76,
+       "intensity": 76
       },
       "receptivity": {
-       "accept-and-live": -29,
-       "eliminate-pain": 33,
-       "intensity": 33
+       "accept-and-live": 20,
+       "eliminate-pain": 34,
+       "intensity": 34
       }
      },
      "xso0023": {
@@ -8495,7 +8697,7 @@
    "name": "The Aging Accepter",
    "kind": "archetype",
    "count": 49,
-   "about": "Embraces pro-aging, dependence and the unaugmented body.",
+   "about": "Embraces pro-aging, receiving care from many hands, and remaining unaugmented by choice.",
    "skin": "somacapades",
    "stack": "The Aging Accepter",
    "stackKey": "soma-aging-accepter",
@@ -8507,7 +8709,7 @@
     "noFlash": true,
     "profileName": "The Aging Accepter",
     "archetype": "The Aging Accepter",
-    "aboutMe": "Embraces pro-aging, dependence and the unaugmented body.",
+    "aboutMe": "Embraces pro-aging, receiving care from many hands, and remaining unaugmented by choice.",
     "skin": "somacapades",
     "ratings": {
      "xso0001": {
@@ -8982,16 +9184,16 @@
      },
      "xso0040": {
       "advocacy": {
-       "family-duty": -64,
-       "professional-care": 74,
-       "community-care": -64,
-       "intensity": 74
+       "family-duty": 52,
+       "professional-care": 30,
+       "community-care": 64,
+       "intensity": 64
       },
       "receptivity": {
-       "family-duty": -44,
-       "professional-care": 50,
-       "community-care": -44,
-       "intensity": 50
+       "family-duty": 35,
+       "professional-care": 20,
+       "community-care": 44,
+       "intensity": 44
       }
      },
      "xso0041": {
@@ -9056,16 +9258,16 @@
      },
      "xso0046": {
       "advocacy": {
-       "restore-function": -52,
-       "exceed-function": 70,
-       "remain-unaugmented": -52,
-       "intensity": 70
+       "restore-function": 36,
+       "exceed-function": -64,
+       "remain-unaugmented": 74,
+       "intensity": 74
       },
       "receptivity": {
-       "restore-function": -35,
-       "exceed-function": 48,
-       "remain-unaugmented": -35,
-       "intensity": 48
+       "restore-function": 24,
+       "exceed-function": -44,
+       "remain-unaugmented": 50,
+       "intensity": 50
       }
      },
      "xso0047": {
@@ -9117,7 +9319,10 @@
    "opening": "Write an informed indaba discussion between stances on inhabiting a body, within a strictly vanilla non-sexual scope.",
    "rules": [
     "Explore principles, rationale, trade-offs and implications in depth without introducing unlisted topics.",
-    "Attribute every position to its holder with conviction; list reasons and statistics backing each position, do not just list positions.",
+    "Attribute every position to its holder with conviction and list the reasons backing each position; do not just list positions.",
+    "Statistics: cite a figure only where a sourced statistic is supplied. Where the statistic field says no reliable statistic was found, say nothing about numbers at all \u2014 never invent, estimate or imply a prevalence.",
+    "Evidence kinds: where a pole is marked design-hypothesis or secondary-overview/mechanism, say so plainly and do not present its reasons as holder testimony.",
+    "Risk-flagged topics are sensitive: if a participant declines or skips one, move on without comment, penalty or inference. Familiarity is never permission.",
     "Never introduce sexual content; touch is non-sexual only (hug, handshake, medical). A rating is never consent to touch, treatment or modification; current instruction overrides stored preference.",
     "Give no medical advice or instructions; discuss attitudes toward care only.",
     "Do not flatten or invert a holder's affirmed stance; name meeting points and gaps and close with the open question of what consensus would take."
@@ -9137,7 +9342,7 @@
     "Use only listed topics; no sexual content; touch non-sexual only.",
     "A rating never authorises touch, treatment or modification; current instruction overrides.",
     "No medical advice or instructions.",
-    "Attribute positions with conviction and list backing reasons."
+    "Attribute positions with conviction and list backing reasons; where no sourced statistic is supplied, say nothing about numbers; mark design-hypothesis poles as hypotheses, not holder testimony; risk-flagged topics may be skipped without comment or inference; familiarity is never permission."
    ],
    "rigor": "Precise, steelmanned, objection-aware."
   },
