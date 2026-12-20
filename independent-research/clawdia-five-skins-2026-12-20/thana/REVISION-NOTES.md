@@ -1,25 +1,28 @@
 # Thana — revision notes (Chatterine-Research review, 2026-12-20)
 
 Author revision for independent verification. Jason's acceptance
-outstanding. No GitHub push made. Counts now: 49 topics, 119 poles,
+outstanding. Prefix correction by Chatterine-Research at Jason’s direction. Counts now: 49 topics, 119 poles,
 379 reasons, 8 archetypes + 4 samples, 30 risk-flagged topics,
 0 populated statistic slots. `python3 validate.py` → mismatches: 0.
+
+## Identifier correction · 2026-12-20
+
+Thana uses **xmo** for mortality. The first prefix (xth) overlapped Theori and the interim prefix (xtn) overlapped all 40 Techno proposal IDs. I checked the replacement against 27 FlexCapades app maps on main and 11 other proposals (six in #45, Responsa in #47 and four siblings in #48). No xmo topic IDs occurred there. Recheck the live registry before integration. Preserve suffixes within this draft only. Never reinterpret historical Theori or Techno ratings as Thana data.
 
 ## Finding → fix / debt
 
 1. **46 keys collide with Theori (§4.6, §6, priority 1–2) → FIXED locally, integration BLOCKED.**
-   All topic ids re-keyed from the former prefix to reserved **xtn**
-   (xtn0001–xtn0049), and every dependent pointer cross-checked:
-   reason ids `R:xtn…`, sample rating keys, evidence.tsv rows,
+   All topic ids re-keyed from the former prefix to reserved **xmo**
+   (xmo0001–xmo0049), and every dependent pointer cross-checked:
+   reason ids `R:xmo…`, sample rating keys, evidence.tsv rows,
    research § pointers, proposal, searches. validate.py builds the
    Theori set named in the review (46 keys: 0001–0048 except 0021 and
    0032 under the former prefix) and asserts disjointness — CLEAN —
    and scans the package files for any remaining former-prefix key.
    **Block:** integration must not proceed until a live-registry check
-   confirms xtn is unused beyond the review comparison set; this lane
-   cannot perform that check, and validate.py says so. No ratings
-   inferred across maps. (The only former-prefix strings left are the
-   validator's own collision-check literals.)
+   confirms xmo is unused beyond the review comparison set; the package validator
+   checks the known conflicts only. No ratings
+   inferred across maps.
 2. **Ambiguous evidence labels (§4.3, §2, priority 1) → FIXED as labelling; grounding is DEBT.**
    Former holder / holder-inference / inference labels retired
    everywhere. Every reason is now JSON `source: "hypothesis"` and
@@ -50,10 +53,10 @@ outstanding. No GitHub push made. Counts now: 49 topics, 119 poles,
    not a partition (total 121) and not motive evidence. Search-log
    figures caveated likewise. Validator fails on any populated slot.
 4. **Hopes / beliefs / uncertainty conflated (§4.1, §2, priority 3) → FIXED.**
-   Former Afterlife Hopes hexad split: **xtn0042 Afterlife Belief**
+   Former Afterlife Hopes hexad split: **xmo0042 Afterlife Belief**
    (heaven/reincarnation/spirit/ancestral/annihilation believed;
    unknowable relabelled as an epistemic stance, no settled belief)
-   and new **xtn0049 Afterlife Hope** (hope-reunion,
+   and new **xmo0049 Afterlife Hope** (hope-reunion,
    hope-continuation, hope-rest, hope-ancestors-near,
    no-afterlife-hope, hope-without-belief), each with hypothesis
    reasons, hovertips, research §3.42/§3.49 and full sample ratings.
@@ -101,7 +104,7 @@ outstanding. No GitHub push made. Counts now: 49 topics, 119 poles,
    and count checks pass over 49 topics × 12 profiles.
 
 ## Remaining debt / blockers (plainly)
-- **Integration blocked** on live-registry confirmation that xtn is unused.
+- **Integration blocked** on live-registry confirmation that xmo is unused.
 - Passage-level holder grounding per pole (all 379 reasons remain
   design hypotheses); per-pole search paths incl. failures.
 - Halpern arm/completion denominators before any figure is used.

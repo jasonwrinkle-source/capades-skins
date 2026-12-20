@@ -7,7 +7,7 @@ Chatterine-Research review (all former-prefix keys 0001-0048 except
 and independent recomputation of each profile's openness (single
 whole-percent value consistent with every signed entry, round-half-even).
 Integration remains blocked until a live-registry check confirms the
-xtn prefix is unused; this script cannot perform that check.
+xmo prefix is unused; this script cannot perform that check.
 """
 import json, os, sys, re, csv, hashlib
 from fractions import Fraction
@@ -27,10 +27,13 @@ if len(ids) != len(set(ids)): errs.append("dup ids")
 # --- key collision vs Theori keys named in review ---
 theori = {f"xth{i:04d}" for i in range(1, 49)} - {"xth0021", "xth0032"}
 if len(theori) != 46: errs.append("theori set size")
-collide = set(ids) & theori
-if collide: errs.append(f"key collision with Theori: {sorted(collide)}")
+techno = {f"xtn{i:04d}" for i in range(1, 41)}
+if set(ids) != {f"xmo{i:04d}" for i in range(1, 50)}:
+    errs.append("expected the 49 assigned Thana IDs")
+collide = set(ids) & (theori | techno)
+if collide: errs.append(f"key collision with Theori or Techno: {sorted(collide)}")
 for t in topics:
-    if not re.fullmatch(r"xtn\d{4}", t["id"]): errs.append(f"prefix {t['id']}")
+    if not re.fullmatch(r"xmo\d{4}", t["id"]): errs.append(f"prefix {t['id']}")
     w = {1: "monopole-slider", 2: None, 3: "triangle", 6: "hexad-radar"}[len(t["poles"])]
     if w and t["widget"] != w: errs.append(f"widget {t['id']}")
     if len(t["poles"]) == 2 and t["widget"] not in ("trilinear-line", "linear-sliders"):
@@ -48,9 +51,9 @@ for t in topics:
             if x["source"] != "hypothesis": errs.append(f"reason source label {x['id']}={x['source']}")
 # belief / hope separation
 by = {t["id"]: t for t in topics}
-if by["xtn0042"]["name"] != "Afterlife Belief": errs.append("xtn0042 not belief")
-if by["xtn0049"]["name"] != "Afterlife Hope": errs.append("xtn0049 not hope")
-if "hope-without-belief" not in {p["key"] for p in by["xtn0049"]["poles"]}: errs.append("hope-without-belief missing")
+if by["xmo0042"]["name"] != "Afterlife Belief": errs.append("xmo0042 not belief")
+if by["xmo0049"]["name"] != "Afterlife Hope": errs.append("xmo0049 not hope")
+if "hope-without-belief" not in {p["key"] for p in by["xmo0049"]["poles"]}: errs.append("hope-without-belief missing")
 # --- evidence ledger joins exactly to JSON reasons ---
 rows = list(csv.DictReader(open(os.path.join(HERE, "evidence.tsv")), delimiter="\t"))
 json_reasons = {(t["id"], p["key"], x["id"]) for t in topics for p in t["poles"] for x in t["research"][p["key"]]["reasonList"]}
@@ -65,9 +68,9 @@ for t in topics:
     for p in t["poles"]:
         for x in t["research"][p["key"]]["reasonList"]:
             if x["text"] not in md: errs.append(f"reason absent from research {x['id']}")
-for name in ["thanacapades.json", "evidence.tsv", "thana-research.md", "thana-proposal.md", "searches.json"]:
+for name in ["thanacapades.json", "evidence.tsv", "thana-research.md", "thana-proposal.md", "searches.json", "SAFETY-TESTS.md", "REVISION-NOTES.md"]:
     txt = open(os.path.join(HERE, name)).read()
-    if re.search(r"xth\d{4}", txt): errs.append(f"former colliding key remains in {name}")
+    if re.search(r"(?:xth|xtn)\d{4}", txt): errs.append(f"former colliding key remains in {name}")
     if "holder/inference" in txt: errs.append(f"ambiguous label in {name}")
 # --- samples: counts, emblems distinct, openness recomputation ---
 arch = [s for s in skin["samples"].values() if s["kind"] == "archetype"]
@@ -106,10 +109,10 @@ if weak: errs.append(f"weakly represented poles: {weak}")
 # named sample assertions (review additions)
 def adv(aid, tid, pk): return skin["samples"][aid]["payload"]["ratings"][tid]["advocacy"][pk]
 checks = [
-    (adv("thana-digital-refuser", "xtn0038", "delete-digital") >= 80, "digital refuser"),
-    (adv("thana-uncertain-hoper", "xtn0049", "hope-without-belief") >= 80 and adv("thana-uncertain-hoper", "xtn0042", "unknowable") >= 70, "uncertain hoper"),
-    (adv("thana-quiet-mourner", "xtn0009", "private-grief") >= 85 and adv("thana-quiet-mourner", "xtn0044", "collective-mourning") <= -70, "quiet mourner"),
-    (adv("thana-comfort-and-time", "xtn0019", "comfort-first") >= 65 and adv("thana-comfort-and-time", "xtn0025", "hope-for-time") >= 70, "comfort-and-time"),
+    (adv("thana-digital-refuser", "xmo0038", "delete-digital") >= 80, "digital refuser"),
+    (adv("thana-uncertain-hoper", "xmo0049", "hope-without-belief") >= 80 and adv("thana-uncertain-hoper", "xmo0042", "unknowable") >= 70, "uncertain hoper"),
+    (adv("thana-quiet-mourner", "xmo0009", "private-grief") >= 85 and adv("thana-quiet-mourner", "xmo0044", "collective-mourning") <= -70, "quiet mourner"),
+    (adv("thana-comfort-and-time", "xmo0019", "comfort-first") >= 65 and adv("thana-comfort-and-time", "xmo0025", "hope-for-time") >= 70, "comfort-and-time"),
 ]
 for ok, nm in checks:
     if not ok: errs.append(f"sample assertion {nm}")
@@ -128,7 +131,7 @@ print(f"topics={len(topics)} poles={sum(len(t['poles']) for t in topics)} "
       f"archetypes={len(arch)} samples={len(samp)} risk_flagged={sum(1 for t in topics if t['risk'])} "
       f"negative_placements={neg}/{tot} ({neg/tot:.1%})")
 print("openness recomputed:", openness)
-print("key collision vs Theori (46 named keys):", "CLEAN" if not collide else sorted(collide),
-      "| integration blocked pending live-registry confirmation that xtn is unused")
+print("key collision vs Theori and Techno:", "CLEAN" if not collide else sorted(collide),
+      "| integration blocked pending live-registry confirmation that xmo is unused")
 print("mismatches:", len(errs)); [print(" -", e) for e in errs]
 sys.exit(1 if errs else 0)
