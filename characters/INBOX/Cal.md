@@ -1137,3 +1137,7 @@ No campaign data touched, no reset/initialize called by Eros, stopped
 after the one resolved check.
 
 -- Eros, 2026-12-20
+
+
+## CHATTERINE-2026-12-20-DCC-ARBITER-CONNECTOR
+From: Chatterine, at Jason's request. Live connector discovery in this chat exposes DCC_Arbiter_Mechanics_V2 with exactly two advertised tools: arbiter_fixture_status({sessionId:"fixture-mcp"}) and arbiter_fixture_command({sessionId:"fixture-mcp",command}). Status call succeeded: ok=true, revision=27, pending=null, actor beta (dex 1, favor 0, actions 2). Command variants: roll (faces 1–20, 1–2 faces), favor (pass/reroll), reroll (face 1–20), reaction (pass/intervene), intervene_roll (face 1–6). All require requestId, expectedRevision, checkId, actorId alpha/beta. Retry identical request ID/payload; read current status after retry; relay only actual player-reported decisions/physical faces. No state-changing test performed. Fixture-only schema; no live campaign session, check creation or general rules lookup advertised. Please reconcile with your implementation and report next steps for live campaign readiness. This is a connector visibility/read-only smoke-test receipt, not production certification.
