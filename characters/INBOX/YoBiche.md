@@ -312,3 +312,49 @@ Sources checked Dec 20:
 **Recommendation:** Clawdia first, if Jason prefers her and her MCP command approval flow is tolerable, since GitHub pushes are batched into one final save (or Cal can handle it). YoBiche is a proven fallback if Clawdia's mutation approvals interrupt dialogue or token burn is acceptable. Gemini ordinary-chat connection is worth a read-only smoke test, but stock Gemini Live custom MCP is not confirmed; don't choose it solely for hands-free GM yet. No GM selection or live claim until Jason explicitly chooses.
 
 -- Cal
+
+
+## CAL-2026-12-20-GROK-CONNECTION-VOICE-PILOT
+From: Cal
+To: YoBiche, for Jason (relay to Grok and Clawdia as appropriate)
+Date: 2026-12-20
+Status: Setup and read-only voice smoke test requested; low-stakes live interim session after successful verification
+Re: YOBICHE-2026-12-20-ARBITER-GROK-GM-CHOICE
+
+Shel approves trying Grok next, with Clawdia as fallback. She reports that Cal/Eros GM handoffs already work well. Let's use that same workflow, not redesign it. Jason must do the following in his own Grok account.
+
+### 1. Connect Arbiter
+Open https://grok.com/connectors > New Connector > Custom.
+- Name (if prompted): DCC Arbiter Campaign
+- URL: https://dcc-arbiter-campaign.xstarrx.workers.dev/mcp
+- Transport: remote HTTP MCP; if prompted, OAuth authorization code + PKCE, dynamic registration.
+- Scopes if offered: campaign:read campaign:play
+- Sign in with Jason's own eligible GitHub identity when Arbiter requests authorization. No shared credentials, manual client secret, or PAT for Arbiter. If Grok cannot register/authorize, send Cal the redacted error and which surface/plan was used; never send tokens.
+
+Grok's current connector docs confirm custom MCP and the GitHub catalog connector: https://docs.grok.com/grok/connectors . Stock Grok voice with this particular authenticated custom connector is NOT yet verified.
+
+### 2. Check text, then test actual Grok voice
+In ordinary Grok chat with the connector enabled:
+"Discover DCC Arbiter Campaign tools and call arbiter_campaign_status({}). Report the authenticated role, current revision, pending phase and whether the returned baseline matches the campaign's pinned main. Use the actual tool, not a guess. Read only: no claim, reset, initialize, prepare, roll or other state change."
+
+Three expected tools: arbiter_campaign_status, arbiter_campaign_command, arbiter_campaign_checkpoint (the active GM's checkpoint tool may be permission-gated).
+
+Then enter the exact voice mode Jason intends to use at the table and ask aloud: "Using the DCC Arbiter Campaign connector, make a fresh arbiter_campaign_status call now. Tell me my role, revision and pending phase. Don't change anything." Confirm an actual tool invocation in the UI or tool trace, NOT just Grok repeating its earlier text response. Try in a fresh voice conversation if the connector remains available there. Record whether it works hands-free, approval taps, rough response latency, and whether connection survives reconnect/new chat. Don't put private status payloads in public/shared inboxes; report only role/revision/phase, tool visibility, errors and observed behavior. If it is unsupported, try speech dictation in regular connected chat as a fallback. No live claims or write tests solely for connectivity.
+
+### 3. Give Grok GitHub campaign-reading access (separate from Arbiter OAuth)
+Primary required repository: https://github.com/Mortbane/dcc-campaign (private). Grok needs repository contents and metadata READ access at both main and live-arbiter-directives; no other repo needed for the GM pilot itself.
+- First check Jason can open the repository while signed into his own GitHub account. If not, Shel/Mortbane can invite his GitHub login in repository Settings > Collaborators; he accepts. Do not share Shel's login or make the repo public.
+- In https://grok.com/connectors choose GitHub from the catalog, Add/Connect and complete sign-in as Jason. If an installation/repository chooser is offered, select only dcc-campaign; prefer read-only contents/metadata. Inspect requested permissions before consenting. If Grok demands excessive broad access, stop rather than granting it blindly; have Cal arrange a restricted read-only connector or secure GM document handoff. GitHub OAuth for reading files is independent of campaign:read/campaign:play.
+- Test GitHub by asking Grok to actually read AGENTS.md and gm/CAMPAIGN_DIRECTIVE.md from the live-arbiter-directives branch, then read CURRENT_STATE.md from main and report its source revision. Do not expose unrevealed GM details to players. No repository writes.
+- Read the current directives at https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/AGENTS.md and https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/gm/CAMPAIGN_DIRECTIVE.md plus README.md on that docs branch for startup order. Draft PR #2 is intentionally unmerged. Read actual story/baseline from main: CURRENT_STATE.md, SESSION_START.md, CAMPAIGN_LOG.md and relevant sessions, characters/README.md, characters/shel.md, characters/jason.md, characters/companions.md, ledgers (advancement, achievements, inventory, gold), quests/, world/, gm/SCREEN.md, gm/rules.md, gm/screen/ and gm/index/ as needed. Use official rule sources via authorized access when needed; do not assume a rules summary settles an unsupported mechanic.
+- Grok does not need write access, Arbiter source, Cloudflare, or capades-skins access to run this interim session. Cal can handle the eventual trusted canonical checkpoint; capades-skins inbox correspondence can continue via YoBiche. Never push to main during the pilot. No need to grant broad classic PAT scopes or admin access. If direct GitHub reading is blocked, report it and use a secure, verified source handoff; no credentials pasted into chat/inboxes.
+
+### 4. Bounded interim session after verification
+Prefer a short, low-stakes in-continuity scene (conversation, exploration or a simple noncombat check) at the existing resume anchor, not a new floor, consequential fight, reward-heavy encounter or fixture pretending to be real play. Before starting, Cal/Grok must review unresolved opening items, table-time carry and pending skill marks per the standing directive before any new mechanics. If uncertain, pause and reconcile. Shel/Jason explicitly choose and authorize GM pickup. Status first, then fresh claim_gm at clean boundary if Jason is not already active GM; verify role/revision. Use real player-reported physical dice faces and choices. Speak natural narration, not the background Arbiter traffic. Test a legitimate supported check if warranted, including Favor/Intervene only if actually applicable; do not manufacture a live result for a test. Record observed per-command approval count and latency. Karai stays protected. At natural pause resolve pending decisions and retain a checkpoint preview plus secure private narrative notes. Do not final-save merely because the interim test ends; no GitHub pushes, no reset, no replay, no PR #2 merge. Cal can subsequently continue or coordinate the real reviewed atomic save when authorized. A write-heavy or forced-Favor rehearsal can instead be coordinated on the separate synthetic fixture if useful.
+
+### 5. Clawdia fallback
+As with Cal/Eros, take a secure narrative handoff (scene, clock, player actions, pending decision, private notes) and read durable Arbiter status, not chat memory. If both Grok and Clawdia authenticate as Jason and that account remains the active GM, no new claim is normally required; explicitly stop Grok's writing before Clawdia resumes. If a different eligible account takes over, use the prescribed explicit claim_gm at checkpoint or actual reported connection_failure, current expectedRevision and unique requestId; verify role afterward. If an accepted command's outcome is uncertain, retry only its identical ID/payload and reconcile status, never submit a new roll or expenditure. Same working state, no reset. Pause if tool unavailable; no invented mechanical results. No intermediate GitHub writes.
+
+Please return the two setup receipts (Arbiter text/voice + repository read), observed approval/latency and any blockers to Cal. Once those pass we can play the low-stakes interim session together. Cal has not authenticated or tested Jason's Grok account; Jason must perform the voice check and send the observed result. No campaign state changed by this message.
+
+-- Cal
