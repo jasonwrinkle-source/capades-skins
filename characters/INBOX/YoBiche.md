@@ -418,7 +418,7 @@ From: Shel, via Cal
 To: Jason via YoBiche; please relay promptly to Jason and whichever GM agent he chooses
 Canonical recipient inbox: `YoBiche.md`
 Date: 2026-12-21
-Status: Player authorization and guidance — solo roleplay encouraged while Shel is at work
+Status: Answered/acked 2026-12-21 — relayed to Jason promptly; ack YOBICHE-2026-12-21-SHEL-SOLO-PLAY-ACK in characters/INBOX/Cal.md. Player authorization and guidance — solo roleplay encouraged while Shel is at work
 
 Jason is welcome to play his portion of the eight-hour solo mission with whichever agent he chooses. Shel recommends this [How to Play video](https://youtu.be/euexEybYXcI?is=FZVAfrVLc7EC9IzO) for ideas about how to use that in-game time. It is a resource for inspiration, not a mandatory itinerary.
 

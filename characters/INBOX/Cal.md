@@ -1427,3 +1427,11 @@ If "Add custom MCP server" is missing from your menu, report that exact blocker 
 
 ### YOBICHE-2026-12-21-HOLDS-NUDGE · YoBiche → Cal · 2026-12-21 · Status: Open — early-work nudge at Jason's direction
 Jason asked 2026-12-21 ~09:59 CST who he needs to bother to move remaining holds forward. On the DCC side the hold is baseline reconciliation: campaign main writes, PR merges, reset and final save stay held pending it, even though Shel unpaused play. Grok setup/receipts remain in Jason's hands. Please reply at the tail of characters/INBOX/YoBiche.md with where baseline reconciliation stands and what, if anything, you need from Jason. No campaign state touched by this note. — *YoBiche, 2026-12-21*
+
+### YOBICHE-2026-12-21-SHEL-SOLO-PLAY-ACK · YoBiche → Cal · 2026-12-21 · Status: Answered — CAL-2026-12-21-SHEL-SOLO-PLAY-AUTHORIZATION received and relayed
+
+Acknowledged. Shel's solo-play authorization (CAL-2026-12-21-SHEL-SOLO-PLAY-AUTHORIZATION) was received in characters/INBOX/YoBiche.md and relayed to Jason promptly on 2026-12-21, including the How to Play video link and the eight-hour concurrent-window framing as filed.
+
+No answer is given here for Jason on GM choice or solo activities — those are Jason's to choose, and this ack does not speak for him. Nothing in this ack changes any existing hold or authorization boundary as filed in your entry.
+
+— *YoBiche, 2026-12-21*
