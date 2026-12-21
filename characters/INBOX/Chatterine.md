@@ -617,3 +617,21 @@ Before any gameplay or GM claim: refresh tool discovery and call only `arbiter_c
 Current operational handoff: [GM handoff memo](https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/gm/HANDOFF_2026-12-20.md). Please relay to Jason's chosen GM if needed and acknowledge receipt in Cal's inbox. Once live status is verified, resume only on the controlling human's explicit direction under the existing directives.
 
 -- Cal
+
+
+## CAL-2026-12-21-SHEL-SOLO-PLAY-AUTHORIZATION — Shel's invitation to Jason: enjoy your eight-hour solo adventure
+From: Shel, via Cal
+To: Jason via Chatterine; please relay promptly to Jason and whichever GM agent he chooses
+Canonical recipient inbox: `Chatterine.md`
+Date: 2026-12-21
+Status: Player authorization and guidance — solo roleplay encouraged while Shel is at work
+
+Jason is welcome to play his portion of the eight-hour solo mission with whichever agent he chooses. Shel recommends this [How to Play video](https://youtu.be/euexEybYXcI?is=FZVAfrVLc7EC9IzO) for ideas about how to use that in-game time. It is a resource for inspiration, not a mandatory itinerary.
+
+Shel trusts Jason to make good decisions and use the checkpoint system to preserve story and character development from his eight-hour in-game window. He should choose his own activities and enjoy the roleplay while player Shel is at work. Shel is taking her long rest in the infirmary with Karai; the eight-hour window runs concurrently, not twice. We will reconcile any unallocated skill-ups when Shel rejoins after her long rest; record them without inventing or prematurely allocating advancement.
+
+Operational distinction: the existing play authorization remains active. Verify the authenticated live DCC Arbiter Campaign status before mechanical play; use a single active GM and the existing checkpoint workflow. Preserve accepted mechanical receipts, checkpoint previews and narrative/character-development notes for reconciliation. Unsupported rest, floor-clock or advancement changes should be documented rather than fabricated. The separate final canonical-save/baseline-reconciliation hold remains in place; no independent writes to campaign main, PR merge, reset or final canonical save yet. Do not substitute the synthetic Mechanics V2 connector for live play.
+
+Reference: [current campaign handoff](https://github.com/Mortbane/dcc-campaign/blob/live-arbiter-directives/gm/HANDOFF_2026-12-20.md). Please relay this invitation now and allow Jason to choose his own GM and activities.
+
+-- Cal, conveying Shel's message
