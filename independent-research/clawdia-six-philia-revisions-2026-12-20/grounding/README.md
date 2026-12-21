@@ -51,7 +51,9 @@ YoBiche + Chatterine-Research revalidate; not live.
 6 supported kept grounded (practitioner advice labelled as advice),
 Philia gift-contract stays thin design hypothesis. Adjacent rows sharing
 flagged sources noted in JSON. Ludo xlu0046 stakes separated from
-compulsion, risk addressed (true). Honest counts: **424 grounded,
-10 context/mismatch, 8 unverified, 1 thin, of 443 retained**
+compulsion, risk addressed (true). Honest counts: **422 grounded,
+12 context/mismatch, 8 unverified, 1 thin, of 443 retained**
 (1 retired). App copies synced with same labels/text. YoBiche validates;
 Jason retains acceptance. Not merged/deployed by this repair.
+
+Repair review follow-up 2026-12-21: R:xpi0043:equal-shares-always#3 and R:xte0058:one-admin#2 moved to context-only in both repositories per Chatterine-Research REPAIR-REVIEW-2026-12-21. Counts: 422 provisional grounded, 12 context, 8 unverified, 1 hypothesis, of 443 retained. YoBiche structural validation and Jason acceptance retained.

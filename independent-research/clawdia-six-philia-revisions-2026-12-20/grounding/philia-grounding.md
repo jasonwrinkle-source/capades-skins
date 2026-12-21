@@ -33,4 +33,6 @@ Applied {'grounded-narrower': 28, 'still-thin': 1, 'replace': 7} of 36 pass-1 th
 
 ## Repair 2026-12-21 (Chatterine-Research pass 2)
 
-Flagged rows relabelled honestly: mismatch/context rows out of holder counts, unretrieved passages unverified, narrowing applied, practitioner advice labelled, Philia gift-contract stays design hypothesis. See JSON repair_2026_12_21 fields. Counts overall: 424 grounded, 10 context/mismatch, 8 unverified, 1 thin, of 443 retained (1 retired).
+Flagged rows relabelled honestly: mismatch/context rows out of holder counts, unretrieved passages unverified, narrowing applied, practitioner advice labelled, Philia gift-contract stays design hypothesis. See JSON repair_2026_12_21 fields. Counts overall: 422 grounded, 12 context/mismatch, 8 unverified, 1 thin, of 443 retained (1 retired).
+
+Repair review follow-up 2026-12-21: R:xpi0043:equal-shares-always#3 and R:xte0058:one-admin#2 moved to context-only in both repositories per Chatterine-Research REPAIR-REVIEW-2026-12-21. Counts: 422 provisional grounded, 12 context, 8 unverified, 1 hypothesis, of 443 retained. YoBiche structural validation and Jason acceptance retained.
