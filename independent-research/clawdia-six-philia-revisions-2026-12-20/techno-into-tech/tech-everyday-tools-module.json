@@ -1,0 +1,1802 @@
+{
+ "module": "Everyday tools (Techno-into-Tech)",
+ "hostSkin": "techcapades",
+ "meter": "stance (host meter)",
+ "provenance": "Clawdia revision of Chatterine-Research Technocapades proposal, 2026-12-20; seeded, declared. Counter-pole reasons are design hypotheses, labelled, not holder-voice research.",
+ "proposedCategory": {
+  "id": "xtec07",
+  "name": "Everyday tools",
+  "about": "Repair, delegation and household control: what ordinary tools should let us do, and what we keep doing ourselves.",
+  "topics": [
+   {
+    "id": "xte0041",
+    "proposedId": true,
+    "fromTechno": "xtn0001",
+    "name": "A second life",
+    "question": "How strongly do you favor trying a repair before upgrading a still useful device?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "second-life",
+      "label": "A second life"
+     },
+     {
+      "key": "replace-with-new",
+      "label": "Replace with new"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor trying a repair before upgrading a still useful device?",
+     "poles": [
+      {
+       "label": "A second life",
+       "text": "I favor trying a repair before upgrading a still useful device."
+      },
+      {
+       "label": "Replace with new",
+       "text": "I favor replacing with new."
+      }
+     ]
+    },
+    "research": {
+     "second-life": {
+      "reasons": "I want to keep useful material out of the waste stream; A repair can cost less than a replacement",
+      "statistic": "No reliable statistic found.",
+      "move": "A new device would use far less energy. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0001:second-life#1",
+        "text": "I want to keep useful material out of the waste stream",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0001:second-life#2",
+        "text": "A repair can cost less than a replacement",
+        "source": "research"
+       }
+      ]
+     },
+     "replace-with-new": {
+      "reasons": "Replacing a very old fridge can make sense because newer models are much more energy efficient; Out of warranty, I buy new once a repair exceeds roughly 40% of a new appliance's cost; Partway into a difficult DIY dryer teardown, I was ready to quit and lean toward buying new",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0041:replace-with-new#1",
+        "text": "Replacing a very old fridge can make sense because newer models are much more energy efficient.",
+        "source": "holder-voice: https://www.bogleheads.org/forum/viewtopic.php?t=106958"
+       },
+       {
+        "id": "R:xte0041:replace-with-new#2",
+        "text": "Out of warranty, I buy new once a repair exceeds roughly 40% of a new appliance's cost.",
+        "source": "holder-voice: https://www.bogleheads.org/forum/viewtopic.php?t=465096&sid=1624ec660462710e5cb4ec2c2325bb6d&view=print"
+       },
+       {
+        "id": "R:xte0041:replace-with-new#3",
+        "text": "Partway into a difficult DIY dryer teardown, I was ready to quit and lean toward buying new.",
+        "source": "holder-voice: https://www.bogleheads.org/forum/viewtopic.php?t=465096&sid=1624ec660462710e5cb4ec2c2325bb6d&view=print"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0042",
+    "proposedId": true,
+    "fromTechno": "xtn0002",
+    "name": "Repair together",
+    "question": "How strongly do you favor taking a broken item to a community repair event?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "repair-together",
+      "label": "Repair together"
+     },
+     {
+      "key": "professional-service",
+      "label": "Professional service"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor taking a broken item to a community repair event?",
+     "poles": [
+      {
+       "label": "Repair together",
+       "text": "I favor taking a broken item to a community repair event."
+      },
+      {
+       "label": "Professional service",
+       "text": "I favor professional service over repairing together."
+      }
+     ]
+    },
+    "research": {
+     "repair-together": {
+      "reasons": "I can draw on repair skills I lack at home; Taking it there shows that repair matters to me; I like being part of a movement that keeps things in use; The café has materials I would have trouble sourcing on my own",
+      "statistic": "No reliable statistic found.",
+      "move": "A shop could finish the job today. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0002:repair-together#1",
+        "text": "I can draw on repair skills I lack at home",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0002:repair-together#2",
+        "text": "Taking it there shows that repair matters to me",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0002:repair-together#3",
+        "text": "I like being part of a movement that keeps things in use",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0002:repair-together#4",
+        "text": "The café has materials I would have trouble sourcing on my own",
+        "source": "research"
+       }
+      ]
+     },
+     "professional-service": {
+      "reasons": "Professionals carry liability insurance and callback guarantees that my own mistakes do not; I would rather pay a professional than spend my free time on repair work I do not enjoy; Misdiagnosing a repair myself can mean paying for the wrong part and then the service call anyway",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0042:professional-service#1",
+        "text": "Professionals carry liability insurance and callback guarantees that my own mistakes do not.",
+        "source": "holder-voice: https://www.emersonus.com/blog/emerson-thermostat-troubleshooting-and-other-repairs-diy-vs-professional-costs-119.html"
+       },
+       {
+        "id": "R:xte0042:professional-service#2",
+        "text": "I would rather pay a professional than spend my free time on repair work I do not enjoy.",
+        "source": "holder-voice: https://www.bogleheads.org/forum/viewtopic.php?p=3258401&sid=68b57b8fb2eb818781f95b7afc12b327"
+       },
+       {
+        "id": "R:xte0042:professional-service#3",
+        "text": "Misdiagnosing a repair myself can mean paying for the wrong part and then the service call anyway.",
+        "source": "holder-voice: https://www.emersonus.com/blog/emerson-thermostat-troubleshooting-and-other-repairs-diy-vs-professional-costs-119.html"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0043",
+    "proposedId": true,
+    "fromTechno": "xtn0004",
+    "name": "Opening the case",
+    "question": "How strongly do you favor taking a working device apart to understand it?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "opening-the-case",
+      "label": "Opening the case"
+     },
+     {
+      "key": "sealed-for-safety",
+      "label": "Sealed for safety"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor taking a working device apart to understand it?",
+     "poles": [
+      {
+       "label": "Opening the case",
+       "text": "I favor taking a working device apart to understand it."
+      },
+      {
+       "label": "Sealed for safety",
+       "text": "I favor sealed devices I cannot open."
+      }
+     ]
+    },
+    "research": {
+     "opening-the-case": {
+      "reasons": "I learn how components fit together; Curiosity makes the investigation worthwhile",
+      "statistic": "No reliable statistic found.",
+      "move": "Opening the case could leave visible marks. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0004:opening-the-case#1",
+        "text": "I learn how components fit together",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0004:opening-the-case#2",
+        "text": "Curiosity makes the investigation worthwhile",
+        "source": "research"
+       }
+      ]
+     },
+     "sealed-for-safety": {
+      "reasons": "I value a sealed phone being water- and dust-proof for beach use and accidental drops; A sealed phone can be smaller, waterproof and made from premium materials; that tradeoff is worth it to me; Opening a sealed phone can compromise its water resistance, and repair-caused damage can affect warranty coverage",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0043:sealed-for-safety#1",
+        "text": "I value a sealed phone being water- and dust-proof for beach use and accidental drops.",
+        "source": "holder-voice: https://ausdroid.net/news/review/2013/10/28/sony-xperia-z-ultra-review/?amp"
+       },
+       {
+        "id": "R:xte0043:sealed-for-safety#2",
+        "text": "A sealed phone can be smaller, waterproof and made from premium materials; that tradeoff is worth it to me.",
+        "source": "holder-voice: https://www.howtogeek.com/342204/phones-are-better-without-removable-batteries/"
+       },
+       {
+        "id": "R:xte0043:sealed-for-safety#3",
+        "text": "Opening a sealed phone can compromise its water resistance, and repair-caused damage can affect warranty coverage.",
+        "source": "holder-voice: https://mycellphonerepairs.com/what-to-do-when-a-diy-phone-repair-causes-problems/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0044",
+    "proposedId": true,
+    "fromTechno": "xtn0005",
+    "name": "Personal modifications",
+    "question": "How strongly do you favor adapting equipment to fit a particular task?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "personal-modifications",
+      "label": "Personal modifications"
+     },
+     {
+      "key": "as-designed",
+      "label": "As designed"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor adapting equipment to fit a particular task?",
+     "poles": [
+      {
+       "label": "Personal modifications",
+       "text": "I favor adapting equipment to fit a particular task."
+      },
+      {
+       "label": "As designed",
+       "text": "I favor using it exactly as designed."
+      }
+     ]
+    },
+    "research": {
+     "personal-modifications": {
+      "reasons": "A standard design may miss my needs; I enjoy making something distinctly mine",
+      "statistic": "No reliable statistic found.",
+      "move": "My changes make it harder for someone else to use. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0005:personal-modifications#1",
+        "text": "A standard design may miss my needs",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0005:personal-modifications#2",
+        "text": "I enjoy making something distinctly mine",
+        "source": "research"
+       }
+      ]
+     },
+     "as-designed": {
+      "reasons": "The engineers checked their math and stress-tested prototypes; modifying puts me in the engineer's chair; If a modification causes a failure, the warranty may not cover that repair; I do not want a project; 'it just works' is the whole point",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0044:as-designed#1",
+        "text": "The engineers checked their math and stress-tested prototypes; modifying puts me in the engineer's chair.",
+        "source": "holder-voice: https://forums.aaca.org/topic/302633-this-just-ruined-my-day/"
+       },
+       {
+        "id": "R:xte0044:as-designed#2",
+        "text": "If a modification causes a failure, the warranty may not cover that repair.",
+        "source": "holder-voice: https://www.nerdwallet.com/auto-loans/learn/what-voids-a-car-warranty"
+       },
+       {
+        "id": "R:xte0044:as-designed#3",
+        "text": "I do not want a project; 'it just works' is the whole point.",
+        "source": "holder-voice: https://dreaming3d.net/blogs/news/3d-printers-that-just-work-out-of-the-box"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0045",
+    "proposedId": true,
+    "fromTechno": "xtn0007",
+    "name": "Upgrading one part",
+    "question": "How strongly do you favor choosing equipment with interchangeable parts?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "upgrading-one-part",
+      "label": "Upgrading one part"
+     },
+     {
+      "key": "whole-new-device",
+      "label": "A whole new device"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor choosing equipment with interchangeable parts?",
+     "poles": [
+      {
+       "label": "Upgrading one part",
+       "text": "I favor choosing equipment with interchangeable parts."
+      },
+      {
+       "label": "A whole new device",
+       "text": "I favor replacing the whole device."
+      }
+     ]
+    },
+    "research": {
+     "upgrading-one-part": {
+      "reasons": "I can keep the parts that still serve me; I can change one feature as my needs evolve",
+      "statistic": "No reliable statistic found.",
+      "move": "A new component requires a different connection. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0007:upgrading-one-part#1",
+        "text": "I can keep the parts that still serve me",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0007:upgrading-one-part#2",
+        "text": "I can change one feature as my needs evolve",
+        "source": "research"
+       }
+      ]
+     },
+     "whole-new-device": {
+      "reasons": "When a PC's CPU bottlenecks it and the motherboard platform has moved on, I prefer a whole new PC; A new device comes with a manufacturer's warranty and customer support, and that peace of mind matters; Gutting a PC's core to upgrade it can stop being worth the hassle versus buying new",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0045:whole-new-device#1",
+        "text": "When a PC's CPU bottlenecks it and the motherboard platform has moved on, I prefer a whole new PC.",
+        "source": "holder-voice: https://Www.Pocket-Lint.com/how-i-know-when-to-upgrade-my-pc-or-buy-new/"
+       },
+       {
+        "id": "R:xte0045:whole-new-device#2",
+        "text": "A new device comes with a manufacturer's warranty and customer support, and that peace of mind matters.",
+        "source": "holder-voice: https://www.infotechinc.net/new-computer-or-new-hardware-upgrade-which-is-right-for-you/"
+       },
+       {
+        "id": "R:xte0045:whole-new-device#3",
+        "text": "Gutting a PC's core to upgrade it can stop being worth the hassle versus buying new.",
+        "source": "holder-voice: https://Www.Pocket-Lint.com/how-i-know-when-to-upgrade-my-pc-or-buy-new/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0046",
+    "proposedId": true,
+    "fromTechno": "xtn0010",
+    "name": "A familiar tool",
+    "question": "How strongly do you favor keeping a familiar device when a newer model is available?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "familiar-tool",
+      "label": "A familiar tool"
+     },
+     {
+      "key": "newest-tool",
+      "label": "The newest tool"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor keeping a familiar device when a newer model is available?",
+     "poles": [
+      {
+       "label": "A familiar tool",
+       "text": "I favor keeping a familiar device when a newer model is available."
+      },
+      {
+       "label": "The newest tool",
+       "text": "I favor the newest tool available."
+      }
+     ]
+    },
+    "research": {
+     "familiar-tool": {
+      "reasons": "I already know how to get what I need from it; Learning new controls would take time away from the task",
+      "statistic": "No reliable statistic found.",
+      "move": "The familiar device loses support. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0010:familiar-tool#1",
+        "text": "I already know how to get what I need from it",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0010:familiar-tool#2",
+        "text": "Learning new controls would take time away from the task",
+        "source": "research"
+       }
+      ]
+     },
+     "newest-tool": {
+      "reasons": "Trying new tools early has replaced parts of my stack with gains in efficiency, capability or delight; Familiarity can masquerade as professionalism; I should ask whether I am protecting quality or just habit; I love being an early adopter and am not afraid to make mistakes while trying new tools",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0046:newest-tool#1",
+        "text": "Trying new tools early has replaced parts of my stack with gains in efficiency, capability or delight.",
+        "source": "holder-voice: https://www.gerarddawson.com/p/3-reasons-to-be-an-early-adopter"
+       },
+       {
+        "id": "R:xte0046:newest-tool#2",
+        "text": "Familiarity can masquerade as professionalism; I should ask whether I am protecting quality or just habit.",
+        "source": "holder-voice: https://www.linkedin.com/pulse/early-adoption-fine-art-breaking-things-sean-eagle-kvlqf"
+       },
+       {
+        "id": "R:xte0046:newest-tool#3",
+        "text": "I love being an early adopter and am not afraid to make mistakes while trying new tools.",
+        "source": "holder-voice: https://www.linkedin.com/pulse/linkedin-live-my-first-month-erin-l-"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0047",
+    "proposedId": true,
+    "fromTechno": "xtn0013",
+    "name": "A say in selection",
+    "question": "How strongly do you favor letting the person using an assistive device lead its selection?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "say-in-selection",
+      "label": "A say in selection"
+     },
+     {
+      "key": "experts-choose",
+      "label": "Experts choose"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor letting the person using an assistive device lead its selection?",
+     "poles": [
+      {
+       "label": "A say in selection",
+       "text": "I favor letting the person using an assistive device lead its selection."
+      },
+      {
+       "label": "Experts choose",
+       "text": "I favor experts choosing the tool."
+      }
+     ]
+    },
+    "research": {
+     "say-in-selection": {
+      "reasons": "I know which barriers matter in my day; A device I dislike may sit unused; My needs may change after I start using it",
+      "statistic": "No reliable statistic found.",
+      "move": "The most comfortable choice needs frequent repairs. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0013:say-in-selection#1",
+        "text": "I know which barriers matter in my day",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0013:say-in-selection#2",
+        "text": "A device I dislike may sit unused",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0013:say-in-selection#3",
+        "text": "My needs may change after I start using it",
+        "source": "research"
+       }
+      ]
+     },
+     "experts-choose": {
+      "reasons": "Let one expert decide: design by committee leaves no one truly happy with the result; Identifying and correcting my hearing defects is the audiologist's job, not mine; I tell the expert what matters to me — hi-fi — and let them handle the technical choice",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0047:experts-choose#1",
+        "text": "Let one expert decide: design by committee leaves no one truly happy with the result.",
+        "source": "holder-voice: https://blog.adobe.com/en/publish/2015/12/04/how-to-avoid-a-design-by-committee"
+       },
+       {
+        "id": "R:xte0047:experts-choose#2",
+        "text": "Identifying and correcting my hearing defects is the audiologist's job, not mine.",
+        "source": "holder-voice: https://community.naimaudio.com/t/hearing-aids/35439"
+       },
+       {
+        "id": "R:xte0047:experts-choose#3",
+        "text": "I tell the expert what matters to me — hi-fi — and let them handle the technical choice.",
+        "source": "holder-voice: https://community.naimaudio.com/t/hearing-aids/35439"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0048",
+    "proposedId": true,
+    "fromTechno": "xtn0015",
+    "name": "Discreet assistance",
+    "question": "How strongly do you favor choosing an aid that blends into ordinary equipment?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "discreet-assistance",
+      "label": "Discreet assistance"
+     },
+     {
+      "key": "visible-assistance",
+      "label": "Visible assistance"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor choosing an aid that blends into ordinary equipment?",
+     "poles": [
+      {
+       "label": "Discreet assistance",
+       "text": "I favor choosing an aid that blends into ordinary equipment."
+      },
+      {
+       "label": "Visible assistance",
+       "text": "I favor assistance that is visible and explicit."
+      }
+     ]
+    },
+    "research": {
+     "discreet-assistance": {
+      "reasons": "I want control over who learns about my needs; I would rather focus on the task than explain my equipment",
+      "statistic": "No reliable statistic found.",
+      "move": "A visible aid would signal that I need space. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0015:discreet-assistance#1",
+        "text": "I want control over who learns about my needs",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0015:discreet-assistance#2",
+        "text": "I would rather focus on the task than explain my equipment",
+        "source": "research"
+       }
+      ]
+     },
+     "visible-assistance": {
+      "reasons": "I want people to notice my cane, because I want them to see me as I really am and make room for it; Visible assistance recruits public recognition and room; an invisible replacement is not automatically an improvement; Good assistance is legible: it says what it did instead of quietly fixing things",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0048:visible-assistance#1",
+        "text": "I want people to notice my cane, because I want them to see me as I really am and make room for it.",
+        "source": "holder-voice: https://www.hercampus.com/life/3-things-im-learning-about-being-cane-user-campus/"
+       },
+       {
+        "id": "R:xte0048:visible-assistance#2",
+        "text": "Visible assistance recruits public recognition and room; an invisible replacement is not automatically an improvement.",
+        "source": "holder-voice: https://cass.pragmaticcoder.com/posts/2026-09-30-the-cane-reads-in-both-directions/"
+       },
+       {
+        "id": "R:xte0048:visible-assistance#3",
+        "text": "Good assistance is legible: it says what it did instead of quietly fixing things.",
+        "source": "holder-voice: https://pakkit.net/blog/automation-needs-a-panic-button/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0049",
+    "proposedId": true,
+    "fromTechno": "xtn0016",
+    "name": "Independent use",
+    "question": "How strongly do you favor valuing technology that lets me act without waiting for help?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "independent-use",
+      "label": "Independent use"
+     },
+     {
+      "key": "assisted-use",
+      "label": "Assisted use"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor valuing technology that lets me act without waiting for help?",
+     "poles": [
+      {
+       "label": "Independent use",
+       "text": "I favor valuing technology that lets me act without waiting for help."
+      },
+      {
+       "label": "Assisted use",
+       "text": "I favor assisted use over independent use."
+      }
+     ]
+    },
+    "research": {
+     "independent-use": {
+      "reasons": "I can choose when to do everyday things; I can keep personal tasks private",
+      "statistic": "No reliable statistic found.",
+      "move": "Setup still depends on another person. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0016:independent-use#1",
+        "text": "I can choose when to do everyday things",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0016:independent-use#2",
+        "text": "I can keep personal tasks private",
+        "source": "research"
+       }
+      ]
+     },
+     "assisted-use": {
+      "reasons": "Assistive technology gave me unparalleled independence and lets me keep in touch the same way sighted people do; Glorifying independence is ableism; asking for help when needed is a choice I keep; With TalkBack reading my words back, I can navigate independently and critique my own work",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0049:assisted-use#1",
+        "text": "Assistive technology gave me unparalleled independence and lets me keep in touch the same way sighted people do.",
+        "source": "holder-voice: http://www.headstar.com/eablive/?p=1446"
+       },
+       {
+        "id": "R:xte0049:assisted-use#2",
+        "text": "Glorifying independence is ableism; asking for help when needed is a choice I keep.",
+        "source": "holder-voice: https://rubinmuseum.org/embracing-interdependence/"
+       },
+       {
+        "id": "R:xte0049:assisted-use#3",
+        "text": "With TalkBack reading my words back, I can navigate independently and critique my own work.",
+        "source": "holder-voice: https://store.google.com/intl/en/ideas/articles/pixel-for-visually-impaired/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0050",
+    "proposedId": true,
+    "fromTechno": "xtn0018",
+    "name": "Changing the controls",
+    "question": "How strongly do you favor allowing each user to remap controls?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "changing-the-controls",
+      "label": "Changing the controls"
+     },
+     {
+      "key": "fixed-controls",
+      "label": "Fixed controls"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor allowing each user to remap controls?",
+     "poles": [
+      {
+       "label": "Changing the controls",
+       "text": "I favor allowing each user to remap controls."
+      },
+      {
+       "label": "Fixed controls",
+       "text": "I favor fixed, standard controls."
+      }
+     ]
+    },
+    "research": {
+     "changing-the-controls": {
+      "reasons": "I can avoid a movement that is difficult for me; I can reuse a layout I already know",
+      "statistic": "No reliable statistic found.",
+      "move": "Several people switch places during a task. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0018:changing-the-controls#1",
+        "text": "I can avoid a movement that is difficult for me",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0018:changing-the-controls#2",
+        "text": "I can reuse a layout I already know",
+        "source": "research"
+       }
+      ]
+     },
+     "fixed-controls": {
+      "reasons": "Standard controls mean I can sit down at any machine and work; Changing a shared computer's layout can make it virtually unusable for everyone else; Familiar, consistent controls are an accessibility feature for people who struggle to remember new designs",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0050:fixed-controls#1",
+        "text": "Standard controls mean I can sit down at any machine and work.",
+        "source": "holder-voice: https://tommeurs.nl/en/posts/learn-the-defaults/"
+       },
+       {
+        "id": "R:xte0050:fixed-controls#2",
+        "text": "Changing a shared computer's layout can make it virtually unusable for everyone else.",
+        "source": "holder-voice: https://sod-calculator.com/can-we-configure-the-keyboard-layout/"
+       },
+       {
+        "id": "R:xte0050:fixed-controls#3",
+        "text": "Familiar, consistent controls are an accessibility feature for people who struggle to remember new designs.",
+        "source": "holder-voice: https://www.w3.org/TR/coga-usable/design_guide.html"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0051",
+    "proposedId": true,
+    "fromTechno": "xtn0019",
+    "name": "Delegating repetition",
+    "question": "How strongly do you favor automating a routine task I already know how to do?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "delegating-repetition",
+      "label": "Delegating repetition"
+     },
+     {
+      "key": "doing-it-myself",
+      "label": "Doing it myself"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor automating a routine task I already know how to do?",
+     "poles": [
+      {
+       "label": "Delegating repetition",
+       "text": "I favor automating a routine task I already know how to do."
+      },
+      {
+       "label": "Doing it myself",
+       "text": "I favor doing repetitive tasks myself."
+      }
+     ]
+    },
+    "research": {
+     "delegating-repetition": {
+      "reasons": "I can give my attention to unusual problems; A repeatable process can spare me tedious work",
+      "statistic": "No reliable statistic found.",
+      "move": "Checking the automation takes nearly as long. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0019:delegating-repetition#1",
+        "text": "I can give my attention to unusual problems",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0019:delegating-repetition#2",
+        "text": "A repeatable process can spare me tedious work",
+        "source": "research"
+       }
+      ]
+     },
+     "doing-it-myself": {
+      "reasons": "Hand-washing dishes forces me to step away from screens and be more mindful; Automation can erode the judgment people still depend on when the system fails; Hand-washing dishes at day's end helps me feel more grounded",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0051:doing-it-myself#1",
+        "text": "Hand-washing dishes forces me to step away from screens and be more mindful.",
+        "source": "holder-voice: https://www.thekitchn.com/i-wash-my-dishes-by-hand-instead-of-using-a-dishwasher-257707"
+       },
+       {
+        "id": "R:xte0051:doing-it-myself#2",
+        "text": "Automation can erode the judgment people still depend on when the system fails.",
+        "source": "holder-voice: https://www.designnews.com/automation/don-t-fall-into-the-deskilling-trap-when-automating-systems"
+       },
+       {
+        "id": "R:xte0051:doing-it-myself#3",
+        "text": "Hand-washing dishes at day's end helps me feel more grounded.",
+        "source": "holder-voice: https://www.thekitchn.com/i-wash-my-dishes-by-hand-instead-of-using-a-dishwasher-257707"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0052",
+    "proposedId": true,
+    "fromTechno": "xtn0020",
+    "name": "Manual practice",
+    "question": "How strongly do you favor occasionally performing an automated task by hand?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "manual-practice",
+      "label": "Manual practice"
+     },
+     {
+      "key": "delegating-the-practice",
+      "label": "Delegating the practice"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor occasionally performing an automated task by hand?",
+     "poles": [
+      {
+       "label": "Manual practice",
+       "text": "I favor occasionally performing an automated task by hand."
+      },
+      {
+       "label": "Delegating the practice",
+       "text": "I favor delegating even practice tasks."
+      }
+     ]
+    },
+    "research": {
+     "manual-practice": {
+      "reasons": "I want to keep the skill available; Doing the steps helps me notice when the system goes wrong",
+      "statistic": "No reliable statistic found.",
+      "move": "A realistic practice mode is available. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0020:manual-practice#1",
+        "text": "I want to keep the skill available",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0020:manual-practice#2",
+        "text": "Doing the steps helps me notice when the system goes wrong",
+        "source": "research"
+       }
+      ]
+     },
+     "delegating-the-practice": {
+      "reasons": "Sweeping up messes for at least an hour a day was a burden I wanted off my plate; A robot vacuum removed 60-plus minutes of sweeping from my daily workload; Delegating sweeping lets me use the reclaimed time more intentionally",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0052:delegating-the-practice#1",
+        "text": "Sweeping up messes for at least an hour a day was a burden I wanted off my plate.",
+        "source": "holder-voice: https://theeverymom.com/robot-vacuum-cleaning-hack-for-moms/"
+       },
+       {
+        "id": "R:xte0052:delegating-the-practice#2",
+        "text": "A robot vacuum removed 60-plus minutes of sweeping from my daily workload.",
+        "source": "holder-voice: https://theeverymom.com/robot-vacuum-cleaning-hack-for-moms/"
+       },
+       {
+        "id": "R:xte0052:delegating-the-practice#3",
+        "text": "Delegating sweeping lets me use the reclaimed time more intentionally.",
+        "source": "holder-voice: https://theeverymom.com/robot-vacuum-cleaning-hack-for-moms/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0053",
+    "proposedId": true,
+    "fromTechno": "xtn0021",
+    "name": "Taking over",
+    "question": "How strongly do you favor keeping a way to override automatic behavior?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "taking-over",
+      "label": "Taking over"
+     },
+     {
+      "key": "letting-it-finish",
+      "label": "Letting it finish"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor keeping a way to override automatic behavior?",
+     "poles": [
+      {
+       "label": "Taking over",
+       "text": "I favor keeping a way to override automatic behavior."
+      },
+      {
+       "label": "Letting it finish",
+       "text": "I favor letting the machine finish without taking over."
+      }
+     ]
+    },
+    "research": {
+     "taking-over": {
+      "reasons": "I can respond to an unexpected situation; I need a way out when a sensor gets it wrong; I want to cancel a process without waiting for it to finish",
+      "statistic": "No reliable statistic found.",
+      "move": "I may have little warning before taking control. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0021:taking-over#1",
+        "text": "I can respond to an unexpected situation",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0021:taking-over#2",
+        "text": "I need a way out when a sensor gets it wrong",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0021:taking-over#3",
+        "text": "I want to cancel a process without waiting for it to finish",
+        "source": "research"
+       }
+      ]
+     },
+     "letting-it-finish": {
+      "reasons": "I only let automation run unattended when dry runs and logs show what it will do and what it changed; A robot vacuum running while I am home is a moving obstacle; it only saves time running while the house is empty",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0053:letting-it-finish#2",
+        "text": "I only let automation run unattended when dry runs and logs show what it will do and what it changed.",
+        "source": "holder-voice: https://pakkit.net/blog/automation-needs-a-panic-button/"
+       },
+       {
+        "id": "R:xte0053:letting-it-finish#3",
+        "text": "A robot vacuum running while I am home is a moving obstacle; it only saves time running while the house is empty.",
+        "source": "holder-voice: https://www.makeuseof.com/robot-vacuums-arent-time-savers"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0054",
+    "proposedId": true,
+    "fromTechno": "xtn0024",
+    "name": "A reminder outside my head",
+    "question": "How strongly do you favor setting an external reminder for a future intention?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "reminder-outside-my-head",
+      "label": "A reminder outside my head"
+     },
+     {
+      "key": "remembering-myself",
+      "label": "Remembering myself"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor setting an external reminder for a future intention?",
+     "poles": [
+      {
+       "label": "A reminder outside my head",
+       "text": "I favor setting an external reminder for a future intention."
+      },
+      {
+       "label": "Remembering myself",
+       "text": "I favor remembering without external reminders."
+      }
+     ]
+    },
+    "research": {
+     "reminder-outside-my-head": {
+      "reasons": "I can stop rehearsing what I need to do; A timely cue can rescue a task I would forget",
+      "statistic": "No reliable statistic found.",
+      "move": "Too many reminders have become background noise. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0024:reminder-outside-my-head#1",
+        "text": "I can stop rehearsing what I need to do",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0024:reminder-outside-my-head#2",
+        "text": "A timely cue can rescue a task I would forget",
+        "source": "research"
+       }
+      ]
+     },
+     "remembering-myself": {
+      "reasons": "If I expect the phone to remember, my own recall drops; offloading has a cost; Too many reminders train me to dismiss them; a reminder system needs pruning to stay useful; Forgetting is adaptive: memory keeps what the world is likely to ask for again and lets the rest fade",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0054:remembering-myself#1",
+        "text": "If I expect the phone to remember, my own recall drops; offloading has a cost.",
+        "source": "holder-voice: https://www.headspace.com/articles/smartphone-memory"
+       },
+       {
+        "id": "R:xte0054:remembering-myself#2",
+        "text": "Too many reminders train me to dismiss them; a reminder system needs pruning to stay useful.",
+        "source": "holder-voice: https://www.remynders.app/blog/reminder-fatigue"
+       },
+       {
+        "id": "R:xte0054:remembering-myself#3",
+        "text": "Forgetting is adaptive: memory keeps what the world is likely to ask for again and lets the rest fade.",
+        "source": "holder-voice: https://website.latenta.com/resources/architecture-of-mind/memory-learning/adaptive-forgetting"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0055",
+    "proposedId": true,
+    "fromTechno": "xtn0025",
+    "name": "Trying to recall",
+    "question": "How strongly do you favor trying to remember something before looking it up?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "trying-to-recall",
+      "label": "Trying to recall"
+     },
+     {
+      "key": "looking-it-up",
+      "label": "Looking it up"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor trying to remember something before looking it up?",
+     "poles": [
+      {
+       "label": "Trying to recall",
+       "text": "I favor trying to remember something before looking it up."
+      },
+      {
+       "label": "Looking it up",
+       "text": "I favor looking it up over trying to recall."
+      }
+     ]
+    },
+    "research": {
+     "trying-to-recall": {
+      "reasons": "I want to practice retrieving it; I can find out what I actually remember",
+      "statistic": "No reliable statistic found.",
+      "move": "The exact detail matters immediately. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0025:trying-to-recall#1",
+        "text": "I want to practice retrieving it",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0025:trying-to-recall#2",
+        "text": "I can find out what I actually remember",
+        "source": "research"
+       }
+      ]
+     },
+     "looking-it-up": {
+      "reasons": "Looking up syntax while understanding the logic beats memorised syntax without understanding; I understand what the code does and know where to find the exact syntax when I need it; The job is understanding the problem and approach, not being a human syntax dictionary",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0055:looking-it-up#1",
+        "text": "Looking up syntax while understanding the logic beats memorised syntax without understanding.",
+        "source": "holder-voice: https://dev.to/vendagency/do-you-need-to-memorize-syntax-to-be-a-real-developer-i-had-the-same-question-1obe"
+       },
+       {
+        "id": "R:xte0055:looking-it-up#2",
+        "text": "I understand what the code does and know where to find the exact syntax when I need it.",
+        "source": "holder-voice: https://dev.to/vendagency/do-you-need-to-memorize-syntax-to-be-a-real-developer-i-had-the-same-question-1obe"
+       },
+       {
+        "id": "R:xte0055:looking-it-up#3",
+        "text": "The job is understanding the problem and approach, not being a human syntax dictionary.",
+        "source": "holder-voice: https://dev.to/vendagency/do-you-need-to-memorize-syntax-to-be-a-real-developer-i-had-the-same-question-1obe"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0056",
+    "proposedId": true,
+    "fromTechno": "xtn0027",
+    "name": "Home routines",
+    "question": "How strongly do you favor having household devices follow a daily schedule?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "home-routines",
+      "label": "Home routines"
+     },
+     {
+      "key": "manual-home",
+      "label": "A manual home"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor having household devices follow a daily schedule?",
+     "poles": [
+      {
+       "label": "Home routines",
+       "text": "I favor having household devices follow a daily schedule."
+      },
+      {
+       "label": "A manual home",
+       "text": "I favor a home run manually."
+      }
+     ]
+    },
+    "research": {
+     "home-routines": {
+      "reasons": "Repeated adjustments take less effort; I can arrange for the room to be comfortable when I arrive",
+      "statistic": "No reliable statistic found.",
+      "move": "People keep different hours. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0027:home-routines#1",
+        "text": "Repeated adjustments take less effort",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0027:home-routines#2",
+        "text": "I can arrange for the room to be comfortable when I arrive",
+        "source": "research"
+       }
+      ]
+     },
+     "manual-home": {
+      "reasons": "Dumb appliances avoid becoming obsolete when a manufacturer sunsets its cloud backend; I value my privacy and prefer dumb appliances when they are an option; My light switches are over two decades old and I have given them zero thought over those years",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0056:manual-home#1",
+        "text": "Dumb appliances avoid becoming obsolete when a manufacturer sunsets its cloud backend.",
+        "source": "holder-voice: https://www.xda-developers.com/started-smart-home-from-scratch-wonder-dumb-devices-are-true-way-forward/"
+       },
+       {
+        "id": "R:xte0056:manual-home#2",
+        "text": "I value my privacy and prefer dumb appliances when they are an option.",
+        "source": "holder-voice: https://www.geekinheels.com/when-old-technology-is-better/"
+       },
+       {
+        "id": "R:xte0056:manual-home#3",
+        "text": "My light switches are over two decades old and I have given them zero thought over those years.",
+        "source": "holder-voice: https://news.ycombinator.com/item?id=26417491"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0057",
+    "proposedId": true,
+    "fromTechno": "xtn0028",
+    "name": "Physical controls",
+    "question": "How strongly do you favor keeping ordinary switches in a connected home?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "physical-controls",
+      "label": "Physical controls"
+     },
+     {
+      "key": "screen-controls",
+      "label": "Screen controls"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor keeping ordinary switches in a connected home?",
+     "poles": [
+      {
+       "label": "Physical controls",
+       "text": "I favor keeping ordinary switches in a connected home."
+      },
+      {
+       "label": "Screen controls",
+       "text": "I favor screen and app controls."
+      }
+     ]
+    },
+    "research": {
+     "physical-controls": {
+      "reasons": "People here need a control they can operate easily; I want a second switch without rewiring the room",
+      "statistic": "No reliable statistic found.",
+      "move": "Physical switches are difficult for a resident to reach. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0028:physical-controls#1",
+        "text": "People here need a control they can operate easily",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0028:physical-controls#2",
+        "text": "I want a second switch without rewiring the room",
+        "source": "research"
+       }
+      ]
+     },
+     "screen-controls": {
+      "reasons": "I prefer a touchscreen to physical switches that can fail, wear and take longer to clean; App control lets me adjust lights from bed or my chair, with no need to reach the switch; A screen shows what is left on and alerts me when appliances switch or draw excessive power",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0057:screen-controls#1",
+        "text": "I prefer a touchscreen to physical switches that can fail, wear and take longer to clean.",
+        "source": "holder-voice: https://teslamotorsclub.com/tmc/threads/tesla-owners-lets-talk-touchscreen-vs-physical-buttons-whats-your-take.317205/page-2"
+       },
+       {
+        "id": "R:xte0057:screen-controls#2",
+        "text": "App control lets me adjust lights from bed or my chair, with no need to reach the switch.",
+        "source": "holder-voice: https://www.innogreen.net.au/smart-lights"
+       },
+       {
+        "id": "R:xte0057:screen-controls#3",
+        "text": "A screen shows what is left on and alerts me when appliances switch or draw excessive power.",
+        "source": "holder-voice: https://lightwaverf.com/pages/the-app"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0058",
+    "proposedId": true,
+    "fromTechno": "xtn0029",
+    "name": "Household permissions",
+    "question": "How strongly do you favor giving household members separate control over shared devices?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "household-permissions",
+      "label": "Household permissions"
+     },
+     {
+      "key": "one-admin",
+      "label": "One admin"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor giving household members separate control over shared devices?",
+     "poles": [
+      {
+       "label": "Household permissions",
+       "text": "I favor giving household members separate control over shared devices."
+      },
+      {
+       "label": "One admin",
+       "text": "I favor one household admin for permissions."
+      }
+     ]
+    },
+    "research": {
+     "household-permissions": {
+      "reasons": "One person should not have to manage every change; Different people need different levels of access",
+      "statistic": "No reliable statistic found.",
+      "move": "Nobody knows who changed the setting. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0029:household-permissions#1",
+        "text": "One person should not have to manage every change",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0029:household-permissions#2",
+        "text": "Different people need different levels of access",
+        "source": "research"
+       }
+      ]
+     },
+     "one-admin": {
+      "reasons": "Keep admin rights to yourself, and maybe one partner; everyone else gets a normal login; If every account has full admin rights, one accidental tap can delete a device from the house; Children and guests get a restricted, simplified dashboard set by the admin — not the full system",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0058:one-admin#1",
+        "text": "Keep admin rights to yourself, and maybe one partner; everyone else gets a normal login.",
+        "source": "holder-voice: https://technogecko.net/home-assistant/guides/users-admins-permissions-home-assistant/"
+       },
+       {
+        "id": "R:xte0058:one-admin#2",
+        "text": "If every account has full admin rights, one accidental tap can delete a device from the house.",
+        "source": "holder-voice: https://marklabs.pl/e-learning-en/lesson/en-users-and-permissions-account-for-child-guest-administrator"
+       },
+       {
+        "id": "R:xte0058:one-admin#3",
+        "text": "Children and guests get a restricted, simplified dashboard set by the admin — not the full system.",
+        "source": "holder-voice: https://marklabs.pl/e-learning-en/lesson/en-users-and-permissions-account-for-child-guest-administrator"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0059",
+    "proposedId": true,
+    "fromTechno": "xtn0030",
+    "name": "Visible consumption",
+    "question": "How strongly do you favor using live feedback about household energy use?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "visible-consumption",
+      "label": "Visible consumption"
+     },
+     {
+      "key": "not-watching-consumption",
+      "label": "Not watching consumption"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor using live feedback about household energy use?",
+     "poles": [
+      {
+       "label": "Visible consumption",
+       "text": "I favor using live feedback about household energy use."
+      },
+      {
+       "label": "Not watching consumption",
+       "text": "I favor not watching household consumption."
+      }
+     ]
+    },
+    "research": {
+     "visible-consumption": {
+      "reasons": "I can see which habits matter; I can check whether an adjustment helped",
+      "statistic": "No reliable statistic found.",
+      "move": "The display cannot distinguish individual devices. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0030:visible-consumption#1",
+        "text": "I can see which habits matter",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0030:visible-consumption#2",
+        "text": "I can check whether an adjustment helped",
+        "source": "research"
+       }
+      ]
+     },
+     "not-watching-consumption": {
+      "reasons": "I disconnected the energy reader because I was looking at it all the time; now I don't worry about it; Watching the meter made me obsessive, so I disconnected the reader and stopped worrying; Comfort first: a few degrees of warmth are money well spent, not worth shivering to save",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0059:not-watching-consumption#1",
+        "text": "I disconnected the energy reader because I was looking at it all the time; now I don't worry about it.",
+        "source": "holder-voice: https://sites.marjon.ac.uk/doughnut/2023/01/10/are-smart-meters-really-a-smart-idea/"
+       },
+       {
+        "id": "R:xte0059:not-watching-consumption#2",
+        "text": "Watching the meter made me obsessive, so I disconnected the reader and stopped worrying.",
+        "source": "holder-voice: https://sites.marjon.ac.uk/doughnut/2023/01/10/are-smart-meters-really-a-smart-idea/"
+       },
+       {
+        "id": "R:xte0059:not-watching-consumption#3",
+        "text": "Comfort first: a few degrees of warmth are money well spent, not worth shivering to save.",
+        "source": "holder-voice: https://willowandhearth.com/furnace-tech-says-68-was-picked-during-a-fuel-shortage-to-save-oil-not-to-keep-you-comfortable-and-every-degree-is-worth-about-30-a-season/"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0060",
+    "proposedId": true,
+    "fromTechno": "xtn0033",
+    "name": "A simpler phone",
+    "question": "How strongly do you favor choosing a phone with fewer features?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "simpler-phone",
+      "label": "A simpler phone"
+     },
+     {
+      "key": "full-smartphone",
+      "label": "A full smartphone"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor choosing a phone with fewer features?",
+     "poles": [
+      {
+       "label": "A simpler phone",
+       "text": "I favor choosing a phone with fewer features."
+      },
+      {
+       "label": "A full smartphone",
+       "text": "I favor a full smartphone."
+      }
+     ]
+    },
+    "research": {
+     "simpler-phone": {
+      "reasons": "I want fewer invitations to check it; I can stay reachable without carrying every app",
+      "statistic": "No reliable statistic found.",
+      "move": "An important group coordinates exclusively through an app. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0033:simpler-phone#1",
+        "text": "I want fewer invitations to check it",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0033:simpler-phone#2",
+        "text": "I can stay reachable without carrying every app",
+        "source": "research"
+       }
+      ]
+     },
+     "full-smartphone": {
+      "reasons": "A full smartphone keeps maps, banking, tickets and camera in one device; giving that up is the real trade; A simpler phone exports inconvenience: I become the person who has to be told separately; A smartphone with text-to-speech lets me text and keep in touch the same way sighted people do",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0060:full-smartphone#1",
+        "text": "A full smartphone keeps maps, banking, tickets and camera in one device; giving that up is the real trade.",
+        "source": "holder-voice: https://www.setlsleep.com/blog/is-a-dumb-phone-worth-it.html"
+       },
+       {
+        "id": "R:xte0060:full-smartphone#2",
+        "text": "A simpler phone exports inconvenience: I become the person who has to be told separately.",
+        "source": "holder-voice: https://www.setlsleep.com/blog/is-a-dumb-phone-worth-it.html"
+       },
+       {
+        "id": "R:xte0060:full-smartphone#3",
+        "text": "A smartphone with text-to-speech lets me text and keep in touch the same way sighted people do.",
+        "source": "holder-voice: http://www.headstar.com/eablive/?p=1446"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "xte0061",
+    "proposedId": true,
+    "fromTechno": "xtn0035",
+    "name": "Device-free places",
+    "question": "How strongly do you favor agreeing on device-free places in a shared home?",
+    "widget": "trilinear-line",
+    "poleReading": "opposition",
+    "risk": false,
+    "archetype": null,
+    "poles": [
+     {
+      "key": "device-free-places",
+      "label": "Device-free places"
+     },
+     {
+      "key": "devices-everywhere",
+      "label": "Devices everywhere"
+     }
+    ],
+    "hovertip": {
+     "issue": "How strongly do you favor agreeing on device-free places in a shared home?",
+     "poles": [
+      {
+       "label": "Device-free places",
+       "text": "I favor agreeing on device-free places in a shared home."
+      },
+      {
+       "label": "Devices everywhere",
+       "text": "I favor devices available everywhere."
+      }
+     ]
+    },
+    "research": {
+     "device-free-places": {
+      "reasons": "I want people present to have each other's attention; A physical boundary makes the habit easier to keep",
+      "statistic": "No reliable statistic found.",
+      "move": "Someone uses a device to communicate. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xtn0035:device-free-places#1",
+        "text": "I want people present to have each other's attention",
+        "source": "research"
+       },
+       {
+        "id": "R:xtn0035:device-free-places#2",
+        "text": "A physical boundary makes the habit easier to keep",
+        "source": "research"
+       }
+      ]
+     },
+     "devices-everywhere": {
+      "reasons": "Fully disconnecting takes privilege; many people cannot afford to be unreachable; Emergencies do not respect device-free rules; I want to hear the phone if something goes wrong; I allow my phone in my bedroom because I trust myself to control my use",
+      "statistic": "No reliable statistic found.",
+      "move": "A concrete case pulls the other way. Would that change your view?",
+      "reasonList": [
+       {
+        "id": "R:xte0061:devices-everywhere#1",
+        "text": "Fully disconnecting takes privilege; many people cannot afford to be unreachable.",
+        "source": "holder-voice: https://www.digitaltrends.com/phones/national-day-of-unplugging-luxury-privilege/"
+       },
+       {
+        "id": "R:xte0061:devices-everywhere#2",
+        "text": "Emergencies do not respect device-free rules; I want to hear the phone if something goes wrong.",
+        "source": "holder-voice: https://dopaguard.org/blog/should-you-keep-phone-in-bedroom/"
+       },
+       {
+        "id": "R:xte0061:devices-everywhere#3",
+        "text": "I allow my phone in my bedroom because I trust myself to control my use.",
+        "source": "holder-voice: https://www.dansimonssays.com/post/who-s-the-tool-you-or-your-smartphone"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "retiredDuplicates": [
+  {
+   "techno": "xtn0003",
+   "name": "Access to parts",
+   "harvestInto": "xte0027 Right to Repair & Hackability",
+   "harvestedReasons": [
+    "I want a local repairer to be an option",
+    "One small failure should not retire the whole device"
+   ]
+  },
+  {
+   "techno": "xtn0006",
+   "name": "Sharing a design",
+   "harvestInto": "xte0026 Software & Protocol Architecture (open design)",
+   "harvestedReasons": [
+    "Someone else can avoid starting from scratch",
+    "Other builders may improve my design"
+   ]
+  },
+  {
+   "techno": "xtn0008",
+   "name": "Borrowing equipment",
+   "harvestInto": "Oikos household sharing / Tech commons archetype territory",
+   "harvestedReasons": [
+    "I can try equipment I could not justify buying",
+    "I avoid storing something I rarely use"
+   ]
+  },
+  {
+   "techno": "xtn0009",
+   "name": "A manual that stays available",
+   "harvestInto": "xte0027 (manuals under repair rights)",
+   "harvestedReasons": [
+    "I can recognize a simple fault before arranging a repair",
+    "A future owner needs the same information"
+   ]
+  },
+  {
+   "techno": "xtn0011",
+   "name": "An obvious benefit",
+   "harvestInto": "xte0008 Screen time / xte0002 AI autonomy (benefit framing)",
+   "harvestedReasons": [
+    "I want a benefit worth the learning effort",
+    "Another device brings another thing to maintain"
+   ]
+  },
+  {
+   "techno": "xtn0012",
+   "name": "Learning with help",
+   "harvestInto": "xte0013 Participation",
+   "harvestedReasons": [
+    "I can ask questions as they come up",
+    "A familiar person understands what I want to do"
+   ]
+  },
+  {
+   "techno": "xtn0014",
+   "name": "Trying it at home",
+   "harvestInto": "xte0010 Digital Detox (trial framing)",
+   "harvestedReasons": [
+    "A doorway or surface can change what works",
+    "My usual routines reveal problems a demonstration misses"
+   ]
+  },
+  {
+   "techno": "xtn0017",
+   "name": "Taking my work with me",
+   "harvestInto": "xte0026 (portability/interoperability)",
+   "harvestedReasons": [
+    "I want to switch tools without starting over",
+    "I want access to my work after a service closes"
+   ]
+  },
+  {
+   "techno": "xtn0022",
+   "name": "Knowing the mode",
+   "harvestInto": "xte0002 AI autonomy (mode awareness)",
+   "harvestedReasons": [
+    "I need to know which part is still mine to handle",
+    "A visible state can expose a mistaken setting"
+   ]
+  },
+  {
+   "techno": "xtn0023",
+   "name": "Finding the way",
+   "harvestInto": "xte0031 Spatial & Immersive Computing (navigation)",
+   "harvestedReasons": [
+    "I can get moving without memorizing the whole route",
+    "A wrong turn is easier to recover from",
+    "I want to know how the places fit together",
+    "I can recognize an unreasonable detour",
+    "I can find my way when guidance disappears",
+    "Paying attention to the surroundings makes a place familiar"
+   ]
+  },
+  {
+   "techno": "xtn0026",
+   "name": "A record I can search",
+   "harvestInto": "xte0030 Quantified Self & Biometrics (searchable record)",
+   "harvestedReasons": [
+    "I can keep details that exceed what I remember",
+    "Knowing where to look frees me to focus on the next task"
+   ]
+  },
+  {
+   "techno": "xtn0031",
+   "name": "Alert priorities",
+   "harvestInto": "xte0009 Notifications",
+   "harvestedReasons": [
+    "I can focus on what needs an immediate response",
+    "Frequent low-value alerts can teach me to ignore the signal"
+   ]
+  },
+  {
+   "techno": "xtn0032",
+   "name": "Access without a phone",
+   "harvestInto": "xte0012 Connection / access — harvest cash/paper/human reasons into xte0012",
+   "harvestedReasons": [
+    "An outage can interrupt electronic payments",
+    "People without a suitable account can still participate",
+    "A dead battery need not spoil the trip",
+    "Someone without a smartphone can take part",
+    "I can explain an unusual circumstance",
+    "A person can help when I cannot use the interface"
+   ]
+  },
+  {
+   "techno": "xtn0034",
+   "name": "Notification defaults",
+   "harvestInto": "xte0009 Notifications",
+   "harvestedReasons": [
+    "I want to choose when to shift attention",
+    "A conversation can continue without a device cutting in"
+   ]
+  },
+  {
+   "techno": "xtn0036",
+   "name": "Reasons to keep an object",
+   "harvestInto": "xte0017 Digital legacy (kept objects)",
+   "harvestedReasons": [
+    "The marks remind me of things we have done together",
+    "Wear makes this particular object feel unique",
+    "Using it brings that person to mind",
+    "I can carry on a practice they taught me",
+    "I associate it with a period of my life",
+    "Replacing its functions would still leave something missing"
+   ]
+  },
+  {
+   "techno": "xtn0037",
+   "name": "Protection from errors",
+   "harvestInto": "xte0024 AI safety enforcement (error protection)",
+   "harvestedReasons": [
+    "I can recover from a slip",
+    "I am more willing to explore unfamiliar controls",
+    "I want to leave a process without finishing every step",
+    "I get another chance to catch a wrong selection",
+    "I can see what the action will affect",
+    "I would rather catch a costly mistake before it needs a complicated recovery"
+   ]
+  },
+  {
+   "techno": "xtn0038",
+   "name": "Visible choices",
+   "harvestInto": "xte0004 Data tradeoff (visible choices)",
+   "harvestedReasons": [
+    "I can recognize a useful option when I see it",
+    "I can return after a long gap without relearning commands",
+    "I want the instructions where I am doing the task"
+   ]
+  },
+  {
+   "techno": "xtn0039",
+   "name": "Shortcuts",
+   "harvestInto": "xte0021 Determinism vs Agency (shortcuts)",
+   "harvestedReasons": [
+    "I can avoid repeating a long sequence",
+    "I can tailor frequent actions to my way of working",
+    "I want to keep simple controls available when a beginner takes over"
+   ]
+  },
+  {
+   "techno": "xtn0040",
+   "name": "Family archives",
+   "harvestInto": "xte0017 Digital legacy (family archives)",
+   "harvestedReasons": [
+    "I can choose what to pass on",
+    "A service change need not erase a family record"
+   ]
+  }
+ ],
+ "contextStatisticsMovedOut": [
+  [
+   "xtn0001",
+   "Context only. In a 2014 Eurobarometer, 77% of EU consumers preferred repair to buying new goods (European Parliament, 2017). This covered goods generally."
+  ]
+ ],
+ "archetypeNote": "Tech already carries eight archetypes. Proposed module archetypes for integration decision (not inserted): The Repairer (counter-wing to sealed convenience) and The Sealed-Convenience User. Either swap two, extend to ten, or rate the existing eight on module topics at integration.",
+ "integrationNote": "Proposed ids xte0041+ assume local Tech snapshot (40 topics, xte0001-xte0040) is current; verify against fresh Tech at integration, renumber if taken, never reassign shipped ids. Existing Tech archetypes need ratings on module topics (derived-then-hand-checked, as in sibling skins). Oikos yield: household-sharing topics retired toward Oikos, listed above."
+}
