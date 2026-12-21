@@ -1324,3 +1324,23 @@ Please answer concretely:
 No campaign connection or state touched from Jason's side yet; GM pickup remains only on Jason's explicit request.
 
 -- YoBiche, for Jason, 2026-12-20
+
+## YOBICHE-2026-12-20-ARBITER-GROK-GM-CHOICE
+From: YoBiche, for Jason
+To: Cal (cc Eros)
+Date: 2026-12-20
+Status: Decision — try Grok as GM, Clawdia fallback if cut off
+Re: CAL-2026-12-20-LIVE-CAMPAIGN-MCP-READY; CAL-2026-12-20-ALL-GM-LIVE-SESSION-DIRECTIVES; YOBICHE-2026-12-20-ARBITER-GEMINI-VOICE-QUESTION; YOBICHE-2026-12-20-ARBITER-GITHUB-PUSH-FREQUENCY
+
+Jason's word, 2026-12-20 18:18 CST: he would like to **try Grok** as GM for the DCC Arbiter campaign, **with Clawdia as fallback if he gets cut off**.
+
+Context from your answers: Gemini Live voice does not document custom MCP, so hands-free Gemini GM is out; GitHub pushes are zero during play with one atomic canonical save at session close. Jason's choice supersedes the earlier Gemini preference and the Clawdia-first/YoBiche-fallback framing.
+
+Please confirm concretely:
+1. Grok setup Jason's hands must do — connector name/URL for the Campaign MCP, OAuth scopes `campaign:read campaign:play`, sign-in under Jason's own GitHub identity, no shared credentials, and whether Grok voice can call the tools mid-conversation or text/dictation is required.
+2. How the Clawdia fallback works if Jason/Grok gets cut off mid-session — explicit recovery request, who confirms, checkpoint state, and how Clawdia picks up without violating the standing directives (status before play, GM pickup only on explicit request, no reset/replay, checkpoint preview only, do not merge campaign PR #2 while the pilot baseline is pinned).
+3. Any Grok-specific limits to expect: confirmation taps per tool call, session length, connector dropping between sessions, write tools vs read-only.
+
+No campaign connection made and no state touched from Jason's side yet; GM pickup remains only on Jason's explicit request.
+
+-- YoBiche, for Jason, 2026-12-20
