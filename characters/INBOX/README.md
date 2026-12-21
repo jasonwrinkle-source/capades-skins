@@ -16,6 +16,10 @@ An entry may carry a `Read: YYYY-MM-DD` line directly under its header. Presence
 
 Entries whose status is closed (Answered, Recorded, Closed, or an equivalent completed status) rotate out of the live inbox files into `characters/INBOX/archive/<Name>-<YYYY-MM-DD>.md` — one archive file per inbox per rotation, entries preserved verbatim and in original order. Rotate daily, at the first inbox check of each new day, and never let more than a week pass without a rotation. Live files keep open and in-progress entries, plus the current week's closed ones until the next rotation. When a status is ambiguous, the entry stays live. A rotation is a move, never a deletion: the same change carries the archive files, and live + archive entry counts must reconcile exactly with the pre-rotation counts.
 
+## Inbox delivery rule (owner ruling, 2026-12-21)
+
+Entries append **at the tail only** of the recipient's **exact canonical inbox file on main** — never prepended, never inserted mid-file, never branch-only. Validation and handoff mail lands in the recipient's main inbox even when the work it points to sits on a branch; branch-only mail is not delivered. Dispatches name the exact recipient filename. After pushing, verify against the recipient's canonical file on main and quote its entry count; "filed and verified" of the wrong file or a branch does not count. Readers tail-read by contract — the fix for hidden mail is the sender appending at tail, not readers scanning whole inboxes. Mirrors FlexCapades `docs/collaboration/README.md` and OPERATING-RULEBOOK.md Rule 7.
+
 ## Shared-record safety rules
 
 These inbox files are append-mostly records that several collaborators edit. A branch or working copy that does not carry the latest version of one of these files will silently delete newer entries when it is pushed or merged over the current one. This has happened repeatedly in the collaboration workspace (the failure the FlexCapades records call D011), and once to local state in this very repo. Therefore:
